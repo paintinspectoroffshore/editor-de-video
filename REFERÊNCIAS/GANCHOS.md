@@ -75,3 +75,7 @@ Modelo (exemplo para "app grátis do GitHub que substitui o Photoshop"):
 | C | #8 Você sabia (escala) | "Você sabia que [número] pessoas já baixaram esse editor e quase ninguém conhece?" | Contador subindo até as estrelas do GitHub (Impacto `github`) |
 
 Por que A: número com prova no 1º segundo + dor de dinheiro + promessa que o vídeo cumpre (mostrar o app). Antes de usar, confira o preço e as estrelas em 2 fontes.
+
+## Pendente de decisão (lote 80–98, 23/11/2026)
+- Motor sugerido **G · processo/micro-história sem fala** (refs 80, 82, 84, 85: ASCII/partículas hipnóticos, sem narração). Ainda não promovido aos 6 motores.
+- Gancho "acusação + número + inimigo simpático" do **Documentário 01** (`CATALOGO/83_documentario-01/DNA.md`) cabe no motor existente de provocação; usar o esqueleto de 8 blocos do DNA para roteiros documentário.

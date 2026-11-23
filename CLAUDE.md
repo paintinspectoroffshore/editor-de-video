@@ -51,7 +51,7 @@ Tarefa de 1–3 comandos? Faça direto, sem agente. **1 vídeo = 1 sessão**. Me
 | `insta.py conferir/pesquisa/desempenho/reel/carrossel` | API oficial do Instagram (Trial Reel com `--teste MANUAL`) |
 | `aprovar.py enviar/vigiar/status` | aprovação no Telegram; `vigiar` publica ao aprovar |
 | `garimpar.py ranquear/baixar` + `captura/garimpo.js` | garimpo de Reels virais: ranking, download, transcrição, mosaico (AUTOMACAO.md §7) |
-| `catalogar.py baixar/revisar/salvar/nova` | catálogo de referências, 1 pasta por referência (skill `catalogo`) |
+| `catalogar.py baixar/revisar/salvar/detalhar/fechar/nova` | catálogo de referências, 1 pasta por referência (skill `catalogo`). `salvar` já roda `detalhar` (fala com tempo, 24/48 quadros, volume dos 3 s); `fechar` apaga o lote só com DNA.md em todas |
 | `limpeza.py [--so-ver]` | faxina segura: duplicatas viram link, caches/lotes temporários saem, avisa o resto |
 | `node 00-SISTEMA/captura/capturar.mjs <plano> <pasta>` | prints reais de sites (GitHub em largura 480) |
 

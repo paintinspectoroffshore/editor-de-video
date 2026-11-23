@@ -9,3 +9,4 @@
 - [Tom da voz e X-GO](voz-tom-e-xgo.md) — voz Well natural (sem [animado] exagerado); X-GO = 'Éksi Gôu'
 - [Visual mono + forja](visual-mono-forja.md) — padrão desde 18/11: cinza/preto/branco sem laranja, elementos desenhados em linha fina (ref. 79)
 - [Estilos de voz](voz-estilos-padrao.md) — professor/natural/apresentador por enredo; cabeçalho estilovoz
+- [Documentário 01–03 e raea](referencias-documentario-raea.md) — refs documentário (83/87/88), realismo 3D, decisão raea

@@ -73,6 +73,7 @@ Faxina automática e segura: `python -I 00-SISTEMA/bin/limpeza.py` (duplicatas v
 ## Removido em 11/11/2026 (para a Lixeira do Windows; recuperável até esvaziar)
 | Item | Tamanho | Como recuperar, se precisar |
 |---|---|---|
+| Lote 80–98 (19 vídeos, 23/11/2026): vídeos e `_lote` apagados após `fechar`; ficam frames, `quadros-detalhe`, `transcricao.txt`, `_tecnico.txt`, `DNA.md` | (vídeos não medidos) | links em `CATALOGO/_LINKS-LOTES.md` |
 | 98 vídeos brutos de referência (`_downloads/modelos*`) | 860 MB | links em `CATALOGO/_LINKS-LOTES.md` + `catalogar.py baixar` |
 | Cache de stock (originais 1080p e prévias 360p) | 740 MB | `stock.py pegar <projeto> <ids>` (`BAIXAR.txt` em cada projeto) |
 | Cache do webpack + bundle + cópias em `public/` | 650 MB | regenera sozinho (bundle em ~17 s) |
