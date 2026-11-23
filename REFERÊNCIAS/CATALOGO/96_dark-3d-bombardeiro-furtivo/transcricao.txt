@@ -1,0 +1,21 @@
+# idioma: pt (0.99)
+[  0.0-  5.6] Esse avião custa 2 bilhões de dólares, e nos radares de defesa aérea ele tem o mesmo
+[  5.6-  7.4] tamanho de uma pomba.
+[  7.4- 11.9] O B2 Spirit não tenta ser invisível, ele engana a física.
+[ 11.9- 17.5] O segredo começa na asa voadora, sem calda vertical, sem ângulos de 90 graus.
+[ 17.5- 22.4] Em vez de refletir as ondas do radar de volta para a antena, a geometria deflete a energia
+[ 22.4- 26.8] eletromagnética para os lados, e a pele dele absorbe o restante.
+[ 26.8- 31.4] O revestimento Han transforma a energia das ondas eletromagnéticas em calor.
+[ 31.4- 37.4] Até os 4 motores GE F118 ficam enterrados no topo da fuselagem, escondendo as pazas
+[ 37.4- 42.6] turbinas e resfriando os gases de exaustão para reduzir a detecção por sensores térmicos.
+[ 42.6- 44.6] Zero suportes externos.
+[ 44.6- 48.2] Bombas e missis ficam escondidos em compartimentos selados.
+[ 48.2- 54.2] Mas manter esse fantasma exige hangares climatizados e micro reparo manuais frequentes.
+[ 54.2- 59.8] Uma simples fissura no revestimento pode comprometer suas características furtivas e aumentar a assinatura
+[ 59.8- 61.6] do avião na tela do inimigo.
+[ 61.6- 66.1] Até as bordas das portas dos compartimentos e os encaixes dos painéis recebem atenção
+[ 66.1- 71.9] especial, porque qualquer abertura ou descontinuidade pode gerar reflexos indesejados.
+[ 71.9- 76.6] Cada detalhe da superfície precisa trabalhar em conjunto com o restante da estrutura.
+[ 76.6- 81.2] O resultado é uma aeronave de mais de 20 metros de comprimento que não desaparece dos
+[ 81.2- 87.4] radares, mas consegue dificultar drasticamente sua detecção, identificação e rastreamento.
+[ 87.4- 91.6] Uma coisa é certo, se você está vendo o avião, você não é o alvo.

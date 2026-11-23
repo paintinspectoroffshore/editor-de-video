@@ -1,0 +1,17 @@
+# idioma: en (1.00)
+[  0.1-  5.6] As the sun traveled around the Milky Way, life on Earth endured five mass extinctions.
+[  5.6-  8.1] The first, about two galactic laps ago.
+[  8.1- 10.1] A massive ice age struck.
+[ 10.1- 13.3] Sea levels dropped, wiping out much of Earth's marine life.
+[ 13.3- 15.9] The second, about 1.6 laps ago.
+[ 15.9- 21.3] Repeated environmental crises and oxygen-starved oceans devastated life beneath the waves.
+[ 21.3- 24.4] The third, about 1.1 laps ago.
+[ 24.4- 26.8] Enormous volcanic eruptions heated the planet.
+[ 26.8- 30.1] This was Earth's deadliest mass extinction, the Great Dying.
+[ 30.1- 32.9] The fourth, about 0.9 laps ago.
+[ 32.9- 35.6] More massive eruptions, a changing climate.
+[ 35.6- 39.1] Many species vanished, clearing the way for dinosaurs to dominate.
+[ 39.1- 41.6] The fifth, about 0.3 laps ago.
+[ 41.6- 45.2] An asteroid struck, wiping out every dinosaur except birds.
+[ 45.2- 47.0] Each time, life survived.
+[ 47.0- 49.0] But the world that emerged was never the same.

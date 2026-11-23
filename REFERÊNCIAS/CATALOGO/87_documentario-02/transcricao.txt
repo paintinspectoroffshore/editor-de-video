@@ -1,0 +1,35 @@
+# idioma: en (1.00)
+[  0.0-  4.2] Over 50 years ago, Microsoft completely reinvented how work gets done.
+[  4.2-  6.1] A computer on every desk.
+[  6.1-  7.8] PC changed everything.
+[  7.8-  9.9] Then they did it again in the software era.
+[  9.9- 12.7] Both times, the people who learned it first pulled ahead.
+[ 12.7- 16.4] Now, we've entered the third major era of computing, the AI era.
+[ 16.4- 18.2] Let me show you what Microsoft has cooked up.
+[ 18.2- 21.0] This is the new co-pilot experience.
+[ 21.0- 26.2] Now, let me show you what's new because this workflow is going to put you in a really good position to dominate the next few years.
+[ 26.2- 29.0] So first, co-pilot is now one app for everything.
+[ 29.0- 32.5] You'll eventually notice these three new experiences based on the work you need to get done.
+[ 32.5- 33.0] Check this out.
+[ 33.0- 34.5] Home is for your day-to-day work.
+[ 34.5- 41.2] You have chat for quick answers, co-work for end-to-end tasks, and it's where office will also live, fully embedded inside co-pilot.
+[ 41.2- 41.6] That's right.
+[ 41.6- 45.9] Live, editable word, Excel, and PowerPoint alongside your chat.
+[ 45.9- 46.5] That's huge.
+[ 46.5- 49.8] Co-pilot code turns your work context into working solutions.
+[ 49.8- 52.4] If you know what your work needs, you can just build it.
+[ 52.4- 52.7] Yeah.
+[ 52.7- 56.1] Describe the idea in plain language and co-pilot builds it.
+[ 56.1- 59.1] An autopilot is your always-on digital teammate.
+[ 59.1- 62.4] Now, this is special because you can give it a task and it runs in the background.
+[ 62.4- 64.9] It keeps working for you even when you're not there.
+[ 64.9- 66.4] All right, even when you're sleeping.
+[ 66.4- 68.6] You set the task and you review the results.
+[ 68.6- 72.0] Now, Satya just announced a new chapter for Windows.
+[ 72.0- 72.6] I know.
+[ 72.6- 73.1] They're cooking.
+[ 73.1- 77.3] So my Surface laptop Ultra is powered by Nvidia RTX Spark.
+[ 77.3- 81.8] And with hybrid intelligence on Windows, co-pilot will be able to understand what you're working on
+[ 81.8- 87.0] and actually help you take action on your PC from organizing files to troubleshooting issues
+[ 87.0- 87.9] all with your permission.
+[ 87.9- 91.6] Microsoft is once again redefining how work gets done.

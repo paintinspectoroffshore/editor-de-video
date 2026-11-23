@@ -1,0 +1,52 @@
+# idioma: en (1.00)
+[  0.0-  2.7] Hackers once stole data from a casino,
+[  2.7-  5.3] but the device sending it out wasn't a laptop.
+[  5.3-  6.8] It wasn't a server.
+[  6.8-  8.5] It was a fish tank.
+[  8.5-  9.8] That sounds fake,
+[  9.8- 13.6] but it points to one of the biggest security problems in modern networks.
+[ 13.6- 16.6] Not every computer looks like a computer.
+[ 16.6- 18.6] Here's what reportedly happened.
+[ 18.6- 21.7] Inside the casino was a smart aquarium system.
+[ 21.7- 23.0] It was connected to the internet
+[ 23.0- 27.4] so it could monitor things like temperature, cleanliness, and feeding conditions.
+[ 27.4- 28.9] Pretty harmless, right?
+[ 28.9- 33.6] But in cybersecurity, every connected device is part of your attack surface.
+[ 33.6- 36.5] And the moment a device can send or receive data,
+[ 36.5- 39.4] it becomes a possible path into the network.
+[ 39.4- 42.7] In this case, security researchers said the aquarium system
+[ 42.7- 47.3] was used to transfer about 10 gigabytes of data out of the casino's network.
+[ 47.3- 49.3] And that's the part that matters.
+[ 49.3- 52.4] Because this wasn't about a fish tank doing something magical.
+[ 52.4- 54.1] It was about trust.
+[ 54.1- 56.9] The casino had allowed this device to connect,
+[ 56.9- 61.1] which means it had network access, credentials, or communication paths
+[ 61.1- 63.3] that made it useful to an attacker.
+[ 63.3- 66.6] And once an attacker finds a weak device inside a network,
+[ 66.6- 68.7] they usually don't stop there.
+[ 68.7- 71.2] They look for what that device can reach.
+[ 71.2- 73.1] Can it talk to internal systems?
+[ 73.1- 75.0] Can it reach sensitive servers?
+[ 75.0- 76.9] Can it send data back out?
+[ 76.9- 80.0] That final step is called data exfiltration.
+[ 80.0- 83.9] And for red teamers, that's the real objective in many scenarios.
+[ 83.9- 85.2] Not just getting in,
+[ 85.2- 89.3] but proving you could reach valuable data and move it somewhere else.
+[ 89.3- 93.2] This is also why network segmentation matters so much.
+[ 93.2- 97.4] If your aquarium system lives on the same trusted network as business systems,
+[ 97.4-100.4] you've already made the attacker's job easier.
+[100.4-103.4] But if that device is isolated, tightly restricted,
+[103.4-106.4] and only allowed to talk to exactly what it needs,
+[106.4-108.3] the damage can be limited.
+[108.3-111.2] And that's one of the biggest lessons from this story.
+[111.2-114.9] Security is not just about protecting laptops and servers.
+[114.9-118.1] It's about understanding every device that has access,
+[118.1-120.1] every connection it's allowed to make,
+[120.1-123.4] and every path data can take through your environment.
+[123.4-124.9] Because in the real world,
+[124.9-127.7] attackers don't always come through the front door.
+[127.7-131.7] Sometimes they come in through something as innocent as a fish tank.
+[131.7-132.8] What's worse?
+[132.8-134.9] A hacker breaking into your server?
+[134.9-137.1] Or realizing you left the side door open
+[137.1-139.5] through a device nobody was even thinking about?

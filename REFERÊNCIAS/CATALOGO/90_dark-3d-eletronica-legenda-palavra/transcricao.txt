@@ -1,0 +1,32 @@
+# idioma: en (1.00)
+[  0.1-  2.5] How does this ultrasonic sensor actually work?
+[  2.5-  4.7] And why does it have two of these metal cans?
+[  4.7-  8.1] It measures distance with nothing but sound to a few millimeters.
+[  8.1- 11.6] Under the mesh of each can sits a thin ceramic disk called a piezo.
+[ 11.6- 13.2] Give it a voltage and it bends.
+[ 13.2- 14.9] Bend it and it gives a voltage back.
+[ 14.9- 18.5] The chip on the back shakes the left disk 40,000 times a second.
+[ 18.5- 19.7] That is ultrasound.
+[ 19.7- 20.6] Too high for us to hear.
+[ 20.6- 22.6] So how does a ping become a distance?
+[ 22.6- 25.3] Your ESP32 sends a short pulse to the trigger pin
+[ 25.3- 27.7] and the chip fires eight waves out of the left can.
+[ 27.7- 30.1] The sound hits whatever is in front and bounces back.
+[ 30.1- 31.8] The right can catches the echo
+[ 31.8- 33.7] and its disk turns it back into a voltage.
+[ 33.7- 35.3] The chip has been counting all along.
+[ 35.3- 37.9] Sound moves about 34 centimeters every millisecond.
+[ 37.9- 40.2] So that time is the distance, there and back.
+[ 40.2- 42.4] The echo pin stays high for exactly that long
+[ 42.4- 44.0] and your ESP32 halves it.
+[ 44.0- 45.9] The silver pill between the cans is a crystal.
+[ 45.9- 48.7] It ticks at a fixed rate, so the chip's stopwatch is exact.
+[ 48.7- 50.4] But why two cans and not one?
+[ 50.4- 52.5] The sending disk keeps ringing after the burst,
+[ 52.5- 53.4] like a bell.
+[ 53.4- 55.0] If it also had to listen, it would hear itself.
+[ 55.0- 56.4] A separate receiver is quiet.
+[ 56.4- 59.0] So it hears echoes from as close as two centimeters.
+[ 59.0- 61.5] You can use this sensor to build a parking sensor, for example.
+[ 61.5- 63.2] It is included in the schematic starter kit
+[ 63.2- 64.2] that we are launching.

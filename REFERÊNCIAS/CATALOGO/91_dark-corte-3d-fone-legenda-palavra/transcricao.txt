@@ -1,0 +1,27 @@
+# idioma: en (1.00)
+[  0.0-  4.8] AirPods can make a plane engine go silent, and they are not blocking the sound.
+[  4.8-  6.3] So where does the noise go?
+[  6.3-  9.8] It doesn't go anywhere, because your AirPods aren't really removing noise,
+[  9.8- 12.0] they're playing a second sound on top of it.
+[ 12.0- 15.2] They listen to the noise, and they play its exact opposite.
+[ 15.2- 18.6] Imagine you're on a plane, and the engine is one long, low roar.
+[ 18.6- 22.6] Sound is just air pushing and pulling on your eardrum, hundreds of times a second.
+[ 22.6- 25.3] On the outside of each AirPods, there's a tiny microphone,
+[ 25.3- 28.4] and it hears that roar a split second before it reaches your ear.
+[ 28.4- 30.7] A chip takes that wave and flips it upside down.
+[ 30.7- 34.8] Where the engine pushes, the speaker in your ear pulls, exactly as hard.
+[ 34.8- 36.7] Apple calls this anti-noise.
+[ 36.7- 39.6] The two waves meet inside your ear and cancel each other out,
+[ 39.6- 43.8] so your eardrum barely moves, and that is what you hear as silence.
+[ 43.8- 47.6] But the copy is never perfect, so there's a second microphone inside,
+[ 47.6- 51.7] pointed at your ear, that listens to whatever noise is left and cancels that too.
+[ 51.7- 56.2] On the first AirPods Pro, Apple said this was corrected 200 times every second.
+[ 56.2- 59.8] That's also why it erases a plane engine, but not the person talking next to you.
+[ 59.8- 64.7] A steady, low sound is easy to predict, and a voice changes too fast to be flipped in time.
+[ 64.7- 66.5] And it's why the fit matters so much.
+[ 66.5- 69.5] If the tip doesn't seal your ear, the noise leaks around it.
+[ 69.5- 71.5] There's a test for that in your iPhone settings.
+[ 71.5- 73.4] It's called Ear Tip Fit Test.
+[ 73.4- 75.4] So your AirPods aren't blocking the world.
+[ 75.4- 78.6] They're playing the exact opposite of it, and the two add up to nothing.
+[ 78.6- 82.0] Follow me and send this to someone who never takes their AirPods out.

@@ -95,3 +95,22 @@ Nova referência: `python -I 00-SISTEMA/bin/catalogar.py nova <NN|auto> <nome-do
 | 77 | `gameplay-mapa-reacao` | Viral: mapa/gameplay com reação em janela | viral |  |
 | 78 | `gameplay-cinematico-aereo` | Viral: gameplay cinematográfico, tomadas aéreas | viral |  |
 | 79 | `branco-linha-fina-explicador-3d` | branco linha fina explicador 3d | visual |  |
+| 80 | `ascii-pontos-helicoptero-tempestade` | ASCII/pontos em halftone preto com 1 acento vermelho: helicóptero numa tempestade, plano único, sem fala | visual |  |
+| 81 | `wiki-grafo-neon-aranha-texto` | Wiki escura lida por grafo neon que caminha pelo texto, marca-texto, cor nova a cada ~5 s, sem fala | visual |  |
+| 82 | `ascii-agua-viva-codigo` | Água-viva ASCII (90×72) em tela dividida: arte em cima, código ao vivo embaixo, paleta muda por batida | visual |  |
+| 83 | `documentario-01` | DOCUMENTÁRIO 01 (referência-mestra): dossiê de investigação, mural de polaroids, lupa, post-its, HUD REC, mascote cabeça de cristal, 142 s | visual |  |
+| 84 | `ascii-samurai-pixel-art` | Samurai ASCII em 2 níveis numa janela 4:5, revela o pixel art original com scanlines | visual |  |
+| 85 | `ascii-peixe-palhaco-codigo` | Peixe-palhaço e anêmona em ASCII com HUD de números e código rolando sincronizado | visual |  |
+| 86 | `bege-split-apresentador-github-ui` | Apresentador embaixo + painel de UI/GitHub em cima, fundo bege, alças de seleção de editor, legenda com itálico terracota | visual |  |
+| 87 | `documentario-02` | DOCUMENTÁRIO 02: retrospectiva em 37 cortes, depois split fala + UI de produto, legenda em caixa azul | visual |  |
+| 88 | `documentario-03` | DOCUMENTÁRIO 03 (16:9): ensaio tipográfico vermelho sobre off-white, colagens e rajadas de morph | visual |  |
+| 89 | `vermelho-claro-ferramenta-render-gpu` | Mini-keynote claro/vermelho sem cortes, um cartão de UI por capítulo, contadores e corrida de barras; anuncia a ferramenta raea (avaliada no DNA) | visual |  |
+| 90 | `dark-3d-eletronica-legenda-palavra` | Explicador 3D de eletrônica (3 cenários), câmera micro→macro, legenda de 1 palavra a 73 % | visual |  |
+| 91 | `dark-corte-3d-fone-legenda-palavra` | Explicador 3D em corte contínuo, partículas de som, legenda no topo com caixa de seleção azul (avatar ignorado) | visual |  |
+| 92 | `dark-3d-realista-jato-motor` | 3D realista de motor a jato em corte, metal escovado, legenda amarela a 89 %, pílula mono | visual |  |
+| 93 | `dark-3d-isometrico-cassino-aquario` | Maquete isométrica emissiva (cassino/aquário), anotações com anel e fio, legenda em caixa | visual |  |
+| 94 | `particulas-galaxia-linha-do-tempo` | Galáxia de ~60 mil pontos com linha do tempo em janela 3D, sem legenda e sem cortes | visual |  |
+| 95 | `dark-particulas-bacteriofago-atomos` | Vírus de 5,3 milhões de pontos (dados PDB), bolinha verde/âmbar medido × modelo, títulos vermelhos | visual |  |
+| 96 | `dark-3d-bombardeiro-furtivo` | Asa voadora 3D, ondas de radar, painéis com rebites, contorno amarelo, 13 cortes | visual |  |
+| 97 | `roxo-controle-3d-gta` | Roxo pôr do sol, controle em macro de foco raso, plates de botão, legenda karaokê grande, UI falsa | visual |  |
+| 98 | `dark-3d-microfone-corte-legenda` | Microfone MEMS em corte 3D, ar como tecido tricotado, som em fios dourados, legenda no topo a 19 % | visual |  |

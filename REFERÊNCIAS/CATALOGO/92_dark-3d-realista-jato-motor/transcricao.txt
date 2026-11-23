@@ -1,0 +1,24 @@
+# idioma: pt (0.99)
+[  0.0-  6.5] A 3.500 kmh, o motor do avião mais rápido da história deveria derreter em segundos,
+[  6.5- 11.8] e o único motivo pelo qual ele não explode é esse cone pontiagudo na frente de cada turbina.
+[ 11.8- 20.4] Lockheed SR 71 Blackbird voa a Mach 3,2, mais de três vezes a velocidade do som, a 25 km
+[ 20.4- 21.4] de altitude.
+[ 21.4- 27.8] Nessa velocidade, o atrito com a atmosfera aquece o ar de entrada a mais de 400°C,
+[ 27.8- 29.9] mas o maior problema não é só o calor.
+[ 29.9- 34.3] Nenhum motor a jato convencional consegue engolir ar supersônico direto.
+[ 34.3- 39.2] Se o ar entrar acima da velocidade do som, as paz do compressor quebram, entram e instalam
+[ 39.2- 42.3] aerodinâmico e derretem instantaneamente.
+[ 42.3- 46.7] Para resolver esse paradoxo, os engenheiros da Pratt e Whitney criaram um sistema genial
+[ 46.7- 52.0] no motor J58, um espigão cônico móvel controlado por computador.
+[ 52.0- 57.0] Em baixas velocidades, esse cone fica totalmente estendido para fora, mas conforme o avião
+[ 57.0- 64.8] ultrapassa Mach 1,6 e acelera rumo a Mach 3,2, o espigão recua milimetricamente até 66
+[ 64.8- 67.4] centímetros para dentro da entrada de ar.
+[ 67.4- 71.7] Esse movimento prende uma série de ondas de choque oblíquas e uma onda normal dentro
+[ 71.7- 77.6] do duto, funcionando como um freio invisível que desacelera o ar de 3.500 km por hora
+[ 77.6- 82.4] para a velocidade subsônica antes mesmo de ele tocar na primeira pá do compressor.
+[ 82.4- 87.4] Ao mesmo tempo, tubulações laterais desviam parte desse ar super comprimido ao redor do
+[ 87.4- 91.0] núcleo da turbina, jogando o direto no pós-queimador.
+[ 91.0- 93.7] O resultado é um feito extremo de engenharia.
+[ 93.7-100.2] Em velocidade máxima, o motor J58 funciona quase como um estatojato, e mais de 50%
+[100.2-104.9] de todo o impulso do Blackbird não vem das paz girando, mas da própria pressão do
+[104.9-107.1] ar comprimido pelo cone dentro do duto.

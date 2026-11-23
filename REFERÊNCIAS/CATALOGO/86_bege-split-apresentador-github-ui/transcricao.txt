@@ -1,0 +1,16 @@
+# idioma: fr (0.96)
+[  0.0-  5.5] Il est maintenant possible de créer des vidéos explicatives animées avec Claude et ça gratuitement.
+[  5.5-  8.3] Sans même jamais ouvrir un logiciel d'animation.
+[  8.3- 10.7] Laisse-moi te présenter les mots plus calmes.
+[ 10.7- 14.0] Un skill pour Cloudcode, presque 18 000 étoiles sur GitHub.
+[ 14.0- 16.8] Il te donne 99 kills de films.
+[ 16.8- 20.8] Aquarelle, tableau noir, esthante japonaise, néon et Jean Passe.
+[ 20.8- 23.9] Tu choisis l'un d'eux, puis tu racontes ton idée en une phrase.
+[ 23.9- 25.5] Derrière Claude s'occupe de tout.
+[ 25.5- 29.6] Il construit l'histoire, enregistre la voix off et compose une musique originale.
+[ 29.8- 34.3] Ensuite, il dessine chaque image en code sans aucun modèle de vidéo.
+[ 34.3- 37.3] Le skill est gratuit et il tourne sur ton imbordement.
+[ 37.3- 39.8] Mais le plus fou, c'est que tu peux lui apprendre ton style.
+[ 39.8- 41.5] Tes couleurs t'apolissent ton logo.
+[ 41.5- 43.3] Il le garde pour toutes tes prochaines vidéos.
+[ 43.3- 45.9] T'as juste à commenter film et je t'envoie le pdf complet.

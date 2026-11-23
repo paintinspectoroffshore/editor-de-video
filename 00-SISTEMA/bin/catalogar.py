@@ -4,12 +4,14 @@ Uso:
   python catalogar.py baixar  <pasta> <link> [link...]   # yt-dlp (reels, posts, carrosséis)
   python catalogar.py revisar <pasta>                     # faixas de 8 frames + _revisao.jpg + _dna_auto.json
   python catalogar.py salvar  <pasta> <escolhas.txt>      # cada escolhido vira CATALOGO/NN_nome-do-estilo/ + _FRAMES + folha nova
+  python catalogar.py detalhar <pasta> <escolhas.txt>     # (o salvar já chama) transcricao.txt + quadros-detalhe-N.jpg + _tecnico.txt em cada pasta
+  python catalogar.py fechar  <pasta> <escolhas.txt>      # apaga o lote (vídeos+json) SÓ se toda pasta tiver DNA.md
   python catalogar.py nova    <NN|auto> <nome-do-estilo> <tipo> <link> [arquivos...]  # referência avulsa (ex.: viral do garimpo)
 
 escolhas.txt: uma linha por modelo  ->  NN|arquivo_sem_ext|fração(0-1)|nome-do-estilo   (NN = auto; nome único)
 Regra: NUNCA nome de perfil (pasta, REF.md, DNA, índice, link). Tipos: visual | base do DNA | viral.
 """
-import json, re, subprocess, sys
+import json, re, shutil, subprocess, sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -177,7 +179,70 @@ def salvar(pasta: Path, escolhas: Path):
     nfolhas = len(list(CAT.glob("_FOLHA-DE-CONTATO-*.jpg")))
     saida = CAT / f"_FOLHA-DE-CONTATO-{nfolhas + 1}.jpg"
     tela.save(saida, quality=88)
-    print(f"{len(novos)} referências salvas em CATALOGO/; folha {saida.name}. Escreva o DNA.md de cada pasta e apague {pasta}.")
+    print(f"{len(novos)} referências salvas; folha {saida.name}. Detalhando (fala, quadros, volume)...")
+    detalhar(pasta, escolhas)
+    print(f"Pronto. Escreva o DNA.md de cada pasta (agente analista) e rode: catalogar.py fechar {pasta} {escolhas}")
+
+
+def detalhar(pasta: Path, escolhas: Path):
+    """DNA fiel sem reabrir o vídeo: fala com tempo, 24/48 quadros com tempo, volume dos 3 s, cortes duros."""
+    from PIL import Image, ImageDraw
+    import tempfile, soundfile as sf
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=8)
+    tmp = RAIZ / ".tmp-agente" / "detalhar"; tmp.mkdir(parents=True, exist_ok=True)
+    for l in escolhas.read_text(encoding="utf-8").splitlines():
+        if not l.strip() or l.startswith("#"):
+            continue
+        n, arq = [x.strip() for x in l.split("|")[:2]]
+        dest = next(CAT.glob(f"{n}_*")); v = pasta / f"{arq}.mp4"; dur = duracao(v)
+        s = json.loads(sh("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height,r_frame_rate,codec_name", "-of", "json", str(v)).stdout)["streams"][0]
+        a, b = s["r_frame_rate"].split("/")
+        def vol(ss, t):
+            r = sh("ffmpeg", "-v", "info", "-ss", str(ss), "-t", str(t), "-i", str(v), "-vn", "-af", "volumedetect", "-f", "null", "-").stderr
+            m, x = re.search(r"mean_volume: ([-\d.]+)", r), re.search(r"max_volume: ([-\d.]+)", r)
+            return (m.group(1), x.group(1)) if m else ("?", "?")
+        v3, vt = vol(0, 3), vol(0, dur)
+        # av 19 quebra o faster-whisper com caminho de arquivo: passa o áudio como array
+        wav = tmp / f"{arq}.wav"
+        sh("ffmpeg", "-v", "error", "-y", "-i", str(v), "-vn", "-ac", "1", "-ar", "16000", str(wav))
+        try:
+            au, _ = sf.read(str(wav), dtype="float32")
+        except Exception:
+            au = []
+        linhas, idioma = [], "-"
+        if len(au) > 1600:
+            segs, info = wm.transcribe(au, vad_filter=True, beam_size=1); idioma = f"{info.language} ({info.language_probability:.2f})"
+            linhas = [f"[{x.start:5.1f}-{x.end:5.1f}] {x.text.strip()}" for x in segs]
+        (dest / "transcricao.txt").write_text(f"# idioma: {idioma}\n" + "\n".join(linhas) + "\n", encoding="utf-8")
+        n_q = 48 if dur > 45 else 24; W, H = 270, 480
+        fr = []
+        for k in range(n_q):
+            t = dur * (k + .5) / n_q; f = tmp / f"{arq}_{k:02d}.jpg"
+            sh("ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", str(v), "-frames:v", "1", "-vf", f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2", "-q:v", "3", str(f)); fr.append((t, f))
+        for si in range(0, n_q, 24):
+            img = Image.new("RGB", (6 * W, 4 * H)); d = ImageDraw.Draw(img)
+            for i, (t, f) in enumerate(fr[si:si + 24]):
+                x, y = (i % 6) * W, (i // 6) * H
+                if f.exists(): img.paste(Image.open(f), (x, y))
+                d.rectangle([x, y, x + 62, y + 16], fill=(0, 0, 0)); d.text((x + 3, y + 2), f"{t:5.1f}s", fill=(255, 255, 0))
+            img.save(dest / f"quadros-detalhe-{si // 24 + 1}.jpg", quality=72)
+        tec = [f"duracao_s: {dur:.1f}",
+               f"resolucao: {s['width']}x{s['height']}  fps: {int(a)/int(b):.2f}  codec: {s['codec_name']}",
+               f"volume_0-3s (media/pico dB): {v3[0]} / {v3[1]}",
+               f"volume_total (media/pico dB): {vt[0]} / {vt[1]}",
+               f"cortes_duros_s: {cortes(v)}",
+               f"quadros_detalhe: {n_q} (a cada {dur / n_q:.1f}s)"]
+        (dest / "_tecnico.txt").write_text(chr(10).join(tec) + chr(10), encoding="utf-8")
+        print(f"detalhado {dest.name}")
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
+def fechar(pasta: Path, escolhas: Path):
+    faltam = [d.name for d in (next(CAT.glob(f"{l.split('|')[0].strip()}_*")) for l in escolhas.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")) if not (d / "DNA.md").exists()]
+    if faltam:
+        sys.exit(f"NÃO apaguei: faltam DNA.md em {faltam}")
+    shutil.rmtree(pasta); print(f"lote {pasta} apagado (vídeos, json e revisões). Ficam só as pastas do CATALOGO.")
 
 
 if __name__ == "__main__":
@@ -187,4 +252,5 @@ if __name__ == "__main__":
         nova(sys.argv[2:]); sys.exit()
     pasta = Path(sys.argv[2])
     {"baixar": lambda: baixar(pasta, sys.argv[3:]), "revisar": lambda: revisar(pasta),
-     "salvar": lambda: salvar(pasta, Path(sys.argv[3]))}[cmd]()
+     "salvar": lambda: salvar(pasta, Path(sys.argv[3])),
+     "detalhar": lambda: detalhar(pasta, Path(sys.argv[3])), "fechar": lambda: fechar(pasta, Path(sys.argv[3]))}[cmd]()

@@ -1,0 +1,18 @@
+# idioma: en (1.00)
+[  0.0-  4.7] Your iPhone hears every word you say on the couch, just to catch a Siri and it is recording you.
+[  4.7-  9.0] So how is that possible? Because what's listening isn't Siri. It's the little chip that counts your
+[  9.0- 13.5] steps. And it only knows seven sounds, the ones in those two words. Imagine your partner laughs,
+[ 13.5- 18.1] hey seriously? And across the room, your face down the phone lights up. Rewind to your phone,
+[ 18.1- 22.8] your whole evening is just air shaking a microphone 16,000 times a second. The little
+[ 22.8- 27.4] chip cuts that into slices a fifth of a second long and scores each one. Pass the remote,
+[ 27.4- 32.2] scores almost nothing. So it's thrown away and written over. Then, hey, Siri comes in. And the
+[ 32.2- 36.4] moment it sounds close enough, your iPhone says, that's my name. So it wakes the big chip, which
+[ 36.4- 42.3] runs a second AI six times bigger on that same slice. Apple's own research paper uses that exact phrase,
+[ 42.3- 47.0] hey seriously, as its example. But the big AI is full too. So your screen lit up and the next
+[ 47.0- 51.8] few words go to Apple. There, a third check sees you never set its name and puts your phone back
+[ 51.8- 55.8] to sleep. That's also why the iPhone 6 only listened for you while it was plugged in.
+[ 55.8- 59.8] Its step counter couldn't reach the mic, so the big chip stayed up all night eating the battery.
+[ 59.8- 63.2] And it's why your partner usually can't set off your phone. That's what the five phrases you
+[ 63.2- 67.4] said it set up were for. Every match is checked against your voice. So your iPhone isn't recording
+[ 67.4- 71.6] the two of you. It's a step counter, waiting for seven sounds and letting the rest of your
+[ 71.6- 76.2] night slip away. Follow me and send this to someone who whispers when their phone is in the room.

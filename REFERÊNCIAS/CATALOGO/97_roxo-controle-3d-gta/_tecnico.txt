@@ -1,0 +1,6 @@
+duracao_s: 52.5
+resolucao: 720x1280  fps: 30.0  codec: h264  audio: aac
+volume_0-3s (media/pico dB): -16.6 / -3.8
+volume_total (media/pico dB): -17.2 / -2.4
+cortes_duros_s: [0.1, 4.7, 7.7, 11.9, 15.3, 17.3, 20.3, 22.6, 26.2, 31.1, 35.9, 39.2, 42.3, 47.5]
+quadros_detalhe: 24 (a cada 2.2s) em quadros-detalhe-N.jpg

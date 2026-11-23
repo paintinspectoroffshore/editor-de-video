@@ -51,3 +51,6 @@ CARROSSEIS/*/assets/
 Thumbs.db
 desktop.ini
 *.lnk
+
+# agente: temporarios da sessao
+.tmp-agente/

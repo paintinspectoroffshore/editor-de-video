@@ -95,3 +95,6 @@ Este arquivo guarda **o que aprendemos**, e não o log bruto. Cada achado vira c
 - Flutter não expõe árvore de acessibilidade (uiautomator vazio): navegar por coordenadas (1440×3120) lidas de screenshots reduzidos. | ✅ nota
 - Celular: `tam` do bloco `celular` = ALTURA da moldura (860–880 deixa nítido sem cobrir); `numero`/`selos` abaixo do celular em y≈1330, tamanho 120; clipes de tela têm ~2 s de espera no início: usar `inicio` por cena. | ✅ regra
 - `fonteAcento: industrial` (Barlow Condensed itálica) para temas técnicos; padrão segue serifa. Áudio: limpeza leve com `agate` (sem desalinhar) quando o usuário pede tirar sons fracos; sem ouvido, pedir segundos exatos. | ✅
+
+## 23/11/2026 · lote 80–98 (19 refs)
+- Retrabalho achado: transcrição/quadros densos/limpeza do lote eram manuais e o faster-whisper quebrava com o PyAV 19 (arquivo). **Corrigido em código:** `catalogar.py salvar` agora roda `detalhar` (áudio como array) e `fechar` apaga o lote com trava de DNA.md. DNA escrito por `analista` em 3 lotes (5–7 pastas) sem reabrir vídeo.

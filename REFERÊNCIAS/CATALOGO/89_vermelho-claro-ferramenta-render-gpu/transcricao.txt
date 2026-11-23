@@ -1,0 +1,14 @@
+# idioma: pt (1.00)
+[  0.0-  5.5] Essa nova ferramenta substitui o Hyper Frames e o Remochon e renderiza vídeo até 5 vezes
+[  5.5-  6.7] mais rápido.
+[  6.7-  9.1] Ela se chama RaEa e é grátis.
+[  9.1- 13.6] O seu agente escreve o vídeo em código e ela desenha cada frame direto na placa de
+[ 13.6- 15.4] vídeo sem navegador.
+[ 15.4- 20.6] Se você já renderizou vídeo no Remochon, sabe que demora e às vezes o PC até trava.
+[ 20.6- 25.6] No teste do próprio site, as mesmas 6 cenas saem quase 5 vezes mais rápido que no
+[ 25.6- 26.6] Hyper Frames.
+[ 26.6- 28.3] E não serve só pra vídeo.
+[ 28.3- 31.5] Ela faz animação, cena em 3D e até jogo.
+[ 31.5- 36.2] Na instalação, ela ainda coloca no seu cloud as skills que ensinam ele a usar a RaEa.
+[ 36.2- 37.4] Quer testar?
+[ 37.4- 40.3] Comenta render que eu te mando link e o passo a passo no Direct.

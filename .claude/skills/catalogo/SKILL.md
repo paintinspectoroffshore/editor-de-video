@@ -19,6 +19,8 @@ python -I 00-SISTEMA/bin/catalogar.py revisar REFERÊNCIAS/_lote
 - `escolhas.txt`: `NN|arquivo_sem_ext|fração|nome-do-estilo` (`NN` = `auto` pega o próximo número). `catalogar.py salvar REFERÊNCIAS/_lote escolhas.txt` cria as pastas, a linha no `INDICE.md`, a imagem em `_FRAMES` e a folha nova. Depois edite a descrição no `REF.md`.
 - Escreva o `DNA.md` **dentro da pasta de cada referência** (formato de `51_*/DNA.md`: paleta hex, tipografia, layout, legenda, movimento, **áudio dos 3 s iniciais**, gancho, como recriar). Padrões do lote inteiro: `CATALOGO/_PADROES-<faixa>.md`.
 - Referência avulsa (ex.: viral do garimpo): `catalogar.py nova auto <nome-do-estilo> viral <link> NN-VIDEO.mp4 NN-ROTEIRO.txt NN-QUADROS.jpg` (move os arquivos para a pasta nova).
+- `salvar` já roda `detalhar`: grava em cada pasta `transcricao.txt` (fala com tempo), `quadros-detalhe-N.jpg` (24/48 quadros com tempo), `_tecnico.txt` (volume dos 3 s, cortes duros). Com isso o `DNA.md` sai **sem reabrir o vídeo**: delegue ao agente `analista` em lotes de 5–7 pastas, um por vez, modelo no `83_documentario-01/DNA.md`.
+- Ao terminar os DNAs: `catalogar.py fechar REFERÊNCIAS/_lote REFERÊNCIAS/_lote/escolhas.txt` apaga vídeos e json (só se toda pasta tiver `DNA.md`). Nunca grave @ de perfil (a descrição do `info.json` e a tela trazem).
 - **Limpeza obrigatória**: links em `CATALOGO/_LINKS-LOTES.md` e **apague `REFERÊNCIAS/_lote`**. Do lote ficam só as pastas do catálogo.
 - Carrossel (`/p/`): o yt-dlp baixa cada slide como um vídeo. Escolha um slide como frame e conte o carrossel como 1 modelo.
 - Para cores de destaque que a paleta automática não pega, filtre os pixels saturados (veja o histórico do lote 51–59).

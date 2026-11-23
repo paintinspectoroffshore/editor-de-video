@@ -1,0 +1,16 @@
+# idioma: pt (1.00)
+[  0.0-  4.3] No GTA 6, martelar o X não faz mais o personagem correr.
+[  4.3-  7.6] A Rockstar mudou botões que você usa há anos.
+[  7.6- 11.9] No GTA 5, você corria socando o X até o controle pedir arrego.
+[ 11.9- 15.1] Agora você corre afundando o analógico esquerdo.
+[ 15.1- 17.2] O X virou o botão de pular.
+[ 17.2- 20.1] O quadrado parou de pular e agora dá soco.
+[ 20.1- 22.6] A bola agacha o personagem.
+[ 22.6- 26.1] Até o freio de mão saiu do R1 e foi parar no X.
+[ 26.2- 31.0] Depois de 13 anos, seu dedo ainda vai procurar o X sozinho.
+[ 31.0- 32.0] Dá pra voltar.
+[ 32.0- 36.2] Entra nas configurações e em esquema de controle escolhe o clássico.
+[ 36.2- 39.2] E se você cansou de martelar botão, tem outro ajuste.
+[ 39.2- 43.4] Ele faz um toque, valer por dois, três ou quatro.
+[ 43.4- 47.5] Se você tá se sentindo enferrujado, é porque trocaram os botões de lugar.
+[ 47.5- 50.0] Me segue pra mais curiosidades como essa.
