@@ -1,0 +1,16 @@
+{
+  "numero": 31,
+  "nome": "Estrada synthwave anos 80",
+  "estilo": "Retrô synthwave em wireframe neon",
+  "tipo": "Vinheta",
+  "aprovado_em": "2026-12-11",
+  "video": "estrada-synthwave.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Uma estrada de grade magenta corre até um sol listrado entre montanhas de linhas neon e palmeiras em silhueta; uma fita cassete de arestas neon sobe do horizonte, para na frente da câmera e gira no fim. Título cromado anos 80.",
+  "mostrado_aqui": "Nostalgia e tecnologia. Na tela: \"DE VOLTA PARA 1986\", \"ANTES DO STREAMING / a música vinha numa fita de 90 minutos\" e \"TODA TECNOLOGIA / já foi o futuro\".",
+  "bom_para": "Nostalgia, história da tecnologia, antes e depois, abertura com energia.",
+  "referencia_de_metodo": "Linguagem visual synthwave (grade em perspectiva, sol listrado). Ideia de cena estudada em franky-adl/threejs-synthwave-scene (https://github.com/franky-adl/threejs-synthwave-scene), sem copiar código."
+}

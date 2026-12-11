@@ -1,0 +1,16 @@
+{
+  "numero": 34,
+  "nome": "Bolinhas que viram gráfico",
+  "estilo": "Dados em esferas (unidade contável)",
+  "tipo": "Dado",
+  "aprovado_em": "2026-12-11",
+  "video": "bolinhas-viram-dado.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "96 bolinhas brancas caem num pote de vidro, saltam para uma grade 12 × 8 já coloridas por categoria e depois empilham em quatro torres que formam um gráfico de barras; cada bolinha vale 15 minutos e as 96 fazem 24 horas.",
+  "mostrado_aqui": "Proporção do dia. Na tela: \"SEU DIA EM 96 BOLINHAS / cada bolinha = 15 minutos · 96 × 15 min = 24 h\", torres \"8 h DORMINDO\", \"8 h TRABALHANDO\", \"2 h COMER E IR\", \"6 h LIVRE\" e \"SÓ 24 BOLINHAS SÃO SUAS. / gaste bem.\"",
+  "bom_para": "Porcentagens, proporções, orçamento, \"se o mundo fosse 100 pessoas\", qualquer dado que caiba em unidades.",
+  "referencia_de_metodo": "Linguagem de pictograma/gráfico de waffle (unidade contável) levada para 3D. Só a ideia; cena e código são nossos."
+}

@@ -1,0 +1,7 @@
+{
+  "name": "ascii-3d",
+  "private": true,
+  "type": "module",
+  "scripts": { "teste": "node render.mjs at 1 3 5", "video": "node render.mjs video" },
+  "dependencies": { "puppeteer-core": "^25.17.0", "three": "0.187.0" }
+}

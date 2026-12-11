@@ -1,0 +1,16 @@
+{
+  "numero": 32,
+  "nome": "Mapa topográfico que ganha relevo",
+  "estilo": "Mapa topográfico com curvas de nível",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-11",
+  "video": "mapa-topografico.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Uma folha de mapa vista de cima mostra curvas de nível; o relevo sobe e vira um bloco 3D com laterais em camadas de terra enquanto a câmera inclina. Duas rotas se desenham entre dois alfinetes: a reta que sobe o pico e a que contorna o vale.",
+  "mostrado_aqui": "Comparar dois caminhos. Na tela: \"NO MAPA, / A RETA SEMPRE GANHA\", etiquetas \"A RETA · curta, mas sobe o pico\" e \"O VALE · mais longo, quase plano\" e o fecho \"O CAMINHO MAIS CURTO / NEM SEMPRE É O MAIS RÁPIDO\".",
+  "bom_para": "Comparar opções, estratégia, atalho versus caminho seguro, geografia e dados de terreno.",
+  "referencia_de_metodo": "Linguagem de mapa topográfico impresso (tinta hipsométrica e curvas mestras) e efeitos de linhas de relevo em shader (ex.: https://motion.dev/examples/js-three-shader-topography). Só a técnica; mapa e código são nossos."
+}

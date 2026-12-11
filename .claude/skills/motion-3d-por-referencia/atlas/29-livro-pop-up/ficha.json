@@ -1,0 +1,16 @@
+{
+  "numero": 29,
+  "nome": "Livro pop-up que se abre",
+  "estilo": "Livro pop-up de papel recortado",
+  "tipo": "História",
+  "aprovado_em": "2026-12-11",
+  "video": "livro-pop-up.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Um livro vermelho fechado sobre uma mesa de madeira se abre e as peças de papel recortado (céu, morros, casa, pinheiro, árvores, cerca, placa, flores) levantam uma a uma como num livro pop-up; nuvens e a faixa do título descem penduradas em fios.",
+  "mostrado_aqui": "Abertura de história. Na tela: \"ERA UMA VEZ UM PROGRAMA / que ninguém conseguia instalar…\", faixa 3D \"CAPÍTULO 1 · O instalador\" e o fecho \"ATÉ VIRAR HISTÓRIA / DE 3 CLIQUES\".",
+  "bom_para": "Contar uma história em capítulos, abrir série, antes e depois, explicar para criança.",
+  "referencia_de_metodo": "Estilo 79 \"Livro pop-up de papel\" do catálogo Opuscar (REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/79_paper-popup.jpg): só a linguagem (borda creme de corte de faca, peças em camadas, fios). Livro, peças e código são nossos."
+}

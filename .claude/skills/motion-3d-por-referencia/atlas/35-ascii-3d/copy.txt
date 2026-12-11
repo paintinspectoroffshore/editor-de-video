@@ -1,0 +1,4 @@
+> lançamento --contagem 3 2 1
+> decolou.
+TODO FOGUETE
+COMEÇOU NUMA LINHA DE CÓDIGO

@@ -1,0 +1,16 @@
+{
+  "numero": 30,
+  "nome": "Montanha low-poly com trilha",
+  "estilo": "Mundo low-poly facetado ao entardecer",
+  "tipo": "Passo a passo",
+  "aprovado_em": "2026-12-11",
+  "video": "montanha-low-poly.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Uma ilha low-poly facetada sobe do mar ao entardecer com uma montanha de pico nevado; árvores brotam, e uma luz quente sobe a trilha em espiral acendendo bandeiras de etapa até a bandeira X-GO no topo, com a câmera orbitando.",
+  "mostrado_aqui": "Etapas até uma meta. Na tela: \"TODO TOPO / TEM UMA TRILHA\", etiquetas \"1 · IDEIA\", \"2 · CÓDIGO\", \"3 · TESTE\" e o fecho \"UM PASSO DE CADA VEZ / e o topo chega\".",
+  "bom_para": "Jornada, metas, roteiro de estudo, etapas de um projeto, progresso.",
+  "referencia_de_metodo": "Estilo 81 \"Ilha low-poly isométrica\" do catálogo Opuscar (REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/81_lowpoly-island.jpg): só a linguagem (faces chapadas, luzes quentes). Ilha, trilha e código são nossos."
+}
