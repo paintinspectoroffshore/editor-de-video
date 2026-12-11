@@ -52,8 +52,6 @@
       // Exemplos Opuscar (estilos de filme 9:16 com vídeo de demo): aparecem aqui sozinhos quando a demo fica pronta.
       const grade = h('div', { class: 'atlas-grade' }, XG.vazio('Carregando o Atlas…'));
       host.appendChild(grade);
-      const opSec = h('section', { class: 'op-demos', hidden: true });
-      host.appendChild(opSec);
 
       const comando = (it) => it.cola + (tema.value.trim() || '');
       const ctx = {
@@ -146,22 +144,19 @@
         if (obs) obs.observe(video);
         return card;
       };
+      // Opuscar com vídeo entram na MESMA grade, logo depois do último motion do Atlas (sem coluna vazia).
       const pintarOp = () => XG.get('/api/estilos?grupo=estilos').then((l) => {
+        if (!grade.isConnected) return 0;
         const ops = l.filter((i) => i.selo === 'Opuscar' && i.video).sort((a, b) => a.numero - b.numero);
-        if (!opSec.isConnected) return;
-        XG.limpar(opSec); opSec.hidden = !ops.length;
-        if (!ops.length) return;
-        opSec.appendChild(h('h2', { class: 'op-tit' }, 'Estilos de filme Opuscar · ', h('span', { class: 'atlas-marca' }, ops.length + ' com vídeo de exemplo'),
-          h('small', null, ' Reels 9:16. Os 99 estão em Reels › Opuscar.')));
-        const g = h('div', { class: 'atlas-grade' }); ops.forEach((it) => g.appendChild(opCard(it))); opSec.appendChild(g);
+        grade.querySelectorAll('.op-vert').forEach((c) => c.remove());
+        ops.forEach((it) => grade.appendChild(opCard(it)));
         return ops.length;
-      }).catch(() => {});
+      }).catch(() => 0);
       let nOp = 0;
-      pintarOp().then((n) => { nOp = n || 0; });
       const tOp = setInterval(() => {
-        if (!opSec.isConnected) { clearInterval(tOp); return; }
+        if (!grade.isConnected) { clearInterval(tOp); return; }
         if (document.hidden) return;
-        XG.get('/api/estilos?grupo=estilos').then((l) => { const n = l.filter((i) => i.selo === 'Opuscar' && i.video).length; if (n !== nOp) { nOp = n; pintarOp(); } }).catch(() => {});
+        XG.get('/api/estilos?grupo=estilos').then((l) => { const n = l.filter((i) => i.selo === 'Opuscar' && i.video).length; if (n !== nOp) pintarOp().then((k) => { nOp = k; }); }).catch(() => {});
       }, 45000);
 
       XG.get('/api/estilos?grupo=3d').then((l) => {
@@ -172,6 +167,7 @@
           grade.appendChild(card);
           if (obs) obs.observe(video);
         });
+        pintarOp().then((k) => { nOp = k; });
       }).catch((e) => { XG.limpar(grade); grade.appendChild(XG.erro(e)); });
     },
   };

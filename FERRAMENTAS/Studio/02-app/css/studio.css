@@ -698,7 +698,4 @@ input[type=color] { width: 44px; height: 30px; padding: 0; border: 1px solid var
 .cfg-grade .cfg-barra { margin: 4px 0 12px; }
 
 /* Exemplos Opuscar no topo do Atlas: mesmo card do Atlas; vídeo 9:16 inteiro dentro da moldura 16:9 */
-.op-tit { font-size: 15px; margin: 0 0 10px; }
-.op-tit small { font-weight: 400; opacity: .65; font-size: 12px; }
 .atlas-card.op-vert .atlas-midia video { object-fit: cover; }
-.op-demos { margin: 26px 0 8px; }
