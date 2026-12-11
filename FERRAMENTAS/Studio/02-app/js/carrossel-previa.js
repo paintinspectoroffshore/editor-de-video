@@ -44,8 +44,26 @@
     C36: ['deco', [['um número', '100 milhões', ''], ['capítulo 1', 'Usuários em 2 meses', ''], ['capítulo 2', 'O app mais rápido da história', 'até então'], ['escala', 'O Instagram levou 2,5 anos', ''], ['fim', 'Salva a curiosidade', '']]],
   };
 
-  XG.temPreviaCarrossel = (id) => !!P[id];
+  XG.temPreviaCarrossel = (x) => !!(P[x && x.id ? x.id : x] || (x && x.previa_imgs && x.previa_imgs.length));
+  // Modelos da aula (C37–C45): mostra os slides REAIS do exemplo, não uma simulação.
+  function previaReal(modelo, aoUsar) {
+    const fechar = () => { m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
+    const esc = (e) => { if (e.key === 'Escape') fechar(); };
+    const imgs = modelo.previa_imgs;
+    const fila = h('div', { class: 'cp-fila cp-real' }, imgs.map((u, n) => h('figure', { class: 'cp-img' },
+      h('img', { src: XG.midia(u), alt: 'Slide ' + (n + 1) + ' do exemplo', loading: 'lazy' }), h('figcaption', null, (n + 1) + '/' + imgs.length))));
+    const m = h('div', { class: 'modal', onclick: (e) => { if (e.target === m) fechar(); } },
+      h('div', { class: 'modal-caixa cp-caixa', role: 'dialog', 'aria-label': 'Exemplo de ' + modelo.nome },
+        h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
+        h('h3', null, modelo.nome),
+        h('p', { class: 'nota' }, (imgs.length > 1 ? 'Os ' + imgs.length + ' slides do carrossel de exemplo' : 'A capa do carrossel de exemplo') +
+          ' (aula "Carrossel Viral Animado"). O seu sai com o seu tema, no mesmo visual' + (modelo.entrega ? ' · entrega: ' + modelo.entrega : '') + '.'),
+        fila,
+        h('div', { class: 'cfg-linha' }, h('button', { class: 'btn-roxo', type: 'button', onclick: () => { fechar(); aoUsar(); } }, 'Usar este modelo'), h('button', { class: 'btn-fantasma', type: 'button', onclick: fechar }, 'Fechar'))));
+    document.body.appendChild(m); addEventListener('keydown', esc); addEventListener('hashchange', fechar);
+  }
   XG.previaCarrossel = function (modelo, aoUsar) {
+    if (!P[modelo.id] && modelo.previa_imgs && modelo.previa_imgs.length) return previaReal(modelo, aoUsar);
     const p = P[modelo.id]; if (!p) return;
     const [tema, slides] = p;
     const fechar = () => { m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };

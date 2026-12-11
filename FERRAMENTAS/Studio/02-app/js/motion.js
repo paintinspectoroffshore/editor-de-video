@@ -64,6 +64,9 @@
       btn('✦ Referência + perguntas', 'Põe este motion na caixa e você só diz o seu tema: o estúdio pergunta o essencial e preenche as lacunas deste estilo por você.', 'perguntas'),
       btn('▤ Referência + prompt', 'Põe este motion e o prompt completo na caixa, com lacunas entre colchetes para você trocar pelo seu tema.', 'prompt'),
       btn('+ Usar como referência', 'Só coloca o motion como referência; a caixa fica vazia para você escrever o tema.', 'referencia'));
+    if (it.previa_imgs && it.previa_imgs.length && XG.previaCarrossel) {
+      acoes.appendChild(h('button', { class: 'acao-hover leve', type: 'button', title: 'Abre os slides reais do carrossel de exemplo.', onclick: (e) => { e.stopPropagation(); XG.previaCarrossel(it, () => onAcao('prompt', it)); } }, '👀 Ver exemplo'));
+    }
     if (it.comando && it.grupo !== '3d') {
       acoes.appendChild(h('button', { class: 'acao-hover leve', type: 'button', title: 'Cria a pasta do projeto com o comando de custo zero deste estilo.', onclick: async (e) => {
         e.stopPropagation();
@@ -72,7 +75,7 @@
         try {
           const r = await XG.post('/api/projeto/novo', { estilo_id: it.id, slug: slug.trim() });
           if (r.ok === false || !r.pasta) XG.toast('Não criou: ' + (r.saida || r.erro || 'veja o log').slice(-200), 'erro', 9000);
-          else XG.toast('Pasta criada: PROJETOS/' + r.pasta, 'ok', 8000);
+          else XG.toast('Pasta criada: ' + (r.tipo === 'carrosseis' ? 'CARROSSEIS/' : 'PROJETOS/') + r.pasta, 'ok', 8000);
         } catch (err) { XG.toast(err.message, 'erro', 8000); }
       } }, 'Criar pasta'));
     }

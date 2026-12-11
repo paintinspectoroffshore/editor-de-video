@@ -70,3 +70,9 @@
 
 .cp-slide:not(.capa) { justify-content: center; } .cp-slide:not(.capa) .cp-k { position: absolute; top: 14px; left: 13px; }
 .t-deco:not(.capa) .cp-k { left: 0; right: 0; }
+
+/* exemplo real (modelos da aula C37–C45) */
+.cp-real { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+.cp-img { margin: 0; flex: 0 0 auto; width: 216px; scroll-snap-align: start; position: relative; }
+.cp-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
+.cp-img figcaption { position: absolute; top: 6px; right: 8px; font: 600 11px/1 var(--mono, monospace); color: #fff; background: rgba(0,0,0,.55); padding: 3px 6px; border-radius: 4px; }

@@ -1144,6 +1144,289 @@
       "descricao": "Um único número que impressiona, contado em capítulos elegantes até a revelação.",
       "bom_para": "Recordes, marcos e dados históricos de tecnologia e empresas.",
       "prompt": "Quero um CARROSSEL UM NÚMERO GIGANTE EM ART DÉCO (C36, formato um número, visual: Opuscar Art deco (38 art-deco: dourado, simetria, linhas finas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número gigante dourado; 2–[Nº-2] um capítulo por slide até entender o número; penúltimo: comparação que dá escala; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+    },
+    {
+      "id": "C37",
+      "nome": "Editorial \"os 5 erros\" (padrão-base)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/04-cinco-erros-skill.jpg",
+      "previa_imgs": [
+        "carrossel-ref/assets/acervo/todos/101-s01.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s02.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s03.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s04.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s05.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s06.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s07.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s08.jpg",
+        "carrossel-ref/assets/acervo/todos/101-s09.jpg"
+      ],
+      "descricao": "Listicle de erros/regras no padrão-base: capa tipográfica, papel e marinho alternados, numeração em etiqueta, prova em terminal, palavra-herói enorme.",
+      "bom_para": "Ensinar erros, regras ou passo a passo para salvar e comentar.",
+      "entrega": "estático",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C37 \"Editorial \"os 5 erros\" (padrão-base)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/04-cinco-erros-skill.jpg` e acervo 101 em `assets/acervo/todos/101-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"04 · A skill: o processo vira um comando\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [TEMA, ex.: os 5 erros de quem começa com IA]\nPúblico: [QUEM VAI LER]\nO que a pessoa deve fazer no fim: [SALVAR / COMENTAR PALAVRA]\nEntrega: estático (PNG). Capa tipográfica.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C38",
+      "nome": "Layouts de capa (capa foto + 8 cartões + CTA)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/05-layouts-capa.jpg",
+      "previa_imgs": [
+        "carrossel-ref/assets/acervo/todos/102-s01.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s02.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s03.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s04.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s05.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s06.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s07.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s08.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s09.jpg",
+        "carrossel-ref/assets/acervo/todos/102-s10.jpg"
+      ],
+      "descricao": "Editorial de 10: capa fotográfica, oito cartões iguais em estrutura (círculo numerado, cartão, 3 frases com fios, barra laranja de veredito) e CTA fotográfico.",
+      "bom_para": "Ensinar 6 a 8 variações nomeadas de uma mesma coisa (layouts, fórmulas, ganchos).",
+      "entrega": "estático + vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C38 \"Layouts de capa (capa foto + 8 cartões + CTA)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-layouts-capa.jpg` e acervo 102 em `assets/acervo/todos/102-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Layouts de carrossel pra roubar · com o seu rosto\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [O QUE TEM 8 VARIAÇÕES COM NOME]\nAs variações (nome · frase de uso · veredito): [LISTA, ou \"você escreve\"]\nFotos: [MINHAS FOTOS EM assets/identidade/ ou \"fotos livres\"]\nCTA: comenta [PALAVRA]\nEntrega: A) estático e B) vivo com quadro 0 = PNG.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C39",
+      "nome": "Interface SaaS viva (Orbit)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/02-orbit.jpg",
+      "previa_imgs": [
+        "carrossel-ref/assets/acervo/todos/103-s01.jpg",
+        "carrossel-ref/assets/acervo/todos/103-s02.jpg",
+        "carrossel-ref/assets/acervo/todos/103-s03.jpg",
+        "carrossel-ref/assets/acervo/todos/103-s04.jpg",
+        "carrossel-ref/assets/acervo/todos/103-s05.jpg",
+        "carrossel-ref/assets/acervo/todos/103-s06.jpg"
+      ],
+      "descricao": "Fundo claro atmosférico, interface densa e realista (notificações, painel, mensagens com rascunho da IA, gráficos), telemetria em mono e uma trajetória contínua que atravessa os slides.",
+      "bom_para": "Lançar ou explicar um produto digital, app, agente ou automação.",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C39 \"Interface SaaS viva (Orbit)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-orbit.jpg` e acervo 103 em `assets/acervo/todos/103-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Orbit · o pedido que dá só o objetivo\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nProduto: [NOME] — [O QUE ELE FAZ EM 1 FRASE]\nMensagem: [FRASE-TESE]\nCTA: [EX.: comenta PALAVRA]\nMetáfora visual: [OU \"você escolhe\"]\nEntrega: vivo, 6 slides de 8 s.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C40",
+      "nome": "Tipográfico vivo com carimbo (Hogwarts já tinha IA)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/02-hogwarts-ia.jpg",
+      "previa_imgs": [
+        "carrossel-ref/aula/capas/02-hogwarts-ia.jpg"
+      ],
+      "descricao": "Serifa display gigante sobre papel creme, mono de apoio com cursor piscando, um lacre/carimbo que sobe e bate na batida; uma cor de destaque.",
+      "bom_para": "Tema cultural + IA, notícia ou lançamento com data.",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C40 \"Tipográfico vivo com carimbo (Hogwarts já tinha IA)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-hogwarts-ia.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Hogwarts já tinha IA · o mesmo pedido, agora com o CLAUDE.md\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [TEMA, ex.: série X e IA]\nData ou gancho: [DATA / FATO]\nSlides: [4 A 6]\nEntrega: vivo (STORYBOARD por batida a 120 BPM, como o exemplo da aula).\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C41",
+      "nome": "Marca desenhada em código, linha de montagem (Forno Rubro)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/02-forno-rubro.jpg",
+      "previa_imgs": [
+        "carrossel-ref/aula/capas/02-forno-rubro.jpg"
+      ],
+      "descricao": "Anúncio animado de agência: produto e ingredientes desenhados em código, tipografia pesada que queima/carimba, partículas e um elemento que atravessa de um slide pro outro.",
+      "bom_para": "Lançar um produto físico, oferta ou campanha com preço.",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C41 \"Marca desenhada em código, linha de montagem (Forno Rubro)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-forno-rubro.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Forno Rubro · o pedido que escreve cada slide\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nMarca: [NOME] — [O QUE VENDE]\nCampanha/produto: [NOME + DETALHES]\nPreço/oferta: [VALOR]\nClima e cores: [EX.: quente, preto e vermelho]\nOs 6 slides (um gesto físico cada): [LISTA, ou \"você escreve\"]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C42",
+      "nome": "Produto real, contêiner que nunca corta (Notion)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/03-notion.jpg",
+      "previa_imgs": [
+        "carrossel-ref/aula/capas/03-notion.jpg"
+      ],
+      "descricao": "Logo, cores e capturas reais do site (Playwright); um único contêiner muda de forma em todo slide e atravessa de um pro outro, com cursor conduzindo; fundo neutro quente.",
+      "bom_para": "Tutorial + propaganda de uma ferramenta, app ou repositório real.",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C42 \"Produto real, contêiner que nunca corta (Notion)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/03-notion.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Notion · o site do produto como referência\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nProduto: [NOME] ([LINK DO SITE OU REPOSITÓRIO])\nO que o carrossel ensina: [EM 1 FRASE]\nOs 5 estados do contêiner: [LISTA, ou \"você escreve\"]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C43",
+      "nome": "Referência de design (doodle)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/03-doodle-hogwarts.jpg",
+      "previa_imgs": [
+        "carrossel-ref/aula/capas/03-doodle-hogwarts.jpg"
+      ],
+      "descricao": "A referência (desenho, post ou vídeo) manda no traço, paleta e objetos; o guia de estilo em texto separa inspiração de cópia.",
+      "bom_para": "Quando você tem um visual que admira e quer o seu conteúdo nele.",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C43 \"Referência de design (doodle)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/03-doodle-hogwarts.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"O doodle de Hogwarts · a referência é um desenho\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nReferência: [LINK OU CAMINHO DA REFERÊNCIA]\nTema: [TEMA]\nSlides: [4 A 6]\nEntrega: vivo.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C44",
+      "nome": "Produto premium com 3D (NOX)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/05-nox.jpg",
+      "previa_imgs": [
+        "carrossel-ref/aula/capas/05-nox.jpg"
+      ],
+      "descricao": "Lançamento de marca premium: escuro, dourado, tipografia condensada enorme; produto que flutua, gira 360°, explode em peças e se monta (3D do Motor3D em three.js).",
+      "bom_para": "Lançar produto físico, gadget ou coleção com cara de campanha.",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C44 \"Produto premium com 3D (NOX)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-nox.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"NOX · Coleção Eclipse · produto e 3D gerados antes do código\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nMarca/produto: [NOME] — [PEÇAS]\nCampanha: [NOME DO DROP] · data: [DATA]\nClima e cores: [EX.: escuro, dourado]\n3D: [PEÇA DO MOTOR3D OU \"crie com objeto-3d-realista\"]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+    },
+    {
+      "id": "C45",
+      "nome": "Cinematográfico com personagens (A magia chegou)",
+      "familia": "Carrossel vivo (aula)",
+      "formato": "4:5",
+      "status": "aula (exemplo real)",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML → render.mjs stills → folha → ok",
+        "vivo.py (se vivo) → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": "carrossel-ref/aula/capas/05-magia-chegou.jpg",
+      "previa_imgs": [
+        "carrossel-ref/aula/capas/05-magia-chegou.jpg"
+      ],
+      "descricao": "Cenário noturno cinematográfico em camadas (fundo, personagens recortados, objetos), câmera lenta flutuante, título serifado revelado pela luz, ficha de personagem para manter a consistência.",
+      "bom_para": "Contar uma metáfora com personagens e cenário (história, mito, filme).",
+      "entrega": "vivo",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C45 \"Cinematográfico com personagens (A magia chegou)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-magia-chegou.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"A magia chegou · uma referência de motion e personagens no Higgsfield\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema e metáfora: [EX.: escola de magia = aprender IA]\nReferência de motion: [LINK, opcional]\nPersonagens: [DESCRIÇÃO VISUAL, sem nomes]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
     }
   ]
 }
