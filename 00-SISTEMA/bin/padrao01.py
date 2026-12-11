@@ -1,0 +1,137 @@
+"""Linha rápida do padrão 01 (estilo Quadro). Skill: quadro.
+  padrao01.py novo <slug>      pasta + ROTEIRO.md modelo + montar.py modelo (templates/padrao01_montar.py) + fundo e avatar
+  padrao01.py voz <slug>       ROTEIRO.md (falas numeradas) -> roteiro.json -> voz -> legendas -> ouvir -> imprime o tempo de cada palavra
+  padrao01.py previa <slug>    montar.py + tsc + mosaico (2 quadros por cena: meio e fim)
+  padrao01.py entrega <slug>   render -> MP4 -> checagem -> limpeza -> ritmo + envio ao Hermes (rode em segundo plano; --sem-enviar)
+ROTEIRO.md: cabeçalho `chave: valor` (titulo, trilha, tempo, duracaoMax, destaques=a b c, pronuncia=A=b; C=d) e falas `N. texto`.
+  `N. [FALA 6.5]` = buraco de 6,5 s sem voz onde toca a fala real de um clipe (q.fala; bloco "Fala real", skill quadro)."""
+import json, os, re, shutil, subprocess, sys
+from pathlib import Path
+import produzir as p
+
+AQUI = Path(__file__).resolve().parent
+CTA = "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui."
+VOZ = dict(motor="eleven", id="i8rv83UTKnzq0PzTrxjL", modelo="eleven_v4", idioma="pt", ajustes=dict(stability=.5, similarity_boost=.8),
+           tempo=1.3, pausas=.12, respiro=.06, limiarSilencio="-32dB")
+MODELO = f"""titulo:
+trilha: synthwave_sun-in-your-eyes.mp3
+tempo: 1.3
+tempoFinal: 1.15
+duracaoMax: 70
+destaques:
+pronuncia:
+
+1. gancho forte (3 s) + chamada curta
+2. o quê / como / prova (didático, com humor)
+3. conclusão, desfecho ou pergunta do tema
+4. {CTA}
+
+## Fontes
+(só as falas acima são numeradas; listas daqui para baixo usam "- ")
+"""
+
+
+def novo(slug):
+    try: p.novo(slug)
+    except SystemExit: pass  # pasta já existe (ex.: criada pelo pesquisador): só completa o que falta
+    d = p.achar_projeto(slug)
+    for s in ("assets/fotos", "_orig", "audio", "previa"): (d / s).mkdir(parents=True, exist_ok=True)
+    shutil.copy(AQUI.parent / "assets/quadro/quadro.jpg", d / "assets/fotos/quadro.jpg"); shutil.copy(AQUI.parent / "assets/quadro/avatar.png", d / "assets/avatar.png")
+    if not (d / "ROTEIRO.md").exists(): (d / "ROTEIRO.md").write_text(MODELO, encoding="utf-8")
+    if not (d / "montar.py").exists(): shutil.copy(AQUI.parent / "templates/padrao01_montar.py", d / "montar.py")  # modelo oficial do 01
+    print(d)
+
+
+def _cena(f, dur):
+    """`N. [FALA 6.5]` = 6,5 s sem voz para a fala real do clipe (item q.fala no montar.py)"""
+    m = re.match(r"\[FALA\s+([\d.]+)\]", f, re.I)
+    if m: return {"fala": "", "silencio": float(m[1]), "blocos": []}
+    return {"fala": f, "blocos": [], **({"duracao": dur[f]} if f in dur else {})}
+
+
+def voz(slug):
+    d = p.achar_projeto(slug); t = (d / "ROTEIRO.md").read_text(encoding="utf-8")
+    t = re.split(r"(?m)^## ", t)[0]  # falas só antes da 1ª seção "## " (lista numerada de cenas/ganchos virava fala e gastava crédito, 07/12/2026)
+    h = dict(re.findall(r"^(titulo|trilha|tempoFinal|tempo|duracaoMax|destaques|pronuncia):[ \t]*(.*)$", t, re.M))
+    falas = [f.strip() for f in re.findall(r"^\d+\.\s+(.+)$", t, re.M)]
+    # trava ANTES de gastar crédito (07/12/2026, vídeo 91: lista de cenas virou fala e a voz saiu com 131 s)
+    ruim = [f"{i + 1}. {f[:50]}" for i, f in enumerate(falas) if re.search(r"→|`|\||\*\*|^C\d+:", f) or len(f.split()) > 60]
+    pal = sum(len(f.split()) for f in falas); tempo = float(h.get("tempo") or 1.3)
+    est = pal / (164 * tempo) * 60 + 1.2  # medido: 220 palavras/min com tempo 1.34
+    print(f"  {len(falas)} falas · {pal} palavras · ~{est:.0f} s · ~{sum(len(f) for f in falas)} créditos ElevenLabs (cache reaproveita o que já foi gerado)")
+    if "--forcar" not in sys.argv:
+        if ruim: sys.exit("✗ fala com cara de anotação (→ ` | ** C1:) ou longa demais; corrija ou use --forcar:\n  " + "\n  ".join(ruim))
+        if not 4 <= len(falas) <= 20: sys.exit(f"✗ {len(falas)} falas (esperado 4–20). Lista numerada fora das falas? Use '- ' nas outras listas, ou --forcar.")
+        lim = float(h.get("duracaoMax") or 160)
+        if est > lim + 4: sys.exit(f"✗ estimativa {est:.0f} s passa duracaoMax {lim:.0f} s: corte ~{(est - lim) / 60 * 164 * tempo:.0f} palavras ou suba tempo/duracaoMax (--forcar ignora).")
+    ant = {}
+    if (d / "roteiro.json").exists(): ant = json.loads((d / "roteiro.json").read_text(encoding="utf-8"))
+    dur = {c.get("fala"): c["duracao"] for c in ant.get("cenas", []) if "duracao" in c}
+    r = dict(titulo=h.get("titulo") or slug, perfil="@well.free", composicao="Quadro", duracaoMin=30, duracaoMax=float(h.get("duracaoMax") or 160), respiroFinal=1.2,
+             trilha=h.get("trilha") or "synthwave_sun-in-your-eyes.mp3", volumeTrilha=.05, voz={**VOZ, "tempo": float(h.get("tempo") or 1.3), "tempoFinal": float(h.get("tempoFinal") or 1.15)},
+             pronuncia=dict(x.split("=", 1) for x in (v.strip() for v in (h.get("pronuncia") or "").split(";")) if "=" in x),
+             destaques=(h.get("destaques") or "").split() + "Well Machado evoluir aprender novo".split(),
+             quadro=dict(w=3300, h=5060), camera=[], itens=[], cenas=[_cena(f, dur) for f in falas])
+    p.salvar_roteiro(d, r)
+    p.voz(d); p.legendas(d); p.ouvir(d); tempos(slug)
+
+
+def tempos(slug):
+    d = p.achar_projeto(slug); r = p.ler_roteiro(d); w = json.loads((d / "audio/narracao.words.json").read_text(encoding="utf-8")); t = 0
+    for i, c in enumerate(r["cenas"]):
+        print(f"{i} {t:.1f}s:", " ".join(x["word"] for x in w if t - .03 <= x["start"] < t + c["duracao"] - .03)); t += c["duracao"]
+    print(f"total {t:.1f}s · {len(w) / t * 60:.0f} palavras/min")
+
+
+def previa(slug):
+    d = p.achar_projeto(slug)
+    r = subprocess.run([sys.executable, str(d / "montar.py")], capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    print(r.stdout + r.stderr, end="")
+    if r.returncode: sys.exit(1)
+    avisos = [l for l in r.stdout.splitlines() if l.startswith("  texto largo") or (l.startswith("  cobre texto") and (int(re.findall(r"[(](\d+)%", l)[-1]) >= 12 or ": impresso" in l))]   # barra antes de gastar ~1 min de render e a imagem do mosaico
+    avisos += [l for l in r.stdout.splitlines() if l.startswith("  sai da célula") and any(abs(int(n)) > 550 for n in re.findall(r"\((-?\d+) a (-?\d+);", l)[0])]
+    if avisos and "--mesmo-assim" not in sys.argv: sys.exit(f"✗ {len(avisos)} aviso(s) de layout: corrija o montar.py antes (ou --mesmo-assim se for proposital).")
+    if subprocess.run("npx tsc --noEmit", cwd=p.REMOTION, shell=True).returncode: sys.exit("tsc com erro")
+    t, ts = 0, [.1]
+    for c in p.ler_roteiro(d)["cenas"]:
+        ts += [t + c["duracao"] * .5, t + c["duracao"] - .15]; t += c["duracao"]
+    subprocess.run([sys.executable, str(AQUI / "previa_em.py"), slug, *[f"{x:.2f}" for x in ts]], check=True)
+
+
+def entrega(slug):
+    d = p.achar_projeto(slug)
+    # montar.py mais novo que o roteiro.json = ajuste depois da prévia (ex.: ⚠️ do ritmo.py): regenera antes do render
+    # (vídeo 81, 05/12/2026: sem isto o 2º render saiu igual ao 1º e custou ~5 min).
+    m, rj = d / "montar.py", d / "roteiro.json"
+    if m.exists() and (not rj.exists() or m.stat().st_mtime > rj.stat().st_mtime):
+        r = subprocess.run([sys.executable, str(m)], capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+        print("montar.py mais novo que o roteiro.json: regenerado"); print(r.stdout[-600:] + r.stderr, end="")
+        if r.returncode: sys.exit(1)
+    # 06/12/2026 (vídeos 82 e 89): legenda com 601-605 caracteres só era barrada DEPOIS do render de 4-9 min.
+    # Confere ANTES, com o mesmo validador do enviar.py.
+    if (d / "LEGENDA.md").exists() or (d / "legenda.txt").exists():
+        import enviar
+        enviar.legenda_de(d)
+    if (d / "_orig/creditos.json").exists(): shutil.copy(d / "_orig/creditos.json", d / "creditos-fotos.json")
+    subprocess.run([sys.executable, str(AQUI / "produzir.py"), "entrega", slug, "--sem-voz"], check=True)
+    shutil.rmtree(d / "_orig", ignore_errors=True)
+    # medidor de ritmo (REFERÊNCIAS/RITMO.md). Roda ANTES do envio: trecho morto = ajustar e renderizar de novo,
+    # então não envia (vídeo 80, 05/12/2026: o envio automático mandou a versão com ⚠️ e o post teve de ser recusado).
+    rit = subprocess.run([sys.executable, str(AQUI / "ritmo.py"), slug], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    print(rit.stdout, end=""); print(rit.stderr, end="")
+    morto = "⚠️ trechos mortos" in rit.stdout or "⚠️ gancho" in rit.stdout  # gancho fraco também segura o envio (vídeo 83: post 65 recusado)
+    # ordem do dono (05/12/2026): terminou -> vai ao Hermes sozinho (capa = quadro fechado). Sem LEGENDA.md ou com --sem-enviar, não envia.
+    # ordem do dono (07/12/2026): aviso de ritmo NÃO segura mais o envio; só avisa. --segurar volta ao bloqueio antigo.
+    if morto: print("⚠️ ritmo com trechos mortos ou gancho fraco: enviando mesmo assim (ordem do dono 07/12/2026); ajuste no próximo.")
+    if morto and "--segurar" in sys.argv and "--sem-enviar" not in sys.argv:
+        print("⚠️ --segurar: NÃO enviei ao Hermes. Corrija o montar.py e rode entrega de novo.")
+    elif (d / "LEGENDA.md").exists() and "--sem-enviar" not in sys.argv:
+        subprocess.run([sys.executable, str(AQUI / "enviar.py"), "reel", slug])
+    elif "--sem-enviar" not in sys.argv:
+        print("⚠️ sem LEGENDA.md: não enviei ao Hermes (escreva a legenda e rode enviar.py reel " + slug + ")")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    if len(sys.argv) < 3: sys.exit(__doc__)
+    p.achar_ffmpeg(); {"novo": novo, "voz": voz, "tempos": tempos, "previa": previa, "entrega": entrega}[sys.argv[1]](sys.argv[2])

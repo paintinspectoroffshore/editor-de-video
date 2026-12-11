@@ -31,18 +31,23 @@ Marco: em 11/11/2026 o projeto caiu de **3.672 MB para 880 MB (−76%)** sem per
 ## Estrutura (o que é cada pasta)
 | Pasta | Conteúdo | Pode crescer? |
 |---|---|---|
-| `00-SISTEMA/bin` | scripts | não |
+| `00-SISTEMA/bin` | scripts (1 comando por etapa; tabela no `CLAUDE.md`) | não |
+| `00-SISTEMA/templates` | modelos: **`padrao01_montar.py`** (copiado pelo `padrao01.py novo`), `carrossel-animado.json`, `roteiro.json`, lotes | não |
+| `00-SISTEMA/cache/obj3d` | forma do Blender de cada receita 3D (recria sozinho) | sim, apagável |
 | `00-SISTEMA/cache/eleven` | áudios já pagos (evita gastar crédito) | sim, é útil |
 | `00-SISTEMA/cache/stock` | só miniaturas 320 px + índice | pouco |
 | `00-SISTEMA/cache/celular` | só a última cópia leve (< 30 MB) para o chat; o `entrega` substitui | sim, apagável |
 | `00-SISTEMA/ferramentas` | `cloudflared.exe` (túnel do carrossel) | não |
 | `00-SISTEMA/captura` | Puppeteer para capturas e gravação de app | não |
-| `FERRAMENTAS/VozLocal` | clone da voz do usuário: `tratar.py`, `clonar.py`, `.venv` (Qwen3-TTS 0.6B + ClearerVoice) e `modelos/` (~2,6 GB). Um ambiente só; Whisper vem do cache global | não |
-| `FERRAMENTAS/Remotion` | motor; `node_modules/.remotion` = Chrome do render (necessário) | não |
-| `PROJETOS/` | vídeos: roteiro, áudio, assets, mosaicos | 1 pasta por vídeo |
+| `FERRAMENTAS/VozLocal` | só `tratar.py`, `clonar.py`, `requirements.txt` e `LEIA.md` (ambiente e modelos desinstalados em 29/11/2026) | não |
+| `FERRAMENTAS/depthflow-venv` | SEM USO desde 06/12/2026 (`parallax.py` arquivado); ~0,9 GB; apagar com OK do dono | não |
+| `FERRAMENTAS/Remotion` | motor 2D/3D dos vídeos (composições em `src/Root.tsx`; estilos ativos: `quadro`, `colagem`, `isometrico`, `carrossel`, `componentes/motion`; o resto é legado); `node_modules/.remotion` = Chrome do render (necessário) | não |
+| `FERRAMENTAS/Motor3D` | motor 3D three.js puro (cena/peça realista → MP4, entra no 01 por `q.clipe`); doc `REFERÊNCIAS/MOTOR-3D.md` | não |
+| `PROJETOS/` | vídeos: roteiro, áudio, assets, mosaicos, `LEGENDA.md`, `link.txt` (link do CTA "comenta X"), `CREDITOS.md` (fontes e créditos fora da legenda) | 1 pasta por vídeo |
 | `CARROSSEIS/` | `carrossel.json`, `legenda.txt`, `assets/`, `slides/`, `_MOSAICO.jpg`, `piloto.json` | 1 pasta por carrossel |
 | `VIDEOS PRONTOS/` | MP4 final + capa | 1 arquivo por vídeo |
-| `REFERÊNCIAS/` | docs-lei + `CATALOGO/` (1 pasta por referência: REF.md, frame, quadros, DNA, vídeo quando é base/viral) | pouco |
+| `REFERÊNCIAS/` | docs-lei (**`ESTILOS.md` = índice único de estilos**) + `CATALOGO/` (1 pasta por referência: REF.md, frame, quadros, DNA, vídeo quando é base/viral) | pouco |
+| `.tmp-agente/` | temporários da sessão; `quarentena/` = o que a auditoria tirou (apagar de vez só com OK) | apagável |
 | `PESQUISA/` | `DD-MM-AAAA_tema/`: ranking, fatos com fonte, roteiro final. **Sem vídeo** (vai para o catálogo) | pouco |
 
 ## Limpeza por etapa (regra fixa: quem gera, limpa)
@@ -81,5 +86,10 @@ Faxina automática e segura: `python -I 00-SISTEMA/bin/limpeza.py` (duplicatas v
 | HyperFrames (sem uso no fluxo) | 95 MB | `npm i hyperframes@^0.9.28` |
 | Renders brutos, frames de prévia, `_cenas`, backups, projeto de teste, cópias comprimidas de upload | ~200 MB | o MP4 final está em `VIDEOS PRONTOS` |
 
+| Limpeza 29/11/2026: VozLocal (`.venv` + modelos, sem uso), `__pycache__` do depthflow, docs e memórias vencidos, arquivos soltos | 10,60 → 5,91 GB; 114.445 → 56.515 arquivos |
 | Limpeza 15/11/2026: VoiceDesign 1.7B, Pocket TTS, 2º ambiente Python, Whisper duplicado, `@remotion/player` e `install-whisper-cpp` | ~6,4 GB e ~32 mil arquivos | `pip install` no `.venv` de `FERRAMENTAS/VozLocal`, `npm i` no Remotion |
 | Reorganização 17/11/2026: catálogo em 1 pasta por referência (78), PESQUISA sem vídeos (6 viraram refs virais 73–78), duplicatas de PROJETOS viram link, cópia velha do celular | ~164 MB | nada apagado de fonte: links e catálogo guardam tudo |
+
+| Limpeza 29/11/2026 (Lixeira): `teste-cartoon` + `src/cartoon` (reprovado), `FERRAMENTAS/sdcpp` (sem uso), cache YouTube, imagens não aproveitadas e prints crus do padrão 01, prévias soltas | ~1,3 GB (soma estimada) | Lixeira; `cortes.py analisar <url>` refaz o proxy |
+
+**Novo em `limpeza.py` (29/11/2026):** apaga `cena*.jpg`/`_props.json` de projeto já entregue, manda para a Lixeira as imagens do padrão 01 que o `roteiro.json` não usa, liga duplicatas a partir de 150 KB. Não mexe no que tem menos de 1 hora.

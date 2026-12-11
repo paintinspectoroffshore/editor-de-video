@@ -1,0 +1,47 @@
+# ESTILOS — índice único (qual estilo, qual comando, qual modelo)
+
+Fonte única para escolher e produzir qualquer estilo. O `CLAUDE.md` só aponta para cá.
+Regra: pedido **sem estilo** → **01**. Estilo só muda se o dono pedir pelo nome, número ou gatilho abaixo.
+Status: **ATIVO** = em produção · **SOB PEDIDO** = funciona, só se pedirem · **LEGADO** = não usar em vídeo novo (código fica só para reabrir vídeo antigo).
+
+## 1. Vídeo vertical 9:16
+
+| # | Estilo | Gatilho no pedido | Composição | Comando | Modelo de código | DNA / biblioteca | Status |
+|---|---|---|---|---|---|---|---|
+| 01 | **Quadro de briefing** (fio que chega e vira seta, câmera contínua, objetos 3D) | nenhum estilo dito, "padrão 01", "igual ao último" | `Quadro` | `padrao01.py novo/voz/previa/entrega` | `00-SISTEMA/templates/padrao01_montar.py` (cópia automática no `novo`) | skill `quadro`, `REFERENCIAS-OFICIAIS.md §01`, `QUADRO-COLINHA.md` | **ATIVO (padrão)** |
+| 01-B | Quadro + fala real | "fala real", "o que fulano diz", entrevista/podcast | `Quadro` | `fala.py buscar/pegar` + padrao01 | `VIDEOS PRONTOS/_publicados/61-superinteligencia-dario.mp4` | skill `quadro` § Fala real | ATIVO |
+| 01-C | Quadro pixel misto | "pixel art", "pixelado" | `Quadro` | `pixelar.py` + padrao01 | `VIDEOS PRONTOS/_publicados/70-dia-em-2050.mp4` | `CATALOGO/100_quadro-pixel-misto/` | ATIVO |
+| 01-D | Quadro papel (recorte rasgado) | "papercraft", "colagem", "papel rasgado", "Vox", "scrapbook" | `Quadro` | `q.recorte`, `q.resgate` + padrao01 | qualquer 01 recente com `q.recorte` | skill `vox-director` | ATIVO |
+| 01-R | Quadro de repositório GitHub | vídeo de repo, esteira de repos | `Quadro` | `repo_video.py` | — | memória `esteira-repositorios` | ATIVO |
+| 102 | **Colagem vintage** + etiquetas de código | "colagem vintage", "papel antigo", "estilo 102" | `Colagem` | `colagem.py` (+ `colagem_texturas.py` 1 vez) | `PROJETOS/08-12-2026_paradoxo-escolha/montar.py` | `CATALOGO/102_*/BIBLIOTECA/LEIA.md` §14 | SOB PEDIDO |
+| 103 | **Isométrico editorial** (documentário de negócios) | "estilo 103", "isométrico", "caixa de seleção azul" | `Isometrico` | `isometrico.py novo/voz` → `padrao01.py previa/entrega`; `isometrico.py duplicar … --visual quadro` | `PROJETOS/10-12-2026_psicologia-reversa-ia/montar.py` | `CATALOGO/103_*/BIBLIOTECA/LEIA.md` §12–§18 | SOB PEDIDO |
+| OP | Opuscar (99 estilos de filme) | "no estilo X" de `OPUSCAR.md` | `OpuscarDarkKeynote*` | skill `opuscar` | `src/opuscar/` | `REFERÊNCIAS/OPUSCAR.md` | SOB PEDIDO (Negócio usado pelo projeto 32- ANUNCIOS FACE) |
+| P | Pincel (p5.brush) | "pincel", "p5.brush" | `Pincel` | skill `reel` | `PROJETOS/28-11-2026_empresa-de-uma-pessoa` | `FOLHA-DE-ESTILO.md` § Pincel | SOB PEDIDO |
+| HQ | HQ cartoon (arte gerada fora + movimento) | "HQ", "cartoon" | `HQ` | skill `reel` | `PROJETOS/28-11-2026_agente-pessoal-hq` | `FOLHA-DE-ESTILO.md` § HQ | SOB PEDIDO |
+| — | Traço, Observação, SplitTH, Editorial, Impacto, Dossiê, Crônica, Leonida, GtaReal, Trajeto, Relevo, Mostruário, Showreel, InkDoodle | só se o dono pedir pelo nome | **fora do `Root.tsx` desde 11/12/2026** (código em `src/<estilo>/`; para reusar, recupere o `<Composition>` no git) | `produzir.py` (fluxo antigo) | projetos de 11–30/11 | `FOLHA-DE-ESTILO.md` (seções por estilo) | **LEGADO** |
+
+## 2. Carrossel 4:5
+
+| Estilo | Gatilho | Composição | Comando | Modelo | Status |
+|---|---|---|---|---|---|
+| **C01 Carrossel animado em fluxo** | carrossel sem estilo dito | `CarrosselQuadro` | `produzir.py carrossel-animado <slug>` (skill `carrossel-animado`) | `00-SISTEMA/templates/carrossel-animado.json` | **ATIVO (padrão)** |
+| Carrossel estático | "carrossel parado", "slides" | `Carrossel` | `produzir.py carrossel <slug>` | `00-SISTEMA/templates/carrossel.json` | SOB PEDIDO |
+
+## 3. 3D — qual caminho usar (do mais rápido ao de mais alto padrão)
+
+| Preciso de… | Caminho | Motor | Tempo |
+|---|---|---|---|
+| Objeto 3D dentro do quadro 01 (pessoa, carro, cérebro, IA…) | `q.obj("<receita>", t, x, y, w, tema=True)` | three.js dentro do Remotion (`src/isometrico/Cena3D.tsx` + `receitas3d.ts`); forma com chanfro do Blender em cache (`obj3d.py`, `00-SISTEMA/cache/obj3d/`) | segundos (receita pronta) |
+| Cenário isométrico inteiro | estilo 103, `s.iso("<receita>")` | mesmo motor | minutos |
+| Receita que não existe | acrescentar em `FERRAMENTAS/Remotion/src/isometrico/receitas3d.ts` (BIBLIOTECA 103 §14) | mesmo motor | ~5 min |
+| **Objeto 3D realista sozinho** (produto, eletrônico, veículo, embalagem) | skill **`objeto-3d-realista`** (peça no Motor3D, PBR, 4 vistas) → render MP4 → `q.clipe` | three.js puro | ~1 h |
+| **Cena 3D de alto padrão** (produto, maquete, vista explodida, personagem, cinematográfico, "igual a esta referência") | skill **`motion-3d-por-referencia`** (atlas: `/referencia`) e o **Motor 3D** do projeto (`FERRAMENTAS/Motor3D/`, doc `REFERÊNCIAS/MOTOR-3D.md`) | three.js puro → MP4 | horas; melhor qualidade |
+| Encaixar a cena 3D no vídeo 01 | renderize o MP4 e use como clipe no quadro (bloco de vídeo/cartaz da skill `quadro`) | — | — |
+
+Regras 3D: cada receita uma vez por vídeo, ≤10 objetos 3D por vídeo, nunca repetir objeto do vídeo anterior; não desenhar personagem 2D em SVG (reprovado); dúvida técnica de three.js → skills `threejs-*` (porta: `threejs-skill-router`).
+
+## 4. Motion 2D pronto (para qualquer estilo)
+Componentes em `FERRAMENTAS/Remotion/src/componentes/motion/` (vitrine: composição `Vitrine`, frames `CATALOGO/_FRAMES/M*.jpg`). Índice: `TECNICAS-MOTION.md`.
+
+## 5. Estilo novo
+Link de referência → skill `catalogo` §D (`dissecar.py` + `BIBLIOTECA/LEIA.md`) → código pelo `designer` (Opus, com OK) → registrar **uma linha aqui** + seção na `FOLHA-DE-ESTILO.md`.

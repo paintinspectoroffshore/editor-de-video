@@ -36,7 +36,7 @@ Copie cada `*.exemplo` de `00-SISTEMA/segredos/` (o instalador já faz) e preenc
 - `00-SISTEMA/bin/` — todos os comandos (`produzir.py`, `eleven.py`, `rosto.py`, `insta.py`, `garimpar.py`, `catalogar.py`…). `templates/`, `assets/` (sfx, texturas, músicas livres, fontes, logos, amostras de voz), `captura/` (prints e gravações de sites).
 - `FERRAMENTAS/Remotion/` — motor de render e todos os estilos (`src/editorial`, `traco`, `cronica`, `dossie`, `impacto`, `leonida`, `gtareal`, `trajeto`, `splitth`…).
 - `REFERÊNCIAS/` — folha de estilo, roteiro, ganchos, trilha, automação e o **CATALOGO** com 79 referências: DNA (`DNA.md`), quadros e folhas de contato. Os vídeos de referência **não** sobem.
-- `PROJETOS/`, `CARROSSEIS/`, `PESQUISA/` — um exemplo por vídeo: `roteiro.json`, `ROTEIRO.md` e quadros da prévia. A descrição de todos está em [`VIDEOS-DESCRICAO.md`](VIDEOS-DESCRICAO.md).
+- `PROJETOS/`, `CARROSSEIS/`, `PESQUISA/` — um exemplo por vídeo: `roteiro.json`, `ROTEIRO.md` e quadros da prévia. Índice de estilos: [`REFERÊNCIAS/ESTILOS.md`](REFERÊNCIAS/ESTILOS.md).
 - `_memoria-claude/` — memória do Claude sobre o projeto (preferências e decisões). Para o Claude Code de outra máquina "lembrar", copie estes `.md` para `~/.claude/projects/<pasta-do-projeto-codificada>/memory/`.
 
 ## Fora do repositório (de propósito)

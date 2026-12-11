@@ -7,11 +7,15 @@ description: Linha de produção do @well.free com o modelo certo em cada funç�
 
 A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, confere e fala com o usuário (caveman, português simples). Tarefa de 1–3 comandos: faça direto, sem agente.
 
+**Estilo padrão = PADRÃO 01 (Quadro de briefing).** Usuário não disse o estilo → use ele, sem perguntar e sem mostrar catálogo. Só muda se ele pedir outro pelo nome ou número. Nele, siga a skill `quadro` (sem linha de agentes). Qual estilo/comando/modelo para cada pedido: `REFERÊNCIAS/ESTILOS.md` (índice único).
+
 ## Roteamento (função → agente → modelo)
 | Função | Agente | Modelo | Por quê |
 |---|---|---|---|
 | Garimpo de virais, ranking, download, transcrição, saldo | `garimpeiro` | haiku | mecânico |
-| Faxina, índices, ponteiros | `zelador` | haiku | mecânico |
+| Faxina, índices, ponteiros, `auditar.py` no fim | `zelador` | haiku | mecânico |
+| Pesquisa de fatos do vídeo (2 fontes, fonte BR) → `PESQUISA.md` | `pesquisador` | sonnet | busca + cruzamento; principal confere números |
+| Fotos, recortes, prints, sugestão de memes → `_FOTOS.jpg` | `fotografo` | sonnet | julgamento visual; principal olha 1 folha |
 | Estudo de DNA (visual + som + motor do gancho) | `analista` | sonnet | leitura de mosaico, padrão |
 | Trilha, abertura sonora 3 s, SFX | `sonoplasta` | sonnet | regras claras em `TRILHA.md` |
 | Montar roteiro.json, voz, prévia, render, carrossel | `produtor` | sonnet | técnico, guiado pela skill `reel` |
@@ -27,13 +31,15 @@ A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, c
 2. `sonoplasta` define trilha/abertura → `produtor` roda `rapido` → **`revisor`** olha `_MOSAICO.jpg` → 🟢 usuário aprova prévia; `produtor` roda `entrega` em segundo plano.
 3. **`revisor`** confere `_FINAL.jpg` + CHECAGEM → 🟢 usuário aprova final → `publicador`.
 
-**Carrossel (4:5)** — `roteirista` (capa = gancho com motor, último slide = prêmio) → **`revisor`** → 🟢 → `produtor` (`produzir.py carrossel`) → **`revisor`** no `_MOSAICO_CARROSSEL.jpg` → 🟢 → `publicador`.
+**Carrossel (4:5)** — `roteirista` com a skill `ig-carousel-planner` (fórmula por meta: lista, antes/depois, mito, método; capa abre um loop, valor logo no início, último slide = prêmio que pede salvar), legenda com `ig-caption-writer` + `ig-hashtag-strategist`, tudo em pt-BR → texto vai para o `carrossel.json` → **`revisor`** → 🟢 → `produtor` (`produzir.py carrossel`) → **`revisor`** no `_MOSAICO_CARROSSEL.jpg` → 🟢 → `publicador`.
 
 **YouTube horizontal (16:9)** — mesma espinha do `ROTEIRO.md` (gancho 15–30 s, capítulos 60–120 s, reset visual a cada ~40 s). `roteirista` → **`revisor`** → 🟢 → `produtor` com composição `*Yt` → **`revisor`** → 🟢. Cada capítulo rende 1 corte 9:16 (`cortes.py`). Estilo 16:9 ainda não existe: primeiro uso pede o `designer` criar `src/youtube/` (largura/altura vindas de `useVideoConfig`).
 
 **Estudo de referências** — `analista` (skill `catalogo`) → `roteirista` atualiza `GANCHOS.md` se surgir motor novo → `zelador` limpa `_lote`.
 
 **Objeto/cena 3D realista** — skill `objeto-3d-realista` (ficha → primária/secundária/micro → `MAT` → 4 vistas `render.mjs peca`) → 🟢 usuário vê as 4 vistas → vídeo (`motion-3d-por-referencia`, `render.mjs video`/`--alfa` para entrar no padrão 01/Remotion) ou página (`visualizador.html?peca=`). Motor: `FERRAMENTAS/Motor3D/`; regras: `REFERÊNCIAS/MOTOR-3D.md`.
+
+Pedido "no estilo X" (Dark Keynote, Blueprint, ASCII...): skill `opuscar` (99 estilos, `REFERÊNCIAS/OPUSCAR.md`); roteirista -> designer (Opus, um por vez) -> produtor.
 
 ## Portões (nunca pular)
 - Três aprovações do usuário: **roteiro, prévia, final**. O `revisor` aprova antes de cada uma; o usuário decide.
