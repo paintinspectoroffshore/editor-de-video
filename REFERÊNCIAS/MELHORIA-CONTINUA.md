@@ -251,3 +251,8 @@ Custo: ~US$ 7,25, 70 min, 2 renders, 6 prévias, voz com 11 falas a mais. Causas
 - ✅ `Quadro(fina=True)`: fio de temas vira seta fina; `Quadro(ponte=.85)`: câmera abre entre cenas; `q.deslize` + `q.cam(e="lin", liso=True)`: câmera contínua aprovada pelo dono (teste de 6 s).
 - ✅ 6 traços finos novos em `tracos.ts` (bloco, caderno, elos, elo_quebrado, digital, cadeado); `ritmo previsto` não exige mais câmera rápida no gancho.
 - ✅ `repo_video.py` (esteira de repositórios) herdou seta fina, ponte e câmera contínua.
+
+## 11/12/2026 — 3D reprovado (vídeo 156, curva do esquecimento)
+- ❌ Dono: "sem profundidade, sem detalhamento, sem textura, sem iluminação, sem sombra". Causa: maquete de primitivas lisas sobre papel creme, luz chapada, sem atmosfera, sem referência medida.
+- ✅ Regra: vídeo 3D sempre parte de referência com perícia (`pericia.py`) e reproduz o DNA medido (céu/névoa, luz de sombra macia, emissivos com halo, texturas de canvas: janelas, tijolo, campos; muitos objetos instanciados).
+- ✅ Regra: antes do render completo, folha lado a lado REFERÊNCIA × NOSSO (`PROJETOS/<slug>/COMPARACAO-ref-x-nosso.jpg`) com o ok do dono. Render de 31 s ≈ 18 min na Intel HD 630.

@@ -12,8 +12,9 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 def usadas():
     u = set()
     for f in glob.glob(os.path.join(RAIZ, "PROJETOS", "*", "creditos-fotos.json")):
-        for v in json.load(open(f, encoding="utf8")).values():
-            u.add(v.get("pagina"))
+        d = json.load(open(f, encoding="utf8"))
+        for v in (d.values() if isinstance(d, dict) else d):
+            if isinstance(v, dict): u.add(v.get("pagina"))
     return u
 
 
