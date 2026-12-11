@@ -1,0 +1,82 @@
+{
+  "titulo": "Como nasce uma máquina do tempo",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 32.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "i8rv83UTKnzq0PzTrxjL",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.32,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.15
+  },
+  "pronuncia": {},
+  "destaques": [
+    "buraco",
+    "de",
+    "minhoca,",
+    "matéria",
+    "exótica,",
+    "1988",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "A física já desenhou uma máquina do tempo. E ela cabe num caderno.",
+      "blocos": [],
+      "duracao": 3.3
+    },
+    {
+      "fala": "Primeiro, o espaço-tempo: um tecido que a gravidade entorta.",
+      "blocos": [],
+      "duracao": 3.4
+    },
+    {
+      "fala": "Dobra esse tecido e liga dois pontos com um túnel: um buraco de minhoca.",
+      "blocos": [],
+      "duracao": 3.3
+    },
+    {
+      "fala": "Pra ele não fechar, precisa de matéria exótica, com energia negativa.",
+      "blocos": [],
+      "duracao": 3.3
+    },
+    {
+      "fala": "Agora leva uma das bocas quase na velocidade da luz. O relógio dela atrasa. Entrou numa, saiu no passado.",
+      "blocos": [],
+      "duracao": 5.0
+    },
+    {
+      "fala": "O físico Kip Thorne publicou essa conta em 1988. Você voltaria pra quando?",
+      "blocos": [],
+      "duracao": 4.4
+    },
+    {
+      "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 5.9667
+    }
+  ]
+}
