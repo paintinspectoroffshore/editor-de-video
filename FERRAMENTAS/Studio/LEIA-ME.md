@@ -4,7 +4,7 @@ Painel local (só no seu PC) para escolher um estilo e mandar o Claude Code prod
 Ele foi copiado das funções do painel visto no vídeo de referência (minuto 8 a 9:50), com nome, marca e textos da X-GO.
 
 ## Abrir
-1. Dê dois cliques em `INICIAR.cmd` (nesta pasta). O navegador abre em **http://127.0.0.1:4340**, sem janela de console (roda em `pythonw`; log em `08-dados/logs/servidor.log`). Clicar de novo com ele ligado só reabre o navegador.
+1. Dê dois cliques em **`INICIAR STUDIO.cmd`** (raiz do projeto `22- VIDEOS`) ou em `INICIAR.cmd` (nesta pasta). Sobe em ~1 s (porta exclusiva: um segundo clique só abre a aba). O navegador abre em **http://127.0.0.1:4340**, sem janela de console (roda em `pythonw`; log em `08-dados/logs/servidor.log`). Clicar de novo com ele ligado só reabre o navegador.
 2. Para desligar: dois cliques em `PARAR.cmd`.
 
 ## Por onde começar
@@ -61,5 +61,12 @@ Todo pedido para na primeira aprovação (roteiro ou prévia). Voz da ElevenLabs
 - `05-docs/02-ARQUITETURA.md`: como as peças se ligam.
 - `05-docs/03-API.md`: rotas do servidor.
 - `05-docs/04-MCP.md`: ferramentas MCP para o Claude Code.
+- `05-docs/00-MANUAL-DO-AGENTE.md`: como o agente age em todo pedido, que motor usar, ficha de cada motor, ferramentas e pasta padrão.
+- `04-estilos/motores.json`: a ficha de cada motor (tecnologia, referência, modelo, comandos, validação); todo card aponta para um (`motor`). O pedido leva a ficha e a pasta nova ganha `PROJETO.json`.
 - `05-docs/05-ESTILOS.md`: cada estilo e a ferramenta que ele chama.
 - `05-docs/06-TESTES.md`: como validar e o que foi validado.
+
+## Opuscar, duplicados e validação (11/12/2026)
+- Reels › Estilo tem abas **Do estúdio / Opuscar / Todos** + busca. Os 99 Opuscar entram (selo 🟢/🟡/🔴); 11 que já são cards do estúdio ficam escondidos (sem duplicado) e os 🔴 produzem pelo card **reserva**: tudo em `04-estilos/opuscar.json`.
+- Validar todos os cards 9:16: `python FERRAMENTAS/Studio/07-testes/validar_estilos.py` (motor, skill, script, vídeo de prova, STYLE.md, pôster, reserva, prompt). API: `/api/estilos/validar`.
+- Card sem imagem/vídeo ganha **capa temática** (tema escrito + cor da família). Tema novo: **Liquid Glass claro (iPhone)** em Configurações.

@@ -20,6 +20,8 @@ Galeria do Studio = 4 abas, lidas do projeto a cada minuto (nada fixo no código
 | 01-R | Repositório GitHub | `padrao01.py novo` / `repo_video.py gerar` | quadro | 9:16 |
 | 102 | Colagem vintage | `padrao01.py novo` + `colagem.py` | quadro | 9:16 |
 | 103 | Isométrico editorial | `isometrico.py novo` | quadro | 9:16 |
+| 104 | Pôster suíço | `poster104.py novo` | poster104 | 9:16 |
+| OM-FLAT · OM-CLEAN · OM-DIAGRAMA · OM-ANIME | OpenMontage (flat, gráficos, terminal, fotos) | `openmontage.py novo <slug> <tema>` | openmontage | 9:16 |
 | P | Pincel (p5.brush) | `produzir.py novo` | reel | 9:16 |
 | HQ | HQ cartoon | `produzir.py novo` | reel | 9:16 |
 | C01 | Carrossel animado em fluxo | `produzir.py carrossel-novo` | carrossel-animado | 4:5 |

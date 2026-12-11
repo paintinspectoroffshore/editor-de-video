@@ -34,12 +34,12 @@
           class: 'cfg-cor' + (k === cor ? ' ativa' : ''), style: { background: v[0] }, onclick: () => { cor = k; pintarCores(); previa(); } })));
       }
       pintarCores();
-      const tema = sel('Tema', [['escuro', 'Escuro (padrão)'], ['vidro', 'Vidro líquido'], ['claro', 'Claro'], ['preto', 'Preto total'], ['grafite', 'Grafite']], cfg.tema || 'escuro');
+      const tema = sel('Tema', [['escuro', 'Escuro (padrão)'], ['ios', 'Liquid Glass claro (iPhone)'], ['vidro', 'Vidro líquido escuro'], ['claro', 'Claro'], ['preto', 'Preto total'], ['grafite', 'Grafite']], cfg.tema || 'escuro');
       const dens = sel('Densidade', [['normal', 'Confortável'], ['compacta', 'Compacta (cabe mais na tela)']], cfg.densidade || 'normal');
       const inicial = sel('Tela inicial', [['home', 'Visão geral'], ['studio/atlas', 'Studio › Atlas 3D'], ['studio/piloto', 'Studio › Piloto'], ['chat', 'Conversa'], ['reels', 'Reels'], ['inbox', 'Caixa de entrada'], ['agenda', 'Agenda']], cfg.aba_inicial || 'home');
       const orbe = sel('Uso dos assistentes', [['orbe', 'Esferas'], ['barra', 'Barras']], localStorage.getItem('xgo.uso.modo') || cfg.orbe_estilo || 'orbe');
       const auto = chave('Vídeos tocam sozinhos na galeria', cfg.autoplay !== false, 'Desligue para economizar internet e memória.');
-      const valid = chave('Galeria só com estilos validados', cfg.so_validados !== false, 'Mostra só o estilo que já tem vídeo final real feito nele.');
+      const valid = chave('Galeria só com estilos validados', cfg.so_validados !== false, 'Mostra só estilo com vídeo real ou validado (Opuscar: guia, pôster, motor e reserva conferidos).');
       [tema, dens].forEach((s) => s.addEventListener('change', previa));
       function previa() { XG.aplicarCfg({ ...cfg, cor, tema: tema.value, densidade: dens.value }); }
 

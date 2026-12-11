@@ -51,10 +51,10 @@
     ambar: ['#f59e0b', '245, 158, 11'], ciano: ['#06b6d4', '6, 182, 212'], vermelho: ['#ef4444', '239, 68, 68'] };
   XG.aplicarCfg = function (c) {
     const r = document.documentElement.style, cor = XG.CORES[c.cor] || XG.CORES.roxo;
-    r.setProperty('--roxo', cor[0]); r.setProperty('--borda', 'rgba(' + cor[1] + ', .25)');
+    r.setProperty('--roxo', cor[0]); r.setProperty('--roxo-rgb', cor[1]); r.setProperty('--borda', 'rgba(' + cor[1] + ', .25)');
     const fundos = { escuro: ['#08070c', '#0f0d16', '#14111e'], preto: ['#000000', '#09090b', '#111114'], grafite: ['#131318', '#1b1b22', '#23232c'] };
-    const tema = ['claro', 'vidro'].includes(c.tema) ? c.tema : (fundos[c.tema] ? c.tema : 'escuro');
-    document.documentElement.dataset.tema = tema;
+    const tema = ['claro', 'vidro', 'ios'].includes(c.tema) ? c.tema : (fundos[c.tema] ? c.tema : 'escuro');
+    document.documentElement.dataset.tema = tema; try { localStorage.setItem('xgo.tema', tema); } catch (e) { /* sem storage */ }
     if (fundos[tema]) { const f = fundos[tema]; r.setProperty('--bg', f[0]); r.setProperty('--card', f[1]); r.setProperty('--card2', f[2]); }
     else ['--bg', '--card', '--card2'].forEach((v) => r.removeProperty(v));
     document.documentElement.classList.toggle('compacto', c.densidade === 'compacta');
@@ -76,15 +76,34 @@
     '/midia/' + raiz + '/' + [pasta].concat(String(arq).split(/[\\/]/)).map(encodeURIComponent).join('/');
 
   /* Player em janela (vídeo ou imagem) */
-  XG.tocar = function (url, nome, imagem) {
+  /* Capa temática para card sem imagem/vídeo: o TEMA do projeto escrito grande, com a cor da família do estilo. Puro CSS (leve). */
+  const PALETAS = [['#fde68a', '#f59e0b', '#3b2300'], ['#bfdbfe', '#3b82f6', '#0b2559'], ['#fbcfe8', '#ec4899', '#4a0a2a'], ['#bbf7d0', '#22c55e', '#06301a'],
+    ['#ddd6fe', '#8b5cf6', '#24104f'], ['#a5f3fc', '#06b6d4', '#073640'], ['#fed7aa', '#f97316', '#4a1d05'], ['#e5e7eb', '#6b7280', '#111827']];
+  XG.capaTema = function (titulo, sub) {
+    const t = String(titulo || '?').replace(/^\d{2}-\d{2}-\d{4}_/, '').replace(/[-_]+/g, ' ').trim();
+    let n = 0; for (const c of String(sub || t)) n = (n * 31 + c.charCodeAt(0)) >>> 0;
+    const [a, b, tx] = PALETAS[n % PALETAS.length];
+    const el = XG.h('div', { class: 'capa-tema' }, XG.h('i', { class: 'ct-sel' }), XG.h('strong', null, t), sub ? XG.h('small', null, sub) : null);
+    el.style.setProperty('--ct-a', a); el.style.setProperty('--ct-b', b); el.style.setProperty('--ct-t', tx);
+    return el;
+  };
+  XG.capaProjeto = function (p) {
     const h = XG.h;
-    const fechar = () => { ov.remove(); document.removeEventListener('keydown', esc); };
+    if (p.video) return h('img', { src: XG.miniatura(p.video), alt: '', loading: 'lazy', decoding: 'async' });
+    if (p.slides && p.slides[0]) return h('img', { src: XG.midia(p.slides[0]), alt: '', loading: 'lazy' });
+    const img = p.mosaico || (p.final && /\.(jpe?g|png|webp)$/i.test(p.final) ? p.final : null);
+    if (img) return h('img', { src: XG.midia(img), alt: '', loading: 'lazy', class: 'inteira' });
+    return XG.capaTema(p.slug || p.pasta, [p.tipo === 'carrosseis' ? 'Carrossel' : 'Reel', p.estilo && p.estilo !== '—' ? p.estilo : '', p.status].filter(Boolean).join(' · '));
+  };
+  XG.tocar = function (url, nome, imagem, largo) {
+    const h = XG.h;
+    const fechar = () => { ov.remove(); document.removeEventListener('keydown', esc); window.removeEventListener('hashchange', fechar); };
     const esc = (e) => { if (e.key === 'Escape') fechar(); };
     const ov = h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true', 'aria-label': nome || 'Prévia', onclick: (e) => { if (e.target === ov) fechar(); } },
-      h('div', { class: 'modal-caixa' }, h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
-        imagem ? h('img', { src: XG.midia(url), alt: nome || '' }) : h('video', { src: XG.midia(url), controls: true, autoplay: true, playsinline: true }),
+      h('div', { class: 'modal-caixa' + (largo ? ' largo' : '') }, h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
+        imagem ? h('img', { src: XG.midia(url), alt: nome || '' }) : h('video', { src: XG.midia(url), controls: true, autoplay: true, loop: true, playsinline: true }),
         nome ? h('div', { class: 'modal-nome' }, nome) : null));
-    document.body.appendChild(ov); document.addEventListener('keydown', esc);
+    document.body.appendChild(ov); document.addEventListener('keydown', esc); window.addEventListener('hashchange', fechar);
     ov.querySelector('button').focus();
   };
   /* Prévia que toca ao passar o mouse (mudo) sobre a capa */
@@ -194,6 +213,7 @@
     check: '<path d="M5 12l5 5 9-10"/>',
     stop: '<rect x="6" y="6" width="12" height="12" rx="2"/>',
     search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+    expand: '<path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/>',
     list: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
   };
   XG.ico = function (nome, tam) {

@@ -159,6 +159,23 @@ def provas():
     return em_cache("provas", 600, calc)
 
 
+def motores() -> dict:
+    """Ficha de cada motor (04-estilos/motores.json): tecnologia, skill, referência, modelo, comandos, validação."""
+    return ler_json(STUDIO / "04-estilos" / "motores.json", {"motores": {}}).get("motores", {})
+
+
+def ficha_txt(e: dict | None) -> str:
+    """Texto curto da ficha do motor do card, injetado no pedido ao Claude."""
+    m = motores().get((e or {}).get("motor") or "")
+    if not m:
+        return ""
+    sub = lambda x: x.replace("<id>", e["id"])
+    return ("\nFICHA DO CARD " + e["id"] + f" · motor {m['nome']} ({m['tecnologia']}); skill `{m['skill']}`; formato {m.get('formato', e.get('formato'))}.\n"
+            f"- Para que serve: {m['serve_para']}\n- Referência (leia antes de criar): " + " · ".join(sub(r) for r in m["referencia"]) + "\n"
+            f"- Modelo de projeto: {m['modelo_projeto']}\n- Comandos (00-SISTEMA/bin): " + " → ".join(m["comandos"]) + "\n"
+            f"- Validar antes de mostrar: {m['validar']}\n- Manual do agente: FERRAMENTAS/Studio/05-docs/00-MANUAL-DO-AGENTE.md (leia só a seção do motor).")
+
+
 def _producao():
     reg = ler_json(STUDIO / "04-estilos" / "estilos.json", {"estilos": []})["estilos"]
     pv = provas()
@@ -173,16 +190,23 @@ def _producao():
             "passos": e.get("passos", []), "_prompt": e.get("prompt", ""), "entrega": e.get("entrega"),
             "previa_imgs": [u for u in (_rel_ou_none("", x) for x in e.get("previa_imgs") or []) if u],
             "provas": (pv.get(e.get("prova_de") or e["id"]) or [])[:8], "n_provas": len(pv.get(e.get("prova_de") or e["id"]) or []),
+            "motor": e.get("motor"), "motor_nome": (motores().get(e.get("motor") or "") or {}).get("nome"),
         })
         if not out[-1]["video"] and out[-1]["provas"]:
             out[-1]["video"] = out[-1]["provas"][0]["video"]
     return out
 
 
+OPUS_GUIA = RAIZ / "FERRAMENTAS" / "refs-motion" / "lemo-opuscar" / "styles"
+VIAB = {"🟢": "pronto (SVG/CSS no Remotion)", "🟡": "pronto (precisa de textura/arte)", "🔴": "pronto via estilo reserva"}
+
+
 def _opuscar():
     md = RAIZ / "REFERÊNCIAS" / "OPUSCAR.md"
     if not md.exists():
         return []
+    conf = ler_json(STUDIO / "04-estilos" / "opuscar.json", {}) or {}
+    equiv, reserva, comps = conf.get("equivale", {}), conf.get("reserva", {}), conf.get("composicoes", {})
     txt = md.read_text(encoding="utf-8")
     parte = txt.split("## Os 99", 1)[-1]
     out = []
@@ -194,18 +218,73 @@ def _opuscar():
         slug = slug.strip("`")
         nome = nome.replace("⭐", "").strip()
         poster = poster.strip("`")
+        guia = f"FERRAMENTAS/refs-motion/lemo-opuscar/styles/{slug}/STYLE.md"
+        res = reserva.get(slug)
+        comp = comps.get(slug)
+        extra = (f"\n- Este estilo é 🔴 nesta máquina (GTX 750): produza pelo card reserva {res}, levando a paleta, a tipografia e o movimento nativo de `{slug}`."
+                 if res else "")
         out.append({
             "id": f"OP-{int(num):02d}", "numero": int(num), "nome": nome, "familia": fam, "selo": "Opuscar",
-            "formato": "9:16", "duracao_s": None, "descricao": f"Estilo de filme Opuscar `{slug}`. Viabilidade {viab}.",
+            "formato": "9:16", "duracao_s": None, "descricao": f"Estilo de filme Opuscar `{slug}` · {fam}. {uso}",
             "bom_para": uso, "video": None, "poster": _rel_ou_none("", f"frames/opuscar/{poster}"),
             "skill": "opuscar", "comando": "python 00-SISTEMA/bin/produzir.py novo <slug>",
-            "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos", "status": viab,
-            "destaque": "⭐" in linha, "passos": ["skill opuscar (REFERÊNCIAS/OPUSCAR.md)", "composição Opuscar no Remotion"],
-            "_prompt": (f"Quero um Reel 9:16 no estilo Opuscar \"{nome}\" (`{slug}`), com a skill opuscar, sobre: [TEMA DO VÍDEO].\n\n"
-                        f"- Gancho: [FRASE OU \"proponha 3\"].\n- O que precisa aparecer: [PONTOS PRINCIPAIS].\n"
-                        f"- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."),
+            "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos",
+            "status": f"{viab} {VIAB.get(viab, '')}".strip(), "viab": viab, "slug_opuscar": slug, "guia": guia,
+            "equivale": equiv.get(slug), "reserva": res, "composicao": comp,
+            "destaque": "⭐" in linha,
+            "passos": [f"ler {guia} (Essência, Cor, Tipo, Movimento) + pôster", "roteiro (aprovação)", "voz Well (padrao01.py voz)",
+                       f"composição {comp or 'src/opuscar/<Estilo>.tsx'} no Remotion", "padrao01.py previa/entrega (Hermes)"],
+            "_prompt": (f"Quero um Reel 9:16 no estilo Opuscar \"{nome}\" (`{slug}`, card OP-{int(num):02d}), com a skill opuscar, sobre: [TEMA DO VÍDEO].\n\n"
+                        f"- Guia do estilo: {guia} + pôster REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/{poster}.\n"
+                        + (f"- Composição pronta: {comp} (FERRAMENTAS/Remotion/src/opuscar/).\n" if comp else "")
+                        + f"- Gancho: [FRASE OU \"proponha 3\"].\n- O que precisa aparecer: [PONTOS PRINCIPAIS].\n"
+                        f"- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.{extra}"),
         })
     return out
+
+
+def validar_estilos():
+    """Confere cada card de reel 9:16 (estúdio + Opuscar): arquivos, motor, skill, guia, pôster/vídeo e reserva.
+    Devolve {id: {"ok": bool, "falhas": [...]}}. Usado pela galeria (selo) e por 07-testes/validar_estilos.py."""
+    def calc():
+        lst = todos_estilos()
+        ids = {e["id"] for e in lst}
+        mm = motores()
+        skills = RAIZ / ".claude" / "skills"
+        res = {}
+        for e in lst:
+            if e["grupo"] != "estilos" or "9:16" not in (e.get("formato") or ""):
+                continue
+            f = []
+            if not mm.get(e.get("motor") or ""):
+                f.append("motor sem ficha")
+            if e.get("skill") and not (skills / e["skill"] / "SKILL.md").exists():
+                f.append(f"skill {e['skill']} ausente")
+            if e.get("comando_novo") and not (RAIZ / e["comando_novo"][0]).exists():
+                f.append("script do comando ausente")
+            if e.get("video") and not caminho_midia(*_split_midia(e["video"])):
+                f.append("vídeo de prova sumiu")
+            if e["selo"] == "Opuscar":
+                if not (RAIZ / e["guia"]).exists():
+                    f.append("STYLE.md ausente")
+                if not e.get("poster"):
+                    f.append("pôster ausente")
+                if e.get("reserva") and e["reserva"] not in ids:
+                    f.append(f"reserva {e['reserva']} não existe")
+                if e.get("equivale") and e["equivale"] not in ids:
+                    f.append(f"equivalente {e['equivale']} não existe")
+            elif not (e.get("video") or e.get("previa_imgs")):
+                f.append("sem vídeo de prova")
+            res[e["id"]] = {"ok": not f, "falhas": f}
+        return res
+    return em_cache("validar", 300, calc)
+
+
+def _split_midia(url: str):
+    u = url.split("/midia/", 1)[-1] if "/midia/" in url else url
+    raiz, _, resto = u.partition("/")
+    from urllib.parse import unquote
+    return raiz, unquote(resto)
 
 
 ATLAS_PILOTO = ("/motion-3d-por-referencia atlas:{n:02d} ({nome}). Siga a skill pela porta do atlas: rode `{cmd}` "
@@ -295,7 +374,16 @@ def _meus():
 
 
 def todos_estilos():
-    return em_cache("estilos", 300, lambda: _atlas() + _producao() + _opuscar() + _inspiracao() + _meus())
+    def calc():
+        lst = _atlas() + _producao() + _opuscar() + _inspiracao() + _meus()
+        por_grupo = {"3d": "motor3d", "inspiracao": "catalogo", "meus": "meu-video"}
+        mm = motores()
+        for e in lst:  # todo card tem motor (ficha no pedido + PROJETO.json)
+            if not e.get("motor"):
+                e["motor"] = "opuscar" if e.get("skill") == "opuscar" else por_grupo.get(e["grupo"])
+            e.setdefault("motor_nome", (mm.get(e.get("motor") or "") or {}).get("nome"))
+        return lst
+    return em_cache("estilos", 300, calc)
 
 
 def _publico(e):
@@ -310,12 +398,30 @@ def estilos(grupo: str | None = None, busca: str = "", todos: bool = False):
     lst = todos_estilos()
     if grupo:
         lst = [e for e in lst if e["grupo"] == grupo]
-    if not todos:  # só o que tem vídeo real de prova (estilo sem vídeo não entra)
-        lst = [e for e in lst if (e.get("video") or e.get("previa_imgs")) and e.get("status") != "novo"]  # previa_imgs = exemplo real (aula)
+    if not todos:  # só o que tem vídeo real de prova (estilo sem vídeo não entra); Opuscar entra pelo pôster + validação
+        val = validar_estilos()
+        lst = [e for e in lst if ((e.get("video") or e.get("previa_imgs")) and e.get("status") != "novo")
+               or (e.get("selo") == "Opuscar" and (val.get(e["id"]) or {}).get("ok"))]
+    lst = [e for e in lst if not e.get("equivale")]  # Opuscar que já é card do estúdio não aparece duplicado
+    vistos, unicos = set(), []
+    for e in lst:  # mesmo nome ou mesmo vídeo de prova = duplicado (fica o primeiro)
+        k1, k2 = e["nome"].strip().lower(), e.get("video")
+        if k1 in vistos or (k2 and k2 in vistos):
+            continue
+        vistos.update({k1} | ({k2} if k2 else set()))
+        unicos.append(e)
+    lst = unicos
     if busca:
         b = busca.lower()
         lst = [e for e in lst if b in (e["nome"] + " " + e["familia"] + " " + e["descricao"] + " " + e["id"]).lower()]
-    return [_publico(e) for e in lst]
+    val = validar_estilos()
+    out = []
+    for e in lst:
+        d = _publico(e)
+        if e["id"] in val:
+            d["validado"] = val[e["id"]]["ok"]
+        out.append(d)
+    return out
 
 
 def estilo(eid: str):
@@ -349,10 +455,13 @@ ETAPAS_REEL = ["pasta criada", "roteiro", "voz", "prévia pronta", "final pronto
 
 
 def _estilo_de(pasta: Path) -> str:
+    pj = ler_json(pasta / "PROJETO.json", None)
+    if isinstance(pj, dict) and (pj.get("estilo") or {}).get("id"):
+        return pj["estilo"]["id"]
     m = pasta / "montar.py"
     if m.exists():
         t = m.read_text(encoding="utf-8", errors="ignore")[:6000].lower()
-        for chave, nome in (("isometrico", "103"), ("colagem", "102"), ("quadro", "01")):
+        for chave, nome in (("poster104", "104"), ("estilos10", "105"), ("isometrico", "103"), ("colagem", "102"), ("quadro", "01")):
             if chave in t:
                 return nome
     if (pasta / "roteiro.json").exists():
@@ -709,6 +818,17 @@ def criar_projeto(estilo_id: str, slug: str):
     pasta = novas[0] if novas else next((n for n in depois if n.endswith("_" + s)), None)
     _cache.pop("projetos", None)
     tipo = "carrosseis" if (MIDIA["carrosseis"] / (pasta or "")).is_dir() and pasta else "reels"
+    if pasta:  # projeto inteligente: a pasta já sabe o seu estilo, motor, referência e etapas
+        raiz_p = MIDIA[tipo if tipo == "carrosseis" else "projetos"] / pasta
+        m = motores().get(e.get("motor") or "", {})
+        gravar_json(raiz_p / "PROJETO.json", {
+            "slug": s, "criado": datetime.now().isoformat(timespec="seconds"), "estilo": {"id": e["id"], "nome": e["nome"]},
+            "motor": e.get("motor"), "motor_nome": m.get("nome"), "tecnologia": m.get("tecnologia"), "skill": m.get("skill") or e.get("skill"),
+            "referencia": [r.replace("<id>", e["id"]) for r in m.get("referencia", [])], "modelo_projeto": m.get("modelo_projeto"),
+            "validar": m.get("validar"), "formato": m.get("formato") or e.get("formato"),
+            "etapas": [{"etapa": x, "status": "pendente"} for x in ("roteiro (aprovação do dono)", "voz", "imagens", "prévia (aprovação do dono)", "final", "Hermes (ok do dono no app)")],
+            "comandos": m.get("comandos") or e.get("passos", []),
+        })
     return {"ok": rc == 0 and bool(pasta), "pasta": pasta, "tipo": tipo, "comando": "python " + " ".join(args), "saida": out.strip()[-2000:]}
 
 
@@ -722,10 +842,11 @@ REGRAS = ("\n\n---\nPedido {id} do X-GO Studio (aba {aba}{estilo_txt}).\n"
           "registre o andamento com `studio_pedido_atualizar` (id {id}: status, pasta, resumo em PT-BR). "
           "Não gaste créditos da ElevenLabs, não renderize o final e não envie nada ao Hermes sem o OK do dono, "
           "a menos que este pedido diga que o dono aprovou.\n"
-          "Você é o piloto; o projeto é o motor. Escolha sozinho a ferramenta certa: vídeo sem estilo → skill `quadro` "
-          "(padrão 01); motion 3D ou item do Atlas → `motion-3d-por-referencia` (atlas.py NN); objeto 3D → `objeto-3d-realista` "
-          "(Motor3D); vídeo/link para copiar estilo → skill `catalogo` (catalogar.py + dissecar.py, BIBLIOTECA); carrossel → "
-          "`carrossel-animado`; estilo com nome → `opuscar`; vídeo longo → cortes.py. Anexos estão em VIDEO BRUTO/_inbox.\n"
+          "Você é o piloto; o projeto é o motor. Cada card tem um MOTOR com referência, modelo, comandos e validação "
+          "(bloco FICHA DO CARD abaixo; manual: FERRAMENTAS/Studio/05-docs/00-MANUAL-DO-AGENTE.md, §2 para escolher o motor quando não houver card). "
+          "Sem card: vídeo sem estilo → `quadro`; pôster suíço → `poster104`; 105–114 → `estilos10.py`; números/gráficos/terminal por json → `openmontage`; "
+          "3D/Atlas → `motion-3d-por-referencia`; link para copiar estilo → `catalogo`; carrossel → `carrossel-animado`; estilo de filme → `opuscar`; "
+          "vídeo longo → cortes.py. A pasta do projeto tem PROJETO.json: marque cada etapa como `feito` ao concluir. Anexos estão em VIDEO BRUTO/_inbox.\n"
           "O dono acompanha você AO VIVO na Conversa do painel e responde por lá (a sessão continua). Por isso: "
           "1) comece com UMA linha em PT-BR: `Plano: skill <nome> · modelo <o seu> · <3 passos curtos>`; "
           "2) campo entre colchetes que ficou sem preencher: escolha você a opção mais sensata e diga qual escolheu; "
@@ -1079,7 +1200,7 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
     pid = datetime.now().strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:4]
     regras = REGRAS.format(id=pid, aba=aba, estilo_txt=f", estilo {e['id']} {e['nome']}" if e else "",
                            skill_txt=f" e a skill `{e['skill']}`" if e and e.get("skill") else "")
-    final = prompt + ("" if aba == "chat" else regras)
+    final = prompt + ("" if aba == "chat" else regras + ficha_txt(e))
     d = {"id": pid, "criado": datetime.now().isoformat(timespec="seconds"), "aba": aba, "estilo_id": estilo_id,
          "titulo": (titulo or (e["nome"] if e else prompt.splitlines()[0]))[:120], "motor": motor, "modelo": modelo,
          "skill": (e or {}).get("skill"), "texto": prompt[:600],

@@ -1,0 +1,107 @@
+# Manual do agente do X-GO Studio
+
+Quem lê: o Claude que roda um pedido do painel (`claude -p`, MCP `xgo-studio`) ou uma sessão no projeto que recebeu um card.
+Regra-mãe: **cada card tem um motor, e cada motor tem a sua referência, o seu modelo de projeto e a sua validação.** Não invente o caminho: siga a ficha que vem no pedido (bloco `FICHA DO CARD`) e a seção do motor abaixo. O dono não programa: fale em português simples e mostre imagens (mosaicos), não código.
+
+## 1. Como agir (todo pedido)
+1. **Primeira linha** na Conversa: `Plano: skill <nome> · motor <nome> · <3 passos curtos>`.
+2. **Leia só o necessário**: a ficha do card → a referência dela (DNA/BIBLIOTECA ou vídeo modelo, em mosaico) → a skill do motor. Não leia `.tsx` nem scripts inteiros: as skills dizem tudo.
+3. **Projeto inteligente**: crie a pasta com `studio_criar_projeto` (ou o comando `novo` da ficha). A pasta já nasce com `PROJETO.json` (estilo, motor, skill, referência, modelo, validação, etapas). Ao fechar cada etapa, troque o `status` da etapa para `feito` nesse arquivo e chame `studio_pedido_atualizar` (status, pasta, resumo de 1 linha).
+4. **Etapas e portões** (iguais em todo motor):
+   | Etapa | O que sai | Para? |
+   |---|---|---|
+   | Pesquisa | fatos com 2 fontes (agente `pesquisador` se for longo) | não |
+   | Roteiro | `ROTEIRO.md`: gancho forte nos 3 s sem pedido, CTA do Well no fim | **sim: aprovação do dono** |
+   | Voz | `padrao01.py voz <slug>` (voz Well, gasta créditos) | só depois do roteiro aprovado |
+   | Imagens | `fotos.py` / `recortar.py` / `memes.py` / prints (`capturar.mjs`) | não |
+   | Prévia | mosaico `previa/_MOSAICO.jpg` (ou o que a ficha pedir) | **sim: aprovação do dono** |
+   | Final | comando `entrega` do motor (render, −14 LUFS, checagem) | não |
+   | Hermes | `enviar.py reel/carrossel <slug>` (o `ok` final é do dono no app) | — |
+   Se o pedido disser "direto até o MP4" ou que o dono já aprovou, pule as paradas e diga isso no resumo.
+5. **Validação antes de mostrar**: rode o item `validar` da ficha. ⚠️ = corrija antes de mostrar.
+6. **Fim**: `eleven.py saldo` + resumo em lista (✅/⬜/🔸, rótulo em negrito).
+7. **Nunca**: mostrar ou pedir chave (ficam em `00-SISTEMA/segredos/`), publicar sem o ok, gravar fora do projeto, gravar em `.claude/`, rodar dois renders Remotion ao mesmo tempo (`motor.mjs` não é paralelo), legenda com fonte/créditos ou acima de 600 caracteres.
+
+## 2. Que motor usar (quando o pedido não traz card)
+| O pedido fala de… | Motor | Skill |
+|---|---|---|
+| vídeo sem estilo, "padrão", "igual ao último" | `quadro` | quadro |
+| papel rasgado, Vox | `vox` | vox-director |
+| repositório do GitHub | `repo` | quadro (01-R) |
+| colagem vintage | `colagem` | quadro |
+| isométrico, maquete, empresa por dentro | `isometrico` | quadro |
+| pôster suíço, círculo vermelho, "igual ao buraco negro" | `poster104` | poster104 |
+| tipografia, blueprint, terminal CRT, jornal, brutalismo, SaaS, infográfico, riso, metrô, chat (105–114) | `estilos10` | quadro |
+| números/gráficos/terminal por json, "OpenMontage" | `openmontage` | openmontage |
+| estilo de filme ("no estilo X") | `opuscar` | opuscar |
+| 3D, objeto realista, item do atlas | `motor3d` | motion-3d-por-referencia / objeto-3d-realista |
+| link de vídeo "faz igual" | `catalogo` (estuda e escolhe o motor mais parecido) | catalogo |
+| carrossel sem estilo | `carrossel-animado` (C01) | carrossel-animado |
+| carrossel de formato (mito×verdade, ranking…) | `carrossel` (C02–C36) | ig-carousel-planner |
+| carrossel premium/vivo | `criador-carrosseis` (C37–C45) | criador-de-carrosseis |
+| vídeo longo para cortes | `cortes.py analisar/cortar` | video-audio |
+
+## 3. Motores (ficha completa: `04-estilos/motores.json`)
+Cada motor lista: **tecnologia** (onde roda) · **serve para** · **referência** (ler antes) · **modelo de projeto** (copiar, não começar do zero) · **comandos** · **validar**.
+
+### quadro · Quadro branco (padrão 01)
+Remotion `Quadro`. Referência: `VIDEOS PRONTOS/123-blockchain-caderno.mp4` + `REFERÊNCIAS/QUADRO-COLINHA.md`. Modelo: `00-SISTEMA/templates/padrao01_montar.py`. Comandos: `padrao01.py novo → voz → previa → entrega`. Validar: mosaico + `ritmo.py`. Variantes: 01-B fala real (`fala.py`), 01-C pixel (`pixelar.py`), 01-M mesa 3D, 01-3D objeto (`q.obj`).
+### vox · Papel rasgado (01-D)
+Skill `vox-director` sobre o motor do quadro. Ritmo: `REFERÊNCIAS/RITMO.md`.
+### repo · Repositório GitHub (01-R)
+`repo_video.py gerar` + prints reais. Sempre grave `link.txt` (o `enviar.py` liga a resposta "comenta NOME" no Direct).
+### colagem · Colagem vintage (102)
+Remotion `Colagem` + `colagem.py`. Referência: `CATALOGO/102_*/`. Validar com `dissecar.py conferir`.
+### isometrico · Isométrico editorial (103)
+Remotion `Isometrico`. `isometrico.py novo → voz → previa → entrega`. Referência: `CATALOGO/103_*/BIBLIOTECA/LEIA.md`.
+### poster104 · Pôster suíço (104)
+Remotion `Poster104` + biblioteca `poster104.py` (receitas de plano, texto automático, **movimento suave e lento**). `poster104.py novo → padrao01.py voz → poster104.py previa → poster104.py entrega` (o entrega confere contra a ref. e só então envia). Referência: `CATALOGO/104_*/BIBLIOTECA/LEIA.md`, modelo `PROJETOS/11-12-2026_buraco-negro-poster/montar.py`.
+### estilos10 · Estilos 105–114
+Remotion `Estilos10`. `estilos10.py novo <slug> <id> → voz → previa/entrega`. Referência: `CATALOGO/_ESTILOS10/LEIA.md` + `demos/<id>.mp4`.
+### openmontage · OpenMontage (OM-FLAT, OM-CLEAN, OM-DIAGRAMA, OM-ANIME)
+Remotion `Explainer` do OpenMontage (`FERRAMENTAS/OpenMontage`, AGPL-3.0). `openmontage.py novo <slug> <tema> → editar openmontage.json → render → entrega`. Referência: `CATALOGO/_OPENMONTAGE/exemplos/<id>.json` + `demos/<id>.mp4`; tipos de cena em `remotion-composer/SCENE_TYPES.md`. Títulos curtos (≤ 14 letras por palavra). Linhas de produção completas (IA paga) só com OK de custo.
+### opuscar · 99 estilos de filme
+Skill `opuscar`; tabela e viabilidade em `REFERÊNCIAS/OPUSCAR.md`.
+### motor3d · Motion 3D em código
+three.js em `FERRAMENTAS/Motor3D` (`render.mjs`) e Atlas (`atlas.py NN`). Mostre **1 quadro de amostra** antes do vídeo inteiro. Regras: `REFERÊNCIAS/MOTOR-3D.md`.
+### catalogo · Copiar estilo de referência
+`catalogar.py baixar/revisar/salvar` → `dissecar.py` (BIBLIOTECA) → escolha o motor mais parecido acima → produza → `dissecar.py conferir` sem ⚠️ nas métricas de estilo. Só crie composição nova se nenhum motor servir.
+### meu-video · Igual a um vídeo meu
+Ache a pasta de origem (`PROJETOS/*_<slug>`), leia o `PROJETO.json` (ou o campo `composicao` do `roteiro.json`) e use o motor dela, copiando o `montar.py`.
+### carrossel-animado · C01
+Remotion `CarrosselQuadro`. `produzir.py carrossel-novo → carrossel-animado <slug> previa → carrossel-animado <slug> → enviar.py carrossel`.
+### carrossel · C-EST, C02–C36
+Remotion `Carrossel` (PNG 1080×1350). Plano slide a slide com `ig-carousel-planner`; `produzir.py carrossel <slug>`; prévia `_MOSAICO_CARROSSEL.jpg`.
+### criador-carrosseis · C37–C45
+HTML + `seek(t)` + Playwright + ffmpeg. Leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`.
+
+## 4. Ferramentas (para que serve cada uma; tudo em `00-SISTEMA/bin/`)
+| Ferramenta | Serve para |
+|---|---|
+| `padrao01.py` | criar pasta, voz Well, prévia e entrega do quadro (e voz dos outros motores) |
+| `poster104.py` · `isometrico.py` · `estilos10.py` · `openmontage.py` | linha própria de cada motor |
+| `produzir.py` | carrosséis e estilos legados (Pincel, HQ) |
+| `fotos.py` · `recortar.py` | fotos livres sem repetir + recorte com sombra |
+| `memes.py` · `stock.py` · `fala.py` | memes em GIF · vídeo de pessoas reais · trecho de fala real |
+| `previa_em.py` · `ritmo.py` | mosaico em instantes escolhidos · ritmo sem assistir |
+| `catalogar.py` · `dissecar.py` | estudar referência · biblioteca quadro a quadro e conferência |
+| `eleven.py` | saldo e testes de pronúncia (créditos) |
+| `enviar.py` | entregar ao Hermes (app do dono) e ajustar legenda/respostas |
+| `cortes.py` | vídeo longo → cortes 9:16 |
+| `auditar.py` · `limpeza.py` | auditoria e faxina no fim |
+
+## 5. Pasta de projeto (padrão)
+```
+PROJETOS/DD-MM-AAAA_<slug>/          (carrossel: CARROSSEIS/…)
+  PROJETO.json      estilo, motor, skill, referência, etapas (status)  ← o Studio cria
+  ROTEIRO.md        falas aprovadas
+  montar.py | openmontage.json | carrossel*.json   (o modelo do motor)
+  roteiro.json      gerado (voz + tempos + cenas)
+  audio/  assets/fotos/  previa/_MOSAICO.jpg  LEGENDA.md  link.txt (se houver CTA)
+```
+Guarde a fonte, não o derivado; apague `_orig/`, `_cand/` e temporários no fim (`limpeza.py`).
+
+## 6. Card novo (para quem mantém o Studio)
+1. Escolha ou crie o motor em `04-estilos/motores.json` (todos os campos).
+2. Copie um bloco em `04-estilos/estilos.json`: `id`, `nome`, `familia`, `skill`, `motor`, `comando_novo`, `passos`, `video` (prova real), `descricao`, `bom_para`, `prompt`.
+3. Linha em `05-docs/05-ESTILOS.md` e em `REFERÊNCIAS/ESTILOS.md`. Card sem `video` não aparece no painel.

@@ -83,7 +83,8 @@
       h('div', { class: 'cartao-midia' }, midia, acoes),
       h('div', { class: 'cartao-info' },
         h('div', { class: 'cartao-linha' }, h('strong', null, it.nome), h('span', { class: 'selo ' + seloClasse(it.selo) }, it.selo || it.grupo || ''), h('span', { class: 'esp' }), it.n_provas ? h('span', { class: 'selo-prova', title: 'Vídeos finais reais feitos neste estilo' }, '✓ ' + it.n_provas + (it.n_provas > 1 ? ' vídeos' : ' vídeo')) : null, h('span', { class: 'num' }, it.numero != null ? String(it.numero).padStart(2, '0') : '')),
-        h('small', { title: it.bom_para || it.descricao || '' }, [it.familia, it.tipo || it.formato, it.duracao_s != null ? XG.dur(it.duracao_s) : ''].filter(Boolean).join(' · '))));
+        h('small', { title: it.bom_para || it.descricao || '' }, [it.familia, it.tipo || it.formato, it.duracao_s != null ? XG.dur(it.duracao_s) : ''].filter(Boolean).join(' · ')),
+        it.motor_nome ? h('small', { class: 'cartao-motor', title: 'Motor que gera este estilo (ficha em 04-estilos/motores.json)' }, '⚙ ' + it.motor_nome) : null));
     if (video) {
       const tocar = () => { if (!video.src) video.src = XG.midia(it.video); video.play().catch(() => {}); };
       card.addEventListener('mouseenter', tocar);

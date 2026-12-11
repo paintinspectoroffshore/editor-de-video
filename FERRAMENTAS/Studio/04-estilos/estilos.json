@@ -23,7 +23,8 @@
       "video": "prontos/123-blockchain-caderno.mp4",
       "descricao": "Quadro branco filmado: fio fino que chega e vira seta, câmera contínua com ponte entre cenas, fotos recortadas, 2 a 5 memes, objetos 3D. Grafite = fato, azul = medida, vermelho = destaque.",
       "bom_para": "Qualquer tema explicado para leigos. É o padrão quando o pedido não diz estilo.",
-      "prompt": "Quero um Reel no PADRÃO 01 (skill quadro) sobre: [TEMA DO VÍDEO EM 1 FRASE].\n\n- Gancho dos 3 primeiros segundos: [AFIRMAÇÃO CHOCANTE, NÚMERO, PARADOXO OU PERGUNTA; se não souber, o estúdio propõe 3].\n- O que a pessoa tem que entender no fim: [A CONCLUSÃO OU A PERGUNTA FINAL].\n- Fatos ou números que precisam aparecer: [LISTA CURTA, ou \"pesquise 2 fontes\"].\n- Duração: até [SEGUNDOS] s.\n- Link para o comentário (se for repositório ou produto): [LINK, ou \"nenhum\"]."
+      "prompt": "Quero um Reel no PADRÃO 01 (skill quadro) sobre: [TEMA DO VÍDEO EM 1 FRASE].\n\n- Gancho dos 3 primeiros segundos: [AFIRMAÇÃO CHOCANTE, NÚMERO, PARADOXO OU PERGUNTA; se não souber, o estúdio propõe 3].\n- O que a pessoa tem que entender no fim: [A CONCLUSÃO OU A PERGUNTA FINAL].\n- Fatos ou números que precisam aparecer: [LISTA CURTA, ou \"pesquise 2 fontes\"].\n- Duração: até [SEGUNDOS] s.\n- Link para o comentário (se for repositório ou produto): [LINK, ou \"nenhum\"].",
+      "motor": "quadro"
     },
     {
       "id": "01-M",
@@ -48,7 +49,8 @@
       "descricao": "Padrão 01 em cima de uma mesa 3D: mascote, pílulas, placa e câmera passeando pela mesa.",
       "bom_para": "Explicar um produto ou ideia com cara de bancada, mascote e objetos de verdade.",
       "prompt": "Quero um Reel 9:16 no PADRÃO 01 em fusão com a MESA 3D (ref. 70: mesa=1, mascote, pílulas, placa; CTA acima, seguir verde) sobre: [TEMA]\n\nDuração: [ATÉ 60 S]\nPúblico: [QUEM VAI ASSISTIR]\n\nSiga a skill quadro e o CLAUDE.md; pare no roteiro para eu aprovar.",
-      "poster": null
+      "poster": null,
+      "motor": "quadro"
     },
     {
       "id": "01-3D",
@@ -73,7 +75,8 @@
       "descricao": "Padrão 01 com objetos 3D girando no quadro (q.obj: forma do Blender em cache, three.js no Remotion).",
       "bom_para": "Mostrar a coisa de verdade: aparelho, carro, cérebro, IA, embalagem, dentro da explicação.",
       "prompt": "Quero um Reel 9:16 no PADRÃO 01 com objetos 3D no quadro (q.obj) sobre: [TEMA]\n\nObjetos 3D que devem aparecer: [EX.: CELULAR, CÉREBRO, SERVIDOR]\nDuração: [ATÉ 60 S]\n\nSiga a skill quadro (q.obj) e o CLAUDE.md; pare no roteiro para eu aprovar.",
-      "poster": null
+      "poster": null,
+      "motor": "quadro"
     },
     {
       "id": "01-B",
@@ -94,7 +97,8 @@
       "video": "prontos/61-superinteligencia-dario.mp4",
       "descricao": "O padrão 01 com um trecho real de entrevista, podcast ou palestra tocando numa TV, celular ou polaroid dentro do quadro, com legenda.",
       "bom_para": "\"O que fulano disse sobre X\": personalidades, entrevistas, palestras.",
-      "prompt": "Quero um Reel no PADRÃO 01 variante FALA REAL (skill quadro § Fala real) sobre: [TEMA].\n\n- Quem fala: [PESSOA] em [ENTREVISTA, PODCAST OU PALESTRA; link se tiver].\n- O trecho que importa: [O QUE ELA DIZ, ou \"ache o melhor trecho\"].\n- Conclusão do vídeo: [O DESFECHO OU A PERGUNTA FINAL].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no PADRÃO 01 variante FALA REAL (skill quadro § Fala real) sobre: [TEMA].\n\n- Quem fala: [PESSOA] em [ENTREVISTA, PODCAST OU PALESTRA; link se tiver].\n- O trecho que importa: [O QUE ELA DIZ, ou \"ache o melhor trecho\"].\n- Conclusão do vídeo: [O DESFECHO OU A PERGUNTA FINAL].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "quadro"
     },
     {
       "id": "01-C",
@@ -115,7 +119,8 @@
       "video": "prontos/70-dia-em-2050.mp4",
       "descricao": "O quadro do padrão 01 misturado com cenas em pixel art.",
       "bom_para": "Temas de futuro, jogos, nostalgia e tecnologia retrô.",
-      "prompt": "Quero um Reel no PADRÃO 01 variante PIXEL MISTO (pixelar.py) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Cenas em pixel art: [QUAIS MOMENTOS, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no PADRÃO 01 variante PIXEL MISTO (pixelar.py) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Cenas em pixel art: [QUAIS MOMENTOS, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "quadro"
     },
     {
       "id": "01-D",
@@ -137,7 +142,8 @@
       "video": null,
       "descricao": "Papercraft e colagem no estilo Vox: recortes rasgados, papel, scrapbook, dentro do fluxo do padrão 01.",
       "bom_para": "Documentário curto, história, política, economia.",
-      "prompt": "Quero um Reel no PADRÃO 01 variante PAPEL RASGADO (skill vox-director, q.recorte/q.resgate) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fotos de época ou recortes que precisam aparecer: [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no PADRÃO 01 variante PAPEL RASGADO (skill vox-director, q.recorte/q.resgate) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fotos de época ou recortes que precisam aparecer: [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "vox"
     },
     {
       "id": "01-R",
@@ -158,7 +164,8 @@
       "video": "prontos/100-excalidraw-diagramas.mp4",
       "descricao": "Vídeo de um projeto do GitHub no padrão 01, com prints reais do repositório e CTA \"comenta NOME\" ligado ao Direct.",
       "bom_para": "Apresentar um app ou repositório grátis (a esteira da X-GO).",
-      "prompt": "Quero um Reel de REPOSITÓRIO no padrão 01 (repo_video.py, memória esteira-repositorios).\n\n- Repositório: [LINK DO GITHUB].\n- Para que serve, em 1 frase de leigo: [FRASE, ou \"descubra no README\"].\n- Palavra do CTA \"Comenta ___\": [PALAVRA].\n- Link que vai no Direct: [LINK DA X-GO OU DO GITHUB]."
+      "prompt": "Quero um Reel de REPOSITÓRIO no padrão 01 (repo_video.py, memória esteira-repositorios).\n\n- Repositório: [LINK DO GITHUB].\n- Para que serve, em 1 frase de leigo: [FRASE, ou \"descubra no README\"].\n- Palavra do CTA \"Comenta ___\": [PALAVRA].\n- Link que vai no Direct: [LINK DA X-GO OU DO GITHUB].",
+      "motor": "repo"
     },
     {
       "id": "102",
@@ -180,7 +187,8 @@
       "video": "prontos/95-paradoxo-escolha.mp4",
       "descricao": "Colagem vintage em papel antigo com etiquetas de código. Biblioteca em CATALOGO/102_*/BIBLIOTECA.",
       "bom_para": "Filosofia, psicologia, paradoxos, histórias antigas.",
-      "prompt": "Quero um Reel no ESTILO 102 COLAGEM VINTAGE (colagem.py; BIBLIOTECA em REFERÊNCIAS/CATALOGO/102_*/BIBLIOTECA/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no ESTILO 102 COLAGEM VINTAGE (colagem.py; BIBLIOTECA em REFERÊNCIAS/CATALOGO/102_*/BIBLIOTECA/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "colagem"
     },
     {
       "id": "103",
@@ -202,7 +210,33 @@
       "video": "prontos/151-psicologia-reversa-ia.mp4",
       "descricao": "Documentário de negócios em isométrico: maquetes, caixa de seleção azul, câmera que passeia.",
       "bom_para": "Empresas, mercado, processos, \"como funciona por dentro\".",
-      "prompt": "Quero um Reel no ESTILO 103 ISOMÉTRICO EDITORIAL (isometrico.py; BIBLIOTECA em REFERÊNCIAS/CATALOGO/103_*/BIBLIOTECA/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Cenas/objetos isométricos principais: [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no ESTILO 103 ISOMÉTRICO EDITORIAL (isometrico.py; BIBLIOTECA em REFERÊNCIAS/CATALOGO/103_*/BIBLIOTECA/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Cenas/objetos isométricos principais: [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "isometrico"
+    },
+    {
+      "id": "104",
+      "nome": "Pôster suíço",
+      "familia": "Pôster",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "skill": "poster104",
+      "comando_novo": [
+        "00-SISTEMA/bin/poster104.py",
+        "novo",
+        "<slug>"
+      ],
+      "passos": [
+        "poster104.py novo <slug>",
+        "padrao01.py voz <slug>",
+        "fotos.py viavel/baixar + recortar.py",
+        "poster104.py previa <slug>",
+        "poster104.py entrega <slug>"
+      ],
+      "video": "prontos/158-buraco-negro-poster.mp4",
+      "descricao": "Pôster editorial suíço vivo: círculo vermelho atrás de figura recortada em P&B, texto palavra a palavra (fino + negrito), alternando papel cinza e tela preta. Movimento suave e lento.",
+      "bom_para": "Ciência, curiosidades, conceitos fortes em 1 frase, \"você sabia\" com impacto visual.",
+      "prompt": "Quero um Reel no ESTILO 104 PÔSTER SUÍÇO (skill poster104; BIBLIOTECA em REFERÊNCIAS/CATALOGO/104_*/BIBLIOTECA/LEIA.md; modelo VIDEOS PRONTOS/158-buraco-negro-poster.mp4) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Figuras P&B principais (fotos reais): [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s, com CTA do Well no fim.\n- Movimento suave e lento (regras da skill poster104).",
+      "motor": "poster104"
     },
     {
       "id": "P",
@@ -224,7 +258,8 @@
       "video": "prontos/54-uma-pessoa-varios-negocios.mp4",
       "descricao": "Pinceladas vivas desenhadas ao vivo, cores fortes, gancho agressivo.",
       "bom_para": "Motivação, negócios, ideias fortes.",
-      "prompt": "Quero um Reel no estilo PINCEL (composição Pincel, skill reel) sobre: [TEMA].\n\n- Gancho agressivo: [FRASE OU \"proponha 3\"].\n- Conclusão: [DESFECHO].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no estilo PINCEL (composição Pincel, skill reel) sobre: [TEMA].\n\n- Gancho agressivo: [FRASE OU \"proponha 3\"].\n- Conclusão: [DESFECHO].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "pincel"
     },
     {
       "id": "HQ",
@@ -246,7 +281,378 @@
       "video": "prontos/22-agente-pessoal-hq.mp4",
       "descricao": "Quadrinho cartoon com muito movimento e recortes em PT-BR.",
       "bom_para": "Histórias com personagem, humor, situações do dia a dia.",
-      "prompt": "Quero um Reel no estilo HQ CARTOON (composição HQ, skill reel) sobre: [TEMA].\n\n- Personagem principal: [QUEM].\n- A história em 3 quadros: [INÍCIO, VIRADA, FIM, ou \"você escreve\"].\n- Duração: até [SEGUNDOS] s."
+      "prompt": "Quero um Reel no estilo HQ CARTOON (composição HQ, skill reel) sobre: [TEMA].\n\n- Personagem principal: [QUEM].\n- A história em 3 quadros: [INÍCIO, VIRADA, FIM, ou \"você escreve\"].\n- Duração: até [SEGUNDOS] s.",
+      "motor": "hq"
+    },
+    {
+      "id": "105",
+      "nome": "Tipografia cinética",
+      "familia": "Tipografia",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Preto puro, Inter Tight 800: cada palavra sobe por uma máscara no instante em que é dita, destaque em degradê, números gigantes que contam.",
+      "bom_para": "Frases de impacto, opinião, listas curtas, temas sem boas imagens.",
+      "referencia": "remotion-dev captions (popping words) + reactvideoeditor/remotion-templates (MIT)",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "105"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 105",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 105 TIPOGRAFIA CINÉTICA (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/105.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "106",
+      "nome": "Blueprint técnico",
+      "familia": "Planta técnica",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Planta azul com malha, traço branco que se desenha, linhas de cota com medida, carimbo da folha e texto mono digitado; destaque em lápis amarelo.",
+      "bom_para": "\"Como funciona por dentro\", engenharia, hardware, passo a passo.",
+      "referencia": "kits tech-blueprint (@wrongstack) + chrislemke/website_designs Blueprint (MIT)",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "106"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 106",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 106 BLUEPRINT TÉCNICO (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/106.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "107",
+      "nome": "Terminal CRT",
+      "familia": "Terminal",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Fósforo verde VT323 com prompt, palavras digitadas no tempo da voz, histórico que rola, scanlines, brilho e cintilação; destaque em vídeo invertido.",
+      "bom_para": "Programação, IA, hacking ético, repositórios do GitHub, comandos.",
+      "referencia": "cool-retro-term (parâmetros) + chrislemke Terminal CLI",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "107"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 107",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 107 TERMINAL CRT (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/107.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "108",
+      "nome": "Jornal impresso",
+      "familia": "Editorial",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Página de jornal: cabeçalho gótico com data, manchete Playfair revelada por máscara, foto em meio-tom com legenda, abertura com o jornal girando; vermelho só no destaque.",
+      "bom_para": "Notícias, \"isso aconteceu\", história, mitos desmentidos.",
+      "referencia": "kit newspaper-print (@wrongstack) + chrislemke Editorial Magazine (MIT)",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "108"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 108",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 108 JORNAL IMPRESSO (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/108.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "109",
+      "nome": "Neo-brutalismo",
+      "familia": "Brutalista",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Cores chapadas que trocam por cena, borda preta grossa, sombra dura sem blur, cartões que caem secos e afundam na sombra no destaque, selos girados.",
+      "bom_para": "Apps, ferramentas, comparativos, conteúdo jovem e divertido.",
+      "referencia": "ekmas/neobrutalism-components (MIT, 5,7k estrelas) + neobrutalism.dev",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "109"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 109",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 109 NEO-BRUTALISMO (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/109.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "110",
+      "nome": "Interface SaaS (vidro)",
+      "familia": "Interface",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Fundo vivo com bolhas de cor, janelas de vidro com semáforo macOS, notificações que descem, painel de KPI com gráfico e cursor que clica em Seguir.",
+      "bom_para": "SaaS, apps, IA, produtividade, ferramentas online.",
+      "referencia": "chrislemke Glassmorphism (MIT)",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "110"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 110",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 110 INTERFACE SAAS (VIDRO) (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/110.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "111",
+      "nome": "Infográfico de dados",
+      "familia": "Dados",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Jornalismo de dados em papel salmão: título serifado é a frase dita, gráfico real em toda cena (eixo, barras, anotação com fio), cor só com significado, fonte no pé.",
+      "bom_para": "Números, estatísticas, linhas do tempo, \"quanto custa\".",
+      "referencia": "FT ftplottools (papel #FFF1E5) + chrislemke Data Viz Art",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "111"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 111",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 111 INFOGRÁFICO DE DADOS (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/111.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "112",
+      "nome": "Risografia",
+      "familia": "Impresso",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Papel creme com duas tintas por cena (azul + rosa fluor), sobreimpressão, registro desalinhado que vibra, meio-tom nas fotos, grão pesado e animação em dois (12 qps).",
+      "bom_para": "Cultura, criatividade, design, temas leves e artísticos.",
+      "referencia": "anfederico/risoinks (cores das tintas) + p5.riso + chrislemke Risograph",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "112"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 112",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 112 RISOGRAFIA (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/112.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "113",
+      "nome": "Mapa de metrô",
+      "familia": "Diagrama",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Cada fala é uma estação: linha grossa só em 90°/45°, trem que anda no tempo da voz com a câmera seguindo, baldeação no número, placa de sinalização preta com a fala.",
+      "bom_para": "Jornadas, passo a passo, carreira, roteiros, \"do zero ao X\".",
+      "referencia": "Vignelli (NY Transit Museum) + regras de Harry Beck",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "113"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 113",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 113 MAPA DE METRÔ (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/113.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "114",
+      "nome": "Conversa de chat",
+      "familia": "Chat",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Tela de WhatsApp escuro: o Well manda mensagem com o texto entrando no tempo da voz, fotos chegam como imagem, número vira cartão, pergunta vira enquete e o público reage.",
+      "bom_para": "Histórias, fofoca tech, \"me contaram que…\", perguntas ao público.",
+      "referencia": "tokens do tema escuro do WhatsApp (#0B141A/#202C33/#005C4B)",
+      "skill": "quadro",
+      "comando_novo": [
+        "00-SISTEMA/bin/estilos10.py",
+        "novo",
+        "<slug>",
+        "114"
+      ],
+      "passos": [
+        "estilos10.py novo <slug> 114",
+        "escrever ROTEIRO.md + montar.py (s.fala por fala)",
+        "padrao01.py voz <slug> (gasta ElevenLabs)",
+        "estilos10.py previa <slug>",
+        "estilos10.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no ESTILO 114 CONVERSA DE CHAT (estilos10.py; guia em REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.",
+      "video": "catalogo/_ESTILOS10/demos/114.mp4",
+      "motor": "estilos10"
+    },
+    {
+      "id": "OM-FLAT",
+      "nome": "Flat motion (OpenMontage)",
+      "familia": "OpenMontage",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "skill": "openmontage",
+      "motor": "openmontage",
+      "comando_novo": [
+        "00-SISTEMA/bin/openmontage.py",
+        "novo",
+        "<slug>",
+        "flat-motion-graphics"
+      ],
+      "passos": [
+        "openmontage.py novo <slug> flat-motion-graphics",
+        "editar openmontage.json (textos pt-BR, tempos da fala)",
+        "openmontage.py render <slug>",
+        "openmontage.py entrega <slug>"
+      ],
+      "video": "catalogo/_OPENMONTAGE/demos/OM-FLAT.mp4",
+      "descricao": "Roxo e rosa no escuro, números gigantes, antes × depois. Rápido e moderno.",
+      "bom_para": "Produto, ferramenta, resultado em número, antes × depois.",
+      "prompt": "Quero um Reel no estilo OM-FLAT FLAT MOTION (OPENMONTAGE) (skill openmontage, tema `flat-motion-graphics`; exemplo REFERÊNCIAS/CATALOGO/_OPENMONTAGE/exemplos/OM-FLAT.json) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Números/dados principais (com fonte): [LISTA, ou \"pesquise\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s, com CTA do Well no fim.\n\nTudo em PT-BR, pare na prévia para eu aprovar."
+    },
+    {
+      "id": "OM-CLEAN",
+      "nome": "Limpo com gráficos (OpenMontage)",
+      "familia": "OpenMontage",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "skill": "openmontage",
+      "motor": "openmontage",
+      "comando_novo": [
+        "00-SISTEMA/bin/openmontage.py",
+        "novo",
+        "<slug>",
+        "clean-professional"
+      ],
+      "passos": [
+        "openmontage.py novo <slug> clean-professional",
+        "editar openmontage.json (textos pt-BR, tempos da fala)",
+        "openmontage.py render <slug>",
+        "openmontage.py entrega <slug>"
+      ],
+      "video": "catalogo/_OPENMONTAGE/demos/OM-CLEAN.mp4",
+      "descricao": "Fundo claro, gráficos de barras/linha/pizza que se montam, caixa de dica.",
+      "bom_para": "Finanças, dados, educação, pesquisa com números.",
+      "prompt": "Quero um Reel no estilo OM-CLEAN LIMPO COM GRÁFICOS (OPENMONTAGE) (skill openmontage, tema `clean-professional`; exemplo REFERÊNCIAS/CATALOGO/_OPENMONTAGE/exemplos/OM-CLEAN.json) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Números/dados principais (com fonte): [LISTA, ou \"pesquise\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s, com CTA do Well no fim.\n\nTudo em PT-BR, pare na prévia para eu aprovar."
+    },
+    {
+      "id": "OM-DIAGRAMA",
+      "nome": "Terminal e diagrama (OpenMontage)",
+      "familia": "OpenMontage",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "skill": "openmontage",
+      "motor": "openmontage",
+      "comando_novo": [
+        "00-SISTEMA/bin/openmontage.py",
+        "novo",
+        "<slug>",
+        "minimalist-diagram"
+      ],
+      "passos": [
+        "openmontage.py novo <slug> minimalist-diagram",
+        "editar openmontage.json (textos pt-BR, tempos da fala)",
+        "openmontage.py render <slug>",
+        "openmontage.py entrega <slug>"
+      ],
+      "video": "catalogo/_OPENMONTAGE/demos/OM-DIAGRAMA.mp4",
+      "descricao": "Minimalista: terminal que digita sozinho, barra de progresso, texto limpo.",
+      "bom_para": "Tutorial, instalação, comando, passo a passo técnico.",
+      "prompt": "Quero um Reel no estilo OM-DIAGRAMA TERMINAL E DIAGRAMA (OPENMONTAGE) (skill openmontage, tema `minimalist-diagram`; exemplo REFERÊNCIAS/CATALOGO/_OPENMONTAGE/exemplos/OM-DIAGRAMA.json) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Números/dados principais (com fonte): [LISTA, ou \"pesquise\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s, com CTA do Well no fim.\n\nTudo em PT-BR, pare na prévia para eu aprovar."
+    },
+    {
+      "id": "OM-ANIME",
+      "nome": "Fotos com luz e partículas (OpenMontage)",
+      "familia": "OpenMontage",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "skill": "openmontage",
+      "motor": "openmontage",
+      "comando_novo": [
+        "00-SISTEMA/bin/openmontage.py",
+        "novo",
+        "<slug>",
+        "anime-ghibli"
+      ],
+      "passos": [
+        "openmontage.py novo <slug> anime-ghibli",
+        "editar openmontage.json (textos pt-BR, tempos da fala)",
+        "openmontage.py render <slug>",
+        "openmontage.py entrega <slug>"
+      ],
+      "video": "catalogo/_OPENMONTAGE/demos/OM-ANIME.mp4",
+      "descricao": "Fotos em câmera lenta com vaga-lumes/pétalas e luz quente, texto suave.",
+      "bom_para": "História, emoção, natureza, curiosidade contemplativa.",
+      "prompt": "Quero um Reel no estilo OM-ANIME FOTOS COM LUZ E PARTÍCULAS (OPENMONTAGE) (skill openmontage, tema `anime-ghibli`; exemplo REFERÊNCIAS/CATALOGO/_OPENMONTAGE/exemplos/OM-ANIME.json) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Números/dados principais (com fonte): [LISTA, ou \"pesquise\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s, com CTA do Well no fim.\n\nTudo em PT-BR, pare na prévia para eu aprovar."
     },
     {
       "id": "C01",
@@ -269,7 +675,8 @@
       "video": "carrosseis/01-12-2026_agente-como-funciona/paginas/pagina01.mp4",
       "descricao": "Cada página é um vídeo 4:5 no quadro do padrão 01 em que um diagrama se monta (ref. 57).",
       "bom_para": "Explicar um fluxo, um passo a passo ou como algo funciona, para salvar.",
-      "prompt": "Quero um CARROSSEL ANIMADO C01 (skill carrossel-animado) sobre: [TEMA].\n\n- Páginas (até 10): [O QUE CADA PÁGINA MOSTRA, ou \"você divide\"].\n- Página final (pedido de salvar/seguir): [TEXTO, ou \"padrão\"]."
+      "prompt": "Quero um CARROSSEL ANIMADO C01 (skill carrossel-animado) sobre: [TEMA].\n\n- Páginas (até 10): [O QUE CADA PÁGINA MOSTRA, ou \"você divide\"].\n- Página final (pedido de salvar/seguir): [TEXTO, ou \"padrão\"].",
+      "motor": "carrossel-animado"
     },
     {
       "id": "C-EST",
@@ -292,7 +699,8 @@
       "poster": "carrosseis/11-11-2026_sobrecarga-progressiva/_MOSAICO.jpg",
       "descricao": "Slides parados 1080×1350 com mosaico de conferência.",
       "bom_para": "Listas, dicas rápidas, antes e depois.",
-      "prompt": "Quero um CARROSSEL ESTÁTICO (produzir.py carrossel; skill ig-carousel-planner) sobre: [TEMA].\n\n- Fórmula: [LISTA, ANTES/DEPOIS, MITO/VERDADE, MÉTODO, ou \"você escolhe\"].\n- Número de slides: [ATÉ 10]."
+      "prompt": "Quero um CARROSSEL ESTÁTICO (produzir.py carrossel; skill ig-carousel-planner) sobre: [TEMA].\n\n- Fórmula: [LISTA, ANTES/DEPOIS, MITO/VERDADE, MÉTODO, ou \"você escolhe\"].\n- Número de slides: [ATÉ 10].",
+      "motor": "carrossel"
     },
     {
       "id": "C02",
@@ -315,7 +723,8 @@
       "video": "prontos/123-blockchain-caderno.mp4",
       "descricao": "Slides parados no visual do padrão 01, com fotos recortadas e setas.",
       "bom_para": "Explicar um assunto passo a passo no mesmo visual dos Reels.",
-      "prompt": "Quero um CARROSSEL QUADRO BRANCO (C02, visual quadro branco do padrão 01 (grafite, azul para medidas, vermelho para destaque, setas finas); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL QUADRO BRANCO (C02, visual quadro branco do padrão 01 (grafite, azul para medidas, vermelho para destaque, setas finas); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C03",
@@ -338,7 +747,8 @@
       "descricao": "Slides em papercraft: recortes rasgados e colagem de papel.",
       "bom_para": "Documentário curto, história, política, economia.",
       "prompt": "Quero um CARROSSEL PAPEL RASGADO (C03, visual papel rasgado estilo Vox (recortes, scrapbook, colagem de papel); skill vox-director) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01-D, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
-      "poster": "frames/03_papel-sql-injection-cards.jpg"
+      "poster": "frames/03_papel-sql-injection-cards.jpg",
+      "motor": "carrossel"
     },
     {
       "id": "C04",
@@ -361,7 +771,8 @@
       "video": "prontos/95-paradoxo-escolha.mp4",
       "descricao": "Slides em colagem vintage com recortes de época e etiquetas.",
       "bom_para": "Ideias, paradoxos e histórias com ar de revista antiga.",
-      "prompt": "Quero um CARROSSEL COLAGEM VINTAGE (C04, visual colagem vintage 102 (recortes antigos e etiquetas de código); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 102, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL COLAGEM VINTAGE (C04, visual colagem vintage 102 (recortes antigos e etiquetas de código); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 102, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C05",
@@ -384,7 +795,8 @@
       "video": "prontos/151-psicologia-reversa-ia.mp4",
       "descricao": "Slides com cenas isométricas limpas, de estilo editorial.",
       "bom_para": "Processos, sistemas e conceitos com camadas.",
-      "prompt": "Quero um CARROSSEL ISOMÉTRICO (C05, visual isométrico editorial 103 (cenas em 3D isométrico, estilo editorial); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 103, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL ISOMÉTRICO (C05, visual isométrico editorial 103 (cenas em 3D isométrico, estilo editorial); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 103, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C06",
@@ -407,7 +819,8 @@
       "video": "prontos/54-uma-pessoa-varios-negocios.mp4",
       "descricao": "Slides com traço de pincel e cores vivas.",
       "bom_para": "Posts de impacto, opinião e dicas com energia.",
-      "prompt": "Quero um CARROSSEL PINCEL (C06, visual pincel p5.brush (traço de pincel, cores vivas, gancho agressivo); skill reel) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo P, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PINCEL (C06, visual pincel p5.brush (traço de pincel, cores vivas, gancho agressivo); skill reel) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo P, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C07",
@@ -430,7 +843,8 @@
       "video": "prontos/22-agente-pessoal-hq.mp4",
       "descricao": "Slides em quadrinhos, com personagens e balões de fala.",
       "bom_para": "Histórias, humor e explicações leves.",
-      "prompt": "Quero um CARROSSEL HQ CARTOON (C07, visual HQ cartoon (quadrinhos, personagens e balões em pt-BR); skill reel) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo HQ, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL HQ CARTOON (C07, visual HQ cartoon (quadrinhos, personagens e balões em pt-BR); skill reel) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo HQ, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C08",
@@ -453,7 +867,8 @@
       "video": "prontos/100-excalidraw-diagramas.mp4",
       "descricao": "Slides que mostram um projeto do GitHub: o que é, como instalar e para quem serve.",
       "bom_para": "Apresentar uma ferramenta open source e levar ao link.",
-      "prompt": "Quero um CARROSSEL DE REPOSITÓRIO GITHUB (C08, visual repositório GitHub 01-R (prints reais do repositório em PT-BR, no quadro); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01-R, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL DE REPOSITÓRIO GITHUB (C08, visual repositório GitHub 01-R (prints reais do repositório em PT-BR, no quadro); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01-R, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C09",
@@ -476,7 +891,8 @@
       "video": "prontos/70-dia-em-2050.mp4",
       "descricao": "Slides no quadro com toques de pixel art.",
       "bom_para": "Futuro, tecnologia e jogos com visual retrô.",
-      "prompt": "Quero um CARROSSEL PIXEL MISTO (C09, visual pixel misto 01-C (quadro com elementos em pixel art); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01-C, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PIXEL MISTO (C09, visual pixel misto 01-C (quadro com elementos em pixel art); skill quadro) sobre: [TEMA].\n\n- Número de slides: [ATÉ 10].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nProduza no visual do estilo 01-C, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "3D",
@@ -495,7 +911,8 @@
       "poster": "atlas/14-como-nasce-uma-moto/poster.jpg",
       "descricao": "Cena 3D de alto padrão em three.js, só com código, a partir de uma referência sua (vídeo, imagem ou link) ou de uma ideia.",
       "bom_para": "Abertura de impacto, produto em 3D, maquete, vista explodida.",
-      "prompt": "Quero um motion graphic 3D em código (three.js) com a skill motion-3d-por-referencia.\n\n- Referência: [LINK, CAMINHO DO VÍDEO/IMAGEM, ou \"sem referência\"].\n- O que acontece na cena: [DESCRIÇÃO CURTA].\n- Textos na tela: [TEXTOS EM PT-BR, ou \"nenhum\"].\n- Formato: [16:9 OU 9:16], [SEGUNDOS] s."
+      "prompt": "Quero um motion graphic 3D em código (three.js) com a skill motion-3d-por-referencia.\n\n- Referência: [LINK, CAMINHO DO VÍDEO/IMAGEM, ou \"sem referência\"].\n- O que acontece na cena: [DESCRIÇÃO CURTA].\n- Textos na tela: [TEXTOS EM PT-BR, ou \"nenhum\"].\n- Formato: [16:9 OU 9:16], [SEGUNDOS] s.",
+      "motor": "motor3d"
     },
     {
       "id": "C10",
@@ -519,7 +936,8 @@
       "poster": "frames/opuscar/67_dark-keynote_still-styleframe.jpg",
       "descricao": "Cada slide derruba um mito em card escuro e mostra a verdade com prova.",
       "bom_para": "Quebrar crenças sobre apps, IA e ferramentas grátis.",
-      "prompt": "Quero um CARROSSEL MITO × VERDADE EM KEYNOTE ESCURO (C10, formato mito × verdade, visual: Opuscar Keynote tech escuro (67 dark-keynote: fundo preto, cards de vidro, brilho suave); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o mito mais chocante em ≤8 palavras, sem pedir nada; 2–[Nº-2] um mito por slide (MITO riscado em vermelho → VERDADE em destaque + 1 prova com fonte); penúltimo: o que fazer agora; último: pedido de salvar/seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL MITO × VERDADE EM KEYNOTE ESCURO (C10, formato mito × verdade, visual: Opuscar Keynote tech escuro (67 dark-keynote: fundo preto, cards de vidro, brilho suave); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o mito mais chocante em ≤8 palavras, sem pedir nada; 2–[Nº-2] um mito por slide (MITO riscado em vermelho → VERDADE em destaque + 1 prova com fonte); penúltimo: o que fazer agora; último: pedido de salvar/seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C11",
@@ -543,7 +961,8 @@
       "poster": "frames/opuscar/44_blueprint_still-styleframe.jpg",
       "descricao": "Checklist de passos desenhado como planta, com cotas e itens marcados.",
       "bom_para": "Guias de instalação, requisitos e conferências antes de começar.",
-      "prompt": "Quero um CARROSSEL CHECKLIST EM PLANTA TÉCNICA AZUL (C11, formato checklist, visual: Opuscar Planta técnica azul (44 blueprint: fundo azul, linhas brancas, cotas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o erro que custa caro se pular o checklist; 2–[Nº-1] um item por slide (caixa marcada, o quê, por quê em 1 linha, cota com medida/tempo); penúltimo: resultado de cumprir tudo; último: salvar o checklist + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL CHECKLIST EM PLANTA TÉCNICA AZUL (C11, formato checklist, visual: Opuscar Planta técnica azul (44 blueprint: fundo azul, linhas brancas, cotas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o erro que custa caro se pular o checklist; 2–[Nº-1] um item por slide (caixa marcada, o quê, por quê em 1 linha, cota com medida/tempo); penúltimo: resultado de cumprir tudo; último: salvar o checklist + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C12",
@@ -567,7 +986,8 @@
       "poster": "frames/opuscar/71_spreadsheet_still-styleframe.jpg",
       "descricao": "Duas ou três opções lado a lado numa planilha que revela célula por célula.",
       "bom_para": "Pago × grátis, app A × app B, preço e recursos.",
-      "prompt": "Quero um CARROSSEL COMPARATIVO EM PLANILHA (C12, formato comparativo / tabela, visual: Opuscar Planilha em filme (71 spreadsheet: células, cabeçalho, destaque na vencedora); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número da diferença (ex.: preço) com fonte; 2 a tabela completa; 3–[Nº-3] uma linha da tabela por slide, com o veredito; penúltimo: qual escolher para cada perfil; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL COMPARATIVO EM PLANILHA (C12, formato comparativo / tabela, visual: Opuscar Planilha em filme (71 spreadsheet: células, cabeçalho, destaque na vencedora); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número da diferença (ex.: preço) com fonte; 2 a tabela completa; 3–[Nº-3] uma linha da tabela por slide, com o veredito; penúltimo: qual escolher para cada perfil; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C13",
@@ -591,7 +1011,8 @@
       "poster": "frames/opuscar/62_ascii-crt_still-styleframe.jpg",
       "descricao": "Eventos aparecem como linhas de log de terminal numa linha do tempo.",
       "bom_para": "História de tecnologia, evolução de um projeto, antes e depois de anos.",
-      "prompt": "Quero um CARROSSEL LINHA DO TEMPO EM TERMINAL CRT (C13, formato linha do tempo, visual: Opuscar Terminal CRT ASCII (62 ascii-crt: fósforo verde, scanlines, texto de terminal); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o desfecho surpreendente primeiro (open loop); 2–[Nº-2] um marco por slide (data em destaque, o que aconteceu, a consequência, fonte); penúltimo: o que isso muda hoje; último: pergunta final + salvar/seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL LINHA DO TEMPO EM TERMINAL CRT (C13, formato linha do tempo, visual: Opuscar Terminal CRT ASCII (62 ascii-crt: fósforo verde, scanlines, texto de terminal); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o desfecho surpreendente primeiro (open loop); 2–[Nº-2] um marco por slide (data em destaque, o que aconteceu, a consequência, fonte); penúltimo: o que isso muda hoje; último: pergunta final + salvar/seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C14",
@@ -615,7 +1036,8 @@
       "poster": "frames/opuscar/77_neon-tubes_still-styleframe.jpg",
       "descricao": "Top N em letreiro neon, do último ao primeiro, com o número gigante.",
       "bom_para": "Top de apps, repositórios, ferramentas e dicas.",
-      "prompt": "Quero um CARROSSEL RANKING EM TUBOS DE NEON (C14, formato ranking / top N, visual: Opuscar Tubos de neon (77 neon-tubes: letreiro luminoso em fundo escuro); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: promete o #1 sem revelar (open loop); 2–[Nº-2] do último ao primeiro (número neon, nome, 1 motivo, 1 dado com fonte); penúltimo: o #1 com prova; último: discorda do ranking? pergunta + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL RANKING EM TUBOS DE NEON (C14, formato ranking / top N, visual: Opuscar Tubos de neon (77 neon-tubes: letreiro luminoso em fundo escuro); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: promete o #1 sem revelar (open loop); 2–[Nº-2] do último ao primeiro (número neon, nome, 1 motivo, 1 dado com fonte); penúltimo: o #1 com prova; último: discorda do ranking? pergunta + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C15",
@@ -639,7 +1061,8 @@
       "poster": "frames/opuscar/49_instruction-manual.jpg",
       "descricao": "Tutorial em passos numerados no estilo de manual de montar.",
       "bom_para": "Tutoriais de poucos cliques e instaladores da X-GO.",
-      "prompt": "Quero um CARROSSEL PASSO A PASSO EM MANUAL DE INSTRUÇÕES (C15, formato framework passo a passo, visual: Opuscar Manual de instruções (49 instruction-manual: ícones de linha, setas, numeração de passos); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: resultado final pronto em [N] minutos; 2 o que você precisa; 3–[Nº-3] um passo por slide (número grande, ação, print/ícone, erro comum em vermelho); penúltimo: resultado funcionando; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PASSO A PASSO EM MANUAL DE INSTRUÇÕES (C15, formato framework passo a passo, visual: Opuscar Manual de instruções (49 instruction-manual: ícones de linha, setas, numeração de passos); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: resultado final pronto em [N] minutos; 2 o que você precisa; 3–[Nº-3] um passo por slide (número grande, ação, print/ícone, erro comum em vermelho); penúltimo: resultado funcionando; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C16",
@@ -663,7 +1086,8 @@
       "poster": "frames/M-quadro-dados.jpg",
       "descricao": "Cada slide mostra o antes caótico e o depois resolvido, com seta ligando os dois.",
       "bom_para": "Transformações: processo antigo × novo, gambiarra × ferramenta.",
-      "prompt": "Quero um CARROSSEL ANTES × DEPOIS EM QUADRO BRANCO (C16, formato antes × depois, visual: Padrão 01 quadro branco (grafite = fato, azul = medida, vermelho = destaque, setas finas, fotos recortadas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o depois impressionante com número; 2 o antes (dor, em vermelho); 3–[Nº-2] a virada por etapas, cada uma com seta e medida em azul; penúltimo: resultado com números; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL ANTES × DEPOIS EM QUADRO BRANCO (C16, formato antes × depois, visual: Padrão 01 quadro branco (grafite = fato, azul = medida, vermelho = destaque, setas finas, fotos recortadas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o depois impressionante com número; 2 o antes (dor, em vermelho); 3–[Nº-2] a virada por etapas, cada uma com seta e medida em azul; penúltimo: resultado com números; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C17",
@@ -687,7 +1111,8 @@
       "poster": "frames/opuscar/56_comic-history.jpg",
       "descricao": "Dois quadrinhos por slide: o erro engraçado e a forma correta.",
       "bom_para": "Dicas de segurança, produtividade e erros de iniciante.",
-      "prompt": "Quero um CARROSSEL ERRO COMUM × JEITO CERTO EM HQ (C17, formato erro comum × jeito certo, visual: Estilo HQ cartoon (quadrinhos coloridos, balões de fala, onomatopeias, humor); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o erro que todo mundo comete (você dentro da cena); 2–[Nº-2] um erro por slide (quadro ERRADO com humor, quadro CERTO com a correção em 1 linha); penúltimo: regra de ouro; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL ERRO COMUM × JEITO CERTO EM HQ (C17, formato erro comum × jeito certo, visual: Estilo HQ cartoon (quadrinhos coloridos, balões de fala, onomatopeias, humor); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o erro que todo mundo comete (você dentro da cena); 2–[Nº-2] um erro por slide (quadro ERRADO com humor, quadro CERTO com a correção em 1 linha); penúltimo: regra de ouro; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C18",
@@ -711,7 +1136,8 @@
       "poster": "frames/102_papel-vintage-colagem-codigo.jpg",
       "descricao": "Uma história real em cinco passos: situação, problema, solução, resultado, lição.",
       "bom_para": "Casos de projetos, empresas e devs com número e fonte.",
-      "prompt": "Quero um CARROSSEL ESTUDO DE CASO EM COLAGEM VINTAGE (C18, formato estudo de caso, visual: Estilo 102 colagem vintage (papel envelhecido, recortes, etiquetas de código); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o resultado em número (ex.: de X para Y) sem contar como; 2 situação inicial; 3 o problema; 4 a solução; 5 o resultado com fonte; 6 a lição aplicável a você; último: pergunta + salvar/seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL ESTUDO DE CASO EM COLAGEM VINTAGE (C18, formato estudo de caso, visual: Estilo 102 colagem vintage (papel envelhecido, recortes, etiquetas de código); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o resultado em número (ex.: de X para Y) sem contar como; 2 situação inicial; 3 o problema; 4 a solução; 5 o resultado com fonte; 6 a lição aplicável a você; último: pergunta + salvar/seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C19",
@@ -735,7 +1161,8 @@
       "poster": "frames/103_editorial-isometrico-selecao.jpg",
       "descricao": "Uma tela ou arquitetura aberta em camadas, com cada parte explicada.",
       "bom_para": "Explicar por dentro um app, painel, repositório ou fluxo.",
-      "prompt": "Quero um CARROSSEL PRINT DISSECADO EM ISOMÉTRICO (C19, formato print dissecado / anatomia, visual: Estilo 103 isométrico editorial (blocos 3D isométricos, camadas, etiquetas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: promete mostrar o que ninguém vê por dentro de [COISA]; 2 visão geral em camadas; 3–[Nº-2] uma camada por slide (etiqueta numerada, função em 1 frase, analogia de criança de 10 anos); penúltimo: como as partes se ligam; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PRINT DISSECADO EM ISOMÉTRICO (C19, formato print dissecado / anatomia, visual: Estilo 103 isométrico editorial (blocos 3D isométricos, camadas, etiquetas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: promete mostrar o que ninguém vê por dentro de [COISA]; 2 visão geral em camadas; 3–[Nº-2] uma camada por slide (etiqueta numerada, função em 1 frase, analogia de criança de 10 anos); penúltimo: como as partes se ligam; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C20",
@@ -759,7 +1186,8 @@
       "poster": "frames/68_papel-manchete-vinho-logos.jpg",
       "descricao": "Uma sequência curta de cartões que lê como thread: cada slide uma ideia.",
       "bom_para": "Opinião, análise rápida e notícia de tech em linguagem direta.",
-      "prompt": "Quero um CARROSSEL THREAD ESTILO POST EM PAPEL RASGADO (C20, formato thread / tweet, visual: Estilo 01-D papel rasgado (recortes rasgados, scrapbook; cada slide parece um cartão de post); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: tese ousada em 1 frase (sem pedir nada); 2–[Nº-2] cartões numerados 2/[N], 1 ideia + 1 dado com fonte, terminando cada um com um gancho para o próximo; penúltimo: conclusão; último: pergunta + seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL THREAD ESTILO POST EM PAPEL RASGADO (C20, formato thread / tweet, visual: Estilo 01-D papel rasgado (recortes rasgados, scrapbook; cada slide parece um cartão de post); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: tese ousada em 1 frase (sem pedir nada); 2–[Nº-2] cartões numerados 2/[N], 1 ideia + 1 dado com fonte, terminando cada um com um gancho para o próximo; penúltimo: conclusão; último: pergunta + seguir + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C21",
@@ -783,7 +1211,8 @@
       "poster": "frames/M06_pincel-natural.jpg",
       "descricao": "Termos difíceis explicados como um dicionário ilustrado à mão.",
       "bom_para": "Explicar siglas e jargões: API, MCP, LLM, Docker.",
-      "prompt": "Quero um CARROSSEL GLOSSÁRIO EM PINCEL NATURAL (C21, formato glossário, visual: Estilo Pincel (M06 pincel natural: traços de tinta, cores vivas, textura de papel); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o termo que todo mundo usa e ninguém explica; 2–[Nº-2] um termo por slide (palavra grande, significado em 1 frase, analogia do dia a dia, exemplo real); penúltimo: como os termos se encaixam; último: salvar o glossário + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL GLOSSÁRIO EM PINCEL NATURAL (C21, formato glossário, visual: Estilo Pincel (M06 pincel natural: traços de tinta, cores vivas, textura de papel); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o termo que todo mundo usa e ninguém explica; 2–[Nº-2] um termo por slide (palavra grande, significado em 1 frase, analogia do dia a dia, exemplo real); penúltimo: como os termos se encaixam; último: salvar o glossário + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C22",
@@ -807,7 +1236,8 @@
       "poster": "frames/opuscar/16_chalkboard.jpg",
       "descricao": "Perguntas que o público faz, respondidas uma por slide como aula.",
       "bom_para": "Dúvidas de iniciante, objeções e FAQ de produto.",
-      "prompt": "Quero um CARROSSEL PERGUNTA E RESPOSTA EM QUADRO DE GIZ (C22, formato perguntas e respostas, visual: Opuscar Lousa de giz (16 chalkboard: giz branco no verde-escuro, setas e rabiscos); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: a pergunta mais polêmica do tema; 2–[Nº-2] pergunta no topo, resposta curta + prova; penúltimo: a pergunta que ninguém faz mas deveria; último: mande a sua dúvida nos comentários + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PERGUNTA E RESPOSTA EM QUADRO DE GIZ (C22, formato perguntas e respostas, visual: Opuscar Lousa de giz (16 chalkboard: giz branco no verde-escuro, setas e rabiscos); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: a pergunta mais polêmica do tema; 2–[Nº-2] pergunta no topo, resposta curta + prova; penúltimo: a pergunta que ninguém faz mas deveria; último: mande a sua dúvida nos comentários + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C23",
@@ -831,7 +1261,8 @@
       "poster": "frames/opuscar/61_game-show.jpg",
       "descricao": "Ferramentas, apps ou opções ranqueadas em S, A, B e C como cartas de jogo.",
       "bom_para": "Comparar muitas opções de um jeito divertido que gera comentário (\"discordo!\")",
-      "prompt": "Quero um CARROSSEL TIER LIST EM CARTAS DE JOGO (C23, formato tier list, visual: Opuscar Game show (61 game-show: palco, placar, cartas e luzes); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"rankeei X apps, o 1º lugar surpreende\"; 2–[Nº-2] uma faixa por slide (C → S) com as cartas e o motivo; penúltimo: a carta coringa; último: comente a sua tier + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL TIER LIST EM CARTAS DE JOGO (C23, formato tier list, visual: Opuscar Game show (61 game-show: palco, placar, cartas e luzes); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"rankeei X apps, o 1º lugar surpreende\"; 2–[Nº-2] uma faixa por slide (C → S) com as cartas e o motivo; penúltimo: a carta coringa; último: comente a sua tier + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C24",
@@ -855,7 +1286,8 @@
       "poster": "frames/opuscar/17_sketchnote.jpg",
       "descricao": "Um tema grande aberto em galhos, um galho por slide, desenhado como anotação de caderno.",
       "bom_para": "Resumir um assunto amplo (curso, livro, ferramenta) em uma página que dá vontade de salvar.",
-      "prompt": "Quero um CARROSSEL MAPA MENTAL EM SKETCHNOTE (C24, formato mapa mental, visual: Opuscar Sketchnote (17 sketchnote: caneta preta, ícones à mão, marca-texto); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o tema no centro + \"tudo o que importa em 1 mapa\"; 2–[Nº-2] um galho por slide com 3 folhas; penúltimo: o mapa inteiro montado; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL MAPA MENTAL EM SKETCHNOTE (C24, formato mapa mental, visual: Opuscar Sketchnote (17 sketchnote: caneta preta, ícones à mão, marca-texto); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o tema no centro + \"tudo o que importa em 1 mapa\"; 2–[Nº-2] um galho por slide com 3 folhas; penúltimo: o mapa inteiro montado; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C25",
@@ -879,7 +1311,8 @@
       "poster": "frames/opuscar/94_dataviz_still-styleframe.jpg",
       "descricao": "Um número que surpreende quebrado em barras e fatias, com fonte embaixo de cada dado.",
       "bom_para": "Preço, economia, tempo ganho, dados de pesquisa: quando o número é a notícia.",
-      "prompt": "Quero um CARROSSEL QUANTO CUSTA? EM INFOGRÁFICO DE DADOS (C25, formato números e custos, visual: Opuscar Dataviz (94 dataviz: barras limpas, números grandes, legenda fina); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número final gigante sem explicação; 2–[Nº-2] de onde ele vem, uma barra/fatia por slide, com fonte; penúltimo: o que isso significa para você; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL QUANTO CUSTA? EM INFOGRÁFICO DE DADOS (C25, formato números e custos, visual: Opuscar Dataviz (94 dataviz: barras limpas, números grandes, legenda fina); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número final gigante sem explicação; 2–[Nº-2] de onde ele vem, uma barra/fatia por slide, com fonte; penúltimo: o que isso significa para você; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C26",
@@ -903,7 +1336,8 @@
       "poster": "frames/opuscar/82_glass-product.jpg",
       "descricao": "Cada ferramenta grátis aparece como um objeto de vitrine, com etiqueta de preço riscada.",
       "bom_para": "Listas de apps, sites e projetos grátis que viram \"kit\" do seguidor.",
-      "prompt": "Quero um CARROSSEL KIT GRÁTIS EM VITRINE DE VIDRO (C26, formato lista de ferramentas, visual: Opuscar Glass product (82 glass-product: objetos de vidro, reflexos, fundo limpo); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"N ferramentas que custam R$ 0\"; 2–[Nº-2] uma ferramenta por slide: o que faz + para quem + preço riscado; penúltimo: a mais subestimada; último: comenta KIT para receber os links + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL KIT GRÁTIS EM VITRINE DE VIDRO (C26, formato lista de ferramentas, visual: Opuscar Glass product (82 glass-product: objetos de vidro, reflexos, fundo limpo); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"N ferramentas que custam R$ 0\"; 2–[Nº-2] uma ferramenta por slide: o que faz + para quem + preço riscado; penúltimo: a mais subestimada; último: comenta KIT para receber os links + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C27",
@@ -927,7 +1361,8 @@
       "poster": "frames/opuscar/36_swiss-motion_still-styleframe.jpg",
       "descricao": "Prós à esquerda, contras à direita, numa grade suíça de alto contraste; no fim, o veredito.",
       "bom_para": "Decidir se vale a pena: assinar, trocar de app, usar IA para X.",
-      "prompt": "Quero um CARROSSEL PRÓS E CONTRAS EM PÔSTER SUÍÇO (C27, formato prós e contras, visual: Opuscar Swiss motion (36 swiss-motion: grade rígida, vermelho e preto, tipografia grande); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"vale a pena X? fiz as contas\"; 2–[Nº-2] um pró e um contra por slide, com peso; penúltimo: o placar; último: veredito + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PRÓS E CONTRAS EM PÔSTER SUÍÇO (C27, formato prós e contras, visual: Opuscar Swiss motion (36 swiss-motion: grade rígida, vermelho e preto, tipografia grande); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"vale a pena X? fiz as contas\"; 2–[Nº-2] um pró e um contra por slide, com peso; penúltimo: o placar; último: veredito + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C28",
@@ -951,7 +1386,8 @@
       "poster": "frames/opuscar/60_microgame.jpg",
       "descricao": "Uma pergunta por slide com 3 alternativas, e a resposta no slide seguinte, como fase de jogo.",
       "bom_para": "Engajamento e comentários: testar o que o público sabe sobre tecnologia.",
-      "prompt": "Quero um CARROSSEL QUIZ \"ADIVINHE\" EM MICROGAME PIXEL (C28, formato quiz, visual: Opuscar Microgame (60 microgame: tela de jogo pixel, vidas, pontuação); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"só 1 em 10 acerta tudo\"; 2–[Nº-2] pergunta → resposta alternando; penúltimo: a pegadinha; último: comente quantas acertou + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL QUIZ \"ADIVINHE\" EM MICROGAME PIXEL (C28, formato quiz, visual: Opuscar Microgame (60 microgame: tela de jogo pixel, vidas, pontuação); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"só 1 em 10 acerta tudo\"; 2–[Nº-2] pergunta → resposta alternando; penúltimo: a pegadinha; último: comente quantas acertou + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C29",
@@ -975,7 +1411,8 @@
       "poster": "frames/opuscar/01_caption-news.jpg",
       "descricao": "A notícia da semana em manchete de jornal e, em cada slide, o que muda na sua vida.",
       "bom_para": "Lançamentos, mudanças de app, leis e polêmicas de tecnologia.",
-      "prompt": "Quero um CARROSSEL NOTÍCIA EXPLICADA EM JORNAL (C29, formato notícia explicada, visual: Opuscar Caption news (01 caption-news: manchete, tarja, papel de jornal); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: a manchete; 2 o que aconteceu em 1 frase; 3–[Nº-2] o que muda para você, um efeito por slide; penúltimo: o que fazer agora; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL NOTÍCIA EXPLICADA EM JORNAL (C29, formato notícia explicada, visual: Opuscar Caption news (01 caption-news: manchete, tarja, papel de jornal); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: a manchete; 2 o que aconteceu em 1 frase; 3–[Nº-2] o que muda para você, um efeito por slide; penúltimo: o que fazer agora; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C30",
@@ -999,7 +1436,8 @@
       "poster": "frames/opuscar/28_risograph.jpg",
       "descricao": "Um calendário de desafio: um dia por slide com uma tarefa pequena e o ganho do dia.",
       "bom_para": "Criar hábito: aprender IA, organizar o PC, sair do celular.",
-      "prompt": "Quero um CARROSSEL DESAFIO DE 7 DIAS EM RISOGRAFIA (C30, formato desafio, visual: Opuscar Risograph (28 risograph: duas cores sobrepostas, granulado, papel); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"7 dias para X\"; 2–8 um dia por slide (tarefa de 5 min + ganho); penúltimo: o antes e depois; último: comente EU TOPO + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL DESAFIO DE 7 DIAS EM RISOGRAFIA (C30, formato desafio, visual: Opuscar Risograph (28 risograph: duas cores sobrepostas, granulado, papel); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"7 dias para X\"; 2–8 um dia por slide (tarefa de 5 min + ganho); penúltimo: o antes e depois; último: comente EU TOPO + salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C31",
@@ -1023,7 +1461,8 @@
       "poster": "frames/opuscar/69_hologram-hud_still-styleframe.jpg",
       "descricao": "Previsões com base em dados, cada uma num painel de HUD com nível de certeza.",
       "bom_para": "Temas de futuro (IA, trabalho, dinheiro) com tom de documentário, não de alarme.",
-      "prompt": "Quero um CARROSSEL PREVISÃO 2030 EM HUD HOLOGRÁFICO (C31, formato previsão de futuro, visual: Opuscar Hologram HUD (69 hologram-hud: linhas ciano, painéis flutuantes, brilho); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"em 2030, isso vai sumir\"; 2–[Nº-2] uma previsão por slide com fonte e % de certeza; penúltimo: o que não muda; último: o que você faz hoje + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL PREVISÃO 2030 EM HUD HOLOGRÁFICO (C31, formato previsão de futuro, visual: Opuscar Hologram HUD (69 hologram-hud: linhas ciano, painéis flutuantes, brilho); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"em 2030, isso vai sumir\"; 2–[Nº-2] uma previsão por slide com fonte e % de certeza; penúltimo: o que não muda; último: o que você faz hoje + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C32",
@@ -1047,7 +1486,8 @@
       "poster": "frames/opuscar/91_security-xray.jpg",
       "descricao": "Um produto ou app \"passado no raio-x\": cada slide revela uma peça escondida e o que ela faz.",
       "bom_para": "\"Como funciona\" de apps, golpes, aparelhos e algoritmos.",
-      "prompt": "Quero um CARROSSEL POR DENTRO EM RAIO-X (C32, formato bastidores / como funciona, visual: Opuscar Security x-ray (91 security-xray: objeto em raio-x azul, peças reveladas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"o que tem dentro do X\"; 2–[Nº-2] uma camada por slide, de fora para dentro; penúltimo: a peça que ninguém vê; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL POR DENTRO EM RAIO-X (C32, formato bastidores / como funciona, visual: Opuscar Security x-ray (91 security-xray: objeto em raio-x azul, peças reveladas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: \"o que tem dentro do X\"; 2–[Nº-2] uma camada por slide, de fora para dentro; penúltimo: a peça que ninguém vê; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C33",
@@ -1071,7 +1511,8 @@
       "poster": "frames/opuscar/97_transit-map.jpg",
       "descricao": "Um caminho de aprendizado ou processo como linha de metrô: cada estação é uma etapa.",
       "bom_para": "Trilhas de estudo, carreira, processo de compra, do zero ao primeiro resultado.",
-      "prompt": "Quero um CARROSSEL JORNADA EM MAPA DE METRÔ (C33, formato jornada / roteiro, visual: Opuscar Transit map (97 transit-map: linhas coloridas, estações, legenda); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o mapa inteiro \"do zero a X\"; 2–[Nº-2] uma estação por slide (o que fazer + tempo); penúltimo: a baldeação (atalho); último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL JORNADA EM MAPA DE METRÔ (C33, formato jornada / roteiro, visual: Opuscar Transit map (97 transit-map: linhas coloridas, estações, legenda); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o mapa inteiro \"do zero a X\"; 2–[Nº-2] uma estação por slide (o que fazer + tempo); penúltimo: a baldeação (atalho); último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C34",
@@ -1095,7 +1536,8 @@
       "poster": "frames/opuscar/29_halftone-dossier.jpg",
       "descricao": "Um caso investigado como dossiê: ficha, provas, carimbo de \"confirmado\" ou \"falso\".",
       "bom_para": "Golpes, fake news, histórias curiosas de empresas e de tecnologia.",
-      "prompt": "Quero um CARROSSEL DOSSIÊ INVESTIGATIVO EM RETÍCULA (C34, formato investigação, visual: Opuscar Halftone dossier (29 halftone-dossier: fotos em retícula, carimbos, fichas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o carimbo CASO ABERTO; 2–[Nº-2] uma prova por slide com fonte; penúltimo: o veredito carimbado; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL DOSSIÊ INVESTIGATIVO EM RETÍCULA (C34, formato investigação, visual: Opuscar Halftone dossier (29 halftone-dossier: fotos em retícula, carimbos, fichas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o carimbo CASO ABERTO; 2–[Nº-2] uma prova por slide com fonte; penúltimo: o veredito carimbado; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C35",
@@ -1119,7 +1561,8 @@
       "poster": "frames/opuscar/34_pop-art.jpg",
       "descricao": "Uma fórmula como receita: ingredientes (ferramentas) e modo de fazer, em pop-art colorido.",
       "bom_para": "Prompts, automações e combinações de apps que viram \"receita\".",
-      "prompt": "Quero um CARROSSEL RECEITA EM POP-ART (C35, formato receita / fórmula, visual: Opuscar Pop art (34 pop-art: retícula, cores primárias, balões); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o prato pronto (resultado); 2 ingredientes; 3–[Nº-2] modo de fazer, um passo por slide; penúltimo: o tempero secreto; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL RECEITA EM POP-ART (C35, formato receita / fórmula, visual: Opuscar Pop art (34 pop-art: retícula, cores primárias, balões); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o prato pronto (resultado); 2 ingredientes; 3–[Nº-2] modo de fazer, um passo por slide; penúltimo: o tempero secreto; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C36",
@@ -1143,7 +1586,8 @@
       "poster": "frames/opuscar/38_art-deco.jpg",
       "descricao": "Um único número que impressiona, contado em capítulos elegantes até a revelação.",
       "bom_para": "Recordes, marcos e dados históricos de tecnologia e empresas.",
-      "prompt": "Quero um CARROSSEL UM NÚMERO GIGANTE EM ART DÉCO (C36, formato um número, visual: Opuscar Art deco (38 art-deco: dourado, simetria, linhas finas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número gigante dourado; 2–[Nº-2] um capítulo por slide até entender o número; penúltimo: comparação que dá escala; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar."
+      "prompt": "Quero um CARROSSEL UM NÚMERO GIGANTE EM ART DÉCO (C36, formato um número, visual: Opuscar Art deco (38 art-deco: dourado, simetria, linhas finas); skill ig-carousel-planner) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nEstrutura sugerida: 1 gancho: o número gigante dourado; 2–[Nº-2] um capítulo por slide até entender o número; penúltimo: comparação que dá escala; último: salvar + CTA.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada (nada de \"salva\" ou \"comenta\" ali); pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nProduza no visual indicado, siga o CLAUDE.md do projeto e pare na prévia (mosaico) para eu aprovar antes de enviar.",
+      "motor": "carrossel"
     },
     {
       "id": "C37",
@@ -1180,7 +1624,8 @@
       "descricao": "Listicle de erros/regras no padrão-base: capa tipográfica, papel e marinho alternados, numeração em etiqueta, prova em terminal, palavra-herói enorme.",
       "bom_para": "Ensinar erros, regras ou passo a passo para salvar e comentar.",
       "entrega": "estático",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C37 \"Editorial \"os 5 erros\" (padrão-base)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/04-cinco-erros-skill.jpg` e acervo 101 em `assets/acervo/todos/101-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"04 · A skill: o processo vira um comando\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [TEMA, ex.: os 5 erros de quem começa com IA]\nPúblico: [QUEM VAI LER]\nO que a pessoa deve fazer no fim: [SALVAR / COMENTAR PALAVRA]\nEntrega: estático (PNG). Capa tipográfica.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C37 \"Editorial \"os 5 erros\" (padrão-base)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/04-cinco-erros-skill.jpg` e acervo 101 em `assets/acervo/todos/101-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"04 · A skill: o processo vira um comando\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [TEMA, ex.: os 5 erros de quem começa com IA]\nPúblico: [QUEM VAI LER]\nO que a pessoa deve fazer no fim: [SALVAR / COMENTAR PALAVRA]\nEntrega: estático (PNG). Capa tipográfica.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C38",
@@ -1218,7 +1663,8 @@
       "descricao": "Editorial de 10: capa fotográfica, oito cartões iguais em estrutura (círculo numerado, cartão, 3 frases com fios, barra laranja de veredito) e CTA fotográfico.",
       "bom_para": "Ensinar 6 a 8 variações nomeadas de uma mesma coisa (layouts, fórmulas, ganchos).",
       "entrega": "estático + vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C38 \"Layouts de capa (capa foto + 8 cartões + CTA)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-layouts-capa.jpg` e acervo 102 em `assets/acervo/todos/102-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Layouts de carrossel pra roubar · com o seu rosto\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [O QUE TEM 8 VARIAÇÕES COM NOME]\nAs variações (nome · frase de uso · veredito): [LISTA, ou \"você escreve\"]\nFotos: [MINHAS FOTOS EM assets/identidade/ ou \"fotos livres\"]\nCTA: comenta [PALAVRA]\nEntrega: A) estático e B) vivo com quadro 0 = PNG.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C38 \"Layouts de capa (capa foto + 8 cartões + CTA)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-layouts-capa.jpg` e acervo 102 em `assets/acervo/todos/102-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Layouts de carrossel pra roubar · com o seu rosto\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [O QUE TEM 8 VARIAÇÕES COM NOME]\nAs variações (nome · frase de uso · veredito): [LISTA, ou \"você escreve\"]\nFotos: [MINHAS FOTOS EM assets/identidade/ ou \"fotos livres\"]\nCTA: comenta [PALAVRA]\nEntrega: A) estático e B) vivo com quadro 0 = PNG.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C39",
@@ -1252,7 +1698,8 @@
       "descricao": "Fundo claro atmosférico, interface densa e realista (notificações, painel, mensagens com rascunho da IA, gráficos), telemetria em mono e uma trajetória contínua que atravessa os slides.",
       "bom_para": "Lançar ou explicar um produto digital, app, agente ou automação.",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C39 \"Interface SaaS viva (Orbit)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-orbit.jpg` e acervo 103 em `assets/acervo/todos/103-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Orbit · o pedido que dá só o objetivo\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nProduto: [NOME] — [O QUE ELE FAZ EM 1 FRASE]\nMensagem: [FRASE-TESE]\nCTA: [EX.: comenta PALAVRA]\nMetáfora visual: [OU \"você escolhe\"]\nEntrega: vivo, 6 slides de 8 s.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C39 \"Interface SaaS viva (Orbit)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-orbit.jpg` e acervo 103 em `assets/acervo/todos/103-*`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Orbit · o pedido que dá só o objetivo\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nProduto: [NOME] — [O QUE ELE FAZ EM 1 FRASE]\nMensagem: [FRASE-TESE]\nCTA: [EX.: comenta PALAVRA]\nMetáfora visual: [OU \"você escolhe\"]\nEntrega: vivo, 6 slides de 8 s.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C40",
@@ -1281,7 +1728,8 @@
       "descricao": "Serifa display gigante sobre papel creme, mono de apoio com cursor piscando, um lacre/carimbo que sobe e bate na batida; uma cor de destaque.",
       "bom_para": "Tema cultural + IA, notícia ou lançamento com data.",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C40 \"Tipográfico vivo com carimbo (Hogwarts já tinha IA)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-hogwarts-ia.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Hogwarts já tinha IA · o mesmo pedido, agora com o CLAUDE.md\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [TEMA, ex.: série X e IA]\nData ou gancho: [DATA / FATO]\nSlides: [4 A 6]\nEntrega: vivo (STORYBOARD por batida a 120 BPM, como o exemplo da aula).\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C40 \"Tipográfico vivo com carimbo (Hogwarts já tinha IA)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-hogwarts-ia.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Hogwarts já tinha IA · o mesmo pedido, agora com o CLAUDE.md\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema: [TEMA, ex.: série X e IA]\nData ou gancho: [DATA / FATO]\nSlides: [4 A 6]\nEntrega: vivo (STORYBOARD por batida a 120 BPM, como o exemplo da aula).\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C41",
@@ -1310,7 +1758,8 @@
       "descricao": "Anúncio animado de agência: produto e ingredientes desenhados em código, tipografia pesada que queima/carimba, partículas e um elemento que atravessa de um slide pro outro.",
       "bom_para": "Lançar um produto físico, oferta ou campanha com preço.",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C41 \"Marca desenhada em código, linha de montagem (Forno Rubro)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-forno-rubro.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Forno Rubro · o pedido que escreve cada slide\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nMarca: [NOME] — [O QUE VENDE]\nCampanha/produto: [NOME + DETALHES]\nPreço/oferta: [VALOR]\nClima e cores: [EX.: quente, preto e vermelho]\nOs 6 slides (um gesto físico cada): [LISTA, ou \"você escreve\"]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C41 \"Marca desenhada em código, linha de montagem (Forno Rubro)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/02-forno-rubro.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Forno Rubro · o pedido que escreve cada slide\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nMarca: [NOME] — [O QUE VENDE]\nCampanha/produto: [NOME + DETALHES]\nPreço/oferta: [VALOR]\nClima e cores: [EX.: quente, preto e vermelho]\nOs 6 slides (um gesto físico cada): [LISTA, ou \"você escreve\"]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C42",
@@ -1339,7 +1788,8 @@
       "descricao": "Logo, cores e capturas reais do site (Playwright); um único contêiner muda de forma em todo slide e atravessa de um pro outro, com cursor conduzindo; fundo neutro quente.",
       "bom_para": "Tutorial + propaganda de uma ferramenta, app ou repositório real.",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C42 \"Produto real, contêiner que nunca corta (Notion)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/03-notion.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Notion · o site do produto como referência\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nProduto: [NOME] ([LINK DO SITE OU REPOSITÓRIO])\nO que o carrossel ensina: [EM 1 FRASE]\nOs 5 estados do contêiner: [LISTA, ou \"você escreve\"]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C42 \"Produto real, contêiner que nunca corta (Notion)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/03-notion.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"Notion · o site do produto como referência\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nProduto: [NOME] ([LINK DO SITE OU REPOSITÓRIO])\nO que o carrossel ensina: [EM 1 FRASE]\nOs 5 estados do contêiner: [LISTA, ou \"você escreve\"]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C43",
@@ -1368,7 +1818,8 @@
       "descricao": "A referência (desenho, post ou vídeo) manda no traço, paleta e objetos; o guia de estilo em texto separa inspiração de cópia.",
       "bom_para": "Quando você tem um visual que admira e quer o seu conteúdo nele.",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C43 \"Referência de design (doodle)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/03-doodle-hogwarts.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"O doodle de Hogwarts · a referência é um desenho\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nReferência: [LINK OU CAMINHO DA REFERÊNCIA]\nTema: [TEMA]\nSlides: [4 A 6]\nEntrega: vivo.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C43 \"Referência de design (doodle)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/03-doodle-hogwarts.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"O doodle de Hogwarts · a referência é um desenho\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nReferência: [LINK OU CAMINHO DA REFERÊNCIA]\nTema: [TEMA]\nSlides: [4 A 6]\nEntrega: vivo.\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C44",
@@ -1397,7 +1848,8 @@
       "descricao": "Lançamento de marca premium: escuro, dourado, tipografia condensada enorme; produto que flutua, gira 360°, explode em peças e se monta (3D do Motor3D em three.js).",
       "bom_para": "Lançar produto físico, gadget ou coleção com cara de campanha.",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C44 \"Produto premium com 3D (NOX)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-nox.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"NOX · Coleção Eclipse · produto e 3D gerados antes do código\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nMarca/produto: [NOME] — [PEÇAS]\nCampanha: [NOME DO DROP] · data: [DATA]\nClima e cores: [EX.: escuro, dourado]\n3D: [PEÇA DO MOTOR3D OU \"crie com objeto-3d-realista\"]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C44 \"Produto premium com 3D (NOX)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-nox.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"NOX · Coleção Eclipse · produto e 3D gerados antes do código\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nMarca/produto: [NOME] — [PEÇAS]\nCampanha: [NOME DO DROP] · data: [DATA]\nClima e cores: [EX.: escuro, dourado]\n3D: [PEÇA DO MOTOR3D OU \"crie com objeto-3d-realista\"]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     },
     {
       "id": "C45",
@@ -1426,7 +1878,8 @@
       "descricao": "Cenário noturno cinematográfico em camadas (fundo, personagens recortados, objetos), câmera lenta flutuante, título serifado revelado pela luz, ficha de personagem para manter a consistência.",
       "bom_para": "Contar uma metáfora com personagens e cenário (história, mito, filme).",
       "entrega": "vivo",
-      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C45 \"Cinematográfico com personagens (A magia chegou)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-magia-chegou.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"A magia chegou · uma referência de motion e personagens no Higgsfield\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema e metáfora: [EX.: escola de magia = aprender IA]\nReferência de motion: [LINK, opcional]\nPersonagens: [DESCRIÇÃO VISUAL, sem nomes]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok."
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C45 \"Cinematográfico com personagens (A magia chegou)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-magia-chegou.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"A magia chegou · uma referência de motion e personagens no Higgsfield\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema e metáfora: [EX.: escola de magia = aprender IA]\nReferência de motion: [LINK, opcional]\nPersonagens: [DESCRIÇÃO VISUAL, sem nomes]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
+      "motor": "criador-carrosseis"
     }
   ]
 }

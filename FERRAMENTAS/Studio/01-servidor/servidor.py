@@ -154,6 +154,8 @@ class Studio(BaseHTTPRequestHandler):
             return N.motores_estado()
         if r == "estado":
             return N.estado()
+        if r == "estilos/validar":
+            return N.validar_estilos()
         if r == "estilos":
             return N.estilos(q.get("grupo"), q.get("busca", ""), q.get("todos") == "1")
         if r.startswith("estilo/"):
@@ -314,13 +316,15 @@ class Studio(BaseHTTPRequestHandler):
         raise Erro("rota não existe", 404)
 
 
-def _ja_no_ar(url):
-    try:
-        import urllib.request
-        with urllib.request.urlopen(url + "api/config", timeout=1.5) as r:
-            return r.status == 200
-    except Exception:
-        return False
+class _Servidor(ThreadingHTTPServer):
+    """Porta exclusiva: um segundo Studio não consegue abrir a mesma porta (no Windows o reuse deixaria)."""
+    allow_reuse_address = False
+
+    def server_bind(self):
+        import socket
+        if hasattr(socket, "SO_EXCLUSIVEADDRUSE"):
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
 
 
 def main():
@@ -333,11 +337,12 @@ def main():
     if "--porta" in sys.argv:
         porta = int(sys.argv[sys.argv.index("--porta") + 1])
     url = f"http://127.0.0.1:{porta}/"
-    if _ja_no_ar(url):  # já está rodando: só abre o navegador
+    try:  # porta ocupada = já está rodando: só abre o navegador (bind é instantâneo; testar conexão no Windows leva ~2 s)
+        srv = _Servidor(("127.0.0.1", porta), Studio)
+    except OSError:
         if "--sem-abrir" not in sys.argv:
             webbrowser.open(url)
         return
-    srv = ThreadingHTTPServer(("127.0.0.1", porta), Studio)
     N._servidor = srv
     srv.daemon_threads = True
     (N.DADOS / "servidor.url").write_text(url, encoding="utf-8")
@@ -348,7 +353,7 @@ def main():
     threading.Thread(target=N.aquecer, daemon=True).start()
     threading.Thread(target=lambda: (N.provas(), X.sistema()), daemon=True).start()
     if "--sem-abrir" not in sys.argv and N.config().get("abrir_navegador", True):
-        threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+        threading.Thread(target=webbrowser.open, args=(url,), daemon=True).start()  # porta já escuta: abre na hora
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

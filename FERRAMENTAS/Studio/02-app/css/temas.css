@@ -59,3 +59,62 @@ html[data-tema="claro"] .hero-casa h1, html[data-tema="claro"] .hero-casa p { co
 html[data-tema="claro"] .hero-casa small { color: #ede9fe; }
 html[data-tema="claro"] .hero-casa { background: radial-gradient(circle at 80% 20%, rgba(236, 72, 153, .45), transparent 40%), radial-gradient(circle at 55% 110%, rgba(139, 92, 246, .6), transparent 55%), linear-gradient(180deg, #3b2a7a, #4c1d95 70%, #6d28d9); }
 html[data-tema="claro"] .hero-casa .btn-fantasma, html[data-tema="claro"] .hero-casa .chip-txt { color: #fff; }
+
+/* ---------------- LIQUID GLASS CLARO (iOS) ----------------
+   Fundo claro com luzes pastel; superfícies de vidro branco translúcido (blur + saturação),
+   borda de luz em cima, cantos bem redondos, texto quase preto (#1c1c1e) e cinza iOS. */
+html[data-tema="ios"] {
+  --bg: #eef1f7; --card: rgba(255, 255, 255, .58); --card2: rgba(255, 255, 255, .5); --card3: rgba(255, 255, 255, .72); --campo: rgba(255, 255, 255, .7);
+  --borda: rgba(255, 255, 255, .9); --borda2: rgba(60, 60, 67, .12); --txt: #1c1c1e; --txt2: #5b5b63;
+  --menu: rgba(255, 255, 255, .5); --topo: rgba(238, 241, 247, .55); --luz: 28, 28, 30;
+  --t-roxo: #5b21b6; --t-claro: #2c2c2e; --t-ambar: #9a5b00; --t-verm: #c4161c; --t-verde: #1a7f37; --t-azul: #0a63c9; --t-rosa: #b0175f;
+  --vidro: blur(28px) saturate(185%);
+  color-scheme: light;
+}
+html[data-tema="ios"] body {
+  background:
+    radial-gradient(42vw 42vw at 6% 8%, rgba(147, 197, 253, .55), transparent 70%),
+    radial-gradient(36vw 36vw at 96% 10%, rgba(251, 207, 232, .6), transparent 70%),
+    radial-gradient(48vw 40vw at 72% 100%, rgba(196, 181, 253, .45), transparent 70%),
+    radial-gradient(30vw 30vw at 22% 92%, rgba(167, 243, 208, .45), transparent 70%),
+    linear-gradient(180deg, #f6f8fc, #eceff6);
+  background-attachment: fixed;
+}
+html[data-tema="ios"] .cartao-flat, html[data-tema="ios"] .cartao-estilo, html[data-tema="ios"] .conx, html[data-tema="ios"] .hf-card,
+html[data-tema="ios"] .modal-caixa, html[data-tema="ios"] .cx, html[data-tema="ios"] .cartao, html[data-tema="ios"] .card-proj,
+html[data-tema="ios"] .sis-card, html[data-tema="ios"] .pj-card, html[data-tema="ios"] .cartao-proj, html[data-tema="ios"] .est-card {
+  background: linear-gradient(155deg, rgba(255, 255, 255, .78), rgba(255, 255, 255, .42));
+  -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro);
+  border: 1px solid rgba(255, 255, 255, .85);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), inset 0 -1px 0 rgba(255, 255, 255, .35), 0 1px 2px rgba(15, 23, 42, .05), 0 10px 30px rgba(15, 23, 42, .08);
+  border-radius: 22px;
+}
+html[data-tema="ios"] .est-card, html[data-tema="ios"] .cartao-proj { border-radius: 16px; }
+html[data-tema="ios"] .menu {
+  background: rgba(255, 255, 255, .46); -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro);
+  border-right: 1px solid rgba(255, 255, 255, .8); box-shadow: 1px 0 0 rgba(60, 60, 67, .08), 8px 0 30px rgba(15, 23, 42, .05);
+}
+html[data-tema="ios"] .topo { background: rgba(246, 248, 252, .55); -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro); }
+html[data-tema="ios"] .menu-item.ativo { background: rgba(255, 255, 255, .85); border-color: rgba(255, 255, 255, .95); color: #000; font-weight: 600;
+  box-shadow: inset 0 1px 0 #fff, 0 4px 14px rgba(15, 23, 42, .08); }
+html[data-tema="ios"] .menu a:hover, html[data-tema="ios"] .menu button:hover { color: #000; background: rgba(255, 255, 255, .55); }
+html[data-tema="ios"] input[type=text], html[data-tema="ios"] input[type=search], html[data-tema="ios"] input[type=password], html[data-tema="ios"] input[type=number],
+html[data-tema="ios"] select, html[data-tema="ios"] textarea {
+  background: rgba(255, 255, 255, .72); border: 1px solid rgba(60, 60, 67, .14); color: var(--txt); border-radius: 12px;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, .04);
+}
+html[data-tema="ios"] .pilula, html[data-tema="ios"] .btn-mini, html[data-tema="ios"] .btn-fantasma, html[data-tema="ios"] .nr2-abas, html[data-tema="ios"] .nr2-ideias button {
+  background: rgba(255, 255, 255, .62); border: 1px solid rgba(255, 255, 255, .9); color: var(--txt);
+  -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%); box-shadow: inset 0 1px 0 #fff, 0 2px 8px rgba(15, 23, 42, .06);
+}
+html[data-tema="ios"] .btn-roxo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 6px 18px rgba(var(--roxo-rgb, 139, 92, 246), .3); }
+html[data-tema="ios"] .modal { background: rgba(240, 242, 248, .45); -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%); }
+html[data-tema="ios"] ::placeholder { color: #8e8e93; }
+html[data-tema="ios"] .hero-casa { background: linear-gradient(135deg, rgba(255, 255, 255, .7), rgba(255, 255, 255, .35)), radial-gradient(circle at 85% 15%, rgba(147, 197, 253, .7), transparent 50%), radial-gradient(circle at 10% 110%, rgba(251, 207, 232, .8), transparent 55%);
+  -webkit-backdrop-filter: var(--vidro); backdrop-filter: var(--vidro); border: 1px solid rgba(255, 255, 255, .9); }
+html[data-tema="ios"] .hero-casa h1, html[data-tema="ios"] .hero-casa p, html[data-tema="ios"] .hero-casa small { color: var(--txt); text-shadow: none; }
+html[data-tema="ios"] .hf-edit input[type=datetime-local], html[data-tema="ios"] .hf-edit select { color-scheme: light; }
+html[data-tema="ios"] .cfg-cor.ativa { border-color: #fff; box-shadow: 0 0 0 2px rgba(60, 60, 67, .25), 0 4px 12px rgba(15, 23, 42, .2); }
+html[data-tema="ios"] ::-webkit-scrollbar-thumb { background: rgba(60, 60, 67, .22); border-radius: 8px; }
+/* vidro é caro: sem blur dentro de cards pequenos repetidos (galeria fica leve) */
+html[data-tema="ios"] .est-card, html[data-tema="ios"] .pj-card, html[data-tema="ios"] .cartao-proj { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(255, 255, 255, .7); }

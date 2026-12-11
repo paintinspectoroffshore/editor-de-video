@@ -614,3 +614,85 @@ input[type=color] { width: 44px; height: 30px; padding: 0; border: 1px solid var
 .hf-pronto img, .hf-pronto-sem { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; background: #111; display: grid; place-items: center; }
 .hf-pronto-n { font-size: 12px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hf-pronto small { font-size: 11px; color: var(--txt2); }
+
+/* Lightbox maior + card do Atlas abre ampliado (11/12) */
+.modal { backdrop-filter: blur(4px); }
+.modal-caixa { max-width: min(94vw, 620px); } .modal-caixa video, .modal-caixa img { max-height: 86vh; }
+.modal-caixa.largo { max-width: min(94vw, 1400px); } .modal-caixa.largo video { width: 100%; }
+.atlas-midia { cursor: zoom-in; }
+.atlas-zoom { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; background: rgba(0,0,0,.6); color: #fff; opacity: 0; transition: opacity .15s; pointer-events: none; }
+.atlas-midia:hover .atlas-zoom { opacity: 1; }
+
+/* Novo reel clean: tema → estilo → barra → Criar */
+.nr2 { display: flex; flex-direction: column; gap: 12px; max-width: 1100px; transition: outline-color .15s; outline: 2px dashed transparent; outline-offset: 4px; }
+.nr2.arrasto { outline-color: var(--roxo); }
+.nr2 h2 { margin: 0; }
+.nr2-tema { width: 100%; font: 500 17px/1.45 inherit; padding: 14px 16px; border-radius: 14px; resize: vertical; min-height: 64px; }
+.nr2-ideias { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -4px; }
+.nr2-ideias button { border: 0; background: rgba(var(--luz), .05); color: var(--txt2); border-radius: 999px; padding: 4px 10px; font-size: 12px; }
+.nr2-ideias button:hover { color: var(--txt); background: rgba(var(--luz), .1); }
+.nr2-rot { display: flex; align-items: baseline; gap: 10px; margin-top: 6px; } .nr2-rot strong { font-size: 14px; } .nr2-rot small { color: var(--txt2); font-size: 12px; display: inline-flex; align-items: center; gap: 3px; }
+.nr2-estilos { display: flex; gap: 10px; overflow-x: auto; padding: 2px 2px 10px; scroll-snap-type: x proximity; }
+.nr2-estilos .est-card { position: relative; width: 104px; cursor: pointer; scroll-snap-align: start; transition: transform .15s, border-color .15s; }
+.nr2-estilos .est-card:hover { transform: translateY(-2px); border-color: var(--borda); }
+.nr2-estilos .est-card[aria-checked=true] { border-color: var(--roxo); box-shadow: 0 0 0 2px var(--roxo); }
+.nr2-estilos .est-card[aria-checked=true]::after { content: '✓'; position: absolute; top: 6px; left: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); color: #fff; font-size: 12px; display: grid; place-items: center; z-index: 3; }
+.nr2-estilos .est-card span { font-size: 11.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.est-zoom { position: absolute; top: 6px; right: 6px; z-index: 3; width: 26px; height: 26px; padding: 0; display: grid; place-items: center; border: 0; border-radius: 7px; background: rgba(0,0,0,.65); color: #fff; opacity: 0; transition: opacity .15s; cursor: zoom-in; }
+.est-card:hover .est-zoom, .est-zoom:focus-visible { opacity: 1; }
+.nr2-barra { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid var(--borda2); }
+.nr2-seg { display: inline-flex; background: var(--card2); border: 1px solid var(--borda2); border-radius: 10px; padding: 3px; }
+.nr2-seg button { border: 0; background: transparent; color: var(--txt2); padding: 6px 11px; border-radius: 7px; font-size: 13px; }
+.nr2-seg button.ativa { background: var(--roxo); color: #fff; }
+.nr2-sel { width: auto; flex: none; background: var(--card2); color: var(--txt); border: 1px solid var(--borda2); border-radius: 10px; padding: 8px 10px; font: inherit; font-size: 13px; }
+.nr2-anexar { display: inline-flex; align-items: center; gap: 5px; }
+.nr2-anexo { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 4px 6px 4px 10px; border-radius: 999px; background: var(--card2); border: 1px solid var(--borda2); max-width: 320px; }
+.nr2-anexo[hidden] { display: none; } .nr2-anexo b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; } .nr2-anexo small { color: var(--txt2); white-space: nowrap; }
+.nr2-esp { flex: 1; }
+.nr2-criar { padding: 10px 22px; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+.nr2-criar:disabled { opacity: .45; cursor: not-allowed; }
+.nr2-mais summary { cursor: pointer; color: var(--txt2); font-size: 12.5px; width: max-content; }
+.nr2-mais summary:hover { color: var(--txt); }
+.nr2-mais-c { display: grid; gap: 12px; margin-top: 12px; }
+.nr2-mais-c label { display: grid; gap: 5px; } .nr2-mais-c label span, .nr2-lbl { font-size: 12px; color: var(--txt2); display: block; margin-bottom: 5px; }
+
+/* motor do card (11/12/2026) */
+.cartao-motor { display: block; margin-top: 2px; opacity: .7; font-size: 11px; }
+
+/* ---------- capa temática (card sem imagem/vídeo): tema escrito, cor da família ---------- */
+.capa-tema { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 12px; overflow: hidden;
+  background: radial-gradient(120% 70% at 100% 0%, var(--ct-b), transparent 60%), linear-gradient(160deg, var(--ct-a), color-mix(in srgb, var(--ct-a) 60%, #fff)); color: var(--ct-t); }
+.capa-tema::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 23px, rgba(0, 0, 0, .06) 23px 24px); }
+.capa-tema .ct-sel { position: absolute; top: 12px; left: 12px; width: 34px; height: 34px; border-radius: 50%; background: var(--ct-b); opacity: .9; box-shadow: 0 0 0 6px color-mix(in srgb, var(--ct-b) 30%, transparent); }
+.capa-tema strong { position: relative; font-size: clamp(14px, 1.35vw, 19px); line-height: 1.08; font-weight: 800; letter-spacing: -.01em; text-transform: lowercase; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.capa-tema small { position: relative; font-size: 10.5px; font-weight: 600; opacity: .75; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.est-card .capa-tema { position: relative; aspect-ratio: 9 / 16; padding: 8px; } .est-card .capa-tema strong { font-size: 13px; }
+
+/* Seus reels com capa */
+.cartao-proj.com-capa { display: grid; grid-template-columns: 54px 1fr auto; padding: 8px 12px 8px 8px; }
+.cp-capa { position: relative; width: 54px; aspect-ratio: 9 / 16; border-radius: 8px; overflow: hidden; cursor: pointer; background: var(--card3); }
+.cp-capa > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cp-capa .capa-tema { padding: 5px; gap: 2px; } .cp-capa .capa-tema strong { font-size: 8.5px; -webkit-line-clamp: 5; } .cp-capa .capa-tema small, .cp-capa .ct-sel { display: none; }
+
+/* galeria de estilos do Reel: abas + busca + selos */
+.nr2-filtro { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; flex-wrap: wrap; }
+.nr2-abas { display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; background: var(--card2); border: 1px solid var(--borda2); }
+.nr2-abas button { border: 0; background: none; padding: 5px 12px; border-radius: 999px; font-size: 12.5px; color: var(--txt2); display: inline-flex; gap: 6px; align-items: center; }
+.nr2-abas button small { font-size: 10.5px; opacity: .7; }
+.nr2-abas button.ativa { background: var(--roxo); color: #fff; }
+.nr2-busca { flex: 1; min-width: 180px; max-width: 320px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--borda2); background: var(--campo); font-size: 12.5px; }
+.est-viab { position: absolute; top: 5px; right: 5px; z-index: 2; font-style: normal; font-size: 10px; line-height: 1; padding: 3px; border-radius: 999px; background: rgba(0, 0, 0, .55); }
+.est-card.so-poster img { transition: transform 6s ease-out; transform-origin: 50% 40%; }
+.est-card.so-poster:hover img { transform: scale(1.18) translateY(-3%); }
+
+/* ---------- Configurações compactas: colunas de altura natural, sem espaço vazio ---------- */
+.cfg-cards { display: block; columns: 3 300px; column-gap: 12px; }
+.cfg-cards .cartao-flat { break-inside: avoid; height: auto; margin: 0 0 12px; padding: 12px 14px; gap: 6px; display: flex; }
+.cfg-cards .cartao-flat h2 { font-size: 14px; margin: 0 0 2px; }
+.cfg-cards .campo { margin: 0; gap: 3px; } .cfg-cards .campo > span { font-size: 12px; }
+.cfg-cards select, .cfg-cards input[type=text] { padding: 6px 10px; font-size: 13px; }
+.cfg-cards .chave.linha { padding: 3px 0; font-size: 13px; }
+.cfg-cards .cfg-dica { font-size: 11.5px; margin-top: 0; }
+.cfg-cards .cartao-flat > .cfg-linha:last-child, .cfg-cards .cartao-flat > .btn-mini.perigo { margin-top: 4px; }
+.cfg-cards .perfil-linha { padding: 4px 0; font-size: 13px; }
+.cfg-grade .cfg-barra { margin: 4px 0 12px; }

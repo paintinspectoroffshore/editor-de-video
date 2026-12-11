@@ -21,13 +21,7 @@
         catch (e) { XG.toast(e.message, 'erro', 8000); }
       }
 
-      function capa(p) {
-        if (p.video) return h('img', { src: XG.miniatura(p.video), alt: '', loading: 'lazy' });
-        if (p.slides && p.slides[0]) return h('img', { src: XG.midia(p.slides[0]), alt: '', loading: 'lazy' });
-        const img = p.mosaico || (p.final && /\.(jpe?g|png|webp)$/i.test(p.final) ? p.final : null);
-        if (img) return h('img', { src: XG.midia(img), alt: '', loading: 'lazy', class: 'inteira' });
-        return h('div', { class: 'ph' }, (p.slug || '?').slice(0, 2).toUpperCase());
-      }
+      const capa = XG.capaProjeto;
 
       function pintar() {
         XG.limpar(grade);

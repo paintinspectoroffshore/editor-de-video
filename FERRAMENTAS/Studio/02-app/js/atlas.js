@@ -10,7 +10,8 @@
     const video = h('video', { muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(it.poster) || null, 'aria-label': 'Vídeo: ' + it.nome });
     video.muted = true;
     video.dataset.src = XG.midia(it.video) || '';
-    video.addEventListener('click', () => { video.dataset.pausado = video.paused ? '' : '1'; if (video.paused) video.play().catch(() => {}); else video.pause(); });
+    // clique no vídeo = abre ampliado (o laço do card continua)
+    video.addEventListener('click', () => { if (it.video) XG.tocar(it.video, it.nome + (it.estilo ? ' · ' + it.estilo : ''), false, true); });
     const res = String(it.formato_txt || '').split(',')[0];
     const copiar = h('button', { type: 'button', class: 'btn-fantasma', title: 'Copia o comando para colar no Claude Code' }, XG.ico('copy', 14), ' Copiar');
     const enviar = h('button', { type: 'button', class: 'btn-roxo', title: 'Manda o pedido direto ao Claude Code' }, 'Usar este estilo');
@@ -20,7 +21,7 @@
     enviar.onclick = () => ctx.enviar(it, enviar);
     editar.onclick = () => ctx.personalizar(it);
     const card = h('article', { class: 'atlas-card' },
-      h('div', { class: 'atlas-midia' }, video, h('span', { class: 'atlas-num' }, num)),
+      h('div', { class: 'atlas-midia', title: 'Clique para ampliar' }, video, h('span', { class: 'atlas-num' }, num), h('span', { class: 'atlas-zoom', 'aria-hidden': 'true' }, XG.ico('expand', 14) || '⤢')),
       h('div', { class: 'atlas-corpo' },
         h('h3', null, it.nome),
         h('p', { class: 'atlas-estilo' }, it.estilo || it.familia),

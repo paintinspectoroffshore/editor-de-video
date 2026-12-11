@@ -398,5 +398,15 @@
     "titulo": "Analogias didáticas",
     "descricao": "Explica conceito técnico para criança de 10 anos com analogia, exemplo e limite.",
     "categoria": "Roteiro"
+  },
+  "poster104": {
+    "titulo": "Pôster suíço 104",
+    "descricao": "Estilo 104: círculo vermelho, recorte P&B, texto cinético; movimento suave e lento.",
+    "categoria": "Vídeo"
+  },
+  "openmontage": {
+    "titulo": "OpenMontage",
+    "descricao": "4 estilos por json (flat, gráficos, terminal, fotos com partículas) e 13 linhas de produção do OpenMontage.",
+    "categoria": "Vídeo"
   }
 }

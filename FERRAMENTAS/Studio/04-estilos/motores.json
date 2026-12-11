@@ -1,0 +1,306 @@
+{
+  "_leia": "Motores do X-GO Studio: cada card de estilos.json aponta para um motor (campo 'motor'). O servidor injeta a ficha do motor no pedido ao Claude e grava PROJETO.json na pasta nova. Manual: 05-docs/00-MANUAL-DO-AGENTE.md.",
+  "motores": {
+    "quadro": {
+      "nome": "Quadro branco (padrão 01)",
+      "tecnologia": "Remotion · composição Quadro (FERRAMENTAS/Remotion/src)",
+      "skill": "quadro",
+      "serve_para": "Explicar qualquer tema com quadro branco filmado, fotos recortadas, setas finas e câmera contínua. É o padrão quando ninguém escolhe estilo.",
+      "referencia": [
+        "VIDEOS PRONTOS/123-blockchain-caderno.mp4",
+        "REFERÊNCIAS/CATALOGO/87_documentario-02/DNA.md",
+        "REFERÊNCIAS/QUADRO-COLINHA.md"
+      ],
+      "modelo_projeto": "00-SISTEMA/templates/padrao01_montar.py",
+      "comandos": [
+        "padrao01.py novo <slug>",
+        "padrao01.py voz <slug>",
+        "fotos.py / recortar.py / memes.py",
+        "padrao01.py previa <slug>",
+        "padrao01.py entrega <slug>"
+      ],
+      "validar": "mosaico previa/_MOSAICO.jpg + ritmo.py (roda no entrega) + npx tsc --noEmit",
+      "formato": "9:16"
+    },
+    "vox": {
+      "nome": "Papel rasgado (Vox)",
+      "tecnologia": "Remotion · Quadro com recortes de papel",
+      "skill": "vox-director",
+      "serve_para": "Documentário de colagem de papel (variante 01-D).",
+      "referencia": [
+        "REFERÊNCIAS/RITMO.md",
+        ".claude/skills/vox-director/SKILL.md"
+      ],
+      "modelo_projeto": "00-SISTEMA/templates/padrao01_montar.py",
+      "comandos": [
+        "padrao01.py novo <slug>",
+        "padrao01.py voz/previa/entrega <slug>"
+      ],
+      "validar": "mosaico + ritmo.py",
+      "formato": "9:16"
+    },
+    "repo": {
+      "nome": "Repositório GitHub (01-R)",
+      "tecnologia": "Remotion · Quadro + prints reais (captura/capturar.mjs)",
+      "skill": "quadro",
+      "serve_para": "Apresentar um projeto do GitHub com prints e CTA 'comenta NOME' com link no Direct.",
+      "referencia": [
+        "VIDEOS PRONTOS/100-excalidraw-diagramas.mp4"
+      ],
+      "modelo_projeto": "repo_video.py gerar",
+      "comandos": [
+        "repo_video.py gerar <lote> <slug> (cabeçalho do script explica o lote)",
+        "padrao01.py previa/entrega <slug>"
+      ],
+      "validar": "mosaico + link.txt na pasta",
+      "formato": "9:16"
+    },
+    "colagem": {
+      "nome": "Colagem vintage (102)",
+      "tecnologia": "Remotion · composição Colagem (+ colagem.py)",
+      "skill": "quadro",
+      "serve_para": "Colagem vintage com etiquetas de código (ciência, comportamento, história).",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/102_papel-vintage-colagem-codigo/",
+        "VIDEOS PRONTOS/95-paradoxo-escolha.mp4"
+      ],
+      "modelo_projeto": "montar.py do projeto do vídeo 95",
+      "comandos": [
+        "padrao01.py novo <slug>",
+        "colagem.py",
+        "padrao01.py previa/entrega <slug>"
+      ],
+      "validar": "mosaico + dissecar.py conferir <mp4> REFERÊNCIAS/CATALOGO/102_*",
+      "formato": "9:16"
+    },
+    "isometrico": {
+      "nome": "Isométrico editorial (103)",
+      "tecnologia": "Remotion · composição Isometrico",
+      "skill": "quadro",
+      "serve_para": "Negócios e processos em maquete isométrica com câmera passeando.",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/103_editorial-isometrico-selecao/BIBLIOTECA/LEIA.md",
+        "VIDEOS PRONTOS/151-psicologia-reversa-ia.mp4"
+      ],
+      "modelo_projeto": "isometrico.py novo",
+      "comandos": [
+        "isometrico.py novo <slug>",
+        "isometrico.py voz <slug>",
+        "isometrico.py previa <slug>",
+        "isometrico.py entrega <slug>"
+      ],
+      "validar": "mosaico + dissecar.py conferir",
+      "formato": "9:16"
+    },
+    "poster104": {
+      "nome": "Pôster suíço (104)",
+      "tecnologia": "Remotion · composição Poster104 + biblioteca poster104.py",
+      "skill": "poster104",
+      "serve_para": "Ciência e conceitos fortes: círculo vermelho, figura P&B recortada, texto fino/negrito, movimento suave e lento.",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md",
+        "VIDEOS PRONTOS/158-buraco-negro-poster.mp4"
+      ],
+      "modelo_projeto": "PROJETOS/11-12-2026_buraco-negro-poster/montar.py",
+      "comandos": [
+        "poster104.py novo <slug>",
+        "padrao01.py voz <slug>",
+        "poster104.py previa <slug>",
+        "poster104.py entrega <slug>"
+      ],
+      "validar": "poster104.py entrega já roda dissecar.py conferir (trava em cor/luz/cenas)",
+      "formato": "9:16"
+    },
+    "estilos10": {
+      "nome": "Estilos 105–114",
+      "tecnologia": "Remotion · composição Estilos10 (estilos10.py)",
+      "skill": "quadro",
+      "serve_para": "10 visuais prontos num motor só (tipografia, blueprint, terminal, jornal, brutalismo, SaaS, infográfico, riso, metrô, chat).",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md",
+        "REFERÊNCIAS/CATALOGO/_ESTILOS10/demos/<id>.mp4"
+      ],
+      "modelo_projeto": "estilos10.py novo <slug> <id>",
+      "comandos": [
+        "estilos10.py novo <slug> <id>",
+        "padrao01.py voz <slug>",
+        "estilos10.py previa/entrega <slug>"
+      ],
+      "validar": "mosaico + npx tsc --noEmit (motor.mjs nunca em paralelo)",
+      "formato": "9:16"
+    },
+    "pincel": {
+      "nome": "Pincel p5.brush (legado)",
+      "tecnologia": "Remotion · composição Pincel",
+      "skill": "reel",
+      "serve_para": "Pinceladas coloridas, gancho agressivo.",
+      "referencia": [
+        "VIDEOS PRONTOS/54-uma-pessoa-varios-negocios.mp4"
+      ],
+      "modelo_projeto": "produzir.py novo",
+      "comandos": [
+        "produzir.py novo <slug>",
+        "produzir.py rapido/entrega <slug>"
+      ],
+      "validar": "previa/_MOSAICO.jpg",
+      "formato": "9:16"
+    },
+    "hq": {
+      "nome": "HQ cartoon (legado)",
+      "tecnologia": "Remotion · composição HQ",
+      "skill": "reel",
+      "serve_para": "História em quadrinhos com muito movimento.",
+      "referencia": [
+        "VIDEOS PRONTOS/22-agente-pessoal-hq.mp4"
+      ],
+      "modelo_projeto": "produzir.py novo",
+      "comandos": [
+        "produzir.py novo <slug>",
+        "produzir.py rapido/entrega <slug>"
+      ],
+      "validar": "previa/_MOSAICO.jpg",
+      "formato": "9:16"
+    },
+    "carrossel-animado": {
+      "nome": "Carrossel animado em fluxo (C01)",
+      "tecnologia": "Remotion · composição CarrosselQuadro",
+      "skill": "carrossel-animado",
+      "serve_para": "Carrossel 4:5 em vídeo que monta um diagrama por página (padrão de carrossel).",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/57_carrossel-claro-diagrama-amarelo-verde/",
+        "CARROSSEIS/01-12-2026_agente-como-funciona/"
+      ],
+      "modelo_projeto": "carrossel-animado.json",
+      "comandos": [
+        "produzir.py carrossel-novo <slug>",
+        "produzir.py carrossel-animado <slug> previa",
+        "produzir.py carrossel-animado <slug>",
+        "enviar.py carrossel <slug>"
+      ],
+      "validar": "_MOSAICO.jpg",
+      "formato": "4:5"
+    },
+    "carrossel": {
+      "nome": "Carrossel estático de modelos (C-EST, C02–C36)",
+      "tecnologia": "Remotion · composição Carrossel (slides PNG 1080×1350)",
+      "skill": "ig-carousel-planner",
+      "serve_para": "Carrossel de formato pronto (mito×verdade, checklist, ranking, linha do tempo…) no visual de um estilo de vídeo.",
+      "referencia": [
+        "REFERÊNCIAS/ESTILOS.md (visual citado no card)",
+        ".claude/skills/ig-carousel-planner/SKILL.md"
+      ],
+      "modelo_projeto": "carrossel.json",
+      "comandos": [
+        "produzir.py carrossel-novo <slug>",
+        "produzir.py carrossel <slug>",
+        "enviar.py carrossel <slug>"
+      ],
+      "validar": "previa/_MOSAICO_CARROSSEL.jpg",
+      "formato": "4:5"
+    },
+    "criador-carrosseis": {
+      "nome": "Carrossel de diretor de arte (C37–C45)",
+      "tecnologia": "HTML + seek(t) + Playwright + ffmpeg (skill criador-de-carrosseis)",
+      "skill": "criador-de-carrosseis",
+      "serve_para": "Carrossel premium estático ou VIVO (cada slide um MP4 em loop).",
+      "referencia": [
+        ".claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md",
+        ".claude/skills/criador-de-carrosseis/references/"
+      ],
+      "modelo_projeto": ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+      "comandos": [
+        "novo-projeto.py",
+        "render dos slides",
+        "entregar.py → enviar.py carrossel <slug>"
+      ],
+      "validar": "folha.py (folha de contato)",
+      "formato": "4:5"
+    },
+    "motor3d": {
+      "nome": "Motion 3D em código",
+      "tecnologia": "three.js · FERRAMENTAS/Motor3D (render.mjs) + atlas",
+      "skill": "motion-3d-por-referencia",
+      "serve_para": "Cena 3D de alto padrão, objeto realista, item do Atlas 3D.",
+      "referencia": [
+        "REFERÊNCIAS/MOTOR-3D.md",
+        ".claude/skills/motion-3d-por-referencia/atlas/"
+      ],
+      "modelo_projeto": "atlas.py NN (porta do atlas)",
+      "comandos": [
+        "python .claude/skills/motion-3d-por-referencia/scripts/atlas.py NN",
+        "node FERRAMENTAS/Motor3D/render.mjs video ..."
+      ],
+      "validar": "1 quadro de amostra ao dono antes do vídeo inteiro",
+      "formato": "16:9 ou 9:16"
+    },
+    "openmontage": {
+      "nome": "OpenMontage (OM-*)",
+      "tecnologia": "Remotion · composição Explainer do OpenMontage (FERRAMENTAS/OpenMontage, AGPL-3.0)",
+      "skill": "openmontage",
+      "serve_para": "Vídeo rápido por json: números, gráficos, comparações, terminal, fotos com partículas; e as 13 linhas de produção do OpenMontage.",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/_OPENMONTAGE/exemplos/<id>.json",
+        "REFERÊNCIAS/CATALOGO/_OPENMONTAGE/demos/<id>.mp4",
+        "FERRAMENTAS/OpenMontage/remotion-composer/SCENE_TYPES.md"
+      ],
+      "modelo_projeto": "openmontage.json (copiado do exemplo do tema)",
+      "comandos": [
+        "openmontage.py novo <slug> <tema>",
+        "openmontage.py render <slug>",
+        "openmontage.py entrega <slug>"
+      ],
+      "validar": "assistir previa/openmontage.mp4 em mosaico (previa_em.py) + textos em pt-BR",
+      "formato": "9:16"
+    },
+    "opuscar": {
+      "nome": "Opuscar (99 estilos de filme)",
+      "tecnologia": "Remotion · composições Opuscar* (skill opuscar)",
+      "skill": "opuscar",
+      "serve_para": "Reel 'no estilo X' de um dos 99 estilos de filme do Lemo-Opuscar.",
+      "referencia": [
+        "REFERÊNCIAS/OPUSCAR.md (linha do estilo do card)"
+      ],
+      "modelo_projeto": "skill opuscar (tabela de viabilidade)",
+      "comandos": [
+        "skill opuscar → padrao01.py voz/previa/entrega <slug>"
+      ],
+      "validar": "mosaico + ritmo.py",
+      "formato": "9:16"
+    },
+    "catalogo": {
+      "nome": "Copiar estilo de referência (catálogo)",
+      "tecnologia": "catalogar.py + dissecar.py → estilo novo no Remotion",
+      "skill": "catalogo",
+      "serve_para": "Card de inspiração: estudar a referência e recriar o DNA (BIBLIOTECA quadro a quadro) com tema nosso.",
+      "referencia": [
+        "REFERÊNCIAS/CATALOGO/<pasta do card>/REF.md + DNA.md + frame.jpg",
+        "REFERÊNCIAS/CATALOGO/101_dark-particulas-matrix-legenda-fina/BIBLIOTECA/LEIA.md (modelo de biblioteca)"
+      ],
+      "modelo_projeto": "motor existente mais parecido (ver tabela de motores) antes de criar composição nova",
+      "comandos": [
+        "dissecar.py <video> <pasta_ref>",
+        "motor escolhido: novo/voz/previa/entrega",
+        "dissecar.py conferir <nosso.mp4> <pasta_ref>"
+      ],
+      "validar": "dissecar.py conferir sem ⚠️ nas métricas de estilo",
+      "formato": "9:16"
+    },
+    "meu-video": {
+      "nome": "Igual a um vídeo meu",
+      "tecnologia": "o motor do projeto de origem (PROJETO.json ou composição no roteiro.json)",
+      "skill": "quadro",
+      "serve_para": "Fazer outro vídeo no mesmo estilo de um vídeo já pronto.",
+      "referencia": [
+        "VIDEOS PRONTOS/<o vídeo do card>",
+        "PROJETOS/*_<slug>/PROJETO.json ou montar.py + roteiro.json (campo composicao)"
+      ],
+      "modelo_projeto": "copiar o montar.py do projeto de origem",
+      "comandos": [
+        "achar a pasta de origem",
+        "usar o novo/voz/previa/entrega do motor daquela composição"
+      ],
+      "validar": "o do motor de origem",
+      "formato": "9:16"
+    }
+  }
+}
