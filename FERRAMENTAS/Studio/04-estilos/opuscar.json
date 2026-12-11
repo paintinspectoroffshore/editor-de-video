@@ -35,6 +35,7 @@
     "countdown": "OpuscarCountdown",
     "pictogram-motion": "OpuscarPictogram",
     "assembly-line-diagram": "OpuscarAssemblyLine",
-    "hologram-hud": "OpuscarHologramHud"
+    "hologram-hud": "OpuscarHologramHud",
+    "spreadsheet": "OpuscarSpreadsheet"
   }
 }
