@@ -198,6 +198,15 @@ def _producao():
 
 
 OPUS_GUIA = RAIZ / "FERRAMENTAS" / "refs-motion" / "lemo-opuscar" / "styles"
+OPUS_DEMOS = RAIZ / "REFERÊNCIAS" / "CATALOGO" / "_FRAMES" / "opuscar" / "demos"
+
+
+def _assin_demos() -> str:
+    """Muda quando entra/sai/regrava um vídeo de demo: o card mostra o vídeo novo na hora, sem reiniciar."""
+    try:
+        return str(sum(int(f.stat().st_mtime) + f.stat().st_size for f in OPUS_DEMOS.glob("*.mp4")))
+    except OSError:
+        return "0"
 VIAB = {"🟢": "pronto (SVG/CSS no Remotion)", "🟡": "pronto (precisa de textura/arte)", "🔴": "pronto via estilo reserva"}
 
 
@@ -277,7 +286,7 @@ def validar_estilos():
                 f.append("sem vídeo de prova")
             res[e["id"]] = {"ok": not f, "falhas": f}
         return res
-    return em_cache("validar", 300, calc)
+    return em_cache("validar:" + _assin_demos(), 300, calc)
 
 
 def _split_midia(url: str):
@@ -383,7 +392,7 @@ def todos_estilos():
                 e["motor"] = "opuscar" if e.get("skill") == "opuscar" else por_grupo.get(e["grupo"])
             e.setdefault("motor_nome", (mm.get(e.get("motor") or "") or {}).get("nome"))
         return lst
-    return em_cache("estilos", 300, calc)
+    return em_cache("estilos:" + _assin_demos(), 300, calc)
 
 
 def _publico(e):
