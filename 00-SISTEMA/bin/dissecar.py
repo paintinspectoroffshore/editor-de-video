@@ -12,7 +12,7 @@ Gera (tudo numérico/visual, para o DNA sair sem reabrir o vídeo e para conferi
   BIBLIOTECA/legenda.json      faixa da legenda (y), trocas por segundo, intervalo médio
 Conferir um vídeo nosso contra a referência:  dissecar.py conferir <nosso.mp4> <pasta_ref>  → tabela lado a lado.
 """
-import json, sys
+import hashlib, json, sys
 from pathlib import Path
 import cv2, numpy as np
 sys.stdout.reconfigure(encoding="utf-8")
@@ -73,6 +73,28 @@ def medir(qs, jan=7):
     return linhas
 
 
+def _medir_pedaco(qs):
+    cv2.setNumThreads(1)
+    return medir(qs)
+
+
+def medir_paralelo(qs, jan=7, n=None):
+    """medir() em N processos: pedaços com sobreposição de `jan` quadros (o fluxo óptico e o dif05 dependem dos anteriores);
+    resultado idêntico ao serial, ~3-4x mais rápido em 8 núcleos."""
+    import os
+    from concurrent.futures import ProcessPoolExecutor
+    n = n or min(6, os.cpu_count() or 2)
+    if n < 2 or len(qs) < 90:
+        return medir(qs, jan)
+    passo = -(-len(qs) // n); lim = [(max(0, i * passo - jan), min(len(qs), (i + 1) * passo)) for i in range(n) if i * passo < len(qs)]
+    with ProcessPoolExecutor(max_workers=len(lim)) as ex:
+        partes = list(ex.map(_medir_pedaco, [qs[a:b] for a, b in lim]))
+    out = []
+    for k, ((a, b), r) in enumerate(zip(lim, partes)):
+        out += r if k == 0 else r[jan:]
+    return out
+
+
 def cenas_de(dados, ignorar=(0.62, 0.82)):
     t = np.array([d["t"] for d in dados]); dq = np.array([d.get("dif", 0) for d in dados])
     dif = np.convolve([d.get("dif05", 0) for d in dados], np.ones(3) / 3, "same")
@@ -111,9 +133,12 @@ def quadro_em(video, t, w=None):
     return f if ok else None
 
 
-def dissecar(video: Path, ref: Path):
-    bib = ref / "BIBLIOTECA"; (bib / "transicoes").mkdir(parents=True, exist_ok=True)
-    qs, fps, total = ler(video); dados = medir(qs); H = qs[0][1].shape[0]
+def dissecar(video: Path, ref: Path, rapido=False):
+    """rapido=True (usado pelo conferir): só números, sem cenas.jpg/transições/texturas/gráfico e sem gravar na BIBLIOTECA."""
+    bib = ref / "BIBLIOTECA"
+    if not rapido:
+        (bib / "transicoes").mkdir(parents=True, exist_ok=True)
+    qs, fps, total = ler(video); dados = medir_paralelo(qs); H = qs[0][1].shape[0]
     marcos, duros = cenas_de(dados)
     # legenda: trocas na faixa inferior (62–82% da altura)
     faixa = [cv2.cvtColor(f[int(H * .62):int(H * .82)], cv2.COLOR_BGR2GRAY) for _, f in qs]
@@ -129,15 +154,16 @@ def dissecar(video: Path, ref: Path):
                       "mov_medio": round(float(np.mean([d.get("mov", 0) for d in tr])), 3), "luz": round(float(np.mean([d["luz"] for d in tr])), 1),
                       "sat": round(float(np.mean([d["sat"] for d in tr])), 1), "paleta": hexs(meio, 4)})
         capas.append(meio); rot.append(f"C{n} {a:.1f}s")
-    grade(capas, 8, rot, 200).save(bib / "cenas.jpg", quality=85)
+    if not rapido:
+        grade(capas, 8, rot, 200).save(bib / "cenas.jpg", quality=85)
     # transições: 12 quadros nativos em volta de cada troca
-    for k, c in enumerate(marcos[1:-1], 1):
+    for k, c in enumerate([] if rapido else marcos[1:-1], 1):
         fr = [quadro_em(video, c - 6 / fps + j / fps) for j in range(12)]; fr = [f for f in fr if f is not None]
         if fr:
             grade(fr, 12, [f"{c - 6 / fps + j / fps:.2f}" for j in range(len(fr))], 160).save(bib / "transicoes" / f"T{k:02d}.jpg", quality=82)
     # texturas: recorte 1:1 do centro de 6 cenas
     rec = []; rr = []
-    for c in cenas[:: max(1, len(cenas) // 6)][:6]:
+    for c in ([] if rapido else cenas[:: max(1, len(cenas) // 6)][:6]):
         f = quadro_em(video, (c["ini"] + c["fim"]) / 2)
         if f is not None:
             h, w = f.shape[:2]; rec.append(f[h // 2 - 160:h // 2 + 160, w // 2 - 160:w // 2 + 160]); rr.append(f"C{c['n']} 1:1")
@@ -145,20 +171,23 @@ def dissecar(video: Path, ref: Path):
         grade(rec, 3, rr, 320).save(bib / "texturas.jpg", quality=90)
     # gráfico
     from PIL import Image, ImageDraw
-    W, Hh = 1600, 520; im = Image.new("RGB", (W, Hh), (12, 12, 12)); d = ImageDraw.Draw(im); X = lambda t: 40 + (W - 60) * t / dur
-    series = [("mov", (90, 200, 255), 4), ("zoom", (255, 170, 60), 300), ("pan_x", (120, 255, 120), 300), ("luz", (230, 230, 230), 0.8)]
-    for k, (nome, cor, esc) in enumerate(series):
-        base = 80 + k * 115; d.text((5, base - 50), nome, fill=cor); d.line([(40, base), (W - 20, base)], fill=(50, 50, 50))
-        pts = [(X(x["t"]), base - max(-50, min(50, x.get(nome, 0) * esc))) for x in dados]; d.line(pts, fill=cor, width=1)
-    for c in marcos[1:-1]: d.line([(X(c), 10), (X(c), Hh - 30)], fill=(255, 60, 60))
-    for c in trocas: d.line([(X(c), Hh - 28), (X(c), Hh - 18)], fill=(255, 255, 0))
-    for s in range(0, int(dur) + 1, 5): d.text((X(s), Hh - 14), f"{s}s", fill=(160, 160, 160))
-    d.text((W - 520, 5), "vermelho = troca de cena · amarelo = troca de legenda", fill=(200, 200, 200)); im.save(bib / "movimento.png")
+    if not rapido:
+        W, Hh = 1600, 520; im = Image.new("RGB", (W, Hh), (12, 12, 12)); d = ImageDraw.Draw(im); X = lambda t: 40 + (W - 60) * t / dur
+        series = [("mov", (90, 200, 255), 4), ("zoom", (255, 170, 60), 300), ("pan_x", (120, 255, 120), 300), ("luz", (230, 230, 230), 0.8)]
+        for k, (nome, cor, esc) in enumerate(series):
+            base = 80 + k * 115; d.text((5, base - 50), nome, fill=cor); d.line([(40, base), (W - 20, base)], fill=(50, 50, 50))
+            pts = [(X(x["t"]), base - max(-50, min(50, x.get(nome, 0) * esc))) for x in dados]; d.line(pts, fill=cor, width=1)
+        for c in marcos[1:-1]: d.line([(X(c), 10), (X(c), Hh - 30)], fill=(255, 60, 60))
+        for c in trocas: d.line([(X(c), Hh - 28), (X(c), Hh - 18)], fill=(255, 255, 0))
+        for s in range(0, int(dur) + 1, 5): d.text((X(s), Hh - 14), f"{s}s", fill=(160, 160, 160))
+        d.text((W - 520, 5), "vermelho = troca de cena · amarelo = troca de legenda", fill=(200, 200, 200)); im.save(bib / "movimento.png")
     todos = np.concatenate([f.reshape(-1, 3) for _, f in qs[::15]])
     resumo = {"duracao_s": round(dur, 2), "fps": fps, "cenas": len(cenas), "cena_media_s": round(float(np.mean([c["dur"] for c in cenas])), 2),
               "cortes_duros_s": [round(x, 2) for x in duros], "mov_medio": round(float(np.mean([x.get("mov", 0) for x in dados])), 3),
               "luz_media": round(float(np.mean([x["luz"] for x in dados])), 1), "sat_media": round(float(np.mean([x["sat"] for x in dados])), 1),
               "paleta_global": hexs(todos, 6), "legenda": {k: v for k, v in leg.items() if k != "tempos"}}
+    if rapido:
+        print(json.dumps(resumo, ensure_ascii=False)); return resumo
     (bib / "cenas.json").write_text(json.dumps({"resumo": resumo, "cenas": cenas}, ensure_ascii=False, indent=1), encoding="utf-8")
     (bib / "dados.json").write_text(json.dumps(dados, separators=(",", ":")), encoding="utf-8")
     (bib / "legenda.json").write_text(json.dumps(leg, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -171,8 +200,14 @@ def dissecar(video: Path, ref: Path):
 def conferir(nosso: Path, ref: Path):
     """Compara o nosso vídeo com a referência: diferença percentual de cada métrica do resumo."""
     alvo = json.loads((ref / "BIBLIOTECA" / "cenas.json").read_text(encoding="utf-8"))["resumo"]
+    # cache do nosso vídeo (mesmo arquivo+tamanho+data = resultado imediato); a referência vem só do cenas.json já pronto
     tmp = Path(".tmp-agente") / "conferir"; tmp.mkdir(parents=True, exist_ok=True)
-    meu = dissecar(nosso, tmp)
+    st = nosso.stat(); chave = hashlib.md5(f"{nosso.resolve()}|{st.st_size}|{int(st.st_mtime)}".encode()).hexdigest()[:12]
+    cache = tmp / f"{chave}.json"
+    if cache.exists():
+        meu = json.loads(cache.read_text(encoding="utf-8")); print("(cache do nosso vídeo)")
+    else:
+        meu = dissecar(nosso, tmp, rapido=True); cache.write_text(json.dumps(meu, ensure_ascii=False), encoding="utf-8")
     print("\nMÉTRICA            REFERÊNCIA   NOSSO    OK?")
     for k, tol in [("cena_media_s", .35), ("mov_medio", .4), ("luz_media", .3), ("sat_media", .5)]:
         a, b = alvo[k], meu[k]; ok = abs(a - b) <= tol * max(abs(a), 1e-6)

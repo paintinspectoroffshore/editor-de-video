@@ -1,0 +1,6 @@
+# idioma: en (0.97)
+[  0.0-  2.7] Getting good at editing is not just about the skills.
+[  2.7-  5.4] It's about how you observe the things you see,
+[  5.4-  8.4] either in movies or in animated films.
+[  8.4- 10.0] Studying the work of other people
+[ 10.0- 12.2] and implementing it in your own ideas.

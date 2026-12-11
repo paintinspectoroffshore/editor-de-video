@@ -6,6 +6,7 @@
         imprime a fala em português com o tempo de cada palavra (relativo ao corte) para montar a `leg` do q.fala.
 Regras: só trecho real, sem cortar o sentido; 5–15 s; fonte com veículo e data na tela; dublagem do YouTube é dita na fonte
 ("dublado pelo YouTube"). Nunca clonar a voz da pessoa. Prefira canal oficial (podcast/entrevista), não recorte de terceiro."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json, os, re, subprocess, sys, tempfile
 from pathlib import Path
 import produzir as p

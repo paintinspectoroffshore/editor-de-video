@@ -17,6 +17,7 @@ A chave é lida direto do cofre para a memória (ssh-agent) e nunca é copiada. 
 """
 from __future__ import annotations
 
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import argparse
 import hashlib
 import json

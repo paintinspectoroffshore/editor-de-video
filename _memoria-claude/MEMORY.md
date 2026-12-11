@@ -28,3 +28,4 @@
 - [Papercraft 01-D e ritmo](papercraft-ritmo.md) — 04/12: vox-director vira 01-D; onetake não comercial (só ideias); ritmo.py no entrega
 - [Setas e fluxo da ref. 87](setas-fluxo-ref87.md) — 06/12: toda cena com seta de fluxo, cota, ímã, carimbo, elipse; modelo muse-criador
 - [Seta fina + câmera ponte](seta-fina-camera-ponte.md) — 09/12: padrão 01 liga temas com seta fina e a câmera abre entre cenas; modelo blockchain-caderno; ≤40 s = 6 células + revela
+- [Saldo ElevenLabs sempre atual](saldo-eleven-sempre-atual.md) — 11/12: eleven.py espelha saldo no cache do Studio; Visão geral relê se >10 min

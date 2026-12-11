@@ -119,3 +119,4 @@ Nova referência: `python -I 00-SISTEMA/bin/catalogar.py nova <NN|auto> <nome-do
 | 101 | `dark-particulas-matrix-legenda-fina` | documentário de pistas: meio-tom + partículas que se refazem, visor HUD de arquivo, legenda fina+negrito, P&B · **com BIBLIOTECA/** | visual |  |
 | 102 | `papel-vintage-colagem-codigo` | papel vintage colagem codigo | visual |  |
 | 103 | `editorial-isometrico-selecao` | **Estilo de produção (composição `Isometrico`):** documentário de negócios, escuro quente × creme de prancheta, isométrico limpo (fábrica serrilhada amarela), fotos impressas, silhueta→foto, números que contam, legenda karaokê no topo com caixa de seleção azul · **com BIBLIOTECA/** | visual |  |
+| 104 | `poster-suico-circulo-vermelho-recorte` | poster suico circulo vermelho recorte | visual |  |

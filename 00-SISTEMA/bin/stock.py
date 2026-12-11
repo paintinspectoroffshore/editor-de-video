@@ -6,6 +6,7 @@
 Cache leve (00-SISTEMA/cache/stock): só miniaturas 320px + índice. Os MP4 brutos são apagados após o uso
 (o clipe do projeto é re-baixável a qualquer momento com `pegar <projeto> <ids>`).
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import re, sys, json, subprocess, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path

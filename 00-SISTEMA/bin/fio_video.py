@@ -6,6 +6,7 @@ de imagem, número circulado e objeto medido com cota; memes/imagens engraçados
 Cena (spec["cenas"][i]): t título · tam · img (arquivo .jpg impresso) · leg · gif/gt/gb (meme) · A nota sob a imagem · B texto grande
  · C nota menor · car carimbo · tag fonte · num {v,pre,suf,casas} no lugar da imagem · cota texto (mede a imagem) · ancs {A,B,C,car,gif,num}
  (palavra da fala ou fração 0–1)."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json, re, subprocess, sys, unicodedata, urllib.request
 from pathlib import Path
 import padrao01 as P

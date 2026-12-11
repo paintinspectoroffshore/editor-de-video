@@ -5,6 +5,7 @@
   padrao01.py entrega <slug>   render -> MP4 -> checagem -> limpeza -> ritmo + envio ao Hermes (rode em segundo plano; --sem-enviar)
 ROTEIRO.md: cabeçalho `chave: valor` (titulo, trilha, tempo, duracaoMax, destaques=a b c, pronuncia=A=b; C=d) e falas `N. texto`.
   `N. [FALA 6.5]` = buraco de 6,5 s sem voz onde toca a fala real de um clipe (q.fala; bloco "Fala real", skill quadro)."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json, os, re, shutil, subprocess, sys
 from pathlib import Path
 import produzir as p

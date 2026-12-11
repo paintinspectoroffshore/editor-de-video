@@ -12,6 +12,7 @@ Por que assim:
 - Envios (shares) de terceiros NÃO são públicos em lugar nenhum (nem na API oficial).
 - Transcrição local (faster-whisper, CPU): 0 tokens, 0 créditos.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json
 import shutil
 import subprocess

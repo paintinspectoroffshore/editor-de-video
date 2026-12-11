@@ -1,4 +1,5 @@
 """Base do padrão 01 (estilo Quadro): âncoras por palavra, itens e câmera. Exemplo: PROJETOS/29-11-2026_simulacao/montar.py"""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json
 import os
 import re

@@ -9,7 +9,14 @@ Você prepara o material visual para que as imagens de trabalho (folhas, recorte
 
 **Entrada:** pasta do projeto (`PROJETOS/<data_slug>/`), lista `nome → o que mostrar → fala/cena` e as piadas onde cabe meme.
 
-**Fotos** (tudo de `00-SISTEMA/bin/`). Meta: lista inteira em ≤ 8 min. Escada por item, nessa ordem, sem caçar:
+**PRAZO DURO: 5 min para a lista (10 fotos).** Passou de 5 min com itens faltando → entregue o que tem, relate o resto e pare (nunca fique esperando download).
+**Obrigatório (medido 11/12: 20 min por ignorar isto):**
+- Só `fotos.py` (triagem/baixar, já em paralelo, timeout 15 s, cai na miniatura se o original travar) + `recortar.py`. **Proibido** baixar com `curl`/`urllib` à mão ou salvar PNG cru de 2400–3200 px / 5–8 MB: toda imagem em `assets/fotos/` sai do `recortar.py` (PNG ≤ 1100 px).
+- Download travou (>15 s) ou deu erro 2x → **troque de fonte/candidato na hora** (próximo `nome:i`, print BR ou cartão); nunca espere nem repita igual.
+- Salve cada foto assim que ficar pronta (não junte tudo no fim); a folha `_FOTOS.jpg` só depois.
+- Comandos em segundo plano/paralelo quando independentes; um único `python -I` por etapa, não um por foto.
+
+**Fotos** (tudo de `00-SISTEMA/bin/`). Meta: lista inteira em ≤ 5 min. Escada por item, nessa ordem, sem caçar:
 1. **Triagem (1 comando, todos os itens):** `python -I fotos.py viavel .tmp-agente/f.json .tmp-agente nome="busca em inglês com Nome Próprio" ...` → Openverse + Wikimedia em paralelo, CC0/PD/BY/BY-SA, esconde as já usadas, filtra pelo nome próprio. Veredito por item (✅/🔸/❌) + **1 folha** `.tmp-agente/_candidatas.jpg`: olhe só ela e escolha `nome:i`.
 2. ✅/🔸 com opção boa → `python -I fotos.py baixar .tmp-agente/f.json <proj>/_orig nome:i ...` (espera do Wikimedia já é automática).
 3. ❌ ou nada serve → **print de notícia BR** (abaixo). Sem print → **cartão/traço nosso** (`q.cartao`, `q.traco`, `pixelar.py`): relate e siga. **Máx. 2 buscas por item**; não refaça triagem com sinônimos além disso.

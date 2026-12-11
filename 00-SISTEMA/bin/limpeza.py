@@ -23,8 +23,26 @@ liberado, avisos = 0, []
 def mb(n): return f"{n / 1e6:.1f} MB"
 
 
+def varre(base: Path):
+    """(Path, é_pasta, tamanho) de tudo sob base, com os.scandir (stat vem do próprio listar: ~10x mais rápido que rglob+stat no Windows)."""
+    pilha = [str(base)]
+    while pilha:
+        try:
+            with os.scandir(pilha.pop()) as it:
+                for e in it:
+                    try:
+                        d = e.is_dir(follow_symlinks=False)
+                        yield Path(e.path), d, (0 if d else e.stat().st_size)
+                        if d:
+                            pilha.append(e.path)
+                    except OSError:
+                        pass
+        except OSError:
+            pass
+
+
 def tam(p: Path) -> int:
-    return sum(f.stat().st_size for f in p.rglob("*") if f.is_file()) if p.is_dir() else p.stat().st_size
+    return sum(t for _, d, t in varre(p) if not d) if p.is_dir() else p.stat().st_size
 
 
 def lixeira(p: Path) -> bool:
@@ -38,9 +56,10 @@ def lixeira(p: Path) -> bool:
 
 # 1) duplicatas em PROJETOS (v1/v2/v3 do mesmo vídeo) -> hardlink
 por_tam = collections.defaultdict(list)  # hash só quando o tamanho repete (rápido); arquivo travado é pulado
-for f in (R / "PROJETOS").rglob("*"):
-    if f.is_file() and f.stat().st_size > 150_000:
-        por_tam[f.stat().st_size].append(f)
+ARV = {b: list(varre(R / b)) for b in ("PROJETOS", "CARROSSEIS")}  # 1 varredura só, reaproveitada abaixo
+for f, d, t in ARV["PROJETOS"]:
+    if not d and t > 150_000:
+        por_tam[t].append(f)
 
 
 def md5(f: Path):
@@ -112,8 +131,8 @@ for p in R.iterdir():
         avisos.append(f"solto na raiz: {p.name}")
 for p in (R / "PESQUISA").rglob("*.mp4"):
     avisos.append(f"vídeo na PESQUISA (promova: catalogar.py nova auto ... viral): {p.relative_to(R)}")
-for p in list((R / "PROJETOS").rglob("*")) + list((R / "CARROSSEIS").rglob("*")):
-    if p.is_dir() and any(k in p.name.lower() for k in ("_teste", "_backup", "tmp", "render_bruto")):
+for p, _d, _t in ARV["PROJETOS"] + ARV["CARROSSEIS"]:
+    if _d and any(k in p.name.lower() for k in ("_teste", "_backup", "tmp", "render_bruto")):
         avisos.append(f"pasta temporária: {p.relative_to(R)}")
 yt = R / "00-SISTEMA/cache/youtube"
 for p in (yt.iterdir() if yt.exists() else []):

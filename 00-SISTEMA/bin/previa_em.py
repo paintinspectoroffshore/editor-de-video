@@ -1,4 +1,5 @@
 """Prévia em instantes escolhidos (s): python 00-SISTEMA/bin/previa_em.py <slug> 0.1 2.6 5 ... -> previa/_MOSAICO.jpg"""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import sys
 import produzir as p
 

@@ -18,10 +18,10 @@ def usadas():
     return u
 
 
-def get(url, n=3):
+def get(url, n=3, timeout=15):
     for t in range(n):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
         except Exception as e:  # 429 (Wikimedia) espera mais: o fotógrafo não precisa esperar 25 s à mão
             err = e; time.sleep((12 if "429" in str(e) else 3) * (t + 1))
     print("   erro:", err); return None
@@ -110,13 +110,23 @@ def baixar(arq, out, pares):
     os.makedirs(out, exist_ok=True)
     from PIL import Image, ImageDraw
     R = json.load(open(arq)); cj = os.path.join(out, "creditos.json"); cred = json.load(open(cj, encoding="utf8")) if os.path.exists(cj) else {}; ims = []
-    for par in [x for x in pares if not x.startswith("--")]:
-        k, i = par.rsplit(":", 1); x = R[k][int(i)]; n = k if k not in cred else k + i
-        if "wikimedia" in (x["url"] or ""): time.sleep(2)
-        b = get(x["url"], 4)
+    from concurrent.futures import ThreadPoolExecutor
+    pp = [x for x in pares if not x.startswith("--")]
+
+    def _um(par):  # baixa em paralelo (timeout 15 s, 2 tentativas); se o original travar, cai na miniatura da fonte
+        k, i = par.rsplit(":", 1); x = R[k][int(i)]
+        b = get(x["url"], 2) if x.get("url") else None
+        if not b and x.get("thumbnail") and x["thumbnail"] != x.get("url"):
+            print("   original falhou, usando miniatura:", k); b = get(x["thumbnail"], 2)
+        return k, i, x, b
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        res = list(ex.map(_um, pp))
+    for k, i, x, b in res:
+        n = k if k not in cred else k + i
         if not b: print("falta", k); continue
-        im = Image.open(io.BytesIO(b)).convert("RGB"); im.thumbnail((1600, 1600)); im.save(f"{out}/{n}.jpg", quality=93)
+        im = Image.open(io.BytesIO(b)).convert("RGB"); im.thumbnail((1100, 1100)); im.save(f"{out}/{n}.jpg", quality=90)  # ≤1100 px: o motor nunca usa mais
         cred[n] = dict(titulo=x["title"], autor=x["creator"], licenca=(x["license"] + " " + (x["license_version"] or "")).upper(), pagina=x["foreign_landing_url"]); ims.append(n)
+        json.dump(cred, open(cj, "w", encoding="utf8"), ensure_ascii=False, indent=1)  # grava a cada foto pronta
     json.dump(cred, open(cj, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     T = Image.new("RGB", (7 * 240, (len(ims) + 6) // 7 * 230), "white")
     for i, k in enumerate(ims):

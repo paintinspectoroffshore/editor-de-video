@@ -23,6 +23,7 @@ cortes.json: {"fonte": "<url>", "cortes": [{"nome": "yt01", "ini": "3:21.5", "fi
   modo: "inteiro" (16:9 completo 1280x720, para janelas do Trajeto), "foco" (recorte 9:16 no ponto foco%), "geral" (quadro inteiro sobre fundo desfocado),
         "track" (segue o rosto; YuNet do OpenCV).
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json
 import re
 import shutil

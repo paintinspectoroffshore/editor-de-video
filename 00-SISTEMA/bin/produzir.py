@@ -31,6 +31,7 @@ cai sozinho para edge-tts sem chave/créditos. Tempos por palavra da ElevenLabs 
 
 <projeto> = nome da pasta em PROJETOS/ (ou o slug, se for único).
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import difflib
 import json
 import time

@@ -54,8 +54,12 @@ def baixar(pasta: Path, links: list[str]):
     for l in links:
         cod = re.search(r"/(?:reel|p|tv)/([^/?]+)", l)
         url = f"https://www.instagram.com/p/{cod.group(1)}/" if cod else l
-        r = sh("yt-dlp", url, "-o", str(pasta / "%(id)s.%(ext)s"), "--write-info-json",
-               "-f", "best[ext=mp4]/best", "--no-progress", "-q", "--no-warnings")
+        # escada de formatos: mp4 pronto -> vídeo+áudio separados (Pinterest/HLS) -> qualquer um; mescla em mp4
+        for fmt in ("best[ext=mp4]/best", "bv*+ba/b", "bv*[ext=mp4]+ba[ext=m4a]/b"):
+            r = sh("yt-dlp", url, "-o", str(pasta / "%(id)s.%(ext)s"), "--write-info-json", "--merge-output-format", "mp4",
+                   "-f", fmt, "--no-progress", "-q", "--no-warnings", "--socket-timeout", "20", "--retries", "3")
+            if r.returncode == 0:
+                break
         print(("ok  " if r.returncode == 0 else "ERRO") + " " + url + (" " + r.stderr[:160] if r.returncode else ""))
 
 

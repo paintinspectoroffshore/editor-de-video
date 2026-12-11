@@ -2,6 +2,7 @@
   repo_video.py gerar <lote.json> <slug>   cria a pasta, ROTEIRO.md, LEGENDA.md, link.txt, montar.py e baixa as imagens reais do repositório
   repo_video.py imagens <slug>             só as imagens (print do repo, print do site, cartão social do GitHub)
 Depois: padrao01.py voz <slug> → previa → entrega (skill quadro). Elipses e números são CENTRALIZADOS por conta (ver `elip_num`)."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json, re, subprocess, sys, unicodedata, urllib.request
 from pathlib import Path
 import padrao01 as P

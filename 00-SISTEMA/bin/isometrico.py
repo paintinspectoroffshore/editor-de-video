@@ -18,6 +18,7 @@ Uso no montar.py do projeto (modelo: PROJETOS/10-12-2026_psicologia-reversa-ia/m
     s.salvar(selecao=["proibido", "1966"])                 # palavras que ganham a CAIXA AZUL na legenda
 Regras do estilo (LEIA.md §13): alterna ESCURO/CREME; 1 peça nova a cada 1,0–2,5 s; câmera quase parada;
 legenda no topo é automática (karaokê + caixa azul); fonte de cada dado em `fonte=` (cinza, 20 px, embaixo da peça)."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json, os, re, shutil, sys, unicodedata
 from pathlib import Path
 
