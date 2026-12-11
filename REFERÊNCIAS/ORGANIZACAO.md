@@ -40,7 +40,6 @@ Marco: em 11/11/2026 o projeto caiu de **3.672 MB para 880 MB (−76%)** sem per
 | `00-SISTEMA/ferramentas` | `cloudflared.exe` (túnel do carrossel) | não |
 | `00-SISTEMA/captura` | Puppeteer para capturas e gravação de app | não |
 | `FERRAMENTAS/VozLocal` | só `tratar.py`, `clonar.py`, `requirements.txt` e `LEIA.md` (ambiente e modelos desinstalados em 29/11/2026) | não |
-| `FERRAMENTAS/depthflow-venv` | SEM USO desde 06/12/2026 (`parallax.py` arquivado); ~0,9 GB; apagar com OK do dono | não |
 | `FERRAMENTAS/Remotion` | motor 2D/3D dos vídeos (composições em `src/Root.tsx`; estilos ativos: `quadro`, `colagem`, `isometrico`, `carrossel`, `componentes/motion`; o resto é legado); `node_modules/.remotion` = Chrome do render (necessário) | não |
 | `FERRAMENTAS/Motor3D` | motor 3D three.js puro (cena/peça realista → MP4, entra no 01 por `q.clipe`); doc `REFERÊNCIAS/MOTOR-3D.md` | não |
 | `PROJETOS/` | vídeos: roteiro, áudio, assets, mosaicos, `LEGENDA.md`, `link.txt` (link do CTA "comenta X"), `CREDITOS.md` (fontes e créditos fora da legenda) | 1 pasta por vídeo |
@@ -93,3 +92,5 @@ Faxina automática e segura: `python -I 00-SISTEMA/bin/limpeza.py` (duplicatas v
 | Limpeza 29/11/2026 (Lixeira): `teste-cartoon` + `src/cartoon` (reprovado), `FERRAMENTAS/sdcpp` (sem uso), cache YouTube, imagens não aproveitadas e prints crus do padrão 01, prévias soltas | ~1,3 GB (soma estimada) | Lixeira; `cortes.py analisar <url>` refaz o proxy |
 
 **Novo em `limpeza.py` (29/11/2026):** apaga `cena*.jpg`/`_props.json` de projeto já entregue, manda para a Lixeira as imagens do padrão 01 que o `roteiro.json` não usa, liga duplicatas a partir de 150 KB. Não mexe no que tem menos de 1 hora.
+
+**Auditoria 11/12/2026:** `depthflow-venv` (~0,9 GB, sem uso), `00-SISTEMA/_arquivo`, cópia velha `.Skill-fluxo-trabalho`, `VIDEOS-DESCRICAO.md`, testes 3D, `settings.backup.json`; 14 estilos legado fora do `Root.tsx`; 70 vídeos publicados → `_publicados`

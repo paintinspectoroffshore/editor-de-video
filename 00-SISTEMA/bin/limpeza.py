@@ -69,7 +69,7 @@ for (t, _), fs in grupos.items():
 
 # 2) lixo regenerável
 lixo = list(R.glob("00-SISTEMA/**/__pycache__")) + list((R / "00-SISTEMA/cache/celular").glob("*.mp4"))
-lixo += list(R.glob("FERRAMENTAS/depthflow-venv/**/__pycache__")) + [R / ".tmp-agente/lixo"]
+lixo += [R / ".tmp-agente/lixo"]
 lixo += [p for p in (R / "REFERÊNCIAS").glob("_lote*")] + [R / "REFERÊNCIAS/_downloads"]
 rec = time.time() - 3600  # não mexe em projeto que está sendo produzido agora
 proj = [d for d in (R / "PROJETOS").iterdir() if d.is_dir()]

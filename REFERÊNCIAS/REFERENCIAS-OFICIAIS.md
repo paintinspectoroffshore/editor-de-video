@@ -6,7 +6,7 @@ Padrões aprovados pelo usuário. Diga "padrão 01" para produzir no mesmo estil
 
 | Nº | Nome | Vídeo modelo | Composição | Aprovado em |
 |---|---|---|---|---|
-| **01** | Quadro de briefing | `VIDEOS PRONTOS/26-empresa-briefing.mp4` | `Quadro` | 29/11/2026 |
+| **01** | Quadro de briefing | `VIDEOS PRONTOS/123-blockchain-caderno.mp4` (1ª versão: projeto `29-11-2026_empresa-briefing`) | `Quadro` | 09/12/2026 |
 | **01-B** | Quadro com fala real (variante do 01) | `VIDEOS PRONTOS/_publicados/61-superinteligencia-dario.mp4` | `Quadro` + item `fala` | 01/12/2026 |
 | **01-C** | Quadro pixel misto (variante do 01) | `VIDEOS PRONTOS/_publicados/70-dia-em-2050.mp4` | `Quadro` + `pixelar.py` | 03/12/2026 |
 | **C01** | Carrossel animado (fluxo) | `CARROSSEIS/01-12-2026_immich-google-fotos/` | `CarrosselQuadro` | 01/12/2026 |
