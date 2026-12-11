@@ -4,6 +4,8 @@
   'use strict';
   const { h } = XG;
   const CHAVE_TEMA = 'atlas-tema';
+  // Altura (em %) do ponto principal de cada demo Opuscar 9:16 recortada no quadro 16:9 do card; sem entrada = meio.
+  const FOCO_OP = { countdown: '62%', 'pictogram-motion': '70%', 'assembly-line-diagram': '50%', 'dark-keynote': '24%', 'hologram-hud': '42%', spreadsheet: '22%' };
 
   function cartao(it, ctx) {
     const num = String(it.numero).padStart(2, '0');
@@ -48,10 +50,10 @@
       host.appendChild(caixaHost);
       let caixa = null;
       // Exemplos Opuscar (estilos de filme 9:16 com vídeo de demo): aparecem aqui sozinhos quando a demo fica pronta.
-      const opSec = h('section', { class: 'op-demos', hidden: true });
-      host.appendChild(opSec);
       const grade = h('div', { class: 'atlas-grade' }, XG.vazio('Carregando o Atlas…'));
       host.appendChild(grade);
+      const opSec = h('section', { class: 'op-demos', hidden: true });
+      host.appendChild(opSec);
 
       const comando = (it) => it.cola + (tema.value.trim() || '');
       const ctx = {
@@ -140,7 +142,7 @@
           duracao_s: 10, formato_txt: '1080×1920', resumo: 'Estilo de filme Opuscar `' + it.slug_opuscar + '`. Vídeo de exemplo feito no Remotion.',
           descricao: it.descricao, bom_curto: it.bom_para, bom_para: it.bom_para, video: it.video, poster: it.poster }, opCtx);
         card.classList.add('op-vert');
-        if (it.poster) card.querySelector('.atlas-midia').style.setProperty('--op-bg', 'url("' + XG.midia(it.poster) + '")');
+        video.style.objectPosition = '50% ' + (FOCO_OP[it.slug_opuscar] || '50%');
         if (obs) obs.observe(video);
         return card;
       };
