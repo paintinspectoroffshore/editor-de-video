@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "01-servidor"))
 import nucleo as N  # noqa: E402
+import agenda_ig as A  # noqa: E402
 
 for _s in (sys.stdin, sys.stdout):
     try:
@@ -81,12 +82,49 @@ FERRAMENTAS = {
         "params": {"tipo": ("string", "reels | carrosseis | todos"), "limite": ("integer", "quantos (padrão 15)")},
         "fn": lambda a: N.projetos(a.get("tipo") or "todos")[: int(a.get("limite") or 15)],
     },
+    "studio_agenda": {
+        "descricao": "Agenda própria do Studio (publica no Instagram pela API oficial, sem o Hermes): lista os posts com status (aguardando = falta o ok do dono, agendado, publicando, publicado, erro), horário, modo, legenda e avisos. Com prontos=true lista também os vídeos/carrosséis prontos que podem entrar.",
+        "params": {"tudo": ("boolean", "incluir publicados e descartados"), "prontos": ("boolean", "listar também os posts prontos para adicionar")},
+        "fn": lambda a: {**A.listar(bool(a.get("tudo"))), **({"prontos": [p for p in A.prontos() if not p["na_agenda"]][:40]} if a.get("prontos") else {})},
+    },
+    "studio_agenda_adicionar": {
+        "descricao": "Põe um vídeo pronto (VIDEOS PRONTOS/NN-slug.mp4) ou carrossel (CARROSSEIS/<pasta>/slides) na agenda do Instagram como 'aguardando' o ok do dono. Não publica. A legenda vem de legenda.txt/LEGENDA.md do projeto (máx. 600 caracteres, 5 hashtags, sem fontes/créditos).",
+        "params": {"arquivo": ("string", "caminho relativo à raiz do projeto (campo 'arquivo' de studio_agenda prontos=true)"),
+                   "quando": ("string", "horário sugerido AAAA-MM-DD HH:MM (opcional)"), "modo": ("string", "teste | normal | sem_feed (padrão teste)"),
+                   "legenda": ("string", "legenda própria (opcional; senão usa a do projeto)")},
+        "obrig": ["arquivo"],
+        "fn": lambda a: A.adicionar(a["arquivo"], a.get("quando", ""), a.get("modo") or "teste", a.get("legenda")),
+    },
+    "studio_agenda_mudar": {
+        "descricao": "Muda horário, modo ou legenda de um post da agenda do Instagram (mantém o status: um 'aguardando' continua esperando o ok do dono). Para conferir sem gravar use conferir=true.",
+        "params": {"id": ("string", "id do item"), "quando": ("string", "AAAA-MM-DD HH:MM"), "modo": ("string", "teste | normal | sem_feed"),
+                   "legenda": ("string", "nova legenda"), "conferir": ("boolean", "só conferir (ensaio: arquivo, legenda, horário, conta)")},
+        "obrig": ["id"],
+        "fn": lambda a: A.conferir(a["id"], a.get("quando", ""), a.get("modo", "")) if a.get("conferir") else A.mudar(a["id"], a.get("quando") or None, a.get("modo") or None, a.get("legenda")),
+    },
+    "studio_agenda_publicar_agora": {
+        "descricao": "Antecipa para agora um post que o DONO já agendou (status 'agendado'). Recusa item só 'aguardando': o ok é do dono, no botão Agendar do painel. Publica pelo servidor do Studio (precisa estar ligado).",
+        "params": {"id": ("string", "id do item")}, "obrig": ["id"],
+        "fn": lambda a: _publicar_agora(a["id"]),
+    },
     "studio_abrir_painel": {
         "descricao": "Garante o painel X-GO Studio no ar (127.0.0.1:4340) e abre no navegador.",
         "params": {"abrir": ("boolean", "abrir o navegador (padrão sim)")},
         "fn": lambda a: _abrir_painel(a.get("abrir", True)),
     },
 }
+
+
+def _publicar_agora(iid):
+    """No MCP (processo à parte) só antecipa o horário; quem publica é o agendador do servidor (até 1 min)."""
+    it = next((x for x in A.listar(True)["fila"] if x["id"] == iid), None)
+    if not it:
+        raise ValueError("item não está na agenda")
+    if it["status"] != "agendado":
+        raise ValueError("só publica item já agendado pelo dono (status 'agendado'); este está " + it["status"])
+    r = A.mudar(iid, quando="agora")
+    no_ar = _abrir_painel(False).get("ja_estava_no_ar")
+    return {"ok": True, "item": r["item"], "aviso": "o agendador do Studio publica em até 1 min" + ("" if no_ar else " (o Studio acabou de ser ligado)")}
 
 
 def _schema(f):
@@ -99,7 +137,7 @@ def tratar(msg):
     if met == "initialize":
         return {"protocolVersion": msg.get("params", {}).get("protocolVersion", "2024-11-05"),
                 "capabilities": {"tools": {}}, "serverInfo": {"name": "xgo-studio", "version": VERSAO},
-                "instructions": "Painel X-GO Studio do @well.free. Pedidos do painel chegam por studio_pedidos; registre o andamento com studio_pedido_atualizar."}
+                "instructions": "Painel X-GO Studio do @well.free. Pedidos do painel chegam por studio_pedidos; registre o andamento com studio_pedido_atualizar. Agenda do Instagram sem Hermes: studio_agenda*, e só o dono dá o ok (Agendar)."}
     if met == "tools/list":
         return {"tools": [{"name": n, "description": f["descricao"], "inputSchema": _schema(f)} for n, f in FERRAMENTAS.items()]}
     if met == "tools/call":

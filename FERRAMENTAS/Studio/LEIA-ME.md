@@ -29,6 +29,11 @@ Ele foi copiado das funções do painel visto no vídeo de referência (minuto 8
 - **YouTube/LinkedIn/TikTok**: clique no card, cole a chave do Composio uma vez e o login da rede abre sozinho.
 - **Configurações**: cor de destaque, fundo, densidade, tela inicial, vídeos automáticos, formato/duração padrão, aprimorar e confirmar envio, som e notificação ao terminar, desligar o Studio.
 
+## Novidades (11/12/2026, tarde)
+- **Pedido em ~4 s:** o servidor deixa o Claude Code **aquecido** (processo aberto, só com o MCP `xgo-studio`, ganchos já rodados). "Usar este estilo" → 1ª linha na Conversa em ~4 s (antes ~50 s). A resposta do dono ("ok") vai no **mesmo processo** por 10 min (conversa viva, ~5 s). Estado: `GET /api/motores`. Se o login cair por disputa entre pedidos, tenta 1x sozinho.
+- **Agenda › Instagram direto:** agenda própria do Studio que publica pela **API oficial do Instagram** (`insta.py`), para quem não usa o Hermes (o Hermes continua na outra aba). *Adicionar vídeo pronto* → entra "Aguardando seu ok" → *Conferir* (ensaio) → *Agendar* (o seu ok) → publica no horário. Fila em `08-dados/agenda-ig.json`; o agendador roda **só com o Studio ligado**. Configurações › *Agenda publica por*: Hermes, Instagram direto ou ambos.
+- **MCP:** `studio_agenda`, `studio_agenda_adicionar`, `studio_agenda_mudar` (ou `conferir`), `studio_agenda_publicar_agora` (só item já agendado pelo dono). O Claude conectado gere a fila; o ok continua sendo do dono.
+
 ## Como o painel fala com o Claude Code
 | Motor (seletor da caixa) | O que acontece | Quando usar |
 |---|---|---|

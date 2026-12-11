@@ -74,7 +74,17 @@ def checar():
     return obrig, opc
 
 
+CARIMBO = RAIZ / "00-SISTEMA" / "cache" / "verificar.ok"
+
+
 def main():
+    import time
+    if "--hook" in sys.argv:  # tudo ok nas últimas 12 h: não confere de novo (sessão abre ~3 s mais rápido)
+        try:
+            if time.time() - CARIMBO.stat().st_mtime < 12 * 3600:
+                return 0
+        except OSError:
+            pass
     obrig, opc = checar()
     falta = [n for n, ok, _ in obrig if not ok]
     if "--hook" in sys.argv:
@@ -84,6 +94,9 @@ def main():
                   "depois `python 00-SISTEMA/bin/verificar.py`. Se o instalador acabou de instalar FFmpeg/Node/Python, "
                   "peça ao usuário para fechar e abrir o terminal/Claude Code e rode de novo. "
                   "Avise o usuário em português simples o que está faltando e o que você vai instalar.")
+        if not falta:
+            CARIMBO.parent.mkdir(parents=True, exist_ok=True)
+            CARIMBO.write_text("ok", encoding="utf-8")
         return 1 if falta else 0
     print("OBRIGATÓRIO")
     for n, ok, d in obrig:

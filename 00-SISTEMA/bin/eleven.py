@@ -9,7 +9,8 @@
 Chave: env ELEVENLABS_API_KEY ou 00-SISTEMA/segredos/elevenlabs.key (nunca imprimir).
 Cache: mesmo texto + voz + modelo + ajustes = reaproveita o áudio sem gastar crédito.
 """
-import base64, hashlib, json, os, sys, time, urllib.error, urllib.request
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
+import atexit, base64, hashlib, json, os, sys, time, urllib.error, urllib.request
 from datetime import datetime
 from pathlib import Path
 
@@ -27,6 +28,9 @@ VOZ_PADRAO = "iP95p4xoKVk53GoZ742B"   # Chris (premade) — padrão do projeto d
 MODELO_PADRAO = "eleven_v4"           # com language_code "pt": pronúncia e números em português (ver 00-SISTEMA/VOZES.md)
 AJUSTES_PADRAO = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.15, "use_speaker_boost": True, "speed": 1.1}
 ALERTA_PCT = 0.20                    # avisa quando sobrar menos de 20%
+# Regra 11/12/2026: todo saldo lido vai para o cache que o X-GO Studio mostra (nunca fica velho).
+STUDIO_SALDO = SISTEMA.parent / "FERRAMENTAS" / "Studio" / "08-dados" / "cache" / "eleven.json"
+_gastou = False                      # houve geração real (não cache) neste processo?
 
 
 def chave() -> str | None:
@@ -50,7 +54,31 @@ def saldo() -> dict:
     s = _req("/v1/user/subscription")
     usados, limite = s["character_count"], s["character_limit"]
     reset = datetime.fromtimestamp(s["next_character_count_reset_unix"]).strftime("%d/%m/%Y")
-    return {"plano": s.get("tier"), "usados": usados, "limite": limite, "restam": limite - usados, "renova": reset}
+    d = {"plano": s.get("tier"), "usados": usados, "limite": limite, "restam": limite - usados, "renova": reset}
+    _gravar_studio(d)
+    return d
+
+
+def _gravar_studio(d: dict) -> None:
+    """Espelha o saldo no cache do Studio (falha silenciosa: nunca atrapalha a voz)."""
+    try:
+        STUDIO_SALDO.parent.mkdir(parents=True, exist_ok=True)
+        STUDIO_SALDO.write_text(json.dumps({**d, "quando": datetime.now().isoformat(timespec="minutes")},
+                                           ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:
+        pass
+
+
+def _atualizar_ao_sair() -> None:
+    """Gerou áudio de verdade? Lê o saldo novo uma vez no fim do processo (GET, não gasta crédito)."""
+    if _gastou:
+        try:
+            saldo()
+        except Exception:
+            pass
+
+
+atexit.register(_atualizar_ao_sair)
 
 
 def aviso_saldo(precisa: int = 0) -> str:
@@ -128,6 +156,7 @@ def falar(texto: str, mp3: Path, voz: str = VOZ_PADRAO, modelo: str = MODELO_PAD
         for tent in range(3):
             try:
                 r = _req(f"/v1/text-to-speech/{voz}/with-timestamps?output_format=mp3_44100_128", corpo)
+                global _gastou; _gastou = True
                 break
             except RuntimeError as e:
                 if "429" in str(e) and tent < 2:
@@ -156,6 +185,7 @@ def dialogo(falas: list[tuple[str, str]], mp3: Path, modelo: str = MODELO_PADRAO
         if ajustes:
             corpo["settings"] = ajustes   # só stability/similarity (doc oficial)
         r = _req("/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_128", corpo, timeout=240)
+        global _gastou; _gastou = True
         c_mp3.write_bytes(base64.b64decode(r["audio_base64"]))
         c_js.write_text(json.dumps({"alinhamento": r.get("normalized_alignment") or r.get("alignment"),
                                     "segmentos": r["voice_segments"]}, ensure_ascii=False), encoding="utf-8")

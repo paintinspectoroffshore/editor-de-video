@@ -39,6 +39,7 @@ MIDIA = {  # raiz pública /midia/<nome>/... -> pasta real (só leitura)
     "catalogo": CATALOGO,
     "biblioteca": BIBLIO,
     "ref": STUDIO / "06-referencia-video",
+    "carrossel-ref": RAIZ / ".claude" / "skills" / "criador-de-carrosseis",  # capas da aula + acervo (modelos C37–C45)
 }
 MARCA = {"nome": "X-GO Studio", "perfil": "@well.free", "dono": "Well Machado", "loja": "https://xgoos.com.br/"}
 PY = sys.executable or "python"
@@ -169,7 +170,8 @@ def _producao():
             "video": _rel_ou_none("", e.get("video")), "poster": _rel_ou_none("", e.get("poster")),
             "skill": e.get("skill"), "comando": " ".join(["python"] + e["comando_novo"]) if e.get("comando_novo") else None,
             "comando_novo": e.get("comando_novo"), "grupo": "estilos", "status": e.get("status", ""),
-            "passos": e.get("passos", []), "_prompt": e.get("prompt", ""),
+            "passos": e.get("passos", []), "_prompt": e.get("prompt", ""), "entrega": e.get("entrega"),
+            "previa_imgs": [u for u in (_rel_ou_none("", x) for x in e.get("previa_imgs") or []) if u],
             "provas": (pv.get(e.get("prova_de") or e["id"]) or [])[:8], "n_provas": len(pv.get(e.get("prova_de") or e["id"]) or []),
         })
         if not out[-1]["video"] and out[-1]["provas"]:
@@ -309,7 +311,7 @@ def estilos(grupo: str | None = None, busca: str = "", todos: bool = False):
     if grupo:
         lst = [e for e in lst if e["grupo"] == grupo]
     if not todos:  # só o que tem vídeo real de prova (estilo sem vídeo não entra)
-        lst = [e for e in lst if e.get("video") and e.get("status") != "novo"]
+        lst = [e for e in lst if (e.get("video") or e.get("previa_imgs")) and e.get("status") != "novo"]  # previa_imgs = exemplo real (aula)
     if busca:
         b = busca.lower()
         lst = [e for e in lst if b in (e["nome"] + " " + e["familia"] + " " + e["descricao"] + " " + e["id"]).lower()]
@@ -673,7 +675,9 @@ CONFIG_PADRAO = {"motor": "fundo", "modelo": "sonnet", "porta": 4340, "abrir_nav
                  # personalização (aplicada no navegador)
                  "cor": "roxo", "tema": "escuro", "densidade": "normal", "aba_inicial": "home", "autoplay": True,
                  "som_fim": True, "aviso_fim": True, "confirmar_envio": False, "aprimorar_padrao": False,
-                 "duracao_padrao": 45, "formato_padrao": "9:16", "orbe_estilo": "orbe", "so_validados": True}
+                 "duracao_padrao": 45, "formato_padrao": "9:16", "orbe_estilo": "orbe", "so_validados": True,
+                 # onde a Agenda publica: hermes (app do Hermes), instagram (API oficial direto, agenda do Studio) ou ambos
+                 "publicador": "ambos"}
 
 
 def config(novo: dict | None = None):
@@ -696,7 +700,8 @@ def criar_projeto(estilo_id: str, slug: str):
     s = slug_ok(slug)
     if not s:
         raise ValueError("slug vazio: use letras, números e hífen")
-    args = [a.replace("<slug>", s) for a in e["comando_novo"]]
+    hoje = datetime.now().strftime("%d-%m-%Y")
+    args = [a.replace("<slug>", s).replace("<data>", hoje) for a in e["comando_novo"]]
     antes = {p.name for p in MIDIA["projetos"].iterdir()} | {p.name for p in MIDIA["carrosseis"].iterdir()}
     rc, out = _rodar_py(args, timeout=120)
     depois = {p.name for p in MIDIA["projetos"].iterdir()} | {p.name for p in MIDIA["carrosseis"].iterdir()}
@@ -831,31 +836,219 @@ def _linha_evento(ev: dict) -> list[str]:
     return []
 
 
-def _acompanhar(pid: str, proc: subprocess.Popen, inicio: float):
-    lg = LOGS / f"{pid}.log"
-    resultado = ""
-    with lg.open("a", encoding="utf-8") as fh:
-        for linha in proc.stdout:
+# ---------------------------------------------------------------- motor do Claude (rápido)
+# Cada pedido "em segundo plano" roda num processo `claude -p --input-format stream-json`. Para não esperar a partida
+# (~50 s com 17 MCP globais; ~12 s enxuto), o servidor deixa 1 processo AQUECIDO por modelo, já com ganchos e MCP
+# carregados: o pedido só escreve a mensagem no stdin (~4 s até a 1ª resposta). Depois do resultado, o processo fica
+# vivo QUENTE_SESSAO s: a resposta do dono ("ok") vai no mesmo processo, sem --resume frio.
+QUENTE_POOL_S = 30 * 60      # renova o aquecido (pega CLAUDE.md/skills novos)
+QUENTE_SESSAO_S = 10 * 60    # mantém a conversa viva para a resposta do dono
+MAX_CONVERSAS = 3            # conversas vivas ao mesmo tempo (cada uma ~200 MB)
+_motores: list = []          # todos os vivos
+_quentes: dict = {}          # modelo -> motor livre (sem sessão)
+_sessoes: dict = {}          # session_id -> motor ocioso com essa conversa
+_trava_m = threading.Lock()
+
+
+def _cmd_claude(modelo: str, sessao: str | None = None) -> list[str]:
+    cmd = [shutil.which("claude") or "claude", "-p", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose",
+           "--mcp-config", str(_mcp_config_arq()), "--strict-mcp-config",
+           "--permission-mode", "acceptEdits", "--allowedTools", *FERRAMENTAS_FUNDO]
+    if modelo and modelo != "padrao":
+        cmd += ["--model", modelo]
+    if sessao:
+        cmd += ["--resume", sessao]
+    return cmd
+
+
+class _Motor:
+    def __init__(self, modelo: str, sessao: str | None = None):
+        self.modelo, self.sessao = modelo, sessao
+        self.pid = None            # pedido atual
+        self.inicio = 0.0
+        self.resultado = ""
+        self.retry = None          # (texto, já tentou)
+        self.criado = self.livre_desde = time.time()
+        self.proc = subprocess.Popen(_cmd_claude(modelo, sessao), cwd=RAIZ, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                     stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
+                                     env={**os.environ, "PYTHONIOENCODING": "utf-8"}, creationflags=NO_WINDOW)
+        with _trava_m:
+            _motores.append(self)
+        threading.Thread(target=self._ler, daemon=True).start()
+
+    def vivo(self):
+        return self.proc.poll() is None
+
+    def mandar(self, pid: str, texto: str):
+        self.pid, self.inicio, self.resultado = pid, time.time(), ""
+        _proc[pid] = self.proc
+        self.proc.stdin.write(json.dumps({"type": "user", "message": {"role": "user", "content": texto}}, ensure_ascii=False) + "\n")
+        self.proc.stdin.flush()
+
+    def fechar(self):
+        try:
+            self.proc.stdin.close()
+        except Exception:
+            pass
+
+    def _ler(self):
+        for linha in self.proc.stdout:
             linha = linha.strip()
-            if not linha:
+            pid = self.pid
+            if not linha or not pid:  # eventos dos ganchos antes do pedido: descarta
                 continue
             try:
                 ev = json.loads(linha)
             except Exception:
-                fh.write(linha + "\n"); fh.flush()
+                with (LOGS / f"{pid}.log").open("a", encoding="utf-8") as fh:
+                    fh.write(linha + "\n")
                 continue
-            if ev.get("type") == "system" and ev.get("session_id"):
+            if ev.get("session_id") and ev.get("type") == "system":
+                self.sessao = ev["session_id"]
                 with _trava:
                     d = ler_json(_ped_arq(pid))
-                    if d and d.get("sessao") != ev["session_id"]:
-                        d["sessao"] = ev["session_id"]
+                    if d and d.get("sessao") != self.sessao:
+                        d["sessao"] = self.sessao
                         gravar_json(_ped_arq(pid), d)
+            linhas = _linha_evento(ev)
+            if linhas:
+                with (LOGS / f"{pid}.log").open("a", encoding="utf-8") as fh:
+                    fh.write("\n".join(linhas) + "\n")
             if ev.get("type") == "result":
-                resultado = str(ev.get("result") or "")
-            for l in _linha_evento(ev):
-                fh.write(l + "\n"); fh.flush()
-    rc = proc.wait()
-    _proc.pop(pid, None)
+                self.resultado = str(ev.get("result") or "")
+                rapido = (ev.get("duration_ms") or 0) < 3000
+                if _sem_login(self.resultado) and rapido and not (self.retry and self.retry[1]):
+                    self.pid = None
+                    self._repetir(pid)  # disputa de token entre processos: tenta 1x num motor novo
+                    self.fechar()
+                    break
+                self.pid = None
+                _proc.pop(pid, None)
+                _finalizar(pid, 0 if ev.get("subtype") == "success" else 1, self.resultado, self.inicio)
+                self.livre_desde = time.time()
+                if self.sessao:
+                    sobra = []
+                    with _trava_m:
+                        _sessoes[self.sessao] = self
+                        livres = sorted((m for m in _sessoes.values() if m.pid is None), key=lambda m: m.livre_desde)
+                        while len(livres) > MAX_CONVERSAS:  # poupa memória: fecha as conversas paradas há mais tempo
+                            v = livres.pop(0)
+                            sobra.append(v)
+                            for k, x in list(_sessoes.items()):
+                                if x is v:
+                                    _sessoes.pop(k, None)
+                    for v in sobra:
+                        v.fechar()
+        rc = self.proc.wait()
+        with _trava_m:
+            if self in _motores:
+                _motores.remove(self)
+            for k, v in list(_sessoes.items()):
+                if v is self:
+                    _sessoes.pop(k, None)
+            for k, v in list(_quentes.items()):
+                if v is self:
+                    _quentes.pop(k, None)
+        if self.pid:  # morreu no meio (parado, erro)
+            _proc.pop(self.pid, None)
+            _finalizar(self.pid, rc, self.resultado, self.inicio)
+            self.pid = None
+
+    def _repetir(self, pid):
+        d = ler_json(_ped_arq(pid)) or {}
+        with (LOGS / f"{pid}.log").open("a", encoding="utf-8") as fh:
+            fh.write("⏳ login ocupado por outro pedido; tentando de novo…\n")
+        time.sleep(2)
+        m = _Motor(self.modelo, d.get("sessao") if d.get("aba") == "chat" else None)
+        m.retry = (d.get("prompt", ""), True)
+        m.mandar(pid, d.get("prompt", ""))
+        d["os_pid"] = m.proc.pid
+        gravar_json(_ped_arq(pid), d)
+
+
+def _sem_login(txt: str) -> bool:
+    t = (txt or "").lower()
+    return "not logged in" in t or "/login" in t
+
+
+def _aquecer(modelo: str):
+    """Garante 1 motor livre e pronto para `modelo` (roda em segundo plano)."""
+    if not shutil.which("claude"):
+        return
+    with _trava_m:
+        m = _quentes.get(modelo)
+        if m and m.vivo():
+            return
+        _quentes[modelo] = None  # reserva
+    try:
+        novo = _Motor(modelo)
+    except Exception:
+        with _trava_m:
+            _quentes.pop(modelo, None)
+        return
+    with _trava_m:
+        _quentes[modelo] = novo
+
+
+def iniciar_motores():
+    """Chamado na partida do servidor: aquece o modelo padrão e liga o zelador."""
+    threading.Thread(target=_aquecer, args=(config().get("modelo") or "sonnet",), daemon=True).start()
+
+    def zelador():
+        while True:
+            time.sleep(60)
+            agora = time.time()
+            with _trava_m:
+                velhos = [m for k, m in list(_sessoes.items()) if m.pid is None and agora - m.livre_desde > QUENTE_SESSAO_S]
+                for k, m in list(_sessoes.items()):
+                    if m in velhos:
+                        _sessoes.pop(k, None)
+                frios = [(k, m) for k, m in list(_quentes.items()) if m and m.pid is None and agora - m.criado > QUENTE_POOL_S]
+                for k, _ in frios:
+                    _quentes.pop(k, None)
+            for m in velhos:
+                m.fechar()
+            for k, m in frios:
+                m.fechar()
+                _aquecer(k)
+    threading.Thread(target=zelador, daemon=True).start()
+
+
+def desligar_motores():
+    with _trava_m:
+        todos = list(_motores)
+    for m in todos:
+        try:
+            subprocess.run(["taskkill", "/PID", str(m.proc.pid), "/T", "/F"], capture_output=True, creationflags=NO_WINDOW, timeout=10)
+        except Exception:
+            pass
+
+
+def motores_estado():
+    with _trava_m:
+        return {"quentes": {k: bool(m and m.vivo()) for k, m in _quentes.items()},
+                "conversas_vivas": len(_sessoes), "processos": len(_motores)}
+
+
+def _pegar_motor(modelo: str, sessao: str | None):
+    with _trava_m:
+        if sessao:
+            m = _sessoes.get(sessao)
+            if m and m.vivo() and m.pid is None:
+                _sessoes.pop(sessao, None)
+                return m, "conversa viva"
+        else:
+            m = _quentes.get(modelo)
+            if m and m.vivo() and m.pid is None:
+                _quentes.pop(modelo, None)
+                threading.Thread(target=_aquecer, args=(modelo,), daemon=True).start()
+                return m, "aquecido"
+    if not sessao:
+        threading.Thread(target=_aquecer, args=(modelo,), daemon=True).start()
+    return _Motor(modelo, sessao), "partida a frio"
+
+
+def _finalizar(pid: str, rc: int, resultado: str, inicio: float):
     d = ler_json(_ped_arq(pid)) or {}
     pasta = d.get("pasta")
     if not pasta:  # pasta nova criada durante o pedido
@@ -866,7 +1059,7 @@ def _acompanhar(pid: str, proc: subprocess.Popen, inicio: float):
     if d.get("status") == "parado":
         final = "parado"
     d.update(status=final, pasta=pasta, resultado=resultado[-4000:], fim=datetime.now().isoformat(timespec="seconds"), codigo_saida=rc)
-    if "not logged in" in resultado.lower() or "/login" in resultado:
+    if _sem_login(resultado):
         d["status"] = "erro"
         d["resumo"] = "O Claude Code deste PC não está logado: abra o PowerShell, rode `claude` e faça /login (uma vez). Depois reenvie."
     if not d.get("resumo") and resultado:
@@ -909,27 +1102,16 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
         if not simular:
             subprocess.Popen(cmd, cwd=RAIZ, creationflags=0x00000010)  # CREATE_NEW_CONSOLE
         return d
-    # fundo: claude -p com eventos em fluxo, log legível ao vivo
-    cmd = [exe, "-p", "--output-format", "stream-json", "--verbose", "--mcp-config", str(mcp),
-           "--permission-mode", "acceptEdits", "--allowedTools", *FERRAMENTAS_FUNDO]
-    if modelo and modelo != "padrao":
-        cmd += ["--model", modelo]
-    if sessao:
-        cmd += ["--resume", sessao]
-    d.update(status="rodando", comando=" ".join(c if " " not in c else f'"{c}"' for c in cmd[:6]) + " …")
+    # fundo: motor aquecido (ou conversa viva), eventos em fluxo e log legível ao vivo
+    d.update(status="rodando", comando="claude -p (stream-json, só MCP xgo-studio)")
     gravar_json(_ped_arq(pid), d)
     if simular:
         return d
-    (LOGS / f"{pid}.log").write_text(f"⏳ {datetime.now():%H:%M:%S} enviando ao Claude Code ({modelo})…\n", encoding="utf-8")
-    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "XGO_STUDIO_PEDIDO": pid}
-    proc = subprocess.Popen(cmd, cwd=RAIZ, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                            text=True, encoding="utf-8", errors="replace", env=env, creationflags=NO_WINDOW)
-    proc.stdin.write(final)
-    proc.stdin.close()
-    _proc[pid] = proc
-    d["os_pid"] = proc.pid
+    m, como = _pegar_motor(modelo, sessao)
+    (LOGS / f"{pid}.log").write_text(f"⏳ {datetime.now():%H:%M:%S} enviando ao Claude Code ({modelo} · {como})…\n", encoding="utf-8")
+    d.update(os_pid=m.proc.pid, partida=como)
     gravar_json(_ped_arq(pid), d)
-    threading.Thread(target=_acompanhar, args=(pid, proc, time.time()), daemon=True).start()
+    m.mandar(pid, final)
     return d
 
 

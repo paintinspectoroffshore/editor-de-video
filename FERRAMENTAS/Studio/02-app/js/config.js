@@ -44,6 +44,7 @@
       function previa() { XG.aplicarCfg({ ...cfg, cor, tema: tema.value, densidade: dens.value }); }
 
       // --- Produção
+      const publicador = sel('Agenda publica por', [['ambos', 'Hermes e Instagram direto (as duas abas)'], ['hermes', 'Só Hermes'], ['instagram', 'Só Instagram direto (API oficial)']], cfg.publicador || 'ambos');
       const motor = sel('Motor padrão', [['fundo', 'Claude Code · em segundo plano'], ['janela', 'Claude Code · abrir janela'], ['fila', 'Fila do MCP (uma sessão pega)']], cfg.motor || 'fundo');
       const modelo = sel('Modelo padrão', [['padrao', 'Padrão do Claude Code'], ['sonnet', 'Sonnet (rápido e bom)'], ['opus', 'Opus (máxima qualidade)'], ['haiku', 'Haiku (barato)']], cfg.modelo || 'sonnet');
       const formato = sel('Formato padrão', [['9:16', 'Vertical 9:16 (Reels)'], ['4:5', 'Carrossel 4:5'], ['16:9', 'Horizontal 16:9 (YouTube)']], cfg.formato_padrao || '9:16');
@@ -71,7 +72,7 @@
       const salvar = h('button', { class: 'btn-roxo cfg-salvar', type: 'button', onclick: async () => {
         const novo = Object.assign({}, cfg, {
           cor, tema: tema.value, densidade: dens.value, aba_inicial: inicial.value, autoplay: auto.c.checked, so_validados: valid.c.checked, orbe_estilo: orbe.value,
-          motor: motor.value, modelo: modelo.value, formato_padrao: formato.value, duracao_padrao: +dur.value, aprimorar_padrao: aprim.c.checked, confirmar_envio: conf.c.checked,
+          motor: motor.value, publicador: publicador.value, modelo: modelo.value, formato_padrao: formato.value, duracao_padrao: +dur.value, aprimorar_padrao: aprim.c.checked, confirmar_envio: conf.c.checked,
           som_fim: som.c.checked, aviso_fim: aviso.c.checked, abrir_navegador: nav.c.checked,
         });
         try {
@@ -87,7 +88,7 @@
         h('section', { class: 'cartao-flat' }, h('h2', null, '🎨 Aparência'), h('div', { class: 'campo largo' }, h('span', null, 'Cor de destaque'), cores),
           campo('Tema', tema), campo('Densidade', dens)),
         h('section', { class: 'cartao-flat' }, h('h2', null, '🖥️ Painel'), campo('Tela inicial ao abrir', inicial), campo('Uso dos assistentes', orbe), auto.el, valid.el),
-        h('section', { class: 'cartao-flat' }, h('h2', null, '🎬 Produção'), campo('Motor padrão', motor, 'Como o pedido chega ao Claude Code.'), campo('Modelo padrão', modelo),
+        h('section', { class: 'cartao-flat' }, h('h2', null, '🎬 Produção'), campo('Motor padrão', motor, 'Como o pedido chega ao Claude Code.'), campo('Agenda publica por', publicador, 'Hermes (app do Hermes) e/ou a agenda do Studio pela API oficial do Instagram.'), campo('Modelo padrão', modelo),
           campo('Formato padrão', formato), h('div', { class: 'campo largo' }, h('span', null, 'Duração padrão dos vídeos'), h('div', { class: 'cfg-linha' }, dur, durTxt)), aprim.el, conf.el),
         h('section', { class: 'cartao-flat' }, h('h2', null, '🔔 Avisos'), som.el, aviso.el, h('div', { class: 'cfg-linha' }, permitir, testar)),
         h('section', { class: 'cartao-flat' }, h('h2', null, '⚙️ Sistema'), nav.el,

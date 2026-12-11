@@ -32,6 +32,7 @@ if sys.platform == "win32":
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nucleo as N
 import extras as X  # noqa: E402
+import agenda_ig as A  # noqa: E402
 
 APP = N.STUDIO / "02-app"
 mimetypes.add_type("text/javascript", ".js")
@@ -149,6 +150,8 @@ class Studio(BaseHTTPRequestHandler):
             self._json({"ok": False, "erro": f"erro interno: {e}"}, 500)
 
     def _get_api(self, r, q):
+        if r == "motores":
+            return N.motores_estado()
         if r == "estado":
             return N.estado()
         if r == "estilos":
@@ -182,6 +185,12 @@ class Studio(BaseHTTPRequestHandler):
             return N.config()
         if r == "claude/conexao":
             return N.claude_conexao()
+        if r == "agenda-ig/fila":
+            return A.listar(q.get("tudo") == "1")
+        if r == "agenda-ig/prontos":
+            return A.prontos()
+        if r == "agenda-ig/conta":
+            return A.conta_ok()
         if r == "hermes/fila":
             return X.hermes_fila(q.get("tudo") == "1", q.get("forcar") == "1")
         if r == "redes":
@@ -270,12 +279,30 @@ class Studio(BaseHTTPRequestHandler):
             return X.excluir_arquivo(c.get("area", ""), c.get("nome", ""))
         if r == "pasta/excluir":
             return X.excluir_pasta(c.get("nome", ""), c.get("tipo", "carrossel"))
+        if r == "agenda-ig/acao":
+            ac, iid = c.get("acao", ""), str(c.get("id") or "")
+            if ac == "adicionar":
+                return A.adicionar(c.get("arquivo", ""), c.get("quando", ""), c.get("modo") or "teste", c.get("legenda"))
+            if ac == "plano":
+                return A.conferir(iid, c.get("quando", ""), c.get("modo", ""))
+            if ac == "agendar":
+                return A.agendar(iid, c.get("quando", ""), c.get("modo", ""))
+            if ac == "desagendar":
+                return A.desagendar(iid)
+            if ac == "descartar":
+                return A.descartar(iid)
+            if ac == "legenda":
+                return A.mudar(iid, legenda=c.get("legenda", ""))
+            if ac == "mudar":
+                return A.mudar(iid, c.get("quando") or None, c.get("modo") or None, c.get("legenda"))
+            raise ValueError("ação inválida")
         if r == "hermes/acao":
             return X.hermes_acao(c.get("acao", ""), c.get("id"), c.get("quando", ""), c.get("modo", ""), c.get("story"), c.get("legenda", ""))
         m = re.fullmatch(r"redes/(\w+)/(vincular|atualizar)", r)
         if m:
             return X.vincular(m.group(1)) if m.group(2) == "vincular" else X.atualizar_rede(m.group(1))
         if r == "desligar":
+            N.desligar_motores()
             threading.Timer(0.3, N._servidor.shutdown).start()
             return {"ok": True}
         if r == "claude/conectar":
@@ -316,6 +343,8 @@ def main():
     (N.DADOS / "servidor.url").write_text(url, encoding="utf-8")
     print(f"X-GO Studio no ar: {url}  (Ctrl+C para parar)", flush=True)
     N.atualizar_uso()
+    N.iniciar_motores()  # deixa o Claude aquecido: pedido começa em segundos
+    A.iniciar()  # agendador da agenda própria (Instagram direto)
     threading.Thread(target=N.aquecer, daemon=True).start()
     threading.Thread(target=lambda: (N.provas(), X.sistema()), daemon=True).start()
     if "--sem-abrir" not in sys.argv and N.config().get("abrir_navegador", True):
@@ -324,6 +353,8 @@ def main():
         srv.serve_forever()
     except KeyboardInterrupt:
         pass
+    finally:
+        N.desligar_motores()
 
 
 if __name__ == "__main__":

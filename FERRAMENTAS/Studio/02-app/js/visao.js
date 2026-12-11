@@ -174,7 +174,7 @@
         const e = eleven || uso.eleven;
         if (e && e.restam != null) {
           const pct = e.limite ? Math.max(0, Math.min(100, Math.round((e.restam / e.limite) * 100))) : null;
-          usoCorpo.appendChild(cartaoUso('ElevenLabs', 'mic', XG.num(e.restam), 'créditos · renova ' + (e.renova || e.quando || 'sem data'),
+          usoCorpo.appendChild(cartaoUso('ElevenLabs', 'mic', XG.num(e.restam), 'créditos · renova ' + (e.renova || 'sem data') + (e.quando ? ' · lido ' + e.quando.slice(11, 16) : ''),
             detalhes ? [e.plano ? 'plano ' + XG.planoPt(e.plano) : '', e.usados != null ? 'usados ' + XG.num(e.usados) : '', e.limite != null ? 'limite ' + XG.num(e.limite) : ''].filter(Boolean).join(' · ') : null, { pct }));
         } else {
           const btn = h('button', { class: 'btn-fantasma pequeno', type: 'button', onclick: async () => {
@@ -240,6 +240,19 @@
         if (est.uso && est.uso.claude && est.uso.claude.calculando && tentativas++ < 24) {
           setTimeout(() => { if (host.isConnected) carregar(true); }, 5000);
         }
+        renovarEleven(forcar);
+      }
+      // Regra 11/12/2026: saldo da ElevenLabs nunca fica velho. Cache com mais de 10 min (ou botão Recarregar)
+      // busca o saldo de novo em segundo plano (GET de assinatura, não gasta crédito).
+      let renovandoEleven = false;
+      async function renovarEleven(forcar) {
+        const e = eleven || (est && est.uso && est.uso.eleven);
+        const idade = e && e.quando ? (Date.now() - new Date(e.quando).getTime()) / 60000 : Infinity;
+        if (renovandoEleven || (!forcar && idade < 10) || (forcar && idade < 1)) return;
+        renovandoEleven = true;
+        try { const r = await XG.post('/api/uso/eleven'); const d = r.eleven || r.uso || r; if (d && d.restam != null) { eleven = d; if (host.isConnected) pintarUso(); } }
+        catch (err) { /* sem chave ou sem rede: fica o último valor */ }
+        finally { renovandoEleven = false; }
       }
       usoCorpo.appendChild(XG.vazio('Carregando…'));
       carregar(true);
