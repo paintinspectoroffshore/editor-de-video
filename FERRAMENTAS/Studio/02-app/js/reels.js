@@ -189,7 +189,27 @@
       if (!todosEst.length) { estilos.appendChild(XG.vazio('Nenhum estilo 9:16 encontrado.')); return; }
       estiloSel = todosEst.find((i) => i.id === '01') || todosEst[0];
       pintarAbas(); pintarEst(); atualizar();
+      vigiarDemos();
     }).catch((e) => estilos.appendChild(XG.erro(e)));
+    /* demo nova pronta → card ganha o vídeo sozinho (a cada 45 s com a aba visível e ao voltar para a aba) */
+    const assinVideos = (l) => l.filter((i) => i.video).map((i) => i.id + i.video).join('|');
+    function vigiarDemos() {
+      let ultima = assinVideos(todosEst);
+      const conferir = () => {
+        if (!estilos.isConnected) { clearInterval(t); document.removeEventListener('visibilitychange', conferir); return; }
+        if (document.hidden) return;
+        XG.get('/api/estilos?grupo=estilos').then((l) => {
+          const novos = l.filter((i) => String(i.formato || '').includes('9:16') && !/legado/i.test(i.status || ''));
+          const a = assinVideos(novos);
+          if (a === ultima || !novos.length) return;
+          ultima = a; todosEst = novos;
+          if (estiloSel) estiloSel = todosEst.find((i) => i.id === estiloSel.id) || estiloSel;
+          pintarAbas(); pintarEst();
+        }).catch(() => {});
+      };
+      const t = setInterval(conferir, 45000);
+      document.addEventListener('visibilitychange', conferir);
+    }
 
     /* --- seus reels --- */
     const secao = h('section', { class: 'cartao-flat' }); area.appendChild(secao);

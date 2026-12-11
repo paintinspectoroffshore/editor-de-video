@@ -201,6 +201,21 @@ OPUS_GUIA = RAIZ / "FERRAMENTAS" / "refs-motion" / "lemo-opuscar" / "styles"
 OPUS_DEMOS = RAIZ / "REFERÊNCIAS" / "CATALOGO" / "_FRAMES" / "opuscar" / "demos"
 
 
+def _capa_demo(base: str):
+    """Capa do card = quadro do vídeo de demo (gera o .jpg na 1ª vez com ffmpeg); sem demo, None."""
+    mp4, jpg = OPUS_DEMOS / f"{base}.mp4", OPUS_DEMOS / f"{base}.jpg"
+    if not mp4.exists():
+        return None
+    if not jpg.exists() or jpg.stat().st_mtime < mp4.stat().st_mtime:
+        try:
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "6", "-i", str(mp4), "-frames:v", "1",
+                            "-vf", "scale=480:-2", "-q:v", "4", str(jpg)], timeout=20, check=False,
+                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        except (OSError, subprocess.SubprocessError):
+            return None
+    return _rel_ou_none("", f"frames/opuscar/demos/{base}.jpg")
+
+
 def _assin_demos() -> str:
     """Muda quando entra/sai/regrava um vídeo de demo: o card mostra o vídeo novo na hora, sem reiniciar."""
     try:
@@ -235,7 +250,7 @@ def _opuscar():
         out.append({
             "id": f"OP-{int(num):02d}", "numero": int(num), "nome": nome, "familia": fam, "selo": "Opuscar",
             "formato": "9:16", "duracao_s": None, "descricao": f"Estilo de filme Opuscar `{slug}` · {fam}. {uso}",
-            "bom_para": uso, "video": _rel_ou_none("", f"frames/opuscar/demos/{int(num):02d}_{slug}.mp4"), "poster": _rel_ou_none("", f"frames/opuscar/{poster}"),
+            "bom_para": uso, "video": _rel_ou_none("", f"frames/opuscar/demos/{int(num):02d}_{slug}.mp4"), "poster": _capa_demo(f"{int(num):02d}_{slug}") or _rel_ou_none("", f"frames/opuscar/{poster}"),
             "skill": "opuscar", "comando": "python 00-SISTEMA/bin/produzir.py novo <slug>",
             "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos",
             "status": f"{viab} {VIAB.get(viab, '')}".strip(), "viab": viab, "slug_opuscar": slug, "guia": guia,
@@ -391,6 +406,7 @@ def todos_estilos():
             if not e.get("motor"):
                 e["motor"] = "opuscar" if e.get("skill") == "opuscar" else por_grupo.get(e["grupo"])
             e.setdefault("motor_nome", (mm.get(e.get("motor") or "") or {}).get("nome"))
+        lst.sort(key=lambda e: e.get("selo") == "Opuscar" and not e.get("video"))  # Opuscar com demo antes dos sem demo
         return lst
     return em_cache("estilos:" + _assin_demos(), 300, calc)
 
