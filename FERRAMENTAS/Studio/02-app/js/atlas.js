@@ -102,18 +102,19 @@
         else v.pause();
       }), { rootMargin: '120px' }) : null;
 
-      const opCard = (it) => {
-        const v = h('video', { muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(it.poster) || null, 'aria-label': 'Vídeo: ' + it.nome });
-        v.muted = true; v.dataset.src = XG.midia(it.video) || '';
-        v.addEventListener('click', () => XG.tocar(it.video, it.nome, false, true));
-        const usar = h('button', { type: 'button', class: 'btn-roxo', title: 'Manda o pedido de um Reel neste estilo ao Claude (use o campo Seu tema)' }, 'Usar este estilo');
-        usar.onclick = async () => {
+      // card Opuscar no MESMO formato do Atlas (cartao), com ações próprias (prompt do estilo de filme)
+      const opPrompt = async (it) => (await XG.get('/api/estilo/' + it.id)).prompts.prompt;
+      const opCtx = {
+        async copiar(it) {
+          let t = await opPrompt(it); if (tema.value.trim()) t = t.replace('[TEMA DO VÍDEO]', tema.value.trim());
+          await XG.copiar(t); XG.toast('Copiado. Cole no Claude Code' + (tema.value.trim() ? '.' : ' e troque [TEMA DO VÍDEO] pelo seu tema.'), 'ok', 5000);
+        },
+        async enviar(it, btn) {
           const t = tema.value.trim();
           if (!t) { tema.focus(); XG.toast('Escreva o seu tema no campo do topo e clique de novo.', 'erro', 5000); return; }
-          usar.disabled = true; usar.textContent = 'Enviando…';
+          btn.disabled = true; btn.textContent = 'Enviando…';
           try {
-            const e = await XG.get('/api/estilo/' + it.id);
-            const prompt = e.prompts.prompt.replace('[TEMA DO VÍDEO]', t);
+            const prompt = (await opPrompt(it)).replace('[TEMA DO VÍDEO]', t);
             const c = XG.cfg || {};
             const titulo = it.id + ' · ' + it.nome + ' · ' + t.slice(0, 50);
             const r = await XG.post('/api/enviar', { aba: 'reels', prompt, estilo_id: it.id, titulo, motor: 'fundo', modelo: c.modelo || 'sonnet' });
@@ -121,14 +122,27 @@
             if (id != null && XG.abrirConversa) { XG.abrirConversa(id, { titulo, texto: 'Reel no estilo ' + it.nome + ': ' + t, modelo: c.modelo || 'sonnet', skill: 'opuscar', estilo: it.id + ' · ' + it.nome }); return; }
             XG.toast('Pedido enviado ao Claude. Acompanhe na Caixa de entrada.', 'ok', 5000);
           } catch (err) { XG.toast(err.message, 'erro', 8000); }
-          usar.disabled = false; usar.textContent = 'Usar este estilo';
-        };
-        if (obs) obs.observe(v);
-        return h('article', { class: 'op-card' },
-          h('div', { class: 'op-midia', title: 'Clique para ampliar' }, v, h('span', { class: 'atlas-num' }, it.id)),
-          h('div', { class: 'op-corpo' }, h('h3', null, it.nome), h('p', { class: 'atlas-meta' }, [it.familia, '10 s · 9:16'].join(' · ')),
-            h('p', { class: 'atlas-resumo', title: it.descricao }, it.bom_para || '')),
-          h('div', { class: 'atlas-acoes' }, usar));
+          btn.disabled = false; btn.textContent = 'Usar este estilo';
+        },
+        async personalizar(it) {
+          try {
+            let txt = await opPrompt(it); if (tema.value.trim()) txt = txt.replace('[TEMA DO VÍDEO]', tema.value.trim());
+            XG.limpar(caixaHost); caixaHost.hidden = false;
+            caixa = XG.caixaPrompt({ aba: 'reels', texto: txt, duracao: false, titulo: () => it.id + ' · ' + it.nome });
+            caixaHost.appendChild(h('div', { class: 'atlas-caixa-tit' }, h('b', null, it.id + ' · ' + it.nome), ' — troque o que está entre colchetes (Tab pula) e envie.'));
+            caixaHost.appendChild(caixa.el);
+            caixaHost.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          } catch (err) { XG.toast(err.message, 'erro', 6000); }
+        },
+      };
+      const opCard = (it) => {
+        const { card, video } = cartao({ id: it.id, numero: it.id, nome: it.nome, estilo: 'Estilo de filme Opuscar · ' + it.familia, tipo: 'Reel',
+          duracao_s: 10, formato_txt: '1080×1920', resumo: 'Estilo de filme Opuscar `' + it.slug_opuscar + '`. Vídeo de exemplo feito no Remotion.',
+          descricao: it.descricao, bom_curto: it.bom_para, bom_para: it.bom_para, video: it.video, poster: it.poster }, opCtx);
+        card.classList.add('op-vert');
+        if (it.poster) card.querySelector('.atlas-midia').style.setProperty('--op-bg', 'url("' + XG.midia(it.poster) + '")');
+        if (obs) obs.observe(video);
+        return card;
       };
       const pintarOp = () => XG.get('/api/estilos?grupo=estilos').then((l) => {
         const ops = l.filter((i) => i.selo === 'Opuscar' && i.video).sort((a, b) => a.numero - b.numero);
@@ -137,7 +151,7 @@
         if (!ops.length) return;
         opSec.appendChild(h('h2', { class: 'op-tit' }, 'Estilos de filme Opuscar · ', h('span', { class: 'atlas-marca' }, ops.length + ' com vídeo de exemplo'),
           h('small', null, ' Reels 9:16. Os 99 estão em Reels › Opuscar.')));
-        const g = h('div', { class: 'op-grade' }); ops.forEach((it) => g.appendChild(opCard(it))); opSec.appendChild(g);
+        const g = h('div', { class: 'atlas-grade' }); ops.forEach((it) => g.appendChild(opCard(it))); opSec.appendChild(g);
         return ops.length;
       }).catch(() => {});
       let nOp = 0;
