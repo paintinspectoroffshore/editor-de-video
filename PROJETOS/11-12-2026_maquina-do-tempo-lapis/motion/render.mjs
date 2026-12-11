@@ -79,4 +79,8 @@ if (mode === 'video') {
   }
   const out = path.join(ROOT, 'out', process.env.SAIDA || 'maquina-do-tempo.mp4');
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS / PASSO), '-i', path.join(dir, 'f%04d.jpg'), '-c:v', 'libx264', '-crf', '15', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]);
-  fs.rmSync(dir, { recursive: true, forc
+  fs.rmSync(dir, { recursive: true, force: true });
+  console.log('video', out, n, 'quadros');
+}
+await browser.close();
+server.close();

@@ -68,4 +68,8 @@ export const MARCAS = {
   cedilha: cx => [[[cx + .02, 0], [cx - .02, -.10], [cx + .08, -.15], [cx + .02, -.26], [cx - .10, -.24]]],
 };
 export const COMPOSTOS = {
-  'Á': ['A', 'agudo'], 'À': ['A', 'grave'], 'Â': ['A'
+  'Á': ['A', 'agudo'], 'À': ['A', 'grave'], 'Â': ['A', 'circunflexo'], 'Ã': ['A', 'til'],
+  'É': ['E', 'agudo'], 'Ê': ['E', 'circunflexo'], 'Í': ['I', 'agudo'],
+  'Ó': ['O', 'agudo'], 'Ô': ['O', 'circunflexo'], 'Õ': ['O', 'til'],
+  'Ú': ['U', 'agudo'], 'Ç': ['C', 'cedilha'],
+};

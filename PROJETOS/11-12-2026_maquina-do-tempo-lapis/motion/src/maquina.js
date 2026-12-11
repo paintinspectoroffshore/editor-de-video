@@ -47,7 +47,7 @@ export function construirMaquina(K, cena, tr, guia, E) {
 
   // ================================================================ linhas de construção (entram no gancho)
   {
-    const G = { larg: 1.15, forca: 0.24, treme: 1.5, dur: 0.35, fino: 0.6 };
+    const G = { larg: 1.3, forca: 0.34, treme: 1.5, dur: 0.35, fino: 0.6 };
     let n = 0; const em = () => 0.15 + (n++) * 0.07;
     for (const y of [0, HS]) for (const z of [Z0, Z1]) guia.linha([[X0, y, z], [X1, y, z]], { ...G, passa: 0.16, em: em() });
     for (const y of [0, HS]) for (const x of [X0, X1]) guia.linha([[x, y, Z0], [x, y, Z1]], { ...G, passa: 0.14, em: em() });
@@ -66,7 +66,7 @@ export function construirMaquina(K, cena, tr, guia, E) {
   folha(HS, { ...PAPEL, em: f + 0.7, dur: 0.55, enche: f + 1.1, encheDur: 0.6, varre: [-1, 0, 0.5] });
   malha(HS + 0.003, { em: f + 0.8, passo: 0.035, dur: 0.18 });
   { // a dobra: meia-cana atrás, ligando a borda de trás das duas folhas
-    const g = new THREE.CylinderGeometry(HS / 2, HS / 2, X1 - X0, 64, 1, true, Math.PI, Math.PI);
+    const g = new THREE.CylinderGeometry(HS / 2, HS / 2, X1 - X0, 64, 1, true, 0, Math.PI);
     hcCilindro(g, HS / 2); g.rotateZ(Math.PI / 2); g.translate(0, HS / 2, Z0); varrer(g, [0, 1, -0.2]);
     poe(K.solido(g, { planar: true, ang: 0.1, leque: 0.3, duplo: true, sombra: false, ...PAPEL, base: 0.02, em: f + 1.6, dur: 0.6, enche: f + 2.1, encheDur: 0.6 }), {});
     for (const [x, k] of [[X0 + 0.5, 0], [0.1, 1], [X1 - 0.5, 2]]) { const c = []; for (let j = 0; j <= 30; j++) { const a = -Math.PI / 2 - j / 30 * Math.PI; c.push([x, HS / 2 + HS / 2 * Math.sin(a), Z0 + HS / 2 * Math.cos(a)]); } tr.linha(c, { larg: 1.1, forca: 0.36, treme: 0.5, em: f + 1.9 + k * 0.1, dur: 0.3, fino: 0.6 }); }
@@ -75,18 +75,18 @@ export function construirMaquina(K, cena, tr, guia, E) {
   // ================================================================ 2 · BURACO DE MINHOCA (a cota "atalho" e o túnel)
   const b = E.tunel;
   { // cota entre as folhas, na frente à esquerda; o texto fica em pé
-    const x = X0 - 0.12, z = Z1 + 0.02, L = { larg: 1.6, forca: 0.72, treme: 0.8, fino: 0.4 };
-    for (const [y, dt] of [[0, 0], [HS, 0.08]]) tr.linha([[X0 + 0.15, y, z], [x - 0.07, y, z]], { ...L, forca: 0.5, em: b + 0.9 + dt, dur: 0.2 });
+    const x = X1 + 0.1, z = Z1 + 0.02, L = { larg: 1.6, forca: 0.72, treme: 0.8, fino: 0.4 };
+    for (const [y, dt] of [[0, 0], [HS, 0.08]]) tr.linha([[X1 - 0.15, y, z], [x + 0.07, y, z]], { ...L, forca: 0.5, em: b + 0.9 + dt, dur: 0.2 });
     tr.linha([[x, 0, z], [x, HS, z]], { ...L, em: b + 1.05, dur: 0.35, passa: 0.06 });
     for (const [y, dt] of [[0, 0.25], [HS, 0.45]]) tr.linha([[x - 0.045, y - 0.04, z], [x + 0.045, y + 0.04, z]], { larg: 2.6, forca: 0.95, cor: 1, treme: 0.3, em: b + 1.05 + dt, dur: 0.07 });
-    tr.texto('ATALHO', [x + 0.07, HS / 2 - 0.05, z], 0.11, { eixoX: [1, 0, 0], eixoY: [0, 1, 0], em: b + 1.4, porLetra: 0.06, larg: 2.6, forca: 0.9, seed: 8 });
+    tr.texto('ATALHO', [x + 0.2, HS / 2 - 0.36, z], 0.12, { eixoX: [0, 1, 0], eixoY: [-1, 0, 0], em: b + 1.4, porLetra: 0.06, larg: 2.6, forca: 0.9, seed: 8 });
   }
   { // o túnel: uma peça torneada em ampulheta, de baixo para cima
     const pts = []; for (let i = 0; i <= 40; i++) { const y = 0.004 + (HS - 0.008) * i / 40; pts.push(new THREE.Vector2(raio(y), y)); }
     const g = new THREE.LatheGeometry(pts, 72); hcUV(g, TAU * 0.4, HS * 1.15); varrer(g, [0, 1, 0]);
     poe(K.solido(g, { planar: true, ang: 1.25, leque: 0.4, duplo: true, ...TUNEL, em: b + 1.9, dur: 0.95, enche: b + 2.6, encheDur: 0.7, peso: 1 }), {});
     // perfil do túnel: dois riscos que chegam antes da peça
-    for (const s of [-1, 1]) { const pf = []; for (let i = 0; i <= 24; i++) { const y = HS * i / 24; pf.push([s * raio(y) * 0.97, y, 0.06]); } guia.linha(pf, { larg: 1.15, forca: 0.3, treme: 0.6, passa: 0.05, em: b + 1.75, dur: 0.4, fino: 0.5 }); }
+    for (const s of [-1, 1]) { const pf = []; for (let i = 0; i <= 24; i++) { const y = HS * i / 24; pf.push([s * raio(y) * 0.97, y, 0.06]); } guia.linha(pf, { larg: 1.5, forca: 0.45, treme: 0.6, passa: 0.05, em: s < 0 ? 0.9 : 1.3, dur: 0.7, fino: 0.5 }); }
     // anéis de seção, como quem estuda o volume
     [0.2, 0.45, 1.05, 1.3].forEach((y, k) => { const c = [], r = raio(y) + 0.004; for (let j = 0; j <= 56; j++) { const a = (-90 + j / 56 * 362) * RAD; c.push([r * Math.cos(a), y, r * Math.sin(a)]); } tr.linha(c, { larg: 1.2, forca: 0.55, treme: 0.4, em: b + 2.3 + k * 0.08, dur: 0.3, fino: 0.5 }); });
   }
