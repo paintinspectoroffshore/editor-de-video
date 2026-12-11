@@ -10,6 +10,9 @@ const FPS = 30, W = 1080, H = 1920;
 const VERM = "#C10111", VERM_S = "#9B000C", TINTA = "#111111", PRETO = "#030303", CINZA_G = "#4A4A4A", LIMA = "#C8F000";
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const easeOut = Easing.bezier(0.16, 1, 0.3, 1);
+// RITMO SUAVE (pedido do dono 11/12/2026: "movimento mais suave e lento, transições muito rápidas").
+// Para voltar ao ritmo seco da referência: entra .27, pan 280, soco .17, empurrao .17, frase .12, palavra .05.
+const SUAVE = { entra: 0.6, pan: 110, soco: 0.4, empurrao: 0.45, frase: 0.4, palavra: 0.25 };
 const PB = "grayscale(1) contrast(1.28) brightness(1.02)";
 
 type Palavra = { word: string; start: number; end: number };
@@ -24,7 +27,7 @@ const rnd = (s: number) => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453;
 
 // ---------- fundo ----------
 const Fundo: React.FC<{ tipo: "claro" | "preto" }> = ({ tipo }) => tipo === "claro"
-	? <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 60% at 50% 42%, #ECEAEA 0%, #D4D0D0 45%, #ADA7A7 100%)" }} />
+	? <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 55% at 50% 40%, #DCD9D9 0%, #B9B4B4 48%, #7E7878 100%)" }} />
 	: <AbsoluteFill style={{ background: PRETO }} />;
 
 const Grao: React.FC<{ f: number; forte?: number }> = ({ f, forte = 0.09 }) => (
@@ -85,7 +88,7 @@ const Globo: React.FC<{ s: number }> = ({ s }) => (
 
 const Peca_: React.FC<{ p: Peca; T: number; escuro: boolean; base: string; f: number }> = ({ p, T, escuro, base, f }) => {
 	const t0 = p.t ?? 0, x = p.x ?? 540, y = p.y ?? 960, w = p.w ?? 600, op = p.op ?? 1;
-	const a = interpolate(T, [t0, t0 + 0.27], [0, 1], { ...cl, easing: easeOut });
+	const a = interpolate(T, [t0, t0 + SUAVE.entra], [0, 1], { ...cl, easing: easeOut });
 	if (T < t0) return null;
 	const ent = p.entra ?? "fade";
 	const dy = ent === "baixo" ? (1 - a) * 520 : 0, dx = ent === "direita" ? (1 - a) * 700 : ent === "esquerda" ? -(1 - a) * 700 : 0;
@@ -93,7 +96,7 @@ const Peca_: React.FC<{ p: Peca; T: number; escuro: boolean; base: string; f: nu
 	const tr = `translate(${dx}px, ${dy}px) rotate(${p.rot ?? 0}deg)`;
 	const tinta = escuro ? "#fff" : TINTA;
 	switch (p.tipo) {
-		case "circulo": { const s = interpolate(T, [t0, t0 + 0.35], [0.82, 1], { ...cl, easing: easeOut }); return <Abs x={x} y={y}><div style={{ width: w, height: w, borderRadius: "50%", background: `radial-gradient(circle at 40% 35%, ${p.cor ?? VERM} 0%, ${p.cor ?? VERM} 55%, ${VERM_S} 100%)`, transform: `scale(${s}) ${tr}`, opacity: opa }} /></Abs>; }
+		case "circulo": { const s = interpolate(T, [t0, t0 + SUAVE.entra], [0.9, 1], { ...cl, easing: easeOut }) * interpolate(T, [t0 + SUAVE.entra, t0 + 3], [1, 1.04], cl); return <Abs x={x} y={y}><div style={{ width: w, height: w, borderRadius: "50%", background: `radial-gradient(circle at 40% 35%, ${p.cor ?? VERM} 0%, ${p.cor ?? VERM} 55%, ${VERM_S} 100%)`, transform: `scale(${s}) ${tr}`, opacity: opa }} /></Abs>; }
 		case "pontilhado": { const g = T * (p.vel ?? 6); return <Abs x={x} y={y}><svg width={w} height={w} style={{ opacity: opa, transform: `rotate(${g}deg)` }}><circle cx={w / 2} cy={w / 2} r={w / 2 - 4} fill="none" stroke={VERM} strokeWidth={3} strokeDasharray="2 11" strokeLinecap="round" /></svg></Abs>; }
 		case "bolinha": return <Abs x={x} y={y}><div style={{ width: w, height: w, borderRadius: "50%", background: p.cor ?? VERM, opacity: opa, transform: tr }} /></Abs>;
 		case "retangulo": { const hh = p.h ?? w * 1.3; return <Abs x={x} y={y}><div style={{ position: "relative", width: w, height: hh, opacity: opa, transform: tr }}>
@@ -102,15 +105,15 @@ const Peca_: React.FC<{ p: Peca; T: number; escuro: boolean; base: string; f: nu
 		case "arcos": return <AbsoluteFill style={{ opacity: 0.55 * opa }}><svg width={W} height={H} fill="none" stroke={escuro ? "#555" : "#8a8484"} strokeWidth={1.6}>
 			<circle cx={540} cy={330} r={520} /><circle cx={540} cy={1650} r={560} /><line x1={0} y1={p.y ?? 1350} x2={W} y2={p.y ?? 1350} /></svg></AbsoluteFill>;
 		case "figura": {
-			const est = p.estica ? interpolate(T, [t0, t0 + (p.vel ?? 1.2)], [1, p.estica], { ...cl, easing: Easing.in(Easing.quad) }) : 1;
-			const deriva = interpolate(T, [t0, t0 + 3], [0, -24], cl), sc = interpolate(T, [t0, t0 + 3], [1, 1.03], cl);
+			const est = p.estica ? interpolate(T, [t0, t0 + (p.vel ?? 1.2)], [1, p.estica], { ...cl, easing: Easing.inOut(Easing.quad) }) : 1;
+			const deriva = interpolate(T, [t0, t0 + 3], [0, -50], { ...cl, easing: Easing.inOut(Easing.sin) }), sc = interpolate(T, [t0, t0 + 3], [1, 1.05], { ...cl, easing: Easing.inOut(Easing.sin) }), px = interpolate(T, [t0, t0 + 2], [0, (p.vel ?? 0) ? 0 : -30], cl);
 			return <Abs x={x} y={y} style={{ zIndex: p.z ?? 0, mixBlendMode: (p.blend as "screen") ?? undefined }}><Img src={staticFile(`${base}/assets/fotos/${p.src}`)} style={{ display: "block", width: w, height: p.h, objectFit: p.h ? "cover" : undefined, filter: p.filtro ?? PB, opacity: opa,
-				transform: `${tr} translateY(${deriva}px) scale(${sc}) scaleY(${est}) scaleX(${1 / Math.sqrt(est)}) rotate(${(p.gira ?? 0) * T}deg)`, transformOrigin: "50% 100%" }} /></Abs>;
+				transform: `${tr} translate(${px}px, ${deriva}px) scale(${sc}) scaleY(${est}) scaleX(${1 / Math.sqrt(est)}) rotate(${(p.gira ?? 0) * T}deg)`, transformOrigin: "50% 100%" }} /></Abs>;
 		}
 		case "silhueta": return <Abs x={x} y={y}><Img src={staticFile(`${base}/assets/fotos/${p.src}`)} style={{ display: "block", width: w, filter: "brightness(0)", opacity: opa, transform: tr }} /></Abs>;
 		case "card": { const hh = p.h ?? w * 0.8; return <Abs x={x} y={y}><div style={{ width: w, height: hh, background: "#000", overflow: "hidden", opacity: opa, transform: `${tr} translateY(${(1 - a) * -40}px)` }}>
 			<Img src={staticFile(`${base}/assets/fotos/${p.src}`)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: p.filtro }} /></div></Abs>; }
-		case "gigante": { const v = p.vel ?? 70, dx2 = -(T - t0) * v; const linhas = p.linhas ?? [p.txt ?? ""];
+		case "gigante": { const v = p.vel ?? 160, dx2 = -(T - t0) * v; const linhas = p.linhas ?? [p.txt ?? ""];
 			return <div style={{ position: "absolute", left: (p.x ?? 0) + dx2, top: y, opacity: opa, filter: p.borrado ? `blur(${p.borrado}px)` : undefined, whiteSpace: "nowrap", zIndex: p.z ?? 0 }}>
 				{linhas.map((l, i) => <div key={i} style={{ fontFamily: INTER, fontWeight: 800, fontSize: p.tam ?? 400, lineHeight: 0.78, letterSpacing: "-0.06em", color: p.cor ?? (escuro ? CINZA_G : TINTA), marginLeft: i * -(p.tam ?? 400) * 0.35 }}>{l}</div>)}
 			</div>; }
@@ -164,13 +167,14 @@ const Texto: React.FC<{ pl: Plano; ws: Palavra[]; t: number; escuro: boolean; so
 	let atual = -1; ini.forEach((s, i) => { if (t >= s - 0.12) atual = i; });
 	if (atual < 0) return null;
 	const b = blocos[atual], cor = escuro ? "#fff" : TINTA;
-	const sc = 1 + soco * 2.4, rot = soco * 7;
+	const sobe = interpolate(t, [ini[atual] - 0.12, ini[atual] + SUAVE.frase], [22, 0], { ...cl, easing: easeOut });
+	const sc = 1 + soco * 1.6, rot = soco * 4;
 	return <div style={{ position: "absolute", zIndex: 5, left: 0, right: 0, top: tx.y, display: "flex", flexDirection: "column", alignItems: tx.alinha === "left" ? "flex-start" : "center", paddingLeft: tx.x ?? 0,
-		transform: `scale(${sc}) rotate(${rot}deg)`, transformOrigin: "50% 40%", filter: soco > 0.05 ? `blur(${soco * 6}px)` : undefined }}>
+		transform: `translateY(${sobe - (t - ini[atual]) * 14}px) scale(${sc}) rotate(${rot}deg)`, transformOrigin: "50% 40%", filter: soco > 0.05 ? `blur(${soco * 6}px)` : undefined }}>
 		{b.map((l, i) => {
 			const forte = i === b.length - 1 && b.length > 1, fs = forte ? tam : tam * 0.46;
 			return <div key={i} style={{ fontFamily: INTER, fontWeight: forte ? 800 : 400, fontSize: fs, lineHeight: 0.86, letterSpacing: forte ? "-0.055em" : "-0.04em", color: cor, whiteSpace: "nowrap", marginTop: i ? -fs * 0.06 : 0 }}>
-				{l.map((w, j) => { const a = interpolate(t, [w.start - 0.08, w.start + 0.05], [0, 1], cl); return <span key={j} style={{ opacity: a < 0.02 ? 0 : 0.35 + 0.65 * a }}>{limpa(w.word)}{j < l.length - 1 ? " " : ""}</span>; })}
+				{l.filter((w) => t >= w.start - 0.08).map((w, j, v) => { const a = interpolate(t, [w.start - 0.1, w.start + SUAVE.palavra], [0, 1], { ...cl, easing: easeOut }); return <span key={j} style={{ opacity: 0.35 + 0.65 * a }}>{limpa(w.word)}{j < v.length - 1 ? " " : ""}</span>; })}
 			</div>;
 		})}
 	</div>;
@@ -178,14 +182,19 @@ const Texto: React.FC<{ pl: Plano; ws: Palavra[]; t: number; escuro: boolean; so
 
 // ---------- plano ----------
 const PlanoV: React.FC<{ pl: Plano; fim: number; t: number; ws: Palavra[]; base: string; f: number }> = ({ pl, fim, t, ws, base, f }) => {
-	const T = t - pl.t, d = fim - pl.t, u = Math.min(1, Math.max(0, T / d)), c = pl.cam ?? {};
-	const z = interpolate(u, [0, 1], c.z ?? [1, 1.05]), x = interpolate(u, [0, 1], c.x ?? [0, 0]), y = interpolate(u, [0, 1], c.y ?? [0, 0]), r = interpolate(u, [0, 1], c.r ?? [0, 0]);
-	const soco = pl.sai === "soco" ? interpolate(t, [fim - 0.17, fim], [0, 1], { ...cl, easing: Easing.in(Easing.cubic) }) : 0;
+	const T = t - pl.t, d = fim - pl.t, u = Easing.inOut(Easing.sin)(Math.min(1, Math.max(0, T / d))), c = pl.cam ?? {};
+	// ref. medida: pan de 5–16 %/s em todo plano (C01 →5 %/s, C02 tilt 16 %/s, C03 push-in 11 %/s, C04 ←16,5 %/s); direção alterna por plano
+	const lado = Math.round(pl.t * 7) % 2 ? 1 : -1, pan = SUAVE.pan * d;
+	const z = interpolate(u, [0, 1], c.z ?? [1.03, 1.1]), x = interpolate(u, [0, 1], c.x ?? [0.35 * pan * -lado, 0.65 * pan * lado]), y = interpolate(u, [0, 1], c.y ?? [30, -60]), r = interpolate(u, [0, 1], c.r ?? [0, 0]);
+	const soco = pl.sai === "soco" ? interpolate(t, [fim - SUAVE.soco, fim], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) }) : 0;
 	const escuro = pl.fundo === "preto";
 	return <AbsoluteFill style={{ overflow: "hidden" }}>
 		<Fundo tipo={pl.fundo} />
 		<AbsoluteFill style={{ transform: `translate(${x}px,${y}px) scale(${z * (1 + soco * 0.15)}) rotate(${r}deg)` }}>
 			{pl.pecas.map((p, i) => <Peca_ key={i} p={p} T={T} escuro={escuro} base={base} f={f} />)}
+		</AbsoluteFill>
+		{/* texto em paralaxe: anda 30 % da câmera, nunca sai da tela (ref.: o texto fica inteiro no quadro) */}
+		<AbsoluteFill style={{ transform: `translate(${x * 0.3}px,${y * 0.3}px) scale(${1 + (z - 1) * 0.4})`, zIndex: 5 }}>
 			<Texto pl={pl} ws={ws} t={t} escuro={escuro} soco={soco} />
 		</AbsoluteFill>
 		<Grao f={f} forte={escuro ? 0.05 : 0.1} />
@@ -198,12 +207,12 @@ export const VideoPoster104: React.FC<RoteiroP> = (r) => {
 	const fimDe = (i: number) => (i + 1 < P.length ? P[i + 1].t : total);
 	const palavrasDe = (i: number) => (r.palavras ?? []).filter((w) => w.start >= P[i].t - 0.06 && w.start < fimDe(i) - 0.06);
 	let i = 0; P.forEach((p, k) => { if (t >= p.t) i = k; });
-	const pl = P[i], tr = 0.17; // empurrão: 5 quadros
+	const pl = P[i], tr = SUAVE.empurrao;
 	let cena: React.ReactNode = null;
 	if (pl) {
 		const emp = pl.entra === "empurrao" && i > 0 && t < pl.t + tr;
 		if (emp) {
-			const u = interpolate(t, [pl.t, pl.t + tr], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) }), bl = Math.sin(u * Math.PI) * 14;
+			const u = interpolate(t, [pl.t, pl.t + tr], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) }), bl = Math.sin(u * Math.PI) * 6;
 			cena = <>
 				<AbsoluteFill style={{ transform: `translateX(${-u * W}px)`, filter: `blur(${bl}px)` }}><PlanoV pl={P[i - 1]} fim={pl.t} t={Math.min(t, pl.t - 0.001)} ws={palavrasDe(i - 1)} base={r.base} f={f} /></AbsoluteFill>
 				<AbsoluteFill style={{ transform: `translateX(${(1 - u) * W}px)`, filter: `blur(${bl}px)` }}><PlanoV pl={pl} fim={fimDe(i)} t={t} ws={palavrasDe(i)} base={r.base} f={f} /></AbsoluteFill>

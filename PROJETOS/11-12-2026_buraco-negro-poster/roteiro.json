@@ -90,25 +90,7 @@
   {
    "t": 0,
    "fundo": "claro",
-   "cam": {
-    "z": [
-     1.0,
-     1.05
-    ],
-    "x": [
-     0,
-     -40
-    ]
-   },
-   "texto": {
-    "y": 800,
-    "frases": [
-     [
-      3,
-      3
-     ]
-    ]
-   },
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "micro",
@@ -116,7 +98,7 @@
      "y": 80,
      "linhas": [
       "arquivo cósmico",
-      "nº 01 do espaço",
+      "nº 01",
       "**BURACO",
       "**NEGRO",
       "via láctea · 2026"
@@ -140,16 +122,6 @@
      "tam": 15
     },
     {
-     "tipo": "micro",
-     "x": 80,
-     "y": 690,
-     "linhas": [
-      "ninguém voltou",
-      "de lá pra contar"
-     ],
-     "tam": 15
-    },
-    {
      "tipo": "pontilhado",
      "x": 560,
      "y": 990,
@@ -167,10 +139,11 @@
      "src": "astronauta.png",
      "x": 560,
      "y": 1120,
-     "w": 520,
+     "w": 640,
      "entra": "baixo",
      "t": 0.05,
-     "z": 1
+     "z": 1,
+     "gira": -2
     },
     {
      "tipo": "qr",
@@ -202,27 +175,21 @@
      ],
      "tam": 15
     }
-   ]
-  },
-  {
-   "t": 1.6,
-   "fundo": "claro",
-   "entra": "empurrao",
-   "cam": {
-    "z": [
-     1.0,
-     1.04
-    ]
-   },
+   ],
    "texto": {
-    "y": 600,
+    "y": 330,
     "frases": [
      [
-      2,
-      3
+      4,
+      2
      ]
     ]
-   },
+   }
+  },
+  {
+   "t": 1.603,
+   "fundo": "claro",
+   "entra": "empurrao",
    "pecas": [
     {
      "tipo": "arcos",
@@ -242,7 +209,8 @@
      "y": 160,
      "w": 230,
      "h": 190,
-     "filtro": "none"
+     "filtro": "none",
+     "entra": "nada"
     },
     {
      "tipo": "micro",
@@ -259,7 +227,7 @@
      "x": 540,
      "y": 1080,
      "w": 820,
-     "t": 0.12,
+     "t": 0.08,
      "entra": "baixo"
     },
     {
@@ -267,64 +235,53 @@
      "x": 150,
      "y": 1232,
      "linhas": [
-      "bem-vindo ao espaço      gravidade      luz      tempo      horizonte"
+      "bem-vindo      gravidade      luz      tempo      horizonte"
      ],
      "tam": 15
     },
     {
      "tipo": "gigante",
      "txt": "espaço",
-     "x": -40,
+     "x": 60,
      "y": 1300,
-     "tam": 430,
+     "tam": 470,
      "borrado": 7,
-     "vel": 110,
+     "vel": 170,
      "cor": "#111111"
     }
-   ]
+   ],
+   "texto": {
+    "y": 600,
+    "frases": [
+     [
+      3,
+      2
+     ]
+    ]
+   }
   },
   {
    "t": 3.02,
    "fundo": "preto",
-   "sai": "soco",
-   "cam": {
-    "z": [
-     1.0,
-     1.07
-    ],
-    "r": [
-     0,
-     1.5
-    ]
-   },
-   "texto": {
-    "y": 860,
-    "frases": [
-     [
-      4,
-      3
-     ]
-    ],
-    "tam": 110
-   },
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "figura",
      "src": "terra.png",
-     "x": 980,
-     "y": 40,
-     "w": 760,
+     "x": 960,
+     "y": 80,
+     "w": 1050,
      "entra": "nada",
-     "gira": 3
+     "gira": 5
     },
     {
      "tipo": "figura",
      "src": "sol.png",
-     "x": 160,
-     "y": 1930,
-     "w": 1000,
+     "x": 200,
+     "y": 1900,
+     "w": 1350,
      "entra": "nada",
-     "gira": -2
+     "gira": -4
     },
     {
      "tipo": "asterisco",
@@ -332,26 +289,26 @@
      "y": 300,
      "w": 70
     }
-   ]
-  },
-  {
-   "t": 4.6,
-   "fundo": "claro",
-   "cam": {
-    "z": [
-     1.0,
-     1.12
-    ]
-   },
+   ],
+   "sai": "soco",
    "texto": {
-    "y": 600,
+    "y": 860,
     "frases": [
      [
-      3,
-      3
+      2,
+      2
+     ],
+     [
+      2,
+      1
      ]
     ]
-   },
+   }
+  },
+  {
+   "t": 4.596,
+   "fundo": "claro",
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "linhas"
@@ -369,16 +326,16 @@
      "tipo": "disco",
      "x": 540,
      "y": 1080,
-     "w": 230
+     "w": 320
     },
     {
      "tipo": "orbita",
      "x": 540,
      "y": 1080,
-     "w": 800,
+     "w": 980,
      "src": "terra.png",
-     "tam": 120,
-     "vel": 70
+     "tam": 200,
+     "vel": 200
     },
     {
      "tipo": "micro",
@@ -398,34 +355,25 @@
     },
     {
      "tipo": "fonte",
-     "x": 80,
-     "y": 1690,
+     "x": 70,
+     "y": 1800,
      "txt": "fonte: NASA"
     }
-   ]
-  },
-  {
-   "t": 6.4,
-   "fundo": "claro",
-   "cam": {
-    "z": [
-     1.0,
-     1.06
-    ],
-    "y": [
-     0,
-     20
-    ]
-   },
+   ],
    "texto": {
-    "y": 300,
+    "y": 600,
     "frases": [
      [
-      2,
-      3
+      4,
+      2
      ]
     ]
-   },
+   }
+  },
+  {
+   "t": 6.397,
+   "fundo": "claro",
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "linhas"
@@ -449,15 +397,15 @@
      "tipo": "silhueta",
      "src": "silhueta.png",
      "x": 540,
-     "y": 820,
-     "w": 150,
+     "y": 760,
+     "w": 190,
      "entra": "nada"
     },
     {
      "tipo": "pedestal",
      "x": 540,
      "y": 1460,
-     "w": 360,
+     "w": 420,
      "h": 900
     },
     {
@@ -486,32 +434,25 @@
      "y": 1770,
      "w": 90
     }
-   ]
-  },
-  {
-   "t": 7.8,
-   "fundo": "claro",
-   "entra": "empurrao",
-   "cam": {
-    "z": [
-     1.0,
-     1.04
-    ],
-    "x": [
-     0,
-     -30
-    ]
-   },
+   ],
    "texto": {
-    "y": 480,
+    "y": 300,
     "frases": [
      [
-      2,
+      3,
       2
      ]
     ]
-   },
+   }
+  },
+  {
+   "t": 7.802,
+   "fundo": "claro",
+   "entra": "empurrao",
    "pecas": [
+    {
+     "tipo": "linhas"
+    },
     {
      "tipo": "bolinha",
      "x": 250,
@@ -525,19 +466,15 @@
      "w": 150
     },
     {
-     "tipo": "micro",
-     "x": 70,
-     "y": 900,
-     "linhas": [
-      "# física",
-      "maré gravitacional ↓"
-     ],
-     "tam": 16
+     "tipo": "circulo",
+     "x": 430,
+     "y": 1140,
+     "w": 760
     },
     {
      "tipo": "micro",
      "x": 860,
-     "y": 640,
+     "y": 980,
      "linhas": [
       "ESP. 07",
       "espaguetificação"
@@ -545,24 +482,13 @@
      "tam": 15
     },
     {
-     "tipo": "circulo",
-     "x": 430,
-     "y": 1060,
-     "w": 720
-    },
-    {
-     "tipo": "bolinha",
-     "x": 900,
-     "y": 1300,
-     "w": 40
-    },
-    {
      "tipo": "figura",
      "src": "astronauta.png",
      "x": 620,
      "y": 1500,
      "w": 480,
-     "entra": "direita",
+     "entra": "baixo",
+     "t": 0.05,
      "estica": 1.9,
      "vel": 1.25
     },
@@ -573,7 +499,7 @@
      "y": 1560,
      "w": 400,
      "entra": "baixo",
-     "t": 0.45,
+     "t": 0.4,
      "z": 2
     },
     {
@@ -582,38 +508,33 @@
      "y": 1800,
      "txt": "fonte: NASA"
     }
-   ]
+   ],
+   "texto": {
+    "y": 480,
+    "frases": [
+     [
+      2,
+      2
+     ]
+    ]
+   }
   },
   {
    "t": 9.12,
    "fundo": "preto",
-   "cam": {
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
-   "texto": {
-    "y": 620,
-    "frases": [
-     [
-      3,
-      2
-     ]
-    ]
-   },
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "gigante",
      "linhas": [
-      "tempo",
-      "tempo"
+      "tempo tempo tempo",
+      "tempo tempo tempo"
      ],
      "x": -60,
      "y": 1180,
-     "tam": 380,
+     "tam": 420,
      "cor": "#4A4A4A",
-     "vel": 40
+     "vel": 150
     },
     {
      "tipo": "hud",
@@ -633,38 +554,27 @@
      "src": "relogio.png",
      "x": 540,
      "y": 1300,
-     "w": 640,
+     "w": 820,
      "entra": "baixo",
-     "gira": -1.5
+     "gira": -6,
+     "blend": null,
+     "filtro": null
     }
-   ]
-  },
-  {
-   "t": 10.5,
-   "fundo": "claro",
-   "cam": {
-    "z": [
-     1.0,
-     1.05
-    ],
-    "x": [
-     0,
-     -24
-    ]
-   },
+   ],
    "texto": {
-    "y": 360,
+    "y": 620,
     "frases": [
-     [
-      3,
-      1
-     ],
      [
       3,
       2
      ]
     ]
-   },
+   }
+  },
+  {
+   "t": 10.497,
+   "fundo": "claro",
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "linhas"
@@ -677,9 +587,9 @@
     },
     {
      "tipo": "circulo",
-     "x": 380,
-     "y": 1180,
-     "w": 780
+     "x": 400,
+     "y": 1140,
+     "w": 760
     },
     {
      "tipo": "micro",
@@ -698,7 +608,9 @@
      "y": 1440,
      "w": 880,
      "entra": "baixo",
-     "t": 0.05
+     "t": 0.05,
+     "estica": null,
+     "vel": null
     },
     {
      "tipo": "fonte",
@@ -706,27 +618,70 @@
      "y": 1800,
      "txt": "Einstein, relatividade geral (1915)"
     }
-   ]
-  },
-  {
-   "t": 13.58,
-   "fundo": "preto",
-   "cam": {
-    "z": [
-     1.0,
-     1.06
-    ]
-   },
+   ],
    "texto": {
-    "y": 560,
+    "y": 360,
     "frases": [
      [
-      4,
-      4
+      2,
+      2
      ]
-    ],
-    "tam": 104
-   },
+    ]
+   }
+  },
+  {
+   "t": 11.446,
+   "fundo": "preto",
+   "entra": "corte",
+   "pecas": [
+    {
+     "tipo": "gigante",
+     "linhas": [
+      "1915 1915 1915",
+      "1915 1915 1915"
+     ],
+     "x": -120,
+     "y": 1100,
+     "tam": 460,
+     "cor": "#4A4A4A",
+     "vel": 170
+    },
+    {
+     "tipo": "micro",
+     "x": 880,
+     "y": 110,
+     "linhas": [
+      "próximo  ●"
+     ],
+     "tam": 16
+    },
+    {
+     "tipo": "botao",
+     "x": 985,
+     "y": 210,
+     "w": 56
+    },
+    {
+     "tipo": "asterisco",
+     "x": 70,
+     "y": 300,
+     "w": 70
+    }
+   ],
+   "texto": {
+    "y": 600,
+    "frases": [
+     [
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "t": 13.584,
+   "fundo": "preto",
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "hud",
@@ -746,8 +701,9 @@
      "src": "m87.png",
      "x": 540,
      "y": 1220,
-     "w": 960,
+     "w": 1150,
      "entra": "fade",
+     "gira": 9,
      "blend": "screen",
      "filtro": "grayscale(1) contrast(1.6) brightness(1.15)"
     },
@@ -757,39 +713,37 @@
      "y": 1800,
      "txt": "fonte: Event Horizon Telescope / ESO"
     }
-   ]
+   ],
+   "texto": {
+    "y": 620,
+    "frases": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
   },
   {
    "t": 15.84,
    "fundo": "preto",
-   "cam": {
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
-   "texto": {
-    "y": 540,
-    "frases": [
-     [
-      3,
-      4
-     ]
-    ],
-    "tam": 92
-   },
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "gigante",
      "linhas": [
-      "coragem",
-      "coragem"
+      "coragem coragem",
+      "coragem coragem"
      ],
      "x": -120,
-     "y": 1160,
-     "tam": 400,
+     "y": 1100,
+     "tam": 460,
      "cor": "#4A4A4A",
-     "vel": 90
+     "vel": 170
     },
     {
      "tipo": "micro",
@@ -809,32 +763,30 @@
     {
      "tipo": "figura",
      "src": "capacete.png",
-     "x": 360,
-     "y": 1300,
-     "w": 860,
+     "x": 400,
+     "y": 1520,
+     "w": 1000,
      "entra": "esquerda"
     }
-   ]
-  },
-  {
-   "t": 17.64,
-   "fundo": "claro",
-   "entra": "empurrao",
-   "cam": {
-    "z": [
-     1.0,
-     1.04
-    ]
-   },
+   ],
    "texto": {
-    "y": 500,
+    "y": 600,
     "frases": [
+     [
+      1,
+      1
+     ],
      [
       3,
       2
      ]
     ]
-   },
+   }
+  },
+  {
+   "t": 17.64,
+   "fundo": "claro",
+   "entra": "empurrao",
    "pecas": [
     {
      "tipo": "micro",
@@ -872,7 +824,7 @@
      "tipo": "avatar",
      "x": 540,
      "y": 1150,
-     "w": 520,
+     "w": 640,
      "entra": "baixo",
      "t": 0.05
     },
@@ -888,39 +840,48 @@
      "y": 1690,
      "w": 210
     }
-   ]
-  },
-  {
-   "t": 18.7,
-   "fundo": "preto",
-   "cam": {
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
+   ],
    "texto": {
-    "y": 640,
+    "y": 500,
     "frases": [
      [
-      5,
-      3
+      3,
+      2
      ]
-    ],
-    "tam": 100
-   },
+    ]
+   }
+  },
+  {
+   "t": 18.704,
+   "fundo": "preto",
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "gigante",
      "linhas": [
-      "aprender",
-      "evoluir"
+      "evoluir evoluir",
+      "evoluir evoluir"
      ],
-     "x": -40,
-     "y": 1200,
-     "tam": 360,
+     "x": -120,
+     "y": 1100,
+     "tam": 460,
      "cor": "#4A4A4A",
-     "vel": 70
+     "vel": 170
+    },
+    {
+     "tipo": "micro",
+     "x": 880,
+     "y": 110,
+     "linhas": [
+      "próximo  ●"
+     ],
+     "tam": 16
+    },
+    {
+     "tipo": "botao",
+     "x": 985,
+     "y": 210,
+     "w": 56
     },
     {
      "tipo": "asterisco",
@@ -928,31 +889,25 @@
      "y": 300,
      "w": 70
     }
-   ]
+   ],
+   "texto": {
+    "y": 600,
+    "frases": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
   },
   {
    "t": 20.38,
    "fundo": "claro",
-   "cam": {
-    "z": [
-     1.0,
-     1.06
-    ]
-   },
-   "texto": {
-    "y": 430,
-    "frases": [
-     [
-      0,
-      2
-     ],
-     [
-      3,
-      5
-     ]
-    ],
-    "tam": 100
-   },
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "linhas"
@@ -964,17 +919,37 @@
      "txt": "TODO DIA ALGO NOVO"
     },
     {
+     "tipo": "gigante",
+     "linhas": [
+      "siga",
+      "siga"
+     ],
+     "x": -80,
+     "y": 1420,
+     "tam": 360,
+     "borrado": 6,
+     "vel": 140,
+     "cor": "#111111"
+    },
+    {
+     "tipo": "pontilhado",
+     "x": 540,
+     "y": 1180,
+     "w": 900,
+     "vel": 6
+    },
+    {
      "tipo": "circulo",
      "x": 540,
      "y": 1180,
-     "w": 700
+     "w": 760
     },
     {
      "tipo": "marca",
      "x": 540,
      "y": 1180,
      "txt": "@well.free",
-     "tam": 96,
+     "tam": 104,
      "rot": 1,
      "cor": "#ffffff"
     },
@@ -990,17 +965,26 @@
      "y": 1650,
      "w": 60
     }
-   ]
+   ],
+   "texto": {
+    "y": 430,
+    "frases": [
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "tam": 100
+   }
   },
   {
    "t": 22.55,
    "fundo": "preto",
-   "cam": {
-    "z": [
-     1.0,
-     1.06
-    ]
-   },
+   "entra": "corte",
    "pecas": [
     {
      "tipo": "marca",
@@ -1015,12 +999,17 @@
  ],
  "sons": [
   {
-   "t": 1.6,
+   "t": 1.603,
    "arq": "whoosh.wav",
    "vol": 0.35
   },
   {
-   "t": 7.8,
+   "t": 4.426,
+   "arq": "whoosh-cine.mp3",
+   "vol": 0.3
+  },
+  {
+   "t": 7.802,
    "arq": "whoosh.wav",
    "vol": 0.35
   },
@@ -1028,11 +1017,6 @@
    "t": 17.64,
    "arq": "whoosh.wav",
    "vol": 0.35
-  },
-  {
-   "t": 4.45,
-   "arq": "whoosh-cine.mp3",
-   "vol": 0.3
   }
  ]
 }

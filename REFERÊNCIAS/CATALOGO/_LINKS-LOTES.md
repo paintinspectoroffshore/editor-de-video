@@ -130,3 +130,4 @@ Para rever um vídeo: `python -I 00-SISTEMA/bin/catalogar.py baixar REFERÊNCIAS
 | 97 | — | https://www.instagram.com/p/Df73O4_tXR8/ |
 | 98 | — | https://www.instagram.com/p/Df5XJHQB0Ds/ |
 | 101 | — | https://www.instagram.com/p/DeiGJGDRtHj/ |
+- 11/12/2026 · 104 poster-suico-circulo-vermelho-recorte · https://www.pinterest.com/pin/1092967403345787904/
