@@ -31,6 +31,10 @@
     "map-explainer": "113"
   },
   "composicoes": {
-    "dark-keynote": "OpuscarDarkKeynote"
+    "dark-keynote": "OpuscarDarkKeynote",
+    "countdown": "OpuscarCountdown",
+    "pictogram-motion": "OpuscarPictogram",
+    "assembly-line-diagram": "OpuscarAssemblyLine",
+    "hologram-hud": "OpuscarHologramHud"
   }
 }

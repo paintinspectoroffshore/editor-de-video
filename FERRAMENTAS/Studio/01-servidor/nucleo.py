@@ -226,7 +226,7 @@ def _opuscar():
         out.append({
             "id": f"OP-{int(num):02d}", "numero": int(num), "nome": nome, "familia": fam, "selo": "Opuscar",
             "formato": "9:16", "duracao_s": None, "descricao": f"Estilo de filme Opuscar `{slug}` · {fam}. {uso}",
-            "bom_para": uso, "video": None, "poster": _rel_ou_none("", f"frames/opuscar/{poster}"),
+            "bom_para": uso, "video": _rel_ou_none("", f"frames/opuscar/demos/{int(num):02d}_{slug}.mp4"), "poster": _rel_ou_none("", f"frames/opuscar/{poster}"),
             "skill": "opuscar", "comando": "python 00-SISTEMA/bin/produzir.py novo <slug>",
             "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos",
             "status": f"{viab} {VIAB.get(viab, '')}".strip(), "viab": viab, "slug_opuscar": slug, "guia": guia,
