@@ -16,6 +16,7 @@ Chaves (ElevenLabs, Instagram, Telegram) são opcionais: sem elas a voz cai para
 - **`catalogo`**: estudar links de referência, extrair DNA, ampliar o catálogo, criar um estilo novo.
 - **`piloto`**: piloto automático de ponta a ponta (pesquisa → pauta → roteiro → produção → aprovação no Telegram → publicação via API). Referência: `REFERÊNCIAS/AUTOMACAO.md`.
 - **`remotion-best-practices`**: skill oficial do Remotion (consulte ao criar componentes novos).
+- **`objeto-3d-realista`**: qualquer objeto 3D realista e detalhado (eletrônico, veículo, embalagem, móvel, comida, arquitetura…) no Motor3D: ficha → primária/secundária/micro → `MAT` → 4 vistas; serve ao vídeo, ao padrão 01 (`--alfa`) e ao HTML. Regras: `REFERÊNCIAS/MOTOR-3D.md`.
 - **`elevenlabs-tts`** (oficial ElevenLabs) e **`video-audio`** (claude-video): voz, pronúncia e corte de pausas. São padrão: o pipeline já aplica (skill `reel`, seção Voz; histórico em `00-SISTEMA/VOZES.md`).
 - **`melhoria-continua`**: auditoria no fim de cada vídeo (`auditar.py`). Toda falha vira código ou regra. Registro e regras de ouro: `REFERÊNCIAS/MELHORIA-CONTINUA.md`.
 
@@ -55,6 +56,7 @@ Tarefa de 1–3 comandos? Faça direto, sem agente. **1 vídeo = 1 sessão**. Me
 | `limpeza.py [--so-ver]` | faxina segura: duplicatas viram link, caches/lotes temporários saem, avisa o resto |
 | `node 00-SISTEMA/captura/capturar.mjs <plano> <pasta>` | prints reais de sites (GitHub em largura 480) |
 
+- **Motor 3D (three.js, objeto realista)** (11/12/2026): criador 3D oficial em `FERRAMENTAS/Motor3D/` (estúdio realista `src/estudio.js`, peças `src/pecas/`, `render.mjs peca/video/--alfa`, página `visualizador.html?peca=`); mesma peça no vídeo, no banco de 4 vistas e no HTML. Regras e receita de peça nova: `REFERÊNCIAS/MOTOR-3D.md`. Skills: `threejs-*` + `motion-3d-por-referencia`.
 ## Pastas
 `00-SISTEMA/` (bin, templates, assets: sfx/texturas/voz/musica, `segredos/` com as chaves de API, que **nunca** se mostram nem publicam, `cache/`) ·
 `FERRAMENTAS/Remotion/` (motor: `motor.mjs` empacota uma vez e reaproveita; `src/editorial/` e `src/componentes/` são os estilos) ·

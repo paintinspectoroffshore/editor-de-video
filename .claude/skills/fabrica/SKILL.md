@@ -18,6 +18,7 @@ A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, c
 | Publicar (Metricool MCP / Chrome / API) | `publicador` | sonnet | passos fixos |
 | Pauta, análise de viral, fontes, roteiro, legenda | `roteirista` | opus | o roteiro decide o alcance |
 | Estilo novo, gráfico animado, formato 16:9, carrossel novo | `designer` | opus | código + estética |
+| Objeto 3D realista (peça do Motor3D), vídeo 3D, página 3D | sessão principal / `designer` | sonnet (opus se o dono der OK) | skill `objeto-3d-realista` + `motion-3d-por-referencia` |
 | **Revisão final de toda etapa criativa** | `revisor` | opus | último filtro |
 
 ## Linhas de produção
@@ -31,6 +32,8 @@ A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, c
 **YouTube horizontal (16:9)** — mesma espinha do `ROTEIRO.md` (gancho 15–30 s, capítulos 60–120 s, reset visual a cada ~40 s). `roteirista` → **`revisor`** → 🟢 → `produtor` com composição `*Yt` → **`revisor`** → 🟢. Cada capítulo rende 1 corte 9:16 (`cortes.py`). Estilo 16:9 ainda não existe: primeiro uso pede o `designer` criar `src/youtube/` (largura/altura vindas de `useVideoConfig`).
 
 **Estudo de referências** — `analista` (skill `catalogo`) → `roteirista` atualiza `GANCHOS.md` se surgir motor novo → `zelador` limpa `_lote`.
+
+**Objeto/cena 3D realista** — skill `objeto-3d-realista` (ficha → primária/secundária/micro → `MAT` → 4 vistas `render.mjs peca`) → 🟢 usuário vê as 4 vistas → vídeo (`motion-3d-por-referencia`, `render.mjs video`/`--alfa` para entrar no padrão 01/Remotion) ou página (`visualizador.html?peca=`). Motor: `FERRAMENTAS/Motor3D/`; regras: `REFERÊNCIAS/MOTOR-3D.md`.
 
 ## Portões (nunca pular)
 - Três aprovações do usuário: **roteiro, prévia, final**. O `revisor` aprova antes de cada uma; o usuário decide.
