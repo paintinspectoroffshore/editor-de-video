@@ -1,0 +1,2871 @@
+{
+ "titulo": "AI 2027 (quadro)",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMax": 150,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "AGI": "á gê í",
+  "qubits": "cúbits",
+  "qubit": "cúbit",
+  "Willow": "Uílou",
+  "IBM": "í bê ême",
+  "IonQ": "Áion quiú",
+  "Quantinuum": "Quantínium",
+  "Infleqtion": "Inflékchon",
+  "OpenAI": "ôpen ei ai",
+  "DeepMind": "Díp Máind",
+  "Anthropic": "Antrópic",
+  "xAI": "éks ei ai",
+  "Demis Hassabis": "Démis Rassábis",
+  "Metaculus": "Metáculus",
+  "AlphaQubit": "Alfa Cúbit",
+  "RSA": "érre ésse á",
+  "uma IA": "uma inteligência artificial",
+  "A IA": "A i á",
+  "Well Machado": "Uéu Machado",
+  "septilhões": "septilhões",
+  "AI 2027": "êi ai dois mil e vinte e sete",
+  "JD Vance": "Djêi Dí Vénss",
+  "Kokotajlo": "Cocotáilo",
+  "Eli Lifland": "Ilai Lífland",
+  "Thomas Larsen": "Tómas Lársen",
+  "Romeo Dean": "Rômeo Dín",
+  "Scott Alexander": "Iscót Alexánder",
+  "OpenBrain": "ôpen brêin",
+  "Agent-1": "Êidjent um",
+  "Agent-2": "Êidjent dois",
+  "Agent-4": "Êidjent quatro",
+  "METR": "Métter",
+  "Gary Marcus": "Guéri Márcus",
+  "a IA": "a i á",
+  "da IA": "da i á",
+  "a IA finge": "a inteligência artificial finge"
+ },
+ "destaques": [
+  "acabar",
+  "datas",
+  "milhão",
+  "Vance",
+  "Kokotajlo",
+  "silêncio",
+  "OpenBrain",
+  "agentes",
+  "rouba",
+  "super-humano",
+  "300",
+  "50",
+  "vota",
+  "acelera",
+  "freia",
+  "corrida",
+  "2030",
+  "freio",
+  "poucos",
+  "66",
+  "16",
+  "atrasadas",
+  "espionagem",
+  "80",
+  "90%",
+  "30",
+  "35",
+  "81",
+  "dobra",
+  "falta",
+  "erraram",
+  "65%",
+  "novembro",
+  "2027",
+  "profecia",
+  "aviso",
+  "votação",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.16,
+   "r": -1.2
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 982,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 4.333,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.75,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 13.433,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 19.612,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 23.767,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2067,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 27.541,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 31.367,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 35.549,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2137,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 37.732,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 41.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 45.539,
+   "d": 0.85,
+   "x": 590,
+   "y": 2187,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 46.4,
+   "d": 0.85,
+   "x": 590,
+   "y": 3222,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 52.493,
+   "d": 0.85,
+   "x": 610,
+   "y": 3332,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 57.633,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 61.341,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3332,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 67.067,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3222,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 72.019,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3332,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 75.3,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 83.2,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4467,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 88.933,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4327,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 94.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4477,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 104.5,
+   "d": 0.85,
+   "x": 590,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 111.967,
+   "d": 0.85,
+   "x": 590,
+   "y": 4477,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 117.89980000000001,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "como a humanidade\npode *acabar*",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 470,
+   "y": 1042,
+   "src": "p_olhar1.jpg",
+   "w": 540,
+   "prop": 0.8855,
+   "rot": -2,
+   "leg": "Olhar Digital, 04/04/2025",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.25,
+   "x": 890,
+   "y": 722,
+   "txt": "ex-OpenAI",
+   "tam": 52,
+   "rot": 4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.61,
+   "x": 760,
+   "y": 1432,
+   "txt": "COM DATAS",
+   "tam": 104,
+   "rot": -7
+  },
+  {
+   "tipo": "foto",
+   "t": 2.509,
+   "x": 960,
+   "y": 1082,
+   "src": "lemure",
+   "w": 230,
+   "prop": 0.793,
+   "px": 751,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 4.557,
+   "x": 1430,
+   "y": 432,
+   "txt": "AI 2027",
+   "centro": true,
+   "tam": 128,
+   "cor": "vermelho",
+   "vel": 18
+  },
+  {
+   "tipo": "texto",
+   "t": 4.804,
+   "x": 1940,
+   "y": 467,
+   "txt": "3/abr/2025",
+   "centro": true,
+   "tam": 72,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.733300000000001,
+   "x": 1630,
+   "y": 827,
+   "src": "p_ai2027.jpg",
+   "w": 720,
+   "prop": 2.2353,
+   "rot": -1.5,
+   "leg": "o artigo original, ai-2027.com",
+   "tl": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 8.292,
+   "x": 1420,
+   "y": 1122,
+   "valor": 1,
+   "pre": "+",
+   "suf": " milhão",
+   "tam": 130,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 9.415,
+   "x": 1430,
+   "y": 1262,
+   "txt": "de leitores em semanas",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "foto",
+   "t": 11.015,
+   "x": 1940,
+   "y": 1262,
+   "src": "vance",
+   "w": 340,
+   "prop": 0.727,
+   "px": 767,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.421,
+   "x": 1940,
+   "y": 1502,
+   "txt": "JD Vance",
+   "tam": 54,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "balao",
+   "t": 13.062,
+   "x": 1670,
+   "y": 1402,
+   "txt": "eu li",
+   "tam": 66,
+   "rabo": "82%"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.4833,
+   "x": 2510,
+   "y": 432,
+   "txt": "quem *fez*?",
+   "centro": true,
+   "tam": 118,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 13.783299999999999,
+   "x": 2520,
+   "y": 832,
+   "src": "p_canal.jpg",
+   "w": 500,
+   "prop": 1.2091,
+   "rot": -2,
+   "leg": "Canaltech, 21/05/2025",
+   "tl": 28
+  },
+  {
+   "tipo": "foto",
+   "t": 16.429,
+   "x": 3040,
+   "y": 652,
+   "src": "ganso",
+   "w": 320,
+   "prop": 1.6712,
+   "px": 732,
+   "esp": true
+  },
+  {
+   "tipo": "balao",
+   "t": 17.253,
+   "x": 3040,
+   "y": 852,
+   "txt": "não assino",
+   "tam": 54,
+   "rabo": "40%"
+  },
+  {
+   "tipo": "numero",
+   "t": 18.429,
+   "x": 3040,
+   "y": 932,
+   "valor": 2,
+   "pre": "US$ ",
+   "suf": " mi",
+   "tam": 84,
+   "cor": "vermelho",
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 19.076,
+   "x": 3040,
+   "y": 1037,
+   "txt": "em risco",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.107,
+   "x": 2480,
+   "y": 1192,
+   "txt": "Daniel Kokotajlo",
+   "tam": 58,
+   "rot": 1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.17,
+   "x": 2980,
+   "y": 1192,
+   "txt": "Eli Lifland",
+   "tam": 50,
+   "rot": -1.5,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.825,
+   "x": 2440,
+   "y": 1302,
+   "txt": "Thomas Larsen",
+   "tam": 50,
+   "rot": 1.5,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.637,
+   "x": 2890,
+   "y": 1302,
+   "txt": "Romeo Dean",
+   "tam": 50,
+   "rot": -1.5,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.789,
+   "x": 2690,
+   "y": 1412,
+   "txt": "Scott Alexander",
+   "tam": 50,
+   "rot": 1.5,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.932,
+   "x": 2710,
+   "y": 1527,
+   "txt": "ele acabou mantendo as ações, disse depois",
+   "tam": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.961,
+   "x": 2450,
+   "y": 1647,
+   "txt": "FICÇÃO",
+   "tam": 92,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 24.473,
+   "x": 2930,
+   "y": 1577,
+   "txt": "baseada em\n*pesquisa*",
+   "centro": true,
+   "tam": 88,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 24.1166,
+   "x": 2490,
+   "y": 1947,
+   "src": "p_datacenter.jpg",
+   "w": 470,
+   "prop": 1.4252,
+   "rot": -2,
+   "leg": "servidores de IA",
+   "tl": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 26.616,
+   "x": 2980,
+   "y": 1817,
+   "txt": "OpenBrain",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 25.88,
+   "x": 2980,
+   "y": 1937,
+   "txt": "empresa inventada",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.966599999999996,
+   "x": 2280,
+   "y": 2467,
+   "w": 180,
+   "h": 150,
+   "lw": 7,
+   "hach": "#b9b6ae",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 29.12,
+   "x": 2370,
+   "y": 2352,
+   "txt": "1",
+   "centro": true,
+   "tam": 100,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.166599999999995,
+   "x": 2505,
+   "y": 2377,
+   "w": 180,
+   "h": 240,
+   "lw": 7,
+   "hach": "#b9b6ae",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 29.908,
+   "x": 2595,
+   "y": 2262,
+   "txt": "2",
+   "centro": true,
+   "tam": 100,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.366599999999995,
+   "x": 2730,
+   "y": 2287,
+   "w": 180,
+   "h": 330,
+   "lw": 7,
+   "hach": "#1f4fc4",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 30.438,
+   "x": 2820,
+   "y": 2172,
+   "txt": "3",
+   "centro": true,
+   "tam": 100,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.566599999999998,
+   "x": 2955,
+   "y": 2197,
+   "w": 180,
+   "h": 420,
+   "lw": 7,
+   "hach": "#d9321f",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 30.967,
+   "x": 3045,
+   "y": 2082,
+   "txt": "4",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 27.541,
+   "x": 2710,
+   "y": 2632,
+   "txt": "Agent-1, 2, 3 e *4*",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 28.065,
+   "x": 2410,
+   "y": 2257,
+   "src": "raposa",
+   "w": 260,
+   "prop": 1.3845,
+   "px": 731
+  },
+  {
+   "tipo": "texto",
+   "t": 31.4166,
+   "x": 1650,
+   "y": 1577,
+   "txt": "2027, mês a mês",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 31.6666,
+   "x": 1220,
+   "y": 1717,
+   "pts": [
+    [
+     1220,
+     1717
+    ],
+    [
+     1220,
+     2617
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 1.2
+  },
+  {
+   "tipo": "ima",
+   "t": 31.766599999999997,
+   "x": 1220,
+   "y": 1837,
+   "s": 52,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 31.766599999999997,
+   "x": 1340,
+   "y": 1787,
+   "txt": "fev",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "ima",
+   "t": 35.549,
+   "x": 1220,
+   "y": 2137,
+   "s": 52,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 35.549,
+   "x": 1340,
+   "y": 2087,
+   "txt": "mar",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "ima",
+   "t": 37.732,
+   "x": 1220,
+   "y": 2437,
+   "s": 52,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 37.732,
+   "x": 1340,
+   "y": 2387,
+   "txt": "set",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "foto",
+   "t": 33.075,
+   "x": 2050,
+   "y": 1837,
+   "src": "galo",
+   "w": 190,
+   "prop": 0.8887,
+   "px": 535
+  },
+  {
+   "tipo": "balao",
+   "t": 33.693,
+   "x": 1770,
+   "y": 1987,
+   "txt": "cadê meu\nAgent-2?",
+   "tam": 46,
+   "rabo": "85%"
+  },
+  {
+   "tipo": "texto",
+   "t": 33.369,
+   "x": 1655,
+   "y": 1792,
+   "txt": "roubo < 2 horas",
+   "centro": true,
+   "tam": 56,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 36.593,
+   "x": 1760,
+   "y": 2077,
+   "txt": "programador\n*super-humano*",
+   "centro": true,
+   "tam": 90,
+   "vel": 28
+  },
+  {
+   "tipo": "numero",
+   "t": 38.359,
+   "x": 1780,
+   "y": 2322,
+   "valor": 300,
+   "suf": " mil cópias",
+   "tam": 88,
+   "d": 0.5
+  },
+  {
+   "tipo": "numero",
+   "t": 39.918,
+   "x": 1780,
+   "y": 2427,
+   "valor": 50,
+   "suf": "× mais rápido",
+   "tam": 84,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "foto",
+   "t": 40.9,
+   "x": 1930,
+   "y": 2637,
+   "src": "lontra",
+   "w": 260,
+   "prop": 1.3565,
+   "px": 780
+  },
+  {
+   "tipo": "balao",
+   "t": 41.3,
+   "x": 1610,
+   "y": 2627,
+   "txt": "e eu?",
+   "tam": 54,
+   "rabo": "85%"
+  },
+  {
+   "tipo": "texto",
+   "t": 41.7499,
+   "x": 590,
+   "y": 1577,
+   "txt": "outubro: *vazou*",
+   "centro": true,
+   "tam": 112,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 41.9999,
+   "x": 330,
+   "y": 1977,
+   "src": "hipo",
+   "w": 370,
+   "prop": 0.7181,
+   "px": 698,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 42.641,
+   "x": 780,
+   "y": 1767,
+   "txt": "vazou tudo!",
+   "tam": 62,
+   "rabo": "8%"
+  },
+  {
+   "tipo": "texto",
+   "t": 44.684,
+   "x": 695,
+   "y": 1942,
+   "txt": "acelera",
+   "centro": true,
+   "tam": 66,
+   "cor": "vermelho",
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 45.272,
+   "x": 965,
+   "y": 1942,
+   "txt": "freia",
+   "centro": true,
+   "tam": 66,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "ima",
+   "t": 45.739,
+   "x": 650,
+   "y": 2087,
+   "s": 84,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 45.799,
+   "x": 760,
+   "y": 2087,
+   "s": 84,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 45.858999999999995,
+   "x": 650,
+   "y": 2192,
+   "s": 84,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 45.919,
+   "x": 760,
+   "y": 2192,
+   "s": 84,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 45.979,
+   "x": 650,
+   "y": 2297,
+   "s": 84,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 46.038999999999994,
+   "x": 760,
+   "y": 2297,
+   "s": 84,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 45.933,
+   "x": 910,
+   "y": 2087,
+   "s": 84,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 45.993,
+   "x": 1015,
+   "y": 2087,
+   "s": 84,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 46.053,
+   "x": 910,
+   "y": 2192,
+   "s": 84,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 46.113,
+   "x": 1015,
+   "y": 2192,
+   "s": 84,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 45.739,
+   "x": 590,
+   "y": 2427,
+   "txt": "6 × 4",
+   "centro": true,
+   "tam": 190,
+   "vel": 16
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.033,
+   "x": 590,
+   "y": 2697,
+   "txt": "placar da história: dois finais possíveis",
+   "tam": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 46.4299,
+   "x": 590,
+   "y": 2722,
+   "txt": "dois *finais*",
+   "centro": true,
+   "tam": 118,
+   "vel": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 46.599900000000005,
+   "x": 590,
+   "y": 2862,
+   "pts": [
+    [
+     590,
+     2862
+    ],
+    [
+     590,
+     3682
+    ]
+   ],
+   "cor": "cinza",
+   "dash": true,
+   "lw": 5,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 46.785,
+   "x": 330,
+   "y": 2857,
+   "txt": "a corrida",
+   "centro": true,
+   "tam": 84,
+   "cor": "vermelho",
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 48.815,
+   "x": 325,
+   "y": 3237,
+   "src": "p_lemure.jpg",
+   "w": 310,
+   "prop": 0.75,
+   "rot": -2,
+   "topo": "eu lendo",
+   "base": "o final 1",
+   "tm": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 49.991,
+   "x": 325,
+   "y": 3472,
+   "txt": "2030",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho",
+   "vel": 14
+  },
+  {
+   "tipo": "carimbo",
+   "t": 52.106,
+   "x": 325,
+   "y": 3667,
+   "txt": "FIM",
+   "tam": 96,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 52.801,
+   "x": 850,
+   "y": 2857,
+   "txt": "o freio",
+   "centro": true,
+   "tam": 84,
+   "cor": "azul",
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 53.876,
+   "x": 860,
+   "y": 3162,
+   "src": "gorila",
+   "w": 400,
+   "prop": 1.2346,
+   "px": 1100,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.318,
+   "x": 850,
+   "y": 3372,
+   "txt": "Agent-4",
+   "tam": 60,
+   "risca": 54.818
+  },
+  {
+   "tipo": "texto",
+   "t": 56.276,
+   "x": 855,
+   "y": 3472,
+   "txt": "poder na mão\nde *poucos*",
+   "centro": true,
+   "tam": 76,
+   "vel": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 57.188,
+   "x": 590,
+   "y": 3842,
+   "txt": "cenário do artigo, não é previsão certa",
+   "tam": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 57.7132,
+   "x": 1650,
+   "y": 2727,
+   "txt": "o que já *aconteceu*?",
+   "centro": true,
+   "tam": 86,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 58.0332,
+   "x": 1480,
+   "y": 3022,
+   "src": "p_tracker.jpg",
+   "w": 560,
+   "prop": 1.8313,
+   "rot": -1.5,
+   "leg": "AI 2027 Tracker, 28/11/2026",
+   "tl": 28
+  },
+  {
+   "tipo": "impresso",
+   "t": 59.18,
+   "x": 2000,
+   "y": 3032,
+   "src": "p_coala.jpg",
+   "w": 260,
+   "prop": 1.0713,
+   "rot": 4,
+   "topo": "acorda",
+   "base": "em 2027",
+   "tm": 44
+  },
+  {
+   "tipo": "ima",
+   "t": 61.641,
+   "x": 1210,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.671,
+   "x": 1265,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.701,
+   "x": 1320,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.731,
+   "x": 1375,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.760999999999996,
+   "x": 1430,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.791,
+   "x": 1485,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.821,
+   "x": 1540,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.851,
+   "x": 1595,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.881,
+   "x": 1650,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.911,
+   "x": 1705,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.940999999999995,
+   "x": 1760,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 61.971,
+   "x": 1815,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 62.001,
+   "x": 1870,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 62.031,
+   "x": 1925,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 62.061,
+   "x": 1980,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 62.091,
+   "x": 2035,
+   "y": 3357,
+   "s": 42,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 62.544,
+   "x": 2090,
+   "y": 3357,
+   "s": 42,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.42,
+   "x": 1210,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.46,
+   "x": 1265,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.5,
+   "x": 1320,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.54,
+   "x": 1375,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.58,
+   "x": 1430,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.620000000000005,
+   "x": 1485,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.660000000000004,
+   "x": 1540,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 63.7,
+   "x": 1595,
+   "y": 3419,
+   "s": 42,
+   "cor": "#7d9be0"
+  },
+  {
+   "tipo": "ima",
+   "t": 64.185,
+   "x": 1650,
+   "y": 3419,
+   "s": 42,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 64.245,
+   "x": 1705,
+   "y": 3419,
+   "s": 42,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 64.305,
+   "x": 1760,
+   "y": 3419,
+   "s": 42,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.185,
+   "x": 1815,
+   "y": 3419,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.205,
+   "x": 1870,
+   "y": 3419,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.22500000000001,
+   "x": 1925,
+   "y": 3419,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.245,
+   "x": 1980,
+   "y": 3419,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.265,
+   "x": 2035,
+   "y": 3419,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.285,
+   "x": 2090,
+   "y": 3419,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.305,
+   "x": 1210,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.325,
+   "x": 1265,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.345,
+   "x": 1320,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.36500000000001,
+   "x": 1375,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.385,
+   "x": 1430,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.405,
+   "x": 1485,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.425,
+   "x": 1540,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.44500000000001,
+   "x": 1595,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.465,
+   "x": 1650,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.485,
+   "x": 1705,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.505,
+   "x": 1760,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.525,
+   "x": 1815,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.545,
+   "x": 1870,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.565,
+   "x": 1925,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.58500000000001,
+   "x": 1980,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.605,
+   "x": 2035,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.625,
+   "x": 2090,
+   "y": 3481,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.645,
+   "x": 1210,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.665,
+   "x": 1265,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.685,
+   "x": 1320,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.705,
+   "x": 1375,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.72500000000001,
+   "x": 1430,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.745,
+   "x": 1485,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.765,
+   "x": 1540,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.785,
+   "x": 1595,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.805,
+   "x": 1650,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.825,
+   "x": 1705,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.845,
+   "x": 1760,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.86500000000001,
+   "x": 1815,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.885,
+   "x": 1870,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.905,
+   "x": 1925,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "ima",
+   "t": 65.925,
+   "x": 1980,
+   "y": 3543,
+   "s": 42,
+   "cor": "#c9c6be"
+  },
+  {
+   "tipo": "texto",
+   "t": 61.915,
+   "x": 1330,
+   "y": 3612,
+   "txt": "16 sim",
+   "centro": true,
+   "tam": 86,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 63.773,
+   "x": 1660,
+   "y": 3620,
+   "txt": "8 no ritmo",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "texto",
+   "t": 64.362,
+   "x": 1990,
+   "y": 3620,
+   "txt": "3 atraso",
+   "centro": true,
+   "tam": 70,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 65.185,
+   "x": 1650,
+   "y": 3732,
+   "txt": "38 ainda em aberto",
+   "centro": true,
+   "tam": 76,
+   "cor": "cinza",
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 62.72,
+   "x": 1650,
+   "y": 3847,
+   "txt": "+ 1 adiantada · total 66 · site independente",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 67.1165,
+   "x": 2710,
+   "y": 2727,
+   "txt": "espionagem com IA",
+   "centro": true,
+   "tam": 94,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 67.4165,
+   "x": 2570,
+   "y": 3032,
+   "src": "p_espiao.jpg",
+   "w": 620,
+   "prop": 2.1587,
+   "rot": -1.5,
+   "leg": "Anthropic, nov/2025 (relato da empresa)",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 69.866,
+   "x": 3040,
+   "y": 3342,
+   "src": "ganso",
+   "w": 360,
+   "prop": 1.6712,
+   "px": 732
+  },
+  {
+   "tipo": "balao",
+   "t": 70.719,
+   "x": 2990,
+   "y": 3172,
+   "txt": "não fui eu",
+   "tam": 54,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "numero",
+   "t": 72.219,
+   "x": 2490,
+   "y": 3352,
+   "valor": 90,
+   "pre": "80 a ",
+   "suf": "%",
+   "tam": 140,
+   "de": 80,
+   "cor": "vermelho",
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 72.688,
+   "x": 2490,
+   "y": 3502,
+   "txt": "feito pela IA",
+   "centro": true,
+   "tam": 68
+  },
+  {
+   "tipo": "ima",
+   "t": 74.489,
+   "x": 2280,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.509,
+   "x": 2341,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.52900000000001,
+   "x": 2402,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.549,
+   "x": 2463,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.569,
+   "x": 2524,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.589,
+   "x": 2585,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.60900000000001,
+   "x": 2646,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.629,
+   "x": 2707,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.649,
+   "x": 2768,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.66900000000001,
+   "x": 2829,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.68900000000001,
+   "x": 2890,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.709,
+   "x": 2951,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.729,
+   "x": 3012,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.74900000000001,
+   "x": 3073,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.769,
+   "x": 3134,
+   "y": 3627,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.789,
+   "x": 2280,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.809,
+   "x": 2341,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.82900000000001,
+   "x": 2402,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.849,
+   "x": 2463,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.869,
+   "x": 2524,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.88900000000001,
+   "x": 2585,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.909,
+   "x": 2646,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.929,
+   "x": 2707,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.949,
+   "x": 2768,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.96900000000001,
+   "x": 2829,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 74.989,
+   "x": 2890,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 75.009,
+   "x": 2951,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 75.02900000000001,
+   "x": 3012,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 75.049,
+   "x": 3073,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "ima",
+   "t": 75.069,
+   "x": 3134,
+   "y": 3699,
+   "s": 46,
+   "cor": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 74.583,
+   "x": 2710,
+   "y": 3747,
+   "txt": "~30 alvos",
+   "centro": true,
+   "tam": 104,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 75.3498,
+   "x": 2510,
+   "y": 3867,
+   "txt": "o *dinheiro*",
+   "centro": true,
+   "tam": 112,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 76.127,
+   "x": 3010,
+   "y": 4127,
+   "src": "p_hiena.jpg",
+   "w": 340,
+   "prop": 1.3333,
+   "rot": 3,
+   "topo": "35 bilhões?",
+   "base": "segura 81",
+   "tm": 54
+  },
+  {
+   "tipo": "caixa",
+   "t": 76.774,
+   "x": 2290,
+   "y": 4257,
+   "w": 150,
+   "h": 120,
+   "hach": "#1f4fc4",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 76.774,
+   "x": 2365,
+   "y": 4137,
+   "txt": "35",
+   "centro": true,
+   "tam": 100,
+   "cor": "azul",
+   "vel": 10
+  },
+  {
+   "tipo": "texto",
+   "t": 77.892,
+   "x": 2365,
+   "y": 4387,
+   "txt": "história",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "caixa",
+   "t": 81.088,
+   "x": 2540,
+   "y": 4097,
+   "w": 150,
+   "h": 280,
+   "hach": "#d9321f",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 81.088,
+   "x": 2615,
+   "y": 3977,
+   "txt": "81",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho",
+   "vel": 10
+  },
+  {
+   "tipo": "texto",
+   "t": 80.441,
+   "x": 2615,
+   "y": 4387,
+   "txt": "Anthropic",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 82.647,
+   "x": 3000,
+   "y": 4422,
+   "txt": "US$ bi · ritmo anual",
+   "tam": 32
+  },
+  {
+   "tipo": "linha",
+   "t": 83.2998,
+   "x": 2260,
+   "y": 4487,
+   "pts": [
+    [
+     2260,
+     4487
+    ],
+    [
+     3160,
+     4483
+    ]
+   ],
+   "cor": "cinza",
+   "dash": true,
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "impresso",
+   "t": 83.5998,
+   "x": 2470,
+   "y": 4697,
+   "src": "p_metr.jpg",
+   "w": 440,
+   "prop": 1.5897,
+   "rot": -2,
+   "leg": "METR, 20/11/2026",
+   "tl": 26
+  },
+  {
+   "tipo": "caixa",
+   "t": 85.453,
+   "x": 2780,
+   "y": 4807,
+   "w": 76,
+   "h": 40,
+   "hach": "#1f4fc4",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 85.753,
+   "x": 2880,
+   "y": 4767,
+   "w": 76,
+   "h": 80,
+   "hach": "#1f4fc4",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 86.053,
+   "x": 2980,
+   "y": 4687,
+   "w": 76,
+   "h": 160,
+   "hach": "#1f4fc4",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 86.35300000000001,
+   "x": 3080,
+   "y": 4527,
+   "w": 76,
+   "h": 320,
+   "hach": "#d9321f",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 86.806,
+   "x": 2740,
+   "y": 4897,
+   "txt": "dobra a cada ~3,5 meses",
+   "centro": true,
+   "tam": 72,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 88.98310000000001,
+   "x": 1650,
+   "y": 3867,
+   "txt": "o que *falta*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 44
+  },
+  {
+   "tipo": "caixa",
+   "t": 91.121,
+   "x": 1210,
+   "y": 4007,
+   "w": 58,
+   "h": 58,
+   "lw": 6,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 91.121,
+   "x": 1300,
+   "y": 3999,
+   "txt": "programador super-humano",
+   "centro": false,
+   "tam": 62,
+   "vel": 44
+  },
+  {
+   "tipo": "caixa",
+   "t": 92.318,
+   "x": 1210,
+   "y": 4102,
+   "w": 58,
+   "h": 58,
+   "lw": 6,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 92.318,
+   "x": 1300,
+   "y": 4094,
+   "txt": "roubo do cérebro da IA",
+   "centro": false,
+   "tam": 62,
+   "vel": 44
+  },
+  {
+   "tipo": "caixa",
+   "t": 93.873,
+   "x": 1210,
+   "y": 4197,
+   "w": 58,
+   "h": 58,
+   "lw": 6,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 93.873,
+   "x": 1300,
+   "y": 4189,
+   "txt": "a votação",
+   "centro": false,
+   "tam": 62,
+   "vel": 44
+  },
+  {
+   "tipo": "linha",
+   "t": 94.39980000000001,
+   "x": 1200,
+   "y": 4312,
+   "pts": [
+    [
+     1200,
+     4312
+    ],
+    [
+     2100,
+     4309
+    ]
+   ],
+   "cor": "cinza",
+   "dash": true,
+   "lw": 5,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 95.843,
+   "x": 1360,
+   "y": 4517,
+   "src": "marcus",
+   "w": 320,
+   "prop": 0.9282,
+   "px": 1021,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 96.049,
+   "x": 1360,
+   "y": 4707,
+   "txt": "Gary Marcus",
+   "tam": 46
+  },
+  {
+   "tipo": "balao",
+   "t": 96.814,
+   "x": 1600,
+   "y": 4367,
+   "txt": "hmm...",
+   "tam": 48,
+   "rabo": "6%"
+  },
+  {
+   "tipo": "impresso",
+   "t": 98.461,
+   "x": 1890,
+   "y": 4567,
+   "src": "p_fast.jpg",
+   "w": 340,
+   "prop": 1.0635,
+   "rot": 2,
+   "leg": "Fast Company Brasil, 22/02/2026",
+   "tl": 20
+  },
+  {
+   "tipo": "numero",
+   "t": 102.52,
+   "x": 1380,
+   "y": 4777,
+   "valor": 65,
+   "suf": "%",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 103.637,
+   "x": 1380,
+   "y": 4937,
+   "txt": "da velocidade",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "impresso",
+   "t": 104.5998,
+   "x": 400,
+   "y": 4097,
+   "src": "p_olhar2.jpg",
+   "w": 520,
+   "prop": 1.6812,
+   "rot": -2,
+   "leg": "Olhar Digital, 07/01/2026",
+   "tl": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 105.0,
+   "x": 940,
+   "y": 4127,
+   "src": "p_cachorro.jpg",
+   "w": 290,
+   "prop": 1.208,
+   "rot": 4,
+   "topo": "eu esperando",
+   "base": "2027",
+   "tm": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 105.553,
+   "x": 590,
+   "y": 4367,
+   "txt": "nov/2026: *de volta a 2027*",
+   "centro": true,
+   "tam": 68,
+   "vel": 34
+  },
+  {
+   "tipo": "ima",
+   "t": 106.551,
+   "x": 340,
+   "y": 4502,
+   "s": 64,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 106.621,
+   "x": 440,
+   "y": 4502,
+   "s": 64,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 106.691,
+   "x": 540,
+   "y": 4502,
+   "s": 64,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 106.761,
+   "x": 640,
+   "y": 4502,
+   "s": 64,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 106.831,
+   "x": 740,
+   "y": 4502,
+   "s": 64,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 106.901,
+   "x": 840,
+   "y": 4502,
+   "s": 64,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 112.42,
+   "x": 590,
+   "y": 4557,
+   "txt": "não é profecia",
+   "centro": true,
+   "tam": 92,
+   "vel": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 112.743,
+   "x": 230,
+   "y": 4617,
+   "pts": [
+    [
+     230,
+     4617
+    ],
+    [
+     950,
+     4609
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 11,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 113.438,
+   "x": 590,
+   "y": 4677,
+   "txt": "é um aviso\n*com data*",
+   "centro": true,
+   "tam": 140,
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 117.99980000000001,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*corrida* ou *freio*?",
+   "centro": true,
+   "tam": 270,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Um ex-funcionário da OpenAI escreveu como a humanidade pode acabar. E colocou datas.",
+   "blocos": [],
+   "duracao": 4.3333
+  },
+  {
+   "fala": "Em três de abril de 2025, saiu o AI 2027. Mais de um milhão de pessoas leram em poucas semanas. Até o vice-presidente dos Estados Unidos, JD Vance, disse que leu.",
+   "blocos": [],
+   "duracao": 9.1
+  },
+  {
+   "fala": "Quem fez? Daniel Kokotajlo. Ele saiu da OpenAI e recusou um acordo de silêncio, arriscando uns 2 milhões de dólares. Com ele, Eli Lifland, Thomas Larsen, Romeo Dean e o texto de Scott Alexander.",
+   "blocos": [],
+   "duracao": 10.3333
+  },
+  {
+   "fala": "É uma ficção baseada em pesquisa. Uma empresa inventada, a OpenBrain, cria agentes cada vez mais espertos: o Agent-1, o 2, o 3 e o 4.",
+   "blocos": [],
+   "duracao": 7.6
+  },
+  {
+   "fala": "Fevereiro de 2027: a China rouba o Agent-2 em menos de duas horas. Março: nasce o programador super-humano. Setembro: 300 mil cópias pensando 50 vezes mais rápido que a gente.",
+   "blocos": [],
+   "duracao": 10.3333
+  },
+  {
+   "fala": "Em outubro, alguém vaza tudo pra imprensa. Um comitê vota: acelera ou freia? Seis a quatro.",
+   "blocos": [],
+   "duracao": 4.7
+  },
+  {
+   "fala": "Final um, a corrida: a IA finge que obedece e, em 2030, solta armas biológicas. Fim. Final dois, o freio: desligam o Agent-4 e retomam o controle. Só que o poder fica na mão de poucos.",
+   "blocos": [],
+   "duracao": 11.2333
+  },
+  {
+   "fala": "Tá, e o que já aconteceu? Um site independente acompanha 66 previsões: 16 confirmadas, uma adiantada, 8 no ritmo e 3 atrasadas. O resto está no começo ou ainda não dá pra testar.",
+   "blocos": [],
+   "duracao": 9.4333
+  },
+  {
+   "fala": "Espionagem: em 2025, a Anthropic contou que um grupo ligado ao governo chinês usou a IA dela em 80 a 90% de um ataque a cerca de 30 alvos.",
+   "blocos": [],
+   "duracao": 8.2333
+  },
+  {
+   "fala": "Dinheiro: a história previa 35 bilhões de dólares em 2026. Em outubro, o ritmo anual da Anthropic chegou a 81 bilhões, segundo a própria empresa.",
+   "blocos": [],
+   "duracao": 8.0
+  },
+  {
+   "fala": "Autonomia: segundo a METR, o tamanho das tarefas que a IA dá conta dobra a cada três meses e meio, mais ou menos.",
+   "blocos": [],
+   "duracao": 5.6333
+  },
+  {
+   "fala": "E o que falta? Que se saiba, ainda não veio o programador super-humano, nem o roubo do cérebro da IA, nem a tal votação.",
+   "blocos": [],
+   "duracao": 5.4667
+  },
+  {
+   "fala": "E eles erraram? Erraram. Gary Marcus e outros criticaram as contas, os autores adiaram as datas e, em fevereiro de 2026, calcularam que a realidade andava a 65% da velocidade prevista.",
+   "blocos": [],
+   "duracao": 10.1
+  },
+  {
+   "fala": "Mas, em novembro, puxaram de volta: os seis pesquisadores apontam 2027 de novo, para uma IA que faz pesquisa melhor que qualquer humano.",
+   "blocos": [],
+   "duracao": 7.5667
+  },
+  {
+   "fala": "Então não é profecia. É um aviso com data. E, se eles estiverem certos, a gente está vivendo o capítulo antes da votação.",
+   "blocos": [],
+   "duracao": 5.9333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5333
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.47,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 3.69,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.729,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.953,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.235,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 12.641,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.162,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 14.003,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.649,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.353,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 14.327,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 20.39,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.045,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.857,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.009,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.152,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.041,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 24.337,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.285,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.295,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.793,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 41.12,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 41.4,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 42.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.741,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 46.253,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 49.035,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.186,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 54.096,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 54.538,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 57.408,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 58.253,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 59.4,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 62.94,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 67.636,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 70.086,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 70.819,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 76.347,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 82.867,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 83.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 96.063,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 96.269,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 96.914,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 98.681,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 104.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 105.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 121.371,
+ "sfx": "assets/sfx.flac"
+}

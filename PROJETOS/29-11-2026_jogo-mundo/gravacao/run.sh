@@ -1,0 +1,1 @@
+cd "/d/PROJETOS/1- Projetos/1- Hub Loja/22- VIDEOS/.tmp-agente"; rm -f out.txt; cat > cmd.tmp; mv cmd.tmp cmd.py; for i in $(seq 1 ${T:-110}); do [ -f out.txt ] && break; sleep 1; done; cat out.txt 2>/dev/null | cut -c1-1500 || echo ...aguardando

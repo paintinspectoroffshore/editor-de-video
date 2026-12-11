@@ -1,0 +1,1594 @@
+{
+ "titulo": "A escada da inteligência artificial",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Perceptron": "Persséptron",
+  "Kasparov": "Kásparov",
+  "AlexNet": "Alécsnet",
+  "deep learning": "díp lêrnin",
+  "AlphaGo": "Álfa Gôu",
+  "Transformer": "Trensfórmer",
+  "ChatGPT": "Tchat GPT",
+  "TikTok": "Tiquitóqui",
+  "AGI": "á gê í",
+  "Hassabis": "Assábis",
+  "Altman": "Áltman"
+ },
+ "destaques": [
+  "1956",
+  "dois",
+  "meses",
+  "Turing",
+  "pensar",
+  "Perceptron",
+  "invernos",
+  "Kasparov",
+  "AlexNet",
+  "deep",
+  "AlphaGo",
+  "Transformer",
+  "GPT",
+  "cem",
+  "nove",
+  "agentes",
+  "AGI",
+  "superinteligência",
+  "corpo",
+  "480",
+  "degrau",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 4.468,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 6.767,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.26,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.567,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 14.127,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 16.433,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 18.574,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 19.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 22.868,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 24.433,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 26.086,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.733,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.107,
+   "d": 0.85,
+   "x": 590,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 31.633,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 35.302,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3337,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 36.9,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 38.242,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 39.467,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 42.417,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4482,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 45.3,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 48.451,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4482,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 50.689,
+   "d": 0.85,
+   "x": 590,
+   "y": 4407,
+   "z": 1.0,
+   "r": -0.4
+  },
+  {
+   "t": 51.70009999999999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "2 meses → *70 anos*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 350,
+   "y": 842,
+   "src": "dartmouth.jpg",
+   "w": 400,
+   "prop": 0.7672,
+   "rot": -2,
+   "leg": "Dartmouth College, EUA",
+   "tl": 28
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.026,
+   "x": 420,
+   "y": 952,
+   "txt": "PRAZO: 2 MESES",
+   "tam": 62,
+   "rot": -8
+  },
+  {
+   "tipo": "foto",
+   "t": 1.635,
+   "x": 890,
+   "y": 822,
+   "src": "mccarthy",
+   "w": 330,
+   "prop": 0.9091,
+   "px": 1000,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.294,
+   "x": 840,
+   "y": 1022,
+   "txt": "John McCarthy batizou a IA",
+   "tam": 32,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.668,
+   "x": 440,
+   "y": 1272,
+   "src": "p_ibm.jpg",
+   "w": 660,
+   "prop": 3.1489,
+   "rot": -1,
+   "leg": "IBM Brasil",
+   "tl": 28
+  },
+  {
+   "tipo": "gif",
+   "t": 5.84,
+   "x": 930,
+   "y": 1322,
+   "src": "034_desenho_senhor_de_olhos_fechados",
+   "w": 300,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3,
+   "topo": "ainda em obras"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.6,
+   "x": 590,
+   "y": 1492,
+   "txt": "proposta de Dartmouth (1955) · IBM Brasil",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 6.8167,
+   "x": 1650,
+   "y": 422,
+   "txt": "máquinas *pensam*?",
+   "centro": true,
+   "tam": 106,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 7.1167,
+   "x": 1420,
+   "y": 872,
+   "src": "turing",
+   "w": 420,
+   "prop": 0.6776,
+   "px": 702,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 6.667,
+   "x": 1920,
+   "y": 632,
+   "txt": "1950",
+   "centro": true,
+   "tam": 140,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "balao",
+   "t": 9.928,
+   "x": 1660,
+   "y": 662,
+   "txt": "será?",
+   "tam": 60,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.001,
+   "x": 1420,
+   "y": 1212,
+   "txt": "Alan Turing",
+   "tam": 56,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 8.389,
+   "x": 1900,
+   "y": 1162,
+   "src": "p_exame_turing.jpg",
+   "w": 500,
+   "prop": 1.48,
+   "rot": 2,
+   "leg": "Exame",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.3667,
+   "x": 1650,
+   "y": 1492,
+   "txt": "artigo na revista Mind, out/1950 · Exame",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 10.616700000000002,
+   "x": 2710,
+   "y": 422,
+   "txt": "1958: *Perceptron*",
+   "centro": true,
+   "tam": 106,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.9167,
+   "x": 2520,
+   "y": 822,
+   "src": "perceptron.jpg",
+   "w": 560,
+   "prop": 1.2774,
+   "rot": -2,
+   "leg": "Mark I Perceptron, Marinha dos EUA",
+   "tl": 26
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.329,
+   "x": 2970,
+   "y": 652,
+   "txt": "neurônio de mentira",
+   "tam": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.252,
+   "x": 3010,
+   "y": 822,
+   "txt": "prometeu\n*demais*",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 15.632,
+   "x": 2540,
+   "y": 1262,
+   "txt": "2 INVERNOS",
+   "tam": 80,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 16.132,
+   "x": 2540,
+   "y": 1392,
+   "txt": "1973 e 1987",
+   "centro": true,
+   "tam": 54,
+   "cor": "azul"
+  },
+  {
+   "tipo": "gif",
+   "t": 14.327,
+   "x": 3050,
+   "y": 1242,
+   "src": "013_reacao_moca_decepcionada",
+   "w": 300,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 19,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "cadê a verba?"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.1667,
+   "x": 2710,
+   "y": 1492,
+   "txt": "relatório Lighthill (1973) e crise de 1987 · Cornell",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 16.4834,
+   "x": 2710,
+   "y": 1567,
+   "txt": "97: *xeque-mate*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 16.7834,
+   "x": 2410,
+   "y": 2027,
+   "src": "deepblue",
+   "w": 290,
+   "prop": 0.4725,
+   "px": 455,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 18.098,
+   "x": 2910,
+   "y": 1937,
+   "src": "kasparov",
+   "w": 380,
+   "prop": 0.9227,
+   "px": 1015,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.433,
+   "x": 2410,
+   "y": 2357,
+   "txt": "Deep Blue, IBM",
+   "tam": 44,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.774,
+   "x": 2910,
+   "y": 2187,
+   "txt": "3,5 × *2,5*",
+   "centro": true,
+   "tam": 80,
+   "vel": 24
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.174,
+   "x": 2910,
+   "y": 2477,
+   "src": "p_exame_deepblue.jpg",
+   "w": 380,
+   "prop": 1.48,
+   "rot": -1,
+   "leg": "Exame",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.0334,
+   "x": 2710,
+   "y": 2637,
+   "txt": "Nova York, 11/05/1997 · Exame + History",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 19.4501,
+   "x": 1650,
+   "y": 1567,
+   "txt": "2012: *deep learning*",
+   "centro": true,
+   "tam": 89,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 19.7501,
+   "x": 1480,
+   "y": 1927,
+   "src": "gpu",
+   "w": 620,
+   "prop": 1.8062,
+   "px": 1100,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.429,
+   "x": 1590,
+   "y": 2167,
+   "txt": "AlexNet: Krizhevsky, Sutskever e Hinton",
+   "tam": 36,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 22.112,
+   "x": 1950,
+   "y": 2327,
+   "txt": "2 placas\nde *vídeo*",
+   "centro": true,
+   "tam": 78,
+   "vel": 26
+  },
+  {
+   "tipo": "foto",
+   "t": 23.068,
+   "x": 1360,
+   "y": 2367,
+   "src": "hinton",
+   "w": 280,
+   "prop": 0.8755,
+   "px": 963,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.952,
+   "x": 1390,
+   "y": 2567,
+   "txt": "Hinton: Nobel de Física 2024",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 21.282,
+   "x": 1950,
+   "y": 1807,
+   "txt": "aprendeu a\n*enxergar*",
+   "centro": true,
+   "tam": 64,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.0001,
+   "x": 1650,
+   "y": 2637,
+   "txt": "ImageNet 2012 · Museu de História do Computador · Tecmundo",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 24.4834,
+   "x": 590,
+   "y": 1567,
+   "txt": "2016: *4 a 1*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 24.7834,
+   "x": 350,
+   "y": 1957,
+   "src": "tabuleiro_go.jpg",
+   "w": 460,
+   "prop": 1.3333,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.392,
+   "x": 880,
+   "y": 1967,
+   "src": "leesedol.jpg",
+   "w": 330,
+   "prop": 0.7685,
+   "rot": 3,
+   "leg": "Lee Sedol",
+   "tl": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 27.034,
+   "x": 590,
+   "y": 2217,
+   "txt": "AlphaGo *4 × 1* Lee Sedol",
+   "centro": true,
+   "tam": 66,
+   "vel": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.434,
+   "x": 590,
+   "y": 2487,
+   "src": "p_olhar_alphago.jpg",
+   "w": 520,
+   "prop": 2.1143,
+   "rot": -1,
+   "leg": "Olhar Digital, 09/03/2016",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.0334,
+   "x": 590,
+   "y": 2637,
+   "txt": "Seul, mar/2016 · Olhar Digital + Jornal da USP",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 27.7834,
+   "x": 590,
+   "y": 2712,
+   "txt": "2017: *Transformer*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 28.0834,
+   "x": 510,
+   "y": 3052,
+   "src": "p_olhar_transformer.jpg",
+   "w": 700,
+   "prop": 1.9474,
+   "rot": -1,
+   "leg": "Olhar Digital, 01/07/2024",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.792,
+   "x": 590,
+   "y": 3302,
+   "txt": "artigo \"Atenção é tudo de que você precisa\"",
+   "tam": 32,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 30.207,
+   "x": 720,
+   "y": 3462,
+   "txt": "o T do GPT",
+   "tam": 90,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 31.076,
+   "x": 750,
+   "y": 3622,
+   "txt": "G P *T*",
+   "centro": true,
+   "tam": 96,
+   "vel": 20
+  },
+  {
+   "tipo": "gif",
+   "t": 30.407,
+   "x": 250,
+   "y": 3602,
+   "src": "026_reacao_moca_piscando",
+   "w": 260,
+   "gw": 168,
+   "gh": 168,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.3334,
+   "x": 590,
+   "y": 3782,
+   "txt": "Google, jun/2017 (8 autores) · Olhar Digital + Exame",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 31.6834,
+   "x": 1650,
+   "y": 2712,
+   "txt": "100 mi em *2 meses*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 31.9834,
+   "x": 1650,
+   "y": 2962,
+   "src": "p_canaltech_chatgpt.jpg",
+   "w": 740,
+   "prop": 4.6984,
+   "rot": -1,
+   "leg": "Canaltech, 03/02/2023",
+   "tl": 28
+  },
+  {
+   "tipo": "numero",
+   "t": 33.609,
+   "x": 1420,
+   "y": 3202,
+   "valor": 100,
+   "suf": " mi",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 35.004,
+   "x": 1420,
+   "y": 3372,
+   "txt": "ChatGPT: *2 meses*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "texto",
+   "t": 35.602,
+   "x": 1900,
+   "y": 3372,
+   "txt": "TikTok: 9 meses",
+   "centro": true,
+   "tam": 58,
+   "cor": "azul"
+  },
+  {
+   "tipo": "gif",
+   "t": 36.27,
+   "x": 1910,
+   "y": 3192,
+   "src": "016_reacao_homem_encarando_fundo_azul",
+   "w": 300,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 10,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "só isso?"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.427,
+   "x": 1650,
+   "y": 3582,
+   "txt": "usuários por mês, estimativa UBS (Reuters)",
+   "tam": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.233399999999996,
+   "x": 1650,
+   "y": 3782,
+   "txt": "Canaltech + Olhar Digital (Reuters)",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 36.95009999999999,
+   "x": 2710,
+   "y": 2712,
+   "txt": "hoje: *agentes*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.250099999999996,
+   "x": 2710,
+   "y": 3062,
+   "src": "p_olhar_operator.jpg",
+   "w": 720,
+   "prop": 2.0556,
+   "rot": 1,
+   "leg": "Olhar Digital, 24/01/2025",
+   "tl": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 38.342,
+   "x": 2710,
+   "y": 3442,
+   "txt": "mexe no *computador*\npor você",
+   "centro": true,
+   "tam": 76,
+   "vel": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.071,
+   "x": 2710,
+   "y": 3652,
+   "txt": "Operator (jan/25) · Agente do ChatGPT (jul/25)",
+   "tam": 34,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 37.500099999999996,
+   "x": 2710,
+   "y": 3782,
+   "txt": "Olhar Digital, jan e jul/2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 39.51679999999999,
+   "x": 2710,
+   "y": 3857,
+   "txt": "próximo degrau: *AGI*",
+   "centro": true,
+   "tam": 89,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 40.014,
+   "x": 2670,
+   "y": 4027,
+   "txt": "PREVISÃO",
+   "tam": 80,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 40.346,
+   "x": 2450,
+   "y": 4187,
+   "txt": "Demis Hassabis\nGoogle DeepMind",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 41.597,
+   "x": 2480,
+   "y": 4347,
+   "txt": "*5 a 10* anos",
+   "centro": true,
+   "tam": 86,
+   "vel": 24
+  },
+  {
+   "tipo": "foto",
+   "t": 42.417,
+   "x": 3000,
+   "y": 4267,
+   "src": "altman",
+   "w": 340,
+   "prop": 0.9152,
+   "px": 961,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.617,
+   "x": 2970,
+   "y": 4497,
+   "txt": "Sam Altman, OpenAI",
+   "tam": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 44.023,
+   "x": 2710,
+   "y": 4687,
+   "txt": "superinteligência em\n*alguns milhares de dias*",
+   "centro": true,
+   "tam": 62,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.06679999999999,
+   "x": 2710,
+   "y": 4927,
+   "txt": "Hassabis: NBC, mar/2025 · Altman: ensaio, set/2024",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 45.35009999999999,
+   "x": 1650,
+   "y": 3857,
+   "txt": "a IA ganha *corpo*",
+   "centro": true,
+   "tam": 106,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 45.650099999999995,
+   "x": 1390,
+   "y": 4367,
+   "src": "humanoide",
+   "w": 360,
+   "prop": 0.5673,
+   "px": 624,
+   "rot": -2
+  },
+  {
+   "tipo": "numero",
+   "t": 48.951,
+   "x": 1900,
+   "y": 4147,
+   "valor": 480,
+   "pre": "+",
+   "suf": "%",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 48.651,
+   "x": 1900,
+   "y": 4317,
+   "txt": "vendas de humanoides\nem 2025",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "gif",
+   "t": 48.786,
+   "x": 1910,
+   "y": 4577,
+   "src": "067_robo_filme_robos_carregando_caixas",
+   "w": 330,
+   "gw": 360,
+   "gh": 246,
+   "prop": 1.4634,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "impresso",
+   "t": 50.157,
+   "x": 1770,
+   "y": 4827,
+   "src": "p_tecnoblog_humanoides.jpg",
+   "w": 620,
+   "prop": 4.2286,
+   "rot": -1,
+   "leg": "Tecnoblog",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 45.900099999999995,
+   "x": 1650,
+   "y": 4927,
+   "txt": "consultoria, via Tecnoblog + Olhar Digital",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 50.739,
+   "x": 590,
+   "y": 3907,
+   "txt": "em qual *degrau*\na gente para?",
+   "centro": true,
+   "tam": 92,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.889,
+   "x": 260,
+   "y": 4897,
+   "txt": "1950 Turing",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.979000000000006,
+   "x": 318,
+   "y": 4821,
+   "txt": "1956 Dartmouth",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.069,
+   "x": 376,
+   "y": 4745,
+   "txt": "1958 Perceptron",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.159000000000006,
+   "x": 434,
+   "y": 4669,
+   "txt": "1997 Deep Blue",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.249,
+   "x": 492,
+   "y": 4593,
+   "txt": "2012 deep learning",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.339000000000006,
+   "x": 550,
+   "y": 4517,
+   "txt": "2016 AlphaGo",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.429,
+   "x": 608,
+   "y": 4441,
+   "txt": "2017 Transformer",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.519000000000005,
+   "x": 666,
+   "y": 4365,
+   "txt": "2022 ChatGPT",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.609,
+   "x": 724,
+   "y": 4289,
+   "txt": "2025 agentes",
+   "tam": 40,
+   "ima": "#33353b",
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.699000000000005,
+   "x": 782,
+   "y": 4213,
+   "txt": "AGI?",
+   "tam": 40,
+   "ima": "#d9321f",
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.789,
+   "x": 840,
+   "y": 4137,
+   "txt": "superinteligência?",
+   "tam": 40,
+   "ima": "#d9321f",
+   "rot": 1
+  },
+  {
+   "tipo": "texto",
+   "t": 51.80009999999999,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "a escada da *IA*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Em 1956, uns cientistas acharam que resolviam a inteligência artificial em dois meses. Setenta anos depois, a obra continua.",
+   "blocos": [],
+   "duracao": 6.7667
+  },
+  {
+   "fala": "Seis anos antes, Alan Turing já tinha perguntado: as máquinas podem pensar?",
+   "blocos": [],
+   "duracao": 3.8
+  },
+  {
+   "fala": "Em 58, o Perceptron, um neurônio de mentira, prometeu demais: o dinheiro sumiu e vieram dois invernos.",
+   "blocos": [],
+   "duracao": 5.8667
+  },
+  {
+   "fala": "Em 97, o Deep Blue venceu Kasparov no xadrez.",
+   "blocos": [],
+   "duracao": 2.9667
+  },
+  {
+   "fala": "Em 2012, a AlexNet aprendeu a enxergar usando duas placas de vídeo. Nascia o deep learning.",
+   "blocos": [],
+   "duracao": 5.0333
+  },
+  {
+   "fala": "Quatro anos depois, o AlphaGo ganhou do campeão de Go por quatro a um.",
+   "blocos": [],
+   "duracao": 3.3
+  },
+  {
+   "fala": "Em 2017, o Google lançou o Transformer. Sim, o T do GPT.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Em 2022, o ChatGPT bateu cem milhões de usuários em dois meses. O TikTok levou nove.",
+   "blocos": [],
+   "duracao": 5.2667
+  },
+  {
+   "fala": "Hoje são os agentes, que mexem no computador por você.",
+   "blocos": [],
+   "duracao": 2.5667
+  },
+  {
+   "fala": "Depois vem a AGI: Hassabis espera em cinco a dez anos, e Altman fala em superinteligência em alguns milhares de dias.",
+   "blocos": [],
+   "duracao": 5.8333
+  },
+  {
+   "fala": "E o último já começou: robôs humanoides. Em 2025, as vendas subiram 480 por cento. Em qual degrau a gente para?",
+   "blocos": [],
+   "duracao": 6.5
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.3667
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.106,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 1.855,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.514,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.888,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.04,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 0.82,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.337,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.028,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 8.221,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.609,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.587,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.137,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 12.549,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.712,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 14.527,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 11.387,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.003,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.318,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.653,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.394,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.253,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.649,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.288,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 24.172,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 20.22,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.003,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.612,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.654,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.253,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.303,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.012,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.287,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 30.607,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 28.553,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.203,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.47,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 34.647,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.453,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.291,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.72,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.094,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 42.637,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.837,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.287,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 45.87,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 48.986,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 50.377,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 46.12,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.109,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.199,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.289,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.379,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.469,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.559,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.649,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.739,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.829,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.919,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 52.009,
+   "arq": "tick.wav",
+   "vol": 0.12
+  }
+ ],
+ "cta": 54.965,
+ "sfx": "assets/sfx.flac"
+}

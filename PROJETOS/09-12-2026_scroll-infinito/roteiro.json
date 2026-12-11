@@ -1,0 +1,1144 @@
+{
+ "titulo": "Por que você não larga o celular",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 32.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Raskin": "Rásquin"
+ },
+ "destaques": [
+  "scroll",
+  "infinito",
+  "caça-níquel",
+  "recompensa",
+  "2006",
+  "Raskin",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.2,
+   "d": 1.4,
+   "x": 650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.6,
+   "d": 2.0,
+   "x": 590,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 2.961,
+   "d": 0.4,
+   "x": 1022,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 3.311,
+   "d": 0.162,
+   "x": 1062,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.473,
+   "d": 0.162,
+   "x": 1102,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.635,
+   "d": 0.162,
+   "x": 1143,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.797,
+   "d": 0.162,
+   "x": 1183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.959,
+   "d": 0.162,
+   "x": 1223,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 4.121,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 5.4,
+   "d": 2.0,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 5.84,
+   "d": 0.4,
+   "x": 2082,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 6.19,
+   "d": 0.162,
+   "x": 2126,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.352,
+   "d": 0.162,
+   "x": 2169,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.514,
+   "d": 0.162,
+   "x": 2213,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.676,
+   "d": 0.162,
+   "x": 2256,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.838,
+   "d": 0.162,
+   "x": 2300,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 7.0,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 8.872,
+   "d": 0.4,
+   "x": 2706,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 9.222,
+   "d": 0.302,
+   "x": 2706,
+   "y": 1104,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.3,
+   "d": 2.0,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 9.524,
+   "d": 0.302,
+   "x": 2706,
+   "y": 1302,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.826,
+   "d": 0.302,
+   "x": 2706,
+   "y": 1501,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.129,
+   "d": 0.302,
+   "x": 2706,
+   "y": 1700,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.431,
+   "d": 0.302,
+   "x": 2706,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.733,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 13.033,
+   "d": 2.0,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 13.134,
+   "d": 0.4,
+   "x": 2706,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 13.484,
+   "d": 0.23,
+   "x": 2700,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.714,
+   "d": 0.23,
+   "x": 2547,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.944,
+   "d": 0.23,
+   "x": 2393,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.173,
+   "d": 0.23,
+   "x": 2240,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.403,
+   "d": 0.23,
+   "x": 2087,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.633,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 16.933,
+   "d": 2.0,
+   "x": 1650,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 18.400000000000002,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 20.6,
+   "d": 1.5,
+   "x": 1500.0,
+   "y": 1895.0,
+   "z": 0.34,
+   "r": 0
+  },
+  {
+   "t": 22.200000000000003,
+   "d": 1.5,
+   "x": 1810.0,
+   "y": 2225.0,
+   "z": 0.335,
+   "r": 0
+  },
+  {
+   "t": 23.6,
+   "d": 1.5,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.35,
+   "x": 195,
+   "y": 642,
+   "pts": [
+    [
+     195,
+     642
+    ],
+    [
+     196,
+     552
+    ]
+   ],
+   "L": 90,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.534,
+   "d": 0.81,
+   "x": 512,
+   "y": 705,
+   "pts": [
+    [
+     512,
+     705
+    ],
+    [
+     738,
+     706
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.3,
+   "da": 0.193
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.311,
+   "d": 0.81,
+   "x": 1022,
+   "y": 735,
+   "pts": [
+    [
+     1022,
+     735
+    ],
+    [
+     1223,
+     735
+    ]
+   ],
+   "L": 201,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.493,
+   "da": 0.172
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.221,
+   "d": 0.35,
+   "x": 1275,
+   "y": 730,
+   "pts": [
+    [
+     1275,
+     730
+    ],
+    [
+     1282,
+     552
+    ]
+   ],
+   "L": 178,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.094,
+   "d": 0.81,
+   "x": 1497,
+   "y": 730,
+   "pts": [
+    [
+     1497,
+     730
+    ],
+    [
+     1798,
+     675
+    ]
+   ],
+   "L": 306,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.665,
+   "da": 0.261
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.19,
+   "d": 0.81,
+   "x": 2082,
+   "y": 661,
+   "pts": [
+    [
+     2082,
+     661
+    ],
+    [
+     2300,
+     645
+    ]
+   ],
+   "L": 219,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.926,
+   "da": 0.187
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.1,
+   "d": 0.35,
+   "x": 2300,
+   "y": 630,
+   "pts": [
+    [
+     2300,
+     630
+    ],
+    [
+     2285,
+     611
+    ],
+    [
+     2278,
+     601
+    ],
+    [
+     2274,
+     594
+    ],
+    [
+     2270,
+     587
+    ],
+    [
+     2268,
+     580
+    ],
+    [
+     2267,
+     573
+    ],
+    [
+     2266,
+     564
+    ],
+    [
+     2265,
+     551
+    ],
+    [
+     2265,
+     527
+    ]
+   ],
+   "L": 113,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.241,
+   "d": 0.81,
+   "x": 2540,
+   "y": 705,
+   "pts": [
+    [
+     2540,
+     705
+    ],
+    [
+     2858,
+     705
+    ]
+   ],
+   "L": 318,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.113,
+   "da": 0.272
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.222,
+   "d": 1.511,
+   "x": 3142,
+   "y": 907,
+   "pts": [
+    [
+     3142,
+     907
+    ],
+    [
+     3177,
+     1126
+    ],
+    [
+     3194,
+     1236
+    ],
+    [
+     3204,
+     1312
+    ],
+    [
+     3212,
+     1378
+    ],
+    [
+     3217,
+     1433
+    ],
+    [
+     3221,
+     1485
+    ],
+    [
+     3224,
+     1535
+    ],
+    [
+     3225,
+     1582
+    ],
+    [
+     3225,
+     1628
+    ],
+    [
+     3224,
+     1668
+    ],
+    [
+     3221,
+     1705
+    ],
+    [
+     3218,
+     1738
+    ],
+    [
+     3213,
+     1766
+    ],
+    [
+     3206,
+     1792
+    ],
+    [
+     3196,
+     1815
+    ],
+    [
+     3180,
+     1840
+    ],
+    [
+     3147,
+     1880
+    ]
+   ],
+   "L": 1008,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.385,
+   "da": 0.861
+  },
+  {
+   "tipo": "trilho",
+   "t": 10.833,
+   "d": 0.35,
+   "x": 2853,
+   "y": 1880,
+   "pts": [
+    [
+     2853,
+     1880
+    ],
+    [
+     2805,
+     1694
+    ]
+   ],
+   "L": 192,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.484,
+   "d": 1.149,
+   "x": 2853,
+   "y": 1880,
+   "pts": [
+    [
+     2853,
+     1880
+    ],
+    [
+     2087,
+     1880
+    ]
+   ],
+   "L": 766,
+   "lw": 9,
+   "lin": 1,
+   "acende": 21.246,
+   "da": 0.654
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.733,
+   "d": 0.35,
+   "x": 1793,
+   "y": 1880,
+   "pts": [
+    [
+     1793,
+     1880
+    ],
+    [
+     1755,
+     1697
+    ]
+   ],
+   "L": 187,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.25,
+   "x": 300,
+   "y": 822,
+   "src": "i0.jpg",
+   "w": 400,
+   "prop": 1.4995,
+   "seed": 3,
+   "ret": true,
+   "rot": -2,
+   "leg": "só ia ver uma coisa"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.6,
+   "x": 590,
+   "y": 432,
+   "txt": "meia hora *sumiu*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 0.235,
+   "x": 300,
+   "y": 1122,
+   "txt": "abriu *rapidinho*",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.294,
+   "x": 880,
+   "y": 802,
+   "src": "145_susto_streamer_estranhando",
+   "w": 260,
+   "gw": 380,
+   "gh": 247,
+   "prop": 1.5385,
+   "n": 16,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "cadê meu tempo?"
+  },
+  {
+   "tipo": "resgate",
+   "t": 1.176,
+   "x": 300,
+   "y": 1322,
+   "txt": "SUMIU",
+   "seed": 9,
+   "tam": 64,
+   "solto": true
+  },
+  {
+   "tipo": "numero",
+   "t": 4.071,
+   "x": 1360,
+   "y": 742,
+   "valor": 2006,
+   "pre": "",
+   "suf": "",
+   "tam": 118,
+   "cor": "vermelho",
+   "d": 0.5,
+   "hub": true,
+   "semSep": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 4.821,
+   "x": 1360,
+   "y": 801.0,
+   "rx": 182.72,
+   "ry": 85.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 4.3709999999999996,
+   "x": 1360,
+   "y": 945,
+   "txt": "por Aza Raskin",
+   "centro": true,
+   "tam": 44,
+   "solto": true
+  },
+  {
+   "tipo": "cota",
+   "t": 4.8,
+   "x": 1145,
+   "y": 1142,
+   "x2": 1575,
+   "y2": 1142,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 4.95,
+   "x": 1360,
+   "y": 1176,
+   "txt": "sem fim de página desde então",
+   "centro": true,
+   "tam": 30,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.171,
+   "x": 1650,
+   "y": 432,
+   "txt": "criado em *2006*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 5.854,
+   "x": 1940,
+   "y": 802,
+   "src": "124_raiva_patrick_bravo",
+   "w": 260,
+   "gw": 330,
+   "gh": 328,
+   "prop": 1.0061,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "me arrependo"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.976,
+   "x": 1940,
+   "y": 1312,
+   "txt": "ele mesmo *se arrependeu*",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 6.949999999999999,
+   "x": 2420,
+   "y": 822,
+   "src": "i2.jpg",
+   "w": 217,
+   "prop": 0.75,
+   "seed": 16,
+   "ret": true,
+   "rot": -2,
+   "leg": "puxa e torce"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.299999999999999,
+   "x": 2710,
+   "y": 432,
+   "txt": "um *caça-níquel* no bolso",
+   "centro": true,
+   "tam": 74
+  },
+  {
+   "tipo": "gif",
+   "t": 9.001,
+   "x": 3000,
+   "y": 802,
+   "src": "046_bicho_caes_jogando_poker",
+   "w": 260,
+   "gw": 426,
+   "gh": 306,
+   "prop": 1.3922,
+   "n": 1,
+   "cols": 1,
+   "fps": 12,
+   "alfa": false,
+   "topo": "só mais uma"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.465,
+   "x": 3000,
+   "y": 1102,
+   "txt": "puxa,\nrola,\n*puxa*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 9.001,
+   "x": 3000,
+   "y": 1382,
+   "txt": "às vezes dá *prêmio*",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 11.033299999999999,
+   "x": 2710,
+   "y": 1577,
+   "txt": "a tela *nunca* acaba",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "texto",
+   "t": 11.139,
+   "x": 3000,
+   "y": 2367,
+   "txt": "recompensa *imprevisível*",
+   "centro": true,
+   "tam": 34,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 10.6833,
+   "x": 3000,
+   "y": 2027,
+   "src": "171_inteligente_cerebro_carregando",
+   "w": 270,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "topo": "cérebro travou"
+  },
+  {
+   "tipo": "resgate",
+   "t": 12.705,
+   "x": 3000,
+   "y": 2467,
+   "txt": "VICIA",
+   "seed": 26,
+   "tam": 64,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.9333,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o fim é *seu*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 14.5833,
+   "x": 1940,
+   "y": 2027,
+   "src": "230_trabalho_boneco_sinal_de_ok",
+   "w": 270,
+   "gw": 348,
+   "gh": 348,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "alarme: 15 min"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.401,
+   "x": 1360,
+   "y": 2247,
+   "txt": "bote um\n*limite*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.500000000000004,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "o fim é *seu*",
+   "centro": true,
+   "tam": 190,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Você abriu o celular para ver uma coisa e sumiu meia hora.",
+   "blocos": [],
+   "duracao": 2.8
+  },
+  {
+   "fala": "O scroll infinito foi criado em dois mil e seis por Aza Raskin, que depois se arrependeu.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Ele funciona como um caça-níquel: você puxa, e às vezes aparece algo bom.",
+   "blocos": [],
+   "duracao": 3.7333
+  },
+  {
+   "fala": "Essa recompensa imprevisível prende o cérebro, e a tela nunca acaba para você parar.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Para escapar, bote um limite: se o app nunca termina, o fim precisa ser seu.",
+   "blocos": [],
+   "duracao": 3.9667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.7
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.494,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 1.226,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 4.071,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 6.054,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 7.15,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.201,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 10.883,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 12.755,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 14.783,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 18.4,
+   "arq": "earshot/sting.wav",
+   "vol": 0.15,
+   "dur": 0.8
+  },
+  {
+   "t": 19.3,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 21.013,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.3,
+ "capa_ms": 21600
+}

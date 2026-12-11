@@ -1,0 +1,356 @@
+{
+ "url": "http://127.0.0.1:8765/",
+ "viewport": {
+  "width": 1280,
+  "height": 720,
+  "escala": 1.5
+ },
+ "espera": 3500,
+ "css": ".brand{visibility:hidden !important}",
+ "js": "(()=>{const re=/real ?bet/gi;const fix=n=>{if(n.nodeType===3){if(re.test(n.nodeValue)){re.lastIndex=0;window.__rb=(window.__rb||0)+1;n.nodeValue=n.nodeValue.replace(re,'painel')}re.lastIndex=0}else if(n.childNodes)n.childNodes.forEach(fix)};new MutationObserver(ms=>ms.forEach(m=>{m.addedNodes.forEach(fix);if(m.type==='characterData')fix(m.target)})).observe(document,{childList:true,subtree:true,characterData:true});})()",
+ "clipes": [
+  {
+   "nome": "01_visao_geral",
+   "antes": [
+    [
+     "ir",
+     "#/"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1200
+    ],
+    [
+     "rolarSel",
+     "#view",
+     700,
+     2800
+    ],
+    [
+     "esperar",
+     800
+    ],
+    [
+     "rolarSel",
+     "#view",
+     0,
+     1800
+    ]
+   ]
+  },
+  {
+   "nome": "02_jogos",
+   "antes": [
+    [
+     "ir",
+     "#/jogos"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     600
+    ],
+    [
+     "clicar",
+     "Amanhã",
+     1000
+    ],
+    [
+     "clicar",
+     "Hoje",
+     1000
+    ],
+    [
+     "rolarSel",
+     "#view",
+     500,
+     1800
+    ],
+    [
+     "esperar",
+     300
+    ]
+   ]
+  },
+  {
+   "nome": "03_previsao",
+   "antes": [
+    [
+     "ir",
+     "#/jogo/401879237"
+    ],
+    [
+     "js",
+     "localStorage.setItem('mtab','\"prev\"')"
+    ],
+    [
+     "esperar",
+     2500
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1000
+    ],
+    [
+     "rolarSel",
+     "#view",
+     800,
+     3000
+    ],
+    [
+     "esperar",
+     700
+    ],
+    [
+     "rolarSel",
+     "#view",
+     1600,
+     2200
+    ]
+   ]
+  },
+  {
+   "nome": "04_numeros_confronto",
+   "antes": [
+    [
+     "ir",
+     "#/jogo/401933730"
+    ],
+    [
+     "esperar",
+     2500
+    ]
+   ],
+   "passos": [
+    [
+     "clicar",
+     "Números",
+     1100
+    ],
+    [
+     "rolarSel",
+     "#view",
+     800,
+     1500
+    ],
+    [
+     "clicar",
+     "Confronto",
+     1000
+    ],
+    [
+     "clicar",
+     "Escalações",
+     1500
+    ]
+   ]
+  },
+  {
+   "nome": "05_ao_vivo",
+   "antes": [
+    [
+     "ir",
+     "#/aovivo"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1300
+    ],
+    [
+     "ir",
+     "#/jogo/401933730",
+     1800
+    ],
+    [
+     "clicar",
+     "Lances",
+     1400
+    ],
+    [
+     "rolarSel",
+     "#view",
+     600,
+     1700
+    ],
+    [
+     "esperar",
+     300
+    ]
+   ]
+  },
+  {
+   "nome": "06_oportunidades",
+   "antes": [
+    [
+     "ir",
+     "#/oportunidades"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1200
+    ],
+    [
+     "rolarSel",
+     "#view",
+     900,
+     3200
+    ],
+    [
+     "esperar",
+     800
+    ]
+   ]
+  },
+  {
+   "nome": "07_tendencias",
+   "antes": [
+    [
+     "ir",
+     "#/tendencias"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1200
+    ],
+    [
+     "rolarSel",
+     "#view",
+     900,
+     3200
+    ],
+    [
+     "esperar",
+     800
+    ]
+   ]
+  },
+  {
+   "nome": "08_estrategias_banca",
+   "antes": [
+    [
+     "ir",
+     "#/estrategias"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     500
+    ],
+    [
+     "js",
+     "document.querySelector('.myths').scrollIntoView({behavior:'smooth',block:'center'})",
+     2600
+    ],
+    [
+     "clicar",
+     "Gestão",
+     1500
+    ],
+    [
+     "rolarSel",
+     "#view",
+     450,
+     1500
+    ],
+    [
+     "esperar",
+     300
+    ]
+   ]
+  },
+  {
+   "nome": "09_comparador_odds",
+   "antes": [
+    [
+     "ir",
+     "#/odds"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1200
+    ],
+    [
+     "rolarSel",
+     "#view",
+     700,
+     3000
+    ],
+    [
+     "esperar",
+     800
+    ]
+   ]
+  },
+  {
+   "nome": "10_multiplas",
+   "antes": [
+    [
+     "ir",
+     "#/multiplas"
+    ],
+    [
+     "esperar",
+     2000
+    ]
+   ],
+   "passos": [
+    [
+     "esperar",
+     1500
+    ],
+    [
+     "rolarSel",
+     "#view",
+     700,
+     3000
+    ],
+    [
+     "esperar",
+     800
+    ]
+   ]
+  }
+ ]
+}

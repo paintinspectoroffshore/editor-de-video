@@ -1,0 +1,1494 @@
+{
+ "titulo": "Quebraram o RSA?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 75.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "RSA": "érre ésse á",
+  "NSA": "éne ésse á",
+  "Cloudflare": "Cláudi-flér",
+  "CrowdStrike": "Cráudi-stráique",
+  "IonQ": "Ai-on-quiú",
+  "Coinbase": "Côin-bêis",
+  "Strategy": "Strátegi",
+  "Musk": "Mãsk"
+ },
+ "destaques": [
+  "RSA",
+  "boato",
+  "Bitcoin",
+  "cadeado",
+  "prova",
+  "pânico",
+  "NSA",
+  "catorze",
+  "vinte",
+  "quântica",
+  "decifrar",
+  "trocou",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 3.412,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 5.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.357,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 13.733,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 18.515,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 21.3,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 25.985,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.833,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.434,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 34.633,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 37.221,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 42.1,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 45.233,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 46.483,
+   "d": 3.5,
+   "x": 1650,
+   "y": 3262,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 53.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 57.057,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 58.733,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 60.554,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4482,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 63.4,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "quebraram o *RSA*?",
+   "centro": true,
+   "tam": 106,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 440,
+   "y": 822,
+   "src": "p_exame.jpg",
+   "w": 600,
+   "prop": 2.1143,
+   "rot": -2,
+   "leg": "Exame, 03/12/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 0.35,
+   "x": 930,
+   "y": 842,
+   "src": "cadeado",
+   "w": 190,
+   "prop": 0.5893,
+   "px": 132,
+   "rot": 6,
+   "bug": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.671,
+   "x": 840,
+   "y": 1122,
+   "txt": "BOATO?",
+   "tam": 80,
+   "rot": -8
+  },
+  {
+   "tipo": "foto",
+   "t": 3.512,
+   "x": 290,
+   "y": 1322,
+   "src": "bitcoin",
+   "w": 260,
+   "prop": 0.8483,
+   "px": 330,
+   "rot": -4
+  },
+  {
+   "tipo": "numero",
+   "t": 3.965,
+   "x": 710,
+   "y": 1262,
+   "valor": 14,
+   "pre": "−",
+   "suf": "%",
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 4.647,
+   "x": 710,
+   "y": 1437,
+   "txt": "em 1 dia",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.747,
+   "x": 290,
+   "y": 1512,
+   "txt": "InfoMoney, 03/12/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 5.45,
+   "x": 1650,
+   "y": 422,
+   "txt": "o que é *RSA*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 5.7,
+   "x": 1650,
+   "y": 572,
+   "txt": "cadeado de *matemática*",
+   "centro": true,
+   "tam": 74,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 7.612,
+   "x": 1420,
+   "y": 742,
+   "txt": "17 × 19 = *323*",
+   "centro": true,
+   "tam": 72,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.082,
+   "x": 1420,
+   "y": 852,
+   "txt": "fácil",
+   "tam": 50,
+   "rot": -3,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 9.557,
+   "x": 1900,
+   "y": 742,
+   "txt": "323 = ? × ?",
+   "centro": true,
+   "tam": 72,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.704,
+   "x": 1900,
+   "y": 877,
+   "txt": "milhões de anos*",
+   "tam": 42,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.504,
+   "x": 1850,
+   "y": 942,
+   "txt": "*com números de 617 dígitos",
+   "centro": true,
+   "tam": 34,
+   "cor": "cinza"
+  },
+  {
+   "tipo": "traco",
+   "t": 12.018,
+   "x": 1320,
+   "y": 1112,
+   "src": "globo",
+   "w": 220,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.218,
+   "x": 1320,
+   "y": 1292,
+   "txt": "sites",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 12.548,
+   "x": 1650,
+   "y": 1112,
+   "src": "dinheiro",
+   "w": 220,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.748,
+   "x": 1650,
+   "y": 1292,
+   "txt": "bancos",
+   "centro": true,
+   "tam": 56,
+   "cor": "grafite",
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 13.077,
+   "x": 1980,
+   "y": 1112,
+   "src": "pessoa",
+   "w": 220,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.277,
+   "x": 1980,
+   "y": 1292,
+   "txt": "senhas",
+   "centro": true,
+   "tam": 56,
+   "cor": "vermelho",
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 13.527,
+   "x": 1650,
+   "y": 1507,
+   "txt": "Olhar Digital, 30/11/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 13.7833,
+   "x": 2710,
+   "y": 422,
+   "txt": "o *boato* de domingo",
+   "centro": true,
+   "tam": 94,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.0833,
+   "x": 2540,
+   "y": 792,
+   "src": "p_olhar.jpg",
+   "w": 560,
+   "prop": 2.1765,
+   "rot": -1.5,
+   "leg": "Olhar Digital, 30/11/2026",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.457,
+   "x": 2970,
+   "y": 662,
+   "txt": "laboratório sem nome",
+   "tam": 40,
+   "rot": 4,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 17.508,
+   "x": 2960,
+   "y": 862,
+   "txt": "SEM PROVA",
+   "tam": 70,
+   "rot": -7
+  },
+  {
+   "tipo": "foto",
+   "t": 18.615,
+   "x": 2420,
+   "y": 1302,
+   "src": "musk",
+   "w": 330,
+   "prop": 0.6047,
+   "px": 572,
+   "rot": -3
+  },
+  {
+   "tipo": "balao",
+   "t": 19.068,
+   "x": 2790,
+   "y": 1162,
+   "txt": "ouvi de algumas pessoas",
+   "tam": 54,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "gif",
+   "t": 20.313,
+   "x": 3000,
+   "y": 1372,
+   "src": "139_medo_mulher_gritando_no_cinema",
+   "w": 330,
+   "gw": 380,
+   "gh": 295,
+   "prop": 1.2881,
+   "n": 33,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3,
+   "base": "o mercado:"
+  },
+  {
+   "tipo": "texto",
+   "t": 21.35,
+   "x": 2710,
+   "y": 1567,
+   "txt": "quem *reagiu*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "traco",
+   "t": 21.159,
+   "x": 2380,
+   "y": 1817,
+   "src": "bandeira",
+   "w": 220,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 21.359,
+   "x": 2380,
+   "y": 2007,
+   "txt": "Alemanha\n*investiga*",
+   "centro": true,
+   "tam": 58,
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 22.537,
+   "x": 2960,
+   "y": 1817,
+   "src": "servidor",
+   "w": 200,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 22.937,
+   "x": 2960,
+   "y": 2007,
+   "txt": "NSA: migrem\n*sem ameaça imediata*",
+   "centro": true,
+   "tam": 50,
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 25.791,
+   "x": 2450,
+   "y": 2417,
+   "src": "pessoa",
+   "w": 280,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "#e0a100"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 26.185,
+   "x": 2590,
+   "y": 2587,
+   "txt": "Matthew Prince · CEO da Cloudflare",
+   "tam": 34,
+   "rot": -2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "balao",
+   "t": 26.9,
+   "x": 2960,
+   "y": 2337,
+   "txt": "não ignore isso",
+   "tam": 64,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.5,
+   "x": 2970,
+   "y": 2677,
+   "txt": "Livecoins e CNBC, 02–03/12/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 27.883300000000002,
+   "x": 1650,
+   "y": 1567,
+   "txt": "e o *Bitcoin*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 28.183300000000003,
+   "x": 1470,
+   "y": 1937,
+   "src": "p_infomoney.jpg",
+   "w": 560,
+   "prop": 2.2769,
+   "rot": 2,
+   "leg": "InfoMoney, 03/12/2026",
+   "tl": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 28.498,
+   "x": 1930,
+   "y": 1777,
+   "txt": "usa *curva elíptica*",
+   "centro": true,
+   "tam": 52,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 29.427,
+   "x": 1930,
+   "y": 1877,
+   "txt": "prima do RSA",
+   "tam": 46,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.978,
+   "x": 1420,
+   "y": 2307,
+   "txt": "US$ 56 mil",
+   "tam": 64,
+   "risca": 32.443,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "linha",
+   "t": 32.243,
+   "x": 1590,
+   "y": 2317,
+   "pts": [
+    [
+     1590,
+     2317
+    ],
+    [
+     1710,
+     2387
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 32.443,
+   "x": 1900,
+   "y": 2367,
+   "txt": "US$ *51 mil*",
+   "centro": true,
+   "tam": 90,
+   "vel": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 33.184,
+   "x": 1530,
+   "y": 2557,
+   "txt": "MENOR EM 2 ANOS",
+   "tam": 60,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 33.79,
+   "x": 1990,
+   "y": 2587,
+   "src": "154_dor_senhor_sorrindo_montanha_russa",
+   "w": 230,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 4,
+   "topo": "o holder:"
+  },
+  {
+   "tipo": "texto",
+   "t": 34.683299999999996,
+   "x": 590,
+   "y": 1567,
+   "txt": "quem *caiu* e quem *subiu*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.533,
+   "x": 310,
+   "y": 1747,
+   "txt": "Coinbase",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 34.683,
+   "x": 310,
+   "y": 1837,
+   "txt": "*−11%*",
+   "centro": true,
+   "tam": 68,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.18,
+   "x": 310,
+   "y": 1977,
+   "txt": "Strategy",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 35.33,
+   "x": 310,
+   "y": 2067,
+   "txt": "*−17%*",
+   "centro": true,
+   "tam": 68,
+   "vel": 30
+  },
+  {
+   "tipo": "traco",
+   "t": 36.968,
+   "x": 870,
+   "y": 1827,
+   "src": "grafico",
+   "w": 260,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 37.168,
+   "x": 870,
+   "y": 2007,
+   "txt": "quem vende\n*cadeado*",
+   "centro": true,
+   "tam": 54,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.09,
+   "x": 370,
+   "y": 2227,
+   "txt": "Cloudflare  +15%",
+   "tam": 48,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.795,
+   "x": 370,
+   "y": 2357,
+   "txt": "CrowdStrike  +14%",
+   "tam": 48,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.957,
+   "x": 370,
+   "y": 2487,
+   "txt": "IonQ  +20%",
+   "tam": 48,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "gif",
+   "t": 37.421,
+   "x": 890,
+   "y": 2397,
+   "src": "122_engracado_homem_rindo_para_o_alto",
+   "w": 320,
+   "gw": 332,
+   "gh": 332,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.975,
+   "x": 590,
+   "y": 2652,
+   "txt": "Stock Titan e CNBC · 03/12/2026, durante o pregão",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 42.15,
+   "x": 590,
+   "y": 2712,
+   "txt": "o aviso não é *novo*",
+   "centro": true,
+   "tam": 94,
+   "vel": 36
+  },
+  {
+   "tipo": "traco",
+   "t": 42.45,
+   "x": 360,
+   "y": 3032,
+   "src": "calendario",
+   "w": 360,
+   "lw": 5,
+   "d": 1.0,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 44.007,
+   "x": 830,
+   "y": 2982,
+   "txt": "*out/2025*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.496,
+   "x": 590,
+   "y": 3342,
+   "txt": "Sundar Pichai · CEO do Google",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 43.996,
+   "x": 590,
+   "y": 3472,
+   "txt": "no palco, com Marc Benioff",
+   "centro": true,
+   "tam": 48,
+   "cor": "cinza"
+  },
+  {
+   "tipo": "linha",
+   "t": 44.713,
+   "x": 790,
+   "y": 3582,
+   "pts": [
+    [
+     790,
+     3582
+    ],
+    [
+     970,
+     3802
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 45.2833,
+   "x": 1650,
+   "y": 2712,
+   "txt": "nas palavras *dele*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "fala",
+   "t": 45.2833,
+   "x": 1650,
+   "y": 3212,
+   "src": "pichai",
+   "w": 800,
+   "ini": 1.1,
+   "fim": 53.383,
+   "moldura": "tv",
+   "nome": "Sundar Pichai",
+   "cargo": "CEO do Google",
+   "fonte": "Dreamforce · out/2025 · dublado pelo YouTube",
+   "leg": [
+    {
+     "t": 45.333,
+     "ate": 48.083,
+     "txt": "Acho que em 3 a 5 anos teremos aquele momento"
+    },
+    {
+     "t": 48.083,
+     "ate": 53.383,
+     "txt": "em que, do ponto de vista criptográfico, teremos que nos adaptar à quântica. Com certeza."
+    }
+   ],
+   "tf": 28,
+   "px": 50,
+   "py": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 45.9833,
+   "x": 1320,
+   "y": 3662,
+   "src": "relogio",
+   "w": 200,
+   "lw": 4,
+   "d": 0.8,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 46.2833,
+   "x": 1320,
+   "y": 3782,
+   "txt": "3 a 5 anos",
+   "centro": true,
+   "tam": 44,
+   "cor": "vermelho",
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 50.183299999999996,
+   "x": 1650,
+   "y": 3662,
+   "src": "chip",
+   "w": 200,
+   "lw": 4,
+   "d": 0.8,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 50.48329999999999,
+   "x": 1650,
+   "y": 3782,
+   "txt": "criptografia",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 52.083299999999994,
+   "x": 1980,
+   "y": 3662,
+   "src": "brilho",
+   "w": 200,
+   "lw": 4,
+   "d": 0.8,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 52.38329999999999,
+   "x": 1980,
+   "y": 3782,
+   "txt": "quântica",
+   "centro": true,
+   "tam": 44,
+   "cor": "grafite",
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 53.3833,
+   "x": 2710,
+   "y": 2712,
+   "txt": "coletar agora,\n*decifrar depois*",
+   "centro": true,
+   "tam": 56,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 53.6833,
+   "x": 2480,
+   "y": 3082,
+   "src": "servidor.jpg",
+   "w": 480,
+   "prop": 1.7778,
+   "rot": -2,
+   "leg": "seus dados guardados hoje",
+   "tl": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 56.845,
+   "x": 2480,
+   "y": 3352,
+   "txt": "hoje",
+   "tam": 64,
+   "rot": -3,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "linha",
+   "t": 57.157,
+   "x": 2650,
+   "y": 3182,
+   "pts": [
+    [
+     2650,
+     3182
+    ],
+    [
+     2810,
+     3182
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "foto",
+   "t": 57.763,
+   "x": 2990,
+   "y": 3102,
+   "src": "quantico",
+   "w": 340,
+   "prop": 0.9291,
+   "px": 1022,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 58.257,
+   "x": 2990,
+   "y": 3352,
+   "txt": "amanhã",
+   "tam": 64,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 58.457,
+   "x": 2710,
+   "y": 3632,
+   "src": "137_medo_zumbi_na_paisagem",
+   "w": 360,
+   "gw": 380,
+   "gh": 253,
+   "prop": 1.502,
+   "n": 5,
+   "cols": 2,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "base": "a quântica vindo"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 58.857,
+   "x": 2710,
+   "y": 3797,
+   "txt": "Exame, 03/12/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 58.7833,
+   "x": 2710,
+   "y": 3857,
+   "txt": "*resumo*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 60.149,
+   "x": 2710,
+   "y": 4047,
+   "txt": "RSA NÃO CAIU",
+   "tam": 78,
+   "rot": -4
+  },
+  {
+   "tipo": "gif",
+   "t": 58.833,
+   "x": 3050,
+   "y": 4847,
+   "src": "174_inteligente_gato_de_oculos_corrigindo",
+   "w": 230,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 60.754,
+   "x": 2710,
+   "y": 4287,
+   "txt": "mas a *corrida* começou",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 61.107,
+   "x": 2710,
+   "y": 4427,
+   "txt": "padrões novos do NIST: desde 2024",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "foto",
+   "t": 61.36,
+   "x": 2380,
+   "y": 4757,
+   "src": "cadeado",
+   "w": 180,
+   "prop": 0.5893,
+   "px": 132,
+   "rot": -5
+  },
+  {
+   "tipo": "balao",
+   "t": 62.454,
+   "x": 2750,
+   "y": 4627,
+   "txt": "e o seu banco, já trocou?",
+   "tam": 56,
+   "rabo": "12%"
+  },
+  {
+   "tipo": "texto",
+   "t": 63.5,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "troque o *cadeado*",
+   "centro": true,
+   "tam": 230,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Uma inteligência artificial quebrou a criptografia do seu banco? Foi o boato da semana, e o Bitcoin despencou catorze por cento.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "RSA é um cadeado de matemática: multiplicar dois primos gigantes é fácil, desfazer a conta levaria milhões de anos. Protege sites, bancos e senhas.",
+   "blocos": [],
+   "duracao": 8.3333
+  },
+  {
+   "fala": "Domingo, um post no X disse que um laboratório sem nome quebrou o RSA. Prova? Nenhuma. Elon Musk ouviu de algumas pessoas. Pronto: pânico.",
+   "blocos": [],
+   "duracao": 7.5667
+  },
+  {
+   "fala": "A Alemanha foi investigar. A NSA mandou migrar, mas disse: sem ameaça imediata. E o chefe da Cloudflare: não ignore isso.",
+   "blocos": [],
+   "duracao": 6.5333
+  },
+  {
+   "fala": "O Bitcoin usa curva elíptica, prima do RSA. Caiu de cinquenta e seis para cinquenta e um mil dólares, o menor em dois anos.",
+   "blocos": [],
+   "duracao": 6.8
+  },
+  {
+   "fala": "Coinbase e Strategy afundaram. Mas quem vende cadeado comemorou: Cloudflare e CrowdStrike subiram catorze por cento, a IonQ, vinte.",
+   "blocos": [],
+   "duracao": 7.4667
+  },
+  {
+   "fala": "E o aviso não é novo. O chefe do Google, em outubro do ano passado:",
+   "blocos": [],
+   "duracao": 3.1333
+  },
+  {
+   "fala": "",
+   "silencio": 8.1,
+   "blocos": [],
+   "duracao": 8.1
+  },
+  {
+   "fala": "O risco real é coletar agora, decifrar depois: guardam seus dados hoje e abrem quando a máquina quântica chegar.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Resumo: o RSA não caiu, mas a corrida pra trocar o cadeado começou. E o seu banco, já trocou?",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5333
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.751,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 3.732,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.967,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.302,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.924,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.747,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.303,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.677,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.588,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 18.835,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.168,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 20.513,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 26.405,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 27.0,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 27.72,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.403,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.647,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.198,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 33.264,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 33.99,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 34.753,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.4,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.31,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.015,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.177,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.621,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 42.195,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 43.716,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 45.233,
+   "arq": "whoosh.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 53.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 57.065,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 57.983,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 58.477,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 58.657,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 59.077,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 60.229,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 59.033,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 61.327,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 61.58,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 62.554,
+   "arq": "pop.wav",
+   "vol": 0.16
+  }
+ ],
+ "cta": 66.753,
+ "sfx": "assets/sfx.flac"
+}

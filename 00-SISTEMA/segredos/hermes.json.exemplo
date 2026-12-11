@@ -1,0 +1,4 @@
+{
+ "servidor": "usuario@endereco-da-vps",
+ "chave": "caminho da chave SSH no cofre do Hermes (nunca copie a chave para ca)"
+}

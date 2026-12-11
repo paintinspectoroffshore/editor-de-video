@@ -1,0 +1,903 @@
+{
+ "titulo": "Pare de esquecer o que estuda",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Anki": "Ânki",
+  "flashcards": "flêchcards",
+  "GitHub": "Guít rãb"
+ },
+ "destaques": [
+  "esquece",
+  "grátis",
+  "flashcards",
+  "33",
+  "mil",
+  "Anki",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1,
+   "i": 0
+  },
+  {
+   "t": 0.008,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.9,
+   "d": 0.2,
+   "x": 390,
+   "y": 932,
+   "z": 1.2,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 1.7,
+   "d": 0.2,
+   "x": 790,
+   "y": 1032,
+   "z": 1.2,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.5,
+   "d": 0.3,
+   "x": 590,
+   "y": 992,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 4.567,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 6.067,
+   "d": 0.5,
+   "x": 1790,
+   "y": 952,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 7.467,
+   "d": 0.5,
+   "x": 1500,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 9.004,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 9.833,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 9.841,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 11.333,
+   "d": 0.5,
+   "x": 2570,
+   "y": 952,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.733,
+   "d": 0.5,
+   "x": 2860,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 16.033,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 17.533,
+   "d": 0.5,
+   "x": 2850,
+   "y": 2097,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 18.933,
+   "d": 0.5,
+   "x": 2560,
+   "y": 2197,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.862,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 22.267,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 23.767,
+   "d": 0.5,
+   "x": 1510,
+   "y": 2097,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.167,
+   "d": 0.5,
+   "x": 1800,
+   "y": 2197,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 26.6667,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "pare de *esquecer*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.2,
+   "x": 590,
+   "y": 817,
+   "src": "p_repo.jpg",
+   "w": 700,
+   "prop": 1.466,
+   "rot": -1
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.377,
+   "x": 810,
+   "y": 1122,
+   "txt": "ESQUECEU",
+   "tam": 64,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.292,
+   "x": 830,
+   "y": 1292,
+   "txt": "Anki",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "linha",
+   "t": 1.677,
+   "x": 820,
+   "y": 1187,
+   "pts": [
+    [
+     820,
+     1187
+    ],
+    [
+     825,
+     1227
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.923,
+   "x": 370,
+   "y": 1292,
+   "src": "171_inteligente_cerebro_carregando",
+   "w": 290,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "cérebro na prova"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.508,
+   "x": 590,
+   "y": 1457,
+   "txt": "GitHub · ankitects/anki",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 4.6167,
+   "x": 1650,
+   "y": 422,
+   "txt": "o *Anki*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.9167,
+   "x": 1650,
+   "y": 802,
+   "src": "og.jpg",
+   "w": 640,
+   "prop": 2.0,
+   "rot": 1
+  },
+  {
+   "tipo": "linha",
+   "t": 5.421,
+   "x": 1650,
+   "y": 972,
+   "pts": [
+    [
+     1650,
+     972
+    ],
+    [
+     1650,
+     1032
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 5.421,
+   "x": 1650,
+   "y": 1042,
+   "txt": "cartões que voltam\nna hora de *lembrar*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "gif",
+   "t": 9.104,
+   "x": 1650,
+   "y": 1372,
+   "src": "173_inteligente_cerebro_um_por_cento",
+   "w": 240,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 14,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "li e esqueci"
+  },
+  {
+   "tipo": "texto",
+   "t": 5.821,
+   "x": 1650,
+   "y": 1457,
+   "txt": "cartão do repositório no GitHub",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 9.883400000000002,
+   "x": 2710,
+   "y": 422,
+   "txt": "como *funciona*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.1834,
+   "x": 2710,
+   "y": 742,
+   "src": "p_site.jpg",
+   "w": 560,
+   "prop": 1.5005,
+   "rot": -1
+  },
+  {
+   "tipo": "traco",
+   "t": 10.041,
+   "x": 2350,
+   "y": 1082,
+   "src": "lampada",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.241,
+   "x": 2350,
+   "y": 1182,
+   "txt": "criar",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 10.871,
+   "x": 2710,
+   "y": 1082,
+   "src": "grafico",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.071,
+   "x": 2710,
+   "y": 1182,
+   "txt": "avaliar",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 10.771,
+   "x": 2440,
+   "y": 1082,
+   "pts": [
+    [
+     2440,
+     1082
+    ],
+    [
+     2615,
+     1082
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "traco",
+   "t": 13.548,
+   "x": 3070,
+   "y": 1082,
+   "src": "calendario",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.748,
+   "x": 3070,
+   "y": 1182,
+   "txt": "revisar",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 13.448,
+   "x": 2800,
+   "y": 1082,
+   "pts": [
+    [
+     2800,
+     1082
+    ],
+    [
+     2975,
+     1082
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.481,
+   "x": 2710,
+   "y": 1372,
+   "txt": "grátis · PC e celular",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.881,
+   "x": 2710,
+   "y": 1457,
+   "txt": "site oficial · apps.ankiweb.net",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 16.0834,
+   "x": 2710,
+   "y": 1567,
+   "txt": "*grátis* e aberto",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 18.354,
+   "x": 2710,
+   "y": 1767,
+   "valor": 33372,
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.8
+  },
+  {
+   "tipo": "elipse",
+   "t": 19.354,
+   "x": 2710,
+   "y": 1852.0,
+   "rx": 320.2,
+   "ry": 113.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 18.454,
+   "x": 2710,
+   "y": 2005.0,
+   "txt": "estrelas no *GitHub*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "linha",
+   "t": 19.762,
+   "x": 2460,
+   "y": 2045.0,
+   "pts": [
+    [
+     2460,
+     2045.0
+    ],
+    [
+     2460,
+     2090.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.062,
+   "x": 2460,
+   "y": 2145.0,
+   "txt": "AGPL · código aberto",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.462,
+   "x": 2460,
+   "y": 2245.0,
+   "txt": "3.487 forks",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.762,
+   "x": 2460,
+   "y": 2345.0,
+   "txt": "desde 2012",
+   "tam": 40,
+   "rot": -1,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "gif",
+   "t": 18.954,
+   "x": 2960,
+   "y": 2295.0,
+   "src": "220_comemoracao_grupo_comemorando",
+   "w": 320,
+   "gw": 220,
+   "gh": 136,
+   "prop": 1.6176,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "na hora certa"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.854,
+   "x": 2710,
+   "y": 2602,
+   "txt": "GitHub · API · 09/12/2026",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 22.3167,
+   "x": 1650,
+   "y": 1567,
+   "txt": "e você?",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 22.6167,
+   "x": 1650,
+   "y": 1737,
+   "txt": "quanto tempo\nvocê *perdeu*?",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "gif",
+   "t": 23.913,
+   "x": 1650,
+   "y": 2127,
+   "src": "168_inteligente_cientista_pensando",
+   "w": 380,
+   "gw": 320,
+   "gh": 380,
+   "prop": 0.8421,
+   "n": 9,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -1,
+   "topo": "e o que esqueci?"
+  },
+  {
+   "tipo": "linha",
+   "t": 24.792,
+   "x": 1650,
+   "y": 2337,
+   "pts": [
+    [
+     1650,
+     2337
+    ],
+    [
+     1650,
+     2427
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.092,
+   "x": 1650,
+   "y": 2537,
+   "txt": "COMENTA ANKI",
+   "tam": 68,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 26.7667,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "estude *uma vez*",
+   "centro": true,
+   "tam": 230,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Você estuda, estuda e esquece tudo na semana seguinte? Esse programa grátis resolve isso.",
+   "blocos": [],
+   "duracao": 4.5667
+  },
+  {
+   "fala": "O Anki é um app de flashcards com repetição espaçada: cada cartão volta só na hora em que você ia esquecer.",
+   "blocos": [],
+   "duracao": 5.2667
+  },
+  {
+   "fala": "Você cria os cartões, responde fácil ou difícil, e ele calcula sozinho quando revisar de novo. Roda no computador e no celular.",
+   "blocos": [],
+   "duracao": 6.2
+  },
+  {
+   "fala": "É de código aberto e já tem mais de trinta e três mil estrelas no GitHub. Estudante de medicina, idioma e concurso usa.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "Quanto tempo você já perdeu estudando o que tinha esquecido? Comenta ANKI que eu te envio o link no direct.",
+   "blocos": [],
+   "duracao": 4.5
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.0333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.457,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 3.512,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 2.123,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 5.137,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.304,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 5.421,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 10.403,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 15.701,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 10.041,
+   "arq": "earshot/tick.wav",
+   "vol": 0.12,
+   "dur": 0.3
+  },
+  {
+   "t": 18.354,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 20.282,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.682,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.982,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.154,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 24.113,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 25.172,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 25.092,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  }
+ ],
+ "cta": 29.61,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 29866
+}

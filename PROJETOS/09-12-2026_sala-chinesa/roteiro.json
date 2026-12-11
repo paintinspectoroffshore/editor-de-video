@@ -1,0 +1,2328 @@
+{
+ "titulo": "A sala chinesa",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "chinês",
+  "Turing",
+  "Searle",
+  "sala",
+  "símbolos",
+  "regras",
+  "significado",
+  "setenta",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 3.5,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 5.983,
+   "d": 1.9,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 7.883,
+   "d": 2.6,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 13.45,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 14.322,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 18.264,
+   "d": 2.2,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 20.483,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 21.355,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 25.008,
+   "d": 2.2,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 26.283,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 27.155,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 28.945,
+   "d": 2.2,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 30.617,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 31.489,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 34.132,
+   "d": 2.2,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 35.15,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 36.022,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 37.42,
+   "d": 2.2,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 39.017,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 39.889,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 44.595,
+   "d": 2.2,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 47.483,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 48.355,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 50.851,
+   "d": 2.2,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 53.083,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 53.955,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 56.671,
+   "d": 2.2,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 60.319,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 196,
+   "y": 537,
+   "pts": [
+    [
+     196,
+     537
+    ],
+    [
+     198,
+     555
+    ]
+   ],
+   "L": 18,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.219,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.033,
+   "d": 0.3,
+   "x": 782,
+   "y": 765,
+   "pts": [
+    [
+     782,
+     765
+    ],
+    [
+     914,
+     765
+    ],
+    [
+     980,
+     762
+    ],
+    [
+     1023,
+     755
+    ],
+    [
+     1058,
+     745
+    ],
+    [
+     1086,
+     731
+    ],
+    [
+     1113,
+     710
+    ],
+    [
+     1138,
+     683
+    ],
+    [
+     1170,
+     639
+    ],
+    [
+     1224,
+     547
+    ]
+   ],
+   "L": 566,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.227,
+   "da": 0.256
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.383,
+   "d": 0.25,
+   "x": 1275,
+   "y": 547,
+   "pts": [
+    [
+     1275,
+     547
+    ],
+    [
+     1275,
+     622
+    ]
+   ],
+   "L": 75,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.483,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.398,
+   "d": 0.302,
+   "x": 1517,
+   "y": 622,
+   "pts": [
+    [
+     1517,
+     622
+    ],
+    [
+     2300,
+     556
+    ]
+   ],
+   "L": 786,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.517,
+   "da": 0.355
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.75,
+   "d": 0.25,
+   "x": 2685,
+   "y": 556,
+   "pts": [
+    [
+     2685,
+     556
+    ],
+    [
+     2637,
+     615
+    ]
+   ],
+   "L": 76,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.871,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 20.433,
+   "d": 0.3,
+   "x": 2283,
+   "y": 1040,
+   "pts": [
+    [
+     2283,
+     1040
+    ],
+    [
+     2237,
+     1177
+    ],
+    [
+     2216,
+     1245
+    ],
+    [
+     2202,
+     1288
+    ],
+    [
+     2192,
+     1323
+    ],
+    [
+     2185,
+     1349
+    ],
+    [
+     2180,
+     1371
+    ],
+    [
+     2177,
+     1389
+    ],
+    [
+     2175,
+     1404
+    ],
+    [
+     2175,
+     1416
+    ],
+    [
+     2177,
+     1427
+    ],
+    [
+     2180,
+     1439
+    ],
+    [
+     2185,
+     1451
+    ],
+    [
+     2192,
+     1464
+    ],
+    [
+     2202,
+     1478
+    ],
+    [
+     2216,
+     1495
+    ],
+    [
+     2238,
+     1519
+    ],
+    [
+     2284,
+     1565
+    ]
+   ],
+   "L": 587,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.906,
+   "da": 0.265
+  },
+  {
+   "tipo": "trilho",
+   "t": 20.783,
+   "d": 0.25,
+   "x": 2775,
+   "y": 1692,
+   "pts": [
+    [
+     2775,
+     1692
+    ],
+    [
+     2732,
+     1775
+    ]
+   ],
+   "L": 93,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.171,
+   "da": 0.042
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.233,
+   "d": 0.3,
+   "x": 2328,
+   "y": 1775,
+   "pts": [
+    [
+     2328,
+     1775
+    ],
+    [
+     1993,
+     1697
+    ]
+   ],
+   "L": 344,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.213,
+   "da": 0.155
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.583,
+   "d": 0.25,
+   "x": 1307,
+   "y": 1697,
+   "pts": [
+    [
+     1307,
+     1697
+    ],
+    [
+     1278,
+     1816
+    ]
+   ],
+   "L": 122,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.368,
+   "da": 0.055
+  },
+  {
+   "tipo": "trilho",
+   "t": 28.595,
+   "d": 0.3,
+   "x": 1278,
+   "y": 2098,
+   "pts": [
+    [
+     1278,
+     2098
+    ],
+    [
+     1245,
+     2312
+    ]
+   ],
+   "L": 217,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.423,
+   "da": 0.098
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.567,
+   "d": 0.3,
+   "x": 1238,
+   "y": 2312,
+   "pts": [
+    [
+     1238,
+     2312
+    ],
+    [
+     1216,
+     2292
+    ],
+    [
+     1202,
+     2274
+    ],
+    [
+     1190,
+     2250
+    ],
+    [
+     1176,
+     2219
+    ],
+    [
+     1161,
+     2180
+    ],
+    [
+     1141,
+     2124
+    ],
+    [
+     1117,
+     2052
+    ],
+    [
+     1079,
+     1935
+    ],
+    [
+     1001,
+     1694
+    ]
+   ],
+   "L": 671,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.521,
+   "da": 0.303
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.917,
+   "d": 0.25,
+   "x": 179,
+   "y": 1694,
+   "pts": [
+    [
+     179,
+     1694
+    ],
+    [
+     168,
+     1807
+    ]
+   ],
+   "L": 114,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.824,
+   "da": 0.051
+  },
+  {
+   "tipo": "trilho",
+   "t": 33.982,
+   "d": 0.3,
+   "x": 195,
+   "y": 2127,
+   "pts": [
+    [
+     195,
+     2127
+    ],
+    [
+     195,
+     2341
+    ]
+   ],
+   "L": 214,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.876,
+   "da": 0.097
+  },
+  {
+   "tipo": "trilho",
+   "t": 35.1,
+   "d": 0.3,
+   "x": 178,
+   "y": 2533,
+   "pts": [
+    [
+     178,
+     2533
+    ],
+    [
+     135,
+     2710
+    ]
+   ],
+   "L": 182,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.972,
+   "da": 0.082
+  },
+  {
+   "tipo": "trilho",
+   "t": 38.967,
+   "d": 0.3,
+   "x": 1068,
+   "y": 2715,
+   "pts": [
+    [
+     1068,
+     2715
+    ],
+    [
+     1358,
+     2715
+    ]
+   ],
+   "L": 290,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.055,
+   "da": 0.131
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.317,
+   "d": 0.25,
+   "x": 1358,
+   "y": 2842,
+   "pts": [
+    [
+     1358,
+     2842
+    ],
+    [
+     1305,
+     2967
+    ]
+   ],
+   "L": 136,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.185,
+   "da": 0.061
+  },
+  {
+   "tipo": "trilho",
+   "t": 44.06,
+   "d": 0.3,
+   "x": 1365,
+   "y": 3257,
+   "pts": [
+    [
+     1365,
+     3257
+    ],
+    [
+     1388,
+     3285
+    ]
+   ],
+   "L": 36,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.247,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 44.645,
+   "d": 0.3,
+   "x": 1792,
+   "y": 3645,
+   "pts": [
+    [
+     1792,
+     3645
+    ],
+    [
+     1815,
+     3596
+    ]
+   ],
+   "L": 54,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.263,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 47.433,
+   "d": 0.3,
+   "x": 2072,
+   "y": 3405,
+   "pts": [
+    [
+     2072,
+     3405
+    ],
+    [
+     2103,
+     3405
+    ],
+    [
+     2118,
+     3404
+    ],
+    [
+     2128,
+     3402
+    ],
+    [
+     2136,
+     3399
+    ],
+    [
+     2143,
+     3396
+    ],
+    [
+     2149,
+     3391
+    ],
+    [
+     2154,
+     3385
+    ],
+    [
+     2158,
+     3379
+    ],
+    [
+     2162,
+     3371
+    ],
+    [
+     2167,
+     3357
+    ],
+    [
+     2174,
+     3335
+    ],
+    [
+     2182,
+     3307
+    ],
+    [
+     2192,
+     3272
+    ],
+    [
+     2205,
+     3221
+    ],
+    [
+     2221,
+     3156
+    ],
+    [
+     2247,
+     3052
+    ],
+    [
+     2299,
+     2839
+    ]
+   ],
+   "L": 661,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.288,
+   "da": 0.298
+  },
+  {
+   "tipo": "trilho",
+   "t": 47.783,
+   "d": 0.25,
+   "x": 2715,
+   "y": 2839,
+   "pts": [
+    [
+     2715,
+     2839
+    ],
+    [
+     2687,
+     2903
+    ]
+   ],
+   "L": 70,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.586,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 49.63,
+   "d": 0.3,
+   "x": 2333,
+   "y": 3421,
+   "pts": [
+    [
+     2333,
+     3421
+    ],
+    [
+     2325,
+     3491
+    ]
+   ],
+   "L": 70,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.618,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 53.033,
+   "d": 0.3,
+   "x": 2308,
+   "y": 3673,
+   "pts": [
+    [
+     2308,
+     3673
+    ],
+    [
+     2299,
+     3855
+    ]
+   ],
+   "L": 182,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.649,
+   "da": 0.082
+  },
+  {
+   "tipo": "trilho",
+   "t": 53.383,
+   "d": 0.25,
+   "x": 2745,
+   "y": 3984,
+   "pts": [
+    [
+     2745,
+     3984
+    ],
+    [
+     2702,
+     4035
+    ]
+   ],
+   "L": 67,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.731,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 56.291,
+   "d": 0.3,
+   "x": 2295,
+   "y": 4514,
+   "pts": [
+    [
+     2295,
+     4514
+    ],
+    [
+     2298,
+     4641
+    ]
+   ],
+   "L": 127,
+   "lw": 3,
+   "fina": 1,
+   "acende": 63.762,
+   "da": 0.057
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "não sabe *chinês*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.3,
+   "x": 490,
+   "y": 932,
+   "src": "chines.jpg",
+   "w": 560,
+   "prop": 0.75,
+   "seed": 4,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "balao",
+   "t": 0.45,
+   "x": 880,
+   "y": 672,
+   "txt": "como assim?"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.7,
+   "x": 820,
+   "y": 1162,
+   "txt": "SALA TRANCADA",
+   "tam": 46,
+   "rot": 8
+  },
+  {
+   "tipo": "linha",
+   "t": 4.02,
+   "x": 690,
+   "y": 1262,
+   "pts": [
+    [
+     690,
+     1262
+    ],
+    [
+     540,
+     1302
+    ],
+    [
+     420,
+     1332
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.12,
+   "x": 610,
+   "y": 1392,
+   "txt": "a IA entende\no que *diz*?",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.3,
+   "x": 920,
+   "y": 1012,
+   "txt": "SEM PISTA",
+   "tam": 36,
+   "rot": 7
+  },
+  {
+   "tipo": "texto",
+   "t": 6.2833,
+   "x": 1650,
+   "y": 432,
+   "txt": "o teste de *Turing*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 6.5832999999999995,
+   "x": 1390,
+   "y": 872,
+   "src": "turing",
+   "w": 230,
+   "prop": 0.4825,
+   "px": 455,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 6.156,
+   "x": 1900,
+   "y": 692,
+   "txt": "1950",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 6.456,
+   "x": 1900,
+   "y": 742,
+   "rx": 190,
+   "ry": 90,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "cartao",
+   "t": 9.848,
+   "x": 1670,
+   "y": 1122,
+   "w": 460,
+   "pad": 26,
+   "tam": 36,
+   "titulo": "CONVERSA POR TEXTO",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "uma pessoa",
+    "uma máquina"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 12.954,
+   "x": 1490,
+   "y": 1292,
+   "pts": [
+    [
+     1490,
+     1292
+    ],
+    [
+     1590,
+     1332
+    ],
+    [
+     1710,
+     1332
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 13.154,
+   "x": 1670,
+   "y": 1397,
+   "txt": "não sabe quem é quem?\n*passou*",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.895,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Alan Turing, \"Computing Machinery and Intelligence\", Mind, 1950",
+   "tam": 24
+  },
+  {
+   "tipo": "carimbo",
+   "t": 11.2,
+   "x": 1950,
+   "y": 1452,
+   "txt": "EMPATE?",
+   "tam": 36,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 13.65,
+   "x": 2710,
+   "y": 432,
+   "txt": "a *sala* trancada",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 13.95,
+   "x": 2460,
+   "y": 822,
+   "src": "searle",
+   "w": 330,
+   "prop": 0.7991,
+   "px": 879,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.542,
+   "x": 2970,
+   "y": 652,
+   "txt": "1980",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.672,
+   "x": 2970,
+   "y": 842,
+   "txt": "John *Searle*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "traco",
+   "t": 17.642,
+   "x": 2960,
+   "y": 1062,
+   "src": "cadeado",
+   "w": 220,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 19.662,
+   "x": 2560,
+   "y": 1242,
+   "txt": "ele *não sabe*\nchinês",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "carimbo",
+   "t": 18.764,
+   "x": 2750,
+   "y": 1432,
+   "txt": "SÓ ELE DENTRO",
+   "tam": 40,
+   "rot": -5
+  },
+  {
+   "tipo": "carimbo",
+   "t": 17.0,
+   "x": 2380,
+   "y": 1392,
+   "txt": "TRANCADA",
+   "tam": 36,
+   "rot": -7
+  },
+  {
+   "tipo": "texto",
+   "t": 20.6833,
+   "x": 2710,
+   "y": 1577,
+   "txt": "o livro de *regras*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 20.9833,
+   "x": 2530,
+   "y": 1977,
+   "src": "caderno",
+   "w": 380,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 22.156,
+   "x": 2980,
+   "y": 1807,
+   "txt": "符 号 *字*",
+   "centro": true,
+   "tam": 70,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 20.902,
+   "x": 2960,
+   "y": 1972,
+   "txt": "entra *papel*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "linha",
+   "t": 23.773,
+   "x": 2930,
+   "y": 1997,
+   "pts": [
+    [
+     2930,
+     1997
+    ],
+    [
+     2830,
+     2057
+    ],
+    [
+     2740,
+     2117
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 25.308,
+   "x": 2730,
+   "y": 2337,
+   "w": 480,
+   "pad": 26,
+   "tam": 36,
+   "titulo": "SE VIER ISTO",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "devolva aquilo",
+    "sem saber o porquê"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.5,
+   "x": 2410,
+   "y": 2607,
+   "txt": "OBEDECE",
+   "tam": 36,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 26.4833,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o chinês *jura*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 26.7833,
+   "x": 1550,
+   "y": 1957,
+   "src": "conversa.jpg",
+   "w": 520,
+   "prop": 2.0118,
+   "seed": 35,
+   "ret": true,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 28.845,
+   "x": 1400,
+   "y": 2437,
+   "src": "009_reacao_loira_analisando",
+   "w": 300,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "base": "que fluente!",
+   "tema": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 30.321,
+   "x": 1930,
+   "y": 2257,
+   "rx": 180,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 30.121,
+   "x": 1930,
+   "y": 2257,
+   "txt": "parece\n*fluente*",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "carimbo",
+   "t": 30.621,
+   "x": 1910,
+   "y": 2467,
+   "txt": "ENGANOU",
+   "tam": 44,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 30.8166,
+   "x": 590,
+   "y": 1577,
+   "txt": "ninguém *entendeu*",
+   "centro": true,
+   "tam": 94,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 31.116600000000002,
+   "x": 350,
+   "y": 1967,
+   "src": "bolo",
+   "w": 340,
+   "prop": 1.147,
+   "px": 1100,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "xis",
+   "t": 34.102,
+   "x": 350,
+   "y": 1967,
+   "s": 200
+  },
+  {
+   "tipo": "texto",
+   "t": 33.24,
+   "x": 830,
+   "y": 1867,
+   "txt": "receita\n*decorada*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "linha",
+   "t": 34.132,
+   "x": 790,
+   "y": 1957,
+   "pts": [
+    [
+     790,
+     1957
+    ],
+    [
+     710,
+     2077
+    ],
+    [
+     650,
+     2157
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "gif",
+   "t": 34.232,
+   "x": 340,
+   "y": 2437,
+   "src": "029_reacao_homem_desconfiado",
+   "w": 300,
+   "gw": 380,
+   "gh": 212,
+   "prop": 1.7925,
+   "n": 27,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "nunca provou",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 34.532,
+   "x": 770,
+   "y": 2367,
+   "txt": "sem *sabor*,\nsem entender",
+   "centro": true,
+   "tam": 42
+  },
+  {
+   "tipo": "carimbo",
+   "t": 31.767,
+   "x": 840,
+   "y": 2107,
+   "txt": "SEM SENTIDO",
+   "tam": 40,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 35.3499,
+   "x": 590,
+   "y": 2722,
+   "txt": "regras *não* são sentido",
+   "centro": true,
+   "tam": 80,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 35.2,
+   "x": 390,
+   "y": 3192,
+   "w": 420,
+   "pad": 24,
+   "tam": 40,
+   "titulo": "SÍMBOLOS",
+   "ct": "azul",
+   "rot": -3,
+   "linhas": [
+    "só formas",
+    "e regras"
+   ]
+  },
+  {
+   "tipo": "cartao",
+   "t": 38.066,
+   "x": 840,
+   "y": 3322,
+   "w": 420,
+   "pad": 24,
+   "tam": 40,
+   "titulo": "SIGNIFICADO",
+   "ct": "vermelho",
+   "rot": 3,
+   "linhas": [
+    "entender",
+    "o que quer dizer"
+   ]
+  },
+  {
+   "tipo": "xis",
+   "t": 38.466,
+   "x": 840,
+   "y": 3322,
+   "s": 260
+  },
+  {
+   "tipo": "linha",
+   "t": 37.52,
+   "x": 530,
+   "y": 3262,
+   "pts": [
+    [
+     530,
+     3262
+    ],
+    [
+     610,
+     3322
+    ],
+    [
+     650,
+     3332
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "traco",
+   "t": 36.428,
+   "x": 370,
+   "y": 3552,
+   "src": "chip",
+   "w": 220,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.854,
+   "x": 590,
+   "y": 3842,
+   "txt": "Searle, \"Minds, Brains, and Programs\", Behavioral and Brain Sciences, 1980",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 39.2166,
+   "x": 1650,
+   "y": 2722,
+   "txt": "e hoje? *73%*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 39.516600000000004,
+   "x": 1430,
+   "y": 3112,
+   "src": "ucsd.jpg",
+   "w": 400,
+   "prop": 1.4995,
+   "seed": 56,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.395,
+   "x": 1920,
+   "y": 2982,
+   "txt": "73%",
+   "centro": true,
+   "tam": 140,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 46.714,
+   "x": 1920,
+   "y": 3032,
+   "rx": 190,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "foto",
+   "t": 44.31,
+   "x": 1590,
+   "y": 3512,
+   "src": "robo",
+   "w": 380,
+   "prop": 0.7567,
+   "px": 709,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 44.895,
+   "x": 1920,
+   "y": 3482,
+   "src": "076_robo_comedia_entao_sou_um_robo",
+   "w": 280,
+   "gw": 380,
+   "gh": 276,
+   "prop": 1.3768,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "sou humano",
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 45.195,
+   "x": 1670,
+   "y": 3752,
+   "txt": "TOMADO POR HUMANO",
+   "tam": 40,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.879,
+   "x": 1650,
+   "y": 3847,
+   "txt": "UC San Diego (Jones & Bergen), 2025 · pré-impresso, com instrução de personalidade",
+   "tam": 20
+  },
+  {
+   "tipo": "carimbo",
+   "t": 41.6,
+   "x": 1980,
+   "y": 3302,
+   "txt": "SEM PROVA",
+   "tam": 34,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 47.6833,
+   "x": 2710,
+   "y": 2722,
+   "txt": "a briga *continua*",
+   "centro": true,
+   "tam": 94,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 47.98330000000001,
+   "x": 2510,
+   "y": 3162,
+   "src": "sala.jpg",
+   "w": 330,
+   "prop": 0.6669,
+   "seed": 65,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 47.81,
+   "x": 2970,
+   "y": 2982,
+   "txt": "passou no teste",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 49.371,
+   "x": 2960,
+   "y": 3112,
+   "txt": "= tem alguém\n*aí dentro*?",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "xis",
+   "t": 49.871,
+   "x": 2960,
+   "y": 3162,
+   "s": 180
+  },
+  {
+   "tipo": "gif",
+   "t": 49.88,
+   "x": 2460,
+   "y": 3582,
+   "src": "008_reacao_mulher_olhar_julgando",
+   "w": 280,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 22,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "e a sala inteira?",
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 51.051,
+   "x": 2610,
+   "y": 3482,
+   "pts": [
+    [
+     2610,
+     3482
+    ],
+    [
+     2730,
+     3512
+    ],
+    [
+     2840,
+     3542
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 51.351,
+   "x": 2930,
+   "y": 3602,
+   "txt": "a sala toda\n*entende*?",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "carimbo",
+   "t": 52.975,
+   "x": 2950,
+   "y": 3762,
+   "txt": "SEM VENCEDOR",
+   "tam": 40,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 53.283300000000004,
+   "x": 2710,
+   "y": 3867,
+   "txt": "e o seu *cérebro*?",
+   "centro": true,
+   "tam": 94,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 53.58330000000001,
+   "x": 2490,
+   "y": 4267,
+   "src": "cerebro",
+   "w": 400,
+   "prop": 0.85,
+   "px": 935,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 54.029,
+   "x": 2960,
+   "y": 4157,
+   "txt": "neurônios\nseguem *regras*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "traco",
+   "t": 55.429,
+   "x": 2970,
+   "y": 4407,
+   "src": "engrenagem",
+   "w": 200,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 55.629,
+   "x": 2970,
+   "y": 4547,
+   "txt": "química",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 56.871,
+   "x": 2560,
+   "y": 4547,
+   "pts": [
+    [
+     2560,
+     4547
+    ],
+    [
+     2650,
+     4647
+    ],
+    [
+     2730,
+     4707
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 57.171,
+   "x": 2750,
+   "y": 4827,
+   "txt": "ONDE NASCE?",
+   "tam": 40,
+   "rot": -4
+  },
+  {
+   "tipo": "gif",
+   "t": 56.541,
+   "x": 2440,
+   "y": 4757,
+   "src": "049_robo_filme_eu_robo_voce_consegue",
+   "w": 260,
+   "gw": 250,
+   "gh": 200,
+   "prop": 1.25,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "e você?",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 60.419000000000004,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*entendeu* ou só mexeu em *símbolos*?",
+   "centro": true,
+   "tam": 118,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Um homem que não sabe chinês consegue enganar um chinês de verdade. E isso pode provar que a inteligência artificial não entende nada.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "Em 1950, Alan Turing propôs um teste: você conversa por texto com uma máquina e uma pessoa. Se não souber quem é quem, a máquina passou.",
+   "blocos": [],
+   "duracao": 7.3667
+  },
+  {
+   "fala": "Parece justo. Mas em 1980 o filósofo John Searle imaginou uma sala trancada, com ele dentro. Ele não sabe chinês.",
+   "blocos": [],
+   "duracao": 7.0333
+  },
+  {
+   "fala": "Por uma fresta entram papéis com símbolos chineses. Ele tem um livro de regras: se vier este símbolo, devolva aquele.",
+   "blocos": [],
+   "duracao": 5.8
+  },
+  {
+   "fala": "Ele devolve a resposta pela fresta. Lá fora, um chinês jura que conversa com alguém fluente.",
+   "blocos": [],
+   "duracao": 4.3333
+  },
+  {
+   "fala": "Mas lá dentro ninguém entendeu nada. É decorar a receita do bolo sem nunca ter provado um bolo.",
+   "blocos": [],
+   "duracao": 4.5333
+  },
+  {
+   "fala": "Conclusão de Searle: seguir regras com símbolos não é entender o que eles significam.",
+   "blocos": [],
+   "duracao": 3.8667
+  },
+  {
+   "fala": "E hoje? Em 2025, num estudo da Universidade da Califórnia em San Diego, o GPT-4.5 foi tomado por humano em setenta e três por cento das conversas.",
+   "blocos": [],
+   "duracao": 8.4667
+  },
+  {
+   "fala": "Mas passar no teste não prova que tem alguém aí dentro. Os críticos dizem: e se a sala inteira entende? Ninguém fechou essa briga.",
+   "blocos": [],
+   "duracao": 5.6
+  },
+  {
+   "fala": "E o seu cérebro? Os neurônios também só seguem regras de química. Ninguém sabe onde nasce o significado.",
+   "blocos": [],
+   "duracao": 4.7
+  },
+  {
+   "fala": "Então: quando uma máquina responde perfeitamente, ela entendeu ou só mexeu em símbolos? Comenta o que você acha.",
+   "blocos": [],
+   "duracao": 5.3333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.7333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.5,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 0.55,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 0.78,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.38,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 5.766,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 6.803,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.115,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.28,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 14.17,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 18.844,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 17.08,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 23.58,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 20.902,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 26.983,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 29.045,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 30.701,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 31.337,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 34.432,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 31.847,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 36.074,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 39.717,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 44.53,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 45.095,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 45.275,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 41.099,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 41.68,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 48.183,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 50.08,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 53.055,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 53.803,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 57.251,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 56.741,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 60.419,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 61.219,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 66.057,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 63519
+}

@@ -1,0 +1,2603 @@
+{
+ "titulo": "O mar virou sangue em Ormuz: as 7 taças do Apocalipse no noticiário",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.34,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Ormuz": "Ormúz",
+  "Eufrates": "Eufrátes"
+ },
+ "destaques": [
+  "sangue",
+  "Ormuz",
+  "Apocalipse",
+  "sete",
+  "taças",
+  "petróleo",
+  "Buenos",
+  "Aires",
+  "quente",
+  "trevas",
+  "Eufrates",
+  "terremoto",
+  "ferro",
+  "Lucas",
+  "aviso",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 370,
+   "y": 672,
+   "z": 1.3,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.3,
+   "d": 0.22,
+   "x": 590,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.95,
+   "d": 0.2,
+   "x": 390,
+   "y": 842,
+   "z": 1.18,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 1.7,
+   "d": 0.2,
+   "x": 750,
+   "y": 1112,
+   "z": 1.18,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.5,
+   "d": 0.2,
+   "x": 530,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 3.787,
+   "d": 0.85,
+   "x": 590,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 5.233,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 6.58,
+   "d": 0.4,
+   "x": 1450,
+   "y": 842,
+   "z": 1.15,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 8.411,
+   "d": 0.4,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 9.714,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.767,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 14.782,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 17.167,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.107,
+   "d": 0.35,
+   "x": 2750,
+   "y": 2257,
+   "z": 1.15,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.963,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 22.767,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 24.749,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 27.148,
+   "d": 0.35,
+   "x": 1690,
+   "y": 2257,
+   "z": 1.15,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 30.067,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 32.527,
+   "d": 0.85,
+   "x": 590,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 33.801,
+   "d": 0.6,
+   "x": 630,
+   "y": 2197,
+   "z": 1.14,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 34.588,
+   "d": 0.5,
+   "x": 590,
+   "y": 2437,
+   "z": 1.1,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 36.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 37.684,
+   "d": 0.85,
+   "x": 590,
+   "y": 3362,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 39.785,
+   "d": 0.6,
+   "x": 630,
+   "y": 3322,
+   "z": 1.12,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 41.446,
+   "d": 0.5,
+   "x": 430,
+   "y": 3582,
+   "z": 1.12,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 43.667,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 45.384,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3362,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 47.853,
+   "d": 0.2,
+   "x": 1650,
+   "y": 3562,
+   "z": 1.1,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 49.667,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 51.366,
+   "d": 0.5,
+   "x": 2550,
+   "y": 3082,
+   "z": 1.15,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 53.601,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3362,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 55.467,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 57.306,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4507,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 59.567,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 61.967,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 5.333,
+   "d": 0.3,
+   "x": 1032,
+   "y": 852,
+   "pts": [
+    [
+     1032,
+     852
+    ],
+    [
+     1168,
+     795
+    ]
+   ],
+   "L": 147,
+   "lw": 4,
+   "acende": 62.867,
+   "da": 0.08
+  },
+  {
+   "tipo": "trilho",
+   "t": 12.354,
+   "d": 0.812,
+   "x": 1215,
+   "y": 597,
+   "pts": [
+    [
+     1215,
+     597
+    ],
+    [
+     1215,
+     516
+    ],
+    [
+     1215,
+     477
+    ],
+    [
+     1216,
+     452
+    ],
+    [
+     1218,
+     432
+    ],
+    [
+     1220,
+     418
+    ],
+    [
+     1222,
+     407
+    ],
+    [
+     1225,
+     398
+    ],
+    [
+     1228,
+     392
+    ],
+    [
+     1232,
+     388
+    ],
+    [
+     1249,
+     385
+    ],
+    [
+     1280,
+     382
+    ],
+    [
+     1325,
+     380
+    ],
+    [
+     1383,
+     378
+    ],
+    [
+     1455,
+     376
+    ],
+    [
+     1540,
+     375
+    ],
+    [
+     1639,
+     375
+    ],
+    [
+     1751,
+     375
+    ],
+    [
+     1853,
+     379
+    ],
+    [
+     1945,
+     386
+    ],
+    [
+     2027,
+     398
+    ],
+    [
+     2098,
+     412
+    ],
+    [
+     2159,
+     431
+    ],
+    [
+     2210,
+     454
+    ],
+    [
+     2250,
+     480
+    ],
+    [
+     2280,
+     510
+    ],
+    [
+     2316,
+     536
+    ],
+    [
+     2359,
+     559
+    ],
+    [
+     2407,
+     578
+    ],
+    [
+     2462,
+     592
+    ],
+    [
+     2533,
+     604
+    ],
+    [
+     2620,
+     611
+    ],
+    [
+     2754,
+     615
+    ],
+    [
+     3023,
+     615
+    ]
+   ],
+   "L": 2112,
+   "lw": 4,
+   "acende": 62.947,
+   "da": 1.146
+  },
+  {
+   "tipo": "trilho",
+   "t": 49.167,
+   "d": 0.9,
+   "x": 3023,
+   "y": 832,
+   "pts": [
+    [
+     3023,
+     832
+    ],
+    [
+     2804,
+     880
+    ],
+    [
+     2699,
+     903
+    ],
+    [
+     2633,
+     918
+    ],
+    [
+     2583,
+     930
+    ],
+    [
+     2549,
+     939
+    ],
+    [
+     2522,
+     947
+    ],
+    [
+     2503,
+     953
+    ],
+    [
+     2492,
+     958
+    ],
+    [
+     2488,
+     962
+    ],
+    [
+     2485,
+     971
+    ],
+    [
+     2482,
+     986
+    ],
+    [
+     2480,
+     1007
+    ],
+    [
+     2478,
+     1033
+    ],
+    [
+     2476,
+     1065
+    ],
+    [
+     2475,
+     1102
+    ],
+    [
+     2475,
+     1146
+    ],
+    [
+     2475,
+     1194
+    ],
+    [
+     2472,
+     1240
+    ],
+    [
+     2467,
+     1282
+    ],
+    [
+     2458,
+     1321
+    ],
+    [
+     2447,
+     1357
+    ],
+    [
+     2433,
+     1389
+    ],
+    [
+     2416,
+     1418
+    ],
+    [
+     2396,
+     1444
+    ],
+    [
+     2374,
+     1466
+    ],
+    [
+     2353,
+     1506
+    ],
+    [
+     2333,
+     1562
+    ],
+    [
+     2315,
+     1635
+    ],
+    [
+     2298,
+     1725
+    ],
+    [
+     2282,
+     1832
+    ],
+    [
+     2268,
+     1956
+    ],
+    [
+     2256,
+     2096
+    ],
+    [
+     2244,
+     2254
+    ],
+    [
+     2235,
+     2392
+    ],
+    [
+     2227,
+     2512
+    ],
+    [
+     2221,
+     2613
+    ],
+    [
+     2217,
+     2694
+    ],
+    [
+     2215,
+     2758
+    ],
+    [
+     2215,
+     2803
+    ],
+    [
+     2218,
+     2832
+    ],
+    [
+     2228,
+     2852
+    ]
+   ],
+   "L": 2533,
+   "lw": 4,
+   "acende": 64.093,
+   "da": 1.374
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "o mar virou *sangue*",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "cartao",
+   "t": 0.12,
+   "x": 340,
+   "y": 662,
+   "w": 440,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Apocalipse 16:3",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "“o mar se tornou",
+    "em sangue”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.3,
+   "x": 710,
+   "y": 1052,
+   "src": "ormuz_mar.jpg",
+   "w": 620,
+   "prop": 1.6458,
+   "seed": 5,
+   "ret": true,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.9,
+   "x": 260,
+   "y": 882,
+   "txt": "AP 16:3",
+   "tam": 58,
+   "rot": -10
+  },
+  {
+   "tipo": "linha",
+   "t": 3.319,
+   "x": 340,
+   "y": 792,
+   "pts": [
+    [
+     340,
+     792
+    ],
+    [
+     410,
+     872
+    ],
+    [
+     480,
+     932
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 3.848,
+   "x": 710,
+   "y": 1112,
+   "rx": 300,
+   "ry": 120,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 3.987,
+   "x": 710,
+   "y": 1412,
+   "txt": "Irã · *esta semana*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.455,
+   "x": 590,
+   "y": 1552,
+   "txt": "Bíblia, Almeida Atualizada · vídeo divulgado em 2/12/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 5.2833,
+   "x": 1650,
+   "y": 432,
+   "txt": "Ilha de *Ormuz*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "recorte",
+   "t": 5.5832999999999995,
+   "x": 1400,
+   "y": 762,
+   "src": "ormuz_mapa.jpg",
+   "w": 440,
+   "prop": 1.4359,
+   "seed": 12,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 8.311,
+   "x": 1930,
+   "y": 737,
+   "src": "p_imirante.jpg",
+   "w": 320,
+   "prop": 0.9714,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 8.242,
+   "x": 1920,
+   "y": 982,
+   "txt": "1 em 5",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul"
+  },
+  {
+   "tipo": "cota",
+   "t": 8.879,
+   "x": 1740,
+   "y": 1062,
+   "x2": 2100,
+   "y2": 1062,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 9.296,
+   "x": 1920,
+   "y": 1152,
+   "txt": "barris de petróleo\ndo *mundo*",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 9.814,
+   "x": 1400,
+   "y": 972,
+   "pts": [
+    [
+     1400,
+     972
+    ],
+    [
+     1390,
+     1072
+    ],
+    [
+     1420,
+     1142
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 10.014,
+   "x": 1410,
+   "y": 1222,
+   "w": 470,
+   "pad": 24,
+   "tam": 34,
+   "titulo": "embaixada do Irã",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "“um dia comum",
+    "de chuva”"
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 11.735,
+   "x": 1950,
+   "y": 1392,
+   "src": "155_dor_senhor_dois_joinhas",
+   "w": 240,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "tudo normal aqui"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.079,
+   "x": 1650,
+   "y": 1552,
+   "txt": "CNN Brasil (dados EIA) · Imirante e A Gazeta, 03/12/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "carimbo",
+   "t": 6.68,
+   "x": 1450,
+   "y": 852,
+   "txt": "ESTREITO",
+   "tam": 44,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 12.816600000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "as *7 taças*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "foto",
+   "t": 13.1166,
+   "x": 3110,
+   "y": 682,
+   "src": "tacas",
+   "w": 150,
+   "prop": 0.5418,
+   "px": 538,
+   "tema": true
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.88,
+   "x": 2183,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 13.93,
+   "x": 2245,
+   "y": 1022,
+   "txt": "1",
+   "centro": true,
+   "tam": 60,
+   "cor": null
+  },
+  {
+   "tipo": "texto",
+   "t": 14.08,
+   "x": 2245,
+   "y": 1167,
+   "txt": "terra",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.940000000000001,
+   "x": 2338,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 13.99,
+   "x": 2400,
+   "y": 1022,
+   "txt": "2",
+   "centro": true,
+   "tam": 60,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 14.14,
+   "x": 2400,
+   "y": 1222,
+   "txt": "mar",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "caixa",
+   "t": 14.0,
+   "x": 2493,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 14.049999999999999,
+   "x": 2555,
+   "y": 1022,
+   "txt": "3",
+   "centro": true,
+   "tam": 60,
+   "cor": null
+  },
+  {
+   "tipo": "texto",
+   "t": 14.2,
+   "x": 2555,
+   "y": 1167,
+   "txt": "rios",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "caixa",
+   "t": 14.06,
+   "x": 2648,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 14.11,
+   "x": 2710,
+   "y": 1022,
+   "txt": "4",
+   "centro": true,
+   "tam": 60,
+   "cor": null
+  },
+  {
+   "tipo": "texto",
+   "t": 14.26,
+   "x": 2710,
+   "y": 1222,
+   "txt": "sol",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "caixa",
+   "t": 14.120000000000001,
+   "x": 2803,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 14.17,
+   "x": 2865,
+   "y": 1022,
+   "txt": "5",
+   "centro": true,
+   "tam": 60,
+   "cor": null
+  },
+  {
+   "tipo": "texto",
+   "t": 14.32,
+   "x": 2865,
+   "y": 1167,
+   "txt": "trevas",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "caixa",
+   "t": 14.180000000000001,
+   "x": 2958,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 14.23,
+   "x": 3020,
+   "y": 1022,
+   "txt": "6",
+   "centro": true,
+   "tam": 60,
+   "cor": null
+  },
+  {
+   "tipo": "texto",
+   "t": 14.38,
+   "x": 3020,
+   "y": 1222,
+   "txt": "Eufrates",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "caixa",
+   "t": 14.24,
+   "x": 3113,
+   "y": 972,
+   "w": 124,
+   "h": 124,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "texto",
+   "t": 14.29,
+   "x": 3175,
+   "y": 1022,
+   "txt": "7",
+   "centro": true,
+   "tam": 60,
+   "cor": null
+  },
+  {
+   "tipo": "texto",
+   "t": 14.44,
+   "x": 3175,
+   "y": 1167,
+   "txt": "terremoto",
+   "centro": true,
+   "tam": 22
+  },
+  {
+   "tipo": "linha",
+   "t": 14.519,
+   "x": 2348.0,
+   "y": 1032,
+   "pts": [
+    [
+     2348.0,
+     1032
+    ],
+    [
+     2389.6,
+     1081.4
+    ],
+    [
+     2471.5,
+     967.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 14,
+   "d": 0.25
+  },
+  {
+   "tipo": "linha",
+   "t": 14.882,
+   "x": 2590,
+   "y": 1212,
+   "pts": [
+    [
+     2590,
+     1212
+    ],
+    [
+     2710,
+     1272
+    ],
+    [
+     2830,
+     1302
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 16.335,
+   "x": 2880,
+   "y": 1372,
+   "txt": "no *noticiário*",
+   "centro": true,
+   "tam": 66
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.319,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Apocalipse 16 · Almeida Atualizada",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 17.216600000000003,
+   "x": 2710,
+   "y": 1577,
+   "txt": "*rios* de sangue",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "cartao",
+   "t": 17.466600000000003,
+   "x": 2450,
+   "y": 1777,
+   "w": 430,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Apocalipse 16:4",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "“nos rios… e se",
+    "tornaram em sangue”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 17.466600000000003,
+   "x": 3040,
+   "y": 1747,
+   "txt": "3ª",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 19.913,
+   "x": 2450,
+   "y": 1887,
+   "pts": [
+    [
+     2450,
+     1887
+    ],
+    [
+     2510,
+     1967
+    ],
+    [
+     2590,
+     2027
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.013,
+   "x": 2750,
+   "y": 2197,
+   "src": "p_sarandi.jpg",
+   "w": 560,
+   "prop": 2.8571,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.463,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Canal Sarandí, Avellaneda (AR), 06/02/2025 · Olhar Digital",
+   "tam": 26
+  },
+  {
+   "tipo": "elipse",
+   "t": 21.467,
+   "x": 2750,
+   "y": 2217,
+   "rx": 290,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 20.6,
+   "x": 2750,
+   "y": 2537,
+   "txt": "Grande *Buenos Aires*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "linha",
+   "t": 21.568,
+   "x": 3062.0,
+   "y": 2517,
+   "pts": [
+    [
+     3062.0,
+     2517
+    ],
+    [
+     3100.4,
+     2562.6
+    ],
+    [
+     3176.0,
+     2457.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 13,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 19.207,
+   "x": 2560,
+   "y": 2407,
+   "txt": "Avellaneda · *fev/2025*",
+   "centro": true,
+   "tam": 38
+  },
+  {
+   "tipo": "texto",
+   "t": 22.816600000000005,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o sol *queima*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "cartao",
+   "t": 23.066600000000005,
+   "x": 1390,
+   "y": 1777,
+   "w": 430,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Apocalipse 16:8",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "“abrasasse os homens",
+    "com fogo”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 23.066600000000005,
+   "x": 1980,
+   "y": 1747,
+   "txt": "4ª",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 24.699,
+   "x": 1390,
+   "y": 1887,
+   "pts": [
+    [
+     1390,
+     1887
+    ],
+    [
+     1450,
+     1967
+    ],
+    [
+     1530,
+     2027
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 24.799,
+   "x": 1690,
+   "y": 2197,
+   "src": "calor.jpg",
+   "w": 560,
+   "prop": 1.3321,
+   "seed": 63,
+   "ret": true,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.249,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Copernicus (preliminar) · Diário de Pernambuco, dez/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 27.943,
+   "x": 1520,
+   "y": 2517,
+   "txt": "+2,05 °C",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 28.443,
+   "x": 1520,
+   "y": 2517,
+   "rx": 300,
+   "ry": 95,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "gif",
+   "t": 26.7,
+   "x": 2010,
+   "y": 2467,
+   "src": "245_emoji_derretendo",
+   "w": 260,
+   "gw": 240,
+   "gh": 240,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": true,
+   "base": "nós em novembro"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 29.297,
+   "x": 1980,
+   "y": 2017,
+   "txt": "1ª VEZ",
+   "tam": 60,
+   "rot": 8
+  },
+  {
+   "tipo": "linha",
+   "t": 29.697,
+   "x": 1186.0,
+   "y": 2387,
+   "pts": [
+    [
+     1186.0,
+     2387
+    ],
+    [
+     1221.2,
+     2428.8
+    ],
+    [
+     1290.5,
+     2332.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "elipse",
+   "t": 26.8,
+   "x": 1690,
+   "y": 2217,
+   "rx": 210,
+   "ry": 95,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 30.116600000000005,
+   "x": 590,
+   "y": 1577,
+   "txt": "*trevas*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "cartao",
+   "t": 30.366600000000005,
+   "x": 330,
+   "y": 1777,
+   "w": 430,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Apocalipse 16:10",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "“o seu reino",
+    "se fez tenebroso”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 30.366600000000005,
+   "x": 920,
+   "y": 1747,
+   "txt": "5ª",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 32.477,
+   "x": 330,
+   "y": 1887,
+   "pts": [
+    [
+     330,
+     1887
+    ],
+    [
+     390,
+     1967
+    ],
+    [
+     470,
+     2027
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 32.577,
+   "x": 630,
+   "y": 2197,
+   "src": "eclipse.jpg",
+   "w": 560,
+   "prop": 1.4159,
+   "seed": 75,
+   "ret": true,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.027,
+   "x": 590,
+   "y": 2697,
+   "txt": "Eclipse total, 12/08/2026 · Olhar Digital, IGN · foto: eclipse de 2024",
+   "tam": 26
+  },
+  {
+   "tipo": "cota",
+   "t": 34.04,
+   "x": 290,
+   "y": 2467,
+   "x2": 890,
+   "y2": 2467,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 34.588,
+   "x": 590,
+   "y": 2427,
+   "txt": "1905 → *2026*",
+   "centro": true,
+   "tam": 58,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 35.713,
+   "x": 590,
+   "y": 2557,
+   "txt": "1º total na Espanha em 121 anos",
+   "centro": true,
+   "tam": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 36.013,
+   "x": 986.0,
+   "y": 2467,
+   "pts": [
+    [
+     986.0,
+     2467
+    ],
+    [
+     1021.2,
+     2508.8
+    ],
+    [
+     1090.5,
+     2412.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "elipse",
+   "t": 33.055,
+   "x": 630,
+   "y": 2197,
+   "rx": 300,
+   "ry": 210,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 32.488,
+   "x": 820,
+   "y": 2007,
+   "txt": "O DIA VIROU NOITE",
+   "tam": 40,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 36.749900000000004,
+   "x": 590,
+   "y": 2722,
+   "txt": "o Eufrates *seca*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "cartao",
+   "t": 36.999900000000004,
+   "x": 330,
+   "y": 2922,
+   "w": 430,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Apocalipse 16:12",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "“a sua água",
+    "secou-se”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 36.999900000000004,
+   "x": 920,
+   "y": 2892,
+   "txt": "6ª",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 37.634,
+   "x": 330,
+   "y": 3032,
+   "pts": [
+    [
+     330,
+     3032
+    ],
+    [
+     390,
+     3112
+    ],
+    [
+     470,
+     3172
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 37.734,
+   "x": 630,
+   "y": 3342,
+   "src": "eufrates.jpg",
+   "w": 560,
+   "prop": 1.1864,
+   "seed": 87,
+   "ret": true,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.184,
+   "x": 590,
+   "y": 3842,
+   "txt": "Iraque, 2025 · Al Jazeera, Khaleej Times (trad. nossa) · satélite NASA",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 42.769,
+   "x": 340,
+   "y": 3662,
+   "txt": "8%",
+   "centro": true,
+   "tam": 150,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 43.377,
+   "x": 340,
+   "y": 3667,
+   "rx": 170,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 41.546,
+   "x": 750,
+   "y": 3662,
+   "txt": "das represas\ndo *Iraque*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "linha",
+   "t": 43.677,
+   "x": 966.0,
+   "y": 3612,
+   "pts": [
+    [
+     966.0,
+     3612
+    ],
+    [
+     1001.2,
+     3653.8
+    ],
+    [
+     1070.5,
+     3557.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "carimbo",
+   "t": 39.576,
+   "x": 810,
+   "y": 3152,
+   "txt": "MAIS BAIXO EM DÉCADAS",
+   "tam": 36,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 43.71660000000001,
+   "x": 1650,
+   "y": 2722,
+   "txt": "grande *terremoto*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "cartao",
+   "t": 43.96660000000001,
+   "x": 1390,
+   "y": 2922,
+   "w": 430,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Apocalipse 16:18",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "“um grande terremoto,",
+    "qual nunca houvera”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 43.96660000000001,
+   "x": 1980,
+   "y": 2892,
+   "txt": "7ª",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 45.334,
+   "x": 1390,
+   "y": 3032,
+   "pts": [
+    [
+     1390,
+     3032
+    ],
+    [
+     1450,
+     3112
+    ],
+    [
+     1530,
+     3172
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 45.434,
+   "x": 1690,
+   "y": 3342,
+   "src": "terremoto.jpg",
+   "w": 560,
+   "prop": 1.4989,
+   "seed": 98,
+   "ret": true,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 45.884,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Kamchatka, 30/07/2025 · Olhar Digital, Band · foto: Mianmar 2025",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 46.37,
+   "x": 1390,
+   "y": 3662,
+   "txt": "8,8",
+   "centro": true,
+   "tam": 150,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 47.853,
+   "x": 1850,
+   "y": 3662,
+   "txt": "MAIOR DESDE 2011",
+   "tam": 50,
+   "rot": -7
+  },
+  {
+   "tipo": "linha",
+   "t": 48.611,
+   "x": 2046.0,
+   "y": 3532,
+   "pts": [
+    [
+     2046.0,
+     3532
+    ],
+    [
+     2081.2,
+     3573.8
+    ],
+    [
+     2150.5,
+     3477.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 49.71660000000001,
+   "x": 2710,
+   "y": 2722,
+   "txt": "a *ciência* explica",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "recorte",
+   "t": 50.01660000000001,
+   "x": 2450,
+   "y": 3022,
+   "src": "hematita.jpg",
+   "w": 420,
+   "prop": 1.3333,
+   "seed": 104,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 51.366,
+   "x": 2960,
+   "y": 2922,
+   "txt": "ferro\n(*hematita*)",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "linha",
+   "t": 52.43,
+   "x": 2670,
+   "y": 3052,
+   "pts": [
+    [
+     2670,
+     3052
+    ],
+    [
+     2810,
+     3102
+    ],
+    [
+     2910,
+     3172
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 52.829,
+   "x": 2910,
+   "y": 3222,
+   "txt": "chuva → terra → *mar*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 53.737,
+   "x": 2450,
+   "y": 3362,
+   "txt": "poluição",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "xis",
+   "t": 53.937,
+   "x": 2450,
+   "y": 3362,
+   "s": 120
+  },
+  {
+   "tipo": "gif",
+   "t": 54.374,
+   "x": 2940,
+   "y": 3582,
+   "src": "246_emoji_enjoado",
+   "w": 320,
+   "gw": 240,
+   "gh": 240,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": true,
+   "base": "tem gente que come"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.566,
+   "x": 2710,
+   "y": 3842,
+   "txt": "NSC Total · CNN · Atlas Obscura (trad. nossa)",
+   "tam": 26
+  },
+  {
+   "tipo": "elipse",
+   "t": 51.974,
+   "x": 2450,
+   "y": 3082,
+   "rx": 220,
+   "ry": 90,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 55.516600000000004,
+   "x": 2710,
+   "y": 3867,
+   "txt": "Jesus *avisou*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "cartao",
+   "t": 55.81660000000001,
+   "x": 2710,
+   "y": 4137,
+   "w": 760,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "Lucas 21:11",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "“em vários lugares, grandes terremotos…",
+    "e grandes sinais do céu”"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 57.406,
+   "x": 2460,
+   "y": 4597,
+   "src": "globo",
+   "w": 260,
+   "lw": 5
+  },
+  {
+   "tipo": "elipse",
+   "t": 57.845,
+   "x": 2350,
+   "y": 4527,
+   "rx": 26,
+   "ry": 26,
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.15
+  },
+  {
+   "tipo": "elipse",
+   "t": 57.925,
+   "x": 2570,
+   "y": 4487,
+   "rx": 26,
+   "ry": 26,
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.15
+  },
+  {
+   "tipo": "elipse",
+   "t": 58.004999999999995,
+   "x": 2430,
+   "y": 4707,
+   "rx": 26,
+   "ry": 26,
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.15
+  },
+  {
+   "tipo": "elipse",
+   "t": 58.085,
+   "x": 2610,
+   "y": 4657,
+   "rx": 26,
+   "ry": 26,
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.15
+  },
+  {
+   "tipo": "linha",
+   "t": 58.57,
+   "x": 2630,
+   "y": 4597,
+   "pts": [
+    [
+     2630,
+     4597
+    ],
+    [
+     2770,
+     4617
+    ],
+    [
+     2870,
+     4647
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 59.058,
+   "x": 2990,
+   "y": 4687,
+   "txt": "6 de 7\n*marcadas*",
+   "centro": true,
+   "tam": 66
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 56.363,
+   "x": 2710,
+   "y": 4987,
+   "txt": "Bíblia, Almeida Atualizada",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 59.616600000000005,
+   "x": 1650,
+   "y": 3947,
+   "txt": "coincidência\nou *aviso*?",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "balao",
+   "t": 60.901,
+   "x": 1650,
+   "y": 4547,
+   "txt": "comenta aí 👇"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 61.101,
+   "x": 1650,
+   "y": 4987,
+   "txt": "cada caso tem causa natural conhecida · o paralelo é leitura bíblica",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 62.067,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "coincidência\nou *aviso*?",
+   "centro": true,
+   "tam": 200,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Apocalipse dezesseis, versículo três: o mar se tornou em sangue. Agora olha o que o Irã postou semana passada.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "Essa é a Ilha de Ormuz, no estreito por onde passa um em cada cinco barris de petróleo do mundo. E a embaixada do Irã chamou isso de \"um dia comum de chuva\".",
+   "blocos": [],
+   "duracao": 7.5333
+  },
+  {
+   "fala": "Só que o Apocalipse fala de sete taças. E as outras também andam aparecendo no noticiário.",
+   "blocos": [],
+   "duracao": 4.4
+  },
+  {
+   "fala": "A terceira transforma os rios em sangue. Em 2025, um canal na Grande Buenos Aires amanheceu vermelho-sangue.",
+   "blocos": [],
+   "duracao": 5.6
+  },
+  {
+   "fala": "A quarta faz o sol queimar os homens. Novembro de 2026 foi o mês mais quente já medido: dois graus acima do normal, pela primeira vez.",
+   "blocos": [],
+   "duracao": 7.3
+  },
+  {
+   "fala": "A quinta traz trevas. Em agosto, o dia virou noite na Espanha, no primeiro eclipse total de lá desde 1905.",
+   "blocos": [],
+   "duracao": 6.6333
+  },
+  {
+   "fala": "A sexta seca o rio Eufrates. Em 2025 ele bateu o nível mais baixo em décadas, e as represas do Iraque ficaram com oito por cento.",
+   "blocos": [],
+   "duracao": 6.9667
+  },
+  {
+   "fala": "E a sétima é um grande terremoto. A Rússia teve um de oito vírgula oito, o mais forte do planeta desde 2011.",
+   "blocos": [],
+   "duracao": 6.0
+  },
+  {
+   "fala": "A ciência explica Ormuz: é ferro da terra vermelha que a chuva arrasta pro mar. Tem morador que até come essa terra.",
+   "blocos": [],
+   "duracao": 5.8
+  },
+  {
+   "fala": "Mas Jesus avisou em Lucas vinte e um: terremotos em vários lugares e grandes sinais do céu.",
+   "blocos": [],
+   "duracao": 4.1
+  },
+  {
+   "fala": "Coincidência ou aviso? Comenta aí o que você acha.",
+   "blocos": [],
+   "duracao": 2.7
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.9333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.7
+  },
+  {
+   "t": 0.5,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0.98,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.675,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 5.783,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.531,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 11.935,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 9.299,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 8.242,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 6.76,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 13.337,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.817,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 1.2
+  },
+  {
+   "t": 14.569,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 14.539,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.233,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 20.683,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.013,
+   "arq": "earshot/whoosh.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 21.618,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 21.467,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 24.999,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 25.469,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 24.799,
+   "arq": "earshot/whoosh.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 26.9,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 29.377,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 29.747,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 32.777,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 33.247,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 32.577,
+   "arq": "earshot/whoosh.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 36.063,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 32.568,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 34.588,
+   "arq": "earshot/whoosh_soft.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 37.934,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 38.404,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 37.734,
+   "arq": "earshot/whoosh.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 43.727,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 42.769,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 39.656,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 45.634,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 46.104,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 45.434,
+   "arq": "earshot/whoosh.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 47.933,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 48.661,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 46.37,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.14,
+   "dur": 0.8
+  },
+  {
+   "t": 50.217,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 54.574,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 51.786,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 56.583,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 59.617,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 61.001,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 61.321,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 62.867,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 65.178,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 65167
+}

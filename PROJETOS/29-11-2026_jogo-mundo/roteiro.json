@@ -1,0 +1,2093 @@
+{
+ "titulo": "Eu criei um mundo inteiro",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 170.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.34,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Stardew Valley": "Stárdiu Véli",
+  "Call of Duty": "Cól ov Diúti"
+ },
+ "destaques": [
+  "mundo",
+  "inteiro",
+  "herói",
+  "poderes",
+  "fogo",
+  "plasma",
+  "destruir",
+  "constrói",
+  "montanha",
+  "dragão",
+  "espaço",
+  "planeta",
+  "bilhões",
+  "milhões",
+  "700",
+  "41",
+  "40%",
+  "imaginação",
+  "jogar",
+  "game",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 8000
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 992,
+   "z": 1.1,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.6,
+   "x": 590,
+   "y": 992,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 5.333,
+   "d": 0.85,
+   "x": 1650,
+   "y": 992,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.328,
+   "d": 1.4,
+   "x": 1650,
+   "y": 992,
+   "z": 1.06,
+   "r": -0.5
+  },
+  {
+   "t": 11.833,
+   "d": 0.85,
+   "x": 2710,
+   "y": 992,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 16.312,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1012,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 20.767,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2137,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 24.556,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2137,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 26.867,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2137,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 30.298,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2137,
+   "z": 1.05,
+   "r": 0.8
+  },
+  {
+   "t": 31.966,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2137,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 34.3,
+   "d": 0.85,
+   "x": 590,
+   "y": 2137,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 38.965,
+   "d": 0.85,
+   "x": 590,
+   "y": 2162,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 40.5,
+   "d": 0.85,
+   "x": 590,
+   "y": 3282,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 44.633,
+   "d": 0.85,
+   "x": 590,
+   "y": 3302,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 47.633,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3282,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 49.41,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3282,
+   "z": 1.04,
+   "r": -0.8
+  },
+  {
+   "t": 53.367,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3282,
+   "z": 1.0,
+   "r": -0.4
+  },
+  {
+   "t": 57.18,
+   "d": 1.4,
+   "x": 2710,
+   "y": 3282,
+   "z": 1.05,
+   "r": 0.5
+  },
+  {
+   "t": 59.3,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4427,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 62.363,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4427,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 63.8,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4427,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 69.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4427,
+   "z": 1.04,
+   "r": 0.5
+  },
+  {
+   "t": 71.733,
+   "d": 0.85,
+   "x": 590,
+   "y": 4427,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 76.754,
+   "d": 0.85,
+   "x": 590,
+   "y": 4427,
+   "z": 1.03,
+   "r": -0.6
+  },
+  {
+   "t": 79.6,
+   "d": 0.85,
+   "x": 590,
+   "y": 5572,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 84.667,
+   "d": 0.85,
+   "x": 590,
+   "y": 5572,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 86.733,
+   "d": 0.85,
+   "x": 1650,
+   "y": 5572,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 92.261,
+   "d": 0.85,
+   "x": 1650,
+   "y": 5597,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 95.7,
+   "d": 0.85,
+   "x": 2710,
+   "y": 5572,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 98.696,
+   "d": 0.85,
+   "x": 2710,
+   "y": 5572,
+   "z": 1.04,
+   "r": 0.5
+  },
+  {
+   "t": 101.9,
+   "d": 0.85,
+   "x": 2710,
+   "y": 6717,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 103.015,
+   "d": 0.5,
+   "x": 2710,
+   "y": 6717,
+   "z": 1.06,
+   "r": -0.5
+  },
+  {
+   "t": 104.667,
+   "d": 0.85,
+   "x": 1650,
+   "y": 6717,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 107.167,
+   "d": 2,
+   "x": 1650,
+   "y": 6717,
+   "z": 1.04,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 432,
+   "txt": "eu criei um\n*mundo inteiro*",
+   "centro": true,
+   "tam": 124,
+   "vel": 40,
+   "ate": 5.433
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.429,
+   "x": 330,
+   "y": 812,
+   "txt": "sem estúdio",
+   "tam": 62,
+   "rot": -3,
+   "ima": "#d9321f",
+   "ate": 5.433
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.175,
+   "x": 860,
+   "y": 872,
+   "txt": "sem equipe",
+   "tam": 62,
+   "rot": 3,
+   "ima": "#d9321f",
+   "ate": 5.433
+  },
+  {
+   "tipo": "clipe",
+   "t": 4.17,
+   "x": 590,
+   "y": 1282,
+   "src": "c_desaba",
+   "w": 640,
+   "prop": 1.1,
+   "ini": 1,
+   "fim": 11.07,
+   "rot": -2,
+   "py": 45,
+   "ate": 5.433
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.449,
+   "x": 610,
+   "y": 1532,
+   "txt": "DESTRUIR TUDO",
+   "tam": 96,
+   "rot": -5,
+   "ate": 5.433
+  },
+  {
+   "tipo": "texto",
+   "t": 5.3833,
+   "x": 1650,
+   "y": 432,
+   "txt": "algumas semanas atrás...",
+   "centro": true,
+   "tam": 72,
+   "vel": 34,
+   "ate": 11.933
+  },
+  {
+   "tipo": "texto",
+   "t": 6.445,
+   "x": 1650,
+   "y": 552,
+   "txt": "era só *imaginação*",
+   "centro": true,
+   "tam": 104,
+   "vel": 28,
+   "ate": 11.933
+  },
+  {
+   "tipo": "gif",
+   "t": 8.034,
+   "x": 1440,
+   "y": 1012,
+   "src": "168_inteligente_cientista_pensando",
+   "w": 400,
+   "gw": 320,
+   "gh": 380,
+   "prop": 0.8421,
+   "n": 9,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -3,
+   "ate": 11.933
+  },
+  {
+   "tipo": "balao",
+   "t": 10.362,
+   "x": 1920,
+   "y": 902,
+   "txt": "criar o quê?",
+   "tam": 66,
+   "rabo": "20%",
+   "ate": 11.933
+  },
+  {
+   "tipo": "balao",
+   "t": 10.779,
+   "x": 1910,
+   "y": 1142,
+   "txt": "como?!",
+   "tam": 84,
+   "rabo": "20%",
+   "ate": 11.933
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.62,
+   "x": 1650,
+   "y": 1442,
+   "txt": "projeto das horas vagas",
+   "tam": 54,
+   "rot": -1,
+   "ate": 11.933
+  },
+  {
+   "tipo": "texto",
+   "t": 11.883300000000002,
+   "x": 2710,
+   "y": 432,
+   "txt": "e o *mundo* tomou forma",
+   "centro": true,
+   "tam": 84,
+   "vel": 34,
+   "ate": 20.867
+  },
+  {
+   "tipo": "clipe",
+   "t": 16.412,
+   "x": 2455,
+   "y": 822,
+   "src": "c_rua",
+   "w": 450,
+   "prop": 1.25,
+   "ini": 0.3,
+   "fim": 22.012,
+   "leg": "ruas e trânsito",
+   "tl": 32,
+   "py": 55,
+   "rot": 1.5,
+   "ate": 20.867
+  },
+  {
+   "tipo": "clipe",
+   "t": 18.024,
+   "x": 2965,
+   "y": 822,
+   "src": "c_corre",
+   "w": 450,
+   "prop": 1.25,
+   "ini": 0.1,
+   "fim": 22.824,
+   "leg": "bairros à beira do rio",
+   "tl": 32,
+   "py": 45,
+   "rot": -1.5,
+   "ate": 20.867
+  },
+  {
+   "tipo": "clipe",
+   "t": 18.502,
+   "x": 2455,
+   "y": 1292,
+   "src": "c_navio",
+   "w": 450,
+   "prop": 1.25,
+   "ini": 1,
+   "fim": 23.402,
+   "leg": "porto e navios",
+   "tl": 32,
+   "py": 45,
+   "rot": 1.5,
+   "ate": 20.867
+  },
+  {
+   "tipo": "clipe",
+   "t": 19.039,
+   "x": 2965,
+   "y": 1292,
+   "src": "c_aviao",
+   "w": 450,
+   "prop": 1.25,
+   "ini": 1,
+   "fim": 23.939,
+   "leg": "aeroporto",
+   "tl": 32,
+   "py": 50,
+   "rot": -1.5,
+   "ate": 20.867
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.951,
+   "x": 2710,
+   "y": 1537,
+   "txt": "NÃO PAREI MAIS",
+   "tam": 84,
+   "rot": -4,
+   "ate": 20.867
+  },
+  {
+   "tipo": "texto",
+   "t": 20.8166,
+   "x": 2710,
+   "y": 1577,
+   "txt": "faltava alguém: o *herói*",
+   "centro": true,
+   "tam": 76,
+   "vel": 36,
+   "ate": 26.967
+  },
+  {
+   "tipo": "clipe",
+   "t": 22.233,
+   "x": 2520,
+   "y": 2077,
+   "src": "c_armadura",
+   "w": 520,
+   "prop": 0.74,
+   "ini": 0.6,
+   "fim": 26.533,
+   "leg": "armadura em 5 cores",
+   "tl": 34,
+   "py": 70,
+   "rot": -2,
+   "ate": 26.967
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.391,
+   "x": 3040,
+   "y": 1807,
+   "txt": "corre",
+   "tam": 68,
+   "rot": 3,
+   "ima": "#1f4fc4",
+   "ate": 26.967
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.869,
+   "x": 3040,
+   "y": 1937,
+   "txt": "salta",
+   "tam": 68,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "ate": 26.967
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.436,
+   "x": 3040,
+   "y": 2067,
+   "txt": "voa",
+   "tam": 68,
+   "rot": 3,
+   "ima": "#1f4fc4",
+   "ate": 26.967
+  },
+  {
+   "tipo": "clipe",
+   "t": 23.611,
+   "x": 3000,
+   "y": 2382,
+   "src": "c_voo",
+   "w": 400,
+   "prop": 0.95,
+   "ini": 0.8,
+   "fim": 29.711,
+   "leg": "sobrevoa tudo",
+   "tl": 32,
+   "rot": 2,
+   "py": 55,
+   "ate": 26.967
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.799,
+   "x": 2710,
+   "y": 2667,
+   "txt": "VELOCIDADE DA LUZ",
+   "tam": 74,
+   "rot": -3,
+   "ate": 26.967
+  },
+  {
+   "tipo": "texto",
+   "t": 26.9166,
+   "x": 1650,
+   "y": 1577,
+   "txt": "*poderes*",
+   "centro": true,
+   "tam": 130,
+   "vel": 30,
+   "ate": 34.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.891,
+   "x": 1420,
+   "y": 1797,
+   "txt": "bola de fogo",
+   "tam": 62,
+   "rot": -3,
+   "ima": "#d9321f",
+   "ate": 34.4
+  },
+  {
+   "tipo": "clipe",
+   "t": 28.758,
+   "x": 1840,
+   "y": 2187,
+   "src": "c_desaba",
+   "w": 560,
+   "prop": 0.85,
+   "ini": 0.6,
+   "fim": 32.758,
+   "rot": 2,
+   "ate": 30.197999999999997
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.398,
+   "x": 1450,
+   "y": 1917,
+   "txt": "raio de plasma",
+   "tam": 62,
+   "rot": 2,
+   "ima": "#1f4fc4",
+   "ate": 34.4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 33.362,
+   "x": 1650,
+   "y": 2607,
+   "txt": "DESTRUIR TUDO",
+   "tam": 94,
+   "rot": -6,
+   "ate": 34.4
+  },
+  {
+   "tipo": "texto",
+   "t": 34.3499,
+   "x": 590,
+   "y": 1577,
+   "txt": "mas ele também *constrói*",
+   "centro": true,
+   "tam": 76,
+   "vel": 36,
+   "ate": 40.6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 36.637,
+   "x": 260,
+   "y": 1752,
+   "txt": "montanha",
+   "tam": 58,
+   "rot": 2,
+   "ima": "#8a5a2b",
+   "ate": 40.6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 37.502,
+   "x": 590,
+   "y": 1752,
+   "txt": "lago",
+   "tam": 58,
+   "rot": -2,
+   "ima": "#1f4fc4",
+   "ate": 40.6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.129,
+   "x": 910,
+   "y": 1752,
+   "txt": "floresta",
+   "tam": 58,
+   "rot": 2,
+   "ima": "#2f9a3a",
+   "ate": 40.6
+  },
+  {
+   "tipo": "clipe",
+   "t": 38.765,
+   "x": 710,
+   "y": 2437,
+   "src": "c_construir",
+   "w": 640,
+   "prop": 1.15,
+   "ini": 1.6,
+   "fim": 45.065,
+   "leg": "casa, prédio e rua, num gesto",
+   "tl": 34,
+   "rot": -1.5,
+   "py": 40,
+   "ate": 40.6
+  },
+  {
+   "tipo": "texto",
+   "t": 40.5499,
+   "x": 590,
+   "y": 2722,
+   "txt": "a cidade tem\n*vida própria*",
+   "centro": true,
+   "tam": 104,
+   "vel": 36,
+   "ate": 47.733
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.749,
+   "x": 390,
+   "y": 3102,
+   "txt": "10 mil moradores",
+   "tam": 58,
+   "rot": -2,
+   "ima": "#2f9a3a",
+   "ate": 47.733
+  },
+  {
+   "tipo": "clipe",
+   "t": 44.633,
+   "x": 370,
+   "y": 3472,
+   "src": "c_desaba",
+   "w": 440,
+   "prop": 0.85,
+   "ini": 1.4,
+   "fim": 51.133,
+   "rot": -2,
+   "ate": 47.733
+  },
+  {
+   "tipo": "texto",
+   "t": 45.383,
+   "x": 860,
+   "y": 3322,
+   "txt": "reconstruir:",
+   "centro": true,
+   "tam": 70,
+   "vel": 34,
+   "ate": 47.733
+  },
+  {
+   "tipo": "numero",
+   "t": 46.178,
+   "x": 860,
+   "y": 3412,
+   "valor": 15,
+   "pre": "R$ ",
+   "suf": " mil",
+   "tam": 100,
+   "cor": "vermelho",
+   "d": 0.4,
+   "ate": 47.733
+  },
+  {
+   "tipo": "texto",
+   "t": 46.706,
+   "x": 855,
+   "y": 3552,
+   "txt": "do caixa da prefeitura",
+   "centro": true,
+   "tam": 40,
+   "vel": 34,
+   "ate": 47.733
+  },
+  {
+   "tipo": "texto",
+   "t": 47.6832,
+   "x": 1650,
+   "y": 2722,
+   "txt": "um *vulcão*...",
+   "centro": true,
+   "tam": 118,
+   "vel": 28,
+   "ate": 53.467
+  },
+  {
+   "tipo": "carimbo",
+   "t": 49.66,
+   "x": 1660,
+   "y": 3662,
+   "txt": "DRAGÃO",
+   "tam": 150,
+   "rot": -5,
+   "ate": 53.467
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.57,
+   "x": 1430,
+   "y": 3452,
+   "txt": "herói: 100 de vida",
+   "tam": 52,
+   "rot": -2,
+   "ima": "#2f9a3a",
+   "ate": 53.467
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 52.555,
+   "x": 1900,
+   "y": 3502,
+   "txt": "dragão: 600",
+   "tam": 58,
+   "rot": 3,
+   "ima": "#d9321f",
+   "ate": 53.467
+  },
+  {
+   "tipo": "texto",
+   "t": 53.4165,
+   "x": 2710,
+   "y": 2722,
+   "txt": "a ilha ficou pequena",
+   "centro": true,
+   "tam": 88,
+   "vel": 36,
+   "ate": 59.4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 54.909,
+   "x": 2710,
+   "y": 2952,
+   "txt": "PLANETA INTEIRO",
+   "tam": 82,
+   "rot": -4,
+   "ate": 59.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 57.48,
+   "x": 2880,
+   "y": 3582,
+   "txt": "visto do espaço",
+   "tam": 58,
+   "rot": 2,
+   "ima": "#1f4fc4",
+   "ate": 59.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 58.218,
+   "x": 2580,
+   "y": 3712,
+   "txt": "e mergulho de volta",
+   "tam": 58,
+   "rot": -2,
+   "ate": 59.4
+  },
+  {
+   "tipo": "texto",
+   "t": 59.3498,
+   "x": 2710,
+   "y": 3867,
+   "txt": "confesso:",
+   "centro": true,
+   "tam": 110,
+   "vel": 24,
+   "ate": 63.9
+  },
+  {
+   "tipo": "texto",
+   "t": 59.987,
+   "x": 2710,
+   "y": 4017,
+   "txt": "eu *não imaginava*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30,
+   "ate": 63.9
+  },
+  {
+   "tipo": "gif",
+   "t": 62.163,
+   "x": 2880,
+   "y": 4757,
+   "src": "176_surpresa_maos_na_boca",
+   "w": 420,
+   "gw": 360,
+   "gh": 274,
+   "prop": 1.3139,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3,
+   "base": "meu próprio jogo",
+   "tm": 40,
+   "ate": 63.9
+  },
+  {
+   "tipo": "texto",
+   "t": 63.8498,
+   "x": 1650,
+   "y": 3867,
+   "txt": "o tamanho do *mercado*",
+   "centro": true,
+   "tam": 88,
+   "vel": 36,
+   "ate": 71.833
+  },
+  {
+   "tipo": "numero",
+   "t": 65.818,
+   "x": 1650,
+   "y": 4087,
+   "valor": 214,
+   "pre": "US$ ",
+   "suf": " bi",
+   "tam": 190,
+   "cor": "vermelho",
+   "d": 0.8,
+   "ate": 71.833
+  },
+  {
+   "tipo": "texto",
+   "t": 67.839,
+   "x": 1650,
+   "y": 4297,
+   "txt": "previsão para 2026",
+   "centro": true,
+   "tam": 66,
+   "vel": 34,
+   "ate": 71.833
+  },
+  {
+   "tipo": "linha",
+   "t": 67.939,
+   "x": 1270,
+   "y": 4407,
+   "pts": [
+    [
+     1270,
+     4407
+    ],
+    [
+     2030,
+     4407
+    ]
+   ],
+   "lw": 6,
+   "d": 0.5,
+   "cor": "#62d8ff",
+   "ate": 71.833
+  },
+  {
+   "tipo": "numero",
+   "t": 69.6,
+   "x": 1650,
+   "y": 4467,
+   "valor": 3.7,
+   "suf": " bilhões",
+   "casas": 1,
+   "tam": 150,
+   "d": 0.6,
+   "ate": 71.833
+  },
+  {
+   "tipo": "texto",
+   "t": 70.903,
+   "x": 1650,
+   "y": 4637,
+   "txt": "de jogadores no mundo",
+   "centro": true,
+   "tam": 70,
+   "vel": 34,
+   "ate": 71.833
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 68.446,
+   "x": 1650,
+   "y": 4972,
+   "txt": "fonte: Newzoo, 2026 (US$ 213,9 bi)",
+   "tam": 30,
+   "ate": 71.833
+  },
+  {
+   "tipo": "texto",
+   "t": 71.7831,
+   "x": 590,
+   "y": 3867,
+   "txt": "e *entrar* custa caro",
+   "centro": true,
+   "tam": 92,
+   "vel": 34,
+   "ate": 79.7
+  },
+  {
+   "tipo": "numero",
+   "t": 74.222,
+   "x": 590,
+   "y": 4057,
+   "valor": 200,
+   "pre": "+ US$ ",
+   "suf": " mi",
+   "tam": 140,
+   "d": 0.6,
+   "ate": 79.7
+  },
+  {
+   "tipo": "texto",
+   "t": 75.523,
+   "x": 590,
+   "y": 4222,
+   "txt": "só para desenvolver um jogo grande",
+   "centro": true,
+   "tam": 52,
+   "vel": 40,
+   "ate": 79.7
+  },
+  {
+   "tipo": "numero",
+   "t": 77.727,
+   "x": 590,
+   "y": 4597,
+   "valor": 700,
+   "pre": "US$ ",
+   "suf": " mi",
+   "tam": 180,
+   "cor": "vermelho",
+   "d": 0.8,
+   "ate": 79.7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 77.302,
+   "x": 590,
+   "y": 4507,
+   "txt": "Call of Duty: Black Ops Cold War",
+   "tam": 48,
+   "rot": -1,
+   "ima": "#d9321f",
+   "ate": 79.7
+  },
+  {
+   "tipo": "gif",
+   "t": 77.869,
+   "x": 590,
+   "y": 4857,
+   "src": "004_reacao_homem_maos_na_cabeca",
+   "w": 270,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3,
+   "ate": 79.7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 79.014,
+   "x": 590,
+   "y": 4972,
+   "txt": "CMA e documento judicial, via TweakTown · ciclo completo do jogo",
+   "tam": 28,
+   "ate": 79.7
+  },
+  {
+   "tipo": "texto",
+   "t": 79.6498,
+   "x": 590,
+   "y": 5012,
+   "txt": "dá para *furar* a fila",
+   "centro": true,
+   "tam": 86,
+   "vel": 34,
+   "ate": 86.833
+  },
+  {
+   "tipo": "texto",
+   "t": 81.422,
+   "x": 590,
+   "y": 5172,
+   "txt": "Stardew Valley",
+   "centro": true,
+   "tam": 104,
+   "cor": "azul",
+   "vel": 30,
+   "ate": 86.833
+  },
+  {
+   "tipo": "numero",
+   "t": 82.556,
+   "x": 340,
+   "y": 5352,
+   "valor": 1,
+   "suf": " pessoa",
+   "tam": 110,
+   "d": 0.2,
+   "ate": 86.833
+  },
+  {
+   "tipo": "numero",
+   "t": 83.742,
+   "x": 850,
+   "y": 5352,
+   "valor": 4,
+   "pre": "+",
+   "suf": " anos",
+   "tam": 110,
+   "d": 0.2,
+   "ate": 86.833
+  },
+  {
+   "tipo": "numero",
+   "t": 84.896,
+   "x": 590,
+   "y": 5582,
+   "valor": 41,
+   "suf": " milhões",
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.7,
+   "ate": 86.833
+  },
+  {
+   "tipo": "texto",
+   "t": 85.9,
+   "x": 590,
+   "y": 5762,
+   "txt": "de cópias vendidas",
+   "centro": true,
+   "tam": 74,
+   "vel": 34,
+   "ate": 86.833
+  },
+  {
+   "tipo": "gif",
+   "t": 86.3,
+   "x": 590,
+   "y": 5972,
+   "src": "222_comemoracao_jogador_comemorando",
+   "w": 330,
+   "gw": 342,
+   "gh": 192,
+   "prop": 1.7812,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "ate": 86.833
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 82.04,
+   "x": 590,
+   "y": 6127,
+   "txt": "Eric Barone · GamesRadar",
+   "tam": 30,
+   "ate": 86.833
+  },
+  {
+   "tipo": "texto",
+   "t": 86.7831,
+   "x": 1650,
+   "y": 5012,
+   "txt": "o caminho *encurtou*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34,
+   "ate": 95.8
+  },
+  {
+   "tipo": "numero",
+   "t": 87.877,
+   "x": 1460,
+   "y": 5172,
+   "valor": 40,
+   "suf": "%",
+   "tam": 230,
+   "cor": "vermelho",
+   "d": 0.6,
+   "ate": 95.8
+  },
+  {
+   "tipo": "texto",
+   "t": 90.026,
+   "x": 1910,
+   "y": 5202,
+   "txt": "já usam IA\ngenerativa",
+   "centro": true,
+   "tam": 78,
+   "vel": 30,
+   "ate": 95.8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 91.519,
+   "x": 1650,
+   "y": 5492,
+   "txt": "52% acham o impacto negativo: segue o debate",
+   "tam": 38,
+   "rot": -1,
+   "ima": "#d9321f",
+   "ate": 95.8
+  },
+  {
+   "tipo": "clipe",
+   "t": 93.276,
+   "x": 1440,
+   "y": 5792,
+   "src": "c_terra",
+   "w": 440,
+   "prop": 0.95,
+   "ini": 1.8,
+   "fim": 100.376,
+   "leg": "da ideia...",
+   "tl": 32,
+   "rot": -2,
+   "py": 45,
+   "ate": 95.8
+  },
+  {
+   "tipo": "clipe",
+   "t": 94.391,
+   "x": 1920,
+   "y": 5792,
+   "src": "c_dragao",
+   "w": 440,
+   "prop": 0.95,
+   "ini": 5,
+   "fim": 101.291,
+   "leg": "...para a tela",
+   "tl": 32,
+   "rot": 2,
+   "py": 45,
+   "ate": 95.8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 89.57,
+   "x": 1650,
+   "y": 6132,
+   "txt": "GDC, nov/2026, mais de 2.600 profissionais",
+   "tam": 28,
+   "ate": 95.8
+  },
+  {
+   "tipo": "texto",
+   "t": 95.74980000000001,
+   "x": 2710,
+   "y": 5012,
+   "txt": "cada *folga*,\num pedaço novo",
+   "centro": true,
+   "tam": 100,
+   "vel": 34,
+   "ate": 102.0
+  },
+  {
+   "tipo": "clipe",
+   "t": 97.799,
+   "x": 2450,
+   "y": 5632,
+   "src": "c_plasma",
+   "w": 430,
+   "prop": 0.8,
+   "ini": 0.6,
+   "fim": 103.099,
+   "rot": -3,
+   "leg": "brinco",
+   "tl": 34,
+   "ate": 102.0
+  },
+  {
+   "tipo": "clipe",
+   "t": 99.466,
+   "x": 2960,
+   "y": 5702,
+   "src": "c_construir",
+   "w": 430,
+   "prop": 0.8,
+   "ini": 2,
+   "fim": 105.366,
+   "rot": 3,
+   "leg": "melhoro",
+   "tl": 34,
+   "ate": 102.0
+  },
+  {
+   "tipo": "texto",
+   "t": 100.622,
+   "x": 2710,
+   "y": 6062,
+   "txt": "era só *imaginação*",
+   "centro": true,
+   "tam": 94,
+   "vel": 30,
+   "ate": 102.0
+  },
+  {
+   "tipo": "texto",
+   "t": 101.94980000000001,
+   "x": 2710,
+   "y": 6157,
+   "txt": "quer jogar *em casa*?",
+   "centro": true,
+   "tam": 90,
+   "vel": 40,
+   "ate": 104.767
+  },
+  {
+   "tipo": "texto",
+   "t": 102.716,
+   "x": 2710,
+   "y": 6317,
+   "txt": "comenta",
+   "centro": true,
+   "tam": 110,
+   "vel": 30,
+   "ate": 104.767
+  },
+  {
+   "tipo": "carimbo",
+   "t": 103.015,
+   "x": 2710,
+   "y": 6597,
+   "txt": "GAME",
+   "tam": 230,
+   "rot": -5,
+   "ate": 104.767
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 103.77,
+   "x": 2710,
+   "y": 6847,
+   "txt": "e eu te mando a prévia",
+   "tam": 64,
+   "rot": 1,
+   "ima": "#d9321f",
+   "ate": 104.767
+  },
+  {
+   "tipo": "texto",
+   "t": 104.76650000000001,
+   "x": 1650,
+   "y": 6177,
+   "txt": "comenta *GAME*",
+   "centro": true,
+   "tam": 130,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 105.56650000000002,
+   "x": 1650,
+   "y": 6342,
+   "txt": "e recebe a prévia do jogo",
+   "centro": true,
+   "tam": 68,
+   "vel": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 106.537,
+   "x": 1650,
+   "y": 6647,
+   "src": "070_robo_comedia_robo_toca_aqui",
+   "w": 400,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 19,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Eu criei um mundo inteiro, sem estúdio e sem equipe. E hoje eu voo dentro dele, e posso destruir tudo.",
+   "blocos": [],
+   "duracao": 5.3333
+  },
+  {
+   "fala": "Algumas semanas atrás, isso era só imaginação. Eu queria um jogo pra passar o tempo, mas não sabia exatamente o que criar, nem como fazer.",
+   "blocos": [],
+   "duracao": 6.5
+  },
+  {
+   "fala": "Comecei mexendo aqui, ali, estudando. Quando eu vi, o meu mundo já estava tomando forma: ruas, prédios, trânsito, gente, navio e avião. E eu não parei mais.",
+   "blocos": [],
+   "duracao": 8.9333
+  },
+  {
+   "fala": "Mas faltava alguém pra viver ali. Então criei um herói. Ele corre, salta, voa e atravessa a cidade na velocidade da luz.",
+   "blocos": [],
+   "duracao": 6.1
+  },
+  {
+   "fala": "Aí eu dei poderes. A bola de fogo incendeia o prédio, até ele desabar. O raio de plasma abre caminho. E tem um modo com nome bem honesto: destruir tudo.",
+   "blocos": [],
+   "duracao": 7.4333
+  },
+  {
+   "fala": "Só que ele também constrói. Aponta pro chão e levanta montanha, abre lago, planta floresta, cria rua, casa e prédio.",
+   "blocos": [],
+   "duracao": 6.2
+  },
+  {
+   "fala": "E a cidade tem vida própria. O sol se põe, as luzes acendem, os moradores têm rotina. Destruiu? Reconstruir custa quinze mil do caixa da prefeitura.",
+   "blocos": [],
+   "duracao": 7.1333
+  },
+  {
+   "fala": "Depois, coloquei um vulcão. E dentro dele, um dragão. Chegou perto, ele ataca: cem pontos de vida contra seiscentos.",
+   "blocos": [],
+   "duracao": 5.7333
+  },
+  {
+   "fala": "E quando a ilha ficou pequena, eu abri o planeta inteiro. Dá pra sair da atmosfera, ver o mundo lá do espaço e mergulhar de volta.",
+   "blocos": [],
+   "duracao": 5.9333
+  },
+  {
+   "fala": "Confesso: eu não imaginava que ele ficaria assim. E muito menos que eu fosse gostar tanto.",
+   "blocos": [],
+   "duracao": 4.5
+  },
+  {
+   "fala": "Agora olha o tamanho desse mercado: quase 214 bilhões de dólares previstos pra 2026, com 3,7 bilhões de jogadores.",
+   "blocos": [],
+   "duracao": 7.9333
+  },
+  {
+   "fala": "E entrar nele custa caro. Um jogo grande passa dos 200 milhões de dólares só pra ser desenvolvido. Um único Call of Duty chegou a 700 milhões.",
+   "blocos": [],
+   "duracao": 7.8667
+  },
+  {
+   "fala": "Mas sempre teve quem furasse essa barreira. Stardew Valley foi feito por uma pessoa só, em mais de quatro anos, e já vendeu 41 milhões de cópias.",
+   "blocos": [],
+   "duracao": 7.1333
+  },
+  {
+   "fala": "E agora esse caminho encurtou: 40% dos profissionais de games já usam inteligência artificial generativa no trabalho. Ela não joga, nem sonha por você. Mas tira a sua ideia do papel.",
+   "blocos": [],
+   "duracao": 8.9667
+  },
+  {
+   "fala": "Cada dia que passa, quando sobram alguns minutos entre um projeto e outro, eu sento, brinco e melhoro o que no começo era apenas imaginação.",
+   "blocos": [],
+   "duracao": 6.2
+  },
+  {
+   "fala": "Quer jogar em casa? Comenta game aqui embaixo, que eu te mando a prévia.",
+   "blocos": [],
+   "duracao": 2.7667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5667
+  }
+ ],
+ "sons": [
+  {
+   "t": 1.649,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.395,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.37,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.17,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.529,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 4.549,
+   "arq": "impacto.mp3",
+   "vol": 0.25
+  },
+  {
+   "t": 8.234,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 10.462,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 10.879,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 8.84,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.612,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.412,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.224,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.024,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.702,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.502,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.239,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.039,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.031,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 22.433,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.233,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.611,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.089,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.656,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.811,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.611,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.879,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 28.111,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.958,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.758,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.618,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 33.442,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 30.698,
+   "arq": "impacto.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 32.566,
+   "arq": "impacto.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 33.466,
+   "arq": "impacto.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 36.857,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.722,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.349,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.965,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.765,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.969,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 44.833,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 44.633,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 46.328,
+   "arq": "moedas.mp3",
+   "vol": 0.18
+  },
+  {
+   "t": 49.74,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 49.61,
+   "arq": "impacto-trailer.mp3",
+   "vol": 0.25
+  },
+  {
+   "t": 51.79,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 52.775,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 54.989,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 57.7,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 58.438,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 53.567,
+   "arq": "whoosh-cine.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 58.018,
+   "arq": "whoosh-cine.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 62.363,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 66.118,
+   "arq": "moedas.mp3",
+   "vol": 0.18
+  },
+  {
+   "t": 68.666,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 78.327,
+   "arq": "moeda-game.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 77.522,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 78.069,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 79.234,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 85.196,
+   "arq": "moeda-game.mp3",
+   "vol": 0.2
+  },
+  {
+   "t": 86.5,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 82.26,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 91.739,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 93.476,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 93.276,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 94.591,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 94.391,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 89.79,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 97.999,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 97.799,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 99.666,
+   "arq": "click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 99.466,
+   "arq": "whoosh.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 103.095,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 103.115,
+   "arq": "impacto-trailer.mp3",
+   "vol": 0.22
+  },
+  {
+   "t": 103.99,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 106.737,
+   "arq": "pop.wav",
+   "vol": 0.14
+  }
+ ],
+ "fundos": [
+  {
+   "t": 0,
+   "src": "voo",
+   "ini": 0,
+   "escuro": 0.22
+  },
+  {
+   "t": 4.07,
+   "src": "leve/plasma",
+   "ini": 0.5,
+   "escuro": 0.3
+  },
+  {
+   "t": 5.333,
+   "src": "leve/costa",
+   "ini": 0,
+   "escuro": 0.36
+  },
+  {
+   "t": 11.833,
+   "src": "leve/aerea",
+   "ini": 0,
+   "escuro": 0.36
+  },
+  {
+   "t": 18.124,
+   "src": "leve/mergulho",
+   "ini": 0.6,
+   "escuro": 0.36
+  },
+  {
+   "t": 20.767,
+   "src": "leve/corre",
+   "ini": 0,
+   "escuro": 0.3
+  },
+  {
+   "t": 24.356,
+   "src": "voo",
+   "ini": 0.8,
+   "escuro": 0.25
+  },
+  {
+   "t": 24.999,
+   "src": "luz",
+   "ini": 0.4,
+   "escuro": 0.2
+  },
+  {
+   "t": 26.867,
+   "src": "fogo",
+   "ini": 0,
+   "escuro": 0.2
+  },
+  {
+   "t": 30.298,
+   "src": "plasma",
+   "ini": 0.4,
+   "escuro": 0.14
+  },
+  {
+   "t": 31.966,
+   "src": "destruir",
+   "ini": 0,
+   "escuro": 0.14
+  },
+  {
+   "t": 34.3,
+   "src": "terra",
+   "ini": 0.2,
+   "escuro": 0.16
+  },
+  {
+   "t": 40.5,
+   "src": "noite",
+   "ini": 0.4,
+   "escuro": 0.12
+  },
+  {
+   "t": 44.633,
+   "src": "leve/explosao",
+   "ini": 0.8,
+   "escuro": 0.3
+  },
+  {
+   "t": 47.633,
+   "src": "vulcao",
+   "ini": 0.5,
+   "escuro": 0.18
+  },
+  {
+   "t": 49.41,
+   "src": "dragao",
+   "ini": 5.4,
+   "escuro": 0.12
+  },
+  {
+   "t": 53.367,
+   "src": "espaco",
+   "ini": 1.3865000000000023,
+   "escuro": 0.12
+  },
+  {
+   "t": 57.18,
+   "src": "orbita",
+   "ini": 1.5,
+   "escuro": 0.06
+  },
+  {
+   "t": 58.018,
+   "src": "mergulho",
+   "ini": 0.5,
+   "escuro": 0.12
+  },
+  {
+   "t": 59.3,
+   "src": "leve/topo",
+   "ini": 0,
+   "escuro": 0.3
+  },
+  {
+   "t": 63.8,
+   "src": "leve/noite",
+   "ini": 1,
+   "escuro": 0.4
+  },
+  {
+   "t": 69.4,
+   "src": "leve/corre",
+   "ini": 0.3,
+   "escuro": 0.42
+  },
+  {
+   "t": 71.733,
+   "src": "leve/plasma",
+   "ini": 0,
+   "escuro": 0.46
+  },
+  {
+   "t": 76.754,
+   "src": "leve/destruir",
+   "ini": 0.4,
+   "escuro": 0.46
+  },
+  {
+   "t": 79.6,
+   "src": "leve/terra",
+   "ini": 0,
+   "escuro": 0.42
+  },
+  {
+   "t": 86.733,
+   "src": "leve/construir",
+   "ini": 0.8,
+   "escuro": 0.42
+  },
+  {
+   "t": 92.261,
+   "src": "leve/luz",
+   "ini": 0.2,
+   "escuro": 0.34
+  },
+  {
+   "t": 95.7,
+   "src": "topo",
+   "ini": 1.4,
+   "escuro": 0.26
+  },
+  {
+   "t": 101.9,
+   "src": "dragao",
+   "ini": 7,
+   "escuro": 0.2
+  },
+  {
+   "t": 104.667,
+   "src": "aerea",
+   "ini": 0.8,
+   "escuro": 0.28
+  }
+ ],
+ "cta": 107.57,
+ "sfx": "assets/sfx.flac"
+}

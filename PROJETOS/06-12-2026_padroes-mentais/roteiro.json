@@ -1,0 +1,2033 @@
+{
+ "titulo": "Padrões mentais",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 50.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Kahneman": "Cáneman",
+  "Dweck": "Duéque"
+ },
+ "destaques": [
+  "programa",
+  "salva",
+  "gatilho",
+  "hábito",
+  "Sistema",
+  "fixa",
+  "tudo",
+  "nada",
+  "demitido",
+  "provas",
+  "então",
+  "mito",
+  "corrige",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 400,
+   "y": 712,
+   "z": 1.25,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.35,
+   "d": 0.25,
+   "x": 590,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.9,
+   "d": 0.2,
+   "x": 420,
+   "y": 832,
+   "z": 1.16,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 1.7,
+   "d": 0.2,
+   "x": 780,
+   "y": 852,
+   "z": 1.16,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.5,
+   "d": 0.25,
+   "x": 590,
+   "y": 1062,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 3.6,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 6.138,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 7.326,
+   "d": 0.22,
+   "x": 1490,
+   "y": 1182,
+   "z": 1.16,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 8.126,
+   "d": 0.22,
+   "x": 1800,
+   "y": 1232,
+   "z": 1.1,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 8.293,
+   "d": 0.22,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 9.867,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.02,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 14.585,
+   "d": 0.25,
+   "x": 2880,
+   "y": 1112,
+   "z": 1.14,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.267,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 17.115,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 20.033,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 22.006,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2207,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 23.933,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.224,
+   "d": 0.85,
+   "x": 590,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 26.5,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 29.514,
+   "d": 0.85,
+   "x": 590,
+   "y": 3352,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 30.733,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 32.604,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 34.409,
+   "d": 0.45,
+   "x": 2710,
+   "y": 3282,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 36.059,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 3.942,
+   "d": 0.605,
+   "x": 203,
+   "y": 705,
+   "pts": [
+    [
+     203,
+     705
+    ],
+    [
+     187,
+     705
+    ],
+    [
+     179,
+     705
+    ],
+    [
+     173,
+     704
+    ],
+    [
+     168,
+     702
+    ],
+    [
+     164,
+     700
+    ],
+    [
+     160,
+     698
+    ],
+    [
+     156,
+     695
+    ],
+    [
+     152,
+     692
+    ],
+    [
+     148,
+     688
+    ],
+    [
+     145,
+     680
+    ],
+    [
+     142,
+     668
+    ],
+    [
+     140,
+     652
+    ],
+    [
+     138,
+     631
+    ],
+    [
+     136,
+     606
+    ],
+    [
+     135,
+     577
+    ],
+    [
+     135,
+     544
+    ],
+    [
+     135,
+     506
+    ],
+    [
+     135,
+     473
+    ],
+    [
+     136,
+     444
+    ],
+    [
+     138,
+     419
+    ],
+    [
+     140,
+     398
+    ],
+    [
+     142,
+     382
+    ],
+    [
+     145,
+     370
+    ],
+    [
+     148,
+     362
+    ],
+    [
+     152,
+     358
+    ],
+    [
+     168,
+     355
+    ],
+    [
+     197,
+     352
+    ],
+    [
+     239,
+     350
+    ],
+    [
+     293,
+     348
+    ],
+    [
+     360,
+     346
+    ],
+    [
+     440,
+     345
+    ],
+    [
+     532,
+     345
+    ],
+    [
+     638,
+     345
+    ],
+    [
+     732,
+     349
+    ],
+    [
+     817,
+     356
+    ],
+    [
+     892,
+     368
+    ],
+    [
+     956,
+     383
+    ],
+    [
+     1014,
+     406
+    ],
+    [
+     1064,
+     436
+    ],
+    [
+     1117,
+     485
+    ],
+    [
+     1198,
+     588
+    ]
+   ],
+   "L": 1573,
+   "lw": 4,
+   "acende": 36.959,
+   "da": 0.777
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.917,
+   "d": 0.3,
+   "x": 1502,
+   "y": 615,
+   "pts": [
+    [
+     1502,
+     615
+    ],
+    [
+     2243,
+     615
+    ]
+   ],
+   "L": 741,
+   "lw": 4,
+   "acende": 37.736,
+   "da": 0.366
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.82,
+   "d": 0.3,
+   "x": 2265,
+   "y": 921,
+   "pts": [
+    [
+     2265,
+     921
+    ],
+    [
+     2265,
+     1087
+    ]
+   ],
+   "L": 166,
+   "lw": 4,
+   "acende": 38.102,
+   "da": 0.082
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.317,
+   "d": 0.3,
+   "x": 2258,
+   "y": 1437,
+   "pts": [
+    [
+     2258,
+     1437
+    ],
+    [
+     2248,
+     1558
+    ],
+    [
+     2244,
+     1617
+    ],
+    [
+     2242,
+     1654
+    ],
+    [
+     2241,
+     1683
+    ],
+    [
+     2242,
+     1703
+    ],
+    [
+     2243,
+     1719
+    ],
+    [
+     2245,
+     1730
+    ],
+    [
+     2248,
+     1738
+    ],
+    [
+     2252,
+     1742
+    ],
+    [
+     2256,
+     1745
+    ],
+    [
+     2261,
+     1748
+    ],
+    [
+     2266,
+     1750
+    ],
+    [
+     2272,
+     1752
+    ],
+    [
+     2279,
+     1754
+    ],
+    [
+     2288,
+     1755
+    ],
+    [
+     2301,
+     1755
+    ],
+    [
+     2327,
+     1755
+    ]
+   ],
+   "L": 393,
+   "lw": 4,
+   "acende": 38.184,
+   "da": 0.194
+  },
+  {
+   "tipo": "trilho",
+   "t": 17.764,
+   "d": 0.3,
+   "x": 2655,
+   "y": 2088,
+   "pts": [
+    [
+     2655,
+     2088
+    ],
+    [
+     2617,
+     2115
+    ]
+   ],
+   "L": 47,
+   "lw": 4,
+   "acende": 38.378,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 20.083,
+   "d": 0.3,
+   "x": 2263,
+   "y": 2041,
+   "pts": [
+    [
+     2263,
+     2041
+    ],
+    [
+     1612,
+     1995
+    ]
+   ],
+   "L": 653,
+   "lw": 4,
+   "acende": 38.401,
+   "da": 0.323
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.933,
+   "d": 0.3,
+   "x": 1188,
+   "y": 1764,
+   "pts": [
+    [
+     1188,
+     1764
+    ],
+    [
+     792,
+     1755
+    ]
+   ],
+   "L": 396,
+   "lw": 4,
+   "acende": 38.724,
+   "da": 0.196
+  },
+  {
+   "tipo": "trilho",
+   "t": 28.324,
+   "d": 0.42,
+   "x": 792,
+   "y": 2040,
+   "pts": [
+    [
+     792,
+     2040
+    ],
+    [
+     882,
+     2059
+    ],
+    [
+     926,
+     2069
+    ],
+    [
+     953,
+     2075
+    ],
+    [
+     975,
+     2081
+    ],
+    [
+     990,
+     2085
+    ],
+    [
+     1002,
+     2090
+    ],
+    [
+     1012,
+     2094
+    ],
+    [
+     1018,
+     2098
+    ],
+    [
+     1022,
+     2102
+    ],
+    [
+     1025,
+     2118
+    ],
+    [
+     1028,
+     2147
+    ],
+    [
+     1030,
+     2188
+    ],
+    [
+     1032,
+     2242
+    ],
+    [
+     1034,
+     2322
+    ],
+    [
+     1035,
+     2427
+    ],
+    [
+     1035,
+     2597
+    ],
+    [
+     1035,
+     2948
+    ]
+   ],
+   "L": 1093,
+   "lw": 4,
+   "acende": 38.919,
+   "da": 0.54
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.783,
+   "d": 0.3,
+   "x": 1072,
+   "y": 2948,
+   "pts": [
+    [
+     1072,
+     2948
+    ],
+    [
+     1267,
+     2895
+    ]
+   ],
+   "L": 202,
+   "lw": 4,
+   "acende": 39.459,
+   "da": 0.1
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "tem *programa*\nrodando em você",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "foto",
+   "t": 0.2,
+   "x": 340,
+   "y": 992,
+   "src": "computador",
+   "w": 250,
+   "prop": 0.4531,
+   "px": 290,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.6,
+   "x": 870,
+   "y": 732,
+   "txt": "2º PLANO",
+   "tam": 64,
+   "rot": 9
+  },
+  {
+   "tipo": "gif",
+   "t": 0.9,
+   "x": 860,
+   "y": 1012,
+   "src": "130_raiva_boneco_surtando_no_computador",
+   "w": 320,
+   "gw": 380,
+   "gh": 377,
+   "prop": 1.008,
+   "n": 2,
+   "cols": 2,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "linha",
+   "t": 1.533,
+   "x": 610,
+   "y": 1032,
+   "pts": [
+    [
+     610,
+     1032
+    ],
+    [
+     720,
+     1122
+    ],
+    [
+     830,
+     1182
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 1.633,
+   "x": 860,
+   "y": 1202,
+   "txt": "você nem\n*abriu*",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "elipse",
+   "t": 2.25,
+   "x": 860,
+   "y": 1282,
+   "rx": 210,
+   "ry": 110,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.645,
+   "x": 360,
+   "y": 1322,
+   "txt": "SALVA ESSE",
+   "tam": 68,
+   "rot": -7
+  },
+  {
+   "tipo": "texto",
+   "t": 3.65,
+   "x": 1650,
+   "y": 432,
+   "txt": "padrão *mental*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "foto",
+   "t": 4.497,
+   "x": 1350,
+   "y": 712,
+   "src": "despertador_novo",
+   "w": 280,
+   "prop": 1.2526,
+   "px": 724,
+   "rot": -4,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.847,
+   "x": 1350,
+   "y": 902,
+   "txt": "*gatilho*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "linha",
+   "t": 5.307,
+   "x": 1530,
+   "y": 712,
+   "pts": [
+    [
+     1530,
+     712
+    ],
+    [
+     1690,
+     692
+    ],
+    [
+     1780,
+     712
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 5.507,
+   "x": 1970,
+   "y": 732,
+   "w": 360,
+   "pad": 26,
+   "tam": 34,
+   "titulo": "executa()",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "roda sozinho,",
+    "sem perguntar"
+   ]
+  },
+  {
+   "tipo": "barras",
+   "t": 7.276,
+   "x": 1650,
+   "y": 1042,
+   "dados": [
+    {
+     "r": "no automático (hábito)",
+     "v": 43,
+     "c": "vermelho",
+     "t": 7.276
+    },
+    {
+     "r": "o resto",
+     "v": 57,
+     "c": "grafite",
+     "t": 7.826
+    }
+   ],
+   "w": 900,
+   "suf": "%",
+   "tam": 52
+  },
+  {
+   "tipo": "carimbo",
+   "t": 8.126,
+   "x": 1800,
+   "y": 1442,
+   "txt": "NO AUTOMÁTICO",
+   "tam": 66,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.472,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Wood et al., 2002 · universitários, autorrelato",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 9.9167,
+   "x": 2710,
+   "y": 432,
+   "txt": "dos *livros*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "foto",
+   "t": 10.1667,
+   "x": 2420,
+   "y": 762,
+   "src": "kahneman",
+   "w": 330,
+   "prop": 1.1255,
+   "px": 924,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 10.316699999999999,
+   "x": 2420,
+   "y": 992,
+   "txt": "Kahneman",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "linha",
+   "t": 10.167,
+   "x": 2610,
+   "y": 752,
+   "pts": [
+    [
+     2610,
+     752
+    ],
+    [
+     2730,
+     732
+    ],
+    [
+     2800,
+     742
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 11.134,
+   "x": 3010,
+   "y": 752,
+   "w": 380,
+   "pad": 26,
+   "tam": 32,
+   "titulo": "Sistema 1",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "rápido, automático",
+    "Rápido e Devagar"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "t": 12.07,
+   "x": 2420,
+   "y": 1262,
+   "src": "dweck",
+   "w": 300,
+   "prop": 0.9181,
+   "px": 695,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 12.32,
+   "x": 2940,
+   "y": 1122,
+   "txt": "Dweck: mente *fixa*",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "marca",
+   "t": 13.62,
+   "x": 2940,
+   "y": 1242,
+   "antes": "",
+   "destaque": "não nasci",
+   "depois": " pra isso",
+   "modo": "marca",
+   "em": 14.434,
+   "tam": 58
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.585,
+   "x": 2960,
+   "y": 1372,
+   "txt": "TRAVOU",
+   "tam": 60,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.735,
+   "x": 2880,
+   "y": 1492,
+   "txt": "Mindset: efeito fraco em meta-análises",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 15.3167,
+   "x": 2710,
+   "y": 1577,
+   "txt": "bug: *tudo ou nada*",
+   "centro": true,
+   "tam": 90
+  },
+  {
+   "tipo": "impresso",
+   "t": 15.5667,
+   "x": 2710,
+   "y": 1882,
+   "src": "p_distorcoes.jpg",
+   "w": 700,
+   "prop": 1.9041,
+   "rot": 0,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 16.3,
+   "x": 2376,
+   "y": 2003,
+   "pts": [
+    [
+     2376,
+     2003
+    ],
+    [
+     2984,
+     1999
+    ]
+   ],
+   "cor": "#d9321f59",
+   "lw": 26,
+   "d": 0.35
+  },
+  {
+   "tipo": "linha",
+   "t": 16.7,
+   "x": 2376,
+   "y": 2027,
+   "pts": [
+    [
+     2376,
+     2027
+    ],
+    [
+     2998,
+     2023
+    ]
+   ],
+   "cor": "#d9321f59",
+   "lw": 26,
+   "d": 0.35
+  },
+  {
+   "tipo": "foto",
+   "t": 18.014,
+   "x": 2440,
+   "y": 2327,
+   "src": "lixeira",
+   "w": 330,
+   "prop": 0.603,
+   "px": 366,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 18.88,
+   "x": 2750,
+   "y": 2257,
+   "pts": [
+    [
+     2750,
+     2257
+    ],
+    [
+     2650,
+     2227
+    ],
+    [
+     2590,
+     2267
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.214,
+   "x": 2970,
+   "y": 2217,
+   "txt": "errou *1 vez*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.13,
+   "x": 2950,
+   "y": 2387,
+   "txt": "DIA DELETADO",
+   "tam": 54,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 19.447,
+   "x": 2970,
+   "y": 2567,
+   "src": "121_engracado_gato_chorando_no_computador",
+   "w": 250,
+   "gw": 380,
+   "gh": 372,
+   "prop": 1.0215,
+   "n": 3,
+   "cols": 2,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.4,
+   "x": 2480,
+   "y": 2697,
+   "txt": "Tua Saúde · terapia cognitiva",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 20.0834,
+   "x": 1650,
+   "y": 1577,
+   "txt": "bug: *catástrofe*",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "foto",
+   "t": 20.3334,
+   "x": 1400,
+   "y": 1947,
+   "src": "chefe",
+   "w": 400,
+   "prop": 1.1709,
+   "px": 548,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "conversa",
+   "t": 21.106,
+   "x": 1920,
+   "y": 1887,
+   "nome": "Chefe",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "oi",
+     "t": 21.806
+    }
+   ],
+   "w": 420
+  },
+  {
+   "tipo": "linha",
+   "t": 22.44,
+   "x": 1920,
+   "y": 2057,
+   "pts": [
+    [
+     1920,
+     2057
+    ],
+    [
+     1920,
+     2157
+    ],
+    [
+     1900,
+     2237
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.006,
+   "x": 1845,
+   "y": 2357,
+   "txt": "DEMITIDO?!",
+   "tam": 72,
+   "rot": -8
+  },
+  {
+   "tipo": "gif",
+   "t": 22.773,
+   "x": 1390,
+   "y": 2407,
+   "src": "120_engracado_guaxinim_girando",
+   "w": 340,
+   "gw": 374,
+   "gh": 360,
+   "prop": 1.0389,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "sua cabeça"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.306,
+   "x": 1650,
+   "y": 2697,
+   "txt": "irmão do bug: “ler mente”",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 23.9834,
+   "x": 590,
+   "y": 1577,
+   "txt": "atualização *1*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": 24.1834,
+   "x": 590,
+   "y": 1877,
+   "src": "lupa",
+   "w": 380,
+   "prop": 1.2624,
+   "px": 765,
+   "rot": -4,
+   "tema": true
+  },
+  {
+   "tipo": "marca",
+   "t": 24.724,
+   "x": 590,
+   "y": 2137,
+   "antes": "cheque as ",
+   "destaque": "provas",
+   "depois": "",
+   "modo": "marca",
+   "em": 25.324,
+   "tam": 84
+  },
+  {
+   "tipo": "linha",
+   "t": 25.324,
+   "x": 510,
+   "y": 2257,
+   "pts": [
+    [
+     510,
+     2257
+    ],
+    [
+     370,
+     2307
+    ],
+    [
+     340,
+     2377
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "linha",
+   "t": 25.424,
+   "x": 670,
+   "y": 2257,
+   "pts": [
+    [
+     670,
+     2257
+    ],
+    [
+     810,
+     2307
+    ],
+    [
+     840,
+     2377
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 25.524,
+   "x": 330,
+   "y": 2487,
+   "w": 380,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "a favor",
+   "ct": "azul",
+   "rot": -2,
+   "linhas": [
+    "o que é fato?"
+   ]
+  },
+  {
+   "tipo": "cartao",
+   "t": 25.691,
+   "x": 850,
+   "y": 2487,
+   "w": 380,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "contra",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "o que desmente?"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.324,
+   "x": 590,
+   "y": 2697,
+   "txt": "reestruturação cognitiva (TCC)",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 26.5501,
+   "x": 590,
+   "y": 2722,
+   "txt": "atualização *2*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "cartao",
+   "t": 26.533,
+   "x": 370,
+   "y": 2962,
+   "w": 520,
+   "pad": 30,
+   "tam": 42,
+   "titulo": "SE der 7h",
+   "ct": "azul",
+   "rot": -2,
+   "linhas": [
+    "ENTÃO calço",
+    "o tênis"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 28.694,
+   "x": 880,
+   "y": 3052,
+   "src": "tenis",
+   "w": 360,
+   "prop": 1.9669,
+   "px": 952,
+   "rot": 4,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 28.311,
+   "x": 530,
+   "y": 3152,
+   "pts": [
+    [
+     530,
+     3152
+    ],
+    [
+     630,
+     3232
+    ],
+    [
+     740,
+     3222
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 29.614,
+   "x": 350,
+   "y": 3362,
+   "txt": "e mude o\n*gatilho*",
+   "centro": true,
+   "tam": 80
+  },
+  {
+   "tipo": "linha",
+   "t": 29.858,
+   "x": 560,
+   "y": 3472,
+   "pts": [
+    [
+     560,
+     3472
+    ],
+    [
+     670,
+     3482
+    ],
+    [
+     740,
+     3482
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 30.058,
+   "x": 890,
+   "y": 3402,
+   "txt": "ambiente\n*novo*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.411,
+   "x": 590,
+   "y": 3842,
+   "txt": "exemplo nosso · Gollwitzer & Sheeran, 2006",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 30.7834,
+   "x": 1650,
+   "y": 2722,
+   "txt": "*21 dias?* mito",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "impresso",
+   "t": 31.0334,
+   "x": 1650,
+   "y": 3042,
+   "src": "p_21dias.jpg",
+   "w": 700,
+   "prop": 1.8113,
+   "rot": 0,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 32.904,
+   "x": 1802,
+   "y": 3122,
+   "pts": [
+    [
+     1802,
+     3122
+    ],
+    [
+     1908,
+     3118
+    ]
+   ],
+   "cor": "#d9321f59",
+   "lw": 34,
+   "d": 0.35
+  },
+  {
+   "tipo": "barras",
+   "t": 31.1834,
+   "x": 1650,
+   "y": 3297,
+   "dados": [
+    {
+     "r": "o mito",
+     "v": 21,
+     "c": "grafite",
+     "t": 31.183
+    },
+    {
+     "r": "o estudo (média)",
+     "v": 66,
+     "c": "vermelho",
+     "t": 32.854
+    }
+   ],
+   "w": 900,
+   "suf": " dias",
+   "tam": 56
+  },
+  {
+   "tipo": "carimbo",
+   "t": 31.616,
+   "x": 1760,
+   "y": 3372,
+   "txt": "MITO",
+   "tam": 60,
+   "rot": -9
+  },
+  {
+   "tipo": "gif",
+   "t": 33.904,
+   "x": 1360,
+   "y": 3742,
+   "src": "161_interessante_explosao_mental",
+   "w": 230,
+   "gw": 263,
+   "gh": 172,
+   "prop": 1.5291,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.404,
+   "x": 1810,
+   "y": 3732,
+   "txt": "Lally, 2009 · de 18 a 254 dias",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 34.409,
+   "x": 2710,
+   "y": 2802,
+   "txt": "qual *bug*\nvocê corrige\n*primeiro?*",
+   "centro": true,
+   "tam": 118
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.676,
+   "x": 2390,
+   "y": 3332,
+   "w": 80,
+   "h": 80,
+   "lw": 6,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 34.776,
+   "x": 2510,
+   "y": 3327,
+   "txt": "tudo ou nada",
+   "centro": false,
+   "tam": 66
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.796,
+   "x": 2390,
+   "y": 3472,
+   "w": 80,
+   "h": 80,
+   "lw": 6,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 34.896,
+   "x": 2510,
+   "y": 3467,
+   "txt": "catástrofe",
+   "centro": false,
+   "tam": 66
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.916000000000004,
+   "x": 2390,
+   "y": 3612,
+   "w": 80,
+   "h": 80,
+   "lw": 6,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 35.016000000000005,
+   "x": 2510,
+   "y": 3607,
+   "txt": "mente fixa",
+   "centro": false,
+   "tam": 66
+  },
+  {
+   "tipo": "elipse",
+   "t": 35.509,
+   "x": 2430,
+   "y": 3372,
+   "rx": 90,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 36.159,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "qual *bug* você corrige?",
+   "centro": true,
+   "tam": 210,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Tem programa rodando na sua cabeça sem você abrir. Salva esse vídeo.",
+   "blocos": [],
+   "duracao": 3.6
+  },
+  {
+   "fala": "É o padrão mental: veio o gatilho, ele executa. Num estudo, cerca de quatro em cada dez ações do dia eram hábito.",
+   "blocos": [],
+   "duracao": 6.2667
+  },
+  {
+   "fala": "Kahneman chama o modo automático de Sistema um. Dweck fala em mentalidade fixa: não nasci pra isso.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "A terapia cognitiva lista os bugs. Tudo ou nada: errou uma vez, deletou o dia.",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "Catastrofização: o chefe manda um oi e você já se vê demitido.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Pra atualizar, cheque as provas desse pensamento.",
+   "blocos": [],
+   "duracao": 2.5667
+  },
+  {
+   "fala": "Crie um comando: se der sete horas, então calço o tênis. E mude o gatilho.",
+   "blocos": [],
+   "duracao": 4.2333
+  },
+  {
+   "fala": "Vinte e um dias é mito: um estudo achou sessenta e seis, em média. Qual bug você corrige primeiro?",
+   "blocos": [],
+   "duracao": 5.3
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.2333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 0.68,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 1.1,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 2.725,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.717,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 7.276,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 7.826,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 7.426,
+   "arq": "earshot/hit.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 8.206,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 6.692,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 10.387,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.29,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 14.434,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 14.665,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 14.955,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 15.787,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 18.234,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 19.21,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 19.647,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 19.18,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 15.62,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.553,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 21.326,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 21.806,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 23.086,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 22.973,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 23.106,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 23.526,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 24.403,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 25.324,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 25.544,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 28.914,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 27.631,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 31.253,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 31.183,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 32.854,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 31.696,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 33.004,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 34.104,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 32.624,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 36.959,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 39.092,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 39259
+}

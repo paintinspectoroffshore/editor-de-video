@@ -129,3 +129,4 @@ Para rever um vídeo: `python -I 00-SISTEMA/bin/catalogar.py baixar REFERÊNCIAS
 | 96 | — | https://www.instagram.com/p/DfnfNFgz3B6/ |
 | 97 | — | https://www.instagram.com/p/Df73O4_tXR8/ |
 | 98 | — | https://www.instagram.com/p/Df5XJHQB0Ds/ |
+| 101 | — | https://www.instagram.com/p/DeiGJGDRtHj/ |

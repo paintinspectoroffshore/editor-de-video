@@ -1,0 +1,476 @@
+{
+ "titulo": "Empresa de uma pessoa só? (dossiê)",
+ "composicao": "Dossie",
+ "perfil": "@well.free",
+ "duracaoMax": 80,
+ "respiroFinal": 1.2,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.4,
+   "similarity_boost": 0.85
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.08,
+  "limiarSilencio": "-32dB",
+  "tag": [
+   "confiante",
+   "intenso"
+  ]
+ },
+ "pronuncia": {
+  "Sam Altman": "Sém Óltman",
+  "Anthropic": "Ântropic",
+  "Medvi": "Médvi",
+  "OpenAI": "open ei ai",
+  "IA": "í á"
+ },
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.08,
+ "destaques": [
+  "única",
+  "sócio",
+  "escritório",
+  "equipe",
+  "agentes",
+  "bilhão",
+  "só",
+  "2026",
+  "agora",
+  "quarto",
+  "terço",
+  "Medvi",
+  "20",
+  "401",
+  "irmão",
+  "outro",
+  "alerta",
+  "médicos",
+  "parceiros",
+  "sim",
+  "gente",
+  "multiplica",
+  "erro",
+  "você",
+  "sozinho"
+ ],
+ "cenas": [
+  {
+   "fala": "Seu próximo concorrente pode ser uma única pessoa.",
+   "duracao": 2.7333,
+   "blocos": [
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "SEU PRÓXIMO",
+      "CONCORRENTE"
+     ],
+     "em": 0,
+     "y": 420,
+     "kicker": "ARQUIVO 001 · EMPRESA DE UMA PESSOA",
+     "glitch": true,
+     "ate": "@única"
+    },
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "UMA",
+      "ÚNICA",
+      "PESSOA."
+     ],
+     "em": "@única",
+     "y": 420,
+     "vermelho": [
+      "ÚNICA"
+     ],
+     "tamanho": 170
+    },
+    {
+     "tipo": "onda",
+     "y": 1180,
+     "em": 0
+    }
+   ]
+  },
+  {
+   "fala": "Sem sócio, sem escritório, sem equipe. Só ela e um exército de agentes de IA.",
+   "duracao": 4.6333,
+   "blocos": [
+    {
+     "tipo": "ficha",
+     "cabecalho": "ORGANOGRAMA",
+     "sub": "EMPRESA NOVA · 2026",
+     "itens": [
+      {
+       "t": "SÓCIO",
+       "em": "@sócio",
+       "circuloEm": "@sócio+0.3"
+      },
+      {
+       "t": "ESCRITÓRIO",
+       "em": "@escritório",
+       "circuloEm": "@escritório+0.3"
+      },
+      {
+       "t": "EQUIPE",
+       "em": "@equipe",
+       "circuloEm": "@equipe+0.3"
+      },
+      {
+       "t": "AGENTES DE IA",
+       "em": "@exército",
+       "okEm": "@agentes",
+       "pilula": "EXÉRCITO",
+       "pilulaEm": "@agentes"
+      }
+     ],
+     "em": 0,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "fala": "Em 2024, Sam Altman, da OpenAI, revelou uma aposta entre chefes de tecnologia: quando nasce a primeira empresa de 1 bilhão de dólares com uma pessoa só?",
+   "duracao": 8.8333,
+   "blocos": [
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "A APOSTA",
+      "DOS CEOs"
+     ],
+     "em": 0,
+     "y": 420,
+     "kicker": "SAM ALTMAN · OPENAI · 2024",
+     "ate": "@primeira"
+    },
+    {
+     "tipo": "numero",
+     "kicker": "1ª EMPRESA COM 1 PESSOA",
+     "valor": 1,
+     "em": "@primeira",
+     "fonte": "FORTUNE · FEV/2024",
+     "y": 330,
+     "prefixo": "US$ ",
+     "unidade": "BILHÃO",
+     "nota": "aposta entre chefes de tecnologia"
+    }
+   ]
+  },
+  {
+   "fala": "Em 2025, o chefe da Anthropic cravou a data: 2026. Ou seja: agora.",
+   "duracao": 5.1,
+   "blocos": [
+    {
+     "tipo": "numero",
+     "kicker": "CHEFE DA ANTHROPIC CRAVOU",
+     "valor": 2026,
+     "em": "@cravou",
+     "fonte": "OFFICECHAI · MAI/2025",
+     "y": 330,
+     "unidade": "",
+     "ate": "@agora"
+    },
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "OU SEJA:",
+      "AGORA."
+     ],
+     "em": "@agora",
+     "y": 420,
+     "vermelho": [
+      "AGORA."
+     ],
+     "glitch": true,
+     "tamanho": 190
+    }
+   ]
+  },
+  {
+   "fala": "E o movimento já aparece: entre as startups novas, as de um fundador só saíram de quase um quarto, em 2019, para mais de um terço em 2025.",
+   "duracao": 7.8,
+   "blocos": [
+    {
+     "tipo": "mapa",
+     "x": 140,
+     "y": 330,
+     "w": 900,
+     "em": 0,
+     "opacidade": 0.5
+    },
+    {
+     "tipo": "numero",
+     "kicker": "STARTUPS COM 1 FUNDADOR · 2019",
+     "valor": 23,
+     "em": "@quase",
+     "fonte": "CARTA · SOLO FOUNDERS",
+     "y": 330,
+     "sufixo": ",7%",
+     "ate": "@mais"
+    },
+    {
+     "tipo": "numero",
+     "kicker": "STARTUPS COM 1 FUNDADOR · 2025*",
+     "valor": 36,
+     "em": "@mais",
+     "fonte": "CARTA · *1º SEMESTRE",
+     "y": 330,
+     "sufixo": ",3%",
+     "nota": "mais de um terço das startups novas"
+    }
+   ]
+  },
+  {
+   "fala": "O caso mais barulhento é a Medvi: começou com 20 mil dólares e, segundo o New York Times, vendeu 401 milhões de dólares no primeiro ano completo.",
+   "duracao": 8.2667,
+   "blocos": [
+    {
+     "tipo": "numero",
+     "kicker": "MEDVI · CAPITAL INICIAL",
+     "valor": 20,
+     "em": "@começou",
+     "fonte": "NYT VIA CITYBIZ · ABR/2026",
+     "y": 330,
+     "prefixo": "US$ ",
+     "unidade": "MIL",
+     "ate": "@vendeu"
+    },
+    {
+     "tipo": "numero",
+     "kicker": "VENDAS NO 1º ANO COMPLETO",
+     "valor": 401,
+     "em": "@vendeu",
+     "fonte": "NYT VIA CITYBIZ · ABR/2026",
+     "y": 330,
+     "prefixo": "US$ ",
+     "unidade": "MILHÕES"
+    }
+   ]
+  },
+  {
+   "fala": "A equipe? O fundador e o irmão.",
+   "duracao": 1.9667,
+   "blocos": [
+    {
+     "tipo": "ficha",
+     "cabecalho": "EQUIPE MEDVI",
+     "sub": "FONTE: NYT VIA IMPRENSA",
+     "itens": [
+      {
+       "t": "FUNDADOR",
+       "em": "@fundador",
+       "okEm": "@fundador+0.2"
+      },
+      {
+       "t": "O IRMÃO",
+       "em": "@irmão",
+       "okEm": "@irmão+0.2",
+       "pilula": "2 PESSOAS",
+       "pilulaEm": "@irmão+0.3"
+      }
+     ],
+     "em": 0,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "fala": "Parece perfeito? Então olha o outro lado.",
+   "duracao": 2.1667,
+   "blocos": [
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "PARECE",
+      "PERFEITO?"
+     ],
+     "em": "@parece",
+     "y": 420,
+     "ate": "@olha"
+    },
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "O OUTRO",
+      "LADO."
+     ],
+     "em": "@olha",
+     "y": 420,
+     "vermelho": [
+      "LADO."
+     ],
+     "glitch": true,
+     "tamanho": 180
+    }
+   ]
+  },
+  {
+   "fala": "A agência de saúde americana mandou um alerta por propaganda enganosa, e surgiram anúncios com médicos que pareciam não existir. A empresa culpa afiliados.",
+   "duracao": 7.4,
+   "blocos": [
+    {
+     "tipo": "ficha",
+     "cabecalho": "FICHA · MEDVI",
+     "sub": "FDA · 20/02/2026 · DRUG DISCOVERY & DEV.",
+     "itens": [
+      {
+       "t": "ALERTA DA FDA",
+       "em": "@alerta",
+       "circuloEm": "@propaganda",
+       "pilula": "PROPAGANDA ENGANOSA",
+       "pilulaEm": "@propaganda"
+      },
+      {
+       "t": "MÉDICOS QUE NÃO EXISTEM?",
+       "em": "@médicos",
+       "circuloEm": "@existir"
+      },
+      {
+       "t": "CULPA: AFILIADOS",
+       "em": "@afiliados",
+       "pilula": "VERSÃO DA EMPRESA",
+       "pilulaEm": "@afiliados"
+      }
+     ],
+     "em": 0,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "fala": "E quem cuida dos médicos, das receitas e das entregas? Empresas parceiras.",
+   "duracao": 3.7667,
+   "blocos": [
+    {
+     "tipo": "ficha",
+     "cabecalho": "QUEM FAZ O RESTO",
+     "sub": "PARCEIROS: CAREVALIDATE · OPENLOOP",
+     "itens": [
+      {
+       "t": "MÉDICOS",
+       "em": "@médicos",
+       "okEm": "@parceiras"
+      },
+      {
+       "t": "RECEITAS",
+       "em": "@receitas",
+       "okEm": "@parceiras"
+      },
+      {
+       "t": "ENTREGAS",
+       "em": "@entregas",
+       "okEm": "@parceiras",
+       "pilula": "EMPRESAS PARCEIRAS",
+       "pilulaEm": "@parceiras"
+      }
+     ],
+     "em": 0,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "fala": "Então, estamos caminhando pra isso? Sim. Mas ter um dono só não é fazer tudo sem gente.",
+   "duracao": 4.8,
+   "blocos": [
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "ESTAMOS",
+      "CAMINHANDO?"
+     ],
+     "em": 0,
+     "y": 420,
+     "ate": "@sim"
+    },
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "SIM."
+     ],
+     "em": "@sim",
+     "y": 420,
+     "vermelho": [
+      "SIM."
+     ],
+     "tamanho": 260,
+     "ate": "@mas"
+    },
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "1 DONO",
+      "≠ ZERO GENTE"
+     ],
+     "em": "@mas",
+     "y": 420,
+     "vermelho": [
+      "≠"
+     ],
+     "tamanho": 150
+    }
+   ]
+  },
+  {
+   "fala": "A inteligência artificial multiplica quem executa. Mas quando dá erro, quem responde é você.",
+   "duracao": 4.6667,
+   "blocos": [
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "A IA",
+      "MULTIPLICA."
+     ],
+     "em": "@multiplica",
+     "y": 420,
+     "ate": "@quando"
+    },
+    {
+     "tipo": "manchete",
+     "linhas": [
+      "QUEM",
+      "RESPONDE?",
+      "VOCÊ."
+     ],
+     "em": "@quando",
+     "y": 420,
+     "vermelho": [
+      "VOCÊ."
+     ],
+     "glitch": true,
+     "tamanho": 130
+    }
+   ]
+  },
+  {
+   "fala": "E você, tocaria uma empresa sozinho? Comenta aqui e segue o @well.free.",
+   "duracao": 5.7667,
+   "blocos": [
+    {
+     "tipo": "cta",
+     "linhas": [
+      "VOCÊ TOCARIA",
+      "UMA EMPRESA",
+      "SOZINHO?"
+     ],
+     "vermelho": [
+      "SOZINHO?"
+     ],
+     "pergunta": "COMENTA AQUI 👇",
+     "perguntaEm": "@comenta",
+     "usuario": "well.free",
+     "avatar": "avatar.png",
+     "perfilEm": "@segue",
+     "y": 360,
+     "em": 0
+    }
+   ],
+   "legenda": "nao"
+  }
+ ]
+}

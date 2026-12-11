@@ -1,0 +1,122 @@
+{
+  "titulo": "Vitrine de estilos: o próximo vídeo pode ser o seu",
+  "perfil": "@well.free",
+  "composicao": "Mostruario",
+  "duracaoMin": 60,
+  "duracaoMax": 160,
+  "respiroFinal": 2.6,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "i8rv83UTKnzq0PzTrxjL",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.24,
+    "pausas": 0.2,
+    "respiro": 0.14,
+    "limiarSilencio": "-34dB"
+  },
+  "pronuncia": {
+    "WhatsApp": "uátizap",
+    "TikTok": "tique tóque",
+    "combinado": "combi-nado"
+  },
+  "destaques": [],
+  "cenas": [
+    {
+      "fala": "Imagine duas pizzarias na mesma rua. Uma faz uma pizza maravilhosa, mas quase ninguém conhece.",
+      "blocos": [],
+      "duracao": 5.6333
+    },
+    {
+      "fala": "A outra aparece todos os dias no Instagram, mostrando aquele queijo derretendo, a massa saindo do forno e os clientes satisfeitos.",
+      "blocos": [],
+      "duracao": 6.9667
+    },
+    {
+      "fala": "Qual delas você acha que vai receber mais pedidos hoje?",
+      "blocos": [],
+      "duracao": 2.6667
+    },
+    {
+      "fala": "Nem sempre o melhor produto é o mais vendido. Muitas vezes, é aquele que desperta mais desejo.",
+      "blocos": [],
+      "duracao": 5.2333
+    },
+    {
+      "fala": "E isso vale para restaurantes, padarias, imobiliárias, mercados e praticamente qualquer negócio.",
+      "blocos": [],
+      "duracao": 5.4667
+    },
+    {
+      "fala": "Enquanto você está preocupado em atender seus clientes, seus concorrentes podem estar conquistando novos clientes pela internet.",
+      "blocos": [],
+      "duracao": 5.5
+    },
+    {
+      "fala": "É por isso que eu desenvolvo vídeos profissionais e personalizados para o seu negócio, utilizando inteligência artificial, criatividade e estratégias de comunicação para valorizar seus produtos e serviços.",
+      "blocos": [],
+      "duracao": 10.4
+    },
+    {
+      "fala": "Tudo isso sem precisar contratar uma grande produtora ou investir uma fortuna.",
+      "blocos": [],
+      "duracao": 3.9333
+    },
+    {
+      "fala": "Funciona assim: você me envia uma mensagem pelo link abaixo, informa qual é o seu negócio, quantos vídeos deseja produzir e qual resultado pretende alcançar.",
+      "blocos": [],
+      "duracao": 7.8667
+    },
+    {
+      "fala": "Eu preparo uma proposta personalizada com os valores e o prazo de entrega.",
+      "blocos": [],
+      "duracao": 3.9333
+    },
+    {
+      "fala": "Confie em mim, os valores são extremamente interessantes!",
+      "blocos": [],
+      "duracao": 3.2333
+    },
+    {
+      "fala": "Após sua aprovação, apresento os estilos de vídeo mais interessantes para o seu segmento. Se você já tiver alguma referência ou ideia, podemos utilizá-la também.",
+      "blocos": [],
+      "duracao": 7.5667
+    },
+    {
+      "fala": "A partir daí, cuido da criação, do roteiro, caso você não tenha, da edição e da produção.",
+      "blocos": [],
+      "duracao": 5.0
+    },
+    {
+      "fala": "Dentro do prazo combinado você recebe seus vídeos prontos para publicar no Instagram, WhatsApp, TikTok ou utilizar em campanhas publicitárias.",
+      "blocos": [],
+      "duracao": 7.2667
+    },
+    {
+      "fala": "Você cuida do seu negócio. Eu cuido de transformar seus produtos e serviços em conteúdos que despertam desejo, valorizam sua marca e ajudam a conquistar novos clientes.",
+      "blocos": [],
+      "duracao": 8.6333
+    },
+    {
+      "fala": "Afinal, de que adianta ter um excelente produto se poucas pessoas sabem que ele existe?",
+      "blocos": [],
+      "duracao": 4.4667
+    },
+    {
+      "fala": "Clique no link, fale comigo pelo WhatsApp e solicite seu orçamento.",
+      "blocos": [],
+      "duracao": 3.7
+    },
+    {
+      "fala": "O próximo vídeo que vai despertar a atenção dos seus clientes pode ser o seu.",
+      "blocos": [],
+      "duracao": 6.1667
+    }
+  ]
+}

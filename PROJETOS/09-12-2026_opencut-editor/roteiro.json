@@ -1,0 +1,902 @@
+{
+ "titulo": "A alternativa aberta ao CapCut",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "OpenCut": "Ópen Cút",
+  "CapCut": "Cép Cút",
+  "GitHub": "Guít rãb"
+ },
+ "destaques": [
+  "CapCut",
+  "assinatura",
+  "100",
+  "mil",
+  "OpenCut",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1,
+   "i": 0
+  },
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.9,
+   "d": 0.2,
+   "x": 390,
+   "y": 932,
+   "z": 1.2,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 1.7,
+   "d": 0.2,
+   "x": 790,
+   "y": 1032,
+   "z": 1.2,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.5,
+   "d": 0.3,
+   "x": 590,
+   "y": 992,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 4.767,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 6.267,
+   "d": 0.5,
+   "x": 1790,
+   "y": 952,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 7.667,
+   "d": 0.5,
+   "x": 1500,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 8.467,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 9.533,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 9.541,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 11.033,
+   "d": 0.5,
+   "x": 2570,
+   "y": 952,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.433,
+   "d": 0.5,
+   "x": 2860,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.3,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 16.8,
+   "d": 0.5,
+   "x": 2850,
+   "y": 2097,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 18.2,
+   "d": 0.5,
+   "x": 2560,
+   "y": 2197,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 18.904,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 20.667,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 22.167,
+   "d": 0.5,
+   "x": 1510,
+   "y": 2097,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 23.567,
+   "d": 0.5,
+   "x": 1800,
+   "y": 2197,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.166800000000002,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "editar *sem* assinatura",
+   "centro": true,
+   "tam": 81,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.2,
+   "x": 590,
+   "y": 817,
+   "src": "p_repo.jpg",
+   "w": 700,
+   "prop": 1.466,
+   "rot": -1
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.1,
+   "x": 810,
+   "y": 1122,
+   "txt": "ABERTO",
+   "tam": 64,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.869,
+   "x": 830,
+   "y": 1292,
+   "txt": "OpenCut",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "linha",
+   "t": 1.4,
+   "x": 820,
+   "y": 1187,
+   "pts": [
+    [
+     820,
+     1187
+    ],
+    [
+     825,
+     1227
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "gif",
+   "t": 3.503,
+   "x": 370,
+   "y": 1292,
+   "src": "243_e_cara_de_dinheiro",
+   "w": 290,
+   "gw": 240,
+   "gh": 240,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": true,
+   "rot": -2,
+   "topo": "assinatura cara"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.2,
+   "x": 590,
+   "y": 1457,
+   "txt": "GitHub · OpenCut-app/OpenCut",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 4.8167,
+   "x": 1650,
+   "y": 422,
+   "txt": "o *OpenCut*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 5.1167,
+   "x": 1650,
+   "y": 802,
+   "src": "og.jpg",
+   "w": 640,
+   "prop": 2.0,
+   "rot": 1
+  },
+  {
+   "tipo": "linha",
+   "t": 5.621,
+   "x": 1650,
+   "y": 972,
+   "pts": [
+    [
+     1650,
+     972
+    ],
+    [
+     1650,
+     1032
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 5.621,
+   "x": 1650,
+   "y": 1042,
+   "txt": "editor de vídeo\nno *navegador*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "gif",
+   "t": 8.567,
+   "x": 1650,
+   "y": 1372,
+   "src": "118_engracado_sapo_colorido_gritando",
+   "w": 240,
+   "gw": 380,
+   "gh": 280,
+   "prop": 1.3571,
+   "n": 27,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "marca d'água?"
+  },
+  {
+   "tipo": "texto",
+   "t": 6.021,
+   "x": 1650,
+   "y": 1457,
+   "txt": "cartão do repositório no GitHub",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 9.583400000000001,
+   "x": 2710,
+   "y": 422,
+   "txt": "como *funciona*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.8834,
+   "x": 2710,
+   "y": 742,
+   "src": "p_site.jpg",
+   "w": 560,
+   "prop": 1.5005,
+   "rot": -1
+  },
+  {
+   "tipo": "traco",
+   "t": 9.741,
+   "x": 2350,
+   "y": 1082,
+   "src": "seta",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 9.940999999999999,
+   "x": 2350,
+   "y": 1182,
+   "txt": "cortar",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 10.356,
+   "x": 2710,
+   "y": 1082,
+   "src": "chip",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.556,
+   "x": 2710,
+   "y": 1182,
+   "txt": "juntar",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 10.256,
+   "x": 2440,
+   "y": 1082,
+   "pts": [
+    [
+     2440,
+     1082
+    ],
+    [
+     2615,
+     1082
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "traco",
+   "t": 11.568,
+   "x": 3070,
+   "y": 1082,
+   "src": "cerebro",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.767999999999999,
+   "x": 3070,
+   "y": 1182,
+   "txt": "texto",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 11.468,
+   "x": 2800,
+   "y": 1082,
+   "pts": [
+    [
+     2800,
+     1082
+    ],
+    [
+     2975,
+     1082
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.454,
+   "x": 2710,
+   "y": 1372,
+   "txt": "grátis · em desenvolvimento",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 14.854,
+   "x": 2710,
+   "y": 1457,
+   "txt": "site oficial · opencut.app",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 15.350100000000001,
+   "x": 2710,
+   "y": 1567,
+   "txt": "código *aberto*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 17.438,
+   "x": 2710,
+   "y": 1767,
+   "valor": 100129,
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.8
+  },
+  {
+   "tipo": "elipse",
+   "t": 18.438,
+   "x": 2710,
+   "y": 1852.0,
+   "rx": 364.40000000000003,
+   "ry": 113.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 17.538,
+   "x": 2710,
+   "y": 2005.0,
+   "txt": "estrelas no *GitHub*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "linha",
+   "t": 18.804,
+   "x": 2460,
+   "y": 2045.0,
+   "pts": [
+    [
+     2460,
+     2045.0
+    ],
+    [
+     2460,
+     2090.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.104,
+   "x": 2460,
+   "y": 2145.0,
+   "txt": "MIT · código aberto",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.504,
+   "x": 2460,
+   "y": 2245.0,
+   "txt": "10.053 forks",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.804,
+   "x": 2460,
+   "y": 2345.0,
+   "txt": "desde 2025",
+   "tam": 40,
+   "rot": -1,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "gif",
+   "t": 18.038,
+   "x": 2960,
+   "y": 2295.0,
+   "src": "161_interessante_explosao_mental",
+   "w": 320,
+   "gw": 263,
+   "gh": 172,
+   "prop": 1.5291,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "cem mil estrelas"
+  },
+  {
+   "tipo": "texto",
+   "t": 17.938,
+   "x": 2710,
+   "y": 2602,
+   "txt": "GitHub · API · 09/12/2026",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 20.716800000000003,
+   "x": 1650,
+   "y": 1567,
+   "txt": "e você?",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 21.016800000000003,
+   "x": 1650,
+   "y": 1737,
+   "txt": "você trocaria\no seu *editor*?",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "gif",
+   "t": 21.452,
+   "x": 1650,
+   "y": 2127,
+   "src": "195_rindo_jogador_fazendo_careta",
+   "w": 380,
+   "gw": 320,
+   "gh": 240,
+   "prop": 1.3333,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": -1,
+   "topo": "trocaria?"
+  },
+  {
+   "tipo": "linha",
+   "t": 22.99,
+   "x": 1650,
+   "y": 2337,
+   "pts": [
+    [
+     1650,
+     2337
+    ],
+    [
+     1650,
+     2427
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.29,
+   "x": 1650,
+   "y": 2537,
+   "txt": "COMENTA OPENCUT",
+   "tam": 68,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 25.266800000000003,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "editor *aberto*",
+   "centro": true,
+   "tam": 230,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Editar vídeo sem pagar assinatura nem marca d'água? Esse projeto quer ser o CapCut aberto.",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "O OpenCut é um editor de vídeo de código aberto, que roda no navegador e promete privacidade.",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "Você corta, junta os clipes e coloca texto na linha do tempo. Mas atenção: o projeto ainda está em desenvolvimento.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "É licença MIT e já tem mais de cem mil estrelas no GitHub, mesmo sendo novo, de dois mil e vinte e cinco.",
+   "blocos": [],
+   "duracao": 5.3667
+  },
+  {
+   "fala": "Você trocaria o seu editor por um de código aberto? Comenta OPENCUT que eu te envio o link no direct.",
+   "blocos": [],
+   "duracao": 4.6
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.8667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.18,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 2.089,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 3.703,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 5.337,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.767,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 5.621,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 10.103,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 14.674,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 9.741,
+   "arq": "earshot/tick.wav",
+   "vol": 0.12,
+   "dur": 0.3
+  },
+  {
+   "t": 17.438,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 19.324,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.724,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.024,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 18.238,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 21.652,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 23.37,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 23.29,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  }
+ ],
+ "cta": 28.137,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 28366
+}

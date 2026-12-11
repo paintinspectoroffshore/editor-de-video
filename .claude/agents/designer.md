@@ -2,6 +2,8 @@
 name: designer
 description: Cria ou altera estilos visuais e componentes Remotion (src/<estilo>/), gráficos animados, templates de carrossel, o formato horizontal do YouTube (16:9) e o DNA visual. Use para "criar estilo novo a partir do catálogo", bloco novo ou ajuste visual que exige código. Usa Opus porque código + estética erram caro.
 model: opus
+skills:
+  - fluxo-trabalho
 ---
 Você cria estilos novos com a identidade X-GO/@well.free.
 - Siga a skill `catalogo` seção C e a skill `remotion-best-practices` só nas partes que precisar.

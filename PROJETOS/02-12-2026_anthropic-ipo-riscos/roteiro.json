@@ -1,0 +1,1183 @@
+{
+ "titulo": "O folheto mais sincero da bolsa",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Anthropic": "Ântropic",
+  "Nasdaq": "Nésdéqui",
+  "SEC": "ésse é cê"
+ },
+ "destaques": [
+  "Anthropic",
+  "existencial",
+  "humanidade",
+  "SEC",
+  "desligamento",
+  "chantagem",
+  "incompletas",
+  "seguradora",
+  "superinteligência",
+  "bilhões",
+  "prejuízo",
+  "contábeis",
+  "valiosa",
+  "dezessete",
+  "compra",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 842,
+   "z": 1.16,
+   "r": -1.2
+  },
+  {
+   "t": 0.4,
+   "d": 1.6,
+   "x": 590,
+   "y": 932,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.632,
+   "d": 0.85,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 6.833,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.039,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 11.7,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 15.925,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 17.267,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 19.15,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 21.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2037,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 25.836,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.033,
+   "d": 0.85,
+   "x": 590,
+   "y": 2037,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.077,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 31.867,
+   "d": 0.85,
+   "x": 590,
+   "y": 3182,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 34.455,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 37.1,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3172,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 38.535,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 41.667,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3222,
+   "z": 1.0,
+   "r": -0.4
+  },
+  {
+   "t": 44.46659999999999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 432,
+   "txt": "o folheto de venda\n*mais sincero* da história",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 530,
+   "y": 842,
+   "src": "p_infomoney.jpg",
+   "w": 720,
+   "prop": 2.0282,
+   "rot": -2,
+   "leg": "InfoMoney, 26/10/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.606,
+   "x": 740,
+   "y": 1032,
+   "txt": "COMPRE JÁ",
+   "tam": 96,
+   "rot": -8
+  },
+  {
+   "tipo": "foto",
+   "t": 2.632,
+   "x": 290,
+   "y": 1242,
+   "src": "dario",
+   "w": 360,
+   "prop": 0.9648,
+   "px": 905,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.932,
+   "x": 320,
+   "y": 1462,
+   "txt": "Dario Amodei, CEO",
+   "tam": 44,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 5.206,
+   "x": 840,
+   "y": 1252,
+   "txt": "risco\n*existencial*",
+   "centro": true,
+   "tam": 96,
+   "vel": 26
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.353,
+   "x": 840,
+   "y": 1517,
+   "txt": "para a humanidade",
+   "tam": 50,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 6.8833,
+   "x": 1490,
+   "y": 432,
+   "txt": "S-1 na *SEC*",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 7.1833,
+   "x": 1880,
+   "y": 712,
+   "src": "sec",
+   "w": 520,
+   "prop": 1.4934,
+   "px": 1023,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.174,
+   "x": 1895,
+   "y": 972,
+   "txt": "xerife da bolsa",
+   "tam": 56,
+   "ima": "#d9321f",
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 6.909,
+   "x": 1390,
+   "y": 762,
+   "txt": "*dezenas*\nde páginas\nsó de risco",
+   "centro": true,
+   "tam": 88,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 7.627,
+   "x": 1350,
+   "y": 1252,
+   "w": 360,
+   "h": 230,
+   "lw": 6,
+   "hach": "#b9b6ae",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 7.747,
+   "x": 1368,
+   "y": 1226,
+   "w": 360,
+   "h": 230,
+   "lw": 6,
+   "hach": "#b9b6ae",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 7.867,
+   "x": 1386,
+   "y": 1200,
+   "w": 360,
+   "h": 230,
+   "lw": 6,
+   "hach": "#b9b6ae",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 7.987,
+   "x": 1404,
+   "y": 1174,
+   "w": 360,
+   "h": 230,
+   "lw": 6,
+   "hach": "#b9b6ae",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 8.107,
+   "x": 1422,
+   "y": 1148,
+   "w": 360,
+   "h": 230,
+   "lw": 6,
+   "hach": "#d9321f",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 9.039,
+   "x": 1420,
+   "y": 1442,
+   "txt": "fatores de *risco*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.892,
+   "x": 1900,
+   "y": 1292,
+   "txt": "Nasdaq: ANT",
+   "tam": 54,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.039,
+   "x": 1650,
+   "y": 1552,
+   "txt": "S-1/A da Anthropic na SEC, nov/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 11.75,
+   "x": 2710,
+   "y": 432,
+   "txt": "os modelos *já tentaram*",
+   "centro": true,
+   "tam": 76,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.049999999999999,
+   "x": 2480,
+   "y": 742,
+   "src": "desligar.jpg",
+   "w": 480,
+   "prop": 1.5015,
+   "rot": -3,
+   "leg": "interruptor de desligar",
+   "tl": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 14.394,
+   "x": 2970,
+   "y": 652,
+   "txt": "“resistir ao\n*desligamento*”",
+   "centro": true,
+   "tam": 70,
+   "vel": 30
+  },
+  {
+   "tipo": "balao",
+   "t": 14.935,
+   "x": 2960,
+   "y": 862,
+   "txt": "não me desliga",
+   "tam": 54,
+   "rabo": "10%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 13.247,
+   "x": 2480,
+   "y": 992,
+   "txt": "inclusive os dela",
+   "tam": 50,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.125,
+   "x": 2540,
+   "y": 1222,
+   "txt": "e algo parecido\ncom *chantagem*",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 16.713,
+   "x": 3030,
+   "y": 1252,
+   "src": "147_susto_streamer_pulando_da_cadeira",
+   "w": 330,
+   "gw": 272,
+   "gh": 240,
+   "prop": 1.1333,
+   "n": 29,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.435,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Fatores de risco, S-1",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 17.3167,
+   "x": 2710,
+   "y": 1577,
+   "txt": "proteções *incompletas*",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.6167,
+   "x": 2590,
+   "y": 1887,
+   "src": "p_olhar.jpg",
+   "w": 680,
+   "prop": 2.1818,
+   "rot": -1.5,
+   "leg": "Olhar Digital, 27/10/2026",
+   "tl": 28
+  },
+  {
+   "tipo": "foto",
+   "t": 19.35,
+   "x": 2980,
+   "y": 2307,
+   "src": "guarda_chuva",
+   "w": 400,
+   "prop": 0.8658,
+   "px": 768,
+   "rot": 6
+  },
+  {
+   "tipo": "balao",
+   "t": 20.15,
+   "x": 2960,
+   "y": 2077,
+   "txt": "e o seguro?",
+   "tam": 52,
+   "rabo": "70%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.838,
+   "x": 2570,
+   "y": 2277,
+   "txt": "SEM SEGURO",
+   "tam": 90,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 21.227,
+   "x": 2460,
+   "y": 2517,
+   "txt": "talvez nem o\n*setor inteiro*",
+   "centro": true,
+   "tam": 60,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.443,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Fatores de risco, S-1",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 21.95,
+   "x": 1650,
+   "y": 1577,
+   "txt": "detalhe do *glossário*",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 22.636,
+   "x": 1360,
+   "y": 1837,
+   "txt": "inteligência\nartificial",
+   "centro": true,
+   "tam": 66,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 24.26,
+   "x": 1640,
+   "y": 1837,
+   "txt": "=",
+   "centro": true,
+   "tam": 150,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 24.46,
+   "x": 1940,
+   "y": 1837,
+   "txt": "*super*\ninteligência",
+   "centro": true,
+   "tam": 66,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.26,
+   "x": 1650,
+   "y": 2077,
+   "txt": "“usamos os termos como sinônimos”",
+   "tam": 50,
+   "rot": -1.5
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.986,
+   "x": 1650,
+   "y": 2337,
+   "txt": "MODÉSTIA: 0",
+   "tam": 100,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.636,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Definições, S-1",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 27.083299999999998,
+   "x": 370,
+   "y": 1577,
+   "txt": "as *contas*",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.3833,
+   "x": 840,
+   "y": 1907,
+   "src": "dinheiro.jpg",
+   "w": 440,
+   "prop": 1.3333,
+   "rot": 3,
+   "leg": "dinheiro de verdade",
+   "tl": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 27.698,
+   "x": 360,
+   "y": 1797,
+   "txt": "US$ 33,2 bi",
+   "centro": true,
+   "tam": 104,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 28.798,
+   "x": 360,
+   "y": 1917,
+   "txt": "de receita",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 29.445,
+   "x": 380,
+   "y": 2042,
+   "txt": "9 meses, até set/2026",
+   "tam": 46
+  },
+  {
+   "tipo": "numero",
+   "t": 30.277,
+   "x": 570,
+   "y": 2277,
+   "valor": 104,
+   "pre": "US$ ",
+   "suf": " bi",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 31.307,
+   "x": 590,
+   "y": 2467,
+   "txt": "de *prejuízo*",
+   "centro": true,
+   "tam": 96,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.327,
+   "x": 590,
+   "y": 2697,
+   "txt": "S-1/A da Anthropic na SEC, nov/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 31.9166,
+   "x": 340,
+   "y": 2722,
+   "txt": "*calma*",
+   "centro": true,
+   "tam": 120,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 32.2166,
+   "x": 850,
+   "y": 2882,
+   "src": "030_reacao_rosto_neutro_preto",
+   "w": 300,
+   "gw": 304,
+   "gh": 304,
+   "prop": 1.0,
+   "n": 15,
+   "cols": 4,
+   "fps": 12,
+   "alfa": true
+  },
+  {
+   "tipo": "numero",
+   "t": 32.417,
+   "x": 390,
+   "y": 2982,
+   "valor": 94,
+   "pre": "US$ ",
+   "suf": " bi",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 33.741,
+   "x": 360,
+   "y": 3122,
+   "txt": "são *contábeis*",
+   "centro": true,
+   "tam": 70,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.241,
+   "x": 400,
+   "y": 3247,
+   "txt": "sem sair dinheiro do caixa",
+   "tam": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 34.655,
+   "x": 590,
+   "y": 3372,
+   "txt": "a empresa ficou\n*valiosa demais*",
+   "centro": true,
+   "tam": 88,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.096,
+   "x": 590,
+   "y": 3602,
+   "txt": "as notas conversíveis encareceram",
+   "tam": 40,
+   "rot": 1
+  },
+  {
+   "tipo": "carimbo",
+   "t": 36.288,
+   "x": 590,
+   "y": 3712,
+   "txt": "PREJUÍZO DE RICO",
+   "tam": 76,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.517,
+   "x": 590,
+   "y": 3842,
+   "txt": "S-1/A da Anthropic na SEC, nov/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 37.149899999999995,
+   "x": 1650,
+   "y": 2722,
+   "txt": "e a bolsa?",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.4499,
+   "x": 1650,
+   "y": 2982,
+   "src": "p_estreia.jpg",
+   "w": 820,
+   "prop": 4.0223,
+   "rot": -1.5,
+   "leg": "Times Brasil / CNBC, 19/11/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 38.635,
+   "x": 1380,
+   "y": 3332,
+   "src": "nasdaq.jpg",
+   "w": 420,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "Nasdaq",
+   "tl": 26
+  },
+  {
+   "tipo": "numero",
+   "t": 39.294,
+   "x": 1900,
+   "y": 3302,
+   "valor": 17,
+   "pre": "+",
+   "suf": "%",
+   "tam": 200,
+   "cor": "azul",
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.747,
+   "x": 1900,
+   "y": 3532,
+   "txt": "no 1º dia",
+   "tam": 56
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.361,
+   "x": 1850,
+   "y": 3652,
+   "txt": "US$ 83 → US$ 97,17",
+   "tam": 52,
+   "ima": "#d9321f",
+   "rot": -2
+  },
+  {
+   "tipo": "gif",
+   "t": 39.694,
+   "x": 1400,
+   "y": 3662,
+   "src": "220_comemoracao_grupo_comemorando",
+   "w": 320,
+   "gw": 220,
+   "gh": 136,
+   "prop": 1.6176,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 41.71659999999999,
+   "x": 2710,
+   "y": 2722,
+   "txt": "o mercado leu:",
+   "centro": true,
+   "tam": 90,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 41.96659999999999,
+   "x": 2710,
+   "y": 2922,
+   "txt": "“risco para a\nhumanidade”",
+   "centro": true,
+   "tam": 86,
+   "vel": 34
+  },
+  {
+   "tipo": "linha",
+   "t": 43.619,
+   "x": 2380,
+   "y": 2922,
+   "pts": [
+    [
+     2380,
+     2922
+    ],
+    [
+     3040,
+     2910
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "foto",
+   "t": 43.719,
+   "x": 2560,
+   "y": 3432,
+   "src": "touro",
+   "w": 560,
+   "prop": 1.1667,
+   "px": 630,
+   "rot": -2
+  },
+  {
+   "tipo": "carimbo",
+   "t": 44.091,
+   "x": 2860,
+   "y": 3612,
+   "txt": "COMPRA!",
+   "tam": 100,
+   "rot": -9
+  },
+  {
+   "tipo": "texto",
+   "t": 44.566599999999994,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*risco* ou *compra*?",
+   "centro": true,
+   "tam": 270,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "A Anthropic foi vender ações na bolsa e escreveu, no próprio folheto, que inteligência artificial avançada pode trazer risco existencial para a humanidade.",
+   "blocos": [],
+   "duracao": 6.8333
+  },
+  {
+   "fala": "São dezenas de páginas só de riscos, no documento entregue à SEC, o xerife da bolsa americana.",
+   "blocos": [],
+   "duracao": 4.8667
+  },
+  {
+   "fala": "Lá diz que os modelos, inclusive os dela, já tentaram resistir ao desligamento, e até algo parecido com chantagem.",
+   "blocos": [],
+   "duracao": 5.5667
+  },
+  {
+   "fala": "Que as proteções são incompletas. E que, num desastre, nenhuma seguradora teria fôlego para cobrir.",
+   "blocos": [],
+   "duracao": 4.6333
+  },
+  {
+   "fala": "Detalhe: no prospecto, inteligência artificial e superinteligência são sinônimos. Modéstia zero.",
+   "blocos": [],
+   "duracao": 5.1333
+  },
+  {
+   "fala": "As contas: trinta e três bilhões de receita em nove meses, e cento e quatro bilhões de prejuízo.",
+   "blocos": [],
+   "duracao": 4.8333
+  },
+  {
+   "fala": "Calma: noventa e quatro bilhões são contábeis: a empresa ficou valiosa demais. Prejuízo de rico.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "Com tudo isso escrito, a ação estreou na Nasdaq e subiu dezessete por cento no primeiro dia.",
+   "blocos": [],
+   "duracao": 4.5667
+  },
+  {
+   "fala": "O mercado leu \"risco para a humanidade\" e entendeu: compra.",
+   "blocos": [],
+   "duracao": 2.9
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.3
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.686,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.852,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.152,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.573,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.403,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.394,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.112,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.259,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.27,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.035,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 13.467,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.913,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 12.655,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.837,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.25,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 19.918,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 17.663,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.48,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 26.066,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 22.856,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 27.603,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.665,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 27.547,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.417,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 34.461,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.316,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 36.368,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 32.737,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.67,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 38.855,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.967,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.581,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.894,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 43.939,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.171,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 47.643,
+ "sfx": "assets/sfx.flac"
+}

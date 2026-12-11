@@ -1,0 +1,22 @@
+# idioma: pt (1.00)
+[  0.0-  4.6] Matrix escondeu a resposta do filme inteiro numa placa de cozinha.
+[  4.6-  9.0] Lembra quando Nioh vai visitar o oráculo, a mulher que todos procuram para saber se
+[  9.0- 10.5] ele é o escolhido?
+[ 10.5- 17.1] Na cozinha dela, acima da porta, existe uma placa em latim, Temet Nosse, conhece-te a
+[ 17.1- 18.1] ti mesmo.
+[ 18.1- 24.1] A mesma frase que os gregos gravaram na entrada de um templo há mais de 2500 anos.
+[ 24.1- 26.4] E essa não é a única pista.
+[ 26.4- 30.6] Na sala de espera, um menino entorta uma colher com a mente e ensina.
+[ 30.6- 33.8] Não é a colher que entorte, é você.
+[ 33.8- 38.6] Depois, o oráculo explica que ninguém pode te dizer que você é o escolhido.
+[ 38.6- 42.2] É como estar apaixonado, você simplesmente sabe.
+[ 42.2- 46.4] Mesmo assim, ela diz a Nioh que ele não é, e ele acredita.
+[ 46.4- 49.2] Só no fim do filme, Nioh descobre que era.
+[ 49.2- 52.9] Ele só precisava parar de esperar que alguém confirmasse.
+[ 52.9- 55.0] E quantas vezes a gente faz o mesmo?
+[ 55.1- 60.2] Espero chefe aprovar, a família concordar, alguém dizer que você é capaz.
+[ 60.2- 64.5] Da próxima vez, antes de pedir uma opinião, pergunto a primeiro para você.
+[ 64.5- 66.5] O que eu já sei sobre isso?
+[ 66.5- 69.2] A resposta nunca esteve na colher.
+[ 69.2- 70.2] Nem o oráculo.
+[ 70.2- 71.6] Sempre esteve em você.

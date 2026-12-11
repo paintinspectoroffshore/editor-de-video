@@ -1,0 +1,79 @@
+{
+ "slug": "custo-afundado",
+ "titulo": "Por que a gente insiste no erro",
+ "relacionado": "paradoxo-escolha",
+ "destaques": "custo afundado Concorde 1985 insistir",
+ "pronuncia": "Concorde=Concórd",
+ "falas": [
+  "Por que a gente continua num filme ruim só porque já pagou o ingresso?",
+  "Isso se chama falácia do custo afundado: o que já foi gasto não volta.",
+  "O exemplo clássico é o Concorde: Inglaterra e França seguiram pagando mesmo vendo o prejuízo.",
+  "Em mil novecentos e oitenta e cinco, dois pesquisadores mostraram que a gente decide assim até com ingresso.",
+  "A pergunta certa não é quanto já gastei, e sim: começaria isso hoje?"
+ ],
+ "cenas": [
+  {
+   "t": "filme *ruim*, já paguei",
+   "tam": 86,
+   "img": "i0.jpg",
+   "leg": "cinema",
+   "gif": "183_rindo_homem_segurando_o_riso",
+   "gt": "já paguei, vou até o fim",
+   "A": "fico até o *fim*",
+   "car": "JÁ PAGUEI"
+  },
+  {
+   "t": "o *custo afundado*",
+   "num": {
+    "v": "R$ 0"
+   },
+   "nl": "é o que *volta*",
+   "gif": "232_trabalho_erros_aconteceram",
+   "gt": "dinheiro foi embora",
+   "C": "o gasto já *foi*",
+   "cota": "o que importa é o futuro",
+   "ancs": {
+    "num": 0.5,
+    "cota": 0.65,
+    "C": 0.8,
+    "gif": 0.9
+   }
+  },
+  {
+   "t": "o caso *Concorde*",
+   "img": "i2.jpg",
+   "leg": "Concorde",
+   "gif": "152_dor_desenho_caido_no_chao",
+   "gt": "prejuízo certo",
+   "B": "França e\nInglaterra\n*insistiram*",
+   "C": "mesmo no prejuízo"
+  },
+  {
+   "t": "estudo de *1985*",
+   "img": "i3.jpg",
+   "leg": "ingresso de teatro",
+   "gif": "122_engracado_homem_rindo_para_o_alto",
+   "gt": "valeu o ingresso",
+   "A": "Arkes e Blumer\ntestaram *ingressos*",
+   "car": "1985"
+  },
+  {
+   "t": "comece do *zero*",
+   "gif": "162_interessante_heroi_pensativo",
+   "gt": "começaria hoje?",
+   "gw": 340,
+   "B": "começaria\n*hoje*?"
+  }
+ ],
+ "revela": "*começaria* hoje?",
+ "legenda": "Por que a gente continua num filme ruim só porque já pagou o ingresso? É a falácia do custo afundado: o que já foi gasto não volta. O Concorde é o caso clássico, e em 1985 dois pesquisadores mostraram o mesmo efeito com ingressos de teatro.\n\nA pergunta certa: eu começaria isso hoje?\n\n#custoafundado #decisoes #economiacomportamental #psicologia #curiosidades",
+ "fontes": [
+  "Arkes & Blumer, \"The Psychology of Sunk Cost\", Organizational Behavior and Human Decision Processes, 1985.",
+  "Concorde: projeto franco-britânico mantido apesar do prejuízo; Britannica."
+ ],
+ "q": {
+  "i0": "cinema seats empty",
+  "i2": "Concorde aircraft",
+  "i3": "theater tickets"
+ }
+}

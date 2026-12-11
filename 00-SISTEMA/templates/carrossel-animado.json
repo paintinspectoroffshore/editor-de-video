@@ -1,0 +1,70 @@
+{
+  "composicao": "CarrosselQuadro",
+  "paginas": [
+    {
+      "dur": 9, "layout": "estrela", "inicio": 0.7, "passo": 0.8,
+      "kicker": "PROJETO DO GITHUB · IMMICH",
+      "titulo": "Seu próprio *Google Fotos*",
+      "sub": "Rodando no seu PC. *Sem mensalidade.*",
+      "fonte": "github.com/immich-app/immich",
+      "nos": [
+        { "img": "immich-logo.png", "txt": "Immich", "sub": "app de fotos\nde código aberto", "tag": "APP", "fala": "Esse é o *Immich*." },
+        { "ico": "Smartphone", "txt": "Backup automático", "sub": "do celular, sozinho", "fala": "Faz *backup* do celular sozinho." },
+        { "ico": "ScanFace", "txt": "Acha rostos", "sub": "separa por pessoa", "fala": "Reconhece *rostos*." },
+        { "ico": "Search", "txt": "Busca por texto", "sub": "“praia com cachorro”", "cor": "vermelho", "fala": "Busca: *“praia com cachorro”*." },
+        { "ico": "MapPin", "txt": "Mapa das fotos", "sub": "onde cada uma\nfoi tirada", "fala": "E mostra tudo no *mapa*." }
+      ],
+      "gifs": [ { "src": "018_reacao_mulher_surpresa", "x": 540, "y": 975, "w": 250, "t": 5.2, "rot": -2, "leg": "o Google vendo isso", "gw": 380, "gh": 214, "n": 36, "cols": 5, "fps": 12 } ],
+      "legendas": [ { "t": 6.0, "txt": "Igual ao Google Fotos, só que *seu*." } ]
+    },
+    {
+      "dur": 9, "layout": "grade", "cols": 2, "inicio": 0.6, "passo": 0.7,
+      "kicker": "OS NÚMEROS NO GITHUB",
+      "titulo": "Não é projeto *de garagem*",
+      "sub": "Um dos apps de fotos *mais famosos* do GitHub.",
+      "fonte": "API do GitHub, 01/12/2026",
+      "nos": [
+        { "ico": "Star", "num": "120,6 mil", "txt": "estrelas no GitHub", "cor": "vermelho", "fala": "*120,6 mil* estrelas." },
+        { "ico": "GitFork", "num": "7,7 mil", "txt": "forks (cópias do código)", "fala": "*7,7 mil* cópias do código." },
+        { "ico": "Users", "num": "+1.000", "txt": "pessoas já colaboraram", "fala": "Mais de *mil* colaboradores." },
+        { "ico": "Calendar", "num": "2022", "txt": "ano em que nasceu", "fala": "Existe desde *2022*." },
+        { "ico": "RefreshCw", "num": "v3.4.2", "txt": "atualizado em 18/11/2026", "fala": "Atualizado há *2 semanas*." },
+        { "ico": "Lock", "num": "AGPL-3.0", "txt": "código aberto e grátis", "cor": "grafite", "fala": "Código *aberto* e grátis." }
+      ],
+      "carimbos": [ { "x": 420, "y": 612, "txt": "PROJETO VIVO", "t": 5.2, "rot": -9, "tam": 26 } ]
+    },
+    {
+      "dur": 10, "layout": "cobra", "cols": 3, "area": [390, 900], "inicio": 0.6, "passo": 0.8, "circuito": true,
+      "kicker": "COMO FUNCIONA",
+      "titulo": "Do celular pro *seu servidor*",
+      "sub": "Tudo dentro de casa. *Nada na nuvem dos outros.*",
+      "fonte": "README do Immich",
+      "nos": [
+        { "ico": "Smartphone", "txt": "Celular", "sub": "app Immich\nfaz o backup", "fala": "O *app* tira backup das fotos." },
+        { "ico": "Wifi", "txt": "Rede de casa", "sub": "envia pelo Wi-Fi", "fala": "Manda pela *rede de casa*." },
+        { "ico": "Server", "txt": "Seu servidor", "sub": "PC ou mini PC\ncom Docker", "cor": "vermelho", "fala": "Chega no *seu servidor*." },
+        { "ico": "Sparkles", "txt": "IA local", "sub": "acha rostos\ne objetos", "fala": "A *IA* roda no seu PC." },
+        { "ico": "Images", "txt": "Sua galeria", "sub": "linha do tempo,\nálbuns e mapa", "fala": "Monta a *galeria* sozinha." },
+        { "ico": "Users", "txt": "Família", "sub": "cada um com\nsua conta", "fala": "E a *família* toda acessa." }
+      ],
+      "gifs": [ { "src": "047_bicho_gato_no_chapeu", "x": 800, "y": 990, "w": 250, "t": 5.8, "rot": 2, "leg": "suas fotos, em casa", "gw": 253, "gh": 142, "n": 34, "cols": 5, "fps": 12 } ],
+      "notas": [ { "x": 330, "y": 1060, "txt": "privacidade:\nnada sai de casa", "t": 6.2, "tam": 40, "rot": -4 } ]
+    },
+    {
+      "dur": 10, "layout": "cobra", "cols": 2, "area": [390, 1000], "inicio": 0.6, "passo": 0.9, "circuito": true,
+      "kicker": "COMO INSTALAR",
+      "titulo": "Em *4 passos*",
+      "sub": "Guia oficial: *docs.immich.app*",
+      "fonte": "docs.immich.app (requisitos e Docker Compose)",
+      "seguir": 8.2,
+      "nos": [
+        { "ico": "HardDrive", "txt": "Uma máquina", "sub": "mín. 6 GB de RAM\ne 2 núcleos", "fala": "Precisa de *6 GB de RAM*." },
+        { "ico": "Container", "txt": "Instala o Docker", "sub": "o motor que\nroda o Immich", "fala": "Instala o *Docker*." },
+        { "ico": "Terminal", "txt": "Sobe o Immich", "sub": "docker compose up -d", "cor": "grafite", "fala": "Um comando *sobe tudo*." },
+        { "ico": "Smartphone", "txt": "Abre e conecta", "sub": "navegador na porta 2283\ne o app no celular", "cor": "vermelho", "fala": "Abre e conecta o *celular*." }
+      ],
+      "carimbos": [ { "x": 300, "y": 1035, "txt": "PRONTO ✓", "t": 4.6, "rot": -8, "tam": 44 } ],
+      "legendas": [ { "t": 6.5, "txt": "*Salva* pra instalar no fim de semana." }, { "t": 8.2, "txt": "Segue o *@well.free* pra mais." } ]
+    }
+  ]
+}

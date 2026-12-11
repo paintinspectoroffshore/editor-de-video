@@ -1,0 +1,2152 @@
+{
+ "titulo": "O paradoxo da inteligência: quanto mais sabemos, mais falta saber",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.31,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Webb": "Ueb",
+  "Kelvin": "Kélvin",
+  "Dunning": "Dâning",
+  "Kruger": "Krúger"
+ },
+ "destaques": [
+  "universo",
+  "boleto",
+  "escura",
+  "sei",
+  "ilha",
+  "Kelvin",
+  "nuvens",
+  "dois",
+  "Webb",
+  "galáxia",
+  "fraca",
+  "artigos",
+  "bege",
+  "Nobel",
+  "pergunta",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 410,
+   "y": 692,
+   "z": 1.3,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.3,
+   "d": 0.22,
+   "x": 590,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.898,
+   "d": 0.25,
+   "x": 440,
+   "y": 1052,
+   "z": 1.12,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.874,
+   "d": 0.25,
+   "x": 590,
+   "y": 1062,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 5.3,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 7.47,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 10.0,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.898,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.6,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.389,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 22.667,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.885,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 28.567,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 31.67,
+   "d": 0.85,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 34.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 37.253,
+   "d": 0.85,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 39.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 42.492,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 45.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 48.614,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 50.7,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 53.449,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 56.3,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 59.353,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 60.887,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 10.1,
+   "d": 0.3,
+   "x": 1582,
+   "y": 980,
+   "pts": [
+    [
+     1582,
+     980
+    ],
+    [
+     1604,
+     953
+    ],
+    [
+     1625,
+     939
+    ],
+    [
+     1650,
+     931
+    ],
+    [
+     1684,
+     925
+    ],
+    [
+     1725,
+     921
+    ],
+    [
+     1785,
+     918
+    ],
+    [
+     1862,
+     916
+    ],
+    [
+     1986,
+     915
+    ],
+    [
+     2243,
+     915
+    ]
+   ],
+   "L": 692,
+   "lw": 4,
+   "acende": 61.787,
+   "da": 0.311
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.7,
+   "d": 0.3,
+   "x": 2243,
+   "y": 1021,
+   "pts": [
+    [
+     2243,
+     1021
+    ],
+    [
+     2227,
+     1293
+    ],
+    [
+     2220,
+     1424
+    ],
+    [
+     2216,
+     1506
+    ],
+    [
+     2214,
+     1568
+    ],
+    [
+     2214,
+     1610
+    ],
+    [
+     2215,
+     1644
+    ],
+    [
+     2218,
+     1669
+    ],
+    [
+     2224,
+     1686
+    ],
+    [
+     2238,
+     1702
+    ]
+   ],
+   "L": 695,
+   "lw": 4,
+   "acende": 62.098,
+   "da": 0.313
+  },
+  {
+   "tipo": "trilho",
+   "t": 28.303,
+   "d": 0.664,
+   "x": 2238,
+   "y": 1995,
+   "pts": [
+    [
+     2238,
+     1995
+    ],
+    [
+     512,
+     1995
+    ]
+   ],
+   "L": 1726,
+   "lw": 4,
+   "acende": 62.411,
+   "da": 0.777
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.769,
+   "d": 0.531,
+   "x": 512,
+   "y": 2115,
+   "pts": [
+    [
+     512,
+     2115
+    ],
+    [
+     733,
+     2115
+    ],
+    [
+     839,
+     2115
+    ],
+    [
+     906,
+     2116
+    ],
+    [
+     956,
+     2118
+    ],
+    [
+     991,
+     2120
+    ],
+    [
+     1018,
+     2122
+    ],
+    [
+     1037,
+     2125
+    ],
+    [
+     1048,
+     2128
+    ],
+    [
+     1052,
+     2132
+    ],
+    [
+     1057,
+     2139
+    ],
+    [
+     1062,
+     2151
+    ],
+    [
+     1069,
+     2166
+    ],
+    [
+     1076,
+     2184
+    ],
+    [
+     1085,
+     2207
+    ],
+    [
+     1094,
+     2233
+    ],
+    [
+     1104,
+     2263
+    ],
+    [
+     1116,
+     2297
+    ],
+    [
+     1126,
+     2335
+    ],
+    [
+     1135,
+     2377
+    ],
+    [
+     1142,
+     2422
+    ],
+    [
+     1149,
+     2472
+    ],
+    [
+     1154,
+     2535
+    ],
+    [
+     1158,
+     2610
+    ],
+    [
+     1163,
+     2721
+    ],
+    [
+     1168,
+     2945
+    ]
+   ],
+   "L": 1380,
+   "lw": 4,
+   "acende": 63.188,
+   "da": 0.621
+  },
+  {
+   "tipo": "trilho",
+   "t": 50.606,
+   "d": 0.494,
+   "x": 1572,
+   "y": 3219,
+   "pts": [
+    [
+     1572,
+     3219
+    ],
+    [
+     1801,
+     3260
+    ],
+    [
+     1912,
+     3279
+    ],
+    [
+     1981,
+     3292
+    ],
+    [
+     2033,
+     3303
+    ],
+    [
+     2069,
+     3311
+    ],
+    [
+     2097,
+     3318
+    ],
+    [
+     2116,
+     3323
+    ],
+    [
+     2128,
+     3328
+    ],
+    [
+     2132,
+     3332
+    ],
+    [
+     2135,
+     3343
+    ],
+    [
+     2138,
+     3362
+    ],
+    [
+     2140,
+     3388
+    ],
+    [
+     2142,
+     3422
+    ],
+    [
+     2144,
+     3463
+    ],
+    [
+     2145,
+     3512
+    ],
+    [
+     2145,
+     3568
+    ],
+    [
+     2145,
+     3632
+    ],
+    [
+     2146,
+     3690
+    ],
+    [
+     2149,
+     3743
+    ],
+    [
+     2153,
+     3790
+    ],
+    [
+     2158,
+     3832
+    ],
+    [
+     2166,
+     3871
+    ],
+    [
+     2176,
+     3907
+    ],
+    [
+     2193,
+     3948
+    ],
+    [
+     2228,
+     4016
+    ]
+   ],
+   "L": 1285,
+   "lw": 4,
+   "acende": 63.809,
+   "da": 0.578
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "você vê *só 5%*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.12,
+   "x": 590,
+   "y": 802,
+   "src": "galaxias.jpg",
+   "w": 500,
+   "prop": 0.98,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 1.048,
+   "x": 210,
+   "y": 1132,
+   "txt": "Sol",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "texto",
+   "t": 1.575,
+   "x": 430,
+   "y": 1132,
+   "txt": "você",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "cartao",
+   "t": 2.219,
+   "x": 840,
+   "y": 1142,
+   "w": 420,
+   "pad": 24,
+   "tam": 38,
+   "titulo": "BOLETO",
+   "ct": "vermelho",
+   "rot": 4,
+   "linhas": [
+    "vence hoje",
+    "(parte dos 5%)"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 2.874,
+   "x": 260,
+   "y": 1142,
+   "pts": [
+    [
+     260,
+     1142
+    ],
+    [
+     230,
+     1232
+    ],
+    [
+     290,
+     1292
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 3.124,
+   "x": 430,
+   "y": 1322,
+   "txt": "*5%*",
+   "centro": true,
+   "tam": 170
+  },
+  {
+   "tipo": "elipse",
+   "t": 3.863,
+   "x": 430,
+   "y": 1322,
+   "rx": 200,
+   "ry": 120,
+   "cor": "vermelho",
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.527,
+   "x": 820,
+   "y": 1412,
+   "txt": "SALVA ESSA",
+   "tam": 52,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.068,
+   "x": 590,
+   "y": 1552,
+   "txt": "NASA · TecMundo (estimativa atual)",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 5.35,
+   "x": 1650,
+   "y": 432,
+   "txt": "os outros *95%*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "texto",
+   "t": 5.711,
+   "x": 1390,
+   "y": 662,
+   "txt": "matéria escura\n*27%*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 6.505,
+   "x": 1920,
+   "y": 662,
+   "txt": "energia escura\n*68%*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "cota",
+   "t": 7.005,
+   "x": 1200,
+   "y": 812,
+   "x2": 2100,
+   "y2": 812,
+   "ext": 26
+  },
+  {
+   "tipo": "foto",
+   "t": 7.57,
+   "x": 1400,
+   "y": 1162,
+   "src": "gato_confuso",
+   "w": 340,
+   "prop": 1.0016,
+   "px": 630,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 8.403,
+   "x": 1670,
+   "y": 1012,
+   "pts": [
+    [
+     1670,
+     1012
+    ],
+    [
+     1780,
+     972
+    ],
+    [
+     1870,
+     1012
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.783,
+   "x": 1890,
+   "y": 1082,
+   "txt": "SEI LÁ",
+   "tam": 100,
+   "rot": -9
+  },
+  {
+   "tipo": "gif",
+   "t": 10.033,
+   "x": 1910,
+   "y": 1332,
+   "src": "198_confuso_cachorro_com_interrogacao",
+   "w": 300,
+   "gw": 380,
+   "gh": 237,
+   "prop": 1.6034,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.544,
+   "x": 1650,
+   "y": 1552,
+   "txt": "NASA, building blocks of the universe",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 10.05,
+   "x": 2710,
+   "y": 432,
+   "txt": "a *ilha* do saber",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "recorte",
+   "t": 10.35,
+   "x": 2400,
+   "y": 792,
+   "src": "gleiser.jpg",
+   "w": 290,
+   "prop": 0.6669,
+   "seed": 23,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.24,
+   "x": 2930,
+   "y": 722,
+   "src": "ilha.jpg",
+   "w": 520,
+   "prop": 1.6121,
+   "rot": 3
+  },
+  {
+   "tipo": "elipse",
+   "t": 13.198,
+   "x": 2610,
+   "y": 1172,
+   "rx": 130,
+   "ry": 80,
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "elipse",
+   "t": 13.747,
+   "x": 2610,
+   "y": 1172,
+   "rx": 330,
+   "ry": 210,
+   "cor": "vermelho",
+   "lw": 8,
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 13.398,
+   "x": 2610,
+   "y": 1172,
+   "txt": "saber",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "linha",
+   "t": 14.409,
+   "x": 2840,
+   "y": 1032,
+   "pts": [
+    [
+     2840,
+     1032
+    ],
+    [
+     2950,
+     982
+    ],
+    [
+     3040,
+     1042
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.609,
+   "x": 3030,
+   "y": 1172,
+   "txt": "praia do\n*desconhecido*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.694,
+   "x": 2910,
+   "y": 1422,
+   "txt": "CRESCE JUNTO",
+   "tam": 52,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.0,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Marcelo Gleiser, A Ilha do Conhecimento (2014) · paráfrase",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 15.65,
+   "x": 2710,
+   "y": 1577,
+   "txt": "duas *nuvens*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "recorte",
+   "t": 15.95,
+   "x": 2420,
+   "y": 1927,
+   "src": "kelvin.jpg",
+   "w": 340,
+   "prop": 0.7985,
+   "seed": 33,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 17.965,
+   "x": 2950,
+   "y": 1857,
+   "src": "nuvens.jpg",
+   "w": 460,
+   "prop": 1.3529,
+   "seed": 34,
+   "ret": true,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 16.721,
+   "x": 2420,
+   "y": 2127,
+   "txt": "1900",
+   "tam": 60,
+   "rot": -8
+  },
+  {
+   "tipo": "linha",
+   "t": 19.589,
+   "x": 2830,
+   "y": 2037,
+   "pts": [
+    [
+     2830,
+     2037
+    ],
+    [
+     2630,
+     2137
+    ],
+    [
+     2490,
+     2257
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 19.839,
+   "x": 2460,
+   "y": 2327,
+   "txt": "relatividade",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "linha",
+   "t": 20.749,
+   "x": 2970,
+   "y": 2047,
+   "pts": [
+    [
+     2970,
+     2047
+    ],
+    [
+     3010,
+     2167
+    ],
+    [
+     2970,
+     2257
+    ]
+   ],
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 20.999,
+   "x": 2980,
+   "y": 2357,
+   "txt": "física\n*quântica*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "gif",
+   "t": 21.486,
+   "x": 2630,
+   "y": 2527,
+   "src": "215_vergonha_ator_revirando_olhos",
+   "w": 260,
+   "gw": 380,
+   "gh": 206,
+   "prop": 1.8447,
+   "n": 32,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "que garoa!"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.188,
+   "x": 2710,
+   "y": 2697,
+   "txt": "a frase “a física acabou” NÃO é dele · Wikiquote, arXiv",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 22.7167,
+   "x": 1650,
+   "y": 1577,
+   "txt": "67 ou *73*?",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.0167,
+   "x": 1650,
+   "y": 1837,
+   "src": "p_meteored.jpg",
+   "w": 720,
+   "prop": 4.913,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 24.421,
+   "x": 1380,
+   "y": 2097,
+   "txt": "universo\nbebê",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "texto",
+   "t": 24.821,
+   "x": 1920,
+   "y": 2097,
+   "txt": "universo\nvizinho",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "texto",
+   "t": 26.335,
+   "x": 1380,
+   "y": 2297,
+   "txt": "67",
+   "centro": true,
+   "tam": 170,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 27.573,
+   "x": 1920,
+   "y": 2297,
+   "txt": "*73*",
+   "centro": true,
+   "tam": 170
+  },
+  {
+   "tipo": "xis",
+   "t": 28.023,
+   "x": 1650,
+   "y": 2297,
+   "s": 120
+  },
+  {
+   "tipo": "cota",
+   "t": 28.223,
+   "x": 1380,
+   "y": 2457,
+   "x2": 1920,
+   "y2": 2457,
+   "ext": 26
+  },
+  {
+   "tipo": "carimbo",
+   "t": 28.323,
+   "x": 1650,
+   "y": 2557,
+   "txt": "NÃO BATE",
+   "tam": 60,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.278,
+   "x": 1650,
+   "y": 2697,
+   "txt": "km/s por megaparsec · NASA, Meteored · abril/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 28.616699999999998,
+   "x": 590,
+   "y": 1577,
+   "txt": "aí veio o *Webb*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "recorte",
+   "t": 28.9167,
+   "x": 340,
+   "y": 1947,
+   "src": "webb.jpg",
+   "w": 320,
+   "prop": 0.6669,
+   "seed": 53,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 28.811,
+   "x": 920,
+   "y": 1847,
+   "txt": "NASA",
+   "tam": 60,
+   "rot": 8
+  },
+  {
+   "tipo": "linha",
+   "t": 29.969,
+   "x": 680,
+   "y": 1967,
+   "pts": [
+    [
+     680,
+     1967
+    ],
+    [
+     820,
+     2037
+    ],
+    [
+     840,
+     2137
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 30.219,
+   "x": 810,
+   "y": 2167,
+   "txt": "galáxia\n*cedo demais*",
+   "centro": true,
+   "tam": 68
+  },
+  {
+   "tipo": "texto",
+   "t": 32.02,
+   "x": 370,
+   "y": 2387,
+   "txt": "*280 mi*",
+   "centro": true,
+   "tam": 120
+  },
+  {
+   "tipo": "cota",
+   "t": 33.436,
+   "x": 140,
+   "y": 2497,
+   "x2": 630,
+   "y2": 2497,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 33.969,
+   "x": 390,
+   "y": 2592,
+   "txt": "anos após o Big Bang",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "carimbo",
+   "t": 34.369,
+   "x": 820,
+   "y": 2457,
+   "txt": "NÃO ERA ESPERADA",
+   "tam": 40,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 29.452,
+   "x": 590,
+   "y": 2697,
+   "txt": "galáxia MoM-z14 · Correio Braziliense, 2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 34.74999999999999,
+   "x": 590,
+   "y": 2722,
+   "txt": "o mistério *muda*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.05,
+   "x": 590,
+   "y": 2992,
+   "src": "p_terra.jpg",
+   "w": 720,
+   "prop": 3.7113,
+   "rot": 2
+  },
+  {
+   "tipo": "linha",
+   "t": 37.034,
+   "x": 190,
+   "y": 3302,
+   "pts": [
+    [
+     190,
+     3302
+    ],
+    [
+     390,
+     3322
+    ],
+    [
+     590,
+     3372
+    ],
+    [
+     770,
+     3452
+    ],
+    [
+     970,
+     3562
+    ]
+   ],
+   "cor": "azul",
+   "lw": 9,
+   "d": 0.9,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 34.764,
+   "x": 350,
+   "y": 3222,
+   "txt": "energia escura",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 37.603,
+   "x": 430,
+   "y": 3542,
+   "txt": "*enfraquecendo?*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "carimbo",
+   "t": 38.053,
+   "x": 850,
+   "y": 3352,
+   "txt": "SÓ INDÍCIO",
+   "tam": 54,
+   "rot": -9
+  },
+  {
+   "tipo": "texto",
+   "t": 38.456,
+   "x": 590,
+   "y": 3702,
+   "txt": "nem o mistério\nfica parado",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.219,
+   "x": 590,
+   "y": 3862,
+   "txt": "DESI 2024–2025 · Terra, Revista Fórum",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 39.949999999999996,
+   "x": 1650,
+   "y": 2722,
+   "txt": "papel *demais*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "recorte",
+   "t": 40.25,
+   "x": 1370,
+   "y": 3082,
+   "src": "livros.jpg",
+   "w": 380,
+   "prop": 1.5195,
+   "seed": 71,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 40.532,
+   "x": 1890,
+   "y": 2982,
+   "txt": "*~3 mi*\nartigos/ano",
+   "centro": true,
+   "tam": 84
+  },
+  {
+   "tipo": "linha",
+   "t": 42.592,
+   "x": 1890,
+   "y": 3162,
+   "pts": [
+    [
+     1890,
+     3162
+    ],
+    [
+     1930,
+     3242
+    ],
+    [
+     1890,
+     3302
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 42.842,
+   "x": 1860,
+   "y": 3392,
+   "txt": "*5 por minuto*",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "elipse",
+   "t": 43.458,
+   "x": 1860,
+   "y": 3392,
+   "rx": 300,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "gif",
+   "t": 44.15,
+   "x": 1770,
+   "y": 3642,
+   "src": "219_vergonha_boneco_celular_facepalm",
+   "w": 320,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 15,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "e o seu livro?"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 44.85,
+   "x": 1370,
+   "y": 3532,
+   "txt": "PÁGINA 12",
+   "tam": 56,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.298,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Pesquisa FAPESP (2023) · por minuto: conta nossa",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 45.3833,
+   "x": 2710,
+   "y": 2722,
+   "txt": "até a *cor*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "impresso",
+   "t": 45.6833,
+   "x": 2710,
+   "y": 2982,
+   "src": "p_canaltech.jpg",
+   "w": 700,
+   "prop": 9.6,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 47.354,
+   "x": 2440,
+   "y": 3282,
+   "txt": "verde",
+   "centro": true,
+   "tam": 90
+  },
+  {
+   "tipo": "xis",
+   "t": 48.015,
+   "x": 2440,
+   "y": 3282,
+   "s": 170
+  },
+  {
+   "tipo": "linha",
+   "t": 48.814,
+   "x": 2610,
+   "y": 3302,
+   "pts": [
+    [
+     2610,
+     3302
+    ],
+    [
+     2730,
+     3342
+    ],
+    [
+     2790,
+     3412
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "foto",
+   "t": 49.402,
+   "x": 2970,
+   "y": 3482,
+   "src": "cafe",
+   "w": 400,
+   "prop": 1.0837,
+   "px": 1100,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 49.747,
+   "x": 2480,
+   "y": 3552,
+   "txt": "*bege*\ncafé com leite",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "carimbo",
+   "t": 48.351,
+   "x": 2510,
+   "y": 3732,
+   "txt": "ERRO NO PROGRAMA",
+   "tam": 42,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 45.964,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Canaltech · estudo de 200 mil galáxias, 2002",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 50.75,
+   "x": 2710,
+   "y": 3867,
+   "txt": "quem não sabe\n*que não sabe*",
+   "centro": true,
+   "tam": 88
+  },
+  {
+   "tipo": "foto",
+   "t": 51.050000000000004,
+   "x": 2410,
+   "y": 4287,
+   "src": "trofeu",
+   "w": 340,
+   "prop": 0.6564,
+   "px": 722,
+   "rot": -5,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 52.894,
+   "x": 2920,
+   "y": 4227,
+   "w": 540,
+   "pad": 26,
+   "tam": 40,
+   "titulo": "efeito Dunning-Kruger",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "quem vai pior",
+    "tende a se achar",
+    "melhor (1999)"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 53.649,
+   "x": 2890,
+   "y": 4407,
+   "pts": [
+    [
+     2890,
+     4407
+    ],
+    [
+     2800,
+     4497
+    ],
+    [
+     2670,
+     4537
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 54.257,
+   "x": 2540,
+   "y": 4587,
+   "txt": "IG NOBEL 2000",
+   "tam": 66,
+   "rot": -8
+  },
+  {
+   "tipo": "gif",
+   "t": 54.847,
+   "x": 2960,
+   "y": 4747,
+   "src": "037_desenho_cara_de_paisagem",
+   "w": 320,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "eu sei tudo"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.822,
+   "x": 2710,
+   "y": 4987,
+   "txt": "PsicoUSP · Improbable Research (há críticas ao efeito)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 56.35,
+   "x": 1650,
+   "y": 3867,
+   "txt": "saber mais =\n*perguntar melhor*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 56.6,
+   "x": 1370,
+   "y": 4247,
+   "txt": "resposta",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "linha",
+   "t": 58.059,
+   "x": 1520,
+   "y": 4277,
+   "pts": [
+    [
+     1520,
+     4277
+    ],
+    [
+     1650,
+     4307
+    ],
+    [
+     1740,
+     4357
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 58.575,
+   "x": 1850,
+   "y": 4427,
+   "txt": "*novas dúvidas*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "elipse",
+   "t": 59.114,
+   "x": 1850,
+   "y": 4427,
+   "rx": 300,
+   "ry": 90,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "balao",
+   "t": 59.653,
+   "x": 1650,
+   "y": 4697,
+   "txt": "qual é a sua? 👇"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 56.3,
+   "x": 1650,
+   "y": 4987,
+   "txt": "o paradoxo: a ilha cresce, a praia também",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 60.987,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "qual é a sua\n*pergunta*?",
+   "centro": true,
+   "tam": 120,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Tudo que você já viu, o Sol, você e o seu boleto, é só cinco por cento do universo. Salva essa.",
+   "blocos": [],
+   "duracao": 5.3
+  },
+  {
+   "fala": "O resto é matéria escura e energia escura. O jeito chique de cientista dizer: sei lá.",
+   "blocos": [],
+   "duracao": 4.7
+  },
+  {
+   "fala": "Marcelo Gleiser explica: o conhecimento é uma ilha. Quanto mais ela cresce, maior fica a praia com o desconhecido.",
+   "blocos": [],
+   "duracao": 5.6
+  },
+  {
+   "fala": "Em 1900, Lord Kelvin avisou que tinha duas nuvens na física. Das nuvens saíram a relatividade e a física quântica. Que garoa!",
+   "blocos": [],
+   "duracao": 7.0667
+  },
+  {
+   "fala": "Hoje medimos a velocidade do universo de dois jeitos, com muita precisão. Um dá sessenta e sete, o outro setenta e três.",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Aí o telescópio James Webb achou uma galáxia brilhante cedo demais, duzentos e oitenta milhões de anos após o Big Bang.",
+   "blocos": [],
+   "duracao": 6.1333
+  },
+  {
+   "fala": "E a energia escura, que já era um mistério, agora talvez esteja enfraquecendo. Nem o mistério fica parado.",
+   "blocos": [],
+   "duracao": 5.2
+  },
+  {
+   "fala": "E saem quase três milhões de artigos científicos por ano. Uns cinco por minuto. E você nem terminou aquele livro.",
+   "blocos": [],
+   "duracao": 5.4333
+  },
+  {
+   "fala": "Até a cor do universo a gente errou: anunciaram verde, era erro no programa. A cor média é bege café com leite.",
+   "blocos": [],
+   "duracao": 5.3667
+  },
+  {
+   "fala": "E o estudo sobre quem não percebe que não sabe, o Dunning-Kruger, ganhou o Ig Nobel, o Oscar da ciência engraçada.",
+   "blocos": [],
+   "duracao": 5.6
+  },
+  {
+   "fala": "Saber mais não é entender menos: é achar perguntas melhores. Qual é a sua? Me conta.",
+   "blocos": [],
+   "duracao": 4.8
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.9
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.7
+  },
+  {
+   "t": 0.34,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 4.607,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.288,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 3.124,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 7.79,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.863,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 10.233,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 5.764,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 9.783,
+   "arq": "earshot/sting.wav",
+   "vol": 0.13,
+   "dur": 0.7
+  },
+  {
+   "t": 10.55,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.46,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 14.774,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 10.22,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 16.15,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 18.165,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 16.801,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 21.686,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 17.408,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.839,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.12,
+   "dur": 0.7
+  },
+  {
+   "t": 23.237,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 28.403,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 23.498,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 27.573,
+   "arq": "earshot/hit.wav",
+   "vol": 0.13,
+   "dur": 0.5
+  },
+  {
+   "t": 29.117,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 28.891,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 34.449,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 29.672,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 35.27,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 38.133,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 35.439,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 40.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 44.35,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 44.93,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 41.518,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 42.842,
+   "arq": "earshot/tick.wav",
+   "vol": 0.15,
+   "dur": 0.3
+  },
+  {
+   "t": 45.903,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 49.622,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 48.431,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 46.184,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 48.015,
+   "arq": "earshot/sting.wav",
+   "vol": 0.12,
+   "dur": 0.6
+  },
+  {
+   "t": 51.27,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 54.337,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 55.047,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 51.042,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 54.257,
+   "arq": "earshot/hit.wav",
+   "vol": 0.13,
+   "dur": 0.5
+  },
+  {
+   "t": 59.753,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 56.52,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 61.787,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 63.962,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 64087
+}

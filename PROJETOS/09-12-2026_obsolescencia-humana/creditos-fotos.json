@@ -1,0 +1,62 @@
+{
+ "robo": {
+  "titulo": "Robotic arm machine in the lab",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/4042554/photo-image-technology-table-wall"
+ },
+ "escritorio": {
+  "titulo": "Disappointed Woman Working on Laptop",
+  "autor": "userpilot1",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/198537127@N06/52969400588"
+ },
+ "ferias": {
+  "titulo": "Hammock",
+  "autor": "jeffk",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/44124372247@N01/59597637"
+ },
+ "botao": {
+  "titulo": "Dual elevator door buttons - cropped",
+  "autor": "Nils R. Barth",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dual_elevator_door_buttons_-_cropped.jpg"
+ },
+ "lampiao": {
+  "titulo": "Lamp lighter statue by Attila Meszaros (2014)",
+  "autor": "Globetrotter19",
+  "licenca": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lamp_lighter_statue_by_Attila_Meszaros_(2014),_2016_J%C3%B3zsefv%C3%A1ros.jpg"
+ },
+ "chip": {
+  "titulo": "CPUs 20240707 HOF0369 RAW-Export",
+  "autor": "PantheraLeo1359531",
+  "licenca": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:CPUs_20240707_HOF0369_RAW-Export.png"
+ },
+ "balanca": {
+  "titulo": "Close-up of Lady Justice statue holding scales",
+  "autor": "DP Singh Bhullar",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg"
+ },
+ "aperto": {
+  "titulo": "Business man and woman handshake in work office",
+  "autor": "perzon seo",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg"
+ },
+ "lampada": {
+  "titulo": "A glowing bulb in the dark, Jaipur (2017)",
+  "autor": "akshatsgi",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A_glowing_bulb_in_the_dark,_Jaipur,_Rajasthan,_India_(2017).jpg"
+ },
+ "fabrica": {
+  "titulo": "Airacobra P39 Assembly (LOC)",
+  "autor": "autor desconhecido (Library of Congress)",
+  "licenca": "dominio publico",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Airacobra_P39_Assembly_LOC_02902u.jpg"
+ }
+}

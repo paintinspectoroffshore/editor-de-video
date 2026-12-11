@@ -1,0 +1,747 @@
+{
+ "titulo": "Seu próprio Google Drive",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Nextcloud": "Nékst cláud",
+  "GitHub": "Guít rãb",
+  "Schleswig-Holstein": "Chlêsvig Rólstain"
+ },
+ "destaques": [
+  "Drive",
+  "lotou",
+  "15",
+  "mensalidade",
+  "Nextcloud",
+  "grátis",
+  "37",
+  "mil",
+  "Alemanha",
+  "30",
+  "mil",
+  "seu",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.972,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 3.8,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 5.523,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 8.7,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 12.703,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 16.433,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.66,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 25.2,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 28.2,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "seu *próprio* Google Drive",
+   "centro": true,
+   "tam": 71,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.2,
+   "x": 360,
+   "y": 792,
+   "src": "f_hd.jpg",
+   "w": 460,
+   "prop": 1.4993,
+   "rot": -3
+  },
+  {
+   "tipo": "numero",
+   "t": 0.25,
+   "x": 850,
+   "y": 712,
+   "valor": 15,
+   "suf": " GB",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.6
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.681,
+   "x": 850,
+   "y": 912,
+   "txt": "LOTOU",
+   "tam": 70,
+   "rot": -8
+  },
+  {
+   "tipo": "gif",
+   "t": 0.962,
+   "x": 360,
+   "y": 1272,
+   "src": "036_desenho_mao_no_rosto_amarelo",
+   "w": 380,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 17,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "meu Drive de novo"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.878,
+   "x": 850,
+   "y": 1252,
+   "txt": "sem mensalidade",
+   "tam": 50,
+   "rot": 3,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 3.8499999999999996,
+   "x": 1650,
+   "y": 422,
+   "txt": "*15 GB* e depois?",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.1499999999999995,
+   "x": 1420,
+   "y": 902,
+   "src": "p_googleone.jpg",
+   "w": 500,
+   "prop": 0.7914,
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.388,
+   "x": 1910,
+   "y": 692,
+   "txt": "15 GB grátis",
+   "tam": 50,
+   "rot": -3,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 6.56,
+   "x": 1870,
+   "y": 892,
+   "txt": "R$ 9,99/mês",
+   "tam": 60,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 7.966,
+   "x": 1910,
+   "y": 1032,
+   "txt": "por *100 GB*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "gif",
+   "t": 7.335,
+   "x": 1750,
+   "y": 1332,
+   "src": "048_classico_desenho_antigo_careta",
+   "w": 340,
+   "gw": 146,
+   "gh": 119,
+   "prop": 1.2269,
+   "n": 32,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "todo mês?",
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 4.688,
+   "x": 1650,
+   "y": 1482,
+   "txt": "Google One · planos no Brasil · dez/2026",
+   "centro": true,
+   "tam": 30,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 8.75,
+   "x": 2710,
+   "y": 422,
+   "txt": "o *Nextcloud*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.049999999999999,
+   "x": 2460,
+   "y": 702,
+   "src": "logo_nextcloud.jpg",
+   "w": 380,
+   "prop": 1.5268
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.85,
+   "x": 2970,
+   "y": 792,
+   "src": "f_servidor.jpg",
+   "w": 290,
+   "prop": 0.667,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.506,
+   "x": 2970,
+   "y": 1042,
+   "txt": "no seu PC ou servidor",
+   "tam": 36,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "traco",
+   "t": 11.216,
+   "x": 2370,
+   "y": 1142,
+   "src": "seta",
+   "w": 150,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.415999999999999,
+   "x": 2370,
+   "y": 1237,
+   "txt": "arquivos",
+   "centro": true,
+   "tam": 40,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 12.466,
+   "x": 2710,
+   "y": 1142,
+   "src": "calendario",
+   "w": 150,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.665999999999999,
+   "x": 2710,
+   "y": 1237,
+   "txt": "agenda",
+   "centro": true,
+   "tam": 40,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 12.903,
+   "x": 3050,
+   "y": 1142,
+   "src": "pessoa",
+   "w": 150,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.103,
+   "x": 3050,
+   "y": 1237,
+   "txt": "contatos",
+   "centro": true,
+   "tam": 40,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 13.559,
+   "x": 2370,
+   "y": 1322,
+   "src": "globo",
+   "w": 150,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.758999999999999,
+   "x": 2370,
+   "y": 1417,
+   "txt": "vídeo",
+   "centro": true,
+   "tam": 40,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 14.841,
+   "x": 2710,
+   "y": 1322,
+   "src": "lampada",
+   "w": 150,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.040999999999999,
+   "x": 2710,
+   "y": 1417,
+   "txt": "documentos",
+   "centro": true,
+   "tam": 40,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 15.842,
+   "x": 3050,
+   "y": 1322,
+   "src": "chip",
+   "w": 150,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.042,
+   "x": 3050,
+   "y": 1417,
+   "txt": "app no celular",
+   "centro": true,
+   "tam": 40,
+   "vel": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 9.025,
+   "x": 2710,
+   "y": 1482,
+   "txt": "IONOS Guia Digital · nov/2025",
+   "centro": true,
+   "tam": 30,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 16.4833,
+   "x": 2710,
+   "y": 1567,
+   "txt": "*grátis* e aberto",
+   "centro": true,
+   "tam": 113,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 18.645,
+   "x": 2710,
+   "y": 1797,
+   "valor": 37698,
+   "tam": 130,
+   "cor": "#e0a100",
+   "d": 0.8
+  },
+  {
+   "tipo": "texto",
+   "t": 19.521,
+   "x": 2710,
+   "y": 1937,
+   "txt": "estrelas no *GitHub*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.177,
+   "x": 2710,
+   "y": 2047,
+   "txt": "código aberto · AGPL",
+   "tam": 36,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.86,
+   "x": 2470,
+   "y": 2387,
+   "src": "f_alemanha.jpg",
+   "w": 420,
+   "prop": 1.5005,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.767,
+   "x": 2960,
+   "y": 2277,
+   "txt": "Microsoft",
+   "tam": 54,
+   "rot": -3,
+   "ima": "#33353b",
+   "risca": 23.267
+  },
+  {
+   "tipo": "carimbo",
+   "t": 24.154,
+   "x": 2960,
+   "y": 2467,
+   "txt": "30 mil PCs",
+   "tam": 62,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 20.22,
+   "x": 2710,
+   "y": 2627,
+   "txt": "GitHub dez/2026 · The Register abr/2024",
+   "centro": true,
+   "tam": 30,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 25.25,
+   "x": 1650,
+   "y": 1567,
+   "txt": "seus arquivos, *com você*",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.55,
+   "x": 1650,
+   "y": 2007,
+   "src": "p_olhar.jpg",
+   "w": 680,
+   "prop": 1.184,
+   "rot": -1
+  },
+  {
+   "tipo": "traco",
+   "t": 26.71,
+   "x": 1400,
+   "y": 2387,
+   "src": "servidor",
+   "w": 260,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 26.91,
+   "x": 1400,
+   "y": 2567,
+   "txt": "dados com você",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "gif",
+   "t": 27.802,
+   "x": 1900,
+   "y": 2427,
+   "src": "005_reacao_colegas_rindo_notebook",
+   "w": 360,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 26.198,
+   "x": 1650,
+   "y": 2627,
+   "txt": "Olhar Digital · jun/2025",
+   "centro": true,
+   "tam": 30,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 28.3,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "seu *próprio* Drive",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu Google Drive lotou de novo? Dá pra ter o seu próprio, sem pagar mensalidade.",
+   "blocos": [],
+   "duracao": 3.8
+  },
+  {
+   "fala": "O Google te dá quinze gigas de graça. Passou disso, é nove e noventa e nove por mês por cem gigas.",
+   "blocos": [],
+   "duracao": 4.9
+  },
+  {
+   "fala": "O Nextcloud roda no seu computador ou servidor: arquivos, fotos, agenda, contatos, videochamada e editor de documentos, com app no celular.",
+   "blocos": [],
+   "duracao": 7.7333
+  },
+  {
+   "fala": "É grátis, de código aberto, e já tem mais de trinta e sete mil estrelas no GitHub. Na Alemanha, um estado inteiro está trocando a Microsoft por ele em trinta mil computadores.",
+   "blocos": [],
+   "duracao": 8.7667
+  },
+  {
+   "fala": "E o melhor: seus arquivos ficam com você, não com uma empresa.",
+   "blocos": [],
+   "duracao": 3.1
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.6
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.761,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 1.162,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.098,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.37,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.608,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.64,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 7.535,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 9.27,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.07,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.726,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.397,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.08,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.987,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.234,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 25.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.13,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.002,
+   "arq": "pop.wav",
+   "vol": 0.14
+  }
+ ],
+ "cta": 31.606,
+ "sfx": "assets/sfx.flac"
+}

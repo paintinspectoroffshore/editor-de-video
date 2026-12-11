@@ -19,6 +19,7 @@ Pipeline de produção de Reels — do roteiro ao MP4 publicado.
     python produzir.py montar <projeto>     ROTEIRO.md (falas `N. texto` + `→ tipo k=v`) -> roteiro.json
     python produzir.py carrossel-novo <slug> cria CARROSSEIS/DD-MM-AAAA_<slug>/ (uma pasta isolada por carrossel)
     python produzir.py carrossel <slug>     carrossel.json -> slides/slide01.jpg… (1080x1350) + _MOSAICO.jpg
+    python produzir.py carrossel-animado <slug> [previa]  carrossel-animado.json -> paginas/pagina01.mp4… (4:5, padrão 01 + diagrama)
 
 Voz: ElevenLabs é o motor principal (roteiro.voz.motor="eleven", id da voz em roteiro.voz.id);
 cai sozinho para edge-tts sem chave/créditos. Tempos por palavra da ElevenLabs dispensam o Whisper.
@@ -32,6 +33,7 @@ cai sozinho para edge-tts sem chave/créditos. Tempos por palavra da ElevenLabs 
 """
 import difflib
 import json
+import time
 import os
 import re
 import shutil
@@ -73,17 +75,28 @@ NPX = "npx.cmd" if os.name == "nt" else "npx"
 PUBLIC_FIXO = {"sfx", "texturas", "musica"}   # mídia compartilhada; o resto de public/ é cópia temporária do projeto
 
 
+def _liga(a, b):
+    """Link em vez de cópia (instantâneo, 0 MB). Apaga o destino antes: nunca escreve por cima do original."""
+    if os.path.exists(b):
+        if os.path.samefile(a, b): return b
+        os.unlink(b)
+    try: os.link(a, b)
+    except OSError: shutil.copy2(a, b)
+    return b
+
+
 def _public(proj: Path) -> Path:
     """Deixa em FERRAMENTAS/Remotion/public SÓ a mídia do projeto atual (não acumula cópias de projetos antigos)."""
     raiz = REMOTION / "public"
     raiz.mkdir(exist_ok=True)
     for d in raiz.iterdir():
-        if d.is_dir() and d.name not in PUBLIC_FIXO and d.name != proj.name:
+        # 01/12: só limpa o que está parado há 2 h (duas sessões ao mesmo tempo apagavam a mídia uma da outra)
+        if d.is_dir() and d.name not in PUBLIC_FIXO and d.name != proj.name and time.time() - d.stat().st_mtime > 7200:
             shutil.rmtree(d, ignore_errors=True)
     pub = raiz / proj.name
     pub.mkdir(exist_ok=True)
     if (proj / "assets").is_dir():
-        shutil.copytree(proj / "assets", pub / "assets", dirs_exist_ok=True)
+        shutil.copytree(proj / "assets", pub / "assets", dirs_exist_ok=True, copy_function=_liga)
     return pub
 
 
@@ -192,6 +205,8 @@ def voz(proj: Path) -> None:
         textos.append(texto)
     # Entrevista: roteiro.voz.vozes = {"Entrevistador": "<voice_id>"} + cena {"quem": "Entrevistador"} troca a voz da cena
     vids = [vozcfg.get("vozes", {}).get(c.get("quem"), vozcfg.get("id")) for c in r["cenas"]]
+    # cena {"silencio": s} (padrão 01: "N. [FALA 6.5]") = buraco sem voz para tocar a fala real de um clipe (item q.fala)
+    falam = [i for i, c in enumerate(r["cenas"]) if not c.get("silencio")]
 
     # Motor: ElevenLabs (principal, enquanto houver crédito) -> edge-tts (reserva grátis)
     motor = vozcfg.get("motor", "eleven")
@@ -204,7 +219,7 @@ def voz(proj: Path) -> None:
             modelo = vozcfg.get("modelo", E.MODELO_PADRAO)
             aj, idi = vozcfg.get("ajustes"), vozcfg.get("idioma", "")
             vids = [v or E.VOZ_PADRAO for v in vids]
-            novos = [t for i, t in enumerate(textos)   # só cobra o que não está no cache
+            novos = [t for i, t in enumerate(textos) if i in falam   # só cobra o que não está no cache
                      if not E.em_cache(t, vids[i], modelo, aj, textos[i - 1] if i else "",
                                        textos[i + 1] if i + 1 < len(textos) else "", idi)]
             print("  " + E.aviso_saldo(E.custo(novos, modelo)) + f" (a gerar: {len(novos)} de {len(textos)} cenas)")
@@ -217,7 +232,7 @@ def voz(proj: Path) -> None:
                                anterior=textos[i - 1] if i else "", seguinte=textos[i + 1] if i + 1 < len(textos) else "",
                                idioma=vozcfg.get("idioma", ""))
             with ThreadPoolExecutor(max_workers=2) as ex:     # plano grátis: 2 pedidos simultâneos
-                tempos_cena = list(ex.map(gera, range(len(textos))))
+                for i, tc in zip(falam, ex.map(gera, falam)): tempos_cena[i] = tc
             print("  voz: ElevenLabs (" + vozcfg.get("id", E.VOZ_PADRAO) + ")")
             print("  " + E.aviso_saldo())
         except Exception as e:
@@ -231,7 +246,7 @@ def voz(proj: Path) -> None:
                             f"--rate={vozcfg.get('velocidade', VELOCIDADE_PADRAO)}", "--text", textos[i],
                             "--write-media", str(tmp / f"c{i + 1:02}.mp3")], check=True, capture_output=True)
         with ThreadPoolExecutor(max_workers=6) as ex:
-            list(ex.map(gera_edge, range(len(textos))))
+            list(ex.map(gera_edge, falam))
 
     # 'pausas' (s): encurta todo silêncio da fala para no máximo esse valor — jump-cut de áudio, como o
     # auto-editor da skill claude-video-audio (.claude/skills/video-audio). O silêncio é medido no próprio
@@ -240,7 +255,7 @@ def voz(proj: Path) -> None:
     if vozcfg.get("pausas") is not None:
         maxp, cortado = float(vozcfg["pausas"]), 0.0
         limiar = vozcfg.get("limiarSilencio", "-35dB")
-        for i in range(1, len(textos) + 1):
+        for i in (k + 1 for k in falam):
             ws, src, dst = tempos_cena[i - 1], tmp / f"c{i:02}.mp3", tmp / f"c{i:02}_p.mp3"
             total = duracao(src)
             log = subprocess.run(["ffmpeg", "-i", str(src), "-af", f"silencedetect=noise={limiar}:d={min(maxp, 0.1)}",
@@ -278,18 +293,25 @@ def voz(proj: Path) -> None:
 
     # 'tempo' acelera/desacelera localmente sem mudar o tom (ffmpeg atempo) — ajusta a duração sem gastar crédito
     tempo = float(vozcfg.get("tempo", 1.0))
-    if abs(tempo - 1) > 0.001:
-        for i in range(1, len(textos) + 1):
+    tfin = float(vozcfg.get("tempoFinal", 1.0))  # tempoFinal: acelera só a última fala (CTA mais dinâmico, 06/12/2026)
+    ult = max(k + 1 for k in falam) if falam else 0
+    tc = lambda i: tempo * (tfin if i == ult else 1.0)
+    if abs(tempo - 1) > 0.001 or abs(tfin - 1) > 0.001:
+        for i in (k + 1 for k in falam):
             src, dst = tmp / f"c{i:02}.mp3", tmp / f"c{i:02}_t.mp3"
-            rodar(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", f"atempo={tempo}", "-q:a", "2", dst])
+            rodar(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", f"atempo={tc(i)}", "-q:a", "2", dst])
             dst.replace(src)
-        tempos_cena = [[{**w, "start": round(w["start"] / tempo, 3), "end": round(w["end"] / tempo, 3)} for w in ws]
-                       if ws else ws for ws in tempos_cena]
+        tempos_cena = [[{**w, "start": round(w["start"] / tc(i), 3), "end": round(w["end"] / tc(i), 3)} for w in ws]
+                       if ws else ws for i, ws in enumerate(tempos_cena, 1)]
         print(f"  áudio acelerado localmente x{tempo}")
 
     partes, palavras, t_ini = [], [], 0.0
     for i, c in enumerate(r["cenas"], 1):
         mp3, wav = tmp / f"c{i:02}.mp3", tmp / f"c{i:02}.wav"
+        if c.get("silencio"):
+            alvo = frames(float(c["silencio"])) / FPS; c["duracao"] = round(alvo, 4)
+            rodar(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{alvo}", wav])
+            partes.append(wav); t_ini += alvo; continue
         fala = duracao(mp3)
         extra = r.get("respiroFinal", 1.2) if i == len(r["cenas"]) else 0
         alvo = frames(fala + float(vozcfg.get("respiro", PAUSA_ENTRE_CENAS)) + extra) / FPS   # alinhado ao quadro
@@ -598,6 +620,45 @@ def carrossel(pasta: Path) -> None:
     print(f"{n} slides em {slides.relative_to(RAIZ)} — revise {pasta.name}/_MOSAICO.jpg")
 
 
+def carrossel_animado(pasta: Path, so_previa: bool) -> None:
+    """CARROSSEIS/<slug>/carrossel-animado.json -> paginas/paginaNN.mp4 (1 vídeo por página) + _MOSAICO.jpg.
+    previa: só 3 quadros por página (40%, 70%, fim) no mosaico, sem render."""
+    from PIL import Image
+    r = json.loads((pasta / "carrossel-animado.json").read_text(encoding="utf-8"))
+    comp = r.pop("composicao", "CarrosselQuadro")
+    _public(pasta)
+    r["base"], n = pasta.name, len(r["paginas"])
+    r["total"] = n
+    cache = SISTEMA / "cache" / "props"
+    cache.mkdir(parents=True, exist_ok=True)
+    tmp = pasta / "_previa"
+    shutil.rmtree(tmp, ignore_errors=True)
+    out = pasta / "paginas"
+    if not so_previa:
+        out.mkdir(exist_ok=True)
+    linhas = []
+    for i, pg in enumerate(r["paginas"]):
+        props = cache / f"{pasta.name}-p{i}.json"
+        props.write_text(json.dumps({**r, "pagina": i}, ensure_ascii=False), encoding="utf-8")
+        fr = round(pg["dur"] * 30)
+        quadros = [int(fr * 0.4), int(fr * 0.7), fr - 1] if so_previa else [fr - 1]
+        rodar(["node", "motor.mjs", "previa", props, comp, tmp / f"p{i}", ",".join(map(str, quadros))], cwd=REMOTION)
+        linhas.append(sorted((tmp / f"p{i}").glob("cena*.jpg")))
+        if not so_previa:
+            rodar(["node", "motor.mjs", "render", props, comp, out / f"pagina{i + 1:02d}.mp4"], cwd=REMOTION)
+        props.unlink(missing_ok=True)
+    w, h, col = 324, 405, max(len(l) for l in linhas)
+    tela = Image.new("RGB", (col * w + (col + 1) * 6, n * (h + 6) + 6), "white")
+    for y, l in enumerate(linhas):
+        for x, p in enumerate(l):
+            tela.paste(Image.open(p).convert("RGB").resize((w, h)), (6 + x * (w + 6), 6 + y * (h + 6)))
+    tela.save(pasta / "_MOSAICO.jpg", quality=85)
+    shutil.rmtree(tmp, ignore_errors=True)
+    if not so_previa:
+        shutil.rmtree(REMOTION / "public" / pasta.name, ignore_errors=True)
+    print(f"{n} páginas {'(prévia)' if so_previa else 'em ' + str(out.relative_to(RAIZ))} — revise {pasta.name}/_MOSAICO.jpg")
+
+
 def render(proj: Path) -> None:
     props = _props(proj)
     out = proj / "render_bruto.mp4"
@@ -610,11 +671,13 @@ def video_final(proj: Path) -> Path:
     """MP4 final numerado: VIDEOS PRONTOS/NN-<slug>.mp4 (ou já movido para _publicados/). Novo = próximo número."""
     slug = pastas.slug_de(proj.name)
     destinos = (PRONTOS, PRONTOS / "_publicados")
+    # 09/12/2026: lia só 2 dígitos ([0-9][0-9]-) e, depois do 99, repetia "100-" em todo vídeo novo. Agora aceita qualquer nº de dígitos.
+    num = re.compile(r"(\d{2,})-(.+)\.mp4$")
     for pasta in destinos:
-        achado = sorted(pasta.glob(f"[0-9][0-9]-{slug}.mp4"))
+        achado = sorted(a for a in pasta.glob("*.mp4") if (m := num.fullmatch(a.name)) and m[2] == slug)
         if achado:
             return achado[0]
-    nums = [int(a.name[:2]) for pasta in destinos for a in pasta.glob("[0-9][0-9]-*.mp4")]
+    nums = [int(m[1]) for pasta in destinos for a in pasta.glob("*.mp4") if (m := num.fullmatch(a.name))]
     return PRONTOS / f"{max(nums, default=0) + 1:02d}-{slug}.mp4"
 
 def finalizar(proj: Path) -> None:
@@ -633,8 +696,9 @@ def finalizar(proj: Path) -> None:
     rodar(["ffmpeg", "-y", "-v", "error", "-i", bruto, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", *video,
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", final])
     print(f"\nPRONTO: {final}  ({duracao(final):.1f}s)")
-    checar(proj)
-    celular(proj)
+    from concurrent.futures import ThreadPoolExecutor   # checagem e cópia de celular juntas (43 s + 15 s -> ~45 s)
+    with ThreadPoolExecutor(2) as ex:
+        for f in [ex.submit(checar, proj), ex.submit(celular, proj)]: f.result()
     limpar(proj)
 
 
@@ -709,7 +773,7 @@ def ouvir(proj: Path) -> None:
     txt = "\n".join([f"OUVIR: {acerto:.0f}% das palavras batem com o roteiro · {sync} · {len(linhas)} trechos diferentes",
                      *linhas[:40],
                      "  (número escrito × falado e sotaque do Whisper geram falso alarme: confira só nomes, siglas e @)"])
-    relato.write_text(txt, encoding="utf-8")
+    relato.parent.mkdir(parents=True, exist_ok=True); relato.write_text(txt, encoding="utf-8")
     print(txt)
 
 
@@ -740,10 +804,16 @@ def checar(proj: Path) -> None:
                            "-of", "json", str(final)], capture_output=True, text=True).stdout
     j = json.loads(info)
     v = next(s for s in j["streams"] if s.get("width"))
-    lufs = re.findall(r"I:\s+(-?[\d.]+) LUFS", subprocess.run(
-        ["ffmpeg", "-v", "info", "-i", str(final), "-af", "ebur128", "-f", "null", "-"],
-        capture_output=True, text=True, encoding="utf-8", errors="ignore").stderr)
+    # mesma passada: loudness + "quadro morto" (regra motionmaxxing: algo se move em ~99% dos quadros)
+    err = subprocess.run(
+        ["ffmpeg", "-v", "info", "-i", str(final), "-vf", "scale=270:-2,freezedetect=n=-60dB:d=1.5",
+         "-af", "ebur128", "-f", "null", "-"],
+        capture_output=True, text=True, encoding="utf-8", errors="ignore").stderr
+    lufs = re.findall(r"I:\s+(-?[\d.]+) LUFS", err)
+    inicios = [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", err)]
+    duracoes = [float(x) for x in re.findall(r"freeze_duration: ([\d.]+)", err)]
     d = float(j["format"]["duration"])
+    parados = [(a, duracoes[i] if i < len(duracoes) else d - a) for i, a in enumerate(inicios)]  # parado até o fim não tem "duration"
     pasta = proj / "previa" / "_final"
     pasta.mkdir(parents=True, exist_ok=True)
     imgs = []
@@ -759,6 +829,8 @@ def checar(proj: Path) -> None:
     ok = v["width"] == 1080 and v["height"] == 1920 and v["pix_fmt"] == "yuv420p" and dmin <= d <= dmax
     print(f"CHECAGEM: {v['width']}x{v['height']} {v['codec_name']} {v['pix_fmt']} {v['r_frame_rate']} "
           f"{d:.1f}s  loudness {lufs[-1] if lufs else '?'} LUFS  -> {'OK' if ok else 'VER'}  | mosaico: previa/_FINAL.jpg")
+    if parados:   # aviso, não reprova: tela parada >1,5 s cansa; mexa na câmera/elemento nesse trecho
+        print("AVISO TELA PARADA: " + ", ".join(f"{a:.1f}s (+{b:.1f}s)" for a, b in parados[:8]))
 
 
 def main() -> None:
@@ -776,6 +848,8 @@ def main() -> None:
         return carrossel_novo(alvo)
     if etapa == "carrossel":
         return carrossel(achar_carrossel(alvo))
+    if etapa == "carrossel-animado":
+        return carrossel_animado(achar_carrossel(alvo), "previa" in sys.argv[3:])
     if etapa == "cardapio":
         import roteiro_montar
         return roteiro_montar.cardapio()   # alvo = estilo (só 'traco')

@@ -13,7 +13,7 @@ Meta: **vídeo de altíssima qualidade com o mínimo de tokens, créditos e minu
 - Na hora, sem esperar o fim, se um erro se repetir 2 vezes.
 
 ## Passo a passo (custa ~5 chamadas)
-1. **Medir:** `python 00-SISTEMA/bin/auditar.py`. A sessão mais recente sai em ~40 linhas: tokens por modelo (com o contexto médio por chamada), ferramentas, chamadas do pipeline, erros, comandos repetidos, maiores resultados e créditos da ElevenLabs. **Não abra o .jsonl da sessão.**
+1. **Medir:** agente `zelador` (Haiku) roda `python 00-SISTEMA/bin/auditar.py` + `limpeza.py` e devolve só os números (regra do `fluxo-trabalho`, 01/12/2026). Rodar direto só se a sessão não for de vídeo. A sessão mais recente sai em ~40 linhas: tokens por modelo (com o contexto médio por chamada), ferramentas, chamadas do pipeline, erros, comandos repetidos, maiores resultados e créditos da ElevenLabs. **Não abra o .jsonl da sessão.**
 2. **Classificar** cada achado em uma linha: `sintoma → causa → custo (tokens, créditos ou minutos)`. Use também o que você lembra da sessão: erros que o usuário apontou, coisas refeitas, avisos ignorados.
 3. **Corrigir pela raiz**, nesta ordem de preferência:
    1. Script faz sozinho (ex.: `ouvir` automático, cópia para o celular, UTF-8 no terminal).

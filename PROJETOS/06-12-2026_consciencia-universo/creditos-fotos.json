@@ -1,0 +1,68 @@
+{
+ "cerebro": {
+  "titulo": "The Human Brain Model 02",
+  "autor": "Edeh Sophia",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=142150327"
+ },
+ "cerebro1": {
+  "titulo": "Organoid during development",
+  "autor": "National Institutes of Health (NIH)",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/132318516@N08/48062903426"
+ },
+ "galaxia": {
+  "titulo": "Spiral Galaxy M83, Hubble Space Telescope",
+  "autor": "HubbleColor {Zolt}",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/8572247@N03/11864347194"
+ },
+ "vinho": {
+  "titulo": "Red wine glass closeup image",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5921376/photo-image-background-christmas-public-domain"
+ },
+ "ecg": {
+  "titulo": "Heart defibrillator, healthcare photo",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/6038732/photo-image-heart-public-domain-technology"
+ },
+ "penrose": {
+  "titulo": "Roger Penrose Penrose-d",
+  "autor": "parameter_bond",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/65720474@N03/9443167792"
+ },
+ "antena": {
+  "titulo": "Free Irbene radio telescope image",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5906959/photo-image-public-domain-free-cc0"
+ },
+ "chave": {
+  "titulo": "Keys table",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/6036029/keys-table-free-public-domain-cc0-photo"
+ },
+ "cranio": {
+  "titulo": "MRI Scan",
+  "autor": "National Institutes of Health (NIH)",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/132318516@N08/30805879596"
+ },
+ "anestesia": {
+  "titulo": "170711-N-SO730-040",
+  "autor": "CNE CNA C6F",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/94966166@N02/35105991043"
+ },
+ "guru": {
+  "titulo": "Meditating monk",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/6034951/meditating-monk-free-public-domain-cc0-image"
+ }
+}

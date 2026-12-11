@@ -1,0 +1,1188 @@
+{
+ "titulo": "O domínio silencioso",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.38,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "ChatGPT": "Tchat GPT",
+  "MIT": "ém ai ti",
+  "Character.ai": "Káracter ponto ei ai",
+  "nomofobia": "nomofobía"
+ },
+ "destaques": [
+  "robôs",
+  "armados",
+  "bolso",
+  "nove",
+  "segundo",
+  "205",
+  "cinco",
+  "sessenta",
+  "nomofobia",
+  "metade",
+  "terceiro",
+  "MIT",
+  "83%",
+  "319",
+  "72%",
+  "proibir",
+  "exército",
+  "sozinho",
+  "celular",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.16,
+   "r": -1.2
+  },
+  {
+   "t": 3.652,
+   "d": 0.85,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 6.6,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.138,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 11.7,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 15.2,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 18.567,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 21.808,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 24.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 27.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 29.8,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 31.148,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 33.633,
+   "d": 0.85,
+   "x": 590,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 37.147,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 40.333,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 42.642,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 46.0,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 46.647,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 51.4,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4347,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 54.578,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4487,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 57.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4347,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 58.729,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 62.5,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "não veio\n*armada*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "gif",
+   "t": -1,
+   "x": 350,
+   "y": 822,
+   "src": "060_robo_filme_exterminador_olhos_vermelhos",
+   "w": 420,
+   "gw": 245,
+   "gh": 139,
+   "prop": 1.7626,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "o que a gente",
+   "base": "esperava"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.307,
+   "x": 350,
+   "y": 862,
+   "txt": "ERROU",
+   "tam": 110,
+   "rot": -9
+  },
+  {
+   "tipo": "foto",
+   "t": 4.683,
+   "x": 860,
+   "y": 1052,
+   "src": "celular_bolso",
+   "w": 360,
+   "prop": 0.7233,
+   "px": 494,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.083,
+   "x": 860,
+   "y": 1322,
+   "txt": "o que chegou",
+   "tam": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "balao",
+   "t": 5.939,
+   "x": 360,
+   "y": 1272,
+   "txt": "nem percebeu",
+   "tam": 60,
+   "rabo": "85%"
+  },
+  {
+   "tipo": "texto",
+   "t": 6.6499999999999995,
+   "x": 1650,
+   "y": 432,
+   "txt": "*9 h* por dia online",
+   "centro": true,
+   "tam": 96,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.949999999999999,
+   "x": 1650,
+   "y": 712,
+   "src": "p_migalhas.jpg",
+   "w": 700,
+   "prop": 3.2889,
+   "rot": -1.5,
+   "leg": "Migalhas, jun/2025",
+   "tl": 24
+  },
+  {
+   "tipo": "numero",
+   "t": 7.617,
+   "x": 1420,
+   "y": 1002,
+   "valor": 9,
+   "pre": "+",
+   "suf": " h",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.238,
+   "x": 1900,
+   "y": 902,
+   "txt": "2º do mundo",
+   "tam": 50,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 10.805,
+   "x": 1910,
+   "y": 1222,
+   "src": "dormindo_celular",
+   "w": 260,
+   "prop": 0.5957,
+   "px": 442,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 11.105,
+   "x": 1420,
+   "y": 1262,
+   "txt": "mais tempo\nque *dormindo*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.121,
+   "x": 1530,
+   "y": 1552,
+   "txt": "We Are Social/Meltwater 2024 · Migalhas",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 11.75,
+   "x": 2710,
+   "y": 432,
+   "txt": "*205* vezes por dia",
+   "centro": true,
+   "tam": 96,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 12.049999999999999,
+   "x": 2450,
+   "y": 782,
+   "src": "mao_celular",
+   "w": 380,
+   "prop": 0.9777,
+   "px": 570,
+   "rot": -4
+  },
+  {
+   "tipo": "numero",
+   "t": 14.43,
+   "x": 2950,
+   "y": 722,
+   "valor": 205,
+   "suf": "x",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 17.304,
+   "x": 2950,
+   "y": 952,
+   "txt": "1 a cada\n*5 minutos*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "conversa",
+   "t": 15.0,
+   "x": 2670,
+   "y": 1312,
+   "nome": "Mãe",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "Larga esse celular!",
+     "t": 15.5
+    },
+    {
+     "de": "eu",
+     "txt": "Tô só vendo a hora",
+     "t": 16.373
+    }
+   ],
+   "w": 560
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.996,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Reviews.org, jan/2025 · 1.000 adultos dos EUA",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 18.616699999999998,
+   "x": 2710,
+   "y": 1577,
+   "txt": "*60%*: ansiedade",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 18.9167,
+   "x": 2710,
+   "y": 1947,
+   "src": "p_nomofobia.jpg",
+   "w": 600,
+   "prop": 1.6444,
+   "rot": 2,
+   "leg": "Hardware.com.br, set/2024",
+   "tl": 24
+  },
+  {
+   "tipo": "carimbo",
+   "t": 22.22,
+   "x": 2590,
+   "y": 2287,
+   "txt": "NOMOFOBIA",
+   "tam": 84,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 23.203,
+   "x": 2510,
+   "y": 2437,
+   "txt": "medo de ficar\n*sem celular*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "gif",
+   "t": 23.603,
+   "x": 3010,
+   "y": 2437,
+   "src": "143_medo_gato_desenho_tenso",
+   "w": 300,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "eu com",
+   "base": "2% de bateria"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.008,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Nomophobia.com · 758 brasileiros, autodeclarado",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 24.45,
+   "x": 1650,
+   "y": 1577,
+   "txt": "quem *escolhe*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 24.75,
+   "x": 1430,
+   "y": 1877,
+   "src": "feed",
+   "w": 500,
+   "prop": 1.5759,
+   "px": 498,
+   "rot": -3
+  },
+  {
+   "tipo": "balao",
+   "t": 25.575,
+   "x": 1930,
+   "y": 1837,
+   "txt": "nem é você",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "texto",
+   "t": 27.267,
+   "x": 1650,
+   "y": 2197,
+   "txt": "+ da *metade* do que\naparece no Instagram",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "texto",
+   "t": 28.787,
+   "x": 1650,
+   "y": 2427,
+   "txt": "foi a *IA* que escolheu",
+   "centro": true,
+   "tam": 76,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 26.51,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Mark Zuckerberg, 2024 · declaração da Meta",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 29.849999999999998,
+   "x": 590,
+   "y": 1577,
+   "txt": "Brasil *3º* no ChatGPT",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 30.15,
+   "x": 590,
+   "y": 1947,
+   "src": "p_canaltech.jpg",
+   "w": 700,
+   "prop": 1.48,
+   "rot": -1.5,
+   "leg": "Canaltech, 12/08/2025",
+   "tl": 24
+  },
+  {
+   "tipo": "numero",
+   "t": 31.686,
+   "x": 290,
+   "y": 2457,
+   "valor": 3,
+   "suf": "º",
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 32.829,
+   "x": 760,
+   "y": 2457,
+   "txt": "país que mais\n*usa no mundo*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.248,
+   "x": 590,
+   "y": 2697,
+   "txt": "dado da própria OpenAI",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 33.683299999999996,
+   "x": 590,
+   "y": 2722,
+   "txt": "o cérebro no *ChatGPT*",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 33.9833,
+   "x": 300,
+   "y": 3082,
+   "src": "eeg",
+   "w": 340,
+   "prop": 0.7627,
+   "px": 646,
+   "rot": -3
+  },
+  {
+   "tipo": "impresso",
+   "t": 34.719,
+   "x": 820,
+   "y": 3012,
+   "src": "p_mit.jpg",
+   "w": 520,
+   "prop": 1.6444,
+   "rot": 2,
+   "leg": "Hardware.com.br",
+   "tl": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 36.262,
+   "x": 820,
+   "y": 3302,
+   "txt": "menos\n*conexões*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "numero",
+   "t": 37.247,
+   "x": 340,
+   "y": 3582,
+   "valor": 83,
+   "suf": "%",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 38.449,
+   "x": 820,
+   "y": 3582,
+   "txt": "não lembrou\numa frase do\n*próprio texto*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.43,
+   "x": 590,
+   "y": 3842,
+   "txt": "MIT Media Lab, jun/2025 · 54 pessoas, sem revisão",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 40.3833,
+   "x": 1650,
+   "y": 2722,
+   "txt": "*319* profissionais",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 40.6833,
+   "x": 1380,
+   "y": 3052,
+   "src": "escritorio",
+   "w": 400,
+   "prop": 1.1449,
+   "px": 782,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 42.172,
+   "x": 1900,
+   "y": 3032,
+   "src": "p_microsoft.jpg",
+   "w": 460,
+   "prop": 1.7619,
+   "rot": 3,
+   "leg": "Olhar Digital, 14/02/2025",
+   "tl": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 42.842,
+   "x": 1650,
+   "y": 3412,
+   "txt": "mais confiança na IA\n= *menos pensamento crítico*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "balao",
+   "t": 45.371,
+   "x": 1800,
+   "y": 3652,
+   "txt": "deixa que a IA pensa",
+   "tam": 50,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.434,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Microsoft + Carnegie Mellon, 2025 · questionário",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 46.05,
+   "x": 2710,
+   "y": 2722,
+   "txt": "*72%* dos adolescentes",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 46.35,
+   "x": 2930,
+   "y": 3072,
+   "src": "p_jovens.jpg",
+   "w": 500,
+   "prop": 1.3097,
+   "rot": 2,
+   "leg": "Fast Company Brasil, 2025",
+   "tl": 24
+  },
+  {
+   "tipo": "foto",
+   "t": 46.374,
+   "x": 2440,
+   "y": 3112,
+   "src": "adolescente",
+   "w": 380,
+   "prop": 1.1859,
+   "px": 810,
+   "rot": -3
+  },
+  {
+   "tipo": "numero",
+   "t": 46.747,
+   "x": 2470,
+   "y": 3532,
+   "valor": 72,
+   "suf": "%",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 49.907,
+   "x": 2940,
+   "y": 3532,
+   "txt": "já conversou com\num *amigo de IA*",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 48.512,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Common Sense Media, jul/2025 · EUA, 13 a 17 anos",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 51.449999999999996,
+   "x": 2710,
+   "y": 3867,
+   "txt": "proibido para *menores*",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 51.75,
+   "x": 2710,
+   "y": 4247,
+   "src": "p_character.jpg",
+   "w": 640,
+   "prop": 1.6629,
+   "rot": -1.5,
+   "leg": "Olhar Digital, 29/10/2025",
+   "tl": 24
+  },
+  {
+   "tipo": "carimbo",
+   "t": 52.749,
+   "x": 2880,
+   "y": 4517,
+   "txt": "MENOS DE 18: NÃO",
+   "tam": 46,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 54.678,
+   "x": 2970,
+   "y": 4697,
+   "txt": "depois de\n*processos*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "gif",
+   "t": 55.63,
+   "x": 2480,
+   "y": 4727,
+   "src": "083_robo_ia_mao_robo_e_humana",
+   "w": 380,
+   "gw": 380,
+   "gh": 212,
+   "prop": 1.7925,
+   "n": 29,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "a nova",
+   "base": "melhor amiga"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 55.226,
+   "x": 2710,
+   "y": 4987,
+   "txt": "vale desde 25/11/2025",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 57.216699999999996,
+   "x": 1650,
+   "y": 3867,
+   "txt": "sem *exército*",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 57.5167,
+   "x": 1650,
+   "y": 4247,
+   "src": "multidao_celular.jpg",
+   "w": 620,
+   "prop": 1.4971,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 58.829,
+   "x": 1650,
+   "y": 4587,
+   "txt": "bastou parar de\n*pensar sozinho*",
+   "centro": true,
+   "tam": 68
+  },
+  {
+   "tipo": "balao",
+   "t": 60.912,
+   "x": 1650,
+   "y": 4827,
+   "txt": "1 dia sem celular?",
+   "tam": 68,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "texto",
+   "t": 62.6,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*1 dia* sem celular?",
+   "centro": true,
+   "tam": 230,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "A gente esperava que a inteligência artificial dominasse o mundo com robôs armados. Errou. Ela chegou quietinha, no seu bolso, e você nem percebeu.",
+   "blocos": [],
+   "duracao": 6.6
+  },
+  {
+   "fala": "O brasileiro passa mais de nove horas por dia conectado. Segundo lugar no mundo. É mais tempo do que ele dorme.",
+   "blocos": [],
+   "duracao": 5.1
+  },
+  {
+   "fala": "Nos Estados Unidos, uma pesquisa contou: a pessoa pega o celular 205 vezes por dia. Quase uma vez a cada cinco minutos acordada.",
+   "blocos": [],
+   "duracao": 6.8667
+  },
+  {
+   "fala": "Aqui, sessenta por cento sentem ansiedade longe do aparelho. Isso tem nome: nomofobia, o medo de ficar sem celular.",
+   "blocos": [],
+   "duracao": 5.8333
+  },
+  {
+   "fala": "E quem escolhe o que você vê nem é você. No Instagram, mais da metade do que aparece foi a inteligência artificial que escolheu.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Aí chegou o ChatGPT. E o Brasil virou o terceiro país que mais usa no mundo.",
+   "blocos": [],
+   "duracao": 3.8333
+  },
+  {
+   "fala": "O MIT mediu o cérebro de quem escreveu redação com ele: menos conexões. E 83% não lembravam uma frase do próprio texto.",
+   "blocos": [],
+   "duracao": 6.7
+  },
+  {
+   "fala": "A Microsoft ouviu 319 profissionais: quanto mais confiam na inteligência artificial, menos pensam por conta própria.",
+   "blocos": [],
+   "duracao": 5.6667
+  },
+  {
+   "fala": "E os jovens? 72% dos adolescentes americanos já conversaram com um amigo de inteligência artificial.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "O Character.ai teve que proibir menores de dezoito anos, depois de processos na Justiça. A máquina virou companhia.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "O domínio não precisou de exército. Bastou a gente parar de pensar sozinho. E você, ficaria um dia inteiro sem celular?",
+   "blocos": [],
+   "duracao": 5.4333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.8,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.387,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 4.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 5.303,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.039,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 7.17,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.458,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.025,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.341,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.27,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.5,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.373,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.216,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.137,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.3,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 23.803,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 22.228,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.675,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 26.73,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.37,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.468,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 34.203,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 34.939,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.65,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.392,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.471,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 43.654,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 46.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 46.594,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 48.732,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.829,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 55.83,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 55.446,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 57.737,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 61.012,
+   "arq": "pop.wav",
+   "vol": 0.16
+  }
+ ],
+ "cta": 65.804,
+ "sfx": "assets/sfx.flac"
+}

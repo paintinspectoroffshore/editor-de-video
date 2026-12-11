@@ -1,0 +1,985 @@
+{
+ "titulo": "Como instalar uma IA no computador sem depender da internet?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "ollama.com": "olâma ponto com",
+  "ollama run llama3.2": "olâma râm lhama três ponto dois",
+  "LM Studio": "éle ême istúdio",
+  "ChatGPT": "Tchét G P T",
+  "Wi-Fi": "uái fái"
+ },
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 892,
+   "z": 1.1,
+   "r": -1
+  },
+  {
+   "t": 1.196,
+   "d": 0.9,
+   "x": 590,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 3.3,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 4.492,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 6.2,
+   "d": 0.85,
+   "x": 2710,
+   "y": 932,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 7.921,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.1,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.685,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2177,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.17,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2117,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 15.367,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 17.025,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 19.567,
+   "d": 0.85,
+   "x": 590,
+   "y": 3222,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 20.891,
+   "d": 0.85,
+   "x": 590,
+   "y": 3322,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 21.512,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3262,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 23.167,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3222,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 24.339,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 26.733,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4387,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 28.108,
+   "d": 0.6,
+   "x": 1650,
+   "y": 4407,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.2667,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 472,
+   "txt": "IA *SEM*\n*INTERNET*",
+   "centro": true,
+   "tam": 108
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 840,
+   "y": 842,
+   "src": "roteador2",
+   "w": 380,
+   "prop": 1.3261,
+   "px": 854,
+   "rot": 3
+  },
+  {
+   "tipo": "xis",
+   "t": 0.25,
+   "x": 840,
+   "y": 842,
+   "s": 160,
+   "lw": 18,
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.5,
+   "x": 370,
+   "y": 802,
+   "txt": "DESLIGADO",
+   "tam": 56,
+   "rot": -7
+  },
+  {
+   "tipo": "conversa",
+   "t": 0.1,
+   "x": 590,
+   "y": 1232,
+   "nome": "IA do seu PC",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "caiu o Wi-Fi 😱",
+     "t": 0.5
+    },
+    {
+     "de": "ele",
+     "txt": "e daí? pode perguntar",
+     "t": 2.099
+    }
+   ],
+   "w": 640
+  },
+  {
+   "tipo": "texto",
+   "t": 3.3499999999999996,
+   "x": 1650,
+   "y": 432,
+   "txt": "mora no *SEU* PC",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.5999999999999996,
+   "x": 1580,
+   "y": 802,
+   "src": "notebook.jpg",
+   "w": 640,
+   "prop": 1.5,
+   "rot": -2,
+   "leg": "casa da IA",
+   "tl": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.492,
+   "x": 1380,
+   "y": 1332,
+   "src": "cofre.jpg",
+   "w": 230,
+   "prop": 0.9366,
+   "rot": 3,
+   "leg": "cofre",
+   "tl": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 5.268,
+   "x": 1870,
+   "y": 1192,
+   "txt": "não sai\n*NADA*",
+   "centro": true,
+   "tam": 96,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.592,
+   "x": 1650,
+   "y": 1537,
+   "txt": "modelo rodando local",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 6.249999999999999,
+   "x": 2710,
+   "y": 432,
+   "txt": "*1.* instala o Ollama",
+   "centro": true,
+   "tam": 86,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.549999999999999,
+   "x": 2690,
+   "y": 862,
+   "src": "p_ollama.jpg",
+   "w": 720,
+   "prop": 1.3846,
+   "rot": -1,
+   "leg": "Overdrive, 13/10/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.521,
+   "x": 2520,
+   "y": 1282,
+   "txt": "ollama.com",
+   "centro": true,
+   "tam": 92,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "carimbo",
+   "t": 8.503,
+   "x": 3000,
+   "y": 1322,
+   "txt": "GRÁTIS",
+   "tam": 84,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 9.15,
+   "x": 2710,
+   "y": 1577,
+   "txt": "*2.* abre o terminal",
+   "centro": true,
+   "tam": 88,
+   "vel": 36
+  },
+  {
+   "tipo": "cartao",
+   "t": 9.45,
+   "x": 2710,
+   "y": 1897,
+   "w": 760,
+   "pad": 34,
+   "tam": 46,
+   "titulo": "terminal do Windows",
+   "ct": "azul",
+   "rot": -1,
+   "linhas": [
+    "e digita isto:"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 10.635,
+   "x": 2590,
+   "y": 2157,
+   "txt": "ollama run\n*llama3.2*",
+   "centro": true,
+   "tam": 104,
+   "vel": 26
+  },
+  {
+   "tipo": "foto",
+   "t": 11.285,
+   "x": 3010,
+   "y": 2407,
+   "src": "lhama",
+   "w": 360,
+   "prop": 1.1378,
+   "px": 702,
+   "rot": 4
+  },
+  {
+   "tipo": "balao",
+   "t": 11.685,
+   "x": 2690,
+   "y": 2467,
+   "txt": "sou eu!",
+   "tam": 54,
+   "rabo": "80%"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.17,
+   "x": 1650,
+   "y": 1577,
+   "txt": "baixa *uma vez só*",
+   "centro": true,
+   "tam": 92,
+   "vel": 36
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.37,
+   "x": 1250.0,
+   "y": 1812.0,
+   "w": 800,
+   "h": 130,
+   "lw": 8,
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.67,
+   "x": 1265.0,
+   "y": 1827.0,
+   "w": 770,
+   "h": 100,
+   "lw": 4,
+   "hach": "#9fb7e0",
+   "d": 1.2
+  },
+  {
+   "tipo": "numero",
+   "t": 14.149,
+   "x": 1590,
+   "y": 2177,
+   "valor": 2,
+   "pre": "≈ ",
+   "suf": " GB",
+   "tam": 190,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.449,
+   "x": 1650,
+   "y": 2697,
+   "txt": "llama3.2 de 3 bilhões · página do Ollama",
+   "tam": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.908,
+   "x": 1830,
+   "y": 2437,
+   "txt": "1x E PRONTO",
+   "tam": 64,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 15.4167,
+   "x": 590,
+   "y": 1577,
+   "txt": "*3.* tira a internet",
+   "centro": true,
+   "tam": 92,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 15.7167,
+   "x": 410,
+   "y": 1947,
+   "src": "cabo.jpg",
+   "w": 480,
+   "prop": 1.4977,
+   "rot": -3,
+   "leg": "tchau, cabo",
+   "tl": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 16.207,
+   "x": 880,
+   "y": 2007,
+   "src": "079_robo_ia_robozinho_dando_tchau",
+   "w": 340,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 28,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 16.825,
+   "x": 590,
+   "y": 2317,
+   "txt": "conversa *offline*",
+   "centro": true,
+   "tam": 88,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 17.613,
+   "x": 590,
+   "y": 2517,
+   "txt": "modelo novo = precisa de rede",
+   "centro": true,
+   "tam": 58,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.478,
+   "x": 590,
+   "y": 2697,
+   "txt": "depois de baixado, funciona sem conexão",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 19.6167,
+   "x": 590,
+   "y": 2722,
+   "txt": "seu PC *aguenta*?",
+   "centro": true,
+   "tam": 96,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.8667,
+   "x": 430,
+   "y": 3072,
+   "src": "memoria.jpg",
+   "w": 540,
+   "prop": 1.4977,
+   "rot": -2,
+   "leg": "memória RAM",
+   "tl": 34
+  },
+  {
+   "tipo": "numero",
+   "t": 19.57,
+   "x": 880,
+   "y": 3102,
+   "valor": 8,
+   "suf": " GB",
+   "tam": 120,
+   "cor": "vermelho",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 20.791,
+   "x": 590,
+   "y": 3482,
+   "txt": "modelos *pequenos*",
+   "centro": true,
+   "tam": 88,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.155,
+   "x": 590,
+   "y": 3842,
+   "txt": "1 a 3 bilhões de parâmetros · guias de 2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 21.155,
+   "x": 590,
+   "y": 3642,
+   "txt": "ex.: llama3.2",
+   "centro": true,
+   "tam": 60,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 21.512,
+   "x": 1650,
+   "y": 2722,
+   "txt": "e com *16*?",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "numero",
+   "t": 21.812,
+   "x": 1480,
+   "y": 3022,
+   "valor": 16,
+   "suf": " GB",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 22.012,
+   "x": 1650,
+   "y": 3262,
+   "txt": "já roda os *médios*",
+   "centro": true,
+   "tam": 80,
+   "vel": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 22.012,
+   "x": 1680,
+   "y": 3572,
+   "src": "167_inteligente_gorila_pensando",
+   "w": 380,
+   "gw": 380,
+   "gh": 209,
+   "prop": 1.8182,
+   "n": 19,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.212,
+   "x": 1650,
+   "y": 3822,
+   "txt": "7 a 8 bilhões · os guias variam",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 23.216700000000003,
+   "x": 2710,
+   "y": 2722,
+   "txt": "tudo no *CLIQUE*",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.466700000000003,
+   "x": 2490,
+   "y": 3032,
+   "src": "mouse.jpg",
+   "w": 400,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "sem digitar comando",
+   "tl": 30
+  },
+  {
+   "tipo": "cartao",
+   "t": 24.239,
+   "x": 2770,
+   "y": 3502,
+   "w": 640,
+   "pad": 32,
+   "tam": 46,
+   "titulo": "LM Studio · lmstudio.ai",
+   "ct": "azul",
+   "rot": 1,
+   "linhas": [
+    "mesma ideia:",
+    "IA local, com janelinha"
+   ]
+  },
+  {
+   "tipo": "balao",
+   "t": 23.814,
+   "x": 3010,
+   "y": 3052,
+   "txt": "ufa!",
+   "tam": 64,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.63,
+   "x": 2920,
+   "y": 3712,
+   "txt": "BONITINHO",
+   "tam": 60,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 26.783400000000004,
+   "x": 2710,
+   "y": 3867,
+   "txt": "é mais *LENTO*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.033400000000004,
+   "x": 2650,
+   "y": 4297,
+   "src": "tartaruga.jpg",
+   "w": 680,
+   "prop": 1.3509,
+   "rot": 2,
+   "leg": "seu PC pensando",
+   "tl": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 27.218,
+   "x": 2710,
+   "y": 4757,
+   "txt": "que o ChatGPT",
+   "centro": true,
+   "tam": 76,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 28.108,
+   "x": 1650,
+   "y": 3867,
+   "txt": "mas é *SEU*",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 28.955,
+   "x": 1420,
+   "y": 4097,
+   "txt": "de *graça*",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 28.358,
+   "x": 1850,
+   "y": 4297,
+   "src": "espiao.jpg",
+   "w": 460,
+   "prop": 1.5022,
+   "rot": 3,
+   "leg": "ninguém lendo",
+   "tl": 34
+  },
+  {
+   "tipo": "xis",
+   "t": 29.782,
+   "x": 1850,
+   "y": 4277,
+   "s": 160,
+   "lw": 16,
+   "d": 0.25
+  },
+  {
+   "tipo": "gif",
+   "t": 29.882,
+   "x": 1460,
+   "y": 4697,
+   "src": "125_raiva_streamer_furioso",
+   "w": 360,
+   "gw": 322,
+   "gh": 276,
+   "prop": 1.1667,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "o espião"
+  },
+  {
+   "tipo": "texto",
+   "t": 30.3667,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "sua IA, sem *internet*.",
+   "centro": true,
+   "tam": 200,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Desliga o Wi-Fi. Essa inteligência artificial continua respondendo.",
+   "blocos": [],
+   "duracao": 3.3
+  },
+  {
+   "fala": "Ela mora no seu computador. Nada do que você digita sai daí.",
+   "blocos": [],
+   "duracao": 2.9
+  },
+  {
+   "fala": "Passo um: entra em ollama.com e instala. É grátis.",
+   "blocos": [],
+   "duracao": 2.9
+  },
+  {
+   "fala": "Passo dois: abre o terminal e digita \"ollama run llama3.2\". Ele baixa o modelo, uns 2 gigas, uma vez só.",
+   "blocos": [],
+   "duracao": 6.2667
+  },
+  {
+   "fala": "Passo três: tira a internet e conversa. Só baixar modelo novo precisa de conexão.",
+   "blocos": [],
+   "duracao": 4.2
+  },
+  {
+   "fala": "Com 8 gigas de memória, use modelos pequenos. Com 16, já roda os médios.",
+   "blocos": [],
+   "duracao": 3.6
+  },
+  {
+   "fala": "Prefere tudo no clique? O LM Studio faz o mesmo com janelinha bonita.",
+   "blocos": [],
+   "duracao": 3.5667
+  },
+  {
+   "fala": "É mais lento que o ChatGPT. Mas é seu, de graça e sem ninguém lendo.",
+   "blocos": [],
+   "duracao": 3.6333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.4667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.58,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 0.32,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.5,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.099,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 3.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.712,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 5.812,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 8.583,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 11.505,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.785,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 14.669,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.988,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 15.937,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.407,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 18.698,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 20.087,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.375,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.212,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 22.432,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.687,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.914,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 25.71,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 27.253,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.578,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.082,
+   "arq": "pop.wav",
+   "vol": 0.14
+  }
+ ],
+ "cta": 33.679,
+ "sfx": "assets/sfx.flac"
+}

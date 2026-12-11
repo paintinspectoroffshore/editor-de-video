@@ -103,7 +103,8 @@ def revisar(pasta: Path):
 
 
 def proximo() -> int:
-    return max([int(d.name[:2]) for d in CAT.iterdir() if d.is_dir() and d.name[:2].isdigit()] + [0]) + 1
+    # número inteiro antes do "_" (aceita 100+; name[:2] gerava colisão no 100)
+    return max([int(d.name.split("_")[0]) for d in CAT.iterdir() if d.is_dir() and d.name.split("_")[0].isdigit()] + [0]) + 1
 
 
 def quadros(v: Path, saida: Path):
@@ -152,12 +153,13 @@ def nova(args: list[str]):
 
 def salvar(pasta: Path, escolhas: Path):
     from PIL import Image, ImageDraw, ImageFont
-    novos = []
+    novos, linhas = [], []
     for l in escolhas.read_text(encoding="utf-8").splitlines():
         if not l.strip() or l.startswith("#"):
-            continue
+            linhas.append(l); continue
         n, arq, fr, est = [x.strip() for x in l.split("|")[:4]]
         n = f"{proximo():02d}" if n == "auto" else n
+        linhas.append("|".join([n, arq, fr, est]))  # grava o número real: detalhar/fechar não acham "auto"
         v = pasta / f"{arq}.mp4"
         dest = CAT / f"{n}_{est}"; dest.mkdir(parents=True, exist_ok=True)
         frame(v, duracao(v) * float(fr), dest / "frame.jpg"); quadros(v, dest / "quadros.jpg")
@@ -167,6 +169,7 @@ def salvar(pasta: Path, escolhas: Path):
             link = json.loads(j.read_text(encoding="utf-8")).get("webpage_url", "")
         ficha(dest, n, est, est.replace("-", " "), "visual", link)
         novos.append(dest / "frame.jpg")
+    escolhas.write_text("\n".join(linhas) + "\n", encoding="utf-8")
     # mosaico do lote
     fonte = ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 30)
     W, H, P, C = 270, 480, 8, 6
@@ -174,7 +177,7 @@ def salvar(pasta: Path, escolhas: Path):
     tela = Image.new("RGB", (C * W + (C + 1) * P, R * H + (R + 1) * P), "white")
     for i, p in enumerate(novos):
         im = Image.open(p).convert("RGB").resize((W, H)); d = ImageDraw.Draw(im)
-        d.rectangle([0, 0, 58, 42], fill="black"); d.text((8, 5), p.parent.name[:2], font=fonte, fill="white")
+        d.rectangle([0, 0, 58, 42], fill="black"); d.text((8, 5), p.parent.name.split("_")[0], font=fonte, fill="white")
         tela.paste(im, (P + (i % C) * (W + P), P + (i // C) * (H + P)))
     nfolhas = len(list(CAT.glob("_FOLHA-DE-CONTATO-*.jpg")))
     saida = CAT / f"_FOLHA-DE-CONTATO-{nfolhas + 1}.jpg"

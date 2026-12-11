@@ -1,0 +1,38 @@
+{
+ "ps5_fat": {
+  "titulo": "Black and white Playstation 5 base edition with controller",
+  "autor": "Howardcorn33",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=133893528"
+ },
+ "ps5_pro": {
+  "titulo": "PlayStation 5 Pro no disc drive",
+  "autor": "BeatEmUps",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=195389127"
+ },
+ "dualsense": {
+  "titulo": "DualSense-Wireless-1-square_medium",
+  "autor": "pockethifi",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/31667440@N04/54113355210"
+ },
+ "fuba": {
+  "titulo": "Polenta - cornmeal mush",
+  "autor": "david.orban",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/44124368329@N01/4074388773"
+ },
+ "turbina": {
+  "titulo": "Turbofan engine",
+  "autor": "ryochiji",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/66685169@N00/3781210267"
+ },
+ "ps5_digital": {
+  "titulo": "PS5DigitalEdition.png",
+  "autor": "Wfrmsf",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PS5DigitalEdition.png"
+ }
+}

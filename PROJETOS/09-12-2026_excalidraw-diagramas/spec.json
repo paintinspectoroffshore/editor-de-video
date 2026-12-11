@@ -1,0 +1,88 @@
+{
+ "slug": "excalidraw-diagramas",
+ "repo": "excalidraw/excalidraw",
+ "site": "https://excalidraw.com",
+ "titulo": "Desenhe suas ideias grátis",
+ "nome": "Excalidraw",
+ "carimbo": "RABISCO",
+ "link": "https://github.com/excalidraw/excalidraw",
+ "destaques": "ideia grátis diagramas 137 mil Excalidraw",
+ "pronuncia": "Excalidraw=Ékscalidrô; SVG=ésse vê gê; GitHub=Guít rãb",
+ "falas": [
+  "Precisa explicar uma ideia e só tem slide chato? Esse quadro branco grátis desenha como se fosse à mão.",
+  "O Excalidraw é um quadro virtual para criar diagramas, mapas mentais e desenhos com traço de rabisco.",
+  "Abre no navegador, sem cadastro. Você arrasta as formas, escreve e chama os amigos para desenhar junto, em tempo real.",
+  "É código aberto, licença MIT, e tem mais de cento e trinta e sete mil estrelas no GitHub. Exporta em imagem ou SVG.",
+  "Qual ideia sua merece virar desenho? Comenta EXCALIDRAW que eu te envio o link no direct."
+ ],
+ "a": [
+  [
+   "explicar",
+   "slide",
+   "gratis",
+   "mao"
+  ],
+  [
+   "diagramas",
+   "rabisco"
+  ],
+  [
+   "cadastro",
+   "navegador"
+  ],
+  [
+   "estrelas",
+   "exporta"
+  ],
+  [
+   "desenho",
+   "excalidraw"
+  ]
+ ],
+ "f": [
+  [
+   "formas",
+   "chip",
+   "formas"
+  ],
+  [
+   "escreve",
+   "lampada",
+   "escrever"
+  ],
+  [
+   "amigos",
+   "multidao",
+   "amigos"
+  ]
+ ],
+ "t": [
+  "ideias *desenhadas*",
+  "o *Excalidraw*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "m": [
+  "217_vergonha_falam_qualquer_coisa",
+  "208_confuso_homem_e_formulas",
+  "222_comemoracao_jogador_comemorando",
+  "166_inteligente_dedo_na_testa_cerebros"
+ ],
+ "mt": [
+  "slide chato",
+  "entendi nada",
+  "ficou claro",
+  "qual ideia?"
+ ],
+ "serve": "diagramas e mapas\n*mentais* à mão",
+ "chave": "grátis · sem cadastro",
+ "licenca": "MIT · código aberto",
+ "chave_cta": "EXCALIDRAW",
+ "pergunta": "qual ideia merece\nvirar *desenho*?",
+ "revela": "ideia *clara*",
+ "legenda": "Precisa explicar uma ideia e só tem slide chato? O Excalidraw é um quadro branco virtual para diagramas, mapas mentais e desenhos com traço de rabisco. Abre no navegador, sem cadastro, e tem mais de 137 mil estrelas no GitHub.\n\nQual ideia sua merece virar desenho? Comenta EXCALIDRAW que eu te envio o link no direct.\n\n#excalidraw #diagramas #opensource #produtividade #tecnologia",
+ "estrelas": 137137,
+ "forks": 16544,
+ "ano": "2020"
+}

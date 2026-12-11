@@ -1,0 +1,922 @@
+"""Núcleo do X-GO Studio: lê o projeto (estilos, atlas, catálogo, projetos, skills) e dispara o Claude Code.
+
+Usado pelo servidor web (servidor.py) e pelo servidor MCP (03-mcp/mcp_studio.py): uma fonte só.
+Nada aqui lê o conteúdo de 00-SISTEMA/segredos/ (só confere se o arquivo existe).
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import time
+import uuid
+from datetime import datetime, timedelta
+from pathlib import Path
+
+STUDIO = Path(__file__).resolve().parents[1]
+RAIZ = STUDIO.parents[1]
+BIN = RAIZ / "00-SISTEMA" / "bin"
+DADOS = STUDIO / "08-dados"
+PEDIDOS = DADOS / "pedidos"
+LOGS = DADOS / "logs"
+CACHE = DADOS / "cache"
+BIBLIO = DADOS / "biblioteca"
+for _d in (PEDIDOS, LOGS, CACHE, BIBLIO):
+    _d.mkdir(parents=True, exist_ok=True)
+
+ATLAS = RAIZ / ".claude" / "skills" / "motion-3d-por-referencia" / "atlas"
+CATALOGO = RAIZ / "REFERÊNCIAS" / "CATALOGO"
+MIDIA = {  # raiz pública /midia/<nome>/... -> pasta real (só leitura)
+    "atlas": ATLAS,
+    "prontos": RAIZ / "VIDEOS PRONTOS",
+    "projetos": RAIZ / "PROJETOS",
+    "carrosseis": RAIZ / "CARROSSEIS",
+    "frames": CATALOGO / "_FRAMES",
+    "catalogo": CATALOGO,
+    "biblioteca": BIBLIO,
+    "ref": STUDIO / "06-referencia-video",
+}
+MARCA = {"nome": "X-GO Studio", "perfil": "@well.free", "dono": "Well Machado", "loja": "https://xgoos.com.br/"}
+PY = sys.executable or "python"
+NO_WINDOW = 0x08000000 if os.name == "nt" else 0
+
+
+# ---------------------------------------------------------------- utilidades
+def ler_json(p: Path, padrao=None):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except Exception:
+        return padrao
+
+
+def gravar_json(p: Path, dado) -> None:
+    tmp = Path(str(p) + ".tmp")
+    tmp.write_text(json.dumps(dado, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, p)
+
+
+def url_midia(raiz: str, rel: Path | str) -> str:
+    from urllib.parse import quote
+    return f"/midia/{raiz}/" + quote(str(rel).replace("\\", "/"))
+
+
+def caminho_midia(raiz: str, rel: str) -> Path | None:
+    """Resolve /midia/<raiz>/<rel> para um arquivo real, sem sair da pasta (evita ../)."""
+    base = MIDIA.get(raiz)
+    if not base:
+        return None
+    p = (base / rel).resolve()
+    try:
+        p.relative_to(base.resolve())
+    except ValueError:
+        return None
+    return p if p.is_file() else None
+
+
+def _rel_ou_none(raiz: str, rel: str | None):
+    if not rel:
+        return None
+    r, _, resto = rel.partition("/")
+    if caminho_midia(r, resto):
+        return url_midia(r, resto)
+    if r == "prontos" and caminho_midia(r, "_publicados/" + resto):  # vídeo já postado foi movido
+        return url_midia(r, "_publicados/" + resto)
+    return None
+
+
+def _prontos_mp4():
+    """Vídeos prontos + já publicados (VIDEOS PRONTOS/ e VIDEOS PRONTOS/_publicados/), mais novos primeiro."""
+    base = MIDIA["prontos"]
+    arqs = list(base.glob("*.mp4")) + list((base / "_publicados").glob("*.mp4"))
+    return sorted(arqs, key=lambda p: p.stat().st_mtime, reverse=True)
+
+
+def slug_ok(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s)).strip("-")[:60]
+
+
+_cache: dict = {}
+
+
+def em_cache(chave: str, seg: float, fn):
+    agora = time.time()
+    v = _cache.get(chave)
+    if v and agora - v[0] < seg:
+        return v[1]
+    dado = fn()
+    _cache[chave] = (agora, dado)
+    return dado
+
+
+# ---------------------------------------------------------------- estilos
+def _producao():
+    reg = ler_json(STUDIO / "04-estilos" / "estilos.json", {"estilos": []})["estilos"]
+    out = []
+    for i, e in enumerate(reg, 1):
+        out.append({
+            "id": e["id"], "numero": i, "nome": e["nome"], "familia": e["familia"], "selo": "Do estúdio",
+            "formato": e["formato"], "duracao_s": None, "descricao": e["descricao"], "bom_para": e.get("bom_para", ""),
+            "video": _rel_ou_none("", e.get("video")), "poster": _rel_ou_none("", e.get("poster")),
+            "skill": e.get("skill"), "comando": " ".join(["python"] + e["comando_novo"]) if e.get("comando_novo") else None,
+            "comando_novo": e.get("comando_novo"), "grupo": "estilos", "status": e.get("status", ""),
+            "passos": e.get("passos", []), "_prompt": e.get("prompt", ""),
+        })
+    return out
+
+
+def _opuscar():
+    md = RAIZ / "REFERÊNCIAS" / "OPUSCAR.md"
+    if not md.exists():
+        return []
+    txt = md.read_text(encoding="utf-8")
+    parte = txt.split("## Os 99", 1)[-1]
+    out = []
+    for linha in parte.splitlines():
+        c = [x.strip() for x in linha.strip().strip("|").split("|")]
+        if len(c) < 7 or not c[0].isdigit():
+            continue
+        num, slug, nome, fam, uso, viab, poster = c[:7]
+        slug = slug.strip("`")
+        nome = nome.replace("⭐", "").strip()
+        poster = poster.strip("`")
+        out.append({
+            "id": f"OP-{int(num):02d}", "numero": int(num), "nome": nome, "familia": fam, "selo": "Opuscar",
+            "formato": "9:16", "duracao_s": None, "descricao": f"Estilo de filme Opuscar `{slug}`. Viabilidade {viab}.",
+            "bom_para": uso, "video": None, "poster": _rel_ou_none("", f"frames/opuscar/{poster}"),
+            "skill": "opuscar", "comando": "python 00-SISTEMA/bin/produzir.py novo <slug>",
+            "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos", "status": viab,
+            "destaque": "⭐" in linha, "passos": ["skill opuscar (REFERÊNCIAS/OPUSCAR.md)", "composição Opuscar no Remotion"],
+            "_prompt": (f"Quero um Reel 9:16 no estilo Opuscar \"{nome}\" (`{slug}`), com a skill opuscar, sobre: [TEMA DO VÍDEO].\n\n"
+                        f"- Gancho: [FRASE OU \"proponha 3\"].\n- O que precisa aparecer: [PONTOS PRINCIPAIS].\n"
+                        f"- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."),
+        })
+    return out
+
+
+def _atlas():
+    out = []
+    for f in sorted(ATLAS.glob("*/ficha.json")):
+        d = ler_json(f, {}) or {}
+        pasta = f.parent.name
+        prompt = (f.parent / "PROMPT.md").read_text(encoding="utf-8") if (f.parent / "PROMPT.md").exists() else ""
+        out.append({
+            "id": f"3D-{int(d.get('numero', 0)):02d}", "numero": int(d.get("numero", 0)), "nome": d.get("nome", pasta),
+            "familia": d.get("estilo", ""), "tipo": d.get("tipo", ""), "selo": "3D", "formato": "16:9",
+            "duracao_s": d.get("duracao_s"), "descricao": d.get("descricao", ""), "bom_para": d.get("bom_para", ""),
+            "video": _rel_ou_none("", f"atlas/{pasta}/previa.mp4"), "poster": _rel_ou_none("", f"atlas/{pasta}/poster.jpg"),
+            "skill": "motion-3d-por-referencia", "comando": f"python .claude/skills/motion-3d-por-referencia/scripts/atlas.py {int(d.get('numero', 0))}",
+            "comando_novo": None, "grupo": "3d", "status": "aprovado " + d.get("aprovado_em", ""), "pasta_atlas": pasta,
+            "passos": [f"atlas.py {int(d.get('numero', 0))} (ficha, MÉTODO, código para copiar)", "scripts/novo-projeto.py", "trocar o conteúdo pelo tema", "render.mjs"],
+            "_prompt": prompt,
+        })
+    return out
+
+
+def _inspiracao():
+    nomes = {}
+    ind = CATALOGO / "INDICE.md"
+    if ind.exists():
+        for linha in ind.read_text(encoding="utf-8").splitlines():
+            c = [x.strip() for x in linha.strip().strip("|").split("|")]
+            if len(c) >= 4 and c[0].isdigit():
+                nomes[c[1].strip("`")] = (c[2], c[3], c[4] if len(c) > 4 else "")
+    out = []
+    for d in sorted(CATALOGO.glob("[0-9]*_*")):
+        if not d.is_dir():
+            continue
+        num, _, slug = d.name.partition("_")
+        nome, tipo, pegar = nomes.get(slug, (slug.replace("-", " ").capitalize(), "visual", ""))
+        poster = None
+        for cand in (f"frames/{d.name}.jpg", f"catalogo/{d.name}/frame.jpg"):
+            poster = poster or _rel_ou_none("", cand)
+        video = _rel_ou_none("", f"catalogo/{d.name}/video.mp4")
+        out.append({
+            "id": f"INS-{d.name}", "numero": int(num) if num.isdigit() else 0, "nome": nome.strip("`"), "familia": tipo,
+            "selo": "Inspiração", "formato": "9:16", "duracao_s": None, "descricao": pegar, "bom_para": pegar,
+            "video": video, "poster": poster, "skill": "catalogo", "comando": "python 00-SISTEMA/bin/padrao01.py novo <slug>",
+            "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"], "grupo": "inspiracao", "status": tipo,
+            "passos": [f"ler REFERÊNCIAS/CATALOGO/{d.name}/ (REF.md, DNA.md, BIBLIOTECA se houver)", "produzir no padrão 01 com a gramática da referência"],
+            "_prompt": (f"Quero um Reel inspirado na referência {num} \"{nome}\" do catálogo (REFERÊNCIAS/CATALOGO/{d.name}/: leia REF.md e DNA.md; "
+                        f"estudo, não cópia) sobre: [TEMA DO VÍDEO].\n\n- O que pegar da referência: [{pegar or 'RITMO, CORES, TRANSIÇÕES'}].\n"
+                        f"- Gancho: [FRASE OU \"proponha 3\"].\n- Duração: até [SEGUNDOS] s."),
+        })
+    return out
+
+
+def _meus():
+    base = MIDIA["prontos"]
+    out = []
+    for p in _prontos_mp4():
+        m = re.match(r"(\d+)\s*-\s*(.+)\.mp4$", p.name)
+        num, slug = (int(m.group(1)), m.group(2).strip()) if m else (0, p.stem)
+        out.append({
+            "id": f"MEU-{p.stem}", "numero": num, "nome": slug.replace("-", " ").capitalize(), "familia": "Vídeo pronto",
+            "selo": "Seu", "formato": "9:16", "duracao_s": None, "descricao": f"VIDEOS PRONTOS/{p.name}",
+            "bom_para": "Fazer outro vídeo no mesmo estilo deste.", "video": url_midia("prontos", p.relative_to(base).as_posix()), "poster": None,
+            "skill": "quadro", "comando": "python 00-SISTEMA/bin/padrao01.py novo <slug>",
+            "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"], "grupo": "meus", "status": "pronto",
+            "passos": [f"achar o projeto de origem em PROJETOS/*_{slug}", "copiar o montar.py como modelo", "padrao01.py novo/voz/previa/entrega"],
+            "_prompt": (f"Quero um vídeo novo no MESMO ESTILO de VIDEOS PRONTOS/{p.name} (ache o projeto de origem em PROJETOS/*_{slug} e "
+                        f"use o montar.py dele como modelo) sobre: [TEMA DO VÍDEO].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Duração: até [SEGUNDOS] s."),
+        })
+    return out
+
+
+def todos_estilos():
+    return em_cache("estilos", 300, lambda: _producao() + _opuscar() + _atlas() + _inspiracao() + _meus())
+
+
+def _publico(e):
+    d = {k: v for k, v in e.items() if not k.startswith("_") and k != "comando_novo"}
+    if d.get("video") and not d.get("poster"):  # capa gerada do próprio vídeo (ffmpeg, cache)
+        from urllib.parse import quote
+        d["poster"] = "/api/miniatura?u=" + quote(d["video"], safe="")
+    return d
+
+
+def estilos(grupo: str | None = None, busca: str = ""):
+    lst = todos_estilos()
+    if grupo:
+        lst = [e for e in lst if e["grupo"] == grupo]
+    if busca:
+        b = busca.lower()
+        lst = [e for e in lst if b in (e["nome"] + " " + e["familia"] + " " + e["descricao"] + " " + e["id"]).lower()]
+    return [_publico(e) for e in lst]
+
+
+def estilo(eid: str):
+    e = next((x for x in todos_estilos() if x["id"].lower() == str(eid).lower()), None)
+    if not e:
+        return None
+    pub = _publico(e)
+    base = e["_prompt"].strip()
+    pub["prompts"] = {
+        "prompt": ("Quero este estilo com o meu tema, o mais perto possível do exemplo: a mesma estrutura, o mesmo estilo e o mesmo ritmo.\n\n" + base)
+        if e["grupo"] == "3d" else base,
+        "perguntas": (f"Use \"{e['nome']}\" ({e['id']}, skill {e['skill']}) como referência.\n\nMeu tema: [DIGA O SEU TEMA EM 1 FRASE].\n\n"
+                      f"Antes de produzir, me faça as perguntas essenciais que faltarem e preencha você as lacunas deste estilo."),
+        "referencia": "",
+    }
+    return pub
+
+
+# ---------------------------------------------------------------- projetos
+def _prontos_por_slug():
+    idx = {}
+    for base in (MIDIA["prontos"], MIDIA["prontos"] / "_publicados"):
+        for p in base.glob("*.mp4") if base.exists() else []:
+            m = re.match(r"\d+\s*-\s*(.+)\.mp4$", p.name)
+            if m:
+                rel = p.relative_to(MIDIA["prontos"]).as_posix()
+                idx.setdefault(m.group(1).strip(), url_midia("prontos", rel))
+    return idx
+
+
+ETAPAS_REEL = ["pasta criada", "roteiro", "voz", "prévia pronta", "final pronto"]
+
+
+def _estilo_de(pasta: Path) -> str:
+    m = pasta / "montar.py"
+    if m.exists():
+        t = m.read_text(encoding="utf-8", errors="ignore")[:6000].lower()
+        for chave, nome in (("isometrico", "103"), ("colagem", "102"), ("quadro", "01")):
+            if chave in t:
+                return nome
+    if (pasta / "roteiro.json").exists():
+        return "Traço/legado"
+    return "—"
+
+
+def _data_de(nome: str):
+    m = re.match(r"(\d{2})-(\d{2})-(\d{4})_", nome) or re.match(r"(\d{4})-(\d{2})-(\d{2})_", nome)
+    if not m:
+        return None
+    a, b, c = m.groups()
+    return f"{c}-{b}-{a}" if len(a) == 2 else f"{a}-{b}-{c}"
+
+
+def _reel(p: Path, prontos):
+    slug = p.name.split("_", 1)[-1]
+    etapa = 0
+    if (p / "ROTEIRO.md").exists() or (p / "roteiro.json").exists():
+        etapa = 1
+    aud = p / "audio"
+    if aud.is_dir() and any(aud.glob("*.mp3")) or (aud.is_dir() and any(aud.glob("*.wav"))):
+        etapa = 2
+    mos = p / "previa" / "_MOSAICO.jpg"
+    if mos.exists():
+        etapa = 3
+    final = prontos.get(slug)
+    if final:
+        etapa = 4
+    rel = p.name
+    return {
+        "pasta": p.name, "slug": slug, "data": _data_de(p.name), "tipo": "reels", "estilo": _estilo_de(p),
+        "etapa": ETAPAS_REEL[etapa], "etapa_n": etapa, "status": ETAPAS_REEL[etapa],
+        "mosaico": url_midia("projetos", f"{rel}/previa/_MOSAICO.jpg") if mos.exists() else None,
+        "final": url_midia("projetos", f"{rel}/previa/_FINAL.jpg") if (p / "previa" / "_FINAL.jpg").exists() else None,
+        "video": final, "atualizado": datetime.fromtimestamp(p.stat().st_mtime).isoformat(timespec="minutes"),
+    }
+
+
+def _carrossel(p: Path):
+    slug = p.name.split("_", 1)[-1]
+    etapa, estilo_c = 0, "—"
+    if (p / "carrossel-animado.json").exists():
+        etapa, estilo_c = 1, "C01"
+    elif (p / "carrossel.json").exists():
+        etapa, estilo_c = 1, "C-EST"
+    paginas = sorted((p / "paginas").glob("pagina*.mp4")) if (p / "paginas").is_dir() else []
+    slides = sorted((p / "slides").glob("*.jpg")) if (p / "slides").is_dir() else []
+    mos = p / "_MOSAICO.jpg"
+    if paginas or slides or mos.exists():
+        etapa = 3
+    return {
+        "pasta": p.name, "slug": slug, "data": _data_de(p.name), "tipo": "carrosseis", "estilo": estilo_c,
+        "etapa": ["pasta criada", "roteiro", "", "prévia pronta"][etapa], "etapa_n": etapa,
+        "status": ["pasta criada", "json pronto", "", "prévia pronta"][etapa],
+        "mosaico": url_midia("carrosseis", f"{p.name}/_MOSAICO.jpg") if mos.exists() else None, "final": None,
+        "video": url_midia("carrosseis", f"{p.name}/paginas/{paginas[0].name}") if paginas else None,
+        "paginas": [url_midia("carrosseis", f"{p.name}/paginas/{x.name}") for x in paginas],
+        "slides": [url_midia("carrosseis", f"{p.name}/slides/{x.name}") for x in slides],
+        "atualizado": datetime.fromtimestamp(p.stat().st_mtime).isoformat(timespec="minutes"),
+    }
+
+
+def projetos(tipo: str = "todos"):
+    def calc():
+        prontos = _prontos_por_slug()
+        r = [_reel(p, prontos) for p in MIDIA["projetos"].iterdir() if p.is_dir() and not p.name.startswith((".", "_"))]
+        c = [_carrossel(p) for p in MIDIA["carrosseis"].iterdir() if p.is_dir() and not p.name.startswith((".", "_"))]
+        return r, c
+    r, c = em_cache("projetos", 15, calc)
+    lst = r if tipo == "reels" else c if tipo == "carrosseis" else r + c
+    return sorted(lst, key=lambda x: (x["data"] or "", x["atualizado"]), reverse=True)
+
+
+def projeto(pasta: str, tipo: str = "reels"):
+    base = MIDIA["carrosseis" if tipo == "carrosseis" else "projetos"]
+    p = (base / pasta).resolve()
+    if p.parent != base.resolve() or not p.is_dir():
+        return None
+    info = _carrossel(p) if tipo == "carrosseis" else _reel(p, _prontos_por_slug())
+    def ler(n, lim=20000):
+        f = p / n
+        return f.read_text(encoding="utf-8", errors="ignore")[:lim] if f.exists() else None
+    info["roteiro"] = ler("ROTEIRO.md") or ler("carrossel-animado.json") or ler("carrossel.json")
+    info["legenda"] = ler("legenda.txt") or ler("LEGENDA.md")
+    info["arquivos"] = sorted(x.name + ("/" if x.is_dir() else "") for x in p.iterdir())[:80]
+    info["caminho"] = str(p)
+    return info
+
+
+# ---------------------------------------------------------------- outras telas
+def biblioteca():
+    vids = []
+    for p in _prontos_mp4():
+        st = p.stat()
+        vids.append({"nome": p.name, "url": url_midia("prontos", p.relative_to(MIDIA["prontos"]).as_posix()), "poster": None,
+                     "publicado": p.parent.name == "_publicados",
+                     "tamanho_mb": round(st.st_size / 1e6, 1), "data": datetime.fromtimestamp(st.st_mtime).isoformat(timespec="minutes")})
+    imgs = [{"nome": p.name, "url": url_midia("biblioteca", p.name), "data": datetime.fromtimestamp(p.stat().st_mtime).isoformat(timespec="minutes")}
+            for p in sorted(BIBLIO.glob("*.png"), key=lambda x: x.stat().st_mtime, reverse=True)]
+    return {"videos": vids, "imagens": imgs}
+
+
+def _frontmatter(txt: str) -> dict:
+    m = re.match(r"^---\s*\n(.*?)\n---", txt, re.S)
+    out = {}
+    if m:
+        chave = None
+        for linha in m.group(1).splitlines():
+            if linha.startswith((" ", "	")) and chave:  # continuação de bloco (> ou |)
+                out[chave] = (out[chave] + " " + linha.strip()).strip()
+                continue
+            k, _, v = linha.partition(":")
+            if not _:
+                continue
+            chave = k.strip()
+            v = v.strip()
+            out[chave] = "" if v in (">", "|", ">-", "|-") else v.strip('"').strip("'")
+    return out
+
+
+def skills():
+    out = []
+    for f in sorted((RAIZ / ".claude" / "skills").glob("*/SKILL.md")):
+        fm = _frontmatter(f.read_text(encoding="utf-8", errors="ignore")[:4000])
+        out.append({"nome": fm.get("name", f.parent.name), "descricao": fm.get("description", "")[:400], "pasta": f.parent.name})
+    return out
+
+
+def memoria(arquivo: str | None = None):
+    base = RAIZ / "_memoria-claude"
+    if arquivo:
+        p = (base / arquivo).resolve()
+        if p.parent != base.resolve() or p.suffix != ".md" or not p.exists():
+            return None
+        return {"arquivo": p.name, "texto": p.read_text(encoding="utf-8", errors="ignore")}
+    out = []
+    for f in sorted(base.glob("*.md")):
+        t = f.read_text(encoding="utf-8", errors="ignore")
+        fm = _frontmatter(t)
+        out.append({"arquivo": f.name, "titulo": fm.get("name", f.stem), "descricao": fm.get("description", "")})
+    return out
+
+
+def _versao_claude():
+    exe = shutil.which("claude")
+    if not exe:
+        return None
+    try:
+        r = subprocess.run([exe, "--version"], capture_output=True, text=True, timeout=20, creationflags=NO_WINDOW)
+        return (r.stdout or "").strip().split("\n")[0] or "instalado"
+    except Exception:
+        return "instalado"
+
+
+def mcp_registrado() -> bool:
+    d = ler_json(RAIZ / ".mcp.json", {}) or {}
+    return "xgo-studio" in (d.get("mcpServers") or {})
+
+
+def conexoes():
+    seg = RAIZ / "00-SISTEMA" / "segredos"
+    def existe(n):
+        f = seg / n
+        return f.exists() and f.stat().st_size > 0
+    def prog(nome, exe, acao):
+        w = shutil.which(exe)
+        return {"id": exe, "nome": nome, "tipo": "programa", "ok": bool(w), "detalhe": "encontrado" if w else "não encontrado", "acao": "" if w else acao}
+    claude_v = em_cache("claude_v", 600, _versao_claude)
+    lst = [
+        {"id": "claude", "nome": "Claude Code (CLI)", "tipo": "assistente", "ok": bool(claude_v), "detalhe": claude_v or "não encontrado",
+         "acao": "" if claude_v else "instale com: npm i -g @anthropic-ai/claude-code"},
+        {"id": "mcp", "nome": "Servidor MCP xgo-studio", "tipo": "ponte", "ok": mcp_registrado(),
+         "detalhe": "registrado em .mcp.json (aprove 1 vez no Claude Code)" if mcp_registrado() else "não registrado",
+         "acao": "" if mcp_registrado() else "acrescente xgo-studio no .mcp.json da raiz"},
+        prog("FFmpeg", "ffmpeg", "rode instalar.ps1"), prog("yt-dlp", "yt-dlp", "rode instalar.ps1"),
+        prog("Node.js", "node", "rode instalar.ps1"), prog("Python", "python", "rode instalar.ps1"),
+        {"id": "remotion", "nome": "Motor Remotion", "tipo": "motor", "ok": (RAIZ / "FERRAMENTAS/Remotion/node_modules").is_dir(),
+         "detalhe": "FERRAMENTAS/Remotion", "acao": "npm install em FERRAMENTAS/Remotion"},
+        {"id": "motor3d", "nome": "Motor 3D (three.js)", "tipo": "motor", "ok": (RAIZ / "FERRAMENTAS/Motor3D").is_dir(),
+         "detalhe": "FERRAMENTAS/Motor3D", "acao": ""},
+        {"id": "atlas", "nome": "Atlas de motions 3D", "tipo": "acervo", "ok": ATLAS.is_dir(), "detalhe": f"{len(list(ATLAS.glob('*/ficha.json')))} motions", "acao": ""},
+    ]
+    for arq, nome, acao in (("elevenlabs.key", "ElevenLabs (voz)", "cole a chave em 00-SISTEMA/segredos/elevenlabs.key (sem chave a voz cai para edge-tts)"),
+                            ("instagram.json", "Instagram (API oficial)", "preencha 00-SISTEMA/segredos/instagram.json"),
+                            ("hermes.json", "Hermes (fila e publicação)", "preencha 00-SISTEMA/segredos/hermes.json"),
+                            ("telegram.key", "Telegram", "cole a chave em 00-SISTEMA/segredos/telegram.key")):
+        ok = existe(arq)
+        lst.append({"id": arq, "nome": nome, "tipo": "chave", "ok": ok, "detalhe": "chave presente (não é mostrada)" if ok else "sem chave", "acao": "" if ok else acao})
+    return lst
+
+
+# ---------------------------------------------------------------- uso real (registros locais)
+_uso = {"claude": ler_json(CACHE / "uso-claude.json") or {"calculando": True}}
+
+
+def _calc_uso_claude():
+    base = Path.home() / ".claude" / "projects"
+    corte = time.time() - 7 * 86400
+    corte_iso = datetime.utcfromtimestamp(corte).strftime("%Y-%m-%dT%H:%M:%S")
+    msgs, tokens, sessoes, ultima = 0, 0, set(), ""
+    for f in base.glob("*/*.jsonl") if base.exists() else []:
+        try:
+            if f.stat().st_mtime < corte:
+                continue
+            with f.open(encoding="utf-8", errors="ignore") as fh:
+                for linha in fh:
+                    if '"type":"assistant"' not in linha:
+                        continue
+                    try:
+                        d = json.loads(linha)
+                    except Exception:
+                        continue
+                    ts = d.get("timestamp", "")
+                    if ts < corte_iso:
+                        continue
+                    msgs += 1
+                    tokens += int(((d.get("message") or {}).get("usage") or {}).get("output_tokens") or 0)
+                    sessoes.add(d.get("sessionId"))
+                    ultima = max(ultima, ts)
+        except Exception:
+            continue
+    return {"mensagens_7d": msgs, "tokens_saida_7d": tokens, "sessoes_7d": len(sessoes), "ultima": ultima[:16].replace("T", " "),
+            "fonte": "registros locais do Claude Code (~/.claude/projects)"}
+
+
+def atualizar_uso(bloquear=False):
+    def job():
+        try:
+            _uso["claude"] = _calc_uso_claude()
+            gravar_json(CACHE / "uso-claude.json", _uso["claude"])
+        except Exception as ex:
+            _uso["claude"] = None
+            print("uso:", ex, file=sys.stderr)
+        _uso["quando"] = time.time()
+    if bloquear:
+        job()
+    elif time.time() - _uso.get("quando", 0) > 600 and not _uso.get("rodando"):
+        _uso["rodando"] = True
+        threading.Thread(target=lambda: (job(), _uso.update(rodando=False)), daemon=True).start()
+
+
+def _rodar_py(args, timeout=60):
+    r = subprocess.run([PY, "-X", "utf8", *args], cwd=RAIZ, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", timeout=timeout, creationflags=NO_WINDOW)
+    return r.returncode, (r.stdout or "") + (r.stderr or "")
+
+
+def saldo_eleven():
+    """Consulta o saldo (GET de assinatura; não gasta crédito). A chave é lida pelo próprio eleven.py e nunca sai."""
+    codigo = "import sys,json; sys.path.insert(0, sys.argv[1]); import eleven; print(json.dumps(eleven.saldo(), ensure_ascii=False))"
+    rc, out = _rodar_py(["-c", codigo, str(BIN)], timeout=40)
+    try:
+        d = json.loads(out.strip().splitlines()[-1])
+        d["quando"] = datetime.now().isoformat(timespec="minutes")
+        gravar_json(CACHE / "eleven.json", d)
+        return d
+    except Exception:
+        raise RuntimeError("não consegui ler o saldo: " + out.strip()[-300:])
+
+
+def instagram():
+    if not (RAIZ / "00-SISTEMA" / "segredos" / "instagram.json").exists():
+        raise RuntimeError("Instagram não vinculado: preencha 00-SISTEMA/segredos/instagram.json")
+    rc, out = _rodar_py([str(BIN / "insta.py"), "conferir"], timeout=60)
+    m = re.search(r"seguidores\D{0,10}([\d.]+)", out, re.I)
+    d = {"saida": out.strip()[-1500:], "seguidores": m.group(1) if m else None, "quando": datetime.now().isoformat(timespec="minutes"), "ok": rc == 0}
+    gravar_json(CACHE / "instagram.json", d)
+    return d
+
+
+def agenda():
+    rc, out = _rodar_py([str(BIN / "enviar.py"), "status"], timeout=60)
+    return {"ok": rc == 0, "saida": out.strip()[-6000:]}
+
+
+def estado():
+    atualizar_uso()
+    cont = {
+        "projetos": len(projetos("reels")), "carrosseis": len(projetos("carrosseis")),
+        "prontos": len(_prontos_mp4()),
+        "estilos": len([e for e in todos_estilos() if e["grupo"] == "estilos"]),
+        "atlas": len([e for e in todos_estilos() if e["grupo"] == "3d"]),
+        "inspiracao": len([e for e in todos_estilos() if e["grupo"] == "inspiracao"]),
+        "meus": len([e for e in todos_estilos() if e["grupo"] == "meus"]),
+        "skills": len(skills()), "biblioteca": len(_prontos_mp4()) + len(list(BIBLIO.glob("*.png"))),
+    }
+    ig = (RAIZ / "00-SISTEMA" / "segredos" / "instagram.json").exists()
+    aud = [
+        {"rede": "youtube", "nome": "YouTube", "vinculado": False, "dados": None, "acao": "Vincular perfil"},
+        {"rede": "instagram", "nome": "Instagram", "vinculado": ig, "dados": ler_json(CACHE / "instagram.json") if ig else None,
+         "acao": "Atualizar" if ig else "Vincular perfil"},
+        {"rede": "tiktok", "nome": "TikTok", "vinculado": False, "dados": None, "acao": "Vincular perfil"},
+        {"rede": "linkedin", "nome": "LinkedIn", "vinculado": False, "dados": None, "acao": "Vincular perfil"},
+    ]
+    claude_v = em_cache("claude_v", 600, _versao_claude)
+    return {
+        "marca": MARCA, "contagens": cont,
+        "uso": {"claude": _uso.get("claude"), "eleven": ler_json(CACHE / "eleven.json"), "codex": None},
+        "audiencia": aud,
+        "assistente": {"claude_cli": bool(claude_v), "versao": claude_v, "mcp_registrado": mcp_registrado()},
+        "pedidos_abertos": len([p for p in listar_pedidos() if p["status"] in ("na fila", "rodando")]),
+    }
+
+
+# ---------------------------------------------------------------- config
+CONFIG_PADRAO = {"motor": "fundo", "modelo": "sonnet", "porta": 4340, "abrir_navegador": True}
+
+
+def config(novo: dict | None = None):
+    c = {**CONFIG_PADRAO, **(ler_json(DADOS / "config.json", {}) or {})}
+    if novo:
+        for k in CONFIG_PADRAO:
+            if k in novo:
+                c[k] = novo[k]
+        gravar_json(DADOS / "config.json", c)
+    return c
+
+
+# ---------------------------------------------------------------- criar projeto (custo zero)
+def criar_projeto(estilo_id: str, slug: str):
+    e = next((x for x in todos_estilos() if x["id"].lower() == str(estilo_id).lower()), None)
+    if not e:
+        raise ValueError(f"estilo {estilo_id} não existe")
+    if not e.get("comando_novo"):
+        raise ValueError(f"o estilo {e['nome']} não cria pasta de projeto (é motion 3D: o Claude cria pela skill {e['skill']})")
+    s = slug_ok(slug)
+    if not s:
+        raise ValueError("slug vazio: use letras, números e hífen")
+    args = [a.replace("<slug>", s) for a in e["comando_novo"]]
+    antes = {p.name for p in MIDIA["projetos"].iterdir()} | {p.name for p in MIDIA["carrosseis"].iterdir()}
+    rc, out = _rodar_py(args, timeout=120)
+    depois = {p.name for p in MIDIA["projetos"].iterdir()} | {p.name for p in MIDIA["carrosseis"].iterdir()}
+    novas = sorted(depois - antes)
+    pasta = novas[0] if novas else next((n for n in depois if n.endswith("_" + s)), None)
+    _cache.pop("projetos", None)
+    tipo = "carrosseis" if (MIDIA["carrosseis"] / (pasta or "")).is_dir() and pasta else "reels"
+    return {"ok": rc == 0 and bool(pasta), "pasta": pasta, "tipo": tipo, "comando": "python " + " ".join(args), "saida": out.strip()[-2000:]}
+
+
+# ---------------------------------------------------------------- pedidos e ponte com o Claude Code
+_proc: dict[str, subprocess.Popen] = {}
+_trava = threading.Lock()
+
+REGRAS = ("\n\n---\nPedido {id} do X-GO Studio (aba {aba}{estilo_txt}).\n"
+          "Regras: siga o CLAUDE.md do projeto{skill_txt}. Se precisar de pasta nova, use a ferramenta MCP "
+          "`studio_criar_projeto` (ou o comando do estilo). Pare na primeira aprovação do dono (roteiro/prévia) e "
+          "registre o andamento com `studio_pedido_atualizar` (id {id}: status, pasta, resumo em PT-BR). "
+          "Não gaste créditos da ElevenLabs, não renderize o final e não envie nada ao Hermes sem o OK do dono, "
+          "a menos que este pedido diga que o dono aprovou.")
+
+
+def _ped_arq(pid):
+    return PEDIDOS / f"{pid}.json"
+
+
+def ler_pedido(pid: str, com_log=True):
+    if not re.fullmatch(r"[\w-]{6,40}", pid or ""):
+        return None
+    d = ler_json(_ped_arq(pid))
+    if not d:
+        return None
+    if d["status"] == "rodando" and d.get("os_pid") and pid not in _proc:  # só pedidos que este servidor lançou
+        if not _vivo(d.get("os_pid")):
+            d["status"] = "interrompido"
+            gravar_json(_ped_arq(pid), d)
+    if com_log:
+        lg = LOGS / f"{pid}.log"
+        d["log"] = "\n".join(lg.read_text(encoding="utf-8", errors="replace").splitlines()[-200:]) if lg.exists() else ""
+        if not d["log"] and d.get("historico"):  # pedidos da fila: andamento registrado pelo MCP
+            d["log"] = "\n".join(f"• {h['quando'][11:16]} {h.get('status') or ''} {h.get('pasta') or ''} {h.get('resumo') or ''}".strip()
+                                 for h in d["historico"])
+    return d
+
+
+def _vivo(os_pid):
+    if not os_pid:
+        return False
+    try:
+        r = subprocess.run(["tasklist", "/FI", f"PID eq {os_pid}", "/NH"], capture_output=True, text=True, timeout=10, creationflags=NO_WINDOW)
+        return str(os_pid) in r.stdout
+    except Exception:
+        return False
+
+
+def listar_pedidos(status: str | None = None):
+    out = []
+    for f in sorted(PEDIDOS.glob("*.json"), key=lambda x: x.stat().st_mtime, reverse=True)[:200]:
+        d = ler_json(f)
+        if not d:
+            continue
+        if status and d.get("status") != status:
+            continue
+        out.append({k: d.get(k) for k in ("id", "criado", "aba", "estilo_id", "titulo", "motor", "modelo", "status", "pasta", "resumo", "sessao")})
+    return out
+
+
+def atualizar_pedido(pid: str, **campos):
+    with _trava:
+        d = ler_json(_ped_arq(pid))
+        if not d:
+            raise ValueError(f"pedido {pid} não existe")
+        for k, v in campos.items():
+            if v is not None and k in ("status", "pasta", "resumo"):
+                d[k] = v
+        d.setdefault("historico", []).append({"quando": datetime.now().isoformat(timespec="seconds"), **{k: v for k, v in campos.items() if v}})
+        gravar_json(_ped_arq(pid), d)
+    return d
+
+
+def _mcp_config_arq() -> Path:
+    """Config MCP com caminho absoluto, usada no `claude -p` (carrega o xgo-studio sem depender de aprovação)."""
+    arq = CACHE / "mcp-claude.json"
+    gravar_json(arq, {"mcpServers": {"xgo-studio": {"command": PY, "args": [str(STUDIO / "03-mcp" / "mcp_studio.py")]}}})
+    return arq
+
+
+FERRAMENTAS_FUNDO = ["mcp__xgo-studio", "Read", "Glob", "Grep", "Edit", "Write", "Skill", "WebSearch", "WebFetch",
+                     "Bash(python:*)", "Bash(python -X utf8:*)", "Bash(node:*)", "Bash(npx:*)", "Bash(ffmpeg:*)", "Bash(ffprobe:*)", "Bash(yt-dlp:*)", "Bash(ls:*)"]
+
+
+def _linha_evento(ev: dict) -> list[str]:
+    t = ev.get("type")
+    if t == "system" and ev.get("subtype") == "init":
+        return [f"▶ sessão {ev.get('session_id', '')[:8]} · modelo {ev.get('model', '')} · {len(ev.get('mcp_servers') or [])} servidor(es) MCP"]
+    if t == "assistant":
+        out = []
+        for b in (ev.get("message") or {}).get("content") or []:
+            if b.get("type") == "text" and b.get("text", "").strip():
+                out.append("💬 " + b["text"].strip())
+            elif b.get("type") == "tool_use":
+                inp = b.get("input") or {}
+                resumo = inp.get("command") or inp.get("file_path") or inp.get("pattern") or inp.get("skill") or json.dumps(inp, ensure_ascii=False)[:160]
+                out.append(f"🔧 {b.get('name')}: {str(resumo)[:220]}")
+        return out
+    if t == "user":
+        for b in (ev.get("message") or {}).get("content") or []:
+            if isinstance(b, dict) and b.get("type") == "tool_result" and b.get("is_error"):
+                c = b.get("content")
+                txt = c if isinstance(c, str) else json.dumps(c, ensure_ascii=False)
+                return ["⚠️ " + txt[:300]]
+        return []
+    if t == "result":
+        return [f"✅ fim ({ev.get('subtype')}) · {round((ev.get('duration_ms') or 0) / 1000)} s · custo US$ {ev.get('total_cost_usd', 0):.3f}",
+                "RESULTADO: " + str(ev.get("result") or "").strip()]
+    return []
+
+
+def _acompanhar(pid: str, proc: subprocess.Popen, inicio: float):
+    lg = LOGS / f"{pid}.log"
+    resultado = ""
+    with lg.open("a", encoding="utf-8") as fh:
+        for linha in proc.stdout:
+            linha = linha.strip()
+            if not linha:
+                continue
+            try:
+                ev = json.loads(linha)
+            except Exception:
+                fh.write(linha + "\n"); fh.flush()
+                continue
+            if ev.get("type") == "system" and ev.get("session_id"):
+                with _trava:
+                    d = ler_json(_ped_arq(pid))
+                    if d and d.get("sessao") != ev["session_id"]:
+                        d["sessao"] = ev["session_id"]
+                        gravar_json(_ped_arq(pid), d)
+            if ev.get("type") == "result":
+                resultado = str(ev.get("result") or "")
+            for l in _linha_evento(ev):
+                fh.write(l + "\n"); fh.flush()
+    rc = proc.wait()
+    _proc.pop(pid, None)
+    d = ler_json(_ped_arq(pid)) or {}
+    pasta = d.get("pasta")
+    if not pasta:  # pasta nova criada durante o pedido
+        novas = [p for base in (MIDIA["projetos"], MIDIA["carrosseis"]) for p in base.iterdir() if p.is_dir() and p.stat().st_ctime >= inicio - 2]
+        if novas:
+            pasta = max(novas, key=lambda p: p.stat().st_ctime).name
+    final = d.get("status") if d.get("status") not in ("rodando", "na fila") else ("concluído" if rc == 0 else "erro")
+    if d.get("status") == "parado":
+        final = "parado"
+    d.update(status=final, pasta=pasta, resultado=resultado[-4000:], fim=datetime.now().isoformat(timespec="seconds"), codigo_saida=rc)
+    if "not logged in" in resultado.lower() or "/login" in resultado:
+        d["status"] = "erro"
+        d["resumo"] = "O Claude Code deste PC não está logado: abra o PowerShell, rode `claude` e faça /login (uma vez). Depois reenvie."
+    if not d.get("resumo") and resultado:
+        d["resumo"] = resultado.strip()[:300]
+    gravar_json(_ped_arq(pid), d)
+    _cache.pop("projetos", None)
+
+
+def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", estilo_id: str | None = None,
+           titulo: str | None = None, sessao: str | None = None, simular: bool = False):
+    prompt = (prompt or "").strip()
+    if not prompt:
+        raise ValueError("prompt vazio")
+    if motor not in ("fundo", "janela", "fila"):
+        raise ValueError("motor deve ser fundo, janela ou fila")
+    e = estilo(estilo_id) if estilo_id else None
+    pid = datetime.now().strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:4]
+    regras = REGRAS.format(id=pid, aba=aba, estilo_txt=f", estilo {e['id']} {e['nome']}" if e else "",
+                           skill_txt=f" e a skill `{e['skill']}`" if e and e.get("skill") else "")
+    final = prompt + ("" if aba == "chat" else regras)
+    d = {"id": pid, "criado": datetime.now().isoformat(timespec="seconds"), "aba": aba, "estilo_id": estilo_id,
+         "titulo": (titulo or (e["nome"] if e else prompt.splitlines()[0]))[:120], "motor": motor, "modelo": modelo,
+         "status": "na fila", "pasta": None, "resumo": "", "prompt": final, "sessao": sessao}
+    gravar_json(_ped_arq(pid), d)
+    (PEDIDOS / f"{pid}.prompt.txt").write_text(final, encoding="utf-8")
+    exe = shutil.which("claude")
+    if motor == "fila":
+        return d
+    if not exe:
+        atualizar_pedido(pid, status="erro", resumo="Claude Code (claude) não encontrado no PATH")
+        return ler_pedido(pid)
+    mcp = _mcp_config_arq()
+    if motor == "janela":
+        ps = (f"Set-Location -LiteralPath '{RAIZ}'; $p = Get-Content -Raw -Encoding UTF8 -LiteralPath '{PEDIDOS / (pid + '.prompt.txt')}'; "
+              f"claude --mcp-config '{mcp}'" + (f" --model {modelo}" if modelo != "padrao" else "") + " $p")
+        cmd = ["powershell", "-NoExit", "-NoProfile", "-Command", ps]
+        d.update(status="aberto na janela", comando=" ".join(cmd))
+        gravar_json(_ped_arq(pid), d)
+        if not simular:
+            subprocess.Popen(cmd, cwd=RAIZ, creationflags=0x00000010)  # CREATE_NEW_CONSOLE
+        return d
+    # fundo: claude -p com eventos em fluxo, log legível ao vivo
+    cmd = [exe, "-p", "--output-format", "stream-json", "--verbose", "--mcp-config", str(mcp),
+           "--permission-mode", "acceptEdits", "--allowedTools", *FERRAMENTAS_FUNDO]
+    if modelo and modelo != "padrao":
+        cmd += ["--model", modelo]
+    if sessao:
+        cmd += ["--resume", sessao]
+    d.update(status="rodando", comando=" ".join(c if " " not in c else f'"{c}"' for c in cmd[:6]) + " …")
+    gravar_json(_ped_arq(pid), d)
+    if simular:
+        return d
+    (LOGS / f"{pid}.log").write_text(f"⏳ {datetime.now():%H:%M:%S} enviando ao Claude Code ({modelo})…\n", encoding="utf-8")
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "XGO_STUDIO_PEDIDO": pid}
+    proc = subprocess.Popen(cmd, cwd=RAIZ, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                            text=True, encoding="utf-8", errors="replace", env=env, creationflags=NO_WINDOW)
+    proc.stdin.write(final)
+    proc.stdin.close()
+    _proc[pid] = proc
+    d["os_pid"] = proc.pid
+    gravar_json(_ped_arq(pid), d)
+    threading.Thread(target=_acompanhar, args=(pid, proc, time.time()), daemon=True).start()
+    return d
+
+
+def parar(pid: str):
+    proc = _proc.get(pid)
+    d = ler_json(_ped_arq(pid))
+    if not d:
+        raise ValueError("pedido não existe")
+    alvo = proc.pid if proc else d.get("os_pid")
+    if alvo and d["status"] == "rodando":
+        subprocess.run(["taskkill", "/PID", str(alvo), "/T", "/F"], capture_output=True, creationflags=NO_WINDOW)
+    atualizar_pedido(pid, status="parado")
+    return ler_pedido(pid)
+
+
+def salvar_imagem(nome: str, png: str):
+    import base64
+    s = slug_ok(nome) or "imagem"
+    if not png.startswith("data:image/png;base64,"):
+        raise ValueError("esperado PNG em base64")
+    dado = base64.b64decode(png.split(",", 1)[1])
+    if len(dado) > 25_000_000:
+        raise ValueError("imagem grande demais")
+    p = BIBLIO / f"{datetime.now():%Y%m%d-%H%M%S}_{s}.png"
+    p.write_bytes(dado)
+    return {"ok": True, "nome": p.name, "url": url_midia("biblioteca", p.name)}
+
+
+def abrir_pasta(caminho: str):
+    p = Path(caminho)
+    if not p.is_absolute():  # aceita "PROJETOS/x", ou só o nome da pasta do projeto/carrossel
+        cands = [RAIZ / caminho, MIDIA["projetos"] / caminho, MIDIA["carrosseis"] / caminho]
+        p = next((c for c in cands if c.exists()), cands[0])
+    p = p.resolve()
+    p.relative_to(RAIZ.resolve())  # só dentro do projeto
+    if not p.exists():
+        raise ValueError("pasta não existe")
+    os.startfile(str(p))  # noqa: S606 (Windows)
+    return {"ok": True}
+
+
+def miniatura(url: str) -> Path | None:
+    """Poster JPG 480 px de um vídeo /midia/... (ffmpeg, com cache)."""
+    from urllib.parse import unquote
+    import hashlib
+    m = re.match(r"^/midia/([^/]+)/(.+)$", unquote(url or ""))
+    if not m:
+        return None
+    src = caminho_midia(m.group(1), m.group(2))
+    if not src or src.suffix.lower() not in (".mp4", ".webm", ".mov"):
+        return None
+    h = hashlib.sha1(f"{src}{src.stat().st_mtime}".encode()).hexdigest()[:16]
+    out = CACHE / "miniaturas" / f"{h}.jpg"
+    if out.exists():
+        return out
+    with _sem_ff:
+        return _gerar_mini(src, out)
+
+
+_sem_ff = threading.Semaphore(3)
+
+
+def _gerar_mini(src: Path, out: Path):
+    if out.exists():
+        return out
+    out.parent.mkdir(exist_ok=True)
+    ff = shutil.which("ffmpeg")
+    if not ff:
+        return None
+    for t in ("1.5", "0"):
+        subprocess.run([ff, "-v", "error", "-y", "-ss", t, "-i", str(src), "-frames:v", "1", "-vf", "scale=480:-2", "-q:v", "4", str(out)],
+                       capture_output=True, timeout=60, creationflags=NO_WINDOW)
+        if out.exists():
+            return out
+    return None
+
+
+def aquecer():
+    """Roda em segundo plano ao ligar o servidor: deixa estado, listas e capas prontas (abre rápido)."""
+    try:
+        estado(); skills(); memoria()
+        for e in todos_estilos():
+            if e.get("video") and not e.get("poster"):
+                miniatura(e["video"])
+        for v in biblioteca()["videos"]:
+            miniatura(v["url"])
+    except Exception as ex:
+        print("aquecer:", ex, file=sys.stderr)

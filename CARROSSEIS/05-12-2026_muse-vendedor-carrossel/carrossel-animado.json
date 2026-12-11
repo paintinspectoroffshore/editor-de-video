@@ -1,0 +1,405 @@
+{
+ "composicao": "CarrosselQuadro",
+ "paginas": [
+  {
+   "dur": 9,
+   "layout": "estrela",
+   "inicio": 0.7,
+   "passo": 0.7,
+   "area": [
+    390,
+    880
+   ],
+   "kicker": "MUSE, O AGENTE DE IA DA META",
+   "titulo": "Robô vendedor: *verdade* x exagero",
+   "sub": "O que ele faz mesmo e o que *pode bloquear sua conta.*",
+   "fonte": "Meta Brasil · Exame, 03/12/2026",
+   "nos": [
+    {
+     "txt": "Muse",
+     "sub": "app, site\ne WhatsApp",
+     "ico": "Bot",
+     "tag": "NOVO",
+     "fala": "O *Muse* chegou ao Brasil."
+    },
+    {
+     "txt": "Tarefas",
+     "sub": "repetem sozinhas",
+     "ico": "CalendarClock",
+     "fala": "Ele cria *tarefas*."
+    },
+    {
+     "txt": "Planilha",
+     "sub": "1 cliente = 1 linha",
+     "ico": "Table",
+     "fala": "Monta *planilha*."
+    },
+    {
+     "txt": "Direct",
+     "sub": "fora do Brasil",
+     "ico": "Instagram",
+     "cor": "vermelho",
+     "fala": "Mas o *Direct* não chegou aqui."
+    },
+    {
+     "txt": "1 bilhão de tokens",
+     "sub": "segundo relatos",
+     "ico": "Coins",
+     "cor": "grafite",
+     "fala": "E o tal *bilhão* de tokens?"
+    }
+   ],
+   "gifs": [
+    {
+     "src": "082_robo_ia_robo_pepper",
+     "x": 540,
+     "y": 1010,
+     "w": 220,
+     "t": 5.4,
+     "rot": -2,
+     "leg": "eu, seu novo vendedor",
+     "gw": 380,
+     "gh": 279,
+     "n": 36,
+     "cols": 6,
+     "fps": 12
+    }
+   ],
+   "legendas": [
+    {
+     "t": 6.4,
+     "txt": "Arrasta que eu *explico*."
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "cobra",
+   "cols": 2,
+   "area": [
+    390,
+    900
+   ],
+   "inicio": 0.6,
+   "passo": 0.9,
+   "circuito": true,
+   "kicker": "ANTES, O DICIONÁRIO",
+   "titulo": "4 palavras de *vendas*",
+   "sub": "Sem isso, *nada* do resto faz sentido.",
+   "fonte": "RD Station · Rock Content · Sebrae",
+   "nos": [
+    {
+     "txt": "Lead",
+     "sub": "quem mostrou\ninteresse",
+     "ico": "UserPlus",
+     "fala": "*Lead*: quem mostrou interesse."
+    },
+    {
+     "txt": "Prospectar",
+     "sub": "ir atrás\ndo lead",
+     "ico": "Search",
+     "fala": "*Prospectar*: ir atrás dele."
+    },
+    {
+     "txt": "Funil",
+     "sub": "topo, meio e fundo:\naté a compra",
+     "ico": "Filter",
+     "fala": "*Funil*: o caminho até comprar."
+    },
+    {
+     "txt": "CRM",
+     "sub": "o caderninho de\ncada conversa",
+     "ico": "NotebookPen",
+     "cor": "vermelho",
+     "fala": "*CRM*: o caderninho de clientes."
+    }
+   ],
+   "fotos": [
+    {
+     "src": "caderno.jpg",
+     "x": 540,
+     "y": 1030,
+     "w": 280,
+     "t": 5.2,
+     "rot": -2,
+     "leg": "o CRM raiz"
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    930
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "O QUE É VERDADE",
+   "titulo": "O que ele *faz mesmo*",
+   "sub": "Tudo com *o seu ok* antes de enviar.",
+   "fonte": "Central de Ajuda Meta · Fast Company Brasil · Meta Brasil, 03/12/2026",
+   "nos": [
+    {
+     "txt": "Tarefa que repete",
+     "sub": "todo dia, toda semana\nou no intervalo que pedir",
+     "ico": "Repeat",
+     "fala": "Tarefa que *se repete*."
+    },
+    {
+     "txt": "App fechado",
+     "sub": "ele segue\ntrabalhando",
+     "ico": "Moon",
+     "fala": "Mesmo com o *app fechado*."
+    },
+    {
+     "txt": "Planilha",
+     "sub": "de acompanhamento,\nXLSX ou CSV",
+     "ico": "Table",
+     "fala": "Monta *planilha* de clientes."
+    },
+    {
+     "txt": "Você aprova",
+     "sub": "nada sai sem\no seu ok",
+     "ico": "ShieldCheck",
+     "cor": "vermelho",
+     "fala": "E *você aprova* tudo."
+    }
+   ],
+   "fotos": [
+    {
+     "src": "p_tarefas.jpg",
+     "x": 330,
+     "y": 1020,
+     "w": 360,
+     "t": 5.0,
+     "rot": -1.5,
+     "leg": "Fast Company Brasil"
+    }
+   ],
+   "gifs": [
+    {
+     "src": "072_robo_comedia_robo_na_reuniao",
+     "x": 800,
+     "y": 1020,
+     "w": 240,
+     "t": 6.0,
+     "rot": 2,
+     "leg": "o estagiário novo",
+     "gw": 380,
+     "gh": 214,
+     "n": 21,
+     "cols": 4,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    960
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "POR QUE ISSO IMPORTA",
+   "titulo": "Quem responde *rápido* vende",
+   "sub": "E a maioria *demora*.",
+   "fonte": "Pulso dos Pequenos Negócios, Sebrae (Metrópoles, 16/04/2026) · Panorama RD Station 2026",
+   "nos": [
+    {
+     "num": "82%",
+     "txt": "vendem no WhatsApp",
+     "sub": "pequenos negócios",
+     "ico": "MessageCircle",
+     "fala": "*82%* vendem no WhatsApp."
+    },
+    {
+     "num": "57%",
+     "txt": "vendem no Instagram",
+     "sub": "2º canal",
+     "ico": "Instagram",
+     "fala": "*57%* no Instagram."
+    },
+    {
+     "num": "24%",
+     "txt": "respondem em 5 min",
+     "sub": "1.445 empresas",
+     "ico": "Timer",
+     "cor": "vermelho",
+     "fala": "Só *24%* respondem em 5 minutos."
+    },
+    {
+     "num": "38%",
+     "txt": "nem sabem",
+     "sub": "quanto demoram",
+     "ico": "HelpCircle",
+     "cor": "grafite",
+     "fala": "E *38%* nem sabem."
+    }
+   ],
+   "fotos": [
+    {
+     "src": "cronometro.png",
+     "x": 830,
+     "y": 1060,
+     "w": 200,
+     "t": 5.4,
+     "rot": 3,
+     "leg": "o tempo corre"
+    }
+   ]
+  },
+  {
+   "dur": 11,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    960
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "O QUE É EXAGERO",
+   "titulo": "O que *não* é bem assim",
+   "sub": "O post viral promete. *As regras dizem outra coisa.*",
+   "fonte": "Cut.pro e MacRumors, 24/11/2026 · Regras da Meta · Canaltech, 11/07/2023",
+   "nos": [
+    {
+     "txt": "Direct do Instagram",
+     "sub": "só EUA, Canadá, México,\nJapão e Singapura",
+     "ico": "Globe",
+     "cor": "vermelho",
+     "fala": "No Direct: *Brasil fora*."
+    },
+    {
+     "txt": "Não responde cliente",
+     "sub": "lá ele conversa\ncom você",
+     "ico": "UserX",
+     "fala": "Ele *não* fala com seu cliente."
+    },
+    {
+     "txt": "Mensagem fria",
+     "sub": "a regra: responder até 24 h\ndepois que a pessoa escreve",
+     "ico": "Clock",
+     "fala": "Regra da Meta: *janela de 24 h*."
+    },
+    {
+     "num": "14,4 mil",
+     "txt": "reais: 1ª multa da ANPD",
+     "sub": "disparo em massa\nno WhatsApp",
+     "ico": "Gavel",
+     "cor": "grafite",
+     "fala": "A 1ª multa da ANPD: *disparo em massa*."
+    }
+   ],
+   "fotos": [
+    {
+     "src": "p_direct.jpg",
+     "x": 330,
+     "y": 1030,
+     "w": 360,
+     "t": 5.6,
+     "rot": -1.5,
+     "leg": "Cut.pro, 24/11/2026"
+    }
+   ],
+   "notas": [
+    {
+     "x": 800,
+     "y": 1010,
+     "txt": "1 bilhão de tokens?\nsó relatos",
+     "t": 6.4,
+     "tam": 34,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "dur": 11,
+   "layout": "cobra",
+   "cols": 2,
+   "area": [
+    390,
+    960
+   ],
+   "inicio": 0.6,
+   "passo": 0.9,
+   "circuito": true,
+   "kicker": "COMO USAR SEM DOR DE CABEÇA",
+   "titulo": "O Muse como *estagiário*",
+   "sub": "Ele organiza e lembra. *Quem vende é você.*",
+   "fonte": "Central de Ajuda Meta · Regras da Meta (mensagens) · LGPD",
+   "seguir": 9.0,
+   "nos": [
+    {
+     "txt": "Lembrete diário",
+     "sub": "\"me lembra de\nresponder os leads às 9h\"",
+     "ico": "BellRing",
+     "fala": "Peça um *lembrete diário*."
+    },
+    {
+     "txt": "Planilha de leads",
+     "sub": "nome, data\ne status",
+     "ico": "Table",
+     "fala": "Uma *planilha* de leads."
+    },
+    {
+     "txt": "Rascunho",
+     "sub": "ele escreve,\nvocê revisa",
+     "ico": "PenLine",
+     "fala": "Ele faz o *rascunho*."
+    },
+    {
+     "txt": "Só quem te chamou",
+     "sub": "nada de disparo\nem massa",
+     "ico": "MessageSquareReply",
+     "cor": "vermelho",
+     "fala": "Responda *quem te chamou*."
+    },
+    {
+     "txt": "Você fecha",
+     "sub": "cliente sente\nquando é robô",
+     "ico": "Handshake",
+     "fala": "E *você* fecha a venda."
+    }
+   ],
+   "fotos": [
+    {
+     "src": "aperto.jpg",
+     "x": 860,
+     "y": 1000,
+     "w": 200,
+     "t": 6.0,
+     "rot": 3,
+     "leg": "isso é com você"
+    }
+   ],
+   "gifs": [
+    {
+     "src": "036_desenho_mao_no_rosto_amarelo",
+     "x": 210,
+     "y": 1010,
+     "w": 150,
+     "t": 7.0,
+     "rot": -2,
+     "leg": "eu lendo os códigos",
+     "gw": 380,
+     "gh": 380,
+     "n": 17,
+     "cols": 5,
+     "fps": 12
+    }
+   ],
+   "legendas": [
+    {
+     "t": 8.2,
+     "txt": "Segue pra *mais* desse jeito."
+    }
+   ]
+  }
+ ]
+}

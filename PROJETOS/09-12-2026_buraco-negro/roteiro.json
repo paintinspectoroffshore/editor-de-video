@@ -1,0 +1,2840 @@
+{
+ "titulo": "O que acontece se você cair num buraco negro",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.34,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "macarrão",
+  "horizonte",
+  "quilômetros",
+  "quatro",
+  "congelar",
+  "dois",
+  "mil",
+  "e",
+  "dezenove",
+  "Hawking",
+  "evapora",
+  "informação",
+  "enciclopédia",
+  "engoliu",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 3.5,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 3.85,
+   "d": 1.9,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 5.75,
+   "d": 2.6,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 9.617,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 10.489,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 12.309,
+   "d": 2.2,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 16.017,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 16.89,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 18.817,
+   "d": 2.2,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 22.25,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 23.122,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 24.44,
+   "d": 2.2,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 26.317,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 27.189,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 30.852,
+   "d": 2.2,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 32.55,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 33.422,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 37.219,
+   "d": 2.2,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 38.083,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 38.955,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 41.909,
+   "d": 2.2,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 43.617,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 44.489,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 47.798,
+   "d": 2.2,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 49.817,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 50.689,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 53.516,
+   "d": 2.2,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 55.428,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 177,
+   "y": 523,
+   "pts": [
+    [
+     177,
+     523
+    ],
+    [
+     165,
+     710
+    ]
+   ],
+   "L": 187,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.328,
+   "da": 0.057
+  },
+  {
+   "tipo": "trilho",
+   "t": 1.109,
+   "d": 0.3,
+   "x": 722,
+   "y": 795,
+   "pts": [
+    [
+     722,
+     795
+    ],
+    [
+     765,
+     758
+    ]
+   ],
+   "L": 57,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.385,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 1.459,
+   "d": 0.25,
+   "x": 795,
+   "y": 758,
+   "pts": [
+    [
+     795,
+     758
+    ],
+    [
+     795,
+     786
+    ],
+    [
+     795,
+     804
+    ],
+    [
+     795,
+     819
+    ],
+    [
+     795,
+     836
+    ],
+    [
+     795,
+     855
+    ],
+    [
+     795,
+     880
+    ],
+    [
+     795,
+     911
+    ],
+    [
+     795,
+     959
+    ],
+    [
+     795,
+     1057
+    ]
+   ],
+   "L": 299,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.403,
+   "da": 0.092
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.9,
+   "d": 0.3,
+   "x": 942,
+   "y": 1057,
+   "pts": [
+    [
+     942,
+     1057
+    ],
+    [
+     1256,
+     525
+    ]
+   ],
+   "L": 618,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.494,
+   "da": 0.189
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.567,
+   "d": 0.3,
+   "x": 2044,
+   "y": 435,
+   "pts": [
+    [
+     2044,
+     435
+    ],
+    [
+     2253,
+     435
+    ]
+   ],
+   "L": 209,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.684,
+   "da": 0.064
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.917,
+   "d": 0.25,
+   "x": 2325,
+   "y": 538,
+   "pts": [
+    [
+     2325,
+     538
+    ],
+    [
+     2325,
+     650
+    ]
+   ],
+   "L": 112,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.748,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.967,
+   "d": 0.3,
+   "x": 2318,
+   "y": 1034,
+   "pts": [
+    [
+     2318,
+     1034
+    ],
+    [
+     2308,
+     1212
+    ],
+    [
+     2304,
+     1299
+    ],
+    [
+     2301,
+     1355
+    ],
+    [
+     2299,
+     1400
+    ],
+    [
+     2297,
+     1433
+    ],
+    [
+     2296,
+     1463
+    ],
+    [
+     2295,
+     1490
+    ],
+    [
+     2295,
+     1519
+    ],
+    [
+     2295,
+     1565
+    ]
+   ],
+   "L": 532,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.782,
+   "da": 0.163
+  },
+  {
+   "tipo": "trilho",
+   "t": 16.317,
+   "d": 0.25,
+   "x": 2355,
+   "y": 1683,
+   "pts": [
+    [
+     2355,
+     1683
+    ],
+    [
+     2355,
+     1795
+    ]
+   ],
+   "L": 112,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.945,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 22.2,
+   "d": 0.3,
+   "x": 2338,
+   "y": 1795,
+   "pts": [
+    [
+     2338,
+     1795
+    ],
+    [
+     2320,
+     1778
+    ],
+    [
+     2309,
+     1769
+    ],
+    [
+     2298,
+     1761
+    ],
+    [
+     2287,
+     1753
+    ],
+    [
+     2274,
+     1746
+    ],
+    [
+     2257,
+     1736
+    ],
+    [
+     2235,
+     1724
+    ],
+    [
+     2201,
+     1707
+    ],
+    [
+     2133,
+     1672
+    ]
+   ],
+   "L": 241,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.979,
+   "da": 0.074
+  },
+  {
+   "tipo": "trilho",
+   "t": 22.55,
+   "d": 0.25,
+   "x": 1605,
+   "y": 1672,
+   "pts": [
+    [
+     1605,
+     1672
+    ],
+    [
+     1572,
+     1730
+    ]
+   ],
+   "L": 67,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.053,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 24.29,
+   "d": 0.3,
+   "x": 1572,
+   "y": 2145,
+   "pts": [
+    [
+     1572,
+     2145
+    ],
+    [
+     1728,
+     2145
+    ]
+   ],
+   "L": 156,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.073,
+   "da": 0.048
+  },
+  {
+   "tipo": "trilho",
+   "t": 25.667,
+   "d": 0.9,
+   "x": 2052,
+   "y": 2392,
+   "pts": [
+    [
+     2052,
+     2392
+    ],
+    [
+     2091,
+     2528
+    ],
+    [
+     2110,
+     2596
+    ],
+    [
+     2122,
+     2640
+    ],
+    [
+     2130,
+     2676
+    ],
+    [
+     2136,
+     2703
+    ],
+    [
+     2141,
+     2728
+    ],
+    [
+     2144,
+     2749
+    ],
+    [
+     2145,
+     2768
+    ],
+    [
+     2145,
+     2782
+    ],
+    [
+     2144,
+     2796
+    ],
+    [
+     2142,
+     2808
+    ],
+    [
+     2139,
+     2819
+    ],
+    [
+     2136,
+     2828
+    ],
+    [
+     2131,
+     2836
+    ],
+    [
+     2125,
+     2843
+    ],
+    [
+     2119,
+     2848
+    ],
+    [
+     2111,
+     2852
+    ],
+    [
+     2091,
+     2855
+    ],
+    [
+     2057,
+     2858
+    ],
+    [
+     2010,
+     2860
+    ],
+    [
+     1950,
+     2862
+    ],
+    [
+     1877,
+     2864
+    ],
+    [
+     1791,
+     2865
+    ],
+    [
+     1691,
+     2865
+    ],
+    [
+     1579,
+     2865
+    ],
+    [
+     1480,
+     2865
+    ],
+    [
+     1395,
+     2864
+    ],
+    [
+     1323,
+     2862
+    ],
+    [
+     1265,
+     2860
+    ],
+    [
+     1220,
+     2858
+    ],
+    [
+     1189,
+     2855
+    ],
+    [
+     1172,
+     2852
+    ],
+    [
+     1168,
+     2848
+    ],
+    [
+     1163,
+     2828
+    ],
+    [
+     1156,
+     2791
+    ],
+    [
+     1148,
+     2738
+    ],
+    [
+     1139,
+     2669
+    ],
+    [
+     1128,
+     2583
+    ],
+    [
+     1116,
+     2481
+    ],
+    [
+     1102,
+     2362
+    ],
+    [
+     1088,
+     2228
+    ],
+    [
+     1074,
+     2108
+    ],
+    [
+     1061,
+     2005
+    ],
+    [
+     1049,
+     1918
+    ],
+    [
+     1038,
+     1847
+    ],
+    [
+     1028,
+     1791
+    ],
+    [
+     1018,
+     1750
+    ],
+    [
+     1006,
+     1721
+    ],
+    [
+     984,
+     1697
+    ]
+   ],
+   "L": 2630,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.121,
+   "da": 0.805
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.617,
+   "d": 0.25,
+   "x": 675,
+   "y": 1697,
+   "pts": [
+    [
+     675,
+     1697
+    ],
+    [
+     652,
+     1755
+    ]
+   ],
+   "L": 62,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.926,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.902,
+   "d": 0.3,
+   "x": 345,
+   "y": 2179,
+   "pts": [
+    [
+     345,
+     2179
+    ],
+    [
+     345,
+     2315
+    ]
+   ],
+   "L": 136,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.945,
+   "da": 0.042
+  },
+  {
+   "tipo": "trilho",
+   "t": 32.5,
+   "d": 0.3,
+   "x": 338,
+   "y": 2619,
+   "pts": [
+    [
+     338,
+     2619
+    ],
+    [
+     290,
+     2622
+    ],
+    [
+     267,
+     2623
+    ],
+    [
+     252,
+     2625
+    ],
+    [
+     240,
+     2627
+    ],
+    [
+     231,
+     2629
+    ],
+    [
+     223,
+     2632
+    ],
+    [
+     217,
+     2635
+    ],
+    [
+     212,
+     2638
+    ],
+    [
+     208,
+     2642
+    ],
+    [
+     205,
+     2646
+    ],
+    [
+     202,
+     2651
+    ],
+    [
+     200,
+     2655
+    ],
+    [
+     198,
+     2661
+    ],
+    [
+     196,
+     2667
+    ],
+    [
+     195,
+     2675
+    ],
+    [
+     195,
+     2687
+    ],
+    [
+     195,
+     2710
+    ]
+   ],
+   "L": 211,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.987,
+   "da": 0.065
+  },
+  {
+   "tipo": "trilho",
+   "t": 32.85,
+   "d": 0.25,
+   "x": 645,
+   "y": 2837,
+   "pts": [
+    [
+     645,
+     2837
+    ],
+    [
+     622,
+     2865
+    ]
+   ],
+   "L": 36,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.052,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 38.033,
+   "d": 0.3,
+   "x": 622,
+   "y": 2895,
+   "pts": [
+    [
+     622,
+     2895
+    ],
+    [
+     644,
+     2895
+    ],
+    [
+     662,
+     2895
+    ],
+    [
+     683,
+     2895
+    ],
+    [
+     709,
+     2895
+    ],
+    [
+     740,
+     2895
+    ],
+    [
+     778,
+     2895
+    ],
+    [
+     822,
+     2895
+    ],
+    [
+     872,
+     2895
+    ],
+    [
+     928,
+     2895
+    ],
+    [
+     978,
+     2895
+    ],
+    [
+     1021,
+     2894
+    ],
+    [
+     1058,
+     2892
+    ],
+    [
+     1088,
+     2890
+    ],
+    [
+     1111,
+     2888
+    ],
+    [
+     1128,
+     2885
+    ],
+    [
+     1138,
+     2882
+    ],
+    [
+     1142,
+     2878
+    ],
+    [
+     1146,
+     2874
+    ],
+    [
+     1150,
+     2870
+    ],
+    [
+     1154,
+     2865
+    ],
+    [
+     1158,
+     2861
+    ],
+    [
+     1164,
+     2855
+    ],
+    [
+     1170,
+     2848
+    ],
+    [
+     1178,
+     2838
+    ],
+    [
+     1195,
+     2819
+    ]
+   ],
+   "L": 606,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.063,
+   "da": 0.186
+  },
+  {
+   "tipo": "trilho",
+   "t": 41.859,
+   "d": 0.3,
+   "x": 1635,
+   "y": 2819,
+   "pts": [
+    [
+     1635,
+     2819
+    ],
+    [
+     1635,
+     2838
+    ],
+    [
+     1635,
+     2848
+    ],
+    [
+     1635,
+     2855
+    ],
+    [
+     1635,
+     2861
+    ],
+    [
+     1635,
+     2865
+    ],
+    [
+     1635,
+     2870
+    ],
+    [
+     1635,
+     2874
+    ],
+    [
+     1635,
+     2878
+    ],
+    [
+     1635,
+     2882
+    ],
+    [
+     1635,
+     2893
+    ],
+    [
+     1635,
+     2910
+    ],
+    [
+     1635,
+     2935
+    ],
+    [
+     1635,
+     2967
+    ],
+    [
+     1635,
+     3006
+    ],
+    [
+     1635,
+     3052
+    ],
+    [
+     1635,
+     3105
+    ],
+    [
+     1635,
+     3165
+    ],
+    [
+     1634,
+     3218
+    ],
+    [
+     1633,
+     3264
+    ],
+    [
+     1631,
+     3304
+    ],
+    [
+     1628,
+     3336
+    ],
+    [
+     1624,
+     3363
+    ],
+    [
+     1619,
+     3383
+    ],
+    [
+     1610,
+     3399
+    ],
+    [
+     1592,
+     3416
+    ]
+   ],
+   "L": 615,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.248,
+   "da": 0.188
+  },
+  {
+   "tipo": "trilho",
+   "t": 43.428,
+   "d": 0.439,
+   "x": 1592,
+   "y": 3465,
+   "pts": [
+    [
+     1592,
+     3465
+    ],
+    [
+     1610,
+     3465
+    ],
+    [
+     1623,
+     3461
+    ],
+    [
+     1637,
+     3452
+    ],
+    [
+     1654,
+     3440
+    ],
+    [
+     1673,
+     3423
+    ],
+    [
+     1696,
+     3402
+    ],
+    [
+     1723,
+     3376
+    ],
+    [
+     1753,
+     3347
+    ],
+    [
+     1787,
+     3313
+    ],
+    [
+     1819,
+     3284
+    ],
+    [
+     1850,
+     3258
+    ],
+    [
+     1880,
+     3237
+    ],
+    [
+     1908,
+     3220
+    ],
+    [
+     1935,
+     3208
+    ],
+    [
+     1960,
+     3199
+    ],
+    [
+     1984,
+     3195
+    ],
+    [
+     2006,
+     3195
+    ],
+    [
+     2029,
+     3191
+    ],
+    [
+     2051,
+     3182
+    ],
+    [
+     2074,
+     3170
+    ],
+    [
+     2096,
+     3153
+    ],
+    [
+     2119,
+     3132
+    ],
+    [
+     2141,
+     3106
+    ],
+    [
+     2164,
+     3077
+    ],
+    [
+     2186,
+     3043
+    ],
+    [
+     2209,
+     3013
+    ],
+    [
+     2232,
+     2985
+    ],
+    [
+     2256,
+     2961
+    ],
+    [
+     2279,
+     2940
+    ],
+    [
+     2307,
+     2921
+    ],
+    [
+     2337,
+     2904
+    ],
+    [
+     2381,
+     2886
+    ],
+    [
+     2465,
+     2857
+    ]
+   ],
+   "L": 1141,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.437,
+   "da": 0.349
+  },
+  {
+   "tipo": "trilho",
+   "t": 43.917,
+   "d": 0.25,
+   "x": 2535,
+   "y": 2857,
+   "pts": [
+    [
+     2535,
+     2857
+    ],
+    [
+     2535,
+     2975
+    ]
+   ],
+   "L": 118,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.786,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 45.601,
+   "d": 0.3,
+   "x": 2682,
+   "y": 3135,
+   "pts": [
+    [
+     2682,
+     3135
+    ],
+    [
+     2808,
+     3135
+    ]
+   ],
+   "L": 126,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.822,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 48.677,
+   "d": 0.3,
+   "x": 2808,
+   "y": 3515,
+   "pts": [
+    [
+     2808,
+     3515
+    ],
+    [
+     2781,
+     3532
+    ],
+    [
+     2767,
+     3540
+    ],
+    [
+     2756,
+     3545
+    ],
+    [
+     2746,
+     3549
+    ],
+    [
+     2736,
+     3552
+    ],
+    [
+     2725,
+     3555
+    ],
+    [
+     2711,
+     3557
+    ],
+    [
+     2691,
+     3558
+    ],
+    [
+     2652,
+     3561
+    ]
+   ],
+   "L": 168,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.861,
+   "da": 0.051
+  },
+  {
+   "tipo": "trilho",
+   "t": 49.767,
+   "d": 0.3,
+   "x": 2368,
+   "y": 3825,
+   "pts": [
+    [
+     2368,
+     3825
+    ],
+    [
+     2325,
+     3855
+    ]
+   ],
+   "L": 52,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.912,
+   "da": 0.04
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "você vira *macarrão*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.3,
+   "x": 440,
+   "y": 902,
+   "src": "astronauta.jpg",
+   "w": 540,
+   "prop": 1.4995,
+   "seed": 4,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.359,
+   "x": 890,
+   "y": 662,
+   "src": "146_susto_homem_apavorado_gesticulando",
+   "w": 300,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 20,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 1.459,
+   "x": 740,
+   "y": 1212,
+   "src": "macarrao.jpg",
+   "w": 380,
+   "prop": 1.3333,
+   "seed": 6,
+   "ret": true,
+   "rot": 4,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.879,
+   "x": 440,
+   "y": 1412,
+   "txt": "ESPAGUETIFICAÇÃO",
+   "tam": 44,
+   "rot": -5
+  },
+  {
+   "tipo": "linha",
+   "t": 2.134,
+   "x": 490,
+   "y": 1112,
+   "pts": [
+    [
+     490,
+     1112
+    ],
+    [
+     590,
+     1182
+    ],
+    [
+     630,
+     1222
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.1499999999999995,
+   "x": 1650,
+   "y": 432,
+   "txt": "puxa quem está *perto*",
+   "centro": true,
+   "tam": 72,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 4.449999999999999,
+   "x": 1430,
+   "y": 932,
+   "src": "pessoa",
+   "w": 330,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 6.696,
+   "x": 1900,
+   "y": 1192,
+   "txt": "pés: puxão *forte*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 7.771,
+   "x": 1900,
+   "y": 692,
+   "txt": "cabeça: *fraco*",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 6.496,
+   "x": 1750,
+   "y": 1232,
+   "pts": [
+    [
+     1750,
+     1232
+    ],
+    [
+     1630,
+     1262
+    ],
+    [
+     1530,
+     1242
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "linha",
+   "t": 7.571,
+   "x": 1750,
+   "y": 742,
+   "pts": [
+    [
+     1750,
+     742
+    ],
+    [
+     1630,
+     732
+    ],
+    [
+     1530,
+     762
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 9.518,
+   "x": 1670,
+   "y": 1432,
+   "txt": "esticou",
+   "centro": true,
+   "tam": 64,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.818,
+   "x": 1900,
+   "y": 1052,
+   "txt": "MASSA DE PIZZA",
+   "tam": 40,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.219,
+   "x": 1650,
+   "y": 1552,
+   "txt": "tração de maré · NASA",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 9.8167,
+   "x": 2710,
+   "y": 432,
+   "txt": "horizonte de *eventos*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 10.1167,
+   "x": 2510,
+   "y": 842,
+   "src": "sol.jpg",
+   "w": 360,
+   "prop": 1.0,
+   "seed": 19,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 15.147,
+   "x": 2980,
+   "y": 692,
+   "txt": "3 km",
+   "centro": true,
+   "tam": 120,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 15.326,
+   "x": 2980,
+   "y": 742,
+   "rx": 190,
+   "ry": 95,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 12.709,
+   "x": 2580,
+   "y": 1222,
+   "txt": "nem a *luz* sai",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "linha",
+   "t": 13.285,
+   "x": 2510,
+   "y": 1032,
+   "pts": [
+    [
+     2510,
+     1032
+    ],
+    [
+     2520,
+     1112
+    ],
+    [
+     2540,
+     1172
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 13.109,
+   "x": 2960,
+   "y": 1142,
+   "txt": "SEM VOLTA",
+   "tam": 56,
+   "rot": 8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 13.585,
+   "x": 2710,
+   "y": 1552,
+   "txt": "raio do Sol como buraco negro ≈ 3 km · Olhar Digital",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 16.2167,
+   "x": 2710,
+   "y": 1577,
+   "txt": "pequeno ou *gigante*?",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 16.5167,
+   "x": 2610,
+   "y": 1937,
+   "src": "galaxia.jpg",
+   "w": 520,
+   "prop": 2.0,
+   "seed": 27,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 16.067,
+   "x": 2990,
+   "y": 1807,
+   "txt": "PEGADINHA",
+   "tam": 48,
+   "rot": 8
+  },
+  {
+   "tipo": "cartao",
+   "t": 16.895,
+   "x": 2530,
+   "y": 2327,
+   "w": 420,
+   "pad": 24,
+   "tam": 34,
+   "titulo": "PEQUENO",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "vira macarrão",
+    "antes da borda"
+   ]
+  },
+  {
+   "tipo": "cartao",
+   "t": 19.117,
+   "x": 2940,
+   "y": 2467,
+   "w": 420,
+   "pad": 24,
+   "tam": 34,
+   "titulo": "GIGANTE",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "atravessa",
+    "quase inteiro"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 21.621,
+   "x": 2530,
+   "y": 2437,
+   "pts": [
+    [
+     2530,
+     2437
+    ],
+    [
+     2630,
+     2497
+    ],
+    [
+     2720,
+     2517
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.571,
+   "x": 2710,
+   "y": 2697,
+   "txt": "centro da Via Láctea · ESO · CNN Brasil",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 22.45,
+   "x": 1650,
+   "y": 1577,
+   "txt": "de fora, o tempo *congela*",
+   "centro": true,
+   "tam": 74,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 22.75,
+   "x": 1410,
+   "y": 2077,
+   "src": "relogio",
+   "w": 300,
+   "prop": 0.4482,
+   "px": 493,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 23.285,
+   "x": 1900,
+   "y": 1877,
+   "txt": "de fora:\n*congela*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "gif",
+   "t": 24.54,
+   "x": 1890,
+   "y": 2267,
+   "src": "034_desenho_senhor_de_olhos_fechados",
+   "w": 300,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "base": "tudo ótimo",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 24.84,
+   "x": 1430,
+   "y": 2407,
+   "txt": "por dentro:\n*nada demais*",
+   "centro": true,
+   "tam": 50,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 25.685,
+   "x": 1560,
+   "y": 2467,
+   "pts": [
+    [
+     1560,
+     2467
+    ],
+    [
+     1650,
+     2487
+    ],
+    [
+     1710,
+     2467
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 26.185,
+   "x": 1420,
+   "y": 2577,
+   "txt": "RELATIVIDADE",
+   "tam": 38,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 26.5167,
+   "x": 590,
+   "y": 1577,
+   "txt": "a *primeira foto*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 26.8167,
+   "x": 440,
+   "y": 1967,
+   "src": "m87.jpg",
+   "w": 400,
+   "prop": 1.0,
+   "seed": 41,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 27.348,
+   "x": 860,
+   "y": 1807,
+   "txt": "2019",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 29.278,
+   "x": 840,
+   "y": 2177,
+   "txt": "55 mi",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 30.264,
+   "x": 840,
+   "y": 2277,
+   "txt": "anos-luz",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "elipse",
+   "t": 31.552,
+   "x": 440,
+   "y": 1967,
+   "rx": 230,
+   "ry": 230,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "recorte",
+   "t": 31.152,
+   "x": 490,
+   "y": 2467,
+   "src": "sgra.jpg",
+   "w": 280,
+   "prop": 1.0,
+   "seed": 46,
+   "ret": true,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 29.2667,
+   "x": 840,
+   "y": 2467,
+   "txt": "FOTO REAL",
+   "tam": 44,
+   "rot": 6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.592,
+   "x": 590,
+   "y": 2697,
+   "txt": "M87* · Event Horizon Telescope / ESO · Jornal da USP",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 32.75,
+   "x": 590,
+   "y": 2722,
+   "txt": "Hawking: ele *vaza*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 33.050000000000004,
+   "x": 390,
+   "y": 3162,
+   "src": "hawking",
+   "w": 440,
+   "prop": 0.6509,
+   "px": 716,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 34.515,
+   "x": 860,
+   "y": 2952,
+   "txt": "1974",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 36.715,
+   "x": 850,
+   "y": 3182,
+   "txt": "brilho\n*fraquinho*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "traco",
+   "t": 36.915,
+   "x": 860,
+   "y": 3402,
+   "src": "lampada",
+   "w": 200,
+   "lw": 3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 37.619,
+   "x": 610,
+   "y": 3682,
+   "txt": "e *evapora*",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "linha",
+   "t": 37.419,
+   "x": 470,
+   "y": 3582,
+   "pts": [
+    [
+     470,
+     3582
+    ],
+    [
+     530,
+     3622
+    ],
+    [
+     570,
+     3652
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 35.7,
+   "x": 390,
+   "y": 3762,
+   "txt": "BRILHO TÉRMICO",
+   "tam": 34,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.591,
+   "x": 590,
+   "y": 3842,
+   "txt": "radiação Hawking · Olhar Digital · TecMundo",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 38.2833,
+   "x": 1650,
+   "y": 2722,
+   "txt": "paradoxo da *informação*",
+   "centro": true,
+   "tam": 76,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 38.5833,
+   "x": 1430,
+   "y": 3152,
+   "src": "cadeado",
+   "w": 260,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 40.282,
+   "x": 1880,
+   "y": 3032,
+   "txt": "informação não\npode *sumir*",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 39.222,
+   "x": 1910,
+   "y": 3332,
+   "txt": "?",
+   "centro": true,
+   "tam": 170,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "gif",
+   "t": 42.109,
+   "x": 1430,
+   "y": 3552,
+   "src": "197_confuso_interrogacoes",
+   "w": 300,
+   "gw": 380,
+   "gh": 314,
+   "prop": 1.2102,
+   "n": 12,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 39.422,
+   "x": 1880,
+   "y": 3612,
+   "txt": "e o que ele\n*engoliu*?",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "carimbo",
+   "t": 42.709,
+   "x": 1880,
+   "y": 3762,
+   "txt": "PARADOXO",
+   "tam": 46,
+   "rot": -5
+  },
+  {
+   "tipo": "carimbo",
+   "t": 41.2333,
+   "x": 1450,
+   "y": 3802,
+   "txt": "CONTRA A FÍSICA",
+   "tam": 34,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 43.816599999999994,
+   "x": 2710,
+   "y": 2722,
+   "txt": "a *aposta*",
+   "centro": true,
+   "tam": 110,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 44.1166,
+   "x": 2490,
+   "y": 3152,
+   "src": "enciclopedia",
+   "w": 360,
+   "prop": 1.0886,
+   "px": 872,
+   "rot": -4,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.532,
+   "x": 2980,
+   "y": 2962,
+   "txt": "2004",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "foto",
+   "t": 45.851,
+   "x": 2960,
+   "y": 3322,
+   "src": "preskill",
+   "w": 280,
+   "prop": 0.7755,
+   "px": 853,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 47.482,
+   "x": 2960,
+   "y": 3542,
+   "txt": "John Preskill\n*ganhou*",
+   "centro": true,
+   "tam": 40,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 48.198,
+   "x": 2490,
+   "y": 3392,
+   "txt": "enciclopédia de\n*beisebol*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "gif",
+   "t": 48.927,
+   "x": 2510,
+   "y": 3702,
+   "src": "172_inteligente_genio_absoluto",
+   "w": 260,
+   "gw": 380,
+   "gh": 377,
+   "prop": 1.008,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "até gênio perde",
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 49.555,
+   "x": 2950,
+   "y": 3682,
+   "txt": "PERDEU",
+   "tam": 50,
+   "rot": 8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 44.185,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Caltech (Preskill) · APS News · 21/07/2004",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 50.0166,
+   "x": 2710,
+   "y": 3867,
+   "txt": "as cinzas do *livro*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 50.3166,
+   "x": 2490,
+   "y": 4297,
+   "src": "caderno",
+   "w": 300,
+   "lw": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 50.016,
+   "x": 2970,
+   "y": 4127,
+   "txt": "HIPÓTESE",
+   "tam": 60,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 52.971,
+   "x": 2940,
+   "y": 4447,
+   "txt": "informação escapa\nna *radiação*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "linha",
+   "t": 53.766,
+   "x": 2510,
+   "y": 4547,
+   "pts": [
+    [
+     2510,
+     4547
+    ],
+    [
+     2590,
+     4657
+    ],
+    [
+     2690,
+     4717
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 54.016,
+   "x": 2670,
+   "y": 4787,
+   "txt": "ler as *cinzas*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.564,
+   "x": 2710,
+   "y": 4987,
+   "txt": "hipótese sem prova · ilhas de entropia, 2019 (arXiv 1910.11077)",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 55.528,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "pra onde vai o que ele *engoliu*?",
+   "centro": true,
+   "tam": 120,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Se você cair num buraco negro, vira macarrão. Tem nome científico: espaguetificação.",
+   "blocos": [],
+   "duracao": 4.1
+  },
+  {
+   "fala": "A gravidade puxa mais forte quem está mais perto. Seus pés são puxados mais que a cabeça. É como esticar massa de pizza.",
+   "blocos": [],
+   "duracao": 5.6667
+  },
+  {
+   "fala": "Existe um ponto sem volta: o horizonte de eventos, onde nem a luz sai. Se o Sol virasse buraco negro, ele teria só três quilômetros.",
+   "blocos": [],
+   "duracao": 6.4
+  },
+  {
+   "fala": "Pegadinha: nos pequenos você vira macarrão antes da borda. Nos gigantes, como o do centro da galáxia, atravessa quase inteiro.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "De fora, te veem congelar na borda. Pra você, nada de estranho acontece ao cruzar.",
+   "blocos": [],
+   "duracao": 4.0667
+  },
+  {
+   "fala": "É real? Em dois mil e dezenove saiu a primeira foto de um, a cinquenta e cinco milhões de anos-luz: um anel de luz no escuro.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "Eles não são eternos. Em mil novecentos e setenta e quatro, Hawking mostrou que vazam um brilho fraquinho e evaporam.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "Aí vem o problema: e o que ele engoliu? Pela física quântica, informação não pode sumir. É o paradoxo da informação.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "Hawking apostou que sumia. Em dois mil e quatro mudou de ideia e pagou a aposta com uma enciclopédia de beisebol. Até gênio perde.",
+   "blocos": [],
+   "duracao": 6.2
+  },
+  {
+   "fala": "A hipótese mais cotada, sem prova, é que a informação escapa na radiação, como ler as cinzas de um livro queimado.",
+   "blocos": [],
+   "duracao": 5.3333
+  },
+  {
+   "fala": "Fica a pergunta: quando um buraco negro evapora, pra onde vai o que ele engoliu? Comenta o que você acha.",
+   "blocos": [],
+   "duracao": 4.2333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.6667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.5,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 1.559,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 1.659,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 2.959,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 2.434,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 9.898,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.439,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 10.317,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 13.189,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 13.805,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 16.717,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 16.147,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 20.791,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 22.97,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 24.74,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 26.265,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 27.017,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 31.352,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 29.347,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 28.812,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 33.27,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 35.78,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 35.811,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 42.309,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 42.789,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 41.313,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 44.337,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 46.071,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 49.127,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 49.635,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 44.405,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 50.096,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 50.784,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 55.528,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 56.328,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 62.288,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 58628
+}

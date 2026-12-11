@@ -114,3 +114,8 @@ Nova referência: `python -I 00-SISTEMA/bin/catalogar.py nova <NN|auto> <nome-do
 | 96 | `dark-3d-bombardeiro-furtivo` | Asa voadora 3D, ondas de radar, painéis com rebites, contorno amarelo, 13 cortes | visual |  |
 | 97 | `roxo-controle-3d-gta` | Roxo pôr do sol, controle em macro de foco raso, plates de botão, legenda karaokê grande, UI falsa | visual |  |
 | 98 | `dark-3d-microfone-corte-legenda` | Microfone MEMS em corte 3D, ar como tecido tricotado, som em fios dourados, legenda no topo a 19 % | visual |  |
+| 99 | `quadro-fala-real` | **Padrão 01-B (nosso):** quadro de briefing + trecho real de personalidade no cartaz (TV/celular/polaroid/quadrado), dublado PT-BR, legenda PT-BR, traços finos em volta | oficial |  |
+| 100 | `quadro-pixel-misto` | **Padrão 01-C (nosso):** quadro de briefing com pixel art 2D (paleta da ref., contorno azul-marinho, relevo) + fotos reais recortadas + memes GIF sem inglês | oficial |  |
+| 101 | `dark-particulas-matrix-legenda-fina` | documentário de pistas: meio-tom + partículas que se refazem, visor HUD de arquivo, legenda fina+negrito, P&B · **com BIBLIOTECA/** | visual |  |
+| 102 | `papel-vintage-colagem-codigo` | papel vintage colagem codigo | visual |  |
+| 103 | `editorial-isometrico-selecao` | **Estilo de produção (composição `Isometrico`):** documentário de negócios, escuro quente × creme de prancheta, isométrico limpo (fábrica serrilhada amarela), fotos impressas, silhueta→foto, números que contam, legenda karaokê no topo com caixa de seleção azul · **com BIBLIOTECA/** | visual |  |

@@ -1,0 +1,2519 @@
+{
+ "titulo": "A matemática da felicidade",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "oitenta",
+  "Harvard",
+  "dinheiro",
+  "relacionamentos",
+  "solidão",
+  "fumar",
+  "nota",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 3.5,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 4.617,
+   "d": 1.9,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 6.517,
+   "d": 2.6,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 11.817,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.69,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 15.556,
+   "d": 2.2,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 17.25,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 18.122,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 20.125,
+   "d": 2.2,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 21.15,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 22.023,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 24.015,
+   "d": 2.2,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 25.017,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.89,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 29.305,
+   "d": 2.2,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 30.55,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 31.422,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 35.991,
+   "d": 2.2,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 37.05,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 37.922,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 38.927,
+   "d": 2.2,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 39.817,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 40.689,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 43.505,
+   "d": 2.2,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 44.75,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 45.622,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 48.655,
+   "d": 2.2,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 51.428,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 195,
+   "y": 532,
+   "pts": [
+    [
+     195,
+     532
+    ],
+    [
+     195,
+     756
+    ]
+   ],
+   "L": 224,
+   "lw": 3,
+   "fina": 1,
+   "acende": 52.328,
+   "da": 0.084
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.667,
+   "d": 0.3,
+   "x": 762,
+   "y": 765,
+   "pts": [
+    [
+     762,
+     765
+    ],
+    [
+     890,
+     765
+    ],
+    [
+     954,
+     762
+    ],
+    [
+     999,
+     755
+    ],
+    [
+     1036,
+     745
+    ],
+    [
+     1068,
+     731
+    ],
+    [
+     1101,
+     711
+    ],
+    [
+     1135,
+     684
+    ],
+    [
+     1180,
+     640
+    ],
+    [
+     1264,
+     549
+    ]
+   ],
+   "L": 597,
+   "lw": 3,
+   "fina": 1,
+   "acende": 52.412,
+   "da": 0.223
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.017,
+   "d": 0.25,
+   "x": 1305,
+   "y": 549,
+   "pts": [
+    [
+     1305,
+     549
+    ],
+    [
+     1305,
+     577
+    ],
+    [
+     1305,
+     591
+    ],
+    [
+     1305,
+     602
+    ],
+    [
+     1305,
+     612
+    ],
+    [
+     1305,
+     621
+    ],
+    [
+     1305,
+     632
+    ],
+    [
+     1305,
+     644
+    ],
+    [
+     1305,
+     661
+    ],
+    [
+     1305,
+     694
+    ]
+   ],
+   "L": 145,
+   "lw": 3,
+   "fina": 1,
+   "acende": 52.634,
+   "da": 0.054
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.759,
+   "d": 0.308,
+   "x": 1582,
+   "y": 694,
+   "pts": [
+    [
+     1582,
+     694
+    ],
+    [
+     1655,
+     661
+    ],
+    [
+     1699,
+     645
+    ],
+    [
+     1737,
+     635
+    ],
+    [
+     1779,
+     627
+    ],
+    [
+     1823,
+     622
+    ],
+    [
+     1873,
+     619
+    ],
+    [
+     1929,
+     616
+    ],
+    [
+     1991,
+     615
+    ],
+    [
+     2059,
+     615
+    ],
+    [
+     2119,
+     614
+    ],
+    [
+     2171,
+     612
+    ],
+    [
+     2215,
+     610
+    ],
+    [
+     2251,
+     606
+    ],
+    [
+     2281,
+     601
+    ],
+    [
+     2303,
+     594
+    ],
+    [
+     2321,
+     583
+    ],
+    [
+     2340,
+     560
+    ]
+   ],
+   "L": 801,
+   "lw": 3,
+   "fina": 1,
+   "acende": 52.688,
+   "da": 0.299
+  },
+  {
+   "tipo": "trilho",
+   "t": 12.117,
+   "d": 0.25,
+   "x": 2385,
+   "y": 560,
+   "pts": [
+    [
+     2385,
+     560
+    ],
+    [
+     2385,
+     583
+    ],
+    [
+     2385,
+     596
+    ],
+    [
+     2385,
+     605
+    ],
+    [
+     2385,
+     613
+    ],
+    [
+     2385,
+     621
+    ],
+    [
+     2385,
+     631
+    ],
+    [
+     2385,
+     642
+    ],
+    [
+     2385,
+     658
+    ],
+    [
+     2385,
+     689
+    ]
+   ],
+   "L": 129,
+   "lw": 3,
+   "fina": 1,
+   "acende": 52.987,
+   "da": 0.048
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.406,
+   "d": 0.3,
+   "x": 2445,
+   "y": 975,
+   "pts": [
+    [
+     2445,
+     975
+    ],
+    [
+     2445,
+     1096
+    ]
+   ],
+   "L": 121,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.035,
+   "da": 0.045
+  },
+  {
+   "tipo": "trilho",
+   "t": 17.2,
+   "d": 0.3,
+   "x": 2428,
+   "y": 1388,
+   "pts": [
+    [
+     2428,
+     1388
+    ],
+    [
+     2385,
+     1565
+    ]
+   ],
+   "L": 182,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.081,
+   "da": 0.068
+  },
+  {
+   "tipo": "trilho",
+   "t": 17.55,
+   "d": 0.25,
+   "x": 2295,
+   "y": 1690,
+   "pts": [
+    [
+     2295,
+     1690
+    ],
+    [
+     2298,
+     1823
+    ]
+   ],
+   "L": 133,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.149,
+   "da": 0.05
+  },
+  {
+   "tipo": "trilho",
+   "t": 20.075,
+   "d": 0.3,
+   "x": 2298,
+   "y": 2131,
+   "pts": [
+    [
+     2298,
+     2131
+    ],
+    [
+     2298,
+     2285
+    ]
+   ],
+   "L": 154,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.198,
+   "da": 0.057
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.1,
+   "d": 0.3,
+   "x": 2298,
+   "y": 2285,
+   "pts": [
+    [
+     2298,
+     2285
+    ],
+    [
+     2271,
+     2264
+    ],
+    [
+     2256,
+     2245
+    ],
+    [
+     2243,
+     2222
+    ],
+    [
+     2229,
+     2191
+    ],
+    [
+     2214,
+     2153
+    ],
+    [
+     2195,
+     2099
+    ],
+    [
+     2171,
+     2029
+    ],
+    [
+     2136,
+     1916
+    ],
+    [
+     2063,
+     1683
+    ]
+   ],
+   "L": 659,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.256,
+   "da": 0.246
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.45,
+   "d": 0.25,
+   "x": 1275,
+   "y": 1683,
+   "pts": [
+    [
+     1275,
+     1683
+    ],
+    [
+     1278,
+     1803
+    ]
+   ],
+   "L": 120,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.502,
+   "da": 0.045
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.081,
+   "d": 0.3,
+   "x": 1278,
+   "y": 2111,
+   "pts": [
+    [
+     1278,
+     2111
+    ],
+    [
+     1245,
+     2341
+    ]
+   ],
+   "L": 232,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.546,
+   "da": 0.087
+  },
+  {
+   "tipo": "trilho",
+   "t": 24.967,
+   "d": 0.3,
+   "x": 1228,
+   "y": 2341,
+   "pts": [
+    [
+     1228,
+     2341
+    ],
+    [
+     1210,
+     2322
+    ],
+    [
+     1197,
+     2303
+    ],
+    [
+     1183,
+     2278
+    ],
+    [
+     1167,
+     2246
+    ],
+    [
+     1147,
+     2205
+    ],
+    [
+     1121,
+     2146
+    ],
+    [
+     1086,
+     2070
+    ],
+    [
+     1031,
+     1946
+    ],
+    [
+     919,
+     1692
+    ]
+   ],
+   "L": 722,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.633,
+   "da": 0.269
+  },
+  {
+   "tipo": "trilho",
+   "t": 25.317,
+   "d": 0.25,
+   "x": 555,
+   "y": 1692,
+   "pts": [
+    [
+     555,
+     1692
+    ],
+    [
+     512,
+     1774
+    ]
+   ],
+   "L": 93,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.902,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 29.155,
+   "d": 0.3,
+   "x": 168,
+   "y": 2160,
+   "pts": [
+    [
+     168,
+     2160
+    ],
+    [
+     168,
+     2323
+    ]
+   ],
+   "L": 163,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.937,
+   "da": 0.061
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.5,
+   "d": 0.3,
+   "x": 168,
+   "y": 2591,
+   "pts": [
+    [
+     168,
+     2591
+    ],
+    [
+     167,
+     2618
+    ],
+    [
+     167,
+     2632
+    ],
+    [
+     168,
+     2642
+    ],
+    [
+     171,
+     2650
+    ],
+    [
+     174,
+     2658
+    ],
+    [
+     179,
+     2666
+    ],
+    [
+     186,
+     2675
+    ],
+    [
+     198,
+     2687
+    ],
+    [
+     222,
+     2710
+    ]
+   ],
+   "L": 143,
+   "lw": 3,
+   "fina": 1,
+   "acende": 53.998,
+   "da": 0.053
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.85,
+   "d": 0.25,
+   "x": 222,
+   "y": 2842,
+   "pts": [
+    [
+     222,
+     2842
+    ],
+    [
+     195,
+     2938
+    ]
+   ],
+   "L": 100,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.051,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 35.841,
+   "d": 0.3,
+   "x": 645,
+   "y": 3286,
+   "pts": [
+    [
+     645,
+     3286
+    ],
+    [
+     645,
+     3381
+    ]
+   ],
+   "L": 95,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.088,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 37.0,
+   "d": 0.3,
+   "x": 952,
+   "y": 3381,
+   "pts": [
+    [
+     952,
+     3381
+    ],
+    [
+     1012,
+     3277
+    ],
+    [
+     1043,
+     3222
+    ],
+    [
+     1065,
+     3182
+    ],
+    [
+     1084,
+     3145
+    ],
+    [
+     1100,
+     3110
+    ],
+    [
+     1118,
+     3070
+    ],
+    [
+     1138,
+     3024
+    ],
+    [
+     1164,
+     2958
+    ],
+    [
+     1215,
+     2828
+    ]
+   ],
+   "L": 614,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.124,
+   "da": 0.229
+  },
+  {
+   "tipo": "trilho",
+   "t": 37.35,
+   "d": 0.25,
+   "x": 1275,
+   "y": 2828,
+   "pts": [
+    [
+     1275,
+     2828
+    ],
+    [
+     1275,
+     2917
+    ]
+   ],
+   "L": 89,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.353,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 38.777,
+   "d": 0.3,
+   "x": 1672,
+   "y": 3225,
+   "pts": [
+    [
+     1672,
+     3225
+    ],
+    [
+     1738,
+     3225
+    ]
+   ],
+   "L": 66,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.386,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.767,
+   "d": 0.3,
+   "x": 2062,
+   "y": 3213,
+   "pts": [
+    [
+     2062,
+     3213
+    ],
+    [
+     2148,
+     3092
+    ],
+    [
+     2189,
+     3031
+    ],
+    [
+     2216,
+     2992
+    ],
+    [
+     2236,
+     2961
+    ],
+    [
+     2251,
+     2937
+    ],
+    [
+     2263,
+     2914
+    ],
+    [
+     2274,
+     2893
+    ],
+    [
+     2284,
+     2869
+    ],
+    [
+     2297,
+     2828
+    ]
+   ],
+   "L": 454,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.411,
+   "da": 0.169
+  },
+  {
+   "tipo": "trilho",
+   "t": 40.117,
+   "d": 0.25,
+   "x": 2805,
+   "y": 2828,
+   "pts": [
+    [
+     2805,
+     2828
+    ],
+    [
+     2772,
+     2897
+    ]
+   ],
+   "L": 76,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.58,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 44.7,
+   "d": 0.3,
+   "x": 2348,
+   "y": 3327,
+   "pts": [
+    [
+     2348,
+     3327
+    ],
+    [
+     2313,
+     3436
+    ],
+    [
+     2295,
+     3492
+    ],
+    [
+     2283,
+     3532
+    ],
+    [
+     2272,
+     3567
+    ],
+    [
+     2263,
+     3598
+    ],
+    [
+     2255,
+     3629
+    ],
+    [
+     2247,
+     3660
+    ],
+    [
+     2239,
+     3690
+    ],
+    [
+     2231,
+     3720
+    ],
+    [
+     2225,
+     3747
+    ],
+    [
+     2219,
+     3772
+    ],
+    [
+     2214,
+     3793
+    ],
+    [
+     2211,
+     3812
+    ],
+    [
+     2208,
+     3828
+    ],
+    [
+     2206,
+     3841
+    ],
+    [
+     2205,
+     3851
+    ],
+    [
+     2205,
+     3859
+    ],
+    [
+     2205,
+     3866
+    ],
+    [
+     2206,
+     3872
+    ],
+    [
+     2208,
+     3878
+    ],
+    [
+     2210,
+     3884
+    ],
+    [
+     2212,
+     3889
+    ],
+    [
+     2215,
+     3894
+    ],
+    [
+     2218,
+     3898
+    ],
+    [
+     2222,
+     3902
+    ],
+    [
+     2226,
+     3905
+    ],
+    [
+     2231,
+     3908
+    ],
+    [
+     2236,
+     3910
+    ],
+    [
+     2241,
+     3912
+    ],
+    [
+     2248,
+     3914
+    ],
+    [
+     2256,
+     3915
+    ],
+    [
+     2269,
+     3915
+    ],
+    [
+     2293,
+     3915
+    ]
+   ],
+   "L": 679,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.609,
+   "da": 0.253
+  },
+  {
+   "tipo": "trilho",
+   "t": 45.05,
+   "d": 0.25,
+   "x": 2295,
+   "y": 3980,
+   "pts": [
+    [
+     2295,
+     3980
+    ],
+    [
+     2295,
+     4157
+    ]
+   ],
+   "L": 177,
+   "lw": 3,
+   "fina": 1,
+   "acende": 54.862,
+   "da": 0.066
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "*85 anos* de dados",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 0.3,
+   "x": 470,
+   "y": 932,
+   "src": "harvard",
+   "w": 560,
+   "prop": 1.7048,
+   "px": 1028,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "balao",
+   "t": 0.45,
+   "x": 880,
+   "y": 672,
+   "txt": "adivinha?"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.7,
+   "x": 840,
+   "y": 1142,
+   "txt": "HARVARD",
+   "tam": 54,
+   "rot": 8
+  },
+  {
+   "tipo": "linha",
+   "t": 2.518,
+   "x": 690,
+   "y": 1242,
+   "pts": [
+    [
+     690,
+     1242
+    ],
+    [
+     540,
+     1292
+    ],
+    [
+     420,
+     1322
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 2.618,
+   "x": 610,
+   "y": 1372,
+   "txt": "o que faz uma\nvida *boa*?",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 4.9167,
+   "x": 1650,
+   "y": 432,
+   "txt": "começou em *1938*",
+   "centro": true,
+   "tam": 94,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 5.2166999999999994,
+   "x": 1390,
+   "y": 812,
+   "src": "harvard",
+   "w": 360,
+   "prop": 1.7048,
+   "px": 1028,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 8.859,
+   "x": 1900,
+   "y": 692,
+   "txt": "724",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 9.159,
+   "x": 1900,
+   "y": 742,
+   "rx": 190,
+   "ry": 95,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "cartao",
+   "t": 10.134,
+   "x": 1670,
+   "y": 1122,
+   "w": 460,
+   "pad": 26,
+   "tam": 36,
+   "titulo": "OS JOVENS",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "268 de Harvard",
+    "456 de Boston (pobres)"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 11.049,
+   "x": 1490,
+   "y": 1012,
+   "pts": [
+    [
+     1490,
+     1012
+    ],
+    [
+     1460,
+     1092
+    ],
+    [
+     1530,
+     1152
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.329,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Harvard Study of Adult Development, desde 1938 · Harvard Gazette",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 12.0167,
+   "x": 2710,
+   "y": 432,
+   "txt": "anotaram *tudo*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 12.316699999999999,
+   "x": 2460,
+   "y": 832,
+   "src": "prancheta",
+   "w": 300,
+   "prop": 1.1426,
+   "px": 617,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 12.452,
+   "x": 2970,
+   "y": 692,
+   "txt": "trabalho",
+   "centro": true,
+   "tam": 48,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.129,
+   "x": 2970,
+   "y": 802,
+   "txt": "saúde",
+   "centro": true,
+   "tam": 48,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.682,
+   "x": 2970,
+   "y": 912,
+   "txt": "casamento",
+   "centro": true,
+   "tam": 48,
+   "cor": "azul"
+  },
+  {
+   "tipo": "foto",
+   "t": 15.656,
+   "x": 2650,
+   "y": 1242,
+   "src": "familia",
+   "w": 420,
+   "prop": 1.5647,
+   "px": 1100,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 15.956,
+   "x": 2990,
+   "y": 1192,
+   "txt": "até os *filhos*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "texto",
+   "t": 17.45,
+   "x": 2710,
+   "y": 1577,
+   "txt": "dinheiro ou *fama*?",
+   "centro": true,
+   "tam": 90,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 17.75,
+   "x": 2550,
+   "y": 1977,
+   "src": "dinheiro",
+   "w": 480,
+   "prop": 1.688,
+   "px": 1028,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "xis",
+   "t": 20.156,
+   "x": 2550,
+   "y": 1977,
+   "s": 210
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.61,
+   "x": 2970,
+   "y": 1807,
+   "txt": "SPOILER",
+   "tam": 52,
+   "rot": 8
+  },
+  {
+   "tipo": "gif",
+   "t": 20.325,
+   "x": 2450,
+   "y": 2437,
+   "src": "243_e_cara_de_dinheiro",
+   "w": 280,
+   "gw": 240,
+   "gh": 240,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": true,
+   "base": "não foi",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 20.256,
+   "x": 2930,
+   "y": 2407,
+   "txt": "não foi\n*isso*",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "texto",
+   "t": 21.349999999999998,
+   "x": 1650,
+   "y": 1577,
+   "txt": "os *relacionamentos*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 21.65,
+   "x": 1550,
+   "y": 1957,
+   "src": "amigos",
+   "w": 520,
+   "prop": 1.8364,
+   "px": 1100,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 21.446,
+   "x": 1950,
+   "y": 2237,
+   "txt": "#1",
+   "centro": true,
+   "tam": 140,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 23.731,
+   "x": 1950,
+   "y": 2287,
+   "rx": 150,
+   "ry": 110,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "gif",
+   "t": 23.331,
+   "x": 1390,
+   "y": 2437,
+   "src": "006_reacao_amigos_comemorando",
+   "w": 300,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 23.631,
+   "x": 1700,
+   "y": 2537,
+   "txt": "qualidade\n*importa*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "carimbo",
+   "t": 21.831,
+   "x": 1900,
+   "y": 2117,
+   "txt": "O MAIS FORTE",
+   "tam": 40,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 25.2167,
+   "x": 590,
+   "y": 1577,
+   "txt": "dos *50* aos *80*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 25.5167,
+   "x": 340,
+   "y": 1967,
+   "src": "coracao",
+   "w": 320,
+   "prop": 0.8836,
+   "px": 972,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 26.248,
+   "x": 830,
+   "y": 1807,
+   "txt": "50",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 27.917,
+   "x": 830,
+   "y": 1897,
+   "pts": [
+    [
+     830,
+     1897
+    ],
+    [
+     830,
+     1977
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 28.217,
+   "x": 830,
+   "y": 2077,
+   "txt": "80",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 28.467,
+   "x": 830,
+   "y": 2127,
+   "rx": 170,
+   "ry": 90,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "gif",
+   "t": 29.405,
+   "x": 320,
+   "y": 2457,
+   "src": "182_surpresa_bichinho_amarelo_boquiaberto",
+   "w": 280,
+   "gw": 380,
+   "gh": 331,
+   "prop": 1.148,
+   "n": 16,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "melhor que colesterol",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 29.805,
+   "x": 790,
+   "y": 2397,
+   "txt": "bons laços >\ncolesterol *baixo*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.782,
+   "x": 590,
+   "y": 2697,
+   "txt": "Robert Waldinger · estudo de Harvard (TED, 2015)",
+   "tam": 26
+  },
+  {
+   "tipo": "carimbo",
+   "t": 28.082,
+   "x": 840,
+   "y": 2237,
+   "txt": "BONS LAÇOS",
+   "tam": 40,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 30.75,
+   "x": 590,
+   "y": 2722,
+   "txt": "a *solidão* pesa",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 31.05,
+   "x": 440,
+   "y": 3112,
+   "src": "sozinho",
+   "w": 480,
+   "prop": 1.4791,
+   "px": 1028,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 33.106,
+   "x": 890,
+   "y": 2952,
+   "txt": "148",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 33.406,
+   "x": 890,
+   "y": 3162,
+   "txt": "estudos",
+   "centro": true,
+   "tam": 42
+  },
+  {
+   "tipo": "foto",
+   "t": 36.091,
+   "x": 790,
+   "y": 3502,
+   "src": "cigarro",
+   "w": 300,
+   "prop": 1.3767,
+   "px": 1100,
+   "rot": 4,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 34.268,
+   "x": 360,
+   "y": 3532,
+   "txt": "isolamento =\nrisco *parecido*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "elipse",
+   "t": 36.591,
+   "x": 790,
+   "y": 3542,
+   "rx": 210,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.506,
+   "x": 590,
+   "y": 3842,
+   "txt": "Holt-Lunstad et al. · PLoS Medicine, 2010 · associação",
+   "tam": 26
+  },
+  {
+   "tipo": "carimbo",
+   "t": 35.037,
+   "x": 370,
+   "y": 3682,
+   "txt": "SOLIDÃO FAZ MAL",
+   "tam": 40,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 37.25,
+   "x": 1650,
+   "y": 2722,
+   "txt": "sua mãe tinha *razão*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 37.550000000000004,
+   "x": 1450,
+   "y": 3122,
+   "src": "telefone",
+   "w": 420,
+   "prop": 1.0901,
+   "px": 363,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 38.835,
+   "x": 1920,
+   "y": 3032,
+   "txt": "LIGA!",
+   "tam": 62,
+   "rot": 8
+  },
+  {
+   "tipo": "gif",
+   "t": 39.027,
+   "x": 1900,
+   "y": 3372,
+   "src": "181_surpresa_cachorro_olhando_celular",
+   "w": 300,
+   "gw": 380,
+   "gh": 372,
+   "prop": 1.0215,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "liga pra mim",
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 39.127,
+   "x": 1530,
+   "y": 3382,
+   "pts": [
+    [
+     1530,
+     3382
+    ],
+    [
+     1610,
+     3482
+    ],
+    [
+     1690,
+     3542
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 39.327,
+   "x": 1570,
+   "y": 3622,
+   "txt": "liga pros *amigos*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 40.0167,
+   "x": 2710,
+   "y": 2722,
+   "txt": "como se mede? *nota*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 40.316700000000004,
+   "x": 2560,
+   "y": 3112,
+   "src": "escada",
+   "w": 400,
+   "prop": 0.9854,
+   "px": 1013,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 43.497,
+   "x": 2970,
+   "y": 2982,
+   "txt": "0 a 10",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 44.105,
+   "x": 2970,
+   "y": 3032,
+   "rx": 230,
+   "ry": 95,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 41.382,
+   "x": 2960,
+   "y": 3322,
+   "txt": "dê uma nota\npra sua vida",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "linha",
+   "t": 43.705,
+   "x": 2590,
+   "y": 3342,
+   "pts": [
+    [
+     2590,
+     3342
+    ],
+    [
+     2670,
+     3452
+    ],
+    [
+     2730,
+     3532
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.097,
+   "x": 2710,
+   "y": 3842,
+   "txt": "escada de Cantril · Gallup World Poll / Relatório Mundial da Felicidade",
+   "tam": 22
+  },
+  {
+   "tipo": "carimbo",
+   "t": 42.297,
+   "x": 2460,
+   "y": 3612,
+   "txt": "0 A 10",
+   "tam": 44,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 44.95,
+   "x": 2710,
+   "y": 3867,
+   "txt": "a conta é *simples*",
+   "centro": true,
+   "tam": 90,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 45.25000000000001,
+   "x": 2460,
+   "y": 4267,
+   "src": "dinheiro",
+   "w": 330,
+   "prop": 1.688,
+   "px": 1028,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.138,
+   "x": 2960,
+   "y": 4227,
+   "txt": "dinheiro\n*ajuda*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "traco",
+   "t": 46.323,
+   "x": 2960,
+   "y": 4467,
+   "src": "pessoa",
+   "w": 200,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 46.523,
+   "x": 2460,
+   "y": 4577,
+   "txt": "conversa\n*boa*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "linha",
+   "t": 48.905,
+   "x": 2560,
+   "y": 4677,
+   "pts": [
+    [
+     2560,
+     4677
+    ],
+    [
+     2690,
+     4727
+    ],
+    [
+     2810,
+     4747
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 49.155,
+   "x": 2750,
+   "y": 4847,
+   "txt": "DIFÍCIL DE FAZER",
+   "tam": 44,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 51.528,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "quando foi a última *ligação*?",
+   "centro": true,
+   "tam": 130,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Harvard passou mais de oitenta anos descobrindo o que faz uma vida boa. E a resposta não é dinheiro.",
+   "blocos": [],
+   "duracao": 4.8667
+  },
+  {
+   "fala": "Começou em 1938, na Universidade Harvard, com setecentos e vinte e quatro jovens. Alguns ricos, outros bem pobres.",
+   "blocos": [],
+   "duracao": 7.1
+  },
+  {
+   "fala": "Eles anotaram trabalho, saúde, casamento, tudo. Depois, até os filhos entraram na pesquisa.",
+   "blocos": [],
+   "duracao": 5.4333
+  },
+  {
+   "fala": "Quase todo mundo apostava em dinheiro ou fama. Spoiler: errou feio.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "O que mais previu uma vida feliz e saudável foi a qualidade dos relacionamentos.",
+   "blocos": [],
+   "duracao": 3.8667
+  },
+  {
+   "fala": "Quem tinha relações boas aos cinquenta anos estava mais saudável aos oitenta, até do que quem tinha colesterol baixo.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "Já a solidão pesa: uma análise de 148 estudos ligou o isolamento a um risco de morte parecido com o de fumar.",
+   "blocos": [],
+   "duracao": 6.5
+  },
+  {
+   "fala": "Ou seja, sua mãe tinha razão: liga pros seus amigos.",
+   "blocos": [],
+   "duracao": 2.7667
+  },
+  {
+   "fala": "E como se mede felicidade? Com nota. Pesquisas mundiais pedem pra você dar de zero a dez pra sua vida.",
+   "blocos": [],
+   "duracao": 4.9333
+  },
+  {
+   "fala": "Dinheiro ajuda, mas não compra o que uma conversa boa compra. A conta é simples de entender e difícil de fazer.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "Então fica a pergunta: quando foi a última vez que você ligou pra alguém só pra conversar? Salva esse vídeo.",
+   "blocos": [],
+   "duracao": 4.7333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.8667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.52,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 0.55,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 0.78,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 1.108,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 5.437,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 7.549,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 12.537,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 15.876,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 17.97,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 19.69,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 20.525,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 19.56,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 21.87,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 23.531,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 21.911,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 25.737,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 29.605,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 28.002,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 28.162,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 31.27,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 36.311,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 33.726,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 35.117,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 37.77,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 38.915,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 39.227,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 40.537,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 42.317,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 42.377,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 45.47,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 49.235,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 51.528,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 52.328,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 57.657,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 54628
+}

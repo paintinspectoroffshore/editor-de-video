@@ -1,0 +1,111 @@
+{
+  "titulo": "Jesus e o poder: o legado sem exército",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 70.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "i8rv83UTKnzq0PzTrxjL",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.3,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.15
+  },
+  "pronuncia": {
+    "Pilatos": "Pilátus"
+  },
+  "destaques": [
+    "carpinteiro",
+    "Roma",
+    "Pilatos",
+    "Tácito",
+    "bilhões",
+    "legiões",
+    "servo",
+    "legado",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Um carpinteiro sem exército, sem dinheiro e sem nenhum livro seu mudou até o calendário do mundo.",
+      "blocos": [],
+      "duracao": 4.9333
+    },
+    {
+      "fala": "Jesus viveu numa região pobre do Império Romano. Sem cargo, sem tropa e sem nenhum livro escrito por ele.",
+      "blocos": [],
+      "duracao": 5.0333
+    },
+    {
+      "fala": "Foi executado sob o governador romano Pôncio Pilatos. Até o historiador romano Tácito, que nem era cristão, menciona isso.",
+      "blocos": [],
+      "duracao": 6.1667
+    },
+    {
+      "fala": "Hoje o cristianismo tem mais de dois bilhões de pessoas, a maior religião do planeta, segundo o Pew Research.",
+      "blocos": [],
+      "duracao": 5.3
+    },
+    {
+      "fala": "E o império que o executou? Acabou. As legiões sumiram. As ideias ficaram.",
+      "blocos": [],
+      "duracao": 3.7333
+    },
+    {
+      "fala": "Agora o paralelo com os governantes de hoje: orçamento, assessores, exército, rede de televisão. E quase todos são esquecidos em uma geração.",
+      "blocos": [],
+      "duracao": 7.6
+    },
+    {
+      "fala": "Nenhum candidato vai ter feriado por dois mil anos, nem com jingle bom.",
+      "blocos": [],
+      "duracao": 3.6
+    },
+    {
+      "fala": "A lógica dele era invertida: quem quiser ser o maior, que seja servo dos outros. Poder pelo serviço, não pelo medo.",
+      "blocos": [],
+      "duracao": 6.0
+    },
+    {
+      "fala": "Historiadores acrescentam: comunidades que cuidavam dos pobres, cartas que viajaram o império e, séculos depois, a adoção por Roma.",
+      "blocos": [],
+      "duracao": 6.7
+    },
+    {
+      "fala": "Governante manda enquanto tem cargo. Quem muda o que as pessoas amam continua influenciando depois de partir.",
+      "blocos": [],
+      "duracao": 5.1667
+    },
+    {
+      "fala": "Então fica a pergunta: que legado você quer deixar, com ou sem cargo? Comenta o que você acha.",
+      "blocos": [],
+      "duracao": 4.1333
+    },
+    {
+      "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 5.8667
+    }
+  ]
+}

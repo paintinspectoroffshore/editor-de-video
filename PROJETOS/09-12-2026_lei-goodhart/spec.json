@@ -1,0 +1,78 @@
+{
+ "slug": "lei-goodhart",
+ "titulo": "Quando a métrica vira meta",
+ "relacionado": "mercado-atencao",
+ "destaques": "Goodhart métrica meta cobras Délhi 1975",
+ "pronuncia": "Goodhart=Gudrárt; Délhi=Déli",
+ "falas": [
+  "Quando uma medida vira meta, ela deixa de ser uma boa medida.",
+  "Essa é a lei de Goodhart, de mil novecentos e setenta e cinco.",
+  "Diz a história que, na Índia colonial, pagavam recompensa por cada cobra morta em Délhi.",
+  "O povo passou a criar cobras para ganhar o prêmio, e o problema piorou.",
+  "No trabalho é igual: bata a meta com o número, e perca o objetivo."
+ ],
+ "cenas": [
+  {
+   "t": "medida vira *meta*",
+   "img": "i0.jpg",
+   "leg": "batendo o número",
+   "gif": "170_inteligente_calculos_200_qi",
+   "gt": "meta batida!",
+   "A": "o número *sobe*",
+   "car": "BATEU"
+  },
+  {
+   "t": "lei de *Goodhart*",
+   "num": {
+    "v": 1975
+   },
+   "nl": "economista britânico",
+   "gif": "168_inteligente_cientista_pensando",
+   "gt": "hum, interessante",
+   "C": "Charles Goodhart",
+   "cota": "50 anos de lição",
+   "ancs": {
+    "num": 0.5,
+    "cota": 0.65,
+    "C": 0.8,
+    "gif": 0.9
+   }
+  },
+  {
+   "t": "recompensa por *cobra*",
+   "img": "i2.jpg",
+   "leg": "Índia colonial (conta a história)",
+   "gif": "113_engracado_gato_na_porta",
+   "gt": "mais uma cobra",
+   "B": "pagavam\npor cobra\n*morta*",
+   "C": "em Délhi, diz a história"
+  },
+  {
+   "t": "criaram *cobras*",
+   "img": "i3.jpg",
+   "leg": "criadouro",
+   "gif": "119_engracado_streamer_sorriso_torto",
+   "gt": "negócio da China",
+   "A": "o povo *criava* cobras",
+   "car": "PIOROU"
+  },
+  {
+   "t": "não persiga o *número*",
+   "gif": "212_vergonha_capitao_pensativo",
+   "gt": "e o objetivo?",
+   "gw": 340,
+   "B": "persiga o\n*objetivo*"
+  }
+ ],
+ "revela": "meta *engana*",
+ "legenda": "Quando uma medida vira meta, ela deixa de ser uma boa medida: é a lei de Goodhart, de 1975. Diz a história que, na Índia colonial, pagavam por cobra morta, e o povo passou a criar cobras para ganhar o prêmio.\n\nNo trabalho é igual: bata o número e perca o objetivo.\n\n#goodhart #metas #gestao #pensamentocritico #curiosidades",
+ "fontes": [
+  "Charles Goodhart, 1975; formulação popular de Marilyn Strathern, 1997.",
+  "Efeito cobra: história popular da Índia colonial, descrita por Horst Siebert (2001); a veracidade histórica é discutida, e o vídeo diz \"diz a história\"."
+ ],
+ "q": {
+  "i0": "dashboard metrics chart office",
+  "i2": "cobra snake",
+  "i3": "snake farm"
+ }
+}

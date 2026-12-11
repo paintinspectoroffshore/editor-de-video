@@ -1,0 +1,56 @@
+{
+ "servidores": {
+  "titulo": "Raspberry Pi 1 and Pi 5.jpg",
+  "autor": "SimonWaldherr",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1_and_Pi_5.jpg"
+ },
+ "corrente": {
+  "titulo": "Bicycle chain broken by shearing the flange off a pin.jpg",
+  "autor": "Andrew Kvalheim",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bicycle_chain_broken_by_shearing_the_flange_off_a_pin.jpg"
+ },
+ "terra": {
+  "titulo": "The Blue Marble, AS17-148-22727.jpg",
+  "autor": "Harrison Schmitt / Apollo 17",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+ },
+ "cofre": {
+  "titulo": "Bank safe Lisbon October 2014-1a.jpg",
+  "autor": "Alvesgaspar",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bank_safe_Lisbon_October_2014-1a.jpg"
+ },
+ "gerente_padaria": {
+  "titulo": "Lucky",
+  "autor": "hktang",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/32054117@N02/4947403847"
+ },
+ "caderno": {
+  "titulo": "flikr1102",
+  "autor": "flikr",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/77309394@N00/120393254"
+ },
+ "borracha": {
+  "titulo": "Pelikan Radiergummi.jpg",
+  "autor": "Stefan-Xp",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pelikan_Radiergummi.jpg"
+ },
+ "padaria": {
+  "titulo": "Bread at a Massachusetts bakery.jpg",
+  "autor": "Kurt Kaiser",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bread_at_a_Massachusetts_bakery.jpg"
+ },
+ "digital": {
+  "titulo": "Fingerprint right little finger.JPG",
+  "autor": "Metrónomo",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fingerprint_right_little_finger.JPG"
+ }
+}

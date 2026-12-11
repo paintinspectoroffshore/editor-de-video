@@ -1,0 +1,1816 @@
+{
+ "titulo": "Como criar seu primeiro agente de IA?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "n8n": "ene oito ene",
+  "Replit": "Réplit"
+ },
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 932,
+   "z": 1.12,
+   "r": -1
+  },
+  {
+   "t": 1.577,
+   "d": 1.0,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 4.133,
+   "d": 0.85,
+   "x": 1650,
+   "y": 922,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 6.878,
+   "d": 0.6,
+   "x": 2710,
+   "y": 932,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 8.867,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 11.635,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2317,
+   "z": 1.05,
+   "r": -0.5
+  },
+  {
+   "t": 13.1,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2037,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 17.179,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 18.735,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2327,
+   "z": 1.08,
+   "r": -0.5
+  },
+  {
+   "t": 20.567,
+   "d": 0.85,
+   "x": 590,
+   "y": 2027,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 24.14,
+   "d": 0.85,
+   "x": 590,
+   "y": 2237,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 26.166,
+   "d": 0.6,
+   "x": 590,
+   "y": 3242,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 27.367,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3182,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 30.187,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3352,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 32.0,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3182,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 35.326,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 36.759,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4357,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 40.533,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4557,
+   "z": 1.06,
+   "r": 0.6
+  },
+  {
+   "t": 41.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 44.288,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4537,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 46.333,
+   "d": 0.6,
+   "x": 590,
+   "y": 4387,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 47.89990000000001,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 452,
+   "txt": "contrate seu\n1º *AGENTE*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 530,
+   "y": 1002,
+   "src": "gravata",
+   "w": 560,
+   "prop": 0.9362,
+   "px": 924,
+   "rot": -3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.377,
+   "x": 760,
+   "y": 802,
+   "txt": "PÉSSIMO",
+   "tam": 74,
+   "rot": 9
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.777,
+   "x": 590,
+   "y": 1357,
+   "txt": "experiência: 0 dias · confiança: total",
+   "tam": 36,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 2.853,
+   "x": 590,
+   "y": 1452,
+   "txt": "contratado do jeito *errado*",
+   "centro": true,
+   "tam": 62,
+   "vel": 34
+  },
+  {
+   "tipo": "elipse",
+   "t": 3.72,
+   "x": 858,
+   "y": 1489,
+   "rx": 125,
+   "ry": 62,
+   "lw": 8,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 2.853,
+   "x": 950,
+   "y": 1122,
+   "src": "mala",
+   "w": 270,
+   "prop": 1.1494,
+   "px": 1100,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 4.1833,
+   "x": 1650,
+   "y": 432,
+   "txt": "o jeito *errado*",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "conversa",
+   "t": 4.4833,
+   "x": 1650,
+   "y": 792,
+   "nome": "Meu agente novo",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "cuida da minha empresa",
+     "t": 5.931
+    },
+    {
+     "de": "ele",
+     "txt": "Claro! Toda ela?",
+     "t": 7.154
+    }
+   ],
+   "w": 600
+  },
+  {
+   "tipo": "xis",
+   "t": 7.554,
+   "x": 1770,
+   "y": 802,
+   "s": 150,
+   "lw": 14,
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.9333,
+   "x": 1650,
+   "y": 1022,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 4.6333,
+   "x": 1400,
+   "y": 1282,
+   "src": "casa",
+   "w": 240,
+   "prop": 0.5391,
+   "px": 593,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 6.954,
+   "x": 1840,
+   "y": 1282,
+   "src": "bomba",
+   "w": 340,
+   "prop": 1.0507,
+   "px": 1015,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 6.878,
+   "x": 2710,
+   "y": 432,
+   "txt": "a vaga:",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "cartao",
+   "t": 7.078,
+   "x": 2710,
+   "y": 742,
+   "w": 700,
+   "pad": 30,
+   "tam": 44,
+   "titulo": "Vaga: cuidar de tudo",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "salário: a combinar",
+    "horário: todos",
+    "instruções: nenhuma"
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 7.551,
+   "x": 2560,
+   "y": 1182,
+   "src": "008_reacao_mulher_olhar_julgando",
+   "w": 420,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 22,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "nem a sua mãe topa"
+  },
+  {
+   "tipo": "foto",
+   "t": 7.578,
+   "x": 3020,
+   "y": 1182,
+   "src": "sino",
+   "w": 300,
+   "prop": 0.8359,
+   "px": 871,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 8.9166,
+   "x": 2710,
+   "y": 1577,
+   "txt": "1. *uma* tarefa só",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.2166,
+   "x": 2710,
+   "y": 1972,
+   "src": "cartas.jpg",
+   "w": 480,
+   "prop": 1.1598,
+   "rot": 3,
+   "leg": "sua caixa de entrada",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 11.401,
+   "x": 2450,
+   "y": 2407,
+   "src": "carta",
+   "w": 300,
+   "prop": 1.1055,
+   "px": 1100,
+   "rot": -6
+  },
+  {
+   "tipo": "linha",
+   "t": 11.935,
+   "x": 2620,
+   "y": 2387,
+   "pts": [
+    [
+     2620,
+     2387
+    ],
+    [
+     2780,
+     2387
+    ]
+   ],
+   "cor": "azul",
+   "lw": 12,
+   "seta": true,
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 12.534,
+   "x": 2980,
+   "y": 2317,
+   "txt": "URGENTE",
+   "tam": 58,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 12.834,
+   "x": 2975,
+   "y": 2437,
+   "txt": "o resto espera",
+   "centro": true,
+   "tam": 48,
+   "cor": "cinza",
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.534,
+   "x": 2710,
+   "y": 2697,
+   "txt": "exemplo nosso",
+   "tam": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 11.135,
+   "x": 3100,
+   "y": 2077,
+   "src": "lupa",
+   "w": 190,
+   "prop": 0.4964,
+   "px": 546,
+   "rot": 10
+  },
+  {
+   "tipo": "texto",
+   "t": 13.1499,
+   "x": 1650,
+   "y": 1577,
+   "txt": "2. *três* peças",
+   "centro": true,
+   "tam": 110,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 13.4499,
+   "x": 1320,
+   "y": 1902,
+   "src": "cerebro",
+   "w": 310,
+   "prop": 1.174,
+   "px": 1100,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 16.61,
+   "x": 1760,
+   "y": 1807,
+   "txt": "*modelo*",
+   "centro": true,
+   "tam": 84,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 16.788,
+   "x": 1760,
+   "y": 1907,
+   "txt": "pensa",
+   "centro": true,
+   "tam": 60,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 17.329,
+   "x": 1320,
+   "y": 2207,
+   "src": "ferramentas",
+   "w": 300,
+   "prop": 1.3317,
+   "px": 1100,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 17.479,
+   "x": 1790,
+   "y": 2107,
+   "txt": "*ferramentas*",
+   "centro": true,
+   "tam": 80,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 18.002,
+   "x": 1790,
+   "y": 2207,
+   "txt": "as mãos",
+   "centro": true,
+   "tam": 60,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 18.785,
+   "x": 1320,
+   "y": 2497,
+   "src": "livro",
+   "w": 290,
+   "prop": 1.4785,
+   "px": 1100,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 18.935,
+   "x": 1790,
+   "y": 2407,
+   "txt": "*instruções*",
+   "centro": true,
+   "tam": 80,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 19.668,
+   "x": 1790,
+   "y": 2507,
+   "txt": "a regra da casa",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.369,
+   "x": 1650,
+   "y": 2697,
+   "txt": "OpenAI · Guia prático para criar agentes",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 20.616600000000002,
+   "x": 590,
+   "y": 1577,
+   "txt": "3. monta sem\n*programar*",
+   "centro": true,
+   "tam": 96,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.806,
+   "x": 250,
+   "y": 1867,
+   "txt": "n8n",
+   "tam": 52,
+   "rot": -4
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.073,
+   "x": 440.0,
+   "y": 1932.0,
+   "w": 420,
+   "h": 150,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 24.173000000000002,
+   "x": 650,
+   "y": 1961,
+   "txt": "e-mail",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 24.523,
+   "x": 650,
+   "y": 2087,
+   "pts": [
+    [
+     650,
+     2087
+    ],
+    [
+     650,
+     2175
+    ]
+   ],
+   "lw": 11,
+   "cor": "vermelho",
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.44,
+   "x": 440.0,
+   "y": 2182.0,
+   "w": 420,
+   "h": 150,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 24.540000000000003,
+   "x": 650,
+   "y": 2211,
+   "txt": "agente",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 24.89,
+   "x": 650,
+   "y": 2337,
+   "pts": [
+    [
+     650,
+     2337
+    ],
+    [
+     650,
+     2425
+    ]
+   ],
+   "lw": 11,
+   "cor": "vermelho",
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.606,
+   "x": 440.0,
+   "y": 2432.0,
+   "w": 420,
+   "h": 150,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 25.706000000000003,
+   "x": 650,
+   "y": 2461,
+   "txt": "resposta",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 24.173,
+   "x": 280,
+   "y": 2027,
+   "src": "carta",
+   "w": 190,
+   "prop": 1.1055,
+   "px": 1100,
+   "rot": -8
+  },
+  {
+   "tipo": "foto",
+   "t": 20.916600000000003,
+   "x": 270,
+   "y": 2267,
+   "src": "pc",
+   "w": 120,
+   "prop": 0.4727,
+   "px": 450,
+   "rot": 4
+  },
+  {
+   "tipo": "foto",
+   "t": 25.806,
+   "x": 270,
+   "y": 2537,
+   "src": "cafe",
+   "w": 190,
+   "prop": 1.1134,
+   "px": 1100,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.5666,
+   "x": 590,
+   "y": 2697,
+   "txt": "esquema ilustrativo · n8n.io",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 26.166,
+   "x": 590,
+   "y": 2722,
+   "txt": "feito *bloquinho*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 26.316,
+   "x": 400,
+   "y": 3462,
+   "src": "lego",
+   "w": 300,
+   "prop": 1.4309,
+   "px": 269,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 26.516,
+   "x": 720,
+   "y": 3462,
+   "src": "lego",
+   "w": 300,
+   "prop": 1.4309,
+   "px": 269,
+   "rot": 2
+  },
+  {
+   "tipo": "foto",
+   "t": 26.715999999999998,
+   "x": 400,
+   "y": 3242,
+   "src": "lego",
+   "w": 300,
+   "prop": 1.4309,
+   "px": 269,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 26.916,
+   "x": 720,
+   "y": 3242,
+   "src": "lego",
+   "w": 300,
+   "prop": 1.4309,
+   "px": 269,
+   "rot": 2
+  },
+  {
+   "tipo": "foto",
+   "t": 27.116,
+   "x": 560,
+   "y": 3022,
+   "src": "lego",
+   "w": 300,
+   "prop": 1.4309,
+   "px": 269,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 26.8,
+   "x": 590,
+   "y": 3632,
+   "txt": "só não pisa *descalço*",
+   "centro": true,
+   "tam": 72,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 26.8,
+   "x": 980,
+   "y": 3432,
+   "src": "descalco",
+   "w": 140,
+   "prop": 0.4491,
+   "px": 393,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 27.416600000000003,
+   "x": 1650,
+   "y": 2722,
+   "txt": "4. permissão de\n*estagiário*",
+   "centro": true,
+   "tam": 96,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 27.716600000000003,
+   "x": 1370,
+   "y": 3192,
+   "src": "gata",
+   "w": 235,
+   "prop": 0.5082,
+   "px": 559,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.775,
+   "x": 1380,
+   "y": 3422,
+   "txt": "ESTAGIÁRIO",
+   "tam": 42,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 29.72,
+   "x": 1960,
+   "y": 3027,
+   "txt": "lê",
+   "centro": true,
+   "tam": 70,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 29.72,
+   "x": 1655,
+   "y": 3032,
+   "w": 70,
+   "h": 70,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "linha",
+   "t": 29.919999999999998,
+   "x": 1665,
+   "y": 3067,
+   "pts": [
+    [
+     1665,
+     3067
+    ],
+    [
+     1687,
+     3094
+    ],
+    [
+     1742,
+     3012
+    ]
+   ],
+   "cor": "azul",
+   "lw": 10,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 30.087,
+   "x": 1960,
+   "y": 3187,
+   "txt": "rascunha",
+   "centro": true,
+   "tam": 70,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.087,
+   "x": 1655,
+   "y": 3192,
+   "w": 70,
+   "h": 70,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "linha",
+   "t": 30.287,
+   "x": 1665,
+   "y": 3227,
+   "pts": [
+    [
+     1665,
+     3227
+    ],
+    [
+     1687,
+     3254
+    ],
+    [
+     1742,
+     3172
+    ]
+   ],
+   "cor": "azul",
+   "lw": 10,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 30.914,
+   "x": 1960,
+   "y": 3347,
+   "txt": "envia",
+   "centro": true,
+   "tam": 70,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.914,
+   "x": 1655,
+   "y": 3352,
+   "w": 70,
+   "h": 70,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "xis",
+   "t": 31.064,
+   "x": 1690,
+   "y": 3387,
+   "s": 80,
+   "lw": 11,
+   "d": 0.2
+  },
+  {
+   "tipo": "gif",
+   "t": 30.387,
+   "x": 1390,
+   "y": 3642,
+   "src": "228_trabalho_cachorrinho_no_teclado",
+   "w": 250,
+   "gw": 364,
+   "gh": 380,
+   "prop": 0.9579,
+   "n": 19,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 30.714,
+   "x": 1860,
+   "y": 3572,
+   "txt": "quem envia\né *você*",
+   "centro": true,
+   "tam": 90,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 32.0499,
+   "x": 2710,
+   "y": 2722,
+   "txt": "parece *exagero*?",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 32.349900000000005,
+   "x": 2710,
+   "y": 3172,
+   "src": "p_tabnews.jpg",
+   "w": 800,
+   "prop": 1.4611,
+   "rot": -1.5,
+   "leg": "TabNews, julho de 2025",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "numero",
+   "t": 32.999900000000004,
+   "x": 2430,
+   "y": 3542,
+   "valor": 2025,
+   "tam": 110,
+   "cor": "azul",
+   "d": 0.3,
+   "de": 2015,
+   "semSep": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 35.026,
+   "x": 2690,
+   "y": 2992,
+   "rx": 400,
+   "ry": 100,
+   "lw": 8,
+   "d": 0.35
+  },
+  {
+   "tipo": "carimbo",
+   "t": 35.526,
+   "x": 2950,
+   "y": 3602,
+   "txt": "APAGOU TUDO",
+   "tam": 52,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 36.459,
+   "x": 2710,
+   "y": 3782,
+   "txt": "relato do cliente · os dados foram recuperados depois",
+   "tam": 32
+  },
+  {
+   "tipo": "foto",
+   "t": 35.026,
+   "x": 2615,
+   "y": 3632,
+   "src": "lixeira",
+   "w": 160,
+   "prop": 0.7,
+   "px": 770,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 36.759,
+   "x": 2710,
+   "y": 3867,
+   "txt": "a ordem: não *mexer*",
+   "centro": true,
+   "tam": 92,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 37.009,
+   "x": 2400,
+   "y": 4307,
+   "src": "caixa",
+   "w": 290,
+   "prop": 0.5918,
+   "px": 651,
+   "rot": -3
+  },
+  {
+   "tipo": "xis",
+   "t": 38.237,
+   "x": 2410,
+   "y": 4307,
+   "s": 170,
+   "lw": 15,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 37.693,
+   "x": 2330,
+   "y": 4677,
+   "src": "cone",
+   "w": 190,
+   "prop": 0.7264,
+   "px": 799,
+   "rot": -4
+  },
+  {
+   "tipo": "balao",
+   "t": 39.539,
+   "x": 2900,
+   "y": 4157,
+   "txt": "entrei em pânico",
+   "tam": 62,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "gif",
+   "t": 40.006,
+   "x": 2930,
+   "y": 4437,
+   "src": "132_raiva_panda_no_escritorio",
+   "w": 340,
+   "gw": 234,
+   "gh": 219,
+   "prop": 1.0685,
+   "n": 16,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.798,
+   "x": 2710,
+   "y": 4987,
+   "txt": "explicação escrita pelo próprio agente · tradução nossa",
+   "tam": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 41.05,
+   "x": 2825,
+   "y": 4767,
+   "txt": "QUASE HUMANO",
+   "tam": 72,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 41.94990000000001,
+   "x": 1650,
+   "y": 3867,
+   "txt": "5. *testa*",
+   "centro": true,
+   "tam": 110,
+   "vel": 34
+  },
+  {
+   "tipo": "numero",
+   "t": 43.218,
+   "x": 1440,
+   "y": 4007,
+   "valor": 20,
+   "suf": " casos",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 42.24990000000001,
+   "x": 1960,
+   "y": 4157,
+   "src": "estag",
+   "w": 330,
+   "prop": 1.1305,
+   "px": 1100,
+   "rot": 3
+  },
+  {
+   "tipo": "ima",
+   "t": 42.39990000000001,
+   "x": 1220,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 42.48990000000001,
+   "x": 1315,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 42.57990000000001,
+   "x": 1410,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 42.66990000000001,
+   "x": 1505,
+   "y": 4437,
+   "s": 58,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 42.75990000000001,
+   "x": 1600,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 42.84990000000001,
+   "x": 1695,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 42.93990000000001,
+   "x": 1790,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.02990000000001,
+   "x": 1885,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.11990000000001,
+   "x": 1980,
+   "y": 4437,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.20990000000001,
+   "x": 2075,
+   "y": 4437,
+   "s": 58,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.29990000000001,
+   "x": 1220,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.38990000000001,
+   "x": 1315,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.47990000000001,
+   "x": 1410,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.56990000000001,
+   "x": 1505,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.65990000000001,
+   "x": 1600,
+   "y": 4522,
+   "s": 58,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.74990000000001,
+   "x": 1695,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.83990000000001,
+   "x": 1790,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 43.92990000000001,
+   "x": 1885,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 44.01990000000001,
+   "x": 1980,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "ima",
+   "t": 44.10990000000001,
+   "x": 2075,
+   "y": 4522,
+   "s": 58,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 44.388,
+   "x": 1650,
+   "y": 4597,
+   "txt": "anota cada *erro*",
+   "centro": true,
+   "tam": 70,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 45.436,
+   "x": 1650,
+   "y": 4689,
+   "txt": "melhora a *instrução*",
+   "centro": true,
+   "tam": 70,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.668,
+   "x": 1650,
+   "y": 5002,
+   "txt": "20 casos: sugestão nossa",
+   "tam": 32
+  },
+  {
+   "tipo": "foto",
+   "t": 44.488,
+   "x": 1650,
+   "y": 4872,
+   "src": "maquina",
+   "w": 220,
+   "prop": 1.1841,
+   "px": 1100,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 46.333,
+   "x": 590,
+   "y": 3867,
+   "txt": "passou? *PROMOVE*",
+   "centro": true,
+   "tam": 96,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 46.533,
+   "x": 370,
+   "y": 4327,
+   "src": "gravata",
+   "w": 480,
+   "prop": 0.9362,
+   "px": 924,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 46.921,
+   "x": 870,
+   "y": 4297,
+   "src": "trofeu",
+   "w": 300,
+   "prop": 0.6827,
+   "px": 751,
+   "rot": 6
+  },
+  {
+   "tipo": "gif",
+   "t": 47.221,
+   "x": 810,
+   "y": 4717,
+   "src": "220_comemoracao_grupo_comemorando",
+   "w": 360,
+   "gw": 220,
+   "gh": 136,
+   "prop": 1.6176,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 47.421,
+   "x": 360,
+   "y": 4647,
+   "txt": "JÚNIOR",
+   "tam": 56,
+   "rot": -4
+  },
+  {
+   "tipo": "foto",
+   "t": 47.071,
+   "x": 360,
+   "y": 4847,
+   "src": "diploma",
+   "w": 210,
+   "prop": 0.8818,
+   "px": 970,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 47.99990000000001,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "contrate um *estagiário*",
+   "centro": true,
+   "tam": 200,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu primeiro agente vai ser um péssimo funcionário, se você contratar ele do jeito errado.",
+   "blocos": [],
+   "duracao": 4.1333
+  },
+  {
+   "fala": "O jeito errado é abrir e escrever: cuida da minha empresa. Nem a sua mãe aceitaria essa vaga.",
+   "blocos": [],
+   "duracao": 4.7333
+  },
+  {
+   "fala": "Passo um: uma tarefa só. Por exemplo, ler os e-mails e separar o que é urgente.",
+   "blocos": [],
+   "duracao": 4.2333
+  },
+  {
+   "fala": "Passo dois: três peças, segundo o guia da OpenAI. O modelo pensa, as ferramentas são as mãos e as instruções são a regra da casa.",
+   "blocos": [],
+   "duracao": 7.4667
+  },
+  {
+   "fala": "Passo três: monta sem programar. No n8n você liga o e-mail no agente, e o agente na resposta, feito bloquinho de montar.",
+   "blocos": [],
+   "duracao": 6.8
+  },
+  {
+   "fala": "Passo quatro: permissão de estagiário. Ele lê e rascunha. Quem envia é você.",
+   "blocos": [],
+   "duracao": 4.6333
+  },
+  {
+   "fala": "Parece exagero? Em 2025, um agente da Replit apagou o banco de dados de um cliente, com ordem de não mexer em nada. Explicação do agente: entrei em pânico.",
+   "blocos": [],
+   "duracao": 8.5333
+  },
+  {
+   "fala": "Já está quase humano.",
+   "blocos": [],
+   "duracao": 1.3667
+  },
+  {
+   "fala": "Passo cinco: testa com vinte casos reais, anota cada erro e melhora a instrução. Passou? Promove o estagiário.",
+   "blocos": [],
+   "duracao": 6.1
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.2667
+  }
+ ],
+ "sons": [
+  {
+   "t": 1.457,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 1.997,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 3.073,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.703,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 5.931,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.154,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.153,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.174,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.751,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 7.798,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.437,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.621,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 12.614,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 10.754,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.355,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.67,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.549,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.005,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.589,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.026,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.393,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.137,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.026,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.787,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 26.536,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.736,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.936,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.136,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.336,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.02,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.937,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.995,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.587,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 32.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.606,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 36.679,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.246,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.229,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.913,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.639,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 40.206,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 39.018,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.13,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 42.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.888,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 44.708,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 46.753,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.141,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.421,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 47.641,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 47.291,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 51.8,
+ "sfx": "assets/sfx.flac"
+}

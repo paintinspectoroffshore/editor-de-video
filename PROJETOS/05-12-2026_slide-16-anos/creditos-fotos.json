@@ -1,0 +1,50 @@
+{
+ "adolescente": {
+  "titulo": "Impromptu Laptop Location",
+  "autor": "Enokson",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/47823583@N03/5248031474"
+ },
+ "wang": {
+  "titulo": "Alexandr Wang, Chief A.I. Officer, Meta",
+  "autor": "Meta Platforms, Inc.",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alexandr_Wang,_Chief_A.I._Officer,_Meta.jpg"
+ },
+ "dominos": {
+  "titulo": "the domino effect",
+  "autor": "Kurt:S",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/28847016@N08/21496317363"
+ },
+ "codigo": {
+  "titulo": "HTML PHP Javascript Source Code",
+  "autor": "markus spiske",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/125167502@N02/31906693748"
+ },
+ "dinheiro": {
+  "titulo": null,
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5948448/free-public-domain-cc0-photo"
+ },
+ "teclado": {
+  "titulo": "Keyboard",
+  "autor": "Jonas B",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/14738242@N00/156754866"
+ },
+ "reuniao": {
+  "titulo": "Continuing Education in Phoenix",
+  "autor": "Phil Sexton",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/25726561@N06/3238419417"
+ },
+ "amazon": {
+  "titulo": "Amazon Web Services",
+  "autor": "Sean MacEntee",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/18090920@N07/22385023657"
+ }
+}

@@ -1,0 +1,804 @@
+{
+ "titulo": "Jogos profissionais de graça",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Godot": "Gôdô",
+  "GODOT": "GÔDÔ",
+  "GitHub": "Guít Râb",
+  "Unity": "Iúniti",
+  "royalties": "róialtis",
+  "Slay the Spire": "Slêi dâ Spáier",
+  "Buckshot Roulette": "Bákchot Rulét"
+ },
+ "destaques": [
+  "8",
+  "milhões",
+  "gratuito",
+  "Godot",
+  "121",
+  "estrelas",
+  "licença",
+  "royalties",
+  "seu",
+  "Unity",
+  "dobrou",
+  "Slay",
+  "GODOT",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.362,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 3.767,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 7.776,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.8,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 12.08,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.667,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 16.741,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 18.8,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 19.325,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.2333,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "feito *de graça*",
+   "centro": true,
+   "tam": 116,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.35,
+   "x": 490,
+   "y": 842,
+   "src": "p_buckshot.jpg",
+   "w": 720,
+   "prop": 1.4369,
+   "rot": -2,
+   "leg": "Buckshot Roulette",
+   "tl": 24,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.975,
+   "x": 770,
+   "y": 1162,
+   "txt": "8 MILHÕES",
+   "tam": 70,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.588,
+   "x": 770,
+   "y": 1272,
+   "txt": "de cópias vendidas",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "gif",
+   "t": 2.712,
+   "x": 310,
+   "y": 1322,
+   "src": "178_surpresa_gata_chocada",
+   "w": 300,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": -3,
+   "topo": "de graça?!"
+  },
+  {
+   "tipo": "texto",
+   "t": 2.712,
+   "x": 820,
+   "y": 1392,
+   "txt": "num programa\n*gratuito*",
+   "centro": true,
+   "tam": 44,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.225,
+   "x": 590,
+   "y": 1512,
+   "txt": "fonte: KitGuru · dez/2025",
+   "tam": 28,
+   "rot": 0,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 3.8167,
+   "x": 1650,
+   "y": 422,
+   "txt": "conheça o *Godot*",
+   "centro": true,
+   "tam": 112,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.1167,
+   "x": 1410,
+   "y": 765,
+   "src": "p_godot.jpg",
+   "w": 480,
+   "prop": 1.3214,
+   "rot": -2,
+   "leg": "site oficial",
+   "tl": 22,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.408,
+   "x": 1890,
+   "y": 742,
+   "src": "p_editor.jpg",
+   "w": 500,
+   "prop": 1.7778,
+   "rot": 2,
+   "leg": "o editor do Godot",
+   "tl": 22,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.208,
+   "x": 1250,
+   "y": 992,
+   "txt": "2D",
+   "tam": 60,
+   "rot": 4,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.508,
+   "x": 1430,
+   "y": 992,
+   "txt": "3D",
+   "tam": 60,
+   "rot": -4,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.758,
+   "x": 1890,
+   "y": 982,
+   "txt": "código aberto",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.976,
+   "x": 1400,
+   "y": 1277,
+   "src": "p_github.jpg",
+   "w": 300,
+   "prop": 0.6621,
+   "rot": -1.5,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "numero",
+   "t": 8.176,
+   "x": 1870,
+   "y": 1242,
+   "valor": 121,
+   "suf": " mil",
+   "tam": 110,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 8.576,
+   "x": 1870,
+   "y": 1372,
+   "txt": "estrelas",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.014,
+   "x": 1650,
+   "y": 1512,
+   "txt": "fonte: GitHub · 02/12/2026",
+   "tam": 28,
+   "rot": 0,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 9.850000000000001,
+   "x": 2710,
+   "y": 422,
+   "txt": "o jogo é *100% seu*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.15,
+   "x": 2710,
+   "y": 777,
+   "src": "p_licenca.jpg",
+   "w": 840,
+   "prop": 2.1143,
+   "rot": 1.5,
+   "leg": "licença MIT, nas perguntas frequentes",
+   "tl": 22,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.288,
+   "x": 2450,
+   "y": 1112,
+   "txt": "licença paga",
+   "tam": 56,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "xis",
+   "t": 10.538,
+   "x": 2450,
+   "y": 1152,
+   "s": 90,
+   "lw": 11,
+   "d": 0.2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.006,
+   "x": 2450,
+   "y": 1242,
+   "txt": "royalties",
+   "tam": 56,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "xis",
+   "t": 11.256,
+   "x": 2450,
+   "y": 1282,
+   "s": 90,
+   "lw": 11,
+   "d": 0.2
+  },
+  {
+   "tipo": "numero",
+   "t": 12.43,
+   "x": 2990,
+   "y": 1102,
+   "valor": 100,
+   "suf": "%",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 13.068,
+   "x": 2990,
+   "y": 1232,
+   "txt": "seu",
+   "centro": true,
+   "tam": 80
+  },
+  {
+   "tipo": "gif",
+   "t": 13.318,
+   "x": 2990,
+   "y": 1402,
+   "src": "044_danca_breakdance",
+   "w": 180,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "R$ 0 de taxa"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.588,
+   "x": 2710,
+   "y": 1512,
+   "txt": "fonte: godotengine.org · licença MIT",
+   "tam": 28,
+   "rot": 0,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.716700000000001,
+   "x": 2710,
+   "y": 1567,
+   "txt": "fugiram da *Unity*",
+   "centro": true,
+   "tam": 106,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.0167,
+   "x": 2540,
+   "y": 1927,
+   "src": "p_unity.jpg",
+   "w": 600,
+   "prop": 1.4653,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 14.317,
+   "x": 3050,
+   "y": 1837,
+   "src": "186_rindo_cachorro_apontando_e_rindo",
+   "w": 280,
+   "gw": 344,
+   "gh": 344,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 4,
+   "topo": "taxa por instalação"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.799,
+   "x": 2480,
+   "y": 2207,
+   "txt": "Godot *dobrou*\nde usuários",
+   "centro": true,
+   "tam": 62,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 15.899,
+   "x": 3040,
+   "y": 2177,
+   "valor": 2,
+   "suf": "x",
+   "tam": 120,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.141,
+   "x": 2880,
+   "y": 2472,
+   "src": "p_slay.jpg",
+   "w": 480,
+   "prop": 1.4369,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.922,
+   "x": 2440,
+   "y": 2467,
+   "txt": "Slay the Spire 2 migrou",
+   "tam": 34,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.199,
+   "x": 2710,
+   "y": 2657,
+   "txt": "fontes: Adrenaline · PC Gamer · Game World Observer",
+   "tam": 28,
+   "rot": 0,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.85,
+   "x": 1650,
+   "y": 1567,
+   "txt": "digite nos *comentários*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.1,
+   "x": 1650,
+   "y": 1777,
+   "txt": "GODOT",
+   "tam": 150,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.625,
+   "x": 1460,
+   "y": 2017,
+   "txt": "link no seu direct",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "linha",
+   "t": 20.025,
+   "x": 1630,
+   "y": 2047,
+   "pts": [
+    [
+     1630,
+     2047
+    ],
+    [
+     1790,
+     2147
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.475,
+   "x": 1850,
+   "y": 2317,
+   "src": "p_godot.jpg",
+   "w": 560,
+   "prop": 1.3214,
+   "rot": 3,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 20.3333,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "comenta *GODOT*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.6333,
+   "x": 590,
+   "y": 1987,
+   "src": "p_editor.jpg",
+   "w": 900,
+   "prop": 1.7778,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.8333,
+   "x": 1650,
+   "y": 3132,
+   "src": "p_buckshot.jpg",
+   "w": 820,
+   "prop": 1.4369,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Esse jogo vendeu 8 milhões de cópias e foi feito num programa gratuito.",
+   "blocos": [],
+   "duracao": 3.7667
+  },
+  {
+   "fala": "É o Godot: um motor de jogos 2D e 3D, de código aberto, com 121 mil estrelas no GitHub.",
+   "blocos": [],
+   "duracao": 6.0333
+  },
+  {
+   "fala": "Você não paga licença nem royalties. O jogo é cem por cento seu.",
+   "blocos": [],
+   "duracao": 3.8667
+  },
+  {
+   "fala": "Quando a Unity quis cobrar por instalação, o Godot dobrou de usuários. Até o Slay the Spire 2 migrou pra ele.",
+   "blocos": [],
+   "duracao": 5.1333
+  },
+  {
+   "fala": "Comenta GODOT que eu te envio o link.",
+   "blocos": [],
+   "duracao": 1.5333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.6667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.055,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 1.808,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.912,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 1.445,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.337,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.628,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 5.428,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.728,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.978,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.196,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.234,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.37,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.508,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.226,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.518,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 10.808,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.237,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 14.517,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 17.361,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.142,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.419,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.18,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 19.845,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.695,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.053,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 23.702,
+ "sfx": "assets/sfx.flac"
+}

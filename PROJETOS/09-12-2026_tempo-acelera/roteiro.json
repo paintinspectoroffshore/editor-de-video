@@ -1,0 +1,1178 @@
+{
+ "titulo": "Por que o tempo passa mais rápido",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 32.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "tempo",
+  "ano",
+  "dez",
+  "cinquenta",
+  "rotina",
+  "memórias",
+  "novo",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.144,
+   "d": 0.4,
+   "x": 1022,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 1.2,
+   "d": 1.4,
+   "x": 650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.494,
+   "d": 0.205,
+   "x": 1177,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 1.699,
+   "d": 0.205,
+   "x": 1332,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 1.903,
+   "d": 0.205,
+   "x": 1488,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.108,
+   "d": 0.205,
+   "x": 1643,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.312,
+   "d": 0.205,
+   "x": 1798,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.517,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.6,
+   "d": 2.0,
+   "x": 590,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 4.767,
+   "d": 2.0,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 5.607,
+   "d": 0.4,
+   "x": 2082,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 5.957,
+   "d": 0.162,
+   "x": 2107,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.119,
+   "d": 0.162,
+   "x": 2132,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.281,
+   "d": 0.162,
+   "x": 2158,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.443,
+   "d": 0.162,
+   "x": 2183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.605,
+   "d": 0.162,
+   "x": 2208,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.767,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 9.067,
+   "d": 2.0,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 9.487,
+   "d": 0.4,
+   "x": 2706,
+   "y": 944,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 9.837,
+   "d": 0.253,
+   "x": 2706,
+   "y": 1105,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.09,
+   "d": 0.253,
+   "x": 2706,
+   "y": 1272,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.342,
+   "d": 0.253,
+   "x": 2706,
+   "y": 1440,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.595,
+   "d": 0.253,
+   "x": 2706,
+   "y": 1608,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.847,
+   "d": 0.253,
+   "x": 2706,
+   "y": 1775,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 11.1,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 13.04,
+   "d": 0.4,
+   "x": 2278,
+   "y": 1875,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 13.39,
+   "d": 0.162,
+   "x": 2240,
+   "y": 1876,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.4,
+   "d": 2.0,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 13.552,
+   "d": 0.162,
+   "x": 2202,
+   "y": 1877,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.714,
+   "d": 0.162,
+   "x": 2163,
+   "y": 1878,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.876,
+   "d": 0.162,
+   "x": 2125,
+   "y": 1879,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.038,
+   "d": 0.162,
+   "x": 2087,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.2,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 16.5,
+   "d": 2.0,
+   "x": 1650,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 18.2667,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 20.4667,
+   "d": 1.5,
+   "x": 1500.0,
+   "y": 1895.0,
+   "z": 0.34,
+   "r": 0
+  },
+  {
+   "t": 22.0667,
+   "d": 1.5,
+   "x": 1810.0,
+   "y": 2225.0,
+   "z": 0.335,
+   "r": 0
+  },
+  {
+   "t": 23.4667,
+   "d": 1.5,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.35,
+   "x": 345,
+   "y": 630,
+   "pts": [
+    [
+     345,
+     630
+    ],
+    [
+     349,
+     552
+    ]
+   ],
+   "L": 78,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.534,
+   "d": 0.81,
+   "x": 410,
+   "y": 675,
+   "pts": [
+    [
+     410,
+     675
+    ],
+    [
+     738,
+     675
+    ]
+   ],
+   "L": 328,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.167,
+   "da": 0.313
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.617,
+   "d": 0.35,
+   "x": 1798,
+   "y": 735,
+   "pts": [
+    [
+     1798,
+     735
+    ],
+    [
+     1497,
+     735
+    ]
+   ],
+   "L": 301,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 1.494,
+   "d": 1.023,
+   "x": 1022,
+   "y": 675,
+   "pts": [
+    [
+     1022,
+     675
+    ],
+    [
+     1798,
+     675
+    ]
+   ],
+   "L": 776,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.48,
+   "da": 0.741
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.617,
+   "d": 0.35,
+   "x": 1798,
+   "y": 660,
+   "pts": [
+    [
+     1798,
+     660
+    ],
+    [
+     1780,
+     641
+    ],
+    [
+     1771,
+     630
+    ],
+    [
+     1766,
+     622
+    ],
+    [
+     1762,
+     614
+    ],
+    [
+     1759,
+     605
+    ],
+    [
+     1757,
+     594
+    ],
+    [
+     1756,
+     582
+    ],
+    [
+     1755,
+     562
+    ],
+    [
+     1755,
+     524
+    ]
+   ],
+   "L": 149,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.957,
+   "d": 0.81,
+   "x": 2082,
+   "y": 660,
+   "pts": [
+    [
+     2082,
+     660
+    ],
+    [
+     2208,
+     645
+    ]
+   ],
+   "L": 127,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.221,
+   "da": 0.121
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.867,
+   "d": 0.35,
+   "x": 2265,
+   "y": 642,
+   "pts": [
+    [
+     2265,
+     642
+    ],
+    [
+     2266,
+     552
+    ]
+   ],
+   "L": 90,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.338,
+   "d": 0.81,
+   "x": 2632,
+   "y": 675,
+   "pts": [
+    [
+     2632,
+     675
+    ],
+    [
+     2858,
+     675
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.342,
+   "da": 0.216
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.837,
+   "d": 1.263,
+   "x": 3142,
+   "y": 944,
+   "pts": [
+    [
+     3142,
+     944
+    ],
+    [
+     3164,
+     1008
+    ],
+    [
+     3176,
+     1045
+    ],
+    [
+     3183,
+     1078
+    ],
+    [
+     3190,
+     1114
+    ],
+    [
+     3195,
+     1151
+    ],
+    [
+     3200,
+     1193
+    ],
+    [
+     3204,
+     1240
+    ],
+    [
+     3208,
+     1292
+    ],
+    [
+     3212,
+     1348
+    ],
+    [
+     3215,
+     1401
+    ],
+    [
+     3217,
+     1450
+    ],
+    [
+     3218,
+     1496
+    ],
+    [
+     3219,
+     1539
+    ],
+    [
+     3219,
+     1581
+    ],
+    [
+     3217,
+     1624
+    ],
+    [
+     3213,
+     1678
+    ],
+    [
+     3205,
+     1775
+    ]
+   ],
+   "L": 842,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.558,
+   "da": 0.804
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.2,
+   "d": 0.35,
+   "x": 2795,
+   "y": 1775,
+   "pts": [
+    [
+     2795,
+     1775
+    ],
+    [
+     2745,
+     1697
+    ]
+   ],
+   "L": 93,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.569,
+   "d": 0.81,
+   "x": 2795,
+   "y": 1815,
+   "pts": [
+    [
+     2795,
+     1815
+    ],
+    [
+     2562,
+     1815
+    ]
+   ],
+   "L": 233,
+   "lw": 9,
+   "lin": 1,
+   "acende": 21.362,
+   "da": 0.222
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.39,
+   "d": 0.81,
+   "x": 2278,
+   "y": 1875,
+   "pts": [
+    [
+     2278,
+     1875
+    ],
+    [
+     2087,
+     1880
+    ]
+   ],
+   "L": 191,
+   "lw": 9,
+   "lin": 1,
+   "acende": 21.584,
+   "da": 0.182
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.3,
+   "d": 0.35,
+   "x": 1793,
+   "y": 1880,
+   "pts": [
+    [
+     1793,
+     1880
+    ],
+    [
+     1755,
+     1697
+    ]
+   ],
+   "L": 187,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.25,
+   "x": 300,
+   "y": 822,
+   "src": "i0.jpg",
+   "w": 196,
+   "prop": 0.6763,
+   "seed": 3,
+   "ret": true,
+   "rot": -2,
+   "leg": "ampulheta"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.6,
+   "x": 590,
+   "y": 432,
+   "txt": "o ano *voa*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 0.206,
+   "x": 300,
+   "y": 1122,
+   "txt": "a sensação de *pressa*",
+   "centro": true,
+   "tam": 39,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.294,
+   "x": 880,
+   "y": 802,
+   "src": "109_engracado_rosto_esticado",
+   "w": 260,
+   "gw": 260,
+   "gh": 260,
+   "prop": 1.0,
+   "n": 21,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "já é dezembro?"
+  },
+  {
+   "tipo": "resgate",
+   "t": 0.912,
+   "x": 300,
+   "y": 1322,
+   "txt": "CADÊ O ANO?",
+   "seed": 9,
+   "tam": 32,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 2.438,
+   "x": 1360,
+   "y": 742,
+   "txt": "1/10",
+   "centro": true,
+   "tam": 118,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 3.188,
+   "x": 1360,
+   "y": 801.0,
+   "rx": 182.72,
+   "ry": 85.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 2.738,
+   "x": 1360,
+   "y": 945,
+   "txt": "da vida aos *10* anos",
+   "centro": true,
+   "tam": 41,
+   "solto": true
+  },
+  {
+   "tipo": "cota",
+   "t": 3.52,
+   "x": 1145,
+   "y": 1142,
+   "x2": 1575,
+   "y2": 1142,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 3.67,
+   "x": 1360,
+   "y": 1176,
+   "txt": "o mesmo ano, cada vez menor",
+   "centro": true,
+   "tam": 30,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 2.538,
+   "x": 1650,
+   "y": 432,
+   "txt": "uma questão de *proporção*",
+   "centro": true,
+   "tam": 71
+  },
+  {
+   "tipo": "gif",
+   "t": 2.4667,
+   "x": 1940,
+   "y": 802,
+   "src": "206_confuso_mulher_fazendo_contas",
+   "w": 260,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 13,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "fazendo a conta"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.597,
+   "x": 1940,
+   "y": 1312,
+   "txt": "aos 50: só *1/50*",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 6.7166999999999994,
+   "x": 2420,
+   "y": 822,
+   "src": "i2.jpg",
+   "w": 400,
+   "prop": 1.5052,
+   "seed": 16,
+   "ret": true,
+   "rot": -2,
+   "leg": "mesmo caminho, todo dia"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.066699999999999,
+   "x": 2710,
+   "y": 432,
+   "txt": "a rotina *comprime*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 9.098,
+   "x": 3000,
+   "y": 802,
+   "src": "234_trabalho_fingindo_ocupado",
+   "w": 260,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 31,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "dia repetido"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.643,
+   "x": 3000,
+   "y": 1102,
+   "txt": "poucas\nmemórias\n*novas*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 9.019,
+   "x": 3000,
+   "y": 1382,
+   "txt": "o cérebro *resume*",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 11.05,
+   "x": 3000,
+   "y": 1967,
+   "src": "i3.jpg",
+   "w": 386,
+   "prop": 1.3333,
+   "seed": 21,
+   "ret": true,
+   "rot": 2,
+   "leg": "cidade nova"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.4,
+   "x": 2710,
+   "y": 1577,
+   "txt": "férias *eternas*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 10.976,
+   "x": 3000,
+   "y": 2267,
+   "txt": "tudo é *novo*",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 12.329,
+   "x": 2420,
+   "y": 1947,
+   "src": "045_danca_mulher_dancando_sala",
+   "w": 260,
+   "gw": 230,
+   "gh": 232,
+   "prop": 0.9914,
+   "n": 13,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "dia 1 de viagem"
+  },
+  {
+   "tipo": "resgate",
+   "t": 12.124,
+   "x": 3000,
+   "y": 2467,
+   "txt": "NOVIDADE",
+   "seed": 27,
+   "tam": 44,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.5,
+   "x": 1650,
+   "y": 1577,
+   "txt": "estique o *tempo*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 14.15,
+   "x": 1940,
+   "y": 2027,
+   "src": "230_trabalho_boneco_sinal_de_ok",
+   "w": 270,
+   "gw": 348,
+   "gh": 348,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "algo novo hoje"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.253,
+   "x": 1360,
+   "y": 2247,
+   "txt": "faça algo\n*novo*\ntoda semana",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.3667,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "mais *novidade*",
+   "centro": true,
+   "tam": 190,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o ano passa voando depois que a gente cresce?",
+   "blocos": [],
+   "duracao": 2.1667
+  },
+  {
+   "fala": "Aos dez anos, um ano é um décimo da vida. Aos cinquenta, é só um cinquenta avos.",
+   "blocos": [],
+   "duracao": 4.3
+  },
+  {
+   "fala": "Além disso, a rotina cria poucas memórias novas, e o cérebro resume o que se repete.",
+   "blocos": [],
+   "duracao": 4.3333
+  },
+  {
+   "fala": "Por isso férias numa cidade nova parecem durar uma eternidade.",
+   "blocos": [],
+   "duracao": 3.1
+  },
+  {
+   "fala": "Quer esticar o tempo? Faça algo novo toda semana: o relógio não muda, mas a memória rende.",
+   "blocos": [],
+   "duracao": 4.2667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.9333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.494,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0.962,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 2.438,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 2.667,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 6.917,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.298,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 11.25,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.529,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 12.174,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 14.35,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 18.267,
+   "arq": "earshot/sting.wav",
+   "vol": 0.15,
+   "dur": 0.8
+  },
+  {
+   "t": 19.167,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 21.085,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.3,
+ "capa_ms": 21466
+}

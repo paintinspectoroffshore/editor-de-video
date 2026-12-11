@@ -1,0 +1,1228 @@
+{
+ "titulo": "Faça tudo com PDF de graça",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 32.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Stirling": "Estírlin",
+  "PDF": "pê dê éfe",
+  "GitHub": "Guít rãb"
+ },
+ "destaques": [
+  "PDF",
+  "juntar",
+  "dividir",
+  "comprimir",
+  "98",
+  "mil",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.2,
+   "d": 1.4,
+   "x": 650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.073,
+   "d": 0.4,
+   "x": 1022,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 2.423,
+   "d": 0.162,
+   "x": 1047,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.585,
+   "d": 0.162,
+   "x": 1072,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.6,
+   "d": 2.0,
+   "x": 590,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 2.747,
+   "d": 0.162,
+   "x": 1098,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.909,
+   "d": 0.162,
+   "x": 1123,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.071,
+   "d": 0.162,
+   "x": 1148,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.233,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 5.533,
+   "d": 2.0,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 6.207,
+   "d": 0.4,
+   "x": 2082,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 6.557,
+   "d": 0.162,
+   "x": 2107,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.719,
+   "d": 0.162,
+   "x": 2132,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.881,
+   "d": 0.162,
+   "x": 2158,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 7.043,
+   "d": 0.162,
+   "x": 2183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 7.205,
+   "d": 0.162,
+   "x": 2208,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 7.367,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 9.543,
+   "d": 0.4,
+   "x": 2632,
+   "y": 1002,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 9.667,
+   "d": 2.0,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 9.893,
+   "d": 0.317,
+   "x": 2706,
+   "y": 1162,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.21,
+   "d": 0.317,
+   "x": 2706,
+   "y": 1311,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.527,
+   "d": 0.317,
+   "x": 2706,
+   "y": 1464,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.843,
+   "d": 0.317,
+   "x": 2706,
+   "y": 1665,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 11.16,
+   "d": 0.317,
+   "x": 2706,
+   "y": 1875,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 11.477,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 13.933,
+   "d": 2.0,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 14.073,
+   "d": 0.4,
+   "x": 2278,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 14.423,
+   "d": 0.162,
+   "x": 2246,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.585,
+   "d": 0.162,
+   "x": 2214,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.747,
+   "d": 0.162,
+   "x": 2181,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 14.909,
+   "d": 0.162,
+   "x": 2149,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 15.071,
+   "d": 0.162,
+   "x": 2117,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 15.233,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 17.533,
+   "d": 2.0,
+   "x": 1650,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 18.766600000000004,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 20.966600000000003,
+   "d": 1.5,
+   "x": 1500.0,
+   "y": 1895.0,
+   "z": 0.34,
+   "r": 0
+  },
+  {
+   "t": 22.566600000000005,
+   "d": 1.5,
+   "x": 1810.0,
+   "y": 2225.0,
+   "z": 0.335,
+   "r": 0
+  },
+  {
+   "t": 23.966600000000003,
+   "d": 1.5,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.35,
+   "x": 195,
+   "y": 639,
+   "pts": [
+    [
+     195,
+     639
+    ],
+    [
+     195,
+     547
+    ]
+   ],
+   "L": 92,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.711,
+   "d": 0.81,
+   "x": 512,
+   "y": 735,
+   "pts": [
+    [
+     512,
+     735
+    ],
+    [
+     738,
+     735
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.667,
+   "da": 0.266
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.423,
+   "d": 0.81,
+   "x": 1022,
+   "y": 712,
+   "pts": [
+    [
+     1022,
+     712
+    ],
+    [
+     1148,
+     675
+    ]
+   ],
+   "L": 131,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.932,
+   "da": 0.154
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.333,
+   "d": 0.35,
+   "x": 1275,
+   "y": 675,
+   "pts": [
+    [
+     1275,
+     675
+    ],
+    [
+     1275,
+     560
+    ]
+   ],
+   "L": 115,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.202,
+   "d": 0.81,
+   "x": 1572,
+   "y": 735,
+   "pts": [
+    [
+     1572,
+     735
+    ],
+    [
+     1798,
+     735
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.087,
+   "da": 0.266
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.557,
+   "d": 0.81,
+   "x": 2082,
+   "y": 716,
+   "pts": [
+    [
+     2082,
+     716
+    ],
+    [
+     2208,
+     675
+    ]
+   ],
+   "L": 133,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.352,
+   "da": 0.156
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.467,
+   "d": 0.35,
+   "x": 2385,
+   "y": 642,
+   "pts": [
+    [
+     2385,
+     642
+    ],
+    [
+     2385,
+     552
+    ]
+   ],
+   "L": 90,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.893,
+   "d": 1.584,
+   "x": 2632,
+   "y": 1002,
+   "pts": [
+    [
+     2632,
+     1002
+    ],
+    [
+     2718,
+     1105
+    ],
+    [
+     2762,
+     1156
+    ],
+    [
+     2793,
+     1191
+    ],
+    [
+     2820,
+     1221
+    ],
+    [
+     2844,
+     1246
+    ],
+    [
+     2868,
+     1269
+    ],
+    [
+     2891,
+     1290
+    ],
+    [
+     2914,
+     1311
+    ],
+    [
+     2936,
+     1329
+    ],
+    [
+     2957,
+     1348
+    ],
+    [
+     2977,
+     1367
+    ],
+    [
+     2995,
+     1386
+    ],
+    [
+     3012,
+     1404
+    ],
+    [
+     3028,
+     1423
+    ],
+    [
+     3042,
+     1442
+    ],
+    [
+     3054,
+     1461
+    ],
+    [
+     3066,
+     1479
+    ],
+    [
+     3075,
+     1501
+    ],
+    [
+     3084,
+     1525
+    ],
+    [
+     3091,
+     1552
+    ],
+    [
+     3097,
+     1582
+    ],
+    [
+     3101,
+     1620
+    ],
+    [
+     3104,
+     1666
+    ],
+    [
+     3105,
+     1736
+    ],
+    [
+     3105,
+     1875
+    ]
+   ],
+   "L": 1056,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.509,
+   "da": 1.242
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.577,
+   "d": 0.35,
+   "x": 2832,
+   "y": 1875,
+   "pts": [
+    [
+     2832,
+     1875
+    ],
+    [
+     2775,
+     1697
+    ]
+   ],
+   "L": 187,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.22,
+   "d": 0.81,
+   "x": 2832,
+   "y": 1875,
+   "pts": [
+    [
+     2832,
+     1875
+    ],
+    [
+     2562,
+     1815
+    ]
+   ],
+   "L": 277,
+   "lw": 9,
+   "lin": 1,
+   "acende": 21.751,
+   "da": 0.326
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.423,
+   "d": 0.81,
+   "x": 2278,
+   "y": 1845,
+   "pts": [
+    [
+     2278,
+     1845
+    ],
+    [
+     2117,
+     1845
+    ]
+   ],
+   "L": 161,
+   "lw": 9,
+   "lin": 1,
+   "acende": 22.077,
+   "da": 0.189
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.333,
+   "d": 0.35,
+   "x": 1763,
+   "y": 1830,
+   "pts": [
+    [
+     1763,
+     1830
+    ],
+    [
+     1725,
+     1705
+    ]
+   ],
+   "L": 131,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.25,
+   "x": 300,
+   "y": 822,
+   "src": "p_repo.jpg",
+   "w": 400,
+   "prop": 1.466,
+   "seed": 3,
+   "ret": true,
+   "rot": -2,
+   "leg": "github.com/Stirling-Tools/Stirling-PDF"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.6,
+   "x": 590,
+   "y": 432,
+   "txt": "PDF *sem cadastro*",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "texto",
+   "t": 0.353,
+   "x": 300,
+   "y": 1122,
+   "txt": "o projeto: *Stirling-PDF*",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.471,
+   "x": 880,
+   "y": 802,
+   "src": "225_trabalho_homem_digitando_furioso",
+   "w": 260,
+   "gw": 380,
+   "gh": 228,
+   "prop": 1.6667,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "topo": "prazo estourando"
+  },
+  {
+   "tipo": "resgate",
+   "t": 0.765,
+   "x": 300,
+   "y": 1322,
+   "txt": "GRÁTIS",
+   "seed": 9,
+   "tam": 70,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.765,
+   "x": 590,
+   "y": 1462,
+   "txt": "GitHub · Stirling-Tools/Stirling-PDF",
+   "tam": 26
+  },
+  {
+   "tipo": "recorte",
+   "t": 3.1833,
+   "x": 1360,
+   "y": 822,
+   "src": "og.jpg",
+   "w": 400,
+   "prop": 2.0,
+   "seed": 9,
+   "ret": true,
+   "rot": 2,
+   "leg": "cartão do repositório"
+  },
+  {
+   "tipo": "texto",
+   "t": 3.5333,
+   "x": 1650,
+   "y": 432,
+   "txt": "o *Stirling-PDF*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "gif",
+   "t": 5.962,
+   "x": 1940,
+   "y": 802,
+   "src": "218_vergonha_mao_nos_olhos",
+   "w": 260,
+   "gw": 380,
+   "gh": 215,
+   "prop": 1.7674,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "site pediu cadastro"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.345,
+   "x": 1940,
+   "y": 1102,
+   "txt": "dezenas de\nferramentas de *PDF*",
+   "centro": true,
+   "tam": 46,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 5.482,
+   "x": 1940,
+   "y": 1312,
+   "txt": "juntar · dividir · assinar",
+   "centro": true,
+   "tam": 32,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.345,
+   "x": 1650,
+   "y": 1462,
+   "txt": "cartão do repositório no GitHub",
+   "tam": 26
+  },
+  {
+   "tipo": "recorte",
+   "t": 7.3166,
+   "x": 2420,
+   "y": 822,
+   "src": "p_site.jpg",
+   "w": 400,
+   "prop": 1.5005,
+   "seed": 15,
+   "ret": true,
+   "rot": -2,
+   "leg": "site oficial · stirling.com"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.6666,
+   "x": 2710,
+   "y": 432,
+   "txt": "como *funciona*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 8.067,
+   "x": 3000,
+   "y": 832,
+   "txt": "1. juntar",
+   "centro": true,
+   "tam": 52,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 9.685,
+   "x": 3000,
+   "y": 982,
+   "txt": "2. comprimir",
+   "centro": true,
+   "tam": 52,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 10.243,
+   "x": 3000,
+   "y": 1132,
+   "txt": "3. assinar",
+   "centro": true,
+   "tam": 52,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.979,
+   "x": 2710,
+   "y": 1462,
+   "txt": "grátis · seus arquivos com você",
+   "tam": 26
+  },
+  {
+   "tipo": "numero",
+   "t": 11.427,
+   "x": 3000,
+   "y": 1887,
+   "valor": 98447,
+   "pre": "",
+   "suf": "",
+   "tam": 118,
+   "cor": "vermelho",
+   "d": 0.5,
+   "hub": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 12.177,
+   "x": 3000,
+   "y": 1946.0,
+   "rx": 244.08,
+   "ry": 85.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 11.727,
+   "x": 3000,
+   "y": 2075,
+   "txt": "estrelas no *GitHub*",
+   "centro": true,
+   "tam": 44,
+   "solto": true
+  },
+  {
+   "tipo": "cota",
+   "t": 12.804,
+   "x": 2785,
+   "y": 2287,
+   "x2": 3215,
+   "y2": 2287,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 12.954,
+   "x": 3000,
+   "y": 2321,
+   "txt": "3 anos de projeto",
+   "centro": true,
+   "tam": 30,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 11.527,
+   "x": 2710,
+   "y": 1577,
+   "txt": "quase *100 mil*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 13.98,
+   "x": 2420,
+   "y": 1947,
+   "src": "132_raiva_panda_no_escritorio",
+   "w": 260,
+   "gw": 234,
+   "gh": 219,
+   "prop": 1.0685,
+   "n": 16,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "20 páginas"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.421,
+   "x": 2420,
+   "y": 2247,
+   "txt": "código aberto",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 13.804,
+   "x": 2420,
+   "y": 2457,
+   "txt": "9.361 forks",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.627,
+   "x": 2710,
+   "y": 2607,
+   "txt": "GitHub · API · 09/12/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 15.5333,
+   "x": 1650,
+   "y": 1577,
+   "txt": "e você?",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "gif",
+   "t": 15.183300000000001,
+   "x": 1940,
+   "y": 2007,
+   "src": "230_trabalho_boneco_sinal_de_ok",
+   "w": 330,
+   "gw": 348,
+   "gh": 348,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "resolvido"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.168,
+   "x": 1360,
+   "y": 2247,
+   "txt": "qual PDF você\nprecisa *resolver*?",
+   "centro": true,
+   "tam": 49,
+   "solto": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 17.56,
+   "x": 1650,
+   "y": 2467,
+   "txt": "COMENTA STIRLING",
+   "tam": 46,
+   "rot": -6,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.866600000000005,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "PDF *resolvido*",
+   "centro": true,
+   "tam": 190,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Cansou de site que pede cadastro só para juntar dois PDFs?",
+   "blocos": [],
+   "duracao": 2.9333
+  },
+  {
+   "fala": "O Stirling-PDF reúne dezenas de ferramentas para PDF no seu próprio servidor.",
+   "blocos": [],
+   "duracao": 4.1333
+  },
+  {
+   "fala": "Você junta, divide, comprime e assina, e os arquivos não saem do seu controle.",
+   "blocos": [],
+   "duracao": 4.2667
+  },
+  {
+   "fala": "É um dos projetos mais estrelados do GitHub, com quase cem mil estrelas.",
+   "blocos": [],
+   "duracao": 3.6
+  },
+  {
+   "fala": "Qual PDF você precisa resolver hoje? Comenta STIRLING que eu te envio o link no direct.",
+   "blocos": [],
+   "duracao": 3.7333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.7667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.671,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0.815,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0.985,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.383,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 6.162,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 4.565,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 7.517,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.199,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.427,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 14.18,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 11.847,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 15.383,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 17.64,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 18.767,
+   "arq": "earshot/sting.wav",
+   "vol": 0.15,
+   "dur": 0.8
+  },
+  {
+   "t": 19.667,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 21.428,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.3,
+ "capa_ms": 21966
+}

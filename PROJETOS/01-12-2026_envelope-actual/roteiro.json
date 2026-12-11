@@ -1,0 +1,817 @@
+{
+ "titulo": "O dinheiro sem emprego",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Actual Budget": "Ékchual Bâdjet",
+  "ACTUAL": "ÉKCHUAL",
+  "GitHub": "Guít Râb"
+ },
+ "destaques": [
+  "some",
+  "levou",
+  "emprego",
+  "envelope",
+  "função",
+  "aluguel",
+  "mercado",
+  "lazer",
+  "estourou",
+  "30",
+  "centenas",
+  "graça",
+  "ACTUAL",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.601,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 3.467,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 5.617,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 7.267,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.866,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 11.551,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.567,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 16.197,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 17.2,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.841,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 23.467,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 24.461,
+   "d": 0.85,
+   "x": 590,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 25.233400000000003,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "o *sumiço* do salário",
+   "centro": true,
+   "tam": 89,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 0.35,
+   "x": 300,
+   "y": 952,
+   "src": "cel_banco",
+   "w": 300,
+   "prop": 0.5,
+   "px": 640,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 2.233,
+   "x": 300,
+   "y": 952,
+   "src": "cel_banco2",
+   "w": 300,
+   "prop": 0.5,
+   "px": 640,
+   "rot": -3
+  },
+  {
+   "tipo": "impresso",
+   "t": 2.633,
+   "x": 850,
+   "y": 712,
+   "src": "p_carteira.jpg",
+   "w": 420,
+   "prop": 1.5015,
+   "rot": 4
+  },
+  {
+   "tipo": "gif",
+   "t": 2.801,
+   "x": 850,
+   "y": 1112,
+   "src": "203_confuso_caranguejo_desorientado",
+   "w": 340,
+   "gw": 380,
+   "gh": 259,
+   "prop": 1.4672,
+   "n": 12,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "cadê?"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.001,
+   "x": 710,
+   "y": 1432,
+   "txt": "QUEM LEVOU?",
+   "tam": 84,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 3.5166999999999997,
+   "x": 1650,
+   "y": 422,
+   "txt": "dinheiro *sem emprego*",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 3.8167,
+   "x": 1420,
+   "y": 592,
+   "txt": "não é (só)\nquanto você *ganha*",
+   "centro": true,
+   "tam": 58,
+   "vel": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 5.148,
+   "x": 1940,
+   "y": 772,
+   "src": "233_trabalho_preciso_desse_emprego",
+   "w": 360,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 34,
+   "cols": 6,
+   "fps": 12,
+   "alfa": true,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 6.236,
+   "x": 1650,
+   "y": 1152,
+   "txt": "seu dinheiro\n*não tem emprego*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.036,
+   "x": 1650,
+   "y": 1512,
+   "txt": "e vai embora atrás de qualquer boleto",
+   "tam": 38,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.3167,
+   "x": 2710,
+   "y": 422,
+   "txt": "o método do *envelope*",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.6167,
+   "x": 2480,
+   "y": 792,
+   "src": "p_envelope.jpg",
+   "w": 480,
+   "prop": 1.2848,
+   "rot": -2,
+   "leg": "envelope de 1907, Rijksmuseum",
+   "tl": 24,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 9.629,
+   "x": 2980,
+   "y": 592,
+   "txt": "cada real\nganha uma\n*função*",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.31,
+   "x": 2710,
+   "y": 1142,
+   "txt": "só o que já está na conta",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 7.292,
+   "x": 2710,
+   "y": 1322,
+   "txt": "ACTUAL BUDGET",
+   "tam": 80,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 11.601,
+   "x": 2710,
+   "y": 1567,
+   "txt": "*aluguel*, mercado, lazer",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "caixa",
+   "t": 11.651,
+   "x": 2220,
+   "y": 1737,
+   "w": 300,
+   "h": 190,
+   "lw": 8,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 11.751,
+   "x": 2370,
+   "y": 1757,
+   "txt": "aluguel",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 11.901,
+   "x": 2370,
+   "y": 1837,
+   "txt": "R$ 1.200",
+   "centro": true,
+   "tam": 50,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "caixa",
+   "t": 12.414,
+   "x": 2560,
+   "y": 1737,
+   "w": 300,
+   "h": 190,
+   "lw": 8,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 12.514,
+   "x": 2710,
+   "y": 1757,
+   "txt": "mercado",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 12.664,
+   "x": 2710,
+   "y": 1837,
+   "txt": "R$ 700",
+   "centro": true,
+   "tam": 50,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "caixa",
+   "t": 12.886,
+   "x": 2900,
+   "y": 1737,
+   "w": 300,
+   "h": 190,
+   "lw": 8,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 12.985999999999999,
+   "x": 3050,
+   "y": 1757,
+   "txt": "lazer",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 13.136,
+   "x": 3050,
+   "y": 1837,
+   "txt": "R$ 300",
+   "centro": true,
+   "tam": 50,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.901,
+   "x": 2710,
+   "y": 2257,
+   "src": "p_actual.jpg",
+   "w": 760,
+   "prop": 1.7789,
+   "rot": 1.5,
+   "leg": "tela do Actual Budget (exemplo)",
+   "tl": 24,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.616700000000002,
+   "x": 1650,
+   "y": 1567,
+   "txt": "*estourou* o lazer?",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "gif",
+   "t": 13.9167,
+   "x": 1400,
+   "y": 1907,
+   "src": "158_dor_enxaqueca",
+   "w": 360,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 11,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.742,
+   "x": 1710,
+   "y": 1717,
+   "w": 430,
+   "h": 150,
+   "lw": 8,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 13.942,
+   "x": 1925,
+   "y": 1742,
+   "txt": "lazer: *−R$ 80*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "texto",
+   "t": 14.835,
+   "x": 1925,
+   "y": 2047,
+   "txt": "mercado",
+   "centro": true,
+   "tam": 60,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 15.135,
+   "x": 1925,
+   "y": 2017,
+   "pts": [
+    [
+     1925,
+     2017
+    ],
+    [
+     1925,
+     1887
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.972,
+   "x": 1650,
+   "y": 2317,
+   "txt": "você vê na hora\n*o que deixou de pagar*",
+   "centro": true,
+   "tam": 72,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 17.250000000000004,
+   "x": 590,
+   "y": 1567,
+   "txt": "feito por *gente de verdade*",
+   "centro": true,
+   "tam": 65,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.550000000000004,
+   "x": 590,
+   "y": 1947,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.125,
+   "x": 420,
+   "y": 2367,
+   "txt": "centenas de colaboradores",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.241,
+   "x": 930,
+   "y": 2367,
+   "txt": "grátis",
+   "tam": 56,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 22.441,
+   "x": 590,
+   "y": 2517,
+   "txt": "seus dados *no seu aparelho*",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 23.516700000000004,
+   "x": 590,
+   "y": 2712,
+   "txt": "digite nos *comentários*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.767,
+   "x": 590,
+   "y": 2922,
+   "txt": "ACTUAL",
+   "tam": 150,
+   "rot": -3
+  },
+  {
+   "tipo": "balao",
+   "t": 24.586,
+   "x": 360,
+   "y": 3222,
+   "txt": "te envio o link\nno direct",
+   "tam": 54,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "gif",
+   "t": 24.861,
+   "x": 870,
+   "y": 3282,
+   "src": "032_desenho_esqueleto_dancando",
+   "w": 320,
+   "gw": 215,
+   "gh": 194,
+   "prop": 1.1082,
+   "n": 16,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3,
+   "topo": "orçamento em dia"
+  },
+  {
+   "tipo": "texto",
+   "t": 25.333400000000005,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "comenta *ACTUAL*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.6334,
+   "x": 1650,
+   "y": 3132,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.833400000000005,
+   "x": 2710,
+   "y": 3132,
+   "src": "p_actual.jpg",
+   "w": 820,
+   "prop": 1.7789,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "O salário cai na conta e, três dias depois, some. Quem levou?",
+   "blocos": [],
+   "duracao": 3.4667
+  },
+  {
+   "fala": "O problema nem sempre é quanto você ganha. É que o seu dinheiro não tem emprego.",
+   "blocos": [],
+   "duracao": 3.8
+  },
+  {
+   "fala": "O Actual Budget usa o método do envelope: cada real que já está na conta ganha uma função. Aluguel, mercado, lazer.",
+   "blocos": [],
+   "duracao": 6.3
+  },
+  {
+   "fala": "Estourou o lazer? Você tira de outro envelope e vê na hora o que deixou de pagar.",
+   "blocos": [],
+   "duracao": 3.6333
+  },
+  {
+   "fala": "São 30 mil estrelas no GitHub e centenas de pessoas construindo juntas. De graça, com seus dados no seu aparelho.",
+   "blocos": [],
+   "duracao": 6.2667
+  },
+  {
+   "fala": "Comenta ACTUAL que eu te envio o link.",
+   "blocos": [],
+   "duracao": 1.8667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.001,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.081,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 5.348,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 7.256,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.837,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.53,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.372,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 12.121,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 14.117,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 17.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.345,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.461,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.847,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 24.686,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 25.061,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 25.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.053,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 28.764,
+ "sfx": "assets/sfx.flac"
+}

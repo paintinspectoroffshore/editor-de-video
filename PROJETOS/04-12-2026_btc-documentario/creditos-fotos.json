@@ -1,0 +1,68 @@
+{
+ "satoshi": {
+  "titulo": "File:Bust of Satoshi Nakamoto in Budapest.jpg",
+  "autor": "Fekist",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg"
+ },
+ "genese": {
+  "titulo": "File:Genesis-block-newspaper-bitcoin.jpg",
+  "autor": "Kowtko21",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Genesis-block-newspaper-bitcoin.jpg"
+ },
+ "mineradora": {
+  "titulo": "File:Bitcoin mining farm.jpg",
+  "autor": "Marko Ahtisaari",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bitcoin_mining_farm.jpg"
+ },
+ "asic": {
+  "titulo": "File:Antminer ASIC Miner.jpeg",
+  "autor": "Steve Rainwater from Irving, US",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Antminer_ASIC_Miner.jpeg"
+ },
+ "torradeira": {
+  "titulo": "Vintage General Mills Toaster 1949-1951",
+  "autor": "GranniesKitchen",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/47600671@N04/4568463926"
+ },
+ "moeda": {
+  "titulo": "A Bitcoin You Can Flip",
+  "autor": "jurvetson",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/44124348109@N01/8410385932"
+ },
+ "usina": {
+  "titulo": "W. A. Parish Power Plant, Thompsons TX",
+  "autor": "roy.luck",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/21550937@N03/5530577785"
+ },
+ "pizza": {
+  "titulo": "A waiter placing two pizzas on a wooden table at a restaurant",
+  "autor": "Ivan Radic",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/26344495@N05/48923370937"
+ },
+ "cofre": {
+  "titulo": "View of the inside of a bank vault door, showing its complicated workings.",
+  "autor": "Topher",
+  "licenca": "CC0 1.0",
+  "pagina": "https://wordpress.org/photos/photo/76567f7bf4/"
+ },
+ "peter_shor": {
+  "titulo": "Peter Shor 2017 Dirac Medal Award Ceremony",
+  "autor": "International Centre for Theoretical Physics",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=75565986"
+ },
+ "quantico": {
+  "titulo": "4 Qubit, 4 Bus, 4 Resonator IBM Device (Jay M. Gambetta, Jerry M. Chow, and Matthias Steffen, 2017)",
+  "autor": "Jay M. Gambetta, Jerry M. Chow & Matthias Steffen",
+  "licenca": "BY 4.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=61462110"
+ }
+}

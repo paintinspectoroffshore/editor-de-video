@@ -1,0 +1,1713 @@
+{
+ "titulo": "Como proteger seu dinheiro da IA e do computador quântico",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 50.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Saylor": "Sêilor",
+  "Vitalik": "Vitálik",
+  "deepfake": "dípfeik",
+  "qubits": "kiúbits",
+  "Febraban": "Febrabã"
+ },
+ "destaques": [
+  "10",
+  "bilhões",
+  "893",
+  "25",
+  "milhões",
+  "RSA",
+  "quântico",
+  "2029",
+  "Saylor",
+  "Vitalik",
+  "SMS",
+  "palavra-código",
+  "Pix",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 872,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 0.4,
+   "d": 1.2,
+   "x": 590,
+   "y": 902,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.798,
+   "d": 0.85,
+   "x": 590,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 4.6,
+   "d": 1.2,
+   "x": 590,
+   "y": 1192,
+   "z": 1.08,
+   "r": 0
+  },
+  {
+   "t": 6.0,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 9.007,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 11.2,
+   "d": 1.2,
+   "x": 1650,
+   "y": 1112,
+   "z": 1.08,
+   "r": 0
+  },
+  {
+   "t": 13.633,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 15.892,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 18.5,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 21.415,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 23.6,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 25.968,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2207,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 28.933,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 31.115,
+   "d": 0.85,
+   "x": 590,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 33.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 36.637,
+   "d": 0.85,
+   "x": 590,
+   "y": 3362,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 37.883,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3222,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 39.533,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 40.677,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3362,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 43.784,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 6.1,
+   "d": 0.3,
+   "x": 842,
+   "y": 675,
+   "pts": [
+    [
+     842,
+     675
+    ],
+    [
+     1235,
+     675
+    ]
+   ],
+   "L": 393,
+   "lw": 4,
+   "acende": 44.684,
+   "da": 0.166
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.733,
+   "d": 0.3,
+   "x": 2065,
+   "y": 615,
+   "pts": [
+    [
+     2065,
+     615
+    ],
+    [
+     2398,
+     615
+    ]
+   ],
+   "L": 333,
+   "lw": 4,
+   "acende": 44.85,
+   "da": 0.141
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.359,
+   "d": 0.556,
+   "x": 2398,
+   "y": 1004,
+   "pts": [
+    [
+     2398,
+     1004
+    ],
+    [
+     2304,
+     1068
+    ],
+    [
+     2260,
+     1115
+    ],
+    [
+     2234,
+     1168
+    ],
+    [
+     2215,
+     1233
+    ],
+    [
+     2205,
+     1310
+    ],
+    [
+     2200,
+     1401
+    ],
+    [
+     2198,
+     1507
+    ],
+    [
+     2201,
+     1628
+    ],
+    [
+     2209,
+     1762
+    ],
+    [
+     2216,
+     1881
+    ],
+    [
+     2222,
+     1983
+    ],
+    [
+     2228,
+     2069
+    ],
+    [
+     2234,
+     2138
+    ],
+    [
+     2239,
+     2191
+    ],
+    [
+     2244,
+     2228
+    ],
+    [
+     2248,
+     2248
+    ],
+    [
+     2252,
+     2252
+    ],
+    [
+     2256,
+     2255
+    ],
+    [
+     2260,
+     2258
+    ],
+    [
+     2265,
+     2260
+    ],
+    [
+     2270,
+     2262
+    ],
+    [
+     2277,
+     2264
+    ],
+    [
+     2284,
+     2265
+    ],
+    [
+     2295,
+     2265
+    ],
+    [
+     2317,
+     2265
+    ]
+   ],
+   "L": 1445,
+   "lw": 4,
+   "acende": 44.991,
+   "da": 0.611
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.062,
+   "d": 0.3,
+   "x": 2317,
+   "y": 2325,
+   "pts": [
+    [
+     2317,
+     2325
+    ],
+    [
+     1906,
+     2325
+    ]
+   ],
+   "L": 411,
+   "lw": 4,
+   "acende": 45.603,
+   "da": 0.174
+  },
+  {
+   "tipo": "trilho",
+   "t": 28.733,
+   "d": 0.3,
+   "x": 1394,
+   "y": 2055,
+   "pts": [
+    [
+     1394,
+     2055
+    ],
+    [
+     1369,
+     2055
+    ],
+    [
+     1353,
+     2051
+    ],
+    [
+     1338,
+     2044
+    ],
+    [
+     1322,
+     2032
+    ],
+    [
+     1303,
+     2018
+    ],
+    [
+     1282,
+     1999
+    ],
+    [
+     1257,
+     1976
+    ],
+    [
+     1230,
+     1950
+    ],
+    [
+     1200,
+     1920
+    ],
+    [
+     1174,
+     1892
+    ],
+    [
+     1151,
+     1867
+    ],
+    [
+     1132,
+     1844
+    ],
+    [
+     1118,
+     1823
+    ],
+    [
+     1106,
+     1805
+    ],
+    [
+     1099,
+     1789
+    ],
+    [
+     1095,
+     1776
+    ],
+    [
+     1095,
+     1764
+    ],
+    [
+     1095,
+     1754
+    ],
+    [
+     1094,
+     1745
+    ],
+    [
+     1092,
+     1736
+    ],
+    [
+     1090,
+     1729
+    ],
+    [
+     1088,
+     1722
+    ],
+    [
+     1085,
+     1717
+    ],
+    [
+     1082,
+     1712
+    ],
+    [
+     1078,
+     1708
+    ],
+    [
+     1073,
+     1705
+    ],
+    [
+     1066,
+     1702
+    ],
+    [
+     1059,
+     1700
+    ],
+    [
+     1049,
+     1698
+    ],
+    [
+     1037,
+     1696
+    ],
+    [
+     1021,
+     1695
+    ],
+    [
+     996,
+     1695
+    ],
+    [
+     946,
+     1695
+    ]
+   ],
+   "L": 650,
+   "lw": 4,
+   "acende": 45.776,
+   "da": 0.275
+  },
+  {
+   "tipo": "trilho",
+   "t": 33.282,
+   "d": 0.518,
+   "x": 234,
+   "y": 1635,
+   "pts": [
+    [
+     234,
+     1635
+    ],
+    [
+     192,
+     1635
+    ],
+    [
+     172,
+     1635
+    ],
+    [
+     158,
+     1636
+    ],
+    [
+     148,
+     1638
+    ],
+    [
+     140,
+     1640
+    ],
+    [
+     133,
+     1642
+    ],
+    [
+     127,
+     1645
+    ],
+    [
+     122,
+     1648
+    ],
+    [
+     118,
+     1652
+    ],
+    [
+     115,
+     1667
+    ],
+    [
+     112,
+     1693
+    ],
+    [
+     110,
+     1731
+    ],
+    [
+     108,
+     1779
+    ],
+    [
+     106,
+     1839
+    ],
+    [
+     105,
+     1911
+    ],
+    [
+     105,
+     1993
+    ],
+    [
+     105,
+     2087
+    ],
+    [
+     105,
+     2174
+    ],
+    [
+     106,
+     2255
+    ],
+    [
+     108,
+     2329
+    ],
+    [
+     110,
+     2396
+    ],
+    [
+     112,
+     2457
+    ],
+    [
+     115,
+     2512
+    ],
+    [
+     118,
+     2559
+    ],
+    [
+     122,
+     2601
+    ],
+    [
+     126,
+     2637
+    ],
+    [
+     129,
+     2669
+    ],
+    [
+     133,
+     2696
+    ],
+    [
+     137,
+     2719
+    ],
+    [
+     141,
+     2737
+    ],
+    [
+     144,
+     2750
+    ],
+    [
+     148,
+     2758
+    ],
+    [
+     152,
+     2762
+    ],
+    [
+     156,
+     2765
+    ],
+    [
+     162,
+     2768
+    ],
+    [
+     168,
+     2770
+    ],
+    [
+     175,
+     2772
+    ],
+    [
+     184,
+     2774
+    ],
+    [
+     195,
+     2775
+    ],
+    [
+     212,
+     2775
+    ],
+    [
+     247,
+     2775
+    ]
+   ],
+   "L": 1347,
+   "lw": 4,
+   "acende": 46.051,
+   "da": 0.57
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.331,
+   "d": 0.602,
+   "x": 933,
+   "y": 2775,
+   "pts": [
+    [
+     933,
+     2775
+    ],
+    [
+     1014,
+     2762
+    ],
+    [
+     1055,
+     2754
+    ],
+    [
+     1084,
+     2745
+    ],
+    [
+     1109,
+     2736
+    ],
+    [
+     1130,
+     2724
+    ],
+    [
+     1151,
+     2711
+    ],
+    [
+     1171,
+     2696
+    ],
+    [
+     1191,
+     2679
+    ],
+    [
+     1209,
+     2661
+    ],
+    [
+     1238,
+     2644
+    ],
+    [
+     1275,
+     2630
+    ],
+    [
+     1322,
+     2618
+    ],
+    [
+     1378,
+     2609
+    ],
+    [
+     1444,
+     2602
+    ],
+    [
+     1519,
+     2597
+    ],
+    [
+     1603,
+     2595
+    ],
+    [
+     1697,
+     2595
+    ],
+    [
+     1784,
+     2599
+    ],
+    [
+     1865,
+     2606
+    ],
+    [
+     1939,
+     2617
+    ],
+    [
+     2007,
+     2632
+    ],
+    [
+     2073,
+     2654
+    ],
+    [
+     2138,
+     2684
+    ],
+    [
+     2218,
+     2733
+    ],
+    [
+     2358,
+     2833
+    ]
+   ],
+   "L": 1566,
+   "lw": 4,
+   "acende": 46.621,
+   "da": 0.663
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "2 *inimigos* do\nseu dinheiro",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "foto",
+   "t": 0.35,
+   "x": 590,
+   "y": 827,
+   "src": "carteira",
+   "w": 480,
+   "prop": 1.4412,
+   "px": 882,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 3.01,
+   "x": 320,
+   "y": 1292,
+   "src": "068_robo_filme_robo_nao_sinto_emocao",
+   "w": 330,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "alô, mãe? sou eu"
+  },
+  {
+   "tipo": "texto",
+   "t": 2.898,
+   "x": 320,
+   "y": 1482,
+   "txt": "IA que imita\nsua *voz*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "traco",
+   "t": 4.115,
+   "x": 870,
+   "y": 1252,
+   "src": "chip",
+   "w": 220,
+   "lw": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 4.215,
+   "x": 870,
+   "y": 1382,
+   "txt": "computador\n*quântico*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "texto",
+   "t": 6.05,
+   "x": 1650,
+   "y": 432,
+   "txt": "golpes no *Brasil*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "numero",
+   "t": 6.35,
+   "x": 1650,
+   "y": 612,
+   "valor": 10,
+   "pre": "R$ ",
+   "suf": " bi",
+   "tam": 190,
+   "cor": "vermelho",
+   "d": 0.35,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 8.622,
+   "x": 1650,
+   "y": 867,
+   "txt": "em um ano",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "foto",
+   "t": 9.107,
+   "x": 1370,
+   "y": 1222,
+   "src": "celular",
+   "w": 300,
+   "prop": 0.8095,
+   "px": 510,
+   "rot": -4
+  },
+  {
+   "tipo": "numero",
+   "t": 9.971,
+   "x": 1870,
+   "y": 1062,
+   "valor": 893,
+   "pre": "US$ ",
+   "suf": " mi",
+   "tam": 96,
+   "cor": "azul",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 12.089,
+   "x": 1870,
+   "y": 1227,
+   "txt": "golpes com\n*IA* (FBI)",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.407,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Febraban, 2024 · FBI IC3, abr/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 13.683300000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "o chefe era *falso*",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "foto",
+   "t": 13.9833,
+   "x": 2710,
+   "y": 782,
+   "src": "videochamada",
+   "w": 600,
+   "prop": 1.427,
+   "px": 919,
+   "rot": 1.5,
+   "tema": true
+  },
+  {
+   "tipo": "numero",
+   "t": 14.315,
+   "x": 2550,
+   "y": 1182,
+   "valor": 25,
+   "pre": "US$ ",
+   "suf": " mi",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 17.915,
+   "x": 2550,
+   "y": 1392,
+   "txt": "DEEPFAKE",
+   "tam": 70,
+   "rot": -7
+  },
+  {
+   "tipo": "gif",
+   "t": 14.262,
+   "x": 3030,
+   "y": 1322,
+   "src": "001_reacao_rapaz_cara_de_choro",
+   "w": 260,
+   "gw": 380,
+   "gh": 304,
+   "prop": 1.25,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "base": "o financeiro"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.868,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Arup, Hong Kong · Fortune, mai/2024",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 18.55,
+   "x": 2710,
+   "y": 1577,
+   "txt": "e o *Bitcoin*?",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": 18.85,
+   "x": 2450,
+   "y": 1952,
+   "src": "bitcoin",
+   "w": 300,
+   "prop": 0.6341,
+   "px": 655,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.785,
+   "x": 2970,
+   "y": 1807,
+   "txt": "RSA",
+   "tam": 70,
+   "risca": 20.235,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 20.567,
+   "x": 2970,
+   "y": 1937,
+   "txt": "curva\n*elíptica*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "impresso",
+   "t": 21.865,
+   "x": 2530,
+   "y": 2387,
+   "src": "quantico.png",
+   "w": 380,
+   "prop": 1.06,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 22.759,
+   "x": 2990,
+   "y": 2317,
+   "txt": "quebra\nas *duas*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.265,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Google/IACR 2026/625 · Shor",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 23.650000000000002,
+   "x": 1650,
+   "y": 1577,
+   "txt": "a conta do *Google*",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "numero",
+   "t": 23.950000000000003,
+   "x": 1650,
+   "y": 1757,
+   "valor": 500,
+   "suf": " mil qubits",
+   "tam": 110,
+   "cor": "azul",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 25.341,
+   "x": 1650,
+   "y": 1937,
+   "txt": "bastariam (estimativa)",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "texto",
+   "t": 26.312,
+   "x": 1650,
+   "y": 2057,
+   "txt": "*2029*",
+   "centro": true,
+   "tam": 230,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 27.421,
+   "x": 1650,
+   "y": 2387,
+   "txt": "prazo para trocar\na *criptografia*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 26.268,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Google Research · blog Google, 25/03/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 28.983300000000003,
+   "x": 590,
+   "y": 1577,
+   "txt": "quando *chega*?",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 29.283300000000004,
+   "x": 330,
+   "y": 1947,
+   "src": "saylor",
+   "w": 320,
+   "prop": 0.6855,
+   "px": 754,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 30.52,
+   "x": 330,
+   "y": 2277,
+   "txt": "mais de\n*10 anos*",
+   "tam": 44
+  },
+  {
+   "tipo": "foto",
+   "t": 31.115,
+   "x": 850,
+   "y": 1947,
+   "src": "vitalik",
+   "w": 360,
+   "prop": 0.9427,
+   "px": 1037,
+   "rot": 2
+  },
+  {
+   "tipo": "balao",
+   "t": 32.54,
+   "x": 850,
+   "y": 2277,
+   "txt": "talvez antes\nde *2028*",
+   "tam": 44
+  },
+  {
+   "tipo": "gif",
+   "t": 32.011,
+   "x": 590,
+   "y": 2497,
+   "src": "123_engracado_barata_com_sabres",
+   "w": 300,
+   "gw": 250,
+   "gh": 250,
+   "prop": 1.0,
+   "n": 22,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "Saylor x Vitalik"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 29.662,
+   "x": 590,
+   "y": 2697,
+   "txt": "opiniões · Coin Stories, fev/2026 · Devconnect",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 33.75,
+   "x": 590,
+   "y": 2722,
+   "txt": "faz o *básico*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 34.050000000000004,
+   "x": 360,
+   "y": 3042,
+   "src": "chave",
+   "w": 360,
+   "prop": 1.7774,
+   "px": 551,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 36.072,
+   "x": 860,
+   "y": 2952,
+   "txt": "SMS",
+   "tam": 72,
+   "risca": 36.472,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 34.954,
+   "x": 860,
+   "y": 3092,
+   "txt": "chave de\n*acesso*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "texto",
+   "t": 36.737,
+   "x": 590,
+   "y": 3402,
+   "txt": "*palavra-código*\ncom a família",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "balao",
+   "t": 37.572,
+   "x": 590,
+   "y": 3677,
+   "txt": "a senha da vó\né *pamonha*",
+   "tam": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 37.672,
+   "x": 590,
+   "y": 3842,
+   "txt": "CISA · FBI",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 38.083,
+   "x": 1650,
+   "y": 2722,
+   "txt": "*Pix* à noite",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "numero",
+   "t": 38.318,
+   "x": 1650,
+   "y": 2902,
+   "valor": 1000,
+   "pre": "R$ ",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 38.789,
+   "x": 1650,
+   "y": 3122,
+   "txt": "limite padrão\n20h às 6h",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "traco",
+   "t": 38.989,
+   "x": 1650,
+   "y": 3502,
+   "src": "relogio",
+   "w": 240,
+   "lw": 5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.189,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Banco Central",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 39.5833,
+   "x": 2710,
+   "y": 2722,
+   "txt": "no *cripto*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "foto",
+   "t": 39.883300000000006,
+   "x": 2510,
+   "y": 3102,
+   "src": "hwallet",
+   "w": 280,
+   "prop": 0.5457,
+   "px": 502,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 40.607,
+   "x": 3010,
+   "y": 3052,
+   "src": "117_engracado_gatinho_na_coberta",
+   "w": 260,
+   "gw": 278,
+   "gh": 276,
+   "prop": 1.0072,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "guardada offline"
+  },
+  {
+   "tipo": "texto",
+   "t": 40.777,
+   "x": 2710,
+   "y": 3412,
+   "txt": "*endereço novo*\na cada uso",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "resgate",
+   "t": 42.522,
+   "x": 2710,
+   "y": 3602,
+   "txt": "NUNCA TUDO",
+   "seed": 60,
+   "tam": 74
+  },
+  {
+   "tipo": "texto",
+   "t": 43.069,
+   "x": 2710,
+   "y": 3712,
+   "txt": "num lugar *só*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.507,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Ledger · Trezor",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 43.884,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "proteja o *básico* hoje",
+   "centro": true,
+   "tam": 200,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu dinheiro ganhou dois inimigos novos: uma inteligência artificial que imita a sua voz, e um computador que pode abrir carteira de Bitcoin.",
+   "blocos": [],
+   "duracao": 6.0
+  },
+  {
+   "fala": "No Brasil, golpes levaram dez bilhões de reais em um ano. E o FBI já contou 893 milhões de dólares em golpes com inteligência artificial.",
+   "blocos": [],
+   "duracao": 7.6333
+  },
+  {
+   "fala": "Uma empresa perdeu 25 milhões de dólares numa videochamada com um chefe falso, feito por deepfake.",
+   "blocos": [],
+   "duracao": 4.8667
+  },
+  {
+   "fala": "E o Bitcoin? Ele nem usa RSA, usa curva elíptica. Só que o computador quântico quebra as duas.",
+   "blocos": [],
+   "duracao": 5.1
+  },
+  {
+   "fala": "O Google calcula que meio milhão de qubits bastam. E já marcou 2029 para trocar a própria criptografia.",
+   "blocos": [],
+   "duracao": 5.3333
+  },
+  {
+   "fala": "Quando chega? Saylor diz mais de dez anos. Vitalik diz que talvez antes de 2028.",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "Então faz o básico hoje: chave de acesso no lugar do SMS, palavra-código com a família e Pix baixo à noite.",
+   "blocos": [],
+   "duracao": 5.8333
+  },
+  {
+   "fala": "No cripto, carteira física e endereço novo a cada uso. E nunca tudo num lugar só.",
+   "blocos": [],
+   "duracao": 4.3
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.4333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.21,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 4.215,
+   "arq": "earshot/glitch.wav",
+   "vol": 0.1,
+   "dur": 0.6
+  },
+  {
+   "t": 6.35,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 9.327,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.627,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 14.203,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 17.995,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 14.462,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 17.088,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.07,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 20.005,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 22.085,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 22.959,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 22.485,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 26.562,
+   "arq": "earshot/hit.wav",
+   "vol": 0.15,
+   "dur": 0.6
+  },
+  {
+   "t": 26.488,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 29.503,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 30.62,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 31.335,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 32.64,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 32.211,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 29.882,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 34.27,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 36.292,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 37.672,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 37.892,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 36.472,
+   "arq": "earshot/zap.wav",
+   "vol": 0.1,
+   "dur": 0.5
+  },
+  {
+   "t": 39.409,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 40.103,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 40.807,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 42.572,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 40.727,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 42.522,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 44.684,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 47.027,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 46984
+}

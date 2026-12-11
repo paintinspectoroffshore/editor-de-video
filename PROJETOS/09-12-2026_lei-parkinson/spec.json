@@ -1,0 +1,79 @@
+{
+ "slug": "lei-parkinson",
+ "titulo": "Todo trabalho enche o prazo",
+ "relacionado": "mercado-atencao",
+ "destaques": "Parkinson 1955 prazo trabalho expande",
+ "pronuncia": "Parkinson=Pârquinson",
+ "falas": [
+  "Por que uma tarefa de uma hora vira uma tarefa de uma semana?",
+  "Em mil novecentos e cinquenta e cinco, Cyril Parkinson escreveu na revista The Economist uma frase famosa.",
+  "O trabalho se expande até preencher todo o tempo disponível para ele.",
+  "Se você tem uma semana para um e-mail, ele leva uma semana.",
+  "Então encurte o prazo: menos tempo costuma gerar mais foco."
+ ],
+ "cenas": [
+  {
+   "t": "uma hora vira *semana*",
+   "tam": 86,
+   "img": "i0.jpg",
+   "leg": "tarefa de 1 hora",
+   "gif": "225_trabalho_homem_digitando_furioso",
+   "gt": "era só 1 hora",
+   "A": "vira uma *semana*",
+   "car": "ENROLEI"
+  },
+  {
+   "t": "a frase de *1955*",
+   "num": {
+    "v": 1955
+   },
+   "nl": "Cyril Parkinson",
+   "gif": "188_rindo_rapaz_no_microfone",
+   "gt": "anotem aí",
+   "C": "The *Economist*",
+   "cota": "70 anos e continua valendo",
+   "ancs": {
+    "num": 0.5,
+    "cota": 0.65,
+    "C": 0.8,
+    "gif": 0.9
+   }
+  },
+  {
+   "t": "o trabalho *expande*",
+   "img": "i2.jpg",
+   "leg": "prazo e tarefa",
+   "gif": "132_raiva_panda_no_escritorio",
+   "gt": "prazo de sexta",
+   "B": "trabalho\nenche o\n*prazo*",
+   "C": "até o último minuto"
+  },
+  {
+   "t": "e-mail de *uma semana*",
+   "img": "i3.jpg",
+   "leg": "caixa de entrada",
+   "gif": "228_trabalho_cachorrinho_no_teclado",
+   "gt": "escrevendo...",
+   "A": "leva a *semana* toda",
+   "car": "ASSIM"
+  },
+  {
+   "t": "encurte o *prazo*",
+   "gif": "231_trabalho_pronto_com_motosserra",
+   "gt": "prazo: hoje",
+   "gw": 340,
+   "B": "menos tempo,\nmais *foco*"
+  }
+ ],
+ "revela": "prazo *curto*",
+ "legenda": "Por que uma tarefa de uma hora vira uma tarefa de uma semana? Em 1955, Cyril Parkinson escreveu na The Economist que o trabalho se expande até preencher todo o tempo disponível.\n\nSe você tem uma semana para um e-mail, ele leva uma semana. Encurte o prazo e ganhe foco.\n\n#leideparkinson #produtividade #foco #prazos #curiosidades",
+ "fontes": [
+  "C. Northcote Parkinson, \"Parkinson's Law\", The Economist, 19/11/1955.",
+  "Britannica; Olhar Digital."
+ ],
+ "q": {
+  "i0": "stopwatch desk laptop",
+  "i2": "calendar deadline desk",
+  "i3": "email inbox laptop"
+ }
+}

@@ -1,0 +1,2550 @@
+{
+ "titulo": "Como funciona uma rede neural",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.25,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Herculano-Houzel": "Herculano Uzél"
+ },
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.1,
+   "r": -1
+  },
+  {
+   "t": 3.22,
+   "d": 0.9,
+   "x": 590,
+   "y": 1102,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 6.3,
+   "d": 0.85,
+   "x": 1650,
+   "y": 862,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 8.756,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1092,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 12.633,
+   "d": 0.85,
+   "x": 2710,
+   "y": 872,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 13.913,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 16.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2027,
+   "z": 1.0,
+   "r": 0.4
+  },
+  {
+   "t": 19.303,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.4
+  },
+  {
+   "t": 21.533,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2007,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 23.05,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2247,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 28.254,
+   "d": 0.5,
+   "x": 590,
+   "y": 2027,
+   "z": 1.04,
+   "r": 0.4
+  },
+  {
+   "t": 29.352,
+   "d": 0.6,
+   "x": 590,
+   "y": 2197,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 29.833,
+   "d": 0.6,
+   "x": 590,
+   "y": 3142,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 32.783,
+   "d": 0.85,
+   "x": 590,
+   "y": 3392,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 35.079,
+   "d": 0.5,
+   "x": 1650,
+   "y": 3242,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 36.533,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3132,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 38.582,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.01,
+   "r": 0.4
+  },
+  {
+   "t": 42.233,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4297,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 45.236,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4497,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 46.767,
+   "d": 0.6,
+   "x": 1650,
+   "y": 4297,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 51.369,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4527,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 53.432,
+   "d": 0.5,
+   "x": 590,
+   "y": 4307,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 54.798,
+   "d": 0.7,
+   "x": 590,
+   "y": 4507,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 55.7999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 432,
+   "txt": "o neurônio\ne o seu *EX*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 340,
+   "y": 882,
+   "src": "p_bateria.jpg",
+   "w": 430,
+   "prop": 1.4535,
+   "rot": -3,
+   "leg": "Marinha dos EUA, 1958*",
+   "tl": 36
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 860,
+   "y": 932,
+   "src": "cachorro",
+   "w": 430,
+   "prop": 0.8871,
+   "px": 644,
+   "rot": 3
+  },
+  {
+   "tipo": "cartao",
+   "t": 2.132,
+   "x": 365,
+   "y": 1322,
+   "w": 520,
+   "pad": 26,
+   "tam": 50,
+   "titulo": "ela ia…",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "andar",
+    "falar",
+    "ter consciência"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.092,
+   "x": 860,
+   "y": 1172,
+   "txt": "EM 1958",
+   "tam": 72,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 5.304,
+   "x": 875,
+   "y": 1377,
+   "src": "198_confuso_cachorro_com_interrogacao",
+   "w": 400,
+   "gw": 380,
+   "gh": 237,
+   "prop": 1.6034,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "já agora?"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.52,
+   "x": 590,
+   "y": 1544,
+   "txt": "New York Times, 08/07/1958 · *foto ilustrativa",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 6.35,
+   "x": 1650,
+   "y": 432,
+   "txt": "na *demonstração*",
+   "centro": true,
+   "tam": 105,
+   "vel": 32
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.6499999999999995,
+   "x": 1400,
+   "y": 802,
+   "src": "p_ibm704.jpg",
+   "w": 430,
+   "prop": 1.2626,
+   "rot": -2,
+   "leg": "IBM, anos 50",
+   "tl": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 7.494,
+   "x": 1920,
+   "y": 592,
+   "valor": 50,
+   "suf": "",
+   "tam": 200,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 7.974,
+   "x": 1920,
+   "y": 812,
+   "txt": "tentativas",
+   "centro": true,
+   "tam": 80,
+   "vel": 26
+  },
+  {
+   "tipo": "foto",
+   "t": 9.492,
+   "x": 1795,
+   "y": 1052,
+   "src": "placa",
+   "w": 200,
+   "prop": 1.0,
+   "px": 1100
+  },
+  {
+   "tipo": "foto",
+   "t": 10.292,
+   "x": 2025,
+   "y": 1052,
+   "src": "placa",
+   "w": 200,
+   "prop": 1.0,
+   "px": 1100,
+   "esp": true
+  },
+  {
+   "tipo": "texto",
+   "t": 8.856,
+   "x": 1400,
+   "y": 1042,
+   "txt": "*aprendeu!*",
+   "centro": true,
+   "tam": 76,
+   "vel": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.901,
+   "x": 1405,
+   "y": 1317,
+   "src": "p_volante.jpg",
+   "w": 400,
+   "prop": 1.4925,
+   "rot": -2,
+   "leg": "“é à direita, né?”",
+   "tl": 40
+  },
+  {
+   "tipo": "balao",
+   "t": 11.875,
+   "x": 1940,
+   "y": 1322,
+   "txt": "a outra\ndireita!",
+   "tam": 72,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.276,
+   "x": 1650,
+   "y": 1544,
+   "txt": "Universidade Cornell · cartões marcados à esquerda ou à direita",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 12.683300000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "*PERCEPTRON*",
+   "centro": true,
+   "tam": 120,
+   "vel": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.933300000000001,
+   "x": 2710,
+   "y": 902,
+   "src": "p_mark.jpg",
+   "w": 660,
+   "prop": 1.2729,
+   "rot": -1,
+   "leg": "Mark I, a versão em máquina",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 13.565,
+   "x": 2455,
+   "y": 1377,
+   "src": "p_gatod.jpg",
+   "w": 400,
+   "prop": 1.6529,
+   "rot": -3,
+   "leg": "o neto",
+   "tl": 42
+  },
+  {
+   "tipo": "carimbo",
+   "t": 13.665,
+   "x": 2965,
+   "y": 1367,
+   "txt": "VOVÔ DA IA",
+   "tam": 62,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 15.08,
+   "x": 2975,
+   "y": 1462,
+   "txt": "ideia *simples*",
+   "centro": true,
+   "tam": 66,
+   "vel": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 16.383300000000002,
+   "x": 2710,
+   "y": 1577,
+   "txt": "1 neurônio *artificial*",
+   "centro": true,
+   "tam": 84,
+   "vel": 34
+  },
+  {
+   "tipo": "caixa",
+   "t": 17.321,
+   "x": 2215.0,
+   "y": 1747.0,
+   "w": 150,
+   "h": 120,
+   "lw": 8,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 17.371000000000002,
+   "x": 2290,
+   "y": 1752,
+   "txt": "3",
+   "centro": true,
+   "tam": 92,
+   "vel": 20
+  },
+  {
+   "tipo": "linha",
+   "t": 18.531,
+   "x": 2375,
+   "y": 1807,
+   "pts": [
+    [
+     2375,
+     1807
+    ],
+    [
+     2700,
+     1927
+    ]
+   ],
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 18.631,
+   "x": 2520,
+   "y": 1712,
+   "txt": "× 2",
+   "centro": true,
+   "tam": 64,
+   "cor": "vermelho",
+   "vel": 20
+  },
+  {
+   "tipo": "caixa",
+   "t": 17.501,
+   "x": 2215.0,
+   "y": 1912.0,
+   "w": 150,
+   "h": 120,
+   "lw": 8,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 17.551000000000002,
+   "x": 2290,
+   "y": 1917,
+   "txt": "1",
+   "centro": true,
+   "tam": 92,
+   "vel": 20
+  },
+  {
+   "tipo": "linha",
+   "t": 18.680999999999997,
+   "x": 2375,
+   "y": 1972,
+   "pts": [
+    [
+     2375,
+     1972
+    ],
+    [
+     2700,
+     1972
+    ]
+   ],
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 18.781,
+   "x": 2520,
+   "y": 1897,
+   "txt": "× 5",
+   "centro": true,
+   "tam": 64,
+   "cor": "vermelho",
+   "vel": 20
+  },
+  {
+   "tipo": "caixa",
+   "t": 17.681,
+   "x": 2215.0,
+   "y": 2077.0,
+   "w": 150,
+   "h": 120,
+   "lw": 8,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 17.731,
+   "x": 2290,
+   "y": 2082,
+   "txt": "4",
+   "centro": true,
+   "tam": 92,
+   "vel": 20
+  },
+  {
+   "tipo": "linha",
+   "t": 18.831,
+   "x": 2375,
+   "y": 2137,
+   "pts": [
+    [
+     2375,
+     2137
+    ],
+    [
+     2700,
+     2017
+    ]
+   ],
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 18.931,
+   "x": 2520,
+   "y": 2097,
+   "txt": "× −1",
+   "centro": true,
+   "tam": 64,
+   "cor": "vermelho",
+   "vel": 20
+  },
+  {
+   "tipo": "caixa",
+   "t": 19.353,
+   "x": 2710.0,
+   "y": 1842.0,
+   "w": 220,
+   "h": 260,
+   "lw": 10,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 19.453,
+   "x": 2820,
+   "y": 1882,
+   "txt": "soma\n= 7",
+   "centro": true,
+   "tam": 80,
+   "vel": 24
+  },
+  {
+   "tipo": "linha",
+   "t": 19.991,
+   "x": 2940,
+   "y": 1972,
+   "pts": [
+    [
+     2940,
+     1972
+    ],
+    [
+     3010,
+     1972
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "seta": true,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 20.091,
+   "x": 3130,
+   "y": 1917,
+   "txt": "passa?",
+   "centro": true,
+   "tam": 62,
+   "cor": "vermelho",
+   "vel": 22
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.709,
+   "x": 2480,
+   "y": 2237,
+   "txt": "exemplo simplificado nosso",
+   "tam": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 18.731,
+   "x": 2450,
+   "y": 2492,
+   "src": "balanca",
+   "w": 400,
+   "prop": 0.9162,
+   "px": 634,
+   "rot": -3
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.191,
+   "x": 2960,
+   "y": 2487,
+   "src": "p_neuronio.jpg",
+   "w": 320,
+   "prop": 0.8182,
+   "rot": 3,
+   "leg": "o de verdade",
+   "tl": 38
+  },
+  {
+   "tipo": "texto",
+   "t": 21.5833,
+   "x": 1650,
+   "y": 1577,
+   "txt": "você vai na *festa*?",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 21.883300000000002,
+   "x": 1405,
+   "y": 1937,
+   "src": "p_festa.jpg",
+   "w": 450,
+   "prop": 1.45,
+   "rot": -2,
+   "leg": "a festa",
+   "tl": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 22.133300000000002,
+   "x": 1940,
+   "y": 1972,
+   "src": "221_comemoracao_danca_em_festa",
+   "w": 255,
+   "gw": 190,
+   "gh": 338,
+   "prop": 0.5621,
+   "n": 36,
+   "cols": 9,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "foto",
+   "t": 23.15,
+   "x": 1300,
+   "y": 2357,
+   "src": "pizza",
+   "w": 310,
+   "prop": 1.0677,
+   "px": 962,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 24.148,
+   "x": 1300,
+   "y": 2537,
+   "txt": "*+10*",
+   "centro": true,
+   "tam": 120,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "impresso",
+   "t": 24.614,
+   "x": 1640,
+   "y": 2317,
+   "src": "p_presente.jpg",
+   "w": 190,
+   "prop": 0.7803,
+   "rot": 2,
+   "leg": "amigo secreto",
+   "tl": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 26.012,
+   "x": 1640,
+   "y": 2537,
+   "txt": "−3",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho",
+   "vel": 14
+  },
+  {
+   "tipo": "foto",
+   "t": 26.715,
+   "x": 2000,
+   "y": 2327,
+   "src": "peso",
+   "w": 270,
+   "prop": 0.7468,
+   "px": 578,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 28.249,
+   "x": 2000,
+   "y": 2537,
+   "txt": "*−1000*",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho",
+   "vel": 14
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 26.815,
+   "x": 2000,
+   "y": 2167,
+   "txt": "seu ex vai",
+   "tam": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.348,
+   "x": 1650,
+   "y": 2682,
+   "txt": "exemplo nosso",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 28.254,
+   "x": 590,
+   "y": 1577,
+   "txt": "10 − 3 − 1000 =",
+   "centro": true,
+   "tam": 96,
+   "vel": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 28.628,
+   "x": 590,
+   "y": 1707,
+   "txt": "*−993*",
+   "centro": true,
+   "tam": 180,
+   "vel": 22
+  },
+  {
+   "tipo": "impresso",
+   "t": 28.604000000000003,
+   "x": 355,
+   "y": 2187,
+   "src": "p_sofa.jpg",
+   "w": 500,
+   "prop": 1.375,
+   "rot": -2,
+   "leg": "sua noite",
+   "tl": 42
+  },
+  {
+   "tipo": "foto",
+   "t": 28.996,
+   "x": 870,
+   "y": 2157,
+   "src": "bigode",
+   "w": 420,
+   "prop": 1.2182,
+   "px": 1100,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 29.352,
+   "x": 570,
+   "y": 2537,
+   "txt": "FICA EM CASA",
+   "tam": 100,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 29.883300000000002,
+   "x": 590,
+   "y": 2722,
+   "txt": "agora em *camadas*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 2970.0,
+   "pts": [
+    [
+     255,
+     2970.0
+    ],
+    [
+     420,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 2970.0,
+   "pts": [
+    [
+     255,
+     2970.0
+    ],
+    [
+     420,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 2970.0,
+   "pts": [
+    [
+     255,
+     2970.0
+    ],
+    [
+     420,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 2970.0,
+   "pts": [
+    [
+     255,
+     2970.0
+    ],
+    [
+     420,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3082.0,
+   "pts": [
+    [
+     255,
+     3082.0
+    ],
+    [
+     420,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3082.0,
+   "pts": [
+    [
+     255,
+     3082.0
+    ],
+    [
+     420,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3082.0,
+   "pts": [
+    [
+     255,
+     3082.0
+    ],
+    [
+     420,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3082.0,
+   "pts": [
+    [
+     255,
+     3082.0
+    ],
+    [
+     420,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3194.0,
+   "pts": [
+    [
+     255,
+     3194.0
+    ],
+    [
+     420,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3194.0,
+   "pts": [
+    [
+     255,
+     3194.0
+    ],
+    [
+     420,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3194.0,
+   "pts": [
+    [
+     255,
+     3194.0
+    ],
+    [
+     420,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.7333,
+   "x": 255,
+   "y": 3194.0,
+   "pts": [
+    [
+     255,
+     3194.0
+    ],
+    [
+     420,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 2914.0,
+   "pts": [
+    [
+     510,
+     2914.0
+    ],
+    [
+     670,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 2914.0,
+   "pts": [
+    [
+     510,
+     2914.0
+    ],
+    [
+     670,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 2914.0,
+   "pts": [
+    [
+     510,
+     2914.0
+    ],
+    [
+     670,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 2914.0,
+   "pts": [
+    [
+     510,
+     2914.0
+    ],
+    [
+     670,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3026.0,
+   "pts": [
+    [
+     510,
+     3026.0
+    ],
+    [
+     670,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3026.0,
+   "pts": [
+    [
+     510,
+     3026.0
+    ],
+    [
+     670,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3026.0,
+   "pts": [
+    [
+     510,
+     3026.0
+    ],
+    [
+     670,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3026.0,
+   "pts": [
+    [
+     510,
+     3026.0
+    ],
+    [
+     670,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3138.0,
+   "pts": [
+    [
+     510,
+     3138.0
+    ],
+    [
+     670,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3138.0,
+   "pts": [
+    [
+     510,
+     3138.0
+    ],
+    [
+     670,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3138.0,
+   "pts": [
+    [
+     510,
+     3138.0
+    ],
+    [
+     670,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3138.0,
+   "pts": [
+    [
+     510,
+     3138.0
+    ],
+    [
+     670,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3250.0,
+   "pts": [
+    [
+     510,
+     3250.0
+    ],
+    [
+     670,
+     2914.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3250.0,
+   "pts": [
+    [
+     510,
+     3250.0
+    ],
+    [
+     670,
+     3026.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3250.0,
+   "pts": [
+    [
+     510,
+     3250.0
+    ],
+    [
+     670,
+     3138.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 30.9333,
+   "x": 510,
+   "y": 3250.0,
+   "pts": [
+    [
+     510,
+     3250.0
+    ],
+    [
+     670,
+     3250.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 31.1333,
+   "x": 760,
+   "y": 2914.0,
+   "pts": [
+    [
+     760,
+     2914.0
+    ],
+    [
+     925,
+     3082.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 31.1333,
+   "x": 760,
+   "y": 3026.0,
+   "pts": [
+    [
+     760,
+     3026.0
+    ],
+    [
+     925,
+     3082.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 31.1333,
+   "x": 760,
+   "y": 3138.0,
+   "pts": [
+    [
+     760,
+     3138.0
+    ],
+    [
+     925,
+     3082.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 31.1333,
+   "x": 760,
+   "y": 3250.0,
+   "pts": [
+    [
+     760,
+     3250.0
+    ],
+    [
+     925,
+     3082.0
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 3,
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.133300000000002,
+   "x": 170.0,
+   "y": 2930.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.133300000000002,
+   "x": 170.0,
+   "y": 3042.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.133300000000002,
+   "x": 170.0,
+   "y": 3154.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.2833,
+   "x": 425.0,
+   "y": 2874.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.2833,
+   "x": 425.0,
+   "y": 2986.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.2833,
+   "x": 425.0,
+   "y": 3098.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.2833,
+   "x": 425.0,
+   "y": 3210.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.433300000000003,
+   "x": 675.0,
+   "y": 2874.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.433300000000003,
+   "x": 675.0,
+   "y": 2986.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.433300000000003,
+   "x": 675.0,
+   "y": 3098.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.433300000000003,
+   "x": 675.0,
+   "y": 3210.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 30.5833,
+   "x": 930.0,
+   "y": 3042.0,
+   "w": 80,
+   "h": 80,
+   "lw": 8,
+   "hach": "#e0a39f",
+   "d": 0.2
+  },
+  {
+   "tipo": "impresso",
+   "t": 32.883,
+   "x": 340,
+   "y": 3547,
+   "src": "p_bordas.jpg",
+   "w": 410,
+   "prop": 1.0691,
+   "rot": -2,
+   "leg": "1º: bordas",
+   "tl": 44
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.375,
+   "x": 675.0,
+   "y": 3372.0,
+   "w": 150,
+   "h": 200,
+   "lw": 9,
+   "hach": "#9fb7e0",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.495,
+   "x": 885.0,
+   "y": 3372.0,
+   "w": 150,
+   "h": 200,
+   "lw": 9,
+   "hach": "#9fb7e0",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.615,
+   "x": 735.0,
+   "y": 3627.0,
+   "w": 240,
+   "h": 110,
+   "lw": 9,
+   "hach": "#e0a39f",
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 34.475,
+   "x": 855,
+   "y": 3752,
+   "txt": "2º: *formas*",
+   "centro": true,
+   "tam": 60,
+   "vel": 26
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.8333,
+   "x": 190,
+   "y": 3827,
+   "txt": "simplificado",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 35.079,
+   "x": 1650,
+   "y": 2722,
+   "txt": "a última diz:",
+   "centro": true,
+   "tam": 96,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 35.865,
+   "x": 1650,
+   "y": 2842,
+   "txt": "*GATO*",
+   "centro": true,
+   "tam": 190,
+   "vel": 22
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.329,
+   "x": 1405,
+   "y": 3312,
+   "src": "p_gatob.jpg",
+   "w": 480,
+   "prop": 1.0682,
+   "rot": -2,
+   "leg": "entrada",
+   "tl": 42
+  },
+  {
+   "tipo": "foto",
+   "t": 35.965,
+   "x": 1910,
+   "y": 3252,
+   "src": "gatoc",
+   "w": 480,
+   "prop": 1.7617,
+   "px": 488,
+   "rot": 2
+  },
+  {
+   "tipo": "gif",
+   "t": 36.115,
+   "x": 1920,
+   "y": 3642,
+   "src": "111_engracado_gato_andando_em_pe",
+   "w": 270,
+   "gw": 194,
+   "gh": 244,
+   "prop": 0.7951,
+   "n": 17,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "descobriram"
+  },
+  {
+   "tipo": "texto",
+   "t": 36.5833,
+   "x": 2710,
+   "y": 2722,
+   "txt": "*errou?* volta",
+   "centro": true,
+   "tam": 115,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 36.783300000000004,
+   "x": 2245.0,
+   "y": 2917.0,
+   "w": 250,
+   "h": 130,
+   "lw": 9,
+   "hach": "#9fb7e0",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 36.8333,
+   "x": 2370,
+   "y": 2944,
+   "txt": "entrada",
+   "centro": true,
+   "tam": 56,
+   "vel": 26
+  },
+  {
+   "tipo": "caixa",
+   "t": 36.883300000000006,
+   "x": 2585.0,
+   "y": 2917.0,
+   "w": 250,
+   "h": 130,
+   "lw": 9,
+   "hach": "#c9b48a",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 36.9333,
+   "x": 2710,
+   "y": 2944,
+   "txt": "meio",
+   "centro": true,
+   "tam": 56,
+   "vel": 26
+  },
+  {
+   "tipo": "caixa",
+   "t": 36.98330000000001,
+   "x": 2925.0,
+   "y": 2917.0,
+   "w": 250,
+   "h": 130,
+   "lw": 9,
+   "hach": "#e0a39f",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 37.033300000000004,
+   "x": 3050,
+   "y": 2944,
+   "txt": "saída",
+   "centro": true,
+   "tam": 56,
+   "vel": 26
+  },
+  {
+   "tipo": "linha",
+   "t": 37.466,
+   "x": 3050,
+   "y": 3072,
+   "pts": [
+    [
+     3050,
+     3072
+    ],
+    [
+     3050,
+     3132
+    ],
+    [
+     2730,
+     3132
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "seta": true,
+   "d": 0.45
+  },
+  {
+   "tipo": "linha",
+   "t": 38.198,
+   "x": 2690,
+   "y": 3132,
+   "pts": [
+    [
+     2690,
+     3132
+    ],
+    [
+     2370,
+     3132
+    ],
+    [
+     2370,
+     3072
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "seta": true,
+   "d": 0.45
+  },
+  {
+   "tipo": "texto",
+   "t": 38.682,
+   "x": 2710,
+   "y": 3162,
+   "txt": "ajusta *cada peso*",
+   "centro": true,
+   "tam": 84,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.466,
+   "x": 2465,
+   "y": 3472,
+   "src": "p_reuniao.jpg",
+   "w": 500,
+   "prop": 1.5,
+   "rot": -2,
+   "leg": "reunião de feedback",
+   "tl": 38
+  },
+  {
+   "tipo": "gif",
+   "t": 40.295,
+   "x": 2980,
+   "y": 3447,
+   "src": "213_vergonha_grupo_mao_na_testa",
+   "w": 430,
+   "gw": 380,
+   "gh": 211,
+   "prop": 1.8009,
+   "n": 22,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "a nossa"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 41.454,
+   "x": 2710,
+   "y": 3747,
+   "txt": "SÓ ESSA FUNCIONA",
+   "tam": 70,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.782,
+   "x": 2710,
+   "y": 3830,
+   "txt": "retropropagação · Google para Desenvolvedores",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 42.283300000000004,
+   "x": 2710,
+   "y": 3867,
+   "txt": "a regra do *gato*",
+   "centro": true,
+   "tam": 105,
+   "vel": 34
+  },
+  {
+   "tipo": "cartao",
+   "t": 42.58330000000001,
+   "x": 2470,
+   "y": 4212,
+   "w": 490,
+   "pad": 32,
+   "tam": 52,
+   "titulo": "regra do gato",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "(ninguém",
+    "escreveu)"
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 43.79,
+   "x": 2980,
+   "y": 4237,
+   "src": "187_rindo_gato_apontando_e_rindo",
+   "w": 400,
+   "gw": 308,
+   "gh": 308,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 45.286,
+   "x": 2710,
+   "y": 4487,
+   "txt": "ficou nos *pesos*",
+   "centro": true,
+   "tam": 92,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 44.014,
+   "x": 2340,
+   "y": 4657,
+   "txt": "0,82",
+   "centro": true,
+   "tam": 66,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 44.234,
+   "x": 2585,
+   "y": 4657,
+   "txt": "−1,3",
+   "centro": true,
+   "tam": 66,
+   "cor": "grafite",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 44.454,
+   "x": 2830,
+   "y": 4657,
+   "txt": "0,07",
+   "centro": true,
+   "tam": 66,
+   "cor": "vermelho",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 44.674,
+   "x": 3075,
+   "y": 4657,
+   "txt": "2,41",
+   "centro": true,
+   "tam": 66,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 44.894000000000005,
+   "x": 2340,
+   "y": 4752,
+   "txt": "−0,5",
+   "centro": true,
+   "tam": 66,
+   "cor": "grafite",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 45.114000000000004,
+   "x": 2585,
+   "y": 4752,
+   "txt": "1,18",
+   "centro": true,
+   "tam": 66,
+   "cor": "vermelho",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 45.334,
+   "x": 2830,
+   "y": 4752,
+   "txt": "0,33",
+   "centro": true,
+   "tam": 66,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 45.554,
+   "x": 3075,
+   "y": 4752,
+   "txt": "−2,2",
+   "centro": true,
+   "tam": 66,
+   "cor": "grafite",
+   "vel": 20
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.09,
+   "x": 2710,
+   "y": 4907,
+   "txt": "números ilustrativos",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 46.8166,
+   "x": 1650,
+   "y": 3867,
+   "txt": "igual ao *cérebro*?",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 47.116600000000005,
+   "x": 1395,
+   "y": 4232,
+   "src": "p_cerebro.jpg",
+   "w": 360,
+   "prop": 1.0526,
+   "rot": -2,
+   "leg": "o seu (modelo)",
+   "tl": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 47.861,
+   "x": 1908,
+   "y": 4097,
+   "txt": "SÓ INSPIRADA",
+   "tam": 54,
+   "rot": -5
+  },
+  {
+   "tipo": "numero",
+   "t": 49.472,
+   "x": 1910,
+   "y": 4207,
+   "valor": 86,
+   "suf": " bi",
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 50.688,
+   "x": 1910,
+   "y": 4407,
+   "txt": "de neurônios",
+   "centro": true,
+   "tam": 72,
+   "vel": 26
+  },
+  {
+   "tipo": "foto",
+   "t": 51.119,
+   "x": 1400,
+   "y": 4762,
+   "src": "suzana",
+   "w": 255,
+   "prop": 0.5723,
+   "px": 479
+  },
+  {
+   "tipo": "texto",
+   "t": 52.222,
+   "x": 1880,
+   "y": 4547,
+   "txt": "Suzana\nHerculano-\nHouzel",
+   "centro": true,
+   "tam": 86,
+   "vel": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 52.622,
+   "x": 1875,
+   "y": 4882,
+   "txt": "neurocientista · artigo de 2009",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 53.432,
+   "x": 590,
+   "y": 3867,
+   "txt": "e gasta uns",
+   "centro": true,
+   "tam": 90,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 54.112,
+   "x": 590,
+   "y": 3977,
+   "valor": 20,
+   "suf": " watts",
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "impresso",
+   "t": 53.732,
+   "x": 290,
+   "y": 4477,
+   "src": "p_lamp.jpg",
+   "w": 300,
+   "prop": 0.5673,
+   "rot": -2,
+   "leg": "lâmpada fraca",
+   "tl": 38
+  },
+  {
+   "tipo": "conversa",
+   "t": 54.162,
+   "x": 820,
+   "y": 4377,
+   "nome": "Seu cérebro, 3h",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "lembra do ex?",
+     "t": 54.748
+    },
+    {
+     "de": "eu",
+     "txt": "são só 20 watts",
+     "t": 55.49
+    }
+   ],
+   "w": 520
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.55,
+   "x": 590,
+   "y": 4997,
+   "txt": "estimativa · Instituto de Padrões e Tecnologia dos EUA",
+   "tam": 28
+  },
+  {
+   "tipo": "impresso",
+   "t": 54.698,
+   "x": 830,
+   "y": 4802,
+   "src": "p_cama.jpg",
+   "w": 340,
+   "prop": 1.35,
+   "rot": 2,
+   "leg": "3h da manhã",
+   "tl": 38
+  },
+  {
+   "tipo": "carimbo",
+   "t": 55.541,
+   "x": 310,
+   "y": 4867,
+   "txt": "EX: −1000",
+   "tam": 64,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 55.8999,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "o neurônio e o *EX*",
+   "centro": true,
+   "tam": 210,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Em 1958, a Marinha americana anunciou o embrião de uma máquina que ia andar, falar e ter consciência.",
+   "blocos": [],
+   "duracao": 6.3
+  },
+  {
+   "fala": "Na demonstração, depois de 50 tentativas, ela aprendeu a distinguir esquerda de direita. Já é mais do que muito motorista.",
+   "blocos": [],
+   "duracao": 6.3333
+  },
+  {
+   "fala": "Era o perceptron, avô das redes neurais. E a ideia dele é simples.",
+   "blocos": [],
+   "duracao": 3.7
+  },
+  {
+   "fala": "Um neurônio artificial recebe números, dá um peso pra cada um, soma e decide quanto passar adiante.",
+   "blocos": [],
+   "duracao": 5.2
+  },
+  {
+   "fala": "É você decidindo se vai na festa. Tem comida: peso dez. Tem amigo secreto: peso menos três. Seu ex vai: peso menos mil. Soma tudo. Fica em casa.",
+   "blocos": [],
+   "duracao": 8.3
+  },
+  {
+   "fala": "Agora junta milhares em camadas. Na imagem, as primeiras acham bordas, as outras acham formas, e a última diz: gato.",
+   "blocos": [],
+   "duracao": 6.7
+  },
+  {
+   "fala": "Errou? O erro volta de trás pra frente e ajusta cada peso. É uma reunião de feedback, só que essa funciona.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "Repete isso muitas vezes, e ninguém escreveu a regra do gato. Ela ficou espalhada nos pesos.",
+   "blocos": [],
+   "duracao": 4.5333
+  },
+  {
+   "fala": "Igual ao cérebro? Só inspirada nele. O seu tem uns 86 bilhões de neurônios, conta de uma brasileira, Suzana Herculano-Houzel. E gasta uns 20 watts pra ainda lembrar do ex.",
+   "blocos": [],
+   "duracao": 9.1333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.1667
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.172,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 5.504,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.74,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.87,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.712,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.512,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.121,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.975,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 9.496,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.153,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.785,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.745,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 17.929,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.951,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.411,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.103,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.333,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 23.37,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 24.834,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.935,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.035,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.568,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.824,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.216,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.432,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 33.103,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.053,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.549,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.185,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.315,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 37.686,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.495,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 41.534,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 39.002,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 43.99,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 46.31,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 47.337,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.941,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 51.339,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.842,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 53.952,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 54.382,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 54.748,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 55.49,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 54.77,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 54.918,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 55.621,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 59.64,
+ "sfx": "assets/sfx.flac"
+}

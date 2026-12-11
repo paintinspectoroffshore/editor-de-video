@@ -1,0 +1,80 @@
+{
+ "musk": {
+  "arquivo": "Elon Musk (54349592271).jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "Gage Skidmore from Surprise, AZ, United States of America",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(54349592271).jpg"
+ },
+ "muskcar": {
+  "arquivo": "Elon Musk - Caricature with money glasses.png",
+  "licenca": "CC BY 2.0",
+  "autor": "DonkeyHotey",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_Caricature_with_money_glasses.png"
+ },
+ "bostrom": {
+  "arquivo": "Nick Bostrom Collision 2019 (1).jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Collision Conf",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nick_Bostrom_Collision_2019_(1).jpg"
+ },
+ "tyson": {
+  "arquivo": "Neil deGrasse Tyson at CSICon 2022.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Karl Withakay",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Neil_deGrasse_Tyson_at_CSICon_2022.jpg"
+ },
+ "chalmers": {
+  "arquivo": "AAAI 2025 - David Chalmers - 2025-03-02.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Horcrux",
+  "pagina": "https://commons.wikimedia.org/wiki/File:AAAI_2025_-_David_Chalmers_-_2025-03-02.jpg"
+ },
+ "pong": {
+  "arquivo": "Atari Pong arcade game cabinet.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Four_Arcade_Games.jpg: Rob Boudon\nderivative work: Ubcule",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Atari_Pong_arcade_game_cabinet.jpg"
+ },
+ "vr": {
+  "arquivo": "InclusiveGameLab Person-Playing-Virtual-Reality 12 CC-BY-SA.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "InclusiveGameLab",
+  "pagina": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_12_CC-BY-SA.jpg"
+ },
+ "dummy": {
+  "arquivo": "Crash test dummies.jpg",
+  "licenca": "Public domain",
+  "autor": "National Institute of Standards and Technology",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Crash_test_dummies.jpg"
+ },
+ "gatosusto": {
+  "arquivo": "Surprised cat.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "TOBERTZ CHAVEZ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Surprised_cat.jpg"
+ },
+ "gatocara": {
+  "arquivo": "Funny Face (8067008276).jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Trish Hamme from Reno , Nevada, USA",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Funny_Face_(8067008276).jpg"
+ },
+ "gatobully": {
+  "arquivo": "Funny-faced bully cat (50539714923).jpg",
+  "licenca": "CC BY-SA 2.0",
+  "autor": "Julien Seguinot from Lille, France",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Funny-faced_bully_cat_(50539714923).jpg"
+ },
+ "gatopc": {
+  "arquivo": "Computer Using Cat.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "EvanLovely from Portland, OR, USA (image on display: Chi King)",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Computer_Using_Cat.jpg"
+ },
+ "pombo": {
+  "arquivo": "Berating Bird (217844137).jpeg",
+  "licenca": "CC BY 3.0",
+  "autor": "Harry Small",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Berating_Bird_(217844137).jpeg"
+ }
+}

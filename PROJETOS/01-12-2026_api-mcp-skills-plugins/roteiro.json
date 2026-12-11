@@ -1,0 +1,1689 @@
+{
+ "titulo": "API, MCP, Skills e Plugins",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "plugin": "plâguin"
+ },
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 892,
+   "z": 1.12,
+   "r": -1
+  },
+  {
+   "t": 3.855,
+   "d": 1.0,
+   "x": 590,
+   "y": 1122,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 6.833,
+   "d": 0.85,
+   "x": 1650,
+   "y": 862,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 10.93,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1142,
+   "z": 1.04,
+   "r": -0.4
+  },
+  {
+   "t": 13.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 872,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 15.133,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1132,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 16.114,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2007,
+   "z": 1.02,
+   "r": -0.6
+  },
+  {
+   "t": 18.686,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2287,
+   "z": 1.05,
+   "r": 0.5
+  },
+  {
+   "t": 20.633,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 21.85,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0.4
+  },
+  {
+   "t": 22.616,
+   "d": 0.6,
+   "x": 590,
+   "y": 2027,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 26.706,
+   "d": 0.85,
+   "x": 590,
+   "y": 2277,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 28.967,
+   "d": 0.6,
+   "x": 590,
+   "y": 3112,
+   "z": 1.05,
+   "r": 0.5
+  },
+  {
+   "t": 30.867,
+   "d": 0.85,
+   "x": 590,
+   "y": 3382,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 33.433,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3162,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 34.842,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3412,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 37.241,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3172,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 38.633,
+   "d": 0.7,
+   "x": 2710,
+   "y": 3402,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 39.4,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4277,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 43.011,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4577,
+   "z": 1.0,
+   "r": -0.4
+  },
+  {
+   "t": 46.833,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4367,
+   "z": 1.0,
+   "r": 0.4
+  },
+  {
+   "t": 50.422,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 52.733,
+   "d": 0.6,
+   "x": 590,
+   "y": 4317,
+   "z": 1.03,
+   "r": -0.6
+  },
+  {
+   "t": 53.466,
+   "d": 0.7,
+   "x": 590,
+   "y": 4557,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 55.533300000000004,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 432,
+   "txt": "4 nomes,\n1 *COZINHA*",
+   "centro": true,
+   "tam": 112
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 590,
+   "y": 967,
+   "src": "i_reun.jpg",
+   "w": 740,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.05,
+   "x": 260,
+   "y": 802,
+   "txt": "API",
+   "tam": 62,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.79,
+   "x": 910,
+   "y": 792,
+   "txt": "MCP",
+   "tam": 62,
+   "rot": 5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.515,
+   "x": 280,
+   "y": 1052,
+   "txt": "SKILL",
+   "tam": 62,
+   "rot": 4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.182,
+   "x": 890,
+   "y": 1062,
+   "txt": "PLUGIN",
+   "tam": 62,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 4.647,
+   "x": 385,
+   "y": 1392,
+   "src": "197_confuso_interrogacoes",
+   "w": 400,
+   "gw": 380,
+   "gh": 314,
+   "prop": 1.2102,
+   "n": 12,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "balao",
+   "t": 5.113,
+   "x": 805,
+   "y": 1312,
+   "txt": "aham, claro, o MCP...",
+   "tam": 52,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 5.77,
+   "x": 815,
+   "y": 1472,
+   "txt": "NINGUÉM PERGUNTOU",
+   "tam": 42,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 6.8833,
+   "x": 1650,
+   "y": 432,
+   "txt": "IA = chef *genial*",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.1333,
+   "x": 1650,
+   "y": 897,
+   "src": "i_vazia1.jpg",
+   "w": 830,
+   "prop": 1.6678,
+   "rot": 1,
+   "leg": "a sala vazia",
+   "tl": 32,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "foto",
+   "t": 7.4333,
+   "x": 1540,
+   "y": 917,
+   "src": "reuniao2",
+   "w": 480,
+   "prop": 1.1336,
+   "px": 577,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.511,
+   "x": 1980,
+   "y": 777,
+   "src": "i_porta.jpg",
+   "w": 280,
+   "prop": 1.4993,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 11.13,
+   "x": 1400,
+   "y": 1217,
+   "txt": "sabe *tudo*",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 11.679,
+   "x": 1410,
+   "y": 1432,
+   "src": "075_robo_comedia_robo_na_cozinha",
+   "w": 400,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "foto",
+   "t": 12.079,
+   "x": 1980,
+   "y": 1362,
+   "src": "sal",
+   "w": 190,
+   "prop": 0.6063,
+   "px": 522,
+   "rot": 6
+  },
+  {
+   "tipo": "linha",
+   "t": 12.279,
+   "x": 1640,
+   "y": 1412,
+   "pts": [
+    [
+     1640,
+     1412
+    ],
+    [
+     1840,
+     1412
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "xis",
+   "t": 12.879,
+   "x": 1740,
+   "y": 1412,
+   "s": 110,
+   "lw": 14,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 13.383300000000002,
+   "x": 2710,
+   "y": 432,
+   "txt": "API = *janelinha*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 13.633300000000002,
+   "x": 2710,
+   "y": 882,
+   "src": "i_chefk2.jpg",
+   "w": 740,
+   "prop": 1.5,
+   "rot": -1,
+   "leg": "a cozinha: o outro programa",
+   "tl": 34,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.966,
+   "x": 2470.0,
+   "y": 707.0,
+   "w": 520,
+   "h": 330,
+   "lw": 14,
+   "d": 0.4
+  },
+  {
+   "tipo": "foto",
+   "t": 14.9,
+   "x": 2980,
+   "y": 1332,
+   "src": "sino2",
+   "w": 430,
+   "prop": 0.9142,
+   "px": 639,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.1,
+   "x": 2420,
+   "y": 1462,
+   "txt": "seu programa",
+   "tam": 44,
+   "rot": -3
+  },
+  {
+   "tipo": "linha",
+   "t": 15.333,
+   "x": 2420,
+   "y": 1392,
+   "pts": [
+    [
+     2420,
+     1392
+    ],
+    [
+     2420,
+     1122
+    ]
+   ],
+   "cor": "azul",
+   "lw": 14,
+   "seta": true,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 15.533,
+   "x": 2600,
+   "y": 1217,
+   "txt": "*pedido*",
+   "centro": true,
+   "tam": 80,
+   "cor": "azul",
+   "vel": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 16.464000000000002,
+   "x": 2840,
+   "y": 1562,
+   "valor": 400,
+   "pre": "erro ",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "impresso",
+   "t": 16.214000000000002,
+   "x": 2710,
+   "y": 1937,
+   "src": "p_mdn.jpg",
+   "w": 620,
+   "prop": 1.6429,
+   "rot": -1.5,
+   "leg": "MDN Web Docs em português",
+   "tl": 32,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.736,
+   "x": 2710,
+   "y": 2192,
+   "txt": "em bom português:",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 18.669,
+   "x": 2520,
+   "y": 2502,
+   "src": "207_confuso_chefe_encarando",
+   "w": 520,
+   "gw": 240,
+   "gh": 172,
+   "prop": 1.3953,
+   "n": 15,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "balao",
+   "t": 19.786,
+   "x": 3020,
+   "y": 2402,
+   "txt": "você tá\nmaluco?",
+   "tam": 70,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "foto",
+   "t": 18.002,
+   "x": 3040,
+   "y": 2612,
+   "src": "panela",
+   "w": 190,
+   "prop": 1.0022,
+   "px": 896,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 20.683300000000003,
+   "x": 1650,
+   "y": 1577,
+   "txt": "cada uma de um *jeito*",
+   "centro": true,
+   "tam": 88,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.933300000000003,
+   "x": 1650,
+   "y": 2012,
+   "src": "i_cabos1.jpg",
+   "w": 820,
+   "prop": 1.5,
+   "rot": 1.5,
+   "leg": "suas integrações, antes",
+   "tl": 34,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 21.233,
+   "x": 1470,
+   "y": 2467,
+   "src": "usb31",
+   "w": 560,
+   "prop": 2.3531,
+   "px": 953,
+   "rot": -5
+  },
+  {
+   "tipo": "foto",
+   "t": 22.0,
+   "x": 1950,
+   "y": 2517,
+   "src": "pend",
+   "w": 330,
+   "prop": 1.436,
+   "px": 1100,
+   "rot": 6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.433300000000003,
+   "x": 1650,
+   "y": 2697,
+   "txt": "imagem ilustrativa",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 22.616,
+   "x": 590,
+   "y": 1557,
+   "txt": "MCP = *tomada*\npadrão",
+   "centro": true,
+   "tam": 96,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 22.816,
+   "x": 210,
+   "y": 1807,
+   "valor": 2024,
+   "tam": 100,
+   "cor": "azul",
+   "d": 0.3,
+   "de": 2014,
+   "semSep": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.549,
+   "x": 720,
+   "y": 2067,
+   "src": "p_fast.jpg",
+   "w": 640,
+   "prop": 1.206,
+   "rot": -1.5,
+   "leg": "Fast Company Brasil",
+   "tl": 32,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "foto",
+   "t": 25.604,
+   "x": 390,
+   "y": 2527,
+   "src": "usbc",
+   "w": 520,
+   "prop": 1.7433,
+   "px": 1100,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 27.64,
+   "x": 900,
+   "y": 2437,
+   "txt": "o *USB-C*\nda IA",
+   "centro": true,
+   "tam": 88,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.106,
+   "x": 590,
+   "y": 2672,
+   "txt": "comparação da documentação oficial do MCP",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 29.0166,
+   "x": 590,
+   "y": 2722,
+   "txt": "o *USB* antigo",
+   "centro": true,
+   "tam": 112,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 30.467,
+   "x": 250,
+   "y": 3002,
+   "src": "pend",
+   "w": 290,
+   "prop": 1.436,
+   "px": 1100,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 30.517,
+   "x": 250,
+   "y": 3157,
+   "txt": "1ª: não",
+   "centro": true,
+   "tam": 62,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 30.717,
+   "x": 590,
+   "y": 3002,
+   "src": "pend",
+   "w": 290,
+   "prop": 1.436,
+   "px": 1100,
+   "rot": 172
+  },
+  {
+   "tipo": "texto",
+   "t": 30.767,
+   "x": 590,
+   "y": 3157,
+   "txt": "2ª: não",
+   "centro": true,
+   "tam": 62,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 30.967,
+   "x": 930,
+   "y": 3002,
+   "src": "pend",
+   "w": 290,
+   "prop": 1.436,
+   "px": 1100,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 31.017,
+   "x": 930,
+   "y": 3157,
+   "txt": "*3ª: entrou*",
+   "centro": true,
+   "tam": 58,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 30.867,
+   "x": 470,
+   "y": 3487,
+   "src": "212_vergonha_capitao_pensativo",
+   "w": 600,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 17,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "a 1ª estava certa"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 32.722,
+   "x": 870,
+   "y": 3722,
+   "txt": "MILAGRE",
+   "tam": 70,
+   "rot": -6
+  },
+  {
+   "tipo": "foto",
+   "t": 32.322,
+   "x": 920,
+   "y": 3432,
+   "src": "usb31",
+   "w": 300,
+   "prop": 2.3531,
+   "px": 953,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 33.4833,
+   "x": 1650,
+   "y": 2722,
+   "txt": "SKILL = *receita*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 33.7333,
+   "x": 1650,
+   "y": 3157,
+   "src": "i_receita.jpg",
+   "w": 690,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "cartao",
+   "t": 34.992,
+   "x": 1710,
+   "y": 3612,
+   "w": 680,
+   "pad": 30,
+   "tam": 44,
+   "titulo": "pasta: bolo-de-cenoura",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "1. leia o pedido",
+    "2. siga os passos",
+    "3. não invente moda"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "t": 35.342,
+   "x": 1310,
+   "y": 3752,
+   "src": "gavetas",
+   "w": 290,
+   "prop": 1.7173,
+   "px": 881,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.442,
+   "x": 1950,
+   "y": 3817,
+   "txt": "exemplo nosso",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 37.241,
+   "x": 2710,
+   "y": 2722,
+   "txt": "manual de *airfryer*",
+   "centro": true,
+   "tam": 92,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.441,
+   "x": 2650,
+   "y": 3117,
+   "src": "i_airfryer.jpg",
+   "w": 630,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "o que você já sabe fazer",
+   "tl": 34,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.691,
+   "x": 2450,
+   "y": 3582,
+   "src": "i_utensil.jpg",
+   "w": 450,
+   "prop": 1.5126,
+   "rot": -3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 39.0,
+   "x": 3000,
+   "y": 3472,
+   "txt": "LIDO",
+   "tam": 110,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 39.25,
+   "x": 2980,
+   "y": 3612,
+   "txt": "(por uma máquina)",
+   "centro": true,
+   "tam": 50,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 37.841,
+   "x": 2710,
+   "y": 3817,
+   "txt": "Skills: padrão aberto doado em outubro de 2026",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 39.45,
+   "x": 2710,
+   "y": 3867,
+   "txt": "PLUGIN = *kit*",
+   "centro": true,
+   "tam": 112,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 39.7,
+   "x": 2710,
+   "y": 4227,
+   "src": "kit3",
+   "w": 720,
+   "prop": 1.8952,
+   "px": 940,
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.587,
+   "x": 2405,
+   "y": 4027,
+   "txt": "receita",
+   "tam": 46,
+   "rot": -3
+  },
+  {
+   "tipo": "linha",
+   "t": 40.787,
+   "x": 2405,
+   "y": 4072,
+   "pts": [
+    [
+     2405,
+     4072
+    ],
+    [
+     2557.5,
+     4177
+    ]
+   ],
+   "cor": "azul",
+   "lw": 11,
+   "seta": true,
+   "d": 0.2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.12,
+   "x": 2685,
+   "y": 4027,
+   "txt": "tomada",
+   "tam": 46,
+   "rot": -3
+  },
+  {
+   "tipo": "linha",
+   "t": 41.32,
+   "x": 2685,
+   "y": 4072,
+   "pts": [
+    [
+     2685,
+     4072
+    ],
+    [
+     2697.5,
+     4177
+    ]
+   ],
+   "cor": "azul",
+   "lw": 11,
+   "seta": true,
+   "d": 0.2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.62,
+   "x": 3000,
+   "y": 4027,
+   "txt": "ferramenta",
+   "tam": 46,
+   "rot": 3
+  },
+  {
+   "tipo": "linha",
+   "t": 41.82,
+   "x": 3000,
+   "y": 4072,
+   "pts": [
+    [
+     3000,
+     4072
+    ],
+    [
+     2855.0,
+     4177
+    ]
+   ],
+   "cor": "azul",
+   "lw": 11,
+   "seta": true,
+   "d": 0.2
+  },
+  {
+   "tipo": "impresso",
+   "t": 42.553,
+   "x": 2710,
+   "y": 4552,
+   "src": "p_plug.jpg",
+   "w": 640,
+   "prop": 2.4211,
+   "rot": 1,
+   "leg": "documentação do Claude Code",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 44.594,
+   "x": 2500,
+   "y": 4837,
+   "src": "parafuso",
+   "w": 430,
+   "prop": 1.4,
+   "px": 756,
+   "rot": -3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 45.861,
+   "x": 2950,
+   "y": 4827,
+   "txt": "SOBROU: 0",
+   "tam": 66,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.311,
+   "x": 2710,
+   "y": 4962,
+   "txt": "vale no Claude Code; em outros produtos, o nome muda",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 46.883300000000006,
+   "x": 1650,
+   "y": 3867,
+   "txt": "resumo da *cozinha*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 47.946,
+   "x": 1280,
+   "y": 4107,
+   "src": "sino2",
+   "w": 170,
+   "prop": 0.9142,
+   "px": 639,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 47.946,
+   "x": 1565,
+   "y": 4062,
+   "txt": "*API*",
+   "centro": true,
+   "tam": 78,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 48.312,
+   "x": 1940,
+   "y": 4067,
+   "txt": "conecta",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "linha",
+   "t": 48.146,
+   "x": 1170,
+   "y": 4229,
+   "pts": [
+    [
+     1170,
+     4229
+    ],
+    [
+     2130,
+     4229
+    ]
+   ],
+   "lw": 5,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 48.994,
+   "x": 1280,
+   "y": 4352,
+   "src": "usbc",
+   "w": 230,
+   "prop": 1.7433,
+   "px": 1100,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 48.994,
+   "x": 1565,
+   "y": 4307,
+   "txt": "*MCP*",
+   "centro": true,
+   "tam": 78,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 49.594,
+   "x": 1940,
+   "y": 4312,
+   "txt": "padroniza",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "linha",
+   "t": 49.194,
+   "x": 1170,
+   "y": 4474,
+   "pts": [
+    [
+     1170,
+     4474
+    ],
+    [
+     2130,
+     4474
+    ]
+   ],
+   "lw": 5,
+   "d": 0.3
+  },
+  {
+   "tipo": "impresso",
+   "t": 50.522,
+   "x": 1280,
+   "y": 4597,
+   "src": "i_receita.jpg",
+   "w": 220,
+   "prop": 1.3333,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 50.522,
+   "x": 1565,
+   "y": 4552,
+   "txt": "*SKILL*",
+   "centro": true,
+   "tam": 78,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 50.789,
+   "x": 1940,
+   "y": 4557,
+   "txt": "ensina",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "linha",
+   "t": 50.722,
+   "x": 1170,
+   "y": 4719,
+   "pts": [
+    [
+     1170,
+     4719
+    ],
+    [
+     2130,
+     4719
+    ]
+   ],
+   "lw": 5,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 51.467,
+   "x": 1280,
+   "y": 4842,
+   "src": "kit3",
+   "w": 250,
+   "prop": 1.8952,
+   "px": 940,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 51.467,
+   "x": 1565,
+   "y": 4797,
+   "txt": "*PLUGIN*",
+   "centro": true,
+   "tam": 78,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 51.867,
+   "x": 1940,
+   "y": 4802,
+   "txt": "empacota",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 49.894,
+   "x": 1650,
+   "y": 4962,
+   "txt": "MCP é da Linux Foundation desde dezembro de 2025",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 52.75330000000001,
+   "x": 590,
+   "y": 3867,
+   "txt": "agora *pode*",
+   "centro": true,
+   "tam": 116,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.93330000000001,
+   "x": 590,
+   "y": 4282,
+   "src": "i_reun1.jpg",
+   "w": 760,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "gif",
+   "t": 53.366,
+   "x": 370,
+   "y": 4777,
+   "src": "189_rindo_bigode_sorriso_de_lado",
+   "w": 420,
+   "gw": 332,
+   "gh": 328,
+   "prop": 1.0122,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "balao",
+   "t": 53.766,
+   "x": 840,
+   "y": 4657,
+   "txt": "depende: é API\nou é MCP?",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 55.0,
+   "x": 840,
+   "y": 4877,
+   "txt": "COM CAUSA",
+   "tam": 70,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 55.633300000000006,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "4 nomes, 1 *cozinha*",
+   "centro": true,
+   "tam": 210,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "API, MCP, skill e plugin. Quatro palavras que fazem a reunião inteira balançar a cabeça, e ninguém perguntar.",
+   "blocos": [],
+   "duracao": 6.8333
+  },
+  {
+   "fala": "Imagina a inteligência artificial como um chef genial, trancado numa sala vazia. Sabe tudo e não alcança nem o sal.",
+   "blocos": [],
+   "duracao": 6.5
+  },
+  {
+   "fala": "API é a janelinha por onde um programa faz pedido pro outro. Pediu errado? Volta um erro 400, que é o jeito educado de dizer: você tá maluco?",
+   "blocos": [],
+   "duracao": 7.3
+  },
+  {
+   "fala": "Só que cada janelinha tinha um formato. Em 2024 a Anthropic criou o MCP, uma tomada padrão. A documentação compara com o USB-C.",
+   "blocos": [],
+   "duracao": 8.3333
+  },
+  {
+   "fala": "Quem viveu o USB antigo, virando três vezes até entrar, entende o milagre.",
+   "blocos": [],
+   "duracao": 4.4667
+  },
+  {
+   "fala": "Skill é a receita. Uma pasta de instruções que ela só abre quando precisa. Tipo manual de airfryer, só que alguém lê.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "Plugin é o kit: receita, tomada e ferramenta no mesmo pacote. Instalou, usou. O primeiro kit da história que não sobra parafuso.",
+   "blocos": [],
+   "duracao": 7.4333
+  },
+  {
+   "fala": "Resumo da cozinha: API conecta, MCP padroniza, skill ensina, plugin empacota.",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Agora pode balançar a cabeça com conhecimento de causa.",
+   "blocos": [],
+   "duracao": 2.9
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.4333
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.27,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 1.01,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 1.735,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.402,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.847,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 5.213,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 5.85,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 7.353,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.653,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.731,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.879,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 12.299,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.12,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.32,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.434,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.869,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 19.886,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 18.222,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.153,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.653,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.769,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.824,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.326,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.687,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.937,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.187,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.067,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 32.802,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 32.542,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.953,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.562,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.662,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.661,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.911,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.08,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 38.061,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.92,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.807,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.34,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.84,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.773,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.814,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.941,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 43.531,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 48.166,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 49.214,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 50.742,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 51.687,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 50.114,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 53.153,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 53.566,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 53.866,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 55.08,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 59.533,
+ "sfx": "assets/sfx.flac"
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "vikunja-tarefas",
+ "repo": "go-vikunja/vikunja",
+ "site": "https://vikunja.io",
+ "titulo": "Gerenciador de tarefas só seu",
+ "nome": "Vikunja",
+ "carimbo": "ORGANIZE",
+ "link": "https://github.com/go-vikunja/vikunja",
+ "destaques": "tarefas grátis kanban seis mil Vikunja",
+ "pronuncia": "Vikunja=Vikúnja; kanban=kã-bã; Trello=Trélo; Todoist=Tudúist; GitHub=Guít rãb",
+ "falas": [
+  "Sua lista de tarefas virou uma bagunça de apps? Esse gerenciador grátis fica no seu controle.",
+  "O Vikunja organiza tarefas pessoais e de trabalho: listas, quadro kanban, calendário e linha do tempo.",
+  "Você cria projetos, define prazo e divide com a equipe. E roda no seu próprio servidor, com seus dados.",
+  "É código aberto, licença AGPL, e tem mais de seis mil estrelas no GitHub. Uma alternativa ao Trello e ao Todoist.",
+  "Quantos apps de tarefa você usa hoje? Comenta VIKUNJA que eu te envio o link no direct."
+ ],
+ "a": [
+  [
+   "tarefas",
+   "bagunca",
+   "gratis",
+   "apps"
+  ],
+  [
+   "tarefas",
+   "kanban"
+  ],
+  [
+   "servidor",
+   "cria"
+  ],
+  [
+   "estrelas",
+   "trello"
+  ],
+  [
+   "hoje",
+   "vikunja"
+  ]
+ ],
+ "f": [
+  [
+   "projetos",
+   "relogio",
+   "projetos"
+  ],
+  [
+   "prazo",
+   "multidao",
+   "prazo"
+  ],
+  [
+   "equipe",
+   "bandeira",
+   "equipe"
+  ]
+ ],
+ "t": [
+  "*tarefas* em ordem",
+  "o *Vikunja*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "m": [
+  "229_trabalho_trabalhadores_nos_trilhos",
+  "232_trabalho_erros_aconteceram",
+  "230_trabalho_boneco_sinal_de_ok",
+  "211_vergonha_mao_na_testa"
+ ],
+ "mt": [
+  "finjo organizar",
+  "segunda-feira",
+  "combinado",
+  "quantos apps?"
+ ],
+ "serve": "tarefas, kanban e\n*calendário*",
+ "chave": "grátis · no seu servidor",
+ "licenca": "AGPL · código aberto",
+ "chave_cta": "VIKUNJA",
+ "pergunta": "quantos apps\nvocê *usa*?",
+ "revela": "tudo *em ordem*",
+ "legenda": "Sua lista de tarefas virou uma bagunça de apps? O Vikunja organiza tarefas pessoais e de trabalho com listas, kanban e calendário, e roda no seu próprio servidor. Código aberto, com mais de 6 mil estrelas no GitHub.\n\nQuantos apps de tarefa você usa hoje? Comenta VIKUNJA que eu te envio o link no direct.\n\n#vikunja #produtividade #opensource #tarefas #tecnologia",
+ "estrelas": 6312,
+ "forks": 903,
+ "ano": "2018"
+}

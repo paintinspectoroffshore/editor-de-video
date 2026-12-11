@@ -1,0 +1,1422 @@
+{
+ "titulo": "Por que a inteligência artificial inventa informações?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 902,
+   "z": 1.12,
+   "r": -1
+  },
+  {
+   "t": 2.052,
+   "d": 1.0,
+   "x": 590,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 3.333,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 5.199,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 7.6,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.298,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 9.9,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 13.194,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2077,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 15.8,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 18.487,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.433,
+   "d": 0.85,
+   "x": 590,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 22.448,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 23.299,
+   "d": 0.7,
+   "x": 1650,
+   "y": 3282,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 25.8,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3222,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 27.814,
+   "d": 0.7,
+   "x": 2710,
+   "y": 4387,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4367,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 31.792,
+   "d": 0.6,
+   "x": 590,
+   "y": 4397,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 33.133399999999995,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 452,
+   "txt": "6 PROCESSOS\n*FANTASMAS*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 900,
+   "y": 792,
+   "src": "martelo",
+   "w": 320,
+   "prop": 1.1273,
+   "px": 664,
+   "rot": 4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.2,
+   "x": 360,
+   "y": 802,
+   "txt": "advogado · Nova York · 2023",
+   "tam": 34,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "caixa",
+   "t": 0.3,
+   "x": 175.0,
+   "y": 937.0,
+   "w": 250,
+   "h": 190,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 0.35,
+   "x": 300,
+   "y": 982,
+   "txt": "processo 1",
+   "centro": true,
+   "tam": 40,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.252,
+   "x": 300,
+   "y": 1062,
+   "txt": "NÃO EXISTE",
+   "tam": 38,
+   "rot": -8
+  },
+  {
+   "tipo": "caixa",
+   "t": 0.4,
+   "x": 465.0,
+   "y": 937.0,
+   "w": 250,
+   "h": 190,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 0.44999999999999996,
+   "x": 590,
+   "y": 982,
+   "txt": "processo 2",
+   "centro": true,
+   "tam": 40,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.3419999999999996,
+   "x": 590,
+   "y": 1062,
+   "txt": "NÃO EXISTE",
+   "tam": 38,
+   "rot": 6
+  },
+  {
+   "tipo": "caixa",
+   "t": 0.5,
+   "x": 755.0,
+   "y": 937.0,
+   "w": 250,
+   "h": 190,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 0.55,
+   "x": 880,
+   "y": 982,
+   "txt": "processo 3",
+   "centro": true,
+   "tam": 40,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.432,
+   "x": 880,
+   "y": 1062,
+   "txt": "NÃO EXISTE",
+   "tam": 38,
+   "rot": -4
+  },
+  {
+   "tipo": "caixa",
+   "t": 0.6000000000000001,
+   "x": 175.0,
+   "y": 1197.0,
+   "w": 250,
+   "h": 190,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 0.65,
+   "x": 300,
+   "y": 1242,
+   "txt": "processo 4",
+   "centro": true,
+   "tam": 40,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.522,
+   "x": 300,
+   "y": 1322,
+   "txt": "NÃO EXISTE",
+   "tam": 38,
+   "rot": 7
+  },
+  {
+   "tipo": "caixa",
+   "t": 0.7,
+   "x": 465.0,
+   "y": 1197.0,
+   "w": 250,
+   "h": 190,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 0.75,
+   "x": 590,
+   "y": 1242,
+   "txt": "processo 5",
+   "centro": true,
+   "tam": 40,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.6119999999999997,
+   "x": 590,
+   "y": 1322,
+   "txt": "NÃO EXISTE",
+   "tam": 38,
+   "rot": -6
+  },
+  {
+   "tipo": "caixa",
+   "t": 0.8,
+   "x": 755.0,
+   "y": 1197.0,
+   "w": 250,
+   "h": 190,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 0.85,
+   "x": 880,
+   "y": 1242,
+   "txt": "processo 6",
+   "centro": true,
+   "tam": 40,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.702,
+   "x": 880,
+   "y": 1322,
+   "txt": "NÃO EXISTE",
+   "tam": 38,
+   "rot": 5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.5,
+   "x": 590,
+   "y": 1552,
+   "txt": "caso Mata contra Avianca, 2023",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 3.3832999999999998,
+   "x": 1530,
+   "y": 432,
+   "txt": "quem *inventou*?",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.6833,
+   "x": 1450,
+   "y": 792,
+   "src": "p_olhar1.jpg",
+   "w": 560,
+   "prop": 1.7108,
+   "rot": -2,
+   "leg": "Olhar Digital, 27/05/2023",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.277,
+   "x": 1980,
+   "y": 612,
+   "txt": "ChatGPT",
+   "centro": true,
+   "tam": 84,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "conversa",
+   "t": 5.015,
+   "x": 1760,
+   "y": 1272,
+   "nome": "ChatGPT",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "esses casos são reais?",
+     "t": 5.399
+    },
+    {
+     "de": "ele",
+     "txt": "sim, são reais!",
+     "t": 7.301
+    }
+   ],
+   "w": 680,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.091,
+   "x": 1400,
+   "y": 1022,
+   "txt": "ele conferiu com a IA",
+   "tam": 36,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 7.6499999999999995,
+   "x": 2510,
+   "y": 432,
+   "txt": "*resultado*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.949999999999999,
+   "x": 2480,
+   "y": 1122,
+   "src": "p_olhar2.jpg",
+   "w": 440,
+   "prop": 0.8606,
+   "rot": -2,
+   "leg": "Olhar Digital, 14/07/2023",
+   "tl": 28
+  },
+  {
+   "tipo": "numero",
+   "t": 8.544,
+   "x": 2910,
+   "y": 662,
+   "valor": 5,
+   "pre": "US$ ",
+   "suf": " mil",
+   "tam": 110,
+   "cor": "vermelho",
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 9.298,
+   "x": 2910,
+   "y": 792,
+   "txt": "de multa",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.498,
+   "x": 2910,
+   "y": 922,
+   "txt": "SEGUNDO A IMPRENSA",
+   "tam": 38,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 8.252,
+   "x": 2990,
+   "y": 1232,
+   "src": "002_reacao_steve_olhar_triste",
+   "w": 340,
+   "gw": 256,
+   "gh": 292,
+   "prop": 0.8767,
+   "n": 14,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.2,
+   "x": 2710,
+   "y": 1552,
+   "txt": "multa: relato da imprensa · decisão original não conferida",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 9.95,
+   "x": 2650,
+   "y": 1577,
+   "txt": "por que *inventa*?",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 10.249999999999998,
+   "x": 2380,
+   "y": 2107,
+   "src": "robo",
+   "w": 300,
+   "prop": 0.6581,
+   "px": 566,
+   "rot": -3
+  },
+  {
+   "tipo": "balao",
+   "t": 10.923,
+   "x": 2410,
+   "y": 1807,
+   "txt": "eu? inventar?",
+   "tam": 50,
+   "rabo": "30%"
+  },
+  {
+   "tipo": "cartao",
+   "t": 11.756,
+   "x": 2900,
+   "y": 1987,
+   "w": 600,
+   "pad": 30,
+   "tam": 40,
+   "titulo": "OpenAI, 05/09/2025",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "“Por que os modelos de",
+    "linguagem alucinam”",
+    "",
+    "texto da própria empresa"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 12.51,
+   "x": 2900,
+   "y": 2337,
+   "txt": "o *próprio* erro",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.81,
+   "x": 2710,
+   "y": 2697,
+   "txt": "relato da própria OpenAI (site em pt-BR)",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 13.194,
+   "x": 1570,
+   "y": 1577,
+   "txt": "aluno na *prova*",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.94,
+   "x": 1590,
+   "y": 2537,
+   "txt": "múltipla escolha",
+   "tam": 50,
+   "rot": 3,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.394,
+   "x": 1590,
+   "y": 1877,
+   "txt": "1.   A    B    C    D",
+   "centro": true,
+   "tam": 82,
+   "vel": 60
+  },
+  {
+   "tipo": "elipse",
+   "t": 14.878,
+   "x": 1502,
+   "y": 1925,
+   "rx": 48,
+   "ry": 50,
+   "lw": 8,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 13.514,
+   "x": 1590,
+   "y": 2027,
+   "txt": "2.   A    B    C    D",
+   "centro": true,
+   "tam": 82,
+   "vel": 60
+  },
+  {
+   "tipo": "elipse",
+   "t": 14.998,
+   "x": 1747,
+   "y": 2075,
+   "rx": 48,
+   "ry": 50,
+   "lw": 8,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 13.634,
+   "x": 1590,
+   "y": 2177,
+   "txt": "3.   A    B    C    D",
+   "centro": true,
+   "tam": 82,
+   "vel": 60
+  },
+  {
+   "tipo": "elipse",
+   "t": 15.118,
+   "x": 1642,
+   "y": 2225,
+   "rx": 48,
+   "ry": 50,
+   "lw": 8,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 13.754,
+   "x": 1590,
+   "y": 2327,
+   "txt": "4.   A    B    C    D",
+   "centro": true,
+   "tam": 82,
+   "vel": 60
+  },
+  {
+   "tipo": "elipse",
+   "t": 15.238,
+   "x": 1887,
+   "y": 2375,
+   "rx": 48,
+   "ry": 50,
+   "lw": 8,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 15.278,
+   "x": 2050,
+   "y": 2257,
+   "txt": "?",
+   "centro": true,
+   "tam": 200,
+   "cor": "vermelho",
+   "vel": 10
+  },
+  {
+   "tipo": "texto",
+   "t": 15.85,
+   "x": 530,
+   "y": 1577,
+   "txt": "o *placar* da prova",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "caixa",
+   "t": 16.15,
+   "x": 200.0,
+   "y": 1777.0,
+   "w": 340,
+   "h": 260,
+   "lw": 8,
+   "hach": "#1f4fc4",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 16.2,
+   "x": 370,
+   "y": 1727,
+   "txt": "chute",
+   "centro": true,
+   "tam": 70,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 16.785,
+   "x": 370,
+   "y": 1897,
+   "txt": "+1",
+   "centro": true,
+   "tam": 120,
+   "cor": "azul",
+   "vel": 10
+  },
+  {
+   "tipo": "caixa",
+   "t": 17.238,
+   "x": 640.0,
+   "y": 1777.0,
+   "w": 340,
+   "h": 260,
+   "lw": 8,
+   "hach": "#b9b6ae",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 17.338,
+   "x": 810,
+   "y": 1727,
+   "txt": "“não sei”",
+   "centro": true,
+   "tam": 64,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 18.115,
+   "x": 810,
+   "y": 1897,
+   "txt": "0",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho",
+   "vel": 10
+  },
+  {
+   "tipo": "texto",
+   "t": 18.687,
+   "x": 590,
+   "y": 2157,
+   "txt": "ela chuta, com *confiança*",
+   "centro": true,
+   "tam": 66,
+   "vel": 36
+  },
+  {
+   "tipo": "gif",
+   "t": 19.612,
+   "x": 590,
+   "y": 2467,
+   "src": "046_bicho_caes_jogando_poker",
+   "w": 420,
+   "gw": 426,
+   "gh": 306,
+   "prop": 1.3922,
+   "n": 1,
+   "cols": 1,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 20.4833,
+   "x": 590,
+   "y": 2722,
+   "txt": "e o *aniversário*?",
+   "centro": true,
+   "tam": 90,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.7833,
+   "x": 340,
+   "y": 3152,
+   "src": "i_bolo.jpg",
+   "w": 400,
+   "prop": 0.667,
+   "rot": -3,
+   "leg": "qual é o meu?",
+   "tl": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 21.91,
+   "x": 840,
+   "y": 2952,
+   "txt": "1 em",
+   "centro": true,
+   "tam": 100,
+   "vel": 20
+  },
+  {
+   "tipo": "numero",
+   "t": 22.148,
+   "x": 840,
+   "y": 3092,
+   "valor": 365,
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.648,
+   "x": 810,
+   "y": 3292,
+   "txt": "chance de acertar no chute",
+   "tam": 34,
+   "rot": 2
+  },
+  {
+   "tipo": "gif",
+   "t": 21.002,
+   "x": 850,
+   "y": 3562,
+   "src": "112_engracado_rato_sorrindo",
+   "w": 340,
+   "gw": 377,
+   "gh": 380,
+   "prop": 0.9921,
+   "n": 17,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.0333,
+   "x": 590,
+   "y": 3842,
+   "txt": "exemplo da própria OpenAI",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 23.299,
+   "x": 1650,
+   "y": 2722,
+   "txt": "e mesmo assim *ganha*",
+   "centro": true,
+   "tam": 90,
+   "vel": 34
+  },
+  {
+   "tipo": "caixa",
+   "t": 23.599,
+   "x": 1330.0,
+   "y": 3222.0,
+   "w": 240,
+   "h": 420,
+   "lw": 8,
+   "hach": "#1f4fc4",
+   "d": 0.5
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.141,
+   "x": 1730.0,
+   "y": 3602.0,
+   "w": 240,
+   "h": 40,
+   "lw": 8,
+   "hach": "#b9b6ae",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 23.698999999999998,
+   "x": 1450,
+   "y": 3722,
+   "txt": "chutou",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 25.341,
+   "x": 1850,
+   "y": 3722,
+   "txt": "calado",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 24.207,
+   "x": 1450,
+   "y": 3132,
+   "txt": "+1",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul",
+   "vel": 10
+  },
+  {
+   "tipo": "texto",
+   "t": 25.441,
+   "x": 1850,
+   "y": 3502,
+   "txt": "0",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho",
+   "vel": 10
+  },
+  {
+   "tipo": "linha",
+   "t": 24.007,
+   "x": 1190,
+   "y": 3647,
+   "pts": [
+    [
+     1190,
+     3647
+    ],
+    [
+     2110,
+     3647
+    ]
+   ],
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 25.849999999999998,
+   "x": 2710,
+   "y": 2722,
+   "txt": "como se *proteger*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 26.15,
+   "x": 2960,
+   "y": 3542,
+   "src": "i_lupa.jpg",
+   "w": 300,
+   "prop": 0.9111,
+   "rot": 4,
+   "leg": "confira",
+   "tl": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 26.769,
+   "x": 2590,
+   "y": 2982,
+   "txt": "1. peça a *fonte*",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 27.437,
+   "x": 2590,
+   "y": 3172,
+   "txt": "2. abra o *link*",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "xis",
+   "t": 28.037,
+   "x": 2280,
+   "y": 3402,
+   "s": 80,
+   "lw": 10,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 28.037,
+   "x": 2560,
+   "y": 3402,
+   "txt": "link quebrado = inventado",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 27.814,
+   "x": 2590,
+   "y": 3867,
+   "txt": "3. escreva *isto*:",
+   "centro": true,
+   "tam": 90,
+   "vel": 34
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.114,
+   "x": 2280.0,
+   "y": 4067.0,
+   "w": 860,
+   "h": 400,
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 28.524,
+   "x": 2710,
+   "y": 4257,
+   "txt": "“se não souber,\ndiga que *não sabe*”",
+   "centro": true,
+   "tam": 86,
+   "vel": 40
+  },
+  {
+   "tipo": "balao",
+   "t": 29.845,
+   "x": 2960,
+   "y": 4627,
+   "txt": "ok, não sei!",
+   "tam": 56,
+   "rabo": "30%"
+  },
+  {
+   "tipo": "gif",
+   "t": 29.645,
+   "x": 2450,
+   "y": 4727,
+   "src": "011_reacao_dedo_negando_neon",
+   "w": 320,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 19,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.045,
+   "x": 2710,
+   "y": 4987,
+   "txt": "cole no fim da sua pergunta",
+   "tam": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 30.2167,
+   "x": 1650,
+   "y": 3867,
+   "txt": "ótima *estagiária*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 30.5167,
+   "x": 1450,
+   "y": 4377,
+   "src": "robo",
+   "w": 280,
+   "prop": 0.6581,
+   "px": 566,
+   "rot": 3,
+   "esp": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 31.313,
+   "x": 1450,
+   "y": 4757,
+   "txt": "crachá: ESTAGIÁRIA",
+   "tam": 50,
+   "rot": -4,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "balao",
+   "t": 30.967,
+   "x": 1870,
+   "y": 4127,
+   "txt": "já terminei!",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "texto",
+   "t": 31.707,
+   "x": 1870,
+   "y": 4477,
+   "txt": "rápida, *mas*…",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "texto",
+   "t": 31.792,
+   "x": 590,
+   "y": 3867,
+   "txt": "a gente *confere*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 32.092,
+   "x": 590,
+   "y": 4277,
+   "src": "007_reacao_olhar_desconfiado",
+   "w": 440,
+   "gw": 380,
+   "gh": 377,
+   "prop": 1.008,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "carimbo",
+   "t": 32.892,
+   "x": 590,
+   "y": 4727,
+   "txt": "CONFERIDO",
+   "tam": 110,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 33.233399999999996,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "ela *chuta*.\nvocê *confere*.",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Um advogado levou seis processos pro juiz. Nenhum existia.",
+   "blocos": [],
+   "duracao": 3.3333
+  },
+  {
+   "fala": "Quem inventou foi o ChatGPT. Ele ainda perguntou se eram reais. Resposta: são sim.",
+   "blocos": [],
+   "duracao": 4.2667
+  },
+  {
+   "fala": "Resultado: multa de 5 mil dólares.",
+   "blocos": [],
+   "duracao": 2.3
+  },
+  {
+   "fala": "Mas por que a máquina inventa? A própria OpenAI explicou: ela foi treinada como aluno em prova de múltipla escolha.",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Chutar pode valer ponto. \"Não sei\" vale zero. Então ela chuta, com toda a confiança.",
+   "blocos": [],
+   "duracao": 4.6333
+  },
+  {
+   "fala": "Chutar um aniversário acerta 1 em 365. Mesmo assim, no placar, ganha de ficar calado.",
+   "blocos": [],
+   "duracao": 5.3667
+  },
+  {
+   "fala": "Como se proteger: peça a fonte, abra o link e escreva \"se não souber, diga que não sabe\".",
+   "blocos": [],
+   "duracao": 4.3667
+  },
+  {
+   "fala": "A máquina é ótima estagiária. Mas estagiário a gente confere.",
+   "blocos": [],
+   "duracao": 3.0667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.332,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.422,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.512,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.602,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.692,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.782,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 0.72,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 3.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 5.235,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 5.399,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.301,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.311,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.17,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.578,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 8.452,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 8.42,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.023,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 13.03,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.16,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.812,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 21.003,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.868,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.202,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 21.253,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 26.37,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.945,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 29.845,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 30.265,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.737,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.533,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.067,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 32.292,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 32.972,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 36.641,
+ "sfx": "assets/sfx.flac"
+}

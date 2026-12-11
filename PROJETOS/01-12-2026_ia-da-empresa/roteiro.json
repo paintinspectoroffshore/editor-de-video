@@ -1,0 +1,1030 @@
+{
+ "titulo": "Como criar uma IA que conhece toda a sua empresa?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "RAG": "rég",
+  "NotebookLM": "nôutibuk éle ême",
+  "Gemini Notebook": "Gêminai Nôutibuk",
+  "PDF": "pê dê éfe"
+ },
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 902,
+   "z": 1.12,
+   "r": -1
+  },
+  {
+   "t": 0.941,
+   "d": 1.0,
+   "x": 590,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 3.071,
+   "d": 0.6,
+   "x": 1650,
+   "y": 972,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 4.5,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 5.894,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 7.933,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.845,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2117,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 12.3,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 14.842,
+   "d": 0.85,
+   "x": 590,
+   "y": 2207,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 16.733,
+   "d": 0.85,
+   "x": 590,
+   "y": 3222,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 19.833,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3262,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 22.133,
+   "d": 0.5,
+   "x": 2710,
+   "y": 3242,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 23.6,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4347,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 25.716,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4497,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 29.033,
+   "d": 0.6,
+   "x": 1650,
+   "y": 4407,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 31.599999999999994,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 472,
+   "txt": "*NÃO* TREINE\nA SUA IA",
+   "centro": true,
+   "tam": 108
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 550,
+   "y": 997,
+   "src": "pastas.jpg",
+   "w": 540,
+   "prop": 1.4163,
+   "rot": -2,
+   "leg": "sua empresa inteira",
+   "tl": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.3,
+   "x": 460,
+   "y": 1292,
+   "txt": "TREINAR IA",
+   "tam": 84,
+   "rot": -6
+  },
+  {
+   "tipo": "linha",
+   "t": 1.979,
+   "x": 150,
+   "y": 1352,
+   "pts": [
+    [
+     150,
+     1352
+    ],
+    [
+     710,
+     1232
+    ]
+   ],
+   "lw": 18,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "gif",
+   "t": 0.941,
+   "x": 890,
+   "y": 1332,
+   "src": "029_reacao_homem_desconfiado",
+   "w": 300,
+   "gw": 380,
+   "gh": 212,
+   "prop": 1.7925,
+   "n": 27,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 3.071,
+   "x": 1650,
+   "y": 432,
+   "txt": "dê uma *BIBLIOTECA*",
+   "centro": true,
+   "tam": 88,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.321,
+   "x": 1650,
+   "y": 932,
+   "src": "biblioteca.jpg",
+   "w": 820,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "ela consulta, não decora",
+   "tl": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.891,
+   "x": 1890,
+   "y": 1412,
+   "txt": "ISSO SIM",
+   "tam": 70,
+   "rot": -7
+  },
+  {
+   "tipo": "texto",
+   "t": 4.55,
+   "x": 2710,
+   "y": 432,
+   "txt": "o nome: *RAG*",
+   "centro": true,
+   "tam": 110,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.85,
+   "x": 2560,
+   "y": 882,
+   "src": "p_rag.jpg",
+   "w": 600,
+   "prop": 1.1731,
+   "rot": -2,
+   "leg": "Olhar Digital, 11/09/2024",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 5.944,
+   "x": 2910,
+   "y": 1292,
+   "txt": "1. *consulta*",
+   "centro": true,
+   "tam": 76,
+   "cor": "azul",
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 7.024,
+   "x": 2910,
+   "y": 1402,
+   "txt": "2. *responde*",
+   "centro": true,
+   "tam": 76,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 6.482,
+   "x": 2440,
+   "y": 1392,
+   "src": "lupa",
+   "w": 340,
+   "prop": 0.7897,
+   "px": 323,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.118,
+   "x": 2710,
+   "y": 1532,
+   "txt": "geração aumentada de recuperação",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 7.9833,
+   "x": 2710,
+   "y": 1577,
+   "txt": "*1.* junta TUDO",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 8.2333,
+   "x": 2440,
+   "y": 2087,
+   "src": "fichario.jpg",
+   "w": 380,
+   "prop": 0.6644,
+   "rot": -3,
+   "leg": "o arquivo",
+   "tl": 32
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.369,
+   "x": 2930,
+   "y": 1837,
+   "txt": "manual",
+   "tam": 64,
+   "rot": 4,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.712,
+   "x": 2930,
+   "y": 2007,
+   "txt": "tabela de preço",
+   "tam": 58,
+   "rot": -3,
+   "ima": "#2a5bd7"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.545,
+   "x": 2930,
+   "y": 2187,
+   "txt": "aquele PDF…",
+   "tam": 64,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.845,
+   "x": 1650,
+   "y": 1577,
+   "txt": "que *ninguém* abre",
+   "centro": true,
+   "tam": 92,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.045,
+   "x": 1570,
+   "y": 1987,
+   "src": "teia.jpg",
+   "w": 640,
+   "prop": 1.4993,
+   "rot": 2,
+   "leg": "o PDF de 2014",
+   "tl": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 11.478,
+   "x": 1810,
+   "y": 2447,
+   "src": "027_reacao_casal_entediado",
+   "w": 380,
+   "gw": 198,
+   "gh": 112,
+   "prop": 1.7679,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "lendo o manual"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.350000000000001,
+   "x": 590,
+   "y": 1577,
+   "txt": "*2.* corta e indexa",
+   "centro": true,
+   "tam": 94,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.600000000000001,
+   "x": 360,
+   "y": 1917,
+   "src": "tesoura2.jpg",
+   "w": 420,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "pedacinhos (exemplo)",
+   "tl": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.677,
+   "x": 700.0,
+   "y": 1722.0,
+   "w": 300,
+   "h": 110,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 13.727,
+   "x": 850,
+   "y": 1759,
+   "txt": "trecho 1",
+   "centro": true,
+   "tam": 52,
+   "vel": 40
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.796999999999999,
+   "x": 700.0,
+   "y": 1862.0,
+   "w": 300,
+   "h": 110,
+   "lw": 7,
+   "hach": "#9fb7e0",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 13.847,
+   "x": 850,
+   "y": 1899,
+   "txt": "trecho 2",
+   "centro": true,
+   "tam": 52,
+   "vel": 40
+  },
+  {
+   "tipo": "caixa",
+   "t": 13.917,
+   "x": 700.0,
+   "y": 2002.0,
+   "w": 300,
+   "h": 110,
+   "lw": 7,
+   "hach": "#e7a99e",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 13.967,
+   "x": 850,
+   "y": 2039,
+   "txt": "trecho 3",
+   "centro": true,
+   "tam": 52,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 14.842,
+   "x": 590,
+   "y": 2337,
+   "txt": "“preço” = “quanto custa”",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul",
+   "vel": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 15.142,
+   "x": 370,
+   "y": 2487,
+   "txt": "pelo *SENTIDO*",
+   "centro": true,
+   "tam": 72,
+   "vel": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 15.854,
+   "x": 890,
+   "y": 2587,
+   "src": "166_inteligente_dedo_na_testa_cerebros",
+   "w": 300,
+   "gw": 380,
+   "gh": 320,
+   "prop": 1.1875,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 16.7833,
+   "x": 590,
+   "y": 2722,
+   "txt": "*3.* o cliente pergunta",
+   "centro": true,
+   "tam": 80,
+   "vel": 36
+  },
+  {
+   "tipo": "conversa",
+   "t": 17.0333,
+   "x": 590,
+   "y": 3222,
+   "nome": "Cliente",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "aceita Pix?",
+     "t": 18.346
+    },
+    {
+     "de": "eu",
+     "txt": "aceita sim! Está na pág. 4 do manual",
+     "t": 19.236
+    }
+   ],
+   "w": 640
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.2333,
+   "x": 590,
+   "y": 3582,
+   "txt": "conversa ilustrativa",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 19.833,
+   "x": 1650,
+   "y": 2722,
+   "txt": "pega os *trechos*",
+   "centro": true,
+   "tam": 96,
+   "vel": 40
+  },
+  {
+   "tipo": "caixa",
+   "t": 20.032999999999998,
+   "x": 1200.0,
+   "y": 2937.0,
+   "w": 340,
+   "h": 170,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 20.083,
+   "x": 1370,
+   "y": 2997,
+   "txt": "trecho",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 20.477,
+   "x": 1560,
+   "y": 3022,
+   "pts": [
+    [
+     1560,
+     3022
+    ],
+    [
+     1740,
+     3022
+    ]
+   ],
+   "lw": 10,
+   "cor": "vermelho",
+   "d": 0.25
+  },
+  {
+   "tipo": "caixa",
+   "t": 20.577,
+   "x": 1760.0,
+   "y": 2937.0,
+   "w": 320,
+   "h": 170,
+   "lw": 8,
+   "hach": "#e7a99e",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 20.677,
+   "x": 1920,
+   "y": 2992,
+   "txt": "a IA",
+   "centro": true,
+   "tam": 72,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 20.971,
+   "x": 1650,
+   "y": 3262,
+   "txt": "responde com *base* neles",
+   "centro": true,
+   "tam": 70,
+   "vel": 46
+  },
+  {
+   "tipo": "impresso",
+   "t": 21.071,
+   "x": 1650,
+   "y": 3552,
+   "src": "livros.jpg",
+   "w": 460,
+   "prop": 1.4993,
+   "rot": -2,
+   "leg": "nada da cabeça dela",
+   "tl": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 22.153299999999998,
+   "x": 2710,
+   "y": 2722,
+   "txt": "e mostra a *FONTE*",
+   "centro": true,
+   "tam": 92,
+   "vel": 50
+  },
+  {
+   "tipo": "cartao",
+   "t": 22.333299999999998,
+   "x": 2710,
+   "y": 3062,
+   "w": 680,
+   "pad": 34,
+   "tam": 52,
+   "titulo": "de onde tirei",
+   "ct": "azul",
+   "rot": -1,
+   "linhas": [
+    "manual.pdf",
+    "página 4"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.533299999999997,
+   "x": 2710,
+   "y": 3312,
+   "txt": "exemplo ilustrativo",
+   "tam": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 22.4333,
+   "x": 2710,
+   "y": 3572,
+   "src": "009_reacao_loira_analisando",
+   "w": 380,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 23.65,
+   "x": 2710,
+   "y": 3867,
+   "txt": "teste *HOJE*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 24.32,
+   "x": 2980,
+   "y": 4057,
+   "txt": "DE GRAÇA",
+   "tam": 68,
+   "rot": -7
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.95,
+   "x": 2650,
+   "y": 4367,
+   "src": "p_ajuda.jpg",
+   "w": 720,
+   "prop": 1.7,
+   "rot": -1,
+   "leg": "Ajuda do Google",
+   "tl": 32,
+   "ima": "#2a5bd7"
+  },
+  {
+   "tipo": "texto",
+   "t": 25.716,
+   "x": 2710,
+   "y": 4717,
+   "txt": "*Gemini Notebook*",
+   "centro": true,
+   "tam": 92,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 27.273,
+   "x": 2710,
+   "y": 4837,
+   "txt": "(antigo NotebookLM)",
+   "centro": true,
+   "tam": 64,
+   "cor": "azul",
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.109,
+   "x": 2710,
+   "y": 4987,
+   "txt": "grátis: até 50 fontes por caderno · Hora de Codar, 29/07/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 29.083299999999998,
+   "x": 1650,
+   "y": 3867,
+   "txt": "só *CUIDADO*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 29.984,
+   "x": 1470,
+   "y": 4117,
+   "txt": "SECRETO",
+   "tam": 96,
+   "rot": -7
+  },
+  {
+   "tipo": "gif",
+   "t": 30.234,
+   "x": 1710,
+   "y": 4487,
+   "src": "116_engracado_gato_esfregando_as_patas",
+   "w": 420,
+   "gw": 294,
+   "gh": 380,
+   "prop": 0.7737,
+   "n": 36,
+   "cols": 7,
+   "fps": 12,
+   "alfa": false,
+   "base": "salários.xlsx"
+  },
+  {
+   "tipo": "texto",
+   "t": 30.907,
+   "x": 1650,
+   "y": 4877,
+   "txt": "só pra quem *pode ver*",
+   "centro": true,
+   "tam": 76,
+   "vel": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 31.699999999999996,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "não treine: dê uma *biblioteca*.",
+   "centro": true,
+   "tam": 160,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Pra inteligência artificial conhecer sua empresa, você não precisa treinar ela. Precisa dar uma biblioteca.",
+   "blocos": [],
+   "duracao": 4.5
+  },
+  {
+   "fala": "O nome disso é RAG: ela consulta seus documentos antes de responder.",
+   "blocos": [],
+   "duracao": 3.4333
+  },
+  {
+   "fala": "Passo um: junta tudo. Manual, tabela de preço e aquele PDF que ninguém abre.",
+   "blocos": [],
+   "duracao": 4.3667
+  },
+  {
+   "fala": "Passo dois: o sistema corta em pedacinhos e indexa pelo sentido, não pela palavra exata.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Passo três: o cliente pergunta \"aceita Pix?\", o sistema pega os trechos certos e a máquina responde com base neles.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "E ainda mostra de onde tirou.",
+   "blocos": [],
+   "duracao": 1.4667
+  },
+  {
+   "fala": "Quer testar hoje, de graça? Joga seus arquivos no Gemini Notebook, do Google, o antigo NotebookLM, e pergunta.",
+   "blocos": [],
+   "duracao": 5.4333
+  },
+  {
+   "fala": "Só cuidado: documento secreto, só pra quem pode ver.",
+   "blocos": [],
+   "duracao": 2.6667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.4667
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.38,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 1.141,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.541,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.971,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 5.07,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.702,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.338,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.589,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.932,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.765,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.265,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.678,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 12.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.054,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 17.253,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.346,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.236,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.453,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.291,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.753,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.633,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 24.4,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 24.17,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.329,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.064,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 30.434,
+   "arq": "pop.wav",
+   "vol": 0.14
+  }
+ ],
+ "cta": 34.924,
+ "sfx": "assets/sfx.flac"
+}

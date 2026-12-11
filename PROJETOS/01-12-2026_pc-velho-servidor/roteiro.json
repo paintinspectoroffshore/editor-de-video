@@ -1,0 +1,1498 @@
+{
+ "titulo": "PC velho vira servidor de IA",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "EXO Labs": "Écso Lébs",
+  "Ollama": "olâma",
+  "ChatGPT": "Tchét G P T",
+  "SSD": "ésse ésse dê",
+  "Gemma 3": "Djéma três",
+  "Pentium 2": "Pêntium dois"
+ },
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 932,
+   "z": 1.06,
+   "r": -1
+  },
+  {
+   "t": 2.28,
+   "d": 1.0,
+   "x": 590,
+   "y": 1082,
+   "z": 1.06,
+   "r": 0.6
+  },
+  {
+   "t": 3.933,
+   "d": 0.85,
+   "x": 1650,
+   "y": 852,
+   "z": 1.04,
+   "r": 0.6
+  },
+  {
+   "t": 6.446,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1102,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 9.533,
+   "d": 0.85,
+   "x": 2710,
+   "y": 862,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 12.826,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1122,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 14.671,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2017,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 16.16,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2237,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 17.0,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2007,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 18.245,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2267,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 19.491,
+   "d": 0.6,
+   "x": 590,
+   "y": 2027,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 21.717,
+   "d": 0.6,
+   "x": 590,
+   "y": 2267,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 22.933,
+   "d": 0.6,
+   "x": 590,
+   "y": 3152,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 24.615,
+   "d": 0.7,
+   "x": 590,
+   "y": 3412,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 26.833,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3152,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 29.121,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3422,
+   "z": 1.05,
+   "r": 0.4
+  },
+  {
+   "t": 31.233,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3162,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 33.477,
+   "d": 0.7,
+   "x": 2710,
+   "y": 3392,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 34.135,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4297,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 36.21,
+   "d": 0.7,
+   "x": 2710,
+   "y": 4557,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 37.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4297,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 41.752,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4547,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 44.2,
+   "d": 0.6,
+   "x": 590,
+   "y": 4367,
+   "z": 1.03,
+   "r": -0.6
+  },
+  {
+   "t": 45.085,
+   "d": 0.7,
+   "x": 590,
+   "y": 4487,
+   "z": 1.05,
+   "r": 0.5
+  },
+  {
+   "t": 46.13329999999999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "seu PC velho\n*PENSA*",
+   "centro": true,
+   "tam": 112
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 560,
+   "y": 1227,
+   "src": "pc3",
+   "w": 860,
+   "prop": 1.3616,
+   "px": 659,
+   "rot": 0
+  },
+  {
+   "tipo": "foto",
+   "t": 0.35,
+   "x": 355,
+   "y": 832,
+   "src": "fan24",
+   "w": 380,
+   "prop": 0.9792,
+   "px": 519,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.408,
+   "x": 805,
+   "y": 792,
+   "txt": "suporte de ventilador",
+   "tam": 46,
+   "rot": 4
+  },
+  {
+   "tipo": "linha",
+   "t": 1.608,
+   "x": 820,
+   "y": 852,
+   "pts": [
+    [
+     820,
+     852
+    ],
+    [
+     650,
+     952
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.872,
+   "x": 825,
+   "y": 1032,
+   "txt": "PROMOVIDO",
+   "tam": 66,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.6,
+   "x": 590,
+   "y": 1552,
+   "txt": "imagem ilustrativa",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 3.9833,
+   "x": 1650,
+   "y": 432,
+   "txt": "rodou num *Pentium 2*",
+   "centro": true,
+   "tam": 92,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 4.2333,
+   "x": 1650,
+   "y": 772,
+   "src": "pent3",
+   "w": 800,
+   "prop": 2.1526,
+   "px": 1100,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.731,
+   "x": 1880,
+   "y": 947,
+   "txt": "EXO Labs, dezembro de 2024",
+   "tam": 36,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.6833,
+   "x": 1445,
+   "y": 1232,
+   "src": "i_mesa.jpg",
+   "w": 540,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "imagem ilustrativa",
+   "tl": 30,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 6.846,
+   "x": 1955,
+   "y": 1067,
+   "txt": "*Windows 98*",
+   "centro": true,
+   "tam": 72,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 7.461,
+   "x": 1950,
+   "y": 1192,
+   "valor": 128,
+   "suf": " MB",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 8.938,
+   "x": 1955,
+   "y": 1357,
+   "txt": "de memória",
+   "centro": true,
+   "tam": 64,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.088,
+   "x": 1650,
+   "y": 1512,
+   "txt": "8 GB de hoje = 64 vezes isso",
+   "tam": 36,
+   "rot": -1
+  },
+  {
+   "tipo": "texto",
+   "t": 9.583300000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "era *minúsculo*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "numero",
+   "t": 10.875,
+   "x": 2475,
+   "y": 602,
+   "valor": 260,
+   "suf": " mil",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 12.186,
+   "x": 2475,
+   "y": 777,
+   "txt": "parâmetros",
+   "centro": true,
+   "tam": 68,
+   "vel": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 10.0333,
+   "x": 2980,
+   "y": 767,
+   "src": "078_robo_comedia_robo_de_brinquedo",
+   "w": 430,
+   "gw": 360,
+   "gh": 288,
+   "prop": 1.25,
+   "n": 22,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.333300000000001,
+   "x": 2460,
+   "y": 1182,
+   "src": "i_porta2.jpg",
+   "w": 520,
+   "prop": 1.7778,
+   "rot": -2,
+   "leg": "porta automática",
+   "tl": 34,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "conversa",
+   "t": 10.433300000000001,
+   "x": 2985,
+   "y": 1192,
+   "nome": "IA de 1998",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "Qual o sentido da vida?",
+     "t": 13.326
+    },
+    {
+     "de": "ele",
+     "txt": "Bem-vindo, volte sempre",
+     "t": 13.757
+    }
+   ],
+   "w": 470
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 13.426,
+   "x": 2710,
+   "y": 1532,
+   "txt": "dramatização",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 14.671,
+   "x": 2710,
+   "y": 1577,
+   "txt": "mas foi *rápido*",
+   "centro": true,
+   "tam": 108,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 14.870999999999999,
+   "x": 2710,
+   "y": 1707,
+   "valor": 39,
+   "tam": 250,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 15.829,
+   "x": 2710,
+   "y": 1987,
+   "txt": "tokens por segundo",
+   "centro": true,
+   "tam": 90,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.921,
+   "x": 2580,
+   "y": 2372,
+   "src": "i_pc3.jpg",
+   "w": 640,
+   "prop": 1.6306,
+   "rot": 2,
+   "ima": "#1f4fc4",
+   "leg": "a terceira idade digital",
+   "tl": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 16.16,
+   "x": 2980,
+   "y": 2197,
+   "txt": "AFIADO",
+   "tam": 78,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.929,
+   "x": 2710,
+   "y": 2677,
+   "txt": "39,31 no blog da EXO Labs; Tom's Hardware cita 35,9",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 17.05,
+   "x": 1650,
+   "y": 1577,
+   "txt": "no *seu* dá mais",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.3,
+   "x": 1590,
+   "y": 1972,
+   "src": "i_note.jpg",
+   "w": 620,
+   "prop": 1.4993,
+   "rot": -2,
+   "leg": "os aposentados",
+   "tl": 36,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 18.395,
+   "x": 1435,
+   "y": 2477,
+   "src": "i_ram.jpg",
+   "w": 540,
+   "prop": 1.5,
+   "rot": 3
+  },
+  {
+   "tipo": "numero",
+   "t": 18.545,
+   "x": 1940,
+   "y": 2327,
+   "valor": 8,
+   "suf": " GB",
+   "tam": 190,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 19.129,
+   "x": 1950,
+   "y": 2532,
+   "txt": "de memória",
+   "centro": true,
+   "tam": 68,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.229,
+   "x": 1650,
+   "y": 2682,
+   "txt": "8 GB: sugestão nossa, com folga",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 19.491,
+   "x": 590,
+   "y": 1577,
+   "txt": "*Gemma 3*, do Google",
+   "centro": true,
+   "tam": 94,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 20.278,
+   "x": 365,
+   "y": 1717,
+   "valor": 1,
+   "suf": " bilhão",
+   "tam": 118,
+   "cor": "azul",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 20.882,
+   "x": 350,
+   "y": 1882,
+   "txt": "de parâmetros",
+   "centro": true,
+   "tam": 68,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.741,
+   "x": 900,
+   "y": 1887,
+   "src": "i_gato.jpg",
+   "w": 290,
+   "prop": 0.9375,
+   "rot": 4,
+   "ima": "#1f4fc4",
+   "leg": "suporte técnico",
+   "tl": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 20.091,
+   "x": 560,
+   "y": 2262,
+   "src": "gpu",
+   "w": 780,
+   "prop": 2.4444,
+   "px": 1100,
+   "rot": -3
+  },
+  {
+   "tipo": "xis",
+   "t": 22.19,
+   "x": 560,
+   "y": 2262,
+   "s": 190,
+   "lw": 20,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 22.14,
+   "x": 590,
+   "y": 2462,
+   "txt": "sem placa *de vídeo*",
+   "centro": true,
+   "tam": 92,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.34,
+   "x": 590,
+   "y": 2677,
+   "txt": "documentação do Gemma · sem AVX: bem mais lento",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 22.9833,
+   "x": 590,
+   "y": 2722,
+   "txt": "1. *SSD* + Linux",
+   "centro": true,
+   "tam": 112,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.2333,
+   "x": 355,
+   "y": 3092,
+   "src": "i_hd.jpg",
+   "w": 500,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "o disco antigo: sai",
+   "tl": 34,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.685,
+   "x": 875,
+   "y": 3132,
+   "src": "i_ssd.jpg",
+   "w": 400,
+   "prop": 1.3977,
+   "rot": 4,
+   "leg": "o SSD: entra",
+   "tl": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 24.815,
+   "x": 335,
+   "y": 3587,
+   "src": "i_ping2.jpg",
+   "w": 520,
+   "prop": 1.4993,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 25.015,
+   "x": 920,
+   "y": 3612,
+   "src": "ping3",
+   "w": 310,
+   "prop": 0.6437,
+   "px": 533,
+   "rot": 2
+  },
+  {
+   "tipo": "balao",
+   "t": 25.561,
+   "x": 725,
+   "y": 3432,
+   "txt": "idade é só\num número",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.315,
+   "x": 590,
+   "y": 3842,
+   "txt": "pinguim: mascote do Linux",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 26.8833,
+   "x": 1650,
+   "y": 2722,
+   "txt": "2. *Ollama*",
+   "centro": true,
+   "tam": 120,
+   "vel": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 27.1833,
+   "x": 1460,
+   "y": 3067,
+   "src": "225_trabalho_homem_digitando_furioso",
+   "w": 600,
+   "gw": 380,
+   "gh": 228,
+   "prop": 1.6667,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "base": "hacker de ocasião"
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.4333,
+   "x": 2010,
+   "y": 3082,
+   "src": "i_poeira2.jpg",
+   "w": 310,
+   "prop": 1.4993,
+   "rot": 5,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "cartao",
+   "t": 28.028,
+   "x": 1650,
+   "y": 3462,
+   "w": 920,
+   "pad": 44,
+   "tam": 64,
+   "titulo": "terminal",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "ollama run gemma3:1b"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 30.182,
+   "x": 1450,
+   "y": 3647,
+   "txt": "é *só* isso",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 30.348,
+   "x": 1920,
+   "y": 3687,
+   "src": "cabo",
+   "w": 400,
+   "prop": 3.4244,
+   "px": 815,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.718,
+   "x": 1900,
+   "y": 3817,
+   "txt": "salve esta tela",
+   "tam": 38,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 31.2833,
+   "x": 2710,
+   "y": 2722,
+   "txt": "3. rede de *casa*",
+   "centro": true,
+   "tam": 108,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 31.5333,
+   "x": 2500,
+   "y": 3047,
+   "src": "pc3",
+   "w": 560,
+   "prop": 1.3616,
+   "px": 659,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 33.277,
+   "x": 3040,
+   "y": 3102,
+   "src": "cel",
+   "w": 260,
+   "prop": 0.5574,
+   "px": 461,
+   "rot": 5
+  },
+  {
+   "tipo": "linha",
+   "t": 33.477,
+   "x": 2770,
+   "y": 2952,
+   "pts": [
+    [
+     2770,
+     2952
+    ],
+    [
+     2900,
+     2952
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 14,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "linha",
+   "t": 33.677,
+   "x": 2900,
+   "y": 3102,
+   "pts": [
+    [
+     2900,
+     3102
+    ],
+    [
+     2770,
+     3102
+    ]
+   ],
+   "cor": "azul",
+   "lw": 14,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "cartao",
+   "t": 32.3,
+   "x": 2710,
+   "y": 3472,
+   "w": 860,
+   "pad": 36,
+   "tam": 58,
+   "titulo": "no servidor",
+   "ct": "vermelho",
+   "rot": 1,
+   "linhas": [
+    "OLLAMA_HOST=0.0.0.0"
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 33.577,
+   "x": 2440,
+   "y": 3732,
+   "src": "181_surpresa_cachorro_olhando_celular",
+   "w": 235,
+   "gw": 380,
+   "gh": 372,
+   "prop": 1.0215,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 33.727,
+   "x": 2880,
+   "y": 3612,
+   "txt": "a IA mora\nno *quartinho*",
+   "centro": true,
+   "tam": 78,
+   "vel": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.877,
+   "x": 2890,
+   "y": 3827,
+   "txt": "use app que aceite Ollama",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 34.135,
+   "x": 2710,
+   "y": 3867,
+   "txt": "*nunca* na internet",
+   "centro": true,
+   "tam": 102,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 34.385,
+   "x": 2485,
+   "y": 4262,
+   "src": "i_abre.jpg",
+   "w": 470,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "sem senha",
+   "tl": 40,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 34.835,
+   "x": 3010,
+   "y": 4342,
+   "src": "113_engracado_gato_na_porta",
+   "w": 310,
+   "gw": 196,
+   "gh": 348,
+   "prop": 0.5632,
+   "n": 36,
+   "cols": 8,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.872,
+   "x": 2580,
+   "y": 4732,
+   "src": "i_vizin2.jpg",
+   "w": 570,
+   "prop": 1.5094,
+   "rot": 2,
+   "leg": "servidor do bairro",
+   "tl": 40,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "balao",
+   "t": 37.356,
+   "x": 3055,
+   "y": 4727,
+   "txt": "me resume\num PDF?",
+   "tam": 54,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 36.411,
+   "x": 2710,
+   "y": 4987,
+   "txt": "o padrão do Ollama é só a própria máquina, sem senha",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 37.92,
+   "x": 1650,
+   "y": 3867,
+   "txt": "não é um *ChatGPT*",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 38.199999999999996,
+   "x": 1410,
+   "y": 4212,
+   "src": "i_papel.jpg",
+   "w": 500,
+   "prop": 1.3316,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 39.69,
+   "x": 1930,
+   "y": 4037,
+   "txt": "*+* resume",
+   "centro": true,
+   "tam": 70,
+   "cor": "grafite",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 40.09,
+   "x": 1930,
+   "y": 4167,
+   "txt": "*+* classifica",
+   "centro": true,
+   "tam": 70,
+   "cor": "grafite",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 40.808,
+   "x": 1930,
+   "y": 4297,
+   "txt": "*+* rascunha",
+   "centro": true,
+   "tam": 70,
+   "cor": "grafite",
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 41.852,
+   "x": 1370,
+   "y": 4687,
+   "src": "i_cofre.jpg",
+   "w": 440,
+   "prop": 1.5,
+   "rot": 3,
+   "leg": "seus dados: não saem",
+   "tl": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 43.158,
+   "x": 1910,
+   "y": 4647,
+   "src": "i_luz.jpg",
+   "w": 500,
+   "prop": 1.3333,
+   "rot": -2,
+   "leg": "a mensalidade",
+   "tl": 40,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.473,
+   "x": 1650,
+   "y": 4972,
+   "txt": "pode errar: confira o que ele escreve",
+   "tam": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 44.22,
+   "x": 590,
+   "y": 3867,
+   "txt": "e o *ventilador*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 44.3,
+   "x": 530,
+   "y": 4697,
+   "src": "livros",
+   "w": 560,
+   "prop": 1.0279,
+   "px": 589,
+   "rot": 0
+  },
+  {
+   "tipo": "foto",
+   "t": 44.785,
+   "x": 460,
+   "y": 4222,
+   "src": "fan24",
+   "w": 470,
+   "prop": 0.9792,
+   "px": 519,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 44.254,
+   "x": 925,
+   "y": 4227,
+   "src": "i_lixo.jpg",
+   "w": 330,
+   "prop": 1.3285,
+   "rot": 4,
+   "leg": "daqui ele escapou",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 45.354,
+   "x": 840,
+   "y": 4517,
+   "txt": "REMANEJADO",
+   "tam": 62,
+   "rot": -7
+  },
+  {
+   "tipo": "texto",
+   "t": 46.23329999999999,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "seu PC velho *PENSA*",
+   "centro": true,
+   "tam": 200,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Sabe aquele computador velho que virou suporte de ventilador? Ele roda inteligência artificial.",
+   "blocos": [],
+   "duracao": 3.9333
+  },
+  {
+   "fala": "Duvida? A EXO Labs rodou um modelo num Pentium 2, com Windows 98 e 128 mega de memória.",
+   "blocos": [],
+   "duracao": 5.6
+  },
+  {
+   "fala": "Tudo bem, era minúsculo, 260 mil parâmetros. Tinha o papo de uma porta automática. Mas saiu a 39 tokens por segundo.",
+   "blocos": [],
+   "duracao": 7.4667
+  },
+  {
+   "fala": "No seu dá pra ir mais longe. Com 8 giga de memória, o Gemma 3 de 1 bilhão de parâmetros roda até sem placa de vídeo.",
+   "blocos": [],
+   "duracao": 5.9333
+  },
+  {
+   "fala": "Passo um: um SSD barato e Linux, que não julga ninguém pela idade.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Passo dois: instala o Ollama, abre o terminal e digita um comando só. Esse aqui na tela.",
+   "blocos": [],
+   "duracao": 4.4
+  },
+  {
+   "fala": "Passo três: libera na rede de casa e usa pelo celular. Só não abre pra internet. Ele vem sem senha, e vira o servidor do bairro.",
+   "blocos": [],
+   "duracao": 6.6667
+  },
+  {
+   "fala": "Não espera um ChatGPT. Ele resume, classifica e rascunha, sem mandar seus dados pra fora. Você paga em conta de luz.",
+   "blocos": [],
+   "duracao": 6.3
+  },
+  {
+   "fala": "O ventilador a gente apoia em outra coisa.",
+   "blocos": [],
+   "duracao": 2.0333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.6667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.628,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.952,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 0.82,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.951,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.308,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.233,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 10.553,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.653,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.326,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.757,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.646,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.141,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.24,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 16.149,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.52,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.615,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.449,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.961,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.311,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.56,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.905,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.035,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.235,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.661,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 25.535,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 27.383,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 27.653,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.568,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.938,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.753,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.497,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.777,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 34.097,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 34.605,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.035,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 36.092,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.456,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 36.631,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.42,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.072,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.378,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.693,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 44.52,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.005,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.474,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.434,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 49.518,
+ "sfx": "assets/sfx.flac"
+}

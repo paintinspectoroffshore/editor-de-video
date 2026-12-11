@@ -1,0 +1,141 @@
+{
+ "slug": "stirling-pdf-ferramentas",
+ "repo": "Stirling-Tools/Stirling-PDF",
+ "site": "https://stirling.com",
+ "titulo": "Faça tudo com PDF de graça",
+ "nome": "Stirling-PDF",
+ "carimbo": "GRÁTIS",
+ "link": "https://github.com/Stirling-Tools/Stirling-PDF",
+ "destaques": "PDF juntar dividir comprimir 98 mil",
+ "pronuncia": "Stirling=Estírlin; PDF=pê dê éfe; GitHub=Guít rãb",
+ "falas": [
+  "Cansou de site que pede cadastro só para juntar dois PDFs?",
+  "O Stirling-PDF reúne dezenas de ferramentas para PDF no seu próprio servidor.",
+  "Você junta, divide, comprime e assina, e os arquivos não saem do seu controle.",
+  "É um dos projetos mais estrelados do GitHub, com quase cem mil estrelas.",
+  "Qual PDF você precisa resolver hoje? Comenta STIRLING que eu te envio o link no direct."
+ ],
+ "t": [
+  "PDF *sem cadastro*",
+  "o *Stirling-PDF*",
+  "como *funciona*",
+  "quase *100 mil*",
+  "e você?"
+ ],
+ "serve": "dezenas de\nferramentas de *PDF*",
+ "c1": "juntar · dividir · assinar",
+ "passos": [
+  "juntar",
+  "comprimir",
+  "assinar"
+ ],
+ "chave": "grátis · seus arquivos com você",
+ "licenca": "código aberto",
+ "pergunta": "qual PDF você\nprecisa *resolver*?",
+ "chave_cta": "STIRLING",
+ "revela": "PDF *resolvido*",
+ "m": [
+  "225_trabalho_homem_digitando_furioso",
+  "218_vergonha_mao_nos_olhos",
+  "132_raiva_panda_no_escritorio",
+  "230_trabalho_boneco_sinal_de_ok"
+ ],
+ "mt": [
+  "prazo estourando",
+  "site pediu cadastro",
+  "20 páginas",
+  "resolvido"
+ ],
+ "legenda": "Cansou de site que pede cadastro só para juntar dois PDFs? O Stirling-PDF tem dezenas de ferramentas para juntar, dividir, comprimir e assinar, no seu próprio servidor. Código aberto e quase 100 mil estrelas no GitHub.\n\nQual PDF você precisa resolver hoje? Comenta STIRLING que eu te envio o link no direct.\n\n#stirlingpdf #pdf #opensource #produtividade #tecnologia",
+ "estrelas": 98447,
+ "forks": 9361,
+ "ano": "2023",
+ "cenas": [
+  {
+   "t": "PDF *sem cadastro*",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/Stirling-Tools/Stirling-PDF",
+   "gif": "225_trabalho_homem_digitando_furioso",
+   "gt": "prazo estourando",
+   "A": "o projeto: *Stirling-PDF*",
+   "car": "GRÁTIS",
+   "tag": "GitHub · Stirling-Tools/Stirling-PDF",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *Stirling-PDF*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "218_vergonha_mao_nos_olhos",
+   "gt": "site pediu cadastro",
+   "B": "dezenas de\nferramentas de *PDF*",
+   "C": "juntar · dividir · assinar",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · stirling.com",
+   "passos": [
+    "juntar",
+    "comprimir",
+    "assinar"
+   ],
+   "tag": "grátis · seus arquivos com você",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "quase *100 mil*",
+   "tam": 96,
+   "num": {
+    "v": 98447,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "132_raiva_panda_no_escritorio",
+   "gt": "20 páginas",
+   "B": "código aberto",
+   "C": "9.361 forks",
+   "cota": "3 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "230_trabalho_boneco_sinal_de_ok",
+   "gt": "resolvido",
+   "gw": 330,
+   "B": "qual PDF você\nprecisa *resolver*?",
+   "car": "COMENTA STIRLING",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

@@ -1,0 +1,3299 @@
+{
+ "titulo": "A guerra dos agentes de IA",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 200.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "OpenAI": "open ei ai",
+  "OpenClaw": "open cló",
+  "Dots": "dóts",
+  "Muse": "miúze",
+  "Gemini Spark": "Gêminai Spárk",
+  "xAI": "éks ei ai",
+  "Anthropic": "Antrópik",
+  "Claude": "Clód",
+  "Cowork": "Côuork",
+  "Duet": "Duét",
+  "Hermes Agent": "Hérmes Êidjent",
+  "n8n": "ene oito ene",
+  "Nod": "Nód",
+  "Manus": "Mánus",
+  "Dealroom": "Díu Rúm",
+  "startups": "istartâps",
+  "Instinct": "Ínstinct",
+  "IDC": "i dê cê",
+  "Summer Yue": "Sâmer Iú",
+  "MIT": "ême i tê",
+  "Cambridge": "Kêimbridj",
+  "APIs": "á pê is",
+  "WhatsApp": "uátizap",
+  "ChatGPT": "Tchét G P T"
+ },
+ "destaques": [
+  "agentes",
+  "executa",
+  "Dots",
+  "Muse",
+  "Spark",
+  "Grok",
+  "Claude",
+  "OpenClaw",
+  "Hermes",
+  "n8n",
+  "Nod",
+  "Manus",
+  "cérebro",
+  "memória",
+  "bilhão",
+  "Instinct",
+  "95%",
+  "problema",
+  "apagar",
+  "25",
+  "permissão",
+  "delegar",
+  "supervisionar",
+  "coordenar",
+  "comandar",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 8650
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 6.288,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.633,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.009,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 15.4,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 23.035,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 26.1,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 28.394,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 32.233,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 35.167,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 37.261,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 40.2,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 41.771,
+   "d": 0.85,
+   "x": 590,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 44.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 46.565,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3337,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 50.067,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 54.402,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 57.933,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 65.255,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4482,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 69.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 73.379,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4482,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 81.2,
+   "d": 0.85,
+   "x": 590,
+   "y": 4342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 87.931,
+   "d": 0.85,
+   "x": 590,
+   "y": 4482,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 91.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 5487,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 98.558,
+   "d": 0.85,
+   "x": 590,
+   "y": 5627,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 101.067,
+   "d": 0.85,
+   "x": 1650,
+   "y": 5487,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 105.157,
+   "d": 0.85,
+   "x": 1650,
+   "y": 5627,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 107.533,
+   "d": 0.85,
+   "x": 2710,
+   "y": 5487,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 112.062,
+   "d": 0.85,
+   "x": 2710,
+   "y": 5627,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 115.033,
+   "d": 0.85,
+   "x": 2710,
+   "y": 6632,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 117.653,
+   "d": 0.85,
+   "x": 2710,
+   "y": 6772,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 122.233,
+   "d": 0.85,
+   "x": 1650,
+   "y": 6632,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 124.697,
+   "d": 0.85,
+   "x": 1650,
+   "y": 6772,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 128.767,
+   "d": 0.85,
+   "x": 590,
+   "y": 6632,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 136.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 6772,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 142.533,
+   "d": 0.85,
+   "x": 590,
+   "y": 7777,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 148.945,
+   "d": 0.85,
+   "x": 590,
+   "y": 7917,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 152.033,
+   "d": 0.85,
+   "x": 1650,
+   "y": 7777,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 155.54,
+   "d": 0.85,
+   "x": 1650,
+   "y": 7917,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 159.4,
+   "d": 0.85,
+   "x": 2710,
+   "y": 7777,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 165.009,
+   "d": 0.85,
+   "x": 2710,
+   "y": 7917,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 175.26670000000001,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 4405.0,
+   "z": 0.166,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "enquanto você *dormia*",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 420,
+   "y": 757,
+   "src": "p_dormindo.jpg",
+   "w": 600,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 1.271,
+   "x": 930,
+   "y": 772,
+   "src": "relogio1",
+   "w": 300,
+   "prop": 0.6832,
+   "px": 481,
+   "rot": 6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.368,
+   "x": 360,
+   "y": 1067,
+   "txt": "clientes respondidos",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.221,
+   "x": 855,
+   "y": 1092,
+   "txt": "finanças em dia",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.338,
+   "x": 390,
+   "y": 1207,
+   "txt": "concorrentes pesquisados",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.426,
+   "x": 830,
+   "y": 1312,
+   "txt": "apresentação pronta",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.779,
+   "x": 370,
+   "y": 1382,
+   "txt": "posts programados",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.379,
+   "x": 650,
+   "y": 1497,
+   "txt": "QUEM FEZ ISSO?",
+   "tam": 78,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 9.683300000000001,
+   "x": 1650,
+   "y": 422,
+   "txt": "o funcionário *ideal*?",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 10.551,
+   "x": 1390,
+   "y": 592,
+   "txt": "salário",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "xis",
+   "t": 10.951,
+   "x": 1390,
+   "y": 657,
+   "s": 90,
+   "lw": 12,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 11.08,
+   "x": 1390,
+   "y": 732,
+   "txt": "férias",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "xis",
+   "t": 11.48,
+   "x": 1390,
+   "y": 797,
+   "s": 90,
+   "lw": 12,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 12.609,
+   "x": 1390,
+   "y": 872,
+   "txt": "cafezinho",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "xis",
+   "t": 13.009,
+   "x": 1390,
+   "y": 937,
+   "s": 90,
+   "lw": 12,
+   "d": 0.2
+  },
+  {
+   "tipo": "foto",
+   "t": 9.9833,
+   "x": 1930,
+   "y": 792,
+   "src": "cafe",
+   "w": 290,
+   "prop": 0.6653,
+   "px": 318
+  },
+  {
+   "tipo": "texto",
+   "t": 13.432,
+   "x": 1650,
+   "y": 1052,
+   "txt": "a *GUERRA* dos",
+   "centro": true,
+   "tam": 124,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 13.884,
+   "x": 1650,
+   "y": 1187,
+   "txt": "AGENTES de IA",
+   "centro": true,
+   "tam": 124,
+   "cor": "vermelho",
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 13.159,
+   "x": 1650,
+   "y": 1447,
+   "src": "069_robo_comedia_robo_e_homem_encarando",
+   "w": 400,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 15.450000000000001,
+   "x": 2710,
+   "y": 422,
+   "txt": "o que *mudou*?",
+   "centro": true,
+   "tam": 124,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 15.700000000000001,
+   "x": 2440,
+   "y": 572,
+   "txt": "antes",
+   "centro": true,
+   "tam": 90,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.674,
+   "x": 2980,
+   "y": 572,
+   "txt": "agora",
+   "centro": true,
+   "tam": 90,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 15.9,
+   "x": 2710,
+   "y": 592,
+   "pts": [
+    [
+     2710,
+     592
+    ],
+    [
+     2714,
+     1122
+    ]
+   ],
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.259,
+   "x": 2440,
+   "y": 752,
+   "txt": "pergunta",
+   "tam": 56,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "linha",
+   "t": 17.435,
+   "x": 2440,
+   "y": 812,
+   "pts": [
+    [
+     2440,
+     812
+    ],
+    [
+     2440,
+     922
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.935,
+   "x": 2440,
+   "y": 982,
+   "txt": "resposta",
+   "tam": 56,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.868,
+   "x": 2980,
+   "y": 722,
+   "txt": "objetivo",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.697,
+   "x": 2980,
+   "y": 847,
+   "txt": "planeja",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.097,
+   "x": 2980,
+   "y": 972,
+   "txt": "usa ferramentas",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.497,
+   "x": 2980,
+   "y": 1097,
+   "txt": "entrega",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 24.076,
+   "x": 2710,
+   "y": 1227,
+   "txt": "quem responde melhor",
+   "centro": true,
+   "tam": 88,
+   "vel": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 25.057,
+   "x": 2270,
+   "y": 1282,
+   "pts": [
+    [
+     2270,
+     1282
+    ],
+    [
+     3150,
+     1274
+    ]
+   ],
+   "lw": 12,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 25.257,
+   "x": 2710,
+   "y": 1367,
+   "txt": "quem *EXECUTA* melhor",
+   "centro": true,
+   "tam": 88,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 26.150000000000002,
+   "x": 2710,
+   "y": 1567,
+   "txt": "OpenAI: *Dots*",
+   "centro": true,
+   "tam": 124,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 26.450000000000003,
+   "x": 2580,
+   "y": 2017,
+   "src": "p_dots.jpg",
+   "w": 490,
+   "prop": 0.9641,
+   "rot": -1.5,
+   "leg": "Tecnoblog, set/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.78,
+   "x": 2980,
+   "y": 2407,
+   "src": "u_dots.jpg",
+   "w": 440,
+   "prop": 1.7779,
+   "rot": 3,
+   "leg": "imagem: OpenAI",
+   "tl": 24,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.688,
+   "x": 2435,
+   "y": 2387,
+   "txt": "segundo plano",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 29.571,
+   "x": 2470,
+   "y": 2502,
+   "txt": "acompanha objetivos",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 30.476,
+   "x": 2710,
+   "y": 2607,
+   "txt": "computador na *nuvem*",
+   "centro": true,
+   "tam": 84,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 32.2833,
+   "x": 1650,
+   "y": 1567,
+   "txt": "Meta: *Muse*",
+   "centro": true,
+   "tam": 124,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 32.4833,
+   "x": 1520,
+   "y": 2017,
+   "src": "p_muse.jpg",
+   "w": 490,
+   "prop": 0.9786,
+   "rot": 1.5,
+   "leg": "Tecnoblog, set/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 32.957,
+   "x": 1920,
+   "y": 2407,
+   "src": "u_muse.jpg",
+   "w": 440,
+   "prop": 1.78,
+   "rot": -3,
+   "leg": "imagem: Meta",
+   "tl": 24,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.352,
+   "x": 1375,
+   "y": 2427,
+   "txt": "até no WhatsApp",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 34.552,
+   "x": 1650,
+   "y": 2612,
+   "txt": "no Brasil: sem data (out/2026)",
+   "centro": true,
+   "tam": 56,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 35.2166,
+   "x": 590,
+   "y": 1567,
+   "txt": "Google: *Gemini Spark*",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.4666,
+   "x": 400,
+   "y": 1977,
+   "src": "p_spark.jpg",
+   "w": 560,
+   "prop": 1.1033,
+   "rot": -1.5,
+   "leg": "Blog do Google Brasil, 31/07/2026",
+   "tl": 26,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.891,
+   "x": 930,
+   "y": 1937,
+   "src": "u_gemini.jpg",
+   "w": 290,
+   "prop": 1.0,
+   "rot": 4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 37.261,
+   "x": 720,
+   "y": 2327,
+   "txt": "JÁ NO BRASIL",
+   "tam": 80,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.349,
+   "x": 260,
+   "y": 2507,
+   "txt": "e-mails",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.947,
+   "x": 590,
+   "y": 2507,
+   "txt": "documentos",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.32,
+   "x": 920,
+   "y": 2507,
+   "txt": "agenda",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 39.32,
+   "x": 590,
+   "y": 2607,
+   "txt": "assinantes Pro e Ultra",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 40.2499,
+   "x": 590,
+   "y": 2712,
+   "txt": "xAI: *Grok Bot*",
+   "centro": true,
+   "tam": 124,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.4999,
+   "x": 375,
+   "y": 3222,
+   "src": "p_grok.jpg",
+   "w": 480,
+   "prop": 0.8842,
+   "rot": 1.5,
+   "leg": "Gizmodo Brasil, ago/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.218,
+   "x": 890,
+   "y": 3022,
+   "src": "u_grok.jpg",
+   "w": 400,
+   "prop": 2.2438,
+   "rot": -4,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.921,
+   "x": 920,
+   "y": 3222,
+   "txt": "navega",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.421,
+   "x": 920,
+   "y": 3347,
+   "txt": "escreve",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.479,
+   "x": 920,
+   "y": 3472,
+   "txt": "roda código",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 41.471,
+   "x": 590,
+   "y": 3682,
+   "txt": "um PC *só dele*",
+   "centro": true,
+   "tam": 110,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 44.2166,
+   "x": 1650,
+   "y": 2712,
+   "txt": "Anthropic: *Claude*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 44.4666,
+   "x": 1390,
+   "y": 3092,
+   "src": "u_claude.jpg",
+   "w": 420,
+   "prop": 0.999,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 45.396,
+   "x": 1900,
+   "y": 2862,
+   "txt": "Code",
+   "centro": true,
+   "tam": 100,
+   "cor": "grafite",
+   "vel": 20
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 45.746,
+   "x": 1900,
+   "y": 3012,
+   "txt": "programar",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 46.335,
+   "x": 1900,
+   "y": 3062,
+   "txt": "Cowork",
+   "centro": true,
+   "tam": 100,
+   "cor": "grafite",
+   "vel": 20
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.685,
+   "x": 1900,
+   "y": 3212,
+   "txt": "produzir",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 47.688,
+   "x": 1900,
+   "y": 3262,
+   "txt": "Duet",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho",
+   "vel": 20
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 48.038,
+   "x": 1900,
+   "y": 3412,
+   "txt": "segue sozinho",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 48.623,
+   "x": 1410,
+   "y": 3612,
+   "src": "226_trabalho_cachorro_deitado_com_notebook",
+   "w": 400,
+   "gw": 380,
+   "gh": 275,
+   "prop": 1.3818,
+   "n": 2,
+   "cols": 2,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "balao",
+   "t": 49.023,
+   "x": 1900,
+   "y": 3602,
+   "txt": "eu, com o app fechado",
+   "tam": 46,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 48.088,
+   "x": 1680,
+   "y": 3827,
+   "txt": "Duet: prévia de pesquisa, out/2026 (IT Show)",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 50.1166,
+   "x": 2710,
+   "y": 2712,
+   "txt": "os *rebeldes* de código aberto",
+   "centro": true,
+   "tam": 61,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 50.4166,
+   "x": 2465,
+   "y": 3052,
+   "src": "u_openclaw.jpg",
+   "w": 470,
+   "prop": 1.5848,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.433,
+   "x": 2970,
+   "y": 3062,
+   "src": "u_hermes.jpg",
+   "w": 460,
+   "prop": 1.6465,
+   "rot": 3,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 53.38,
+   "x": 2710,
+   "y": 3307,
+   "txt": "CÓDIGO ABERTO",
+   "tam": 84,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.502,
+   "x": 2445,
+   "y": 3492,
+   "txt": "você hospeda",
+   "tam": 46,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 55.435,
+   "x": 2975,
+   "y": 3492,
+   "txt": "troca o modelo",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 55.896,
+   "x": 2445,
+   "y": 3622,
+   "txt": "cria habilidades",
+   "tam": 46,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 56.964,
+   "x": 2975,
+   "y": 3622,
+   "txt": "conecta seus apps",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 57.164,
+   "x": 2710,
+   "y": 3717,
+   "txt": "seu PC, suas regras",
+   "centro": true,
+   "tam": 88,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 57.9833,
+   "x": 2710,
+   "y": 3857,
+   "txt": "*Nod* (n8n) e *Manus*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 58.2333,
+   "x": 2345,
+   "y": 4137,
+   "src": "u_n8n.jpg",
+   "w": 230,
+   "prop": 1.0,
+   "rot": -4,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "linha",
+   "t": 61.421,
+   "x": 2465,
+   "y": 4137,
+   "pts": [
+    [
+     2465,
+     4137
+    ],
+    [
+     2550,
+     4142
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "impresso",
+   "t": 61.833,
+   "x": 2975,
+   "y": 4237,
+   "src": "u_nod2.jpg",
+   "w": 420,
+   "prop": 1.7794,
+   "rot": 4,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "impresso",
+   "t": 61.583,
+   "x": 2770,
+   "y": 4167,
+   "src": "u_nod.jpg",
+   "w": 420,
+   "prop": 1.4795,
+   "rot": -2,
+   "leg": "Nod, n8n Labs (prévia)",
+   "tl": 26,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 63.099,
+   "x": 2370,
+   "y": 4367,
+   "txt": "código aberto",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 64.189,
+   "x": 2720,
+   "y": 4412,
+   "txt": "roda no seu PC",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 64.589,
+   "x": 3035,
+   "y": 4467,
+   "txt": "pede aprovação",
+   "tam": 36,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "impresso",
+   "t": 65.455,
+   "x": 2510,
+   "y": 4692,
+   "src": "p_manus.jpg",
+   "w": 480,
+   "prop": 1.1628,
+   "rot": 1.5,
+   "leg": "Canaltech, 11/06/2026",
+   "tl": 26,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 65.755,
+   "x": 3040,
+   "y": 4617,
+   "src": "g_manus.jpg",
+   "w": 200,
+   "prop": 1.0,
+   "rot": 4
+  },
+  {
+   "tipo": "numero",
+   "t": 67.123,
+   "x": 3030,
+   "y": 4737,
+   "valor": 2,
+   "pre": "US$ ",
+   "suf": " bi",
+   "tam": 84,
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 68.599,
+   "x": 2960,
+   "y": 4892,
+   "txt": "BARRADO",
+   "tam": 80,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 65.955,
+   "x": 2710,
+   "y": 4977,
+   "txt": "e mais: Copilot Studio, Perplexity, Agentforce, Alexa+, Codex, CrewAI, Dify",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 69.2166,
+   "x": 1650,
+   "y": 3857,
+   "txt": "por *dentro* do agente",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 69.5166,
+   "x": 1265,
+   "y": 4147,
+   "src": "cerebro",
+   "w": 220,
+   "prop": 0.7532,
+   "px": 351,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 70.434,
+   "x": 1795,
+   "y": 4077,
+   "txt": "*modelo* = cérebro",
+   "centro": true,
+   "tam": 76,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 72.444,
+   "x": 1340,
+   "y": 4382,
+   "src": "maos",
+   "w": 380,
+   "prop": 2.7522,
+   "px": 933,
+   "esp": true
+  },
+  {
+   "tipo": "texto",
+   "t": 72.644,
+   "x": 1850,
+   "y": 4307,
+   "txt": "*APIs* = mãos",
+   "centro": true,
+   "tam": 80,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 73.579,
+   "x": 1690,
+   "y": 4467,
+   "txt": "*memória* = experiência",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 74.87,
+   "x": 1650,
+   "y": 4582,
+   "txt": "*agendador* = turno da noite",
+   "centro": true,
+   "tam": 66,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 76.935,
+   "x": 1300,
+   "y": 4727,
+   "txt": "skills",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 77.235,
+   "x": 1625,
+   "y": 4727,
+   "txt": "MCP",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 77.435,
+   "x": 1950,
+   "y": 4727,
+   "txt": "RAG",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 77.641,
+   "x": 1300,
+   "y": 4822,
+   "txt": "subagentes",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 78.494,
+   "x": 1625,
+   "y": 4822,
+   "txt": "travas",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 78.876,
+   "x": 1950,
+   "y": 4822,
+   "txt": "caixa de areia",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 79.476,
+   "x": 1650,
+   "y": 4912,
+   "txt": "nem todos têm tudo isso",
+   "centro": true,
+   "tam": 62,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 81.2499,
+   "x": 590,
+   "y": 3857,
+   "txt": "a corrida do *dinheiro*",
+   "centro": true,
+   "tam": 81,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 82.186,
+   "x": 290,
+   "y": 4007,
+   "valor": 21,
+   "suf": "",
+   "tam": 190,
+   "cor": "azul",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 82.421,
+   "x": 290,
+   "y": 4202,
+   "txt": "startups",
+   "centro": true,
+   "tam": 86
+  },
+  {
+   "tipo": "numero",
+   "t": 84.175,
+   "x": 780,
+   "y": 4007,
+   "valor": 1.8,
+   "pre": "US$ ",
+   "suf": " bi",
+   "casas": 1,
+   "tam": 120,
+   "cor": "vermelho",
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 86.269,
+   "x": 795,
+   "y": 4182,
+   "txt": "em 2026, até setembro",
+   "centro": true,
+   "tam": 58,
+   "vel": 38
+  },
+  {
+   "tipo": "foto",
+   "t": 81.5499,
+   "x": 810,
+   "y": 4407,
+   "src": "cofre",
+   "w": 420,
+   "prop": 1.5072,
+   "px": 832,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 83.833,
+   "x": 300,
+   "y": 4317,
+   "txt": "2023: 87 mi\n2025: 620 mi",
+   "centro": true,
+   "tam": 76,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 88.231,
+   "x": 290,
+   "y": 4567,
+   "txt": "*Instinct*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "caixa",
+   "t": 88.431,
+   "x": 110,
+   "y": 4687,
+   "w": 740,
+   "h": 95,
+   "lw": 7,
+   "hach": "#d9321f",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 88.831,
+   "x": 480,
+   "y": 4692,
+   "txt": "1,4 bi",
+   "centro": true,
+   "tam": 80
+  },
+  {
+   "tipo": "texto",
+   "t": 90.399,
+   "x": 860,
+   "y": 4792,
+   "txt": "as outras 20",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "caixa",
+   "t": 90.599,
+   "x": 865,
+   "y": 4687,
+   "w": 210,
+   "h": 95,
+   "lw": 7,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 91.235,
+   "x": 970,
+   "y": 4699,
+   "txt": "troco",
+   "centro": true,
+   "tam": 64,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "gif",
+   "t": 91.035,
+   "x": 390,
+   "y": 4887,
+   "src": "127_raiva_anime_emburrada",
+   "w": 220,
+   "gw": 380,
+   "gh": 298,
+   "prop": 1.2752,
+   "n": 18,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 81.7999,
+   "x": 810,
+   "y": 4977,
+   "txt": "Dealroom, 30/09/2026 (parcial)",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 91.7499,
+   "x": 590,
+   "y": 5002,
+   "txt": "nas *empresas*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 91.9999,
+   "x": 840,
+   "y": 5342,
+   "src": "p_funcionario1.jpg",
+   "w": 480,
+   "prop": 1.4342,
+   "rot": 2,
+   "leg": "o escritório de antes",
+   "tl": 26
+  },
+  {
+   "tipo": "numero",
+   "t": 93.794,
+   "x": 330,
+   "y": 5152,
+   "valor": 95,
+   "suf": "%",
+   "tam": 250,
+   "cor": "vermelho",
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 96.996,
+   "x": 330,
+   "y": 5442,
+   "txt": "com ao menos\n1 fluxo com agente",
+   "centro": true,
+   "tam": 52,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 98.958,
+   "x": 360,
+   "y": 5682,
+   "valor": 25,
+   "pre": "~",
+   "suf": "%",
+   "tam": 220,
+   "cor": "azul",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 100.205,
+   "x": 860,
+   "y": 5762,
+   "txt": "com *mais de 15*",
+   "centro": true,
+   "tam": 66,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 100.517,
+   "x": 590,
+   "y": 5942,
+   "txt": "não é o mundo todo:\né a pesquisa da IDC",
+   "centro": true,
+   "tam": 66,
+   "vel": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 92.2999,
+   "x": 590,
+   "y": 6117,
+   "txt": "IDC MarketScape 2026, dado de julho/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 101.11659999999999,
+   "x": 1650,
+   "y": 5002,
+   "txt": "por que *tanto* dinheiro?",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 101.4666,
+   "x": 1265,
+   "y": 5242,
+   "txt": "você",
+   "centro": true,
+   "tam": 100,
+   "cor": "azul"
+  },
+  {
+   "tipo": "foto",
+   "t": 101.5666,
+   "x": 1650,
+   "y": 5352,
+   "src": "robos",
+   "w": 230,
+   "prop": 0.5436,
+   "px": 468,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 101.66659999999999,
+   "x": 2035,
+   "y": 5242,
+   "txt": "tudo",
+   "centro": true,
+   "tam": 100,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 103.632,
+   "x": 1400,
+   "y": 5307,
+   "pts": [
+    [
+     1400,
+     5307
+    ],
+    [
+     1510,
+     5310
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 103.932,
+   "x": 1790,
+   "y": 5310,
+   "pts": [
+    [
+     1790,
+     5310
+    ],
+    [
+     1885,
+     5307
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 104.143,
+   "x": 1650,
+   "y": 5607,
+   "txt": "o *atravessador* das suas decisões",
+   "centro": true,
+   "tam": 54,
+   "vel": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 104.543,
+   "x": 1390,
+   "y": 5762,
+   "txt": "contexto pessoal",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 105.457,
+   "x": 1910,
+   "y": 5772,
+   "txt": "comércio",
+   "tam": 52,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 105.991,
+   "x": 1380,
+   "y": 5887,
+   "txt": "automação",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 106.761,
+   "x": 1910,
+   "y": 5897,
+   "txt": "ecossistema",
+   "tam": 52,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 107.261,
+   "x": 1650,
+   "y": 6012,
+   "txt": "assinatura",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "texto",
+   "t": 107.5833,
+   "x": 2710,
+   "y": 5002,
+   "txt": "a empresa de *uma pessoa*",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 107.88329999999999,
+   "x": 2690,
+   "y": 5347,
+   "src": "p_loja.jpg",
+   "w": 600,
+   "prop": 1.3333,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 108.959,
+   "x": 2410,
+   "y": 5632,
+   "txt": "atendimento",
+   "tam": 54,
+   "rot": 3,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 109.695,
+   "x": 3010,
+   "y": 5632,
+   "txt": "marketing",
+   "tam": 54,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 110.283,
+   "x": 2410,
+   "y": 5752,
+   "txt": "financeiro",
+   "tam": 54,
+   "rot": 3,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 111.048,
+   "x": 3010,
+   "y": 5752,
+   "txt": "sistemas",
+   "tam": 54,
+   "rot": -3,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "texto",
+   "t": 112.262,
+   "x": 2710,
+   "y": 5842,
+   "txt": "*1* coordena",
+   "centro": true,
+   "tam": 130,
+   "vel": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 113.779,
+   "x": 2710,
+   "y": 6002,
+   "txt": "o que exigia vários",
+   "centro": true,
+   "tam": 92,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 115.0833,
+   "x": 2710,
+   "y": 6147,
+   "txt": "e na *sua casa*",
+   "centro": true,
+   "tam": 116,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 115.88,
+   "x": 2470,
+   "y": 6357,
+   "txt": "organiza despesas",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 116.792,
+   "x": 2470,
+   "y": 6507,
+   "txt": "pesquisa preços",
+   "tam": 52,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 117.753,
+   "x": 2470,
+   "y": 6657,
+   "txt": "lembra datas",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 115.38329999999999,
+   "x": 2990,
+   "y": 6487,
+   "src": "cofre1",
+   "w": 380,
+   "prop": 1.2113,
+   "px": 665,
+   "rot": 4
+  },
+  {
+   "tipo": "impresso",
+   "t": 118.104,
+   "x": 2510,
+   "y": 6997,
+   "src": "p_casal1.jpg",
+   "w": 520,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "balao",
+   "t": 118.604,
+   "x": 2960,
+   "y": 6807,
+   "txt": "amor, você lembrou!",
+   "tam": 50,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 121.068,
+   "x": 2920,
+   "y": 7187,
+   "txt": "SALVO PELA IA",
+   "tam": 58,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 122.2833,
+   "x": 1650,
+   "y": 6147,
+   "txt": "só que tem um *problema*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 123.248,
+   "x": 1385,
+   "y": 6307,
+   "txt": "chatbot erra a\n*resposta*",
+   "centro": true,
+   "tam": 64,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 124.897,
+   "x": 1920,
+   "y": 6307,
+   "txt": "agente erra a\n*AÇÃO*",
+   "centro": true,
+   "tam": 68,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 122.5833,
+   "x": 1950,
+   "y": 6737,
+   "src": "lixeira",
+   "w": 300,
+   "prop": 0.6555,
+   "px": 567,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 126.359,
+   "x": 1420,
+   "y": 6587,
+   "txt": "e-mail errado",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 127.065,
+   "x": 1420,
+   "y": 6707,
+   "txt": "arquivos apagados",
+   "tam": 52,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 127.977,
+   "x": 1420,
+   "y": 6827,
+   "txt": "dinheiro movido",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 127.009,
+   "x": 1420,
+   "y": 7102,
+   "src": "156_dor_senhor_e_casa_pegando_fogo",
+   "w": 330,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 128.127,
+   "x": 1910,
+   "y": 7057,
+   "txt": "mais riscos: vazamento,\ncusto de API, invasão",
+   "centro": true,
+   "tam": 44,
+   "vel": 48
+  },
+  {
+   "tipo": "texto",
+   "t": 128.81660000000002,
+   "x": 590,
+   "y": 6147,
+   "txt": "e já *aconteceu*",
+   "centro": true,
+   "tam": 116,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 129.06660000000002,
+   "x": 400,
+   "y": 6617,
+   "src": "p_yue.jpg",
+   "w": 490,
+   "prop": 0.9641,
+   "rot": -1.5,
+   "leg": "Tecnoblog, fev/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "balao",
+   "t": 133.785,
+   "x": 920,
+   "y": 6457,
+   "txt": "não faça nada\nsem eu mandar",
+   "tam": 44,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 135.829,
+   "x": 920,
+   "y": 6687,
+   "txt": "apagando...",
+   "tam": 50,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 137.077,
+   "x": 270,
+   "y": 6957,
+   "txt": "*PARE!*",
+   "centro": true,
+   "tam": 140,
+   "vel": 12
+  },
+  {
+   "tipo": "texto",
+   "t": 137.616,
+   "x": 270,
+   "y": 7117,
+   "txt": "ignorado",
+   "centro": true,
+   "tam": 90
+  },
+  {
+   "tipo": "foto",
+   "t": 138.324,
+   "x": 650,
+   "y": 7027,
+   "src": "correndo2",
+   "w": 220,
+   "prop": 0.6641,
+   "px": 526
+  },
+  {
+   "tipo": "gif",
+   "t": 139.518,
+   "x": 960,
+   "y": 7077,
+   "src": "141_medo_gato_boca_aberta",
+   "w": 270,
+   "gw": 380,
+   "gh": 369,
+   "prop": 1.0298,
+   "n": 12,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 140.669,
+   "x": 440,
+   "y": 7247,
+   "txt": "ela trabalha com segurança de IA",
+   "tam": 34,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 142.5833,
+   "x": 590,
+   "y": 7292,
+   "txt": "e a *segurança*?",
+   "centro": true,
+   "tam": 116,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 145.048,
+   "x": 320,
+   "y": 7442,
+   "valor": 30,
+   "suf": " agentes",
+   "tam": 94,
+   "d": 0.4
+  },
+  {
+   "tipo": "impresso",
+   "t": 142.8833,
+   "x": 860,
+   "y": 7622,
+   "src": "p_porta1.jpg",
+   "w": 430,
+   "prop": 1.5,
+   "rot": 2
+  },
+  {
+   "tipo": "numero",
+   "t": 146.016,
+   "x": 325,
+   "y": 7577,
+   "valor": 25,
+   "suf": " de 30",
+   "tam": 124,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 146.919,
+   "x": 325,
+   "y": 7742,
+   "txt": "não mostram os testes\ninternos de segurança",
+   "centro": true,
+   "tam": 44,
+   "vel": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 149.095,
+   "x": 520,
+   "y": 7972,
+   "txt": "1. permissão limitada",
+   "tam": 66,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 149.957,
+   "x": 650,
+   "y": 8117,
+   "txt": "2. aprovação humana",
+   "tam": 66,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 150.928,
+   "x": 560,
+   "y": 8262,
+   "txt": "3. ambiente isolado",
+   "tam": 66,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 143.509,
+   "x": 590,
+   "y": 8417,
+   "txt": "Índice de Agentes de IA 2025 (Cambridge, MIT e outros)",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 152.0833,
+   "x": 1650,
+   "y": 7292,
+   "txt": "o que *vem aí*",
+   "centro": true,
+   "tam": 116,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 152.557,
+   "x": 1650,
+   "y": 7502,
+   "txt": "CENÁRIO, NÃO GARANTIA",
+   "tam": 60,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 152.5333,
+   "x": 1250,
+   "y": 7602,
+   "txt": "*2026*",
+   "centro": true,
+   "tam": 90,
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 152.73329999999999,
+   "x": 1780,
+   "y": 7612,
+   "txt": "corrida dos assistentes",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 154.016,
+   "x": 1250,
+   "y": 7732,
+   "txt": "*2027*",
+   "centro": true,
+   "tam": 90,
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 154.21599999999998,
+   "x": 1780,
+   "y": 7742,
+   "txt": "equipes digitais",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 155.74,
+   "x": 1250,
+   "y": 7862,
+   "txt": "*2028*",
+   "centro": true,
+   "tam": 90,
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 155.94,
+   "x": 1780,
+   "y": 7872,
+   "txt": "agente fala com agente",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 157.387,
+   "x": 1250,
+   "y": 7992,
+   "txt": "*2030*",
+   "centro": true,
+   "tam": 90,
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 157.587,
+   "x": 1780,
+   "y": 8002,
+   "txt": "empresas nativas em IA",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 155.428,
+   "x": 1400,
+   "y": 8282,
+   "src": "reuniao",
+   "w": 400,
+   "prop": 1.3229,
+   "px": 467,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 158.563,
+   "x": 1930,
+   "y": 8272,
+   "src": "xadrez1",
+   "w": 170,
+   "prop": 0.542,
+   "px": 271,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 159.45000000000002,
+   "x": 2710,
+   "y": 7292,
+   "txt": "a nova *habilidade*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 159.75,
+   "x": 2460,
+   "y": 7652,
+   "src": "p_maestro4.jpg",
+   "w": 460,
+   "prop": 1.1464,
+   "rot": -2,
+   "leg": "maestro, Erich Salomon",
+   "tl": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 162.749,
+   "x": 2985,
+   "y": 7462,
+   "txt": "delegar",
+   "centro": true,
+   "tam": 68,
+   "cor": "vermelho",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 163.337,
+   "x": 2985,
+   "y": 7592,
+   "txt": "supervisionar",
+   "centro": true,
+   "tam": 68,
+   "cor": "vermelho",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 164.219,
+   "x": 2985,
+   "y": 7722,
+   "txt": "coordenar",
+   "centro": true,
+   "tam": 68,
+   "cor": "vermelho",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 166.191,
+   "x": 2710,
+   "y": 7932,
+   "txt": "antes: *operar* computadores",
+   "centro": true,
+   "tam": 68,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 168.25,
+   "x": 2710,
+   "y": 8042,
+   "txt": "agora: *administrar* os que\noperam por nós",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 171.354,
+   "x": 2710,
+   "y": 8237,
+   "txt": "*comandar* agentes?",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 173.027,
+   "x": 2710,
+   "y": 8347,
+   "txt": "ou competir contra eles?",
+   "centro": true,
+   "tam": 72,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 175.3667,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*comandar* ou *competir*?",
+   "centro": true,
+   "tam": 262,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Imagine acordar amanhã, pegar o celular e descobrir que, enquanto você dormia, alguém respondeu seus clientes, organizou suas finanças, pesquisou seus concorrentes, preparou uma apresentação e programou suas publicações.",
+   "blocos": [],
+   "duracao": 9.6333
+  },
+  {
+   "fala": "E esse alguém não pediu salário, férias, nem sequer uma máquina de café. Começou a guerra dos agentes de inteligência artificial.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "Até pouco tempo, você perguntava ao ChatGPT e recebia uma resposta. Agora, você delega um objetivo, e a inteligência artificial executa as etapas para chegar lá. A briga deixou de ser quem responde melhor. É quem executa melhor.",
+   "blocos": [],
+   "duracao": 10.7
+  },
+  {
+   "fala": "Olha o placar. A OpenAI lançou o Dots: trabalha em segundo plano, acompanha objetivos e tem um computador só dele na nuvem.",
+   "blocos": [],
+   "duracao": 6.1333
+  },
+  {
+   "fala": "A Meta entrou com o Muse, que funciona até pelo WhatsApp.",
+   "blocos": [],
+   "duracao": 2.9333
+  },
+  {
+   "fala": "O Google trouxe o Gemini Spark, já disponível no Brasil, ligado aos seus e-mails, documentos e compromissos.",
+   "blocos": [],
+   "duracao": 5.0333
+  },
+  {
+   "fala": "O Grok Bot usa um computador na nuvem para navegar, escrever e executar código.",
+   "blocos": [],
+   "duracao": 3.9667
+  },
+  {
+   "fala": "Já a Anthropic tem o Claude: Code para programar, Cowork para produzir e o Duet, que segue trabalhando com o aplicativo fechado.",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Mas a guerra não é só das gigantes. O OpenClaw e o Hermes Agent são de código aberto: você mesmo hospeda, troca o modelo, cria habilidades e conecta seus aplicativos.",
+   "blocos": [],
+   "duracao": 7.8667
+  },
+  {
+   "fala": "A n8n, famosa pelos fluxos que conectam serviços e agentes, lançou o Nod: um agente pessoal de código aberto, que roda no seu próprio computador. E o agente Manus? A Meta comprou por cerca de dois bilhões de dólares, e a China barrou.",
+   "blocos": [],
+   "duracao": 11.2333
+  },
+  {
+   "fala": "E o que tem dentro de um agente? O modelo de linguagem é o cérebro. As APIs são as mãos. A memória é a experiência. E os agendadores trabalham enquanto você dorme.",
+   "blocos": [],
+   "duracao": 7.7333
+  },
+  {
+   "fala": "Some habilidades, subagentes e limites de permissão, e pronto: um funcionário digital.",
+   "blocos": [],
+   "duracao": 4.3
+  },
+  {
+   "fala": "Segundo a Dealroom, 21 startups de agentes pessoais captaram um bilhão e oitocentos milhões de dólares em 2026, até setembro. Só a Instinct levou um bilhão e quatrocentos. As outras vinte dividiram o troco.",
+   "blocos": [],
+   "duracao": 10.5
+  },
+  {
+   "fala": "Nas empresas, a IDC diz que, em julho, 95% das organizações pesquisadas já tinham pelo menos um fluxo com agentes funcionando. E quase 25% tinham mais de quinze.",
+   "blocos": [],
+   "duracao": 9.3667
+  },
+  {
+   "fala": "Por que tanto dinheiro? Porque quem for seu assistente fica entre você e suas decisões: o que compra, como trabalha e com quem fala.",
+   "blocos": [],
+   "duracao": 6.4667
+  },
+  {
+   "fala": "Imagine uma pequena empresa com agentes no atendimento, no marketing, no financeiro e no desenvolvimento. Uma pessoa coordenando o que antes exigia vários profissionais.",
+   "blocos": [],
+   "duracao": 7.5
+  },
+  {
+   "fala": "Em casa, ele organiza despesas, pesquisa preços e lembra até o aniversário de casamento. Finalmente, uma tecnologia capaz de salvar relacionamentos.",
+   "blocos": [],
+   "duracao": 7.2
+  },
+  {
+   "fala": "Mas existe um problema. O chatbot erra uma resposta. O agente erra uma ação: envia o e-mail errado, apaga arquivos ou movimenta dinheiro.",
+   "blocos": [],
+   "duracao": 6.5333
+  },
+  {
+   "fala": "E já aconteceu. Summer Yue, diretora de alinhamento da Meta, deu acesso ao e-mail para o OpenClaw e avisou: não faça nada sem minha ordem. Ele começou a apagar mensagens. Ela mandou parar, ele ignorou, e ela correu até o computador. Detalhe: o trabalho dela é segurança de inteligência artificial.",
+   "blocos": [],
+   "duracao": 13.7667
+  },
+  {
+   "fala": "Um índice com pesquisadores de Cambridge e do MIT analisou 30 agentes. 25 não divulgam resultados internos de segurança. Por isso: permissão limitada, aprovação humana e ambiente isolado.",
+   "blocos": [],
+   "duracao": 9.5
+  },
+  {
+   "fala": "O que vem aí? Não é garantia, é cenário: equipes de humanos e agentes, agentes negociando com agentes e empresas minúsculas com operação de gigante.",
+   "blocos": [],
+   "duracao": 7.3667
+  },
+  {
+   "fala": "Talvez a habilidade mais valiosa não seja usar inteligência artificial. Será delegar, supervisionar e coordenar. Durante décadas, aprendemos a operar computadores. Agora, aprendemos a administrar computadores que operam por nós.",
+   "blocos": [],
+   "duracao": 10.9667
+  },
+  {
+   "fala": "A pergunta é: você vai comandar seus próprios agentes, ou competir contra quem já tem uma equipe inteira deles?",
+   "blocos": [],
+   "duracao": 5.0
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5333
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.491,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.588,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.441,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.558,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.646,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.999,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.459,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 10.203,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.359,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 16.479,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.155,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 20.088,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.917,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.317,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.717,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 26.67,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.0,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.908,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.791,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.703,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.177,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 34.572,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.687,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.111,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.341,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 38.569,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.167,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.54,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.72,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.438,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.141,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.641,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 43.699,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 44.687,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.966,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 46.905,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 48.258,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 48.823,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 49.123,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 48.308,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 50.637,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.653,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 53.46,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 54.722,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 55.655,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 56.116,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 57.184,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 58.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 62.053,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 61.803,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 63.319,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 64.409,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 64.809,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 65.675,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 65.975,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 68.679,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 66.175,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 69.737,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 72.664,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 77.155,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 77.455,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 77.655,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 77.861,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 78.714,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 79.096,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 81.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 91.235,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 82.02,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 92.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 92.52,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 101.787,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 104.763,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 105.677,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 106.211,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 106.981,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 107.481,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 108.103,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 109.179,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 109.915,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 110.503,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 111.268,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 116.1,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 117.012,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 117.973,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 115.603,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 118.324,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 118.704,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 121.148,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 122.803,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 126.579,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 127.285,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 128.197,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 127.209,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 129.287,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 133.885,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 136.049,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 138.544,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 139.718,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 140.889,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 143.103,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 149.315,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 150.177,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 151.148,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 143.729,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 152.637,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 155.648,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 158.783,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 159.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 178.62,
+ "sfx": "assets/sfx.flac"
+}

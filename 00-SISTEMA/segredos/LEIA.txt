@@ -3,5 +3,6 @@
 # Para usar: copie cada *.exemplo para o mesmo nome SEM ".exemplo" e preencha:
 #   elevenlabs.key   -> voz (https://elevenlabs.io, plano grátis serve)
 #   instagram.json   -> publicação/pesquisa via API oficial da Meta
-#   telegram.key     -> aprovação pelo Telegram (piloto automático)
+#   hermes.json      -> servidor e caminho da chave no cofre do Hermes (enviar.py; só o caminho, nunca a chave)
+#   telegram.key     -> antigo (aprovação pelo Telegram, desativada)
 # Sem as chaves o sistema continua funcionando: voz cai para edge-tts (grátis) e a publicação vira manual.

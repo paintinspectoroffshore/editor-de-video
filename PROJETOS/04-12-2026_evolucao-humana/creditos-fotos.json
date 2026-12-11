@@ -1,0 +1,80 @@
+{
+ "darwin": {
+  "titulo": "Charles Darwin by Julia Margaret Cameron, c. 1868",
+  "autor": "Julia Margaret Cameron",
+  "licenca": "PDM",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron,_c._1868.jpg"
+ },
+ "leite": {
+  "titulo": "Two Glasses of Milk",
+  "autor": "Alabama Extension",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/184594136@N08/52633675811"
+ },
+ "bajau": {
+  "titulo": "Bajau Laut Pictures 6",
+  "autor": "Torben Venning",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=21546951"
+ },
+ "tesoura": {
+  "titulo": "DNA Double Helix",
+  "autor": "National Institutes of Health (NIH)",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/132318516@N08/20468181866"
+ },
+ "doudna": {
+  "titulo": "Jennifer Doudna",
+  "autor": "Koninklijke Nederlandse Akademie van Wetenschappen",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/79173061@N08/26658739920"
+ },
+ "hejiankui": {
+  "titulo": "He Jiankui (cropped)",
+  "autor": "The He Lab",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=74768423"
+ },
+ "embriao": {
+  "titulo": "Primitive Trilaminar Human Embryo in Tubal Pregnancy (40X)",
+  "autor": "euthman",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/78147607@N00/3944578509"
+ },
+ "neuralink": {
+  "titulo": "Elon Musk and the Neuralink Future",
+  "autor": "jurvetson",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/44124348109@N01/50280652497"
+ },
+ "harbisson": {
+  "titulo": "Neil Harbisson",
+  "autor": "Neil Harbisson",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/25958224@N02/8122856863"
+ },
+ "cerebro": {
+  "titulo": "Normal Human Brain",
+  "autor": "National Institutes of Health (NIH)",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/132318516@N08/26680098405"
+ },
+ "penrose": {
+  "titulo": "Roger Penrose June 2007",
+  "autor": "Andrej Bauer",
+  "licenca": "CC BY-SA 2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Roger_Penrose_June_2007.jpg"
+ },
+ "microtubulo": {
+  "titulo": "Microtubules and tau aggregates",
+  "autor": "National Institutes of Health (NIH)",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/132318516@N08/52907982176"
+ },
+ "cranio": {
+  "titulo": "Oldest Homo sapiens skull (Jebel Irhoud)",
+  "autor": "Philipp Gunz, MPI EVA Leipzig",
+  "licenca": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oldest_Homo_sapiens_skull.webp"
+ }
+}

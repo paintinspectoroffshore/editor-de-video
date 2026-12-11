@@ -1,0 +1,549 @@
+{
+  "titulo": "23-11-2026_real-bet",
+  "perfil": "@well.free",
+  "serie": "OBSERVAÇÃO Nº 01",
+  "composicao": "Observacao",
+  "voz": {
+    "motor": "eleven",
+    "id": "i8rv83UTKnzq0PzTrxjL",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.85
+    },
+    "tempo": 1.2,
+    "pausas": 0.08,
+    "respiro": 0.05,
+    "limiarSilencio": "-32dB",
+    "tag": [
+      "tom de apresentador",
+      "confiante"
+    ]
+  },
+  "pronuncia": {},
+  "destaques": [
+    "bets",
+    "Tigrinho",
+    "62",
+    "22",
+    "risco",
+    "sistema",
+    "probabilidade",
+    "odd",
+    "lucro",
+    "eu quero"
+  ],
+  "duracaoMax": 130,
+  "cenas": [
+    {
+      "fala": "O governo federal proibiu as bets no Brasil, dias antes da eleição. E o brasileiro perdeu 62 bilhões de reais nelas em um ano.",
+      "fundo": {
+        "video": "stock/17398.mp4",
+        "escuro": 0.55
+      },
+      "blocos": [
+        {
+          "tipo": "recorte",
+          "img": "recortes/01-agencia-gov-bets-proibidas.jpg",
+          "fonte": "Agência Gov · 25/09/2026",
+          "w": 940,
+          "y": 470,
+          "rot": -2,
+          "em": 0
+        },
+        {
+          "tipo": "numero",
+          "valor": 62.5,
+          "prefixo": "R$ ",
+          "sufixo": " bi",
+          "casas": 1,
+          "rotulo": "perdidos pelas famílias em 2025",
+          "fonte": "Comsefaz · Agência Brasil · estimativa",
+          "y": 1010,
+          "em": "@62"
+        }
+      ],
+      "duracao": 7.2
+    },
+    {
+      "fala": "Tem quem diga que o governo acertou. Tem quem diga que errou feio. Mas a história é maior do que isso.",
+      "fundo": {
+        "video": "stock/46820.mp4",
+        "escuro": 0.6
+      },
+      "blocos": [
+        {
+          "tipo": "postit",
+          "texto": "acertou?",
+          "x": 290,
+          "y": 520,
+          "rot": -4,
+          "em": "@acertou"
+        },
+        {
+          "tipo": "postit",
+          "texto": "errou feio?",
+          "x": 790,
+          "y": 720,
+          "rot": 5,
+          "em": "@errou"
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "a história é maior",
+          "y": 1150,
+          "em": "@maior"
+        }
+      ],
+      "duracao": 5.1
+    },
+    {
+      "fala": "Milhões de brasileiros perdem dinheiro todo dia: no Tigrinho, nos cassinos online e nas bets esportivas.",
+      "fundo": {
+        "video": "stock/49370.mp4",
+        "escuro": 0.55
+      },
+      "blocos": [
+        {
+          "tipo": "lista",
+          "titulo": "onde o dinheiro some",
+          "itens": [
+            {
+              "t": "Tigrinho",
+              "em": "@Tigrinho"
+            },
+            {
+              "t": "Cassino online",
+              "em": "@cassinos"
+            },
+            {
+              "t": "Bets esportivas",
+              "em": "@bets"
+            }
+          ],
+          "y": 820
+        }
+      ],
+      "duracao": 5.3333
+    },
+    {
+      "fala": "A bet esportiva é um pouco diferente. Ela tem probabilidade, estatística, dado. Mas isso não prova que seja ética, nem eficiente, nem correta.",
+      "fundo": {
+        "video": "stock/12234.mp4",
+        "escuro": 0.55
+      },
+      "blocos": [
+        {
+          "tipo": "etiqueta",
+          "texto": "probabilidade · estatística · dado",
+          "y": 700,
+          "em": "@probabilidade"
+        },
+        {
+          "tipo": "carimbo",
+          "texto": "DADO ≠ ÉTICA",
+          "cor": "#D7263D",
+          "y": 1000,
+          "em": "@Mas"
+        }
+      ],
+      "duracao": 8.1333
+    },
+    {
+      "fala": "Observe comigo. Em 2023, a Operação Penalidade Máxima mostrou jogadores pagos para forçar cartão, expulsão e pênalti. Três condenados, com penas de até 22 anos.",
+      "fundo": {
+        "video": "stock/47687.mp4",
+        "escuro": 0.6
+      },
+      "blocos": [
+        {
+          "tipo": "etiqueta",
+          "texto": "Operação Penalidade Máxima · MP-GO",
+          "y": 560,
+          "em": "@Observe"
+        },
+        {
+          "tipo": "numero",
+          "valor": 22,
+          "sufixo": " anos",
+          "rotulo": "pena de até",
+          "fonte": "Jornal Opção · ago/2025",
+          "y": 980,
+          "em": "@22"
+        }
+      ],
+      "duracao": 9.5667
+    },
+    {
+      "fala": "E o caso do Bruno Henrique, do Flamengo: um cartão amarelo suspeito julgado no STJD. Doze jogos de suspensão. No recurso, só multa de 100 mil reais.",
+      "fundo": {
+        "video": "stock/736.mp4",
+        "escuro": 0.6
+      },
+      "blocos": [
+        {
+          "tipo": "recorte",
+          "img": "recortes/06-dgabc-bruno-henrique-multa.jpg",
+          "fonte": "Diário do Grande ABC · 13/11/2025",
+          "w": 980,
+          "y": 520,
+          "rot": 1.5,
+          "em": 0
+        },
+        {
+          "tipo": "lista",
+          "titulo": "STJD",
+          "itens": [
+            {
+              "t": "set/2025: 12 jogos",
+              "em": "@Doze"
+            },
+            {
+              "t": "nov/2025: multa R$ 100 mil",
+              "em": "@multa"
+            }
+          ],
+          "y": 1000,
+          "w": 860
+        }
+      ],
+      "duracao": 8.7
+    },
+    {
+      "fala": "A medida provisória ainda precisa ser votada no Congresso. Mas o apostador continua exposto.",
+      "fundo": {
+        "video": "stock/38480.mp4",
+        "escuro": 0.6
+      },
+      "blocos": [
+        {
+          "tipo": "recorte",
+          "img": "recortes/08-focus-mp-prorrogada-60-dias.jpg",
+          "fonte": "Focus Gaming News",
+          "w": 940,
+          "y": 560,
+          "rot": -1.5,
+          "em": 0
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "MP 1.394 · ainda sem votação",
+          "y": 1000,
+          "em": "@votada"
+        }
+      ],
+      "duracao": 4.6667
+    },
+    {
+      "fala": "Só que o brasileiro ama futebol. O time no fim de semana, a final, a resenha com os amigos, aquela fezinha.",
+      "fundo": {
+        "videos": [
+          "stock/9585.mp4",
+          "stock/44599.mp4"
+        ],
+        "troca": 2.6,
+        "escuro": 0.35
+      },
+      "legenda": "base",
+      "blocos": [
+        {
+          "tipo": "postit",
+          "texto": "a fezinha com os amigos",
+          "x": 760,
+          "y": 640,
+          "rot": -4,
+          "em": "@fezinha"
+        }
+      ],
+      "duracao": 5.6667
+    },
+    {
+      "fala": "A gente não está mandando ninguém apostar. O risco é real, e é pior para quem não tem informação.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "carimbo",
+          "texto": "NÃO É CONVITE",
+          "cor": "#D7263D",
+          "y": 620,
+          "em": "@ninguém"
+        },
+        {
+          "tipo": "postit",
+          "texto": "o risco é real",
+          "x": 300,
+          "y": 980,
+          "rot": 4,
+          "em": "@risco"
+        }
+      ],
+      "duracao": 5.0667
+    },
+    {
+      "fala": "Agora pensa: e se, antes de cada jogo, você tivesse um sistema quantitativo para medir o risco?",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "mascote",
+          "pose": "pensando",
+          "y": 860,
+          "em": 0
+        },
+        {
+          "tipo": "postit",
+          "texto": "e se…?",
+          "x": 800,
+          "y": 360,
+          "rot": 5,
+          "em": "@e"
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "sistema quantitativo",
+          "y": 1230,
+          "em": "@sistema"
+        }
+      ],
+      "duracao": 5.0
+    },
+    {
+      "fala": "É esse sistema que eu quero te mostrar. Ele calcula a probabilidade de cada resultado, em mais de 150 mercados.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/03_previsao.mp4",
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "previsão ao vivo"
+        },
+        {
+          "tipo": "numero",
+          "valor": 150,
+          "prefixo": "+",
+          "rotulo": "mercados por jogo",
+          "fonte": "documentação do sistema",
+          "y": 1120,
+          "em": "@150"
+        }
+      ],
+      "duracao": 5.9
+    },
+    {
+      "fala": "Compara a odd justa com a odd da casa e mostra se existe valor ou não.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/09_comparador_odds.mp4",
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "comparador de odds"
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "odd justa × odd da casa",
+          "y": 1120,
+          "em": "@odd"
+        }
+      ],
+      "duracao": 3.8667
+    },
+    {
+      "fala": "Estatísticas dos últimos jogos, confronto direto, escalações, árbitro e jogo ao vivo, tudo na mesma tela.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/04_numeros_confronto.mp4",
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "estatísticas do jogo"
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "jogos · confronto · escalações",
+          "y": 1120,
+          "em": "@últimos"
+        }
+      ],
+      "duracao": 5.6667
+    },
+    {
+      "fala": "Ele só mostra tendência com acerto real validado no histórico.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/07_tendencias.mp4",
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "tendências validadas"
+        },
+        {
+          "tipo": "carimbo",
+          "texto": "VALIDADO NO HISTÓRICO",
+          "cor": "verde",
+          "y": 1120,
+          "em": "@validado"
+        }
+      ],
+      "duracao": 3.1667
+    },
+    {
+      "fala": "E derruba mito: apostar contra o time cansado? Os dados mostram que dá errado.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/08_estrategias_banca.mp4",
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "mitos testados"
+        },
+        {
+          "tipo": "numero",
+          "valor": -11,
+          "sufixo": " p.p.",
+          "rotulo": "apostar contra o time cansado",
+          "fonte": "validação histórica do sistema · 365 dias",
+          "y": 1010,
+          "corpo": 170,
+          "em": "@cansado"
+        }
+      ],
+      "duracao": 4.1
+    },
+    {
+      "fala": "Tem gestão de banca, com limite por aposta e stop-loss, para você ver o risco antes de decidir.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/08_estrategias_banca.mp4",
+          "inicio": 4.5,
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "gestão de banca"
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "limite por aposta · stop-loss",
+          "y": 1120,
+          "em": "@limite"
+        }
+      ],
+      "duracao": 4.7333
+    },
+    {
+      "fala": "Para quem não sabe analisar, ele organiza. Para quem já tem experiência, é uma segunda opinião com número.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "monitor",
+          "src": "app/01_visao_geral.mp4",
+          "y": 600,
+          "w": 980,
+          "em": 0,
+          "rotulo": "visão geral"
+        },
+        {
+          "tipo": "postit",
+          "texto": "quem não sabe analisar",
+          "x": 300,
+          "y": 1120,
+          "rot": -4,
+          "em": "@organiza"
+        },
+        {
+          "tipo": "postit",
+          "texto": "quem já tem experiência",
+          "x": 790,
+          "y": 1220,
+          "rot": 4,
+          "em": "@experiência"
+        }
+      ],
+      "duracao": 4.9333
+    },
+    {
+      "fala": "E nenhum sistema garante lucro. Este aqui mostra o risco, não promete ganho.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "carimbo",
+          "texto": "SEM GARANTIA DE LUCRO",
+          "cor": "#D7263D",
+          "y": 780,
+          "em": "@garante"
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "+18 · jogue com responsabilidade",
+          "y": 1100,
+          "em": "@risco"
+        }
+      ],
+      "duracao": 4.1
+    },
+    {
+      "fala": "O custo é baixíssimo e está ao alcance de qualquer um. Roda direto no seu computador ou por assinatura.",
+      "fundo": "mesa",
+      "blocos": [
+        {
+          "tipo": "mascote",
+          "pose": "celular",
+          "y": 860,
+          "em": 0
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "no seu computador · ou por assinatura",
+          "y": 1180,
+          "em": "@computador"
+        }
+      ],
+      "duracao": 5.0333
+    },
+    {
+      "fala": "Quer conhecer? Comenta \"eu quero\" aqui embaixo e eu te mando os detalhes.",
+      "fundo": "preto",
+      "blocos": [
+        {
+          "tipo": "etiqueta",
+          "texto": "comenta: eu quero",
+          "y": 900,
+          "em": "@Comenta",
+          "cursor": true
+        }
+      ],
+      "duracao": 3.6
+    },
+    {
+      "fala": "E segue o @well.free. Observação Nº 01 encerrada.",
+      "fundo": "preto",
+      "blocos": [
+        {
+          "tipo": "seguir",
+          "nome": "Well Machado",
+          "perfil": "@well.free",
+          "posts": "22",
+          "seguidores": "13 mil",
+          "seguindo": "592",
+          "bio": "dados antes da emoção",
+          "titulo": "OBSERVAÇÃO Nº 01 · ENCERRADA",
+          "selo": "VOCÊ CHEGOU CEDO ✓",
+          "em": 0
+        }
+      ],
+      "duracao": 5.2667
+    }
+  ]
+}

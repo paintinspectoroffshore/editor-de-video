@@ -262,3 +262,29 @@ Ref. 54 (`CATALOGO/54_TH-split-grafico-topo-rosto/DNA.md`). Uso: cliente/usuári
 - **Desenho:** ícones SVG de traço fino (≈3 px) que se desenham; preenchimento vermelho/azul só no acento; cartões creme com borda preta 2,5 px (vermelha 3,5 px no destaque).
 - **Rosto:** `janelas` movem o recorte (0,4 s); `desfoque:true` = blur 26 px + 35% escuro + 18% azul (esconde texto queimado do original). Vídeo acaba antes da narração → congela o último quadro. Crédito `rosto.fonte` em mono no rodapé.
 - **Regras:** blocos só entre y 215–740 (margem 60 px); âncora `@palavra` cedo o bastante para o bloco ficar ≥1 s na tela; legenda some em cena `legenda:"nao"` (CTA).
+
+## Estilo Observação (23/11/2026, primeiro uso: real-bet) — dossiê de investigação numerado
+Ref. 83 (`CATALOGO/83_documentario-01/DNA.md`). Estudo, não cópia: a TV antiga virou monitor de sala de análise, o quadro/sofá virou mural de cortiça com fichas de jogo e bandeirinha de escanteio, a madeira ganhou feltro verde, o mascote cristal virou terno com cabeça de bola facetada. Uso: tema tratado como **caso** (dados, apostas/probabilidade, padrões de comportamento). Código `src/observacao/VideoObservacao.tsx`, composições `Observacao` (9:16) e `ObservacaoYt` (16:9, mesmo código: layout lê `useVideoConfig()`). Cardápio: `00-SISTEMA/templates/observacao_blocos.md`; ROTEIRO.md com `estilo: Observacao` + `produzir.py montar`.
+- **Cores:** preto `#0A0A0A`, madeira `#2A180D/#5E3B1E`, feltro `#0B2016`, cortiça `#8A5A2B`, luz âmbar `#C98A3A`, **vermelho `#D7263D`** (palavra-chave, linha, pino, carimbo, caneta), **verde-gramado `#1F8A4C`** (acento 2: barras, abajur, selo final), papel `#E9E1CC`, post-it `#F5D33B`, legenda do monitor `#F2C94C`.
+- **Tipos:** legenda Montserrat 900 caixa alta 66 px, karaokê leve (palavra ainda não dita a 42%), `destaques` e números em vermelho, y≈69%; etiquetas e listas Special Elite (máquina); post-it Caveat 700; HUD JetBrains Mono.
+- **HUD fixo:** `● AO VIVO` piscando + timecode HH:MM:SS:QQ corrente, `@well.free` à direita, linha vermelha com marcador branco = progresso, série "OBSERVAÇÃO Nº 01 · REAL BET" embaixo. Vinheta + grão de filme em todo quadro.
+- **Movimento:** dolly-in 1→1,06 em toda cena; corte seco (fade preto 0,2 s só com `transicao:preto`); polaroid cai com balanço; etiqueta carimba; texto à máquina com ▌; caneta desenha (stroke); monitor liga como CRT; números contam e barras crescem.
+- **Fundos:** `mesa` | `mural` | `mural-vazio` | `preto`, texturas procedurais (SVG turbulence), sem foto de terceiros.
+- **Regras:** dado na tela sempre com `fonte` (monitor/numero/papel); escudos genéricos, nunca marca real; cartão `seguir` com números reais do perfil; ~6 s por plano, nunca 2 planos iguais seguidos.
+
+## Estilo HQ (28/11/2026, refs 43 + 40)
+- Quadrinho realista: nanquim com hachura, cor pintada, laranja de poste × azul-petróleo; agente = orbe ciano `#6FE7F0`.
+- Balão branco com contorno `#14110F` (Comic Neue 700); caixa amarela `#FFD23F` de narrador; grito em Bangers.
+- Legenda branca Montserrat, palavra atual 900 (demais 500), ciano só em destaque; posição por cena, nunca sobre rosto.
+- Recorte de notícia em pt-BR: cartão de papel próprio com veículo, data, "tradução livre do inglês" e domínio. Nunca imitar o site.
+- Movimento: câmera lenta contínua, camada flutuando/respirando, brilhos, painéis deslizando, entrada de página a cada cena.
+
+## Estilo Pincel (28/11/2026, primeiro uso: empresa-de-uma-pessoa) — traços do p5.brush
+- Fonte do traço: [p5.brush](https://github.com/acamposuribe/p5.brush) (MIT): carvão no contorno, aquarela nas manchas, marcador nos destaques.
+- Cor por assunto: fundo chapado vivo (azul, roxo, verde, vermelho, laranja), noite `#141022` para gancho/virada, creme `#f7f0e1` para explicação. Paleta em `src/pincel/desenhos.ts` (`COR`).
+- Movimento: o desenho se pinta seguindo o próprio traço, linha "fervendo" (3 versões, troca a cada 4 quadros), respingos na entrada, soco/tremor na palavra forte, três pinceladas gigantes na troca de cena.
+- Letra: Anton gigante sobre pincelada (sempre por cima dos desenhos); legenda caps, palavra atual em caixa colorida; fonte em pílula no topo.
+- Algo é desenhado a cada ideia falada (`em: "@palavra"`); nenhum trecho com tela parada por mais de ~1,5 s.
+
+## Variante 01-B · Quadro com fala real (01/12/2026, primeiro uso: superinteligencia-dario)
+Padrão 01 inteiro + trecho real de personalidade tocando dentro de um cartaz (`q.fala`, molduras `tv`/`celular`/`polaroid`/`quadrado`). Voz do Well para (`N. [FALA s]`), trilha cai a 30%, barra vermelha de progresso, etiqueta NOME · cargo, fonte "Veículo · mês/ano" (+ "dublado pelo YouTube"). Em volta, traços finos de caneta (`q.traco`, lw 4, grafite/azul/vermelho) desenham o que é citado, no tempo da palavra. Áudio dublado PT-BR quando houver; legenda PT-BR sempre. Ficha: `REFERENCIAS-OFICIAIS.md` §01-B; código `src/quadro/VideoQuadro.tsx` + `tracos.ts`.

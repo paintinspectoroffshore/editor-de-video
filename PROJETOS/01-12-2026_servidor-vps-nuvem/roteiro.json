@@ -1,0 +1,1378 @@
+{
+ "titulo": "Servidor, VPS, nuvem e PC",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.16,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.04,
+   "r": -1
+  },
+  {
+   "t": 2.958,
+   "d": 0.9,
+   "x": 590,
+   "y": 1102,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 4.933,
+   "d": 0.85,
+   "x": 1650,
+   "y": 862,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 8.914,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1092,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 10.9,
+   "d": 0.85,
+   "x": 2710,
+   "y": 862,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 13.606,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1102,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 16.867,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2007,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 20.193,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2237,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 22.367,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2037,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 25.285,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2177,
+   "z": 1.04,
+   "r": 0.4
+  },
+  {
+   "t": 26.364,
+   "d": 0.6,
+   "x": 590,
+   "y": 2017,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 27.75,
+   "d": 0.7,
+   "x": 590,
+   "y": 2227,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 28.567,
+   "d": 0.6,
+   "x": 590,
+   "y": 3152,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 31.341,
+   "d": 0.85,
+   "x": 590,
+   "y": 3362,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 32.963,
+   "d": 0.5,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 34.375,
+   "d": 0.8,
+   "x": 1650,
+   "y": 3352,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 35.2,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3142,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 38.431,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3382,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 40.433,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4297,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 42.178,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4507,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 44.655,
+   "d": 0.5,
+   "x": 1650,
+   "y": 4347,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 46.2,
+   "d": 0.7,
+   "x": 1650,
+   "y": 4467,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 46.983,
+   "d": 0.5,
+   "x": 590,
+   "y": 4387,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 48.46660000000001,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 432,
+   "txt": "a *CAMA* que\ncaiu da nuvem",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 335,
+   "y": 927,
+   "src": "p_cama.jpg",
+   "w": 440,
+   "prop": 1.334,
+   "rot": -3,
+   "leg": "a cama (ilustrativa)",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": -0.5,
+   "x": 845,
+   "y": 927,
+   "src": "p_nuvem.jpg",
+   "w": 420,
+   "prop": 1.3333,
+   "rot": 3,
+   "leg": "a nuvem",
+   "tl": 42
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.624,
+   "x": 845,
+   "y": 912,
+   "txt": "CAIU",
+   "tam": 110,
+   "rot": -10
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.158,
+   "x": 335,
+   "y": 1357,
+   "src": "p_pes.jpg",
+   "w": 420,
+   "prop": 1.3328,
+   "rot": 2,
+   "leg": "3h da manhã",
+   "tl": 42
+  },
+  {
+   "tipo": "gif",
+   "t": 3.92,
+   "x": 855,
+   "y": 1312,
+   "src": "024_reacao_olhar_vazio_camera",
+   "w": 400,
+   "gw": 380,
+   "gh": 213,
+   "prop": 1.784,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "sem sono"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.258,
+   "x": 855,
+   "y": 1522,
+   "txt": "queda da AWS · 20/10/2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 4.9833,
+   "x": 1650,
+   "y": 432,
+   "txt": "*preocupação?*",
+   "centro": true,
+   "tam": 110,
+   "vel": 32
+  },
+  {
+   "tipo": "carimbo",
+   "t": 6.374,
+   "x": 1905,
+   "y": 672,
+   "txt": "FOI A CAMA",
+   "tam": 58,
+   "rot": -5
+  },
+  {
+   "tipo": "impresso",
+   "t": 5.2833,
+   "x": 1390,
+   "y": 802,
+   "src": "p_quarto.jpg",
+   "w": 450,
+   "prop": 1.3333,
+   "rot": -2,
+   "leg": "quarto ilustrativo",
+   "tl": 38
+  },
+  {
+   "tipo": "texto",
+   "t": 8.614,
+   "x": 1905,
+   "y": 802,
+   "txt": "travada\nna *inclinação*",
+   "centro": true,
+   "tam": 72,
+   "vel": 28
+  },
+  {
+   "tipo": "numero",
+   "t": 9.664,
+   "x": 1400,
+   "y": 1112,
+   "valor": 43,
+   "suf": " °C",
+   "tam": 200,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.064,
+   "x": 1400,
+   "y": 1362,
+   "txt": "110 °F · relato de um cliente",
+   "tam": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 7.342,
+   "x": 1920,
+   "y": 1192,
+   "src": "ventilador",
+   "w": 380,
+   "prop": 0.9792,
+   "px": 519
+  },
+  {
+   "tipo": "texto",
+   "t": 10.385,
+   "x": 1920,
+   "y": 1412,
+   "txt": "plano B",
+   "centro": true,
+   "tam": 72,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.814,
+   "x": 1650,
+   "y": 1552,
+   "txt": "PCWorld e BNN Bloomberg, 10/2025 · depois ganhou modo sem nuvem",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 10.950000000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "*SERVIDOR*",
+   "centro": true,
+   "tam": 125,
+   "vel": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.25,
+   "x": 2445,
+   "y": 897,
+   "src": "p_cabos.jpg",
+   "w": 360,
+   "prop": 0.7506,
+   "rot": -2,
+   "leg": "o servidor",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.6,
+   "x": 2975,
+   "y": 742,
+   "src": "p_pes.jpg",
+   "w": 320,
+   "prop": 1.3328,
+   "rot": 3,
+   "leg": "a cama",
+   "tl": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 11.386,
+   "x": 2960,
+   "y": 952,
+   "pts": [
+    [
+     2960,
+     952
+    ],
+    [
+     2840,
+     1002
+    ],
+    [
+     2680,
+     972
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "seta": true,
+   "d": 0.45
+  },
+  {
+   "tipo": "texto",
+   "t": 12.755,
+   "x": 2990,
+   "y": 1002,
+   "txt": "“posso\nesfriar?”",
+   "centro": true,
+   "tam": 80,
+   "vel": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 13.706,
+   "x": 2710,
+   "y": 1192,
+   "txt": "atende *os outros*",
+   "centro": true,
+   "tam": 92,
+   "vel": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 14.716,
+   "x": 2380,
+   "y": 1342,
+   "valor": 24,
+   "suf": "h",
+   "tam": 180,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "cartao",
+   "t": 15.854,
+   "x": 2945,
+   "y": 1452,
+   "w": 500,
+   "pad": 26,
+   "tam": 50,
+   "titulo": "holerite",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "hora extra: 0",
+    "café: energia"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 16.916700000000002,
+   "x": 2710,
+   "y": 1577,
+   "txt": "*PC* atende você",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.216700000000003,
+   "x": 2465,
+   "y": 1947,
+   "src": "p_pc.jpg",
+   "w": 480,
+   "prop": 1.3333,
+   "rot": -2,
+   "leg": "o seu",
+   "tl": 42
+  },
+  {
+   "tipo": "balao",
+   "t": 18.15,
+   "x": 2995,
+   "y": 1887,
+   "txt": "um usuário:\nvocê",
+   "tam": 66,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "texto",
+   "t": 19.534,
+   "x": 2970,
+   "y": 2067,
+   "txt": "servidor?",
+   "centro": true,
+   "tam": 84,
+   "cor": "azul",
+   "vel": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.767,
+   "x": 2460,
+   "y": 2427,
+   "src": "p_robo.jpg",
+   "w": 470,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "“me dá essa tomada?”",
+   "tl": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 21.272,
+   "x": 2980,
+   "y": 2407,
+   "src": "201_confuso_homem_esfregando_o_rosto",
+   "w": 410,
+   "gw": 220,
+   "gh": 220,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "o site caiu",
+   "base": "por causa do tapete"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.117,
+   "x": 2710,
+   "y": 2697,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 22.416700000000002,
+   "x": 1650,
+   "y": 1577,
+   "txt": "*VPS* = apartamento",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 22.716700000000003,
+   "x": 1405,
+   "y": 2077,
+   "src": "p_predio.jpg",
+   "w": 480,
+   "prop": 0.8,
+   "rot": -2,
+   "leg": "prédio dividido",
+   "tl": 42
+  },
+  {
+   "tipo": "foto",
+   "t": 25.385,
+   "x": 1935,
+   "y": 2167,
+   "src": "chave",
+   "w": 400,
+   "prop": 2.5344,
+   "px": 958
+  },
+  {
+   "tipo": "texto",
+   "t": 25.585,
+   "x": 1920,
+   "y": 1807,
+   "txt": "a chave\né *sua*",
+   "centro": true,
+   "tam": 110,
+   "vel": 26
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.264,
+   "x": 1425,
+   "y": 2522,
+   "txt": "VPS: servidor virtual privado",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 24.52,
+   "x": 1650,
+   "y": 2587,
+   "txt": "vizinhos no mesmo prédio",
+   "centro": true,
+   "tam": 68,
+   "cor": "azul",
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 26.364,
+   "x": 590,
+   "y": 1577,
+   "txt": "o cano *estourou*",
+   "centro": true,
+   "tam": 108,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 26.614,
+   "x": 340,
+   "y": 1947,
+   "src": "p_pia.jpg",
+   "w": 460,
+   "prop": 1.3324,
+   "rot": -2,
+   "leg": "o seu servidor",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.35,
+   "x": 845,
+   "y": 1967,
+   "src": "p_encanador.jpg",
+   "w": 450,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "quem você queria",
+   "tl": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 27.783,
+   "x": 340,
+   "y": 2447,
+   "src": "227_trabalho_alien_na_obra",
+   "w": 350,
+   "gw": 240,
+   "gh": 300,
+   "prop": 0.8,
+   "n": 35,
+   "cols": 7,
+   "fps": 12,
+   "alfa": false,
+   "base": "quem você tem"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 27.983,
+   "x": 845,
+   "y": 2427,
+   "txt": "VOCÊ!",
+   "tam": 96,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.65,
+   "x": 590,
+   "y": 2697,
+   "txt": "há VPS gerenciada, com suporte incluso",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 28.6167,
+   "x": 590,
+   "y": 2722,
+   "txt": "*NUVEM* = hotel",
+   "centro": true,
+   "tam": 115,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 28.916700000000002,
+   "x": 340,
+   "y": 3082,
+   "src": "p_quarto1.jpg",
+   "w": 460,
+   "prop": 1.3333,
+   "rot": -2,
+   "leg": "usa",
+   "tl": 44
+  },
+  {
+   "tipo": "foto",
+   "t": 30.741,
+   "x": 855,
+   "y": 3072,
+   "src": "hotel",
+   "w": 360,
+   "prop": 1.1205,
+   "px": 493
+  },
+  {
+   "tipo": "balao",
+   "t": 31.141,
+   "x": 860,
+   "y": 3322,
+   "txt": "mais um\nquarto!",
+   "tam": 76,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "cartao",
+   "t": 31.491,
+   "x": 590,
+   "y": 3592,
+   "w": 800,
+   "pad": 30,
+   "tam": 60,
+   "titulo": "conta por consumo",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "usou 1 hora: paga 1",
+    "usou 100: paga 100"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.42,
+   "x": 590,
+   "y": 3842,
+   "txt": "definição: Instituto de Padrões dos EUA (800-145) · conta ilustrativa",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 32.963,
+   "x": 1650,
+   "y": 2722,
+   "txt": "esqueceu a *luz*?",
+   "centro": true,
+   "tam": 108,
+   "vel": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 33.213,
+   "x": 1400,
+   "y": 3102,
+   "src": "p_lampada.jpg",
+   "w": 470,
+   "prop": 1.3341,
+   "rot": -2,
+   "leg": "acesa desde março",
+   "tl": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 34.182,
+   "x": 1920,
+   "y": 3122,
+   "src": "182_surpresa_bichinho_amarelo_boquiaberto",
+   "w": 420,
+   "gw": 380,
+   "gh": 331,
+   "prop": 1.148,
+   "n": 16,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "abrindo a fatura"
+  },
+  {
+   "tipo": "cartao",
+   "t": 34.175,
+   "x": 1650,
+   "y": 3592,
+   "w": 780,
+   "pad": 30,
+   "tam": 54,
+   "titulo": "fatura",
+   "ct": "vermelho",
+   "rot": 1,
+   "linhas": [
+    "quarto vazio: R$",
+    "máquina à toa: R$"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.682,
+   "x": 1650,
+   "y": 3822,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 35.25,
+   "x": 2710,
+   "y": 2722,
+   "txt": "“o PC de *outra pessoa*”",
+   "centro": true,
+   "tam": 76,
+   "vel": 38
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.550000000000004,
+   "x": 2460,
+   "y": 3092,
+   "src": "p_corredor.jpg",
+   "w": 480,
+   "prop": 1.3324,
+   "rot": -2,
+   "leg": "“outra pessoa”",
+   "tl": 42
+  },
+  {
+   "tipo": "gif",
+   "t": 37.396,
+   "x": 2980,
+   "y": 3092,
+   "src": "110_engracado_menina_olhar_de_lado",
+   "w": 410,
+   "gw": 213,
+   "gh": 213,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "quase."
+  },
+  {
+   "tipo": "impresso",
+   "t": 38.431,
+   "x": 2460,
+   "y": 3562,
+   "src": "p_predio2.jpg",
+   "w": 470,
+   "prop": 1.3329,
+   "rot": 2,
+   "leg": "casa de máquinas",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 39.314,
+   "x": 2970,
+   "y": 3562,
+   "src": "p_tecnico.jpg",
+   "w": 450,
+   "prop": 1.3324,
+   "rot": -2,
+   "leg": "gente cuidando",
+   "tl": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 38.731,
+   "x": 2460,
+   "y": 3492,
+   "txt": "MILHARES",
+   "tam": 72,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.59,
+   "x": 2710,
+   "y": 3844,
+   "txt": "fotos: centro do governo dos EUA e ESpanix (ilustrativas)",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 40.4833,
+   "x": 2710,
+   "y": 3867,
+   "txt": "qual usar?",
+   "centro": true,
+   "tam": 110,
+   "vel": 26
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.6833,
+   "x": 2460,
+   "y": 4222,
+   "src": "p_site.jpg",
+   "w": 460,
+   "prop": 1.3328,
+   "rot": -2,
+   "leg": "estudar",
+   "tl": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 41.167,
+   "x": 2975,
+   "y": 4167,
+   "txt": "seu *PC*",
+   "centro": true,
+   "tam": 150,
+   "vel": 26
+  },
+  {
+   "tipo": "cartao",
+   "t": 42.178,
+   "x": 2465,
+   "y": 4697,
+   "w": 480,
+   "pad": 28,
+   "tam": 50,
+   "titulo": "custo fixo",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "site no ar",
+    "robô rodando",
+    "todo mês igual"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 43.714,
+   "x": 2975,
+   "y": 4587,
+   "txt": "*VPS*",
+   "centro": true,
+   "tam": 190,
+   "vel": 22
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.481,
+   "x": 2710,
+   "y": 4957,
+   "txt": "sugestão nossa",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 44.655,
+   "x": 1650,
+   "y": 3867,
+   "txt": "acesso que *explode*",
+   "centro": true,
+   "tam": 98,
+   "vel": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 44.905,
+   "x": 1650,
+   "y": 4332,
+   "src": "p_show.jpg",
+   "w": 660,
+   "prop": 1.3333,
+   "rot": -1,
+   "leg": "apareceu na TV",
+   "tl": 44
+  },
+  {
+   "tipo": "linha",
+   "t": 45.203,
+   "x": 1250,
+   "y": 4847,
+   "pts": [
+    [
+     1250,
+     4847
+    ],
+    [
+     1550,
+     4817
+    ],
+    [
+     1660,
+     4662
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 14,
+   "seta": true,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 46.3,
+   "x": 1890,
+   "y": 4707,
+   "txt": "*NUVEM*",
+   "centro": true,
+   "tam": 150,
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 47.033300000000004,
+   "x": 590,
+   "y": 3867,
+   "txt": "e pra *dormir*…",
+   "centro": true,
+   "tam": 115,
+   "vel": 46
+  },
+  {
+   "tipo": "impresso",
+   "t": 47.23330000000001,
+   "x": 590,
+   "y": 4287,
+   "src": "p_gato.jpg",
+   "w": 520,
+   "prop": 1.3333,
+   "rot": -2,
+   "leg": "funciona sem internet",
+   "tl": 44
+  },
+  {
+   "tipo": "caixa",
+   "t": 47.755,
+   "x": 380.0,
+   "y": 4567.0,
+   "w": 420,
+   "h": 240,
+   "lw": 14,
+   "hach": "#e0a39f",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 47.805,
+   "x": 590,
+   "y": 4617,
+   "txt": "*LIGA*",
+   "centro": true,
+   "tam": 130,
+   "vel": 20
+  },
+  {
+   "tipo": "carimbo",
+   "t": 48.055,
+   "x": 590,
+   "y": 4897,
+   "txt": "UM BOTÃO",
+   "tam": 80,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 48.56660000000001,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "a cama e a *NUVEM*",
+   "centro": true,
+   "tam": 210,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Em outubro de 2025 a nuvem da Amazon caiu, e teve gente que não conseguiu dormir.",
+   "blocos": [],
+   "duracao": 4.9333
+  },
+  {
+   "fala": "Não foi preocupação. Foi a cama. Modelos inteligentes da Eight Sleep travaram, alguns esquentando o dono.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "A cama dependia de um servidor, que é um computador que trabalha atendendo os outros, 24 horas, sem hora extra.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "O computador pessoal atende você. Até podia ser servidor, se ninguém tirasse da tomada pra ligar o aspirador.",
+   "blocos": [],
+   "duracao": 5.5
+  },
+  {
+   "fala": "VPS é um apartamento: o prédio é dividido, mas a chave é sua. E, se o cano estourar, o encanador é você.",
+   "blocos": [],
+   "duracao": 6.2
+  },
+  {
+   "fala": "Nuvem é hotel: usa o que precisa, pede mais um quarto na hora e paga pelo consumo. Esqueceu a luz acesa? Ela vai na fatura.",
+   "blocos": [],
+   "duracao": 6.6333
+  },
+  {
+   "fala": "Dizem que a nuvem é só o computador de outra pessoa. Quase. São milhares, com gente cuidando.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "Pra estudar, seu PC. Pra site ou robô com custo fixo, VPS. Pra acesso que explode de repente, nuvem.",
+   "blocos": [],
+   "duracao": 6.7
+  },
+  {
+   "fala": "E pra dormir, um botão.",
+   "blocos": [],
+   "duracao": 1.4333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.2
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": -0.28,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.704,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 3.378,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.12,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.478,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.454,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 5.503,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.284,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.562,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.034,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.437,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.25,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 20.987,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.472,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 21.337,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.937,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.605,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.484,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 26.834,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.983,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 28.063,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 27.87,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.137,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.961,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.241,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 32.64,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 33.433,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 34.382,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 34.902,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.596,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 38.651,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.534,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 38.811,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 39.81,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.701,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 45.125,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 48.135,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 52.191,
+ "sfx": "assets/sfx.flac"
+}

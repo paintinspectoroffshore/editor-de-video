@@ -1,0 +1,427 @@
+[
+ {
+  "slug": "affine-notion",
+  "repo": "toeverything/AFFiNE",
+  "site": "https://affine.pro",
+  "titulo": "Alternativa ao Notion e Miro",
+  "nome": "AFFiNE",
+  "carimbo": "2 EM 1",
+  "link": "https://github.com/toeverything/AFFiNE",
+  "destaques": "Notion Miro grátis 82 mil AFFiNE",
+  "pronuncia": "AFFiNE=Afáin; Notion=Nóchon; Miro=Míro; GitHub=Guít rãb",
+  "falas": [
+   "Pagando Notion e Miro só pra organizar a vida? Esse projeto grátis junta os dois.",
+   "O AFFiNE é uma base de conhecimento open source: documentos, quadro branco e banco de dados no mesmo lugar.",
+   "Você escreve, desenha e organiza tudo no mesmo espaço. Funciona offline, e seus dados ficam com você.",
+   "É código aberto e já tem mais de oitenta e dois mil estrelas no GitHub. Roda no navegador, no computador e no celular.",
+   "Você ainda paga por tudo isso separado? Comenta AFFINE que eu te envio o link no direct."
+  ],
+  "a": [
+   [
+    "pagando",
+    "notion",
+    "gratis",
+    "miro"
+   ],
+   [
+    "documentos",
+    "dados"
+   ],
+   [
+    "offline",
+    "escreve"
+   ],
+   [
+    "estrelas",
+    "navegador"
+   ],
+   [
+    "separado",
+    "affine"
+   ]
+  ],
+  "f": [
+   [
+    "escreve",
+    "cerebro",
+    "escrever"
+   ],
+   [
+    "desenha",
+    "brilho",
+    "desenhar"
+   ],
+   [
+    "organiza",
+    "engrenagem",
+    "organizar"
+   ]
+  ],
+  "t": [
+   "adeus *Notion*?",
+   "o *AFFiNE*",
+   "tudo num *lugar*",
+   "código *aberto*",
+   "e você?"
+  ],
+  "m": [
+   "197_confuso_interrogacoes",
+   "242_e_explodindo",
+   "221_comemoracao_danca_em_festa",
+   "165_interessante_conte_me_mais"
+  ],
+  "mt": [
+   "Notion e Miro?",
+   "mente explodiu",
+   "tudo junto",
+   "paga separado?"
+  ],
+  "serve": "docs, quadro e\nbanco de *dados*",
+  "chave": "grátis · offline",
+  "licenca": "código aberto",
+  "chave_cta": "AFFINE",
+  "pergunta": "quanto você paga\n*separado*?",
+  "revela": "tudo *junto*",
+  "legenda": "Pagando Notion e Miro só pra organizar a vida? O AFFiNE junta documentos, quadro branco e banco de dados no mesmo lugar. Código aberto, funciona offline e tem mais de 82 mil estrelas no GitHub.\n\nVocê ainda paga por tudo separado? Comenta AFFINE que eu te envio o link no direct.\n\n#affine #notion #opensource #produtividade #tecnologia"
+ },
+ {
+  "slug": "vikunja-tarefas",
+  "repo": "go-vikunja/vikunja",
+  "site": "https://vikunja.io",
+  "titulo": "Gerenciador de tarefas só seu",
+  "nome": "Vikunja",
+  "carimbo": "ORGANIZE",
+  "link": "https://github.com/go-vikunja/vikunja",
+  "destaques": "tarefas grátis kanban seis mil Vikunja",
+  "pronuncia": "Vikunja=Vikúnja; kanban=kã-bã; Trello=Trélo; Todoist=Tudúist; GitHub=Guít rãb",
+  "falas": [
+   "Sua lista de tarefas virou uma bagunça de apps? Esse gerenciador grátis fica no seu controle.",
+   "O Vikunja organiza tarefas pessoais e de trabalho: listas, quadro kanban, calendário e linha do tempo.",
+   "Você cria projetos, define prazo e divide com a equipe. E roda no seu próprio servidor, com seus dados.",
+   "É código aberto, licença AGPL, e tem mais de seis mil estrelas no GitHub. Uma alternativa ao Trello e ao Todoist.",
+   "Quantos apps de tarefa você usa hoje? Comenta VIKUNJA que eu te envio o link no direct."
+  ],
+  "a": [
+   [
+    "tarefas",
+    "bagunca",
+    "gratis",
+    "apps"
+   ],
+   [
+    "tarefas",
+    "kanban"
+   ],
+   [
+    "servidor",
+    "cria"
+   ],
+   [
+    "estrelas",
+    "trello"
+   ],
+   [
+    "hoje",
+    "vikunja"
+   ]
+  ],
+  "f": [
+   [
+    "projetos",
+    "relogio",
+    "projetos"
+   ],
+   [
+    "prazo",
+    "multidao",
+    "prazo"
+   ],
+   [
+    "equipe",
+    "bandeira",
+    "equipe"
+   ]
+  ],
+  "t": [
+   "*tarefas* em ordem",
+   "o *Vikunja*",
+   "como *funciona*",
+   "código *aberto*",
+   "e você?"
+  ],
+  "m": [
+   "229_trabalho_trabalhadores_nos_trilhos",
+   "232_trabalho_erros_aconteceram",
+   "230_trabalho_boneco_sinal_de_ok",
+   "211_vergonha_mao_na_testa"
+  ],
+  "mt": [
+   "finjo organizar",
+   "segunda-feira",
+   "combinado",
+   "quantos apps?"
+  ],
+  "serve": "tarefas, kanban e\n*calendário*",
+  "chave": "grátis · no seu servidor",
+  "licenca": "AGPL · código aberto",
+  "chave_cta": "VIKUNJA",
+  "pergunta": "quantos apps\nvocê *usa*?",
+  "revela": "tudo *em ordem*",
+  "legenda": "Sua lista de tarefas virou uma bagunça de apps? O Vikunja organiza tarefas pessoais e de trabalho com listas, kanban e calendário, e roda no seu próprio servidor. Código aberto, com mais de 6 mil estrelas no GitHub.\n\nQuantos apps de tarefa você usa hoje? Comenta VIKUNJA que eu te envio o link no direct.\n\n#vikunja #produtividade #opensource #tarefas #tecnologia"
+ },
+ {
+  "slug": "excalidraw-diagramas",
+  "repo": "excalidraw/excalidraw",
+  "site": "https://excalidraw.com",
+  "titulo": "Desenhe suas ideias grátis",
+  "nome": "Excalidraw",
+  "carimbo": "RABISCO",
+  "link": "https://github.com/excalidraw/excalidraw",
+  "destaques": "ideia grátis diagramas 137 mil Excalidraw",
+  "pronuncia": "Excalidraw=Ékscalidrô; SVG=ésse vê gê; GitHub=Guít rãb",
+  "falas": [
+   "Precisa explicar uma ideia e só tem slide chato? Esse quadro branco grátis desenha como se fosse à mão.",
+   "O Excalidraw é um quadro virtual para criar diagramas, mapas mentais e desenhos com traço de rabisco.",
+   "Abre no navegador, sem cadastro. Você arrasta as formas, escreve e chama os amigos para desenhar junto, em tempo real.",
+   "É código aberto, licença MIT, e tem mais de cento e trinta e sete mil estrelas no GitHub. Exporta em imagem ou SVG.",
+   "Qual ideia sua merece virar desenho? Comenta EXCALIDRAW que eu te envio o link no direct."
+  ],
+  "a": [
+   [
+    "explicar",
+    "slide",
+    "gratis",
+    "mao"
+   ],
+   [
+    "diagramas",
+    "rabisco"
+   ],
+   [
+    "cadastro",
+    "navegador"
+   ],
+   [
+    "estrelas",
+    "exporta"
+   ],
+   [
+    "desenho",
+    "excalidraw"
+   ]
+  ],
+  "f": [
+   [
+    "formas",
+    "chip",
+    "formas"
+   ],
+   [
+    "escreve",
+    "lampada",
+    "escrever"
+   ],
+   [
+    "amigos",
+    "multidao",
+    "amigos"
+   ]
+  ],
+  "t": [
+   "ideias *desenhadas*",
+   "o *Excalidraw*",
+   "como *funciona*",
+   "código *aberto*",
+   "e você?"
+  ],
+  "m": [
+   "217_vergonha_falam_qualquer_coisa",
+   "208_confuso_homem_e_formulas",
+   "222_comemoracao_jogador_comemorando",
+   "166_inteligente_dedo_na_testa_cerebros"
+  ],
+  "mt": [
+   "slide chato",
+   "entendi nada",
+   "ficou claro",
+   "qual ideia?"
+  ],
+  "serve": "diagramas e mapas\n*mentais* à mão",
+  "chave": "grátis · sem cadastro",
+  "licenca": "MIT · código aberto",
+  "chave_cta": "EXCALIDRAW",
+  "pergunta": "qual ideia merece\nvirar *desenho*?",
+  "revela": "ideia *clara*",
+  "legenda": "Precisa explicar uma ideia e só tem slide chato? O Excalidraw é um quadro branco virtual para diagramas, mapas mentais e desenhos com traço de rabisco. Abre no navegador, sem cadastro, e tem mais de 137 mil estrelas no GitHub.\n\nQual ideia sua merece virar desenho? Comenta EXCALIDRAW que eu te envio o link no direct.\n\n#excalidraw #diagramas #opensource #produtividade #tecnologia"
+ },
+ {
+  "slug": "sharex-captura",
+  "repo": "ShareX/ShareX",
+  "site": "https://getsharex.com",
+  "titulo": "Print e gravação de tela grátis",
+  "nome": "ShareX",
+  "carimbo": "PRINT",
+  "link": "https://github.com/ShareX/ShareX",
+  "destaques": "print grátis atalho 41 mil ShareX",
+  "pronuncia": "ShareX=Xérecs; GIF=guife; GPL=gê pê éle; GitHub=Guít rãb",
+  "falas": [
+   "Você ainda tira print e perde a imagem no meio da pasta? Esse programa grátis faz tudo com um atalho.",
+   "O ShareX captura a tela, grava vídeo e GIF, e ainda tira o texto de qualquer imagem.",
+   "Você aperta uma tecla, marca a área, e ele salva, edita e envia para dezenas de destinos. Só para Windows.",
+   "É código aberto, licença GPL, e tem mais de quarenta e um mil estrelas no GitHub. Está na estrada há mais de dez anos.",
+   "Quantos prints você já perdeu? Comenta SHAREX que eu te envio o link no direct."
+  ],
+  "a": [
+   [
+    "print",
+    "pasta",
+    "gratis",
+    "atalho"
+   ],
+   [
+    "captura",
+    "texto"
+   ],
+   [
+    "windows",
+    "aperta"
+   ],
+   [
+    "estrelas",
+    "anos"
+   ],
+   [
+    "perdeu",
+    "sharex"
+   ]
+  ],
+  "f": [
+   [
+    "aperta",
+    "engrenagem",
+    "capturar"
+   ],
+   [
+    "edita",
+    "brilho",
+    "editar"
+   ],
+   [
+    "envia",
+    "globo",
+    "enviar"
+   ]
+  ],
+  "t": [
+   "print *sem dor*",
+   "o *ShareX*",
+   "como *funciona*",
+   "código *aberto*",
+   "e você?"
+  ],
+  "m": [
+   "157_dor_gatinho_machucado",
+   "145_susto_streamer_estranhando",
+   "193_rindo_gargalhada_de_corpo_todo",
+   "219_vergonha_boneco_celular_facepalm"
+  ],
+  "mt": [
+   "print perdido",
+   "cadê o print?",
+   "um atalho",
+   "quantos perdeu?"
+  ],
+  "serve": "print, vídeo e\n*texto* da tela",
+  "chave": "grátis · Windows",
+  "licenca": "GPL · código aberto",
+  "chave_cta": "SHAREX",
+  "pergunta": "quantos prints\nvocê *perdeu*?",
+  "revela": "um *atalho*",
+  "legenda": "Ainda tira print e perde a imagem no meio da pasta? O ShareX captura a tela, grava vídeo e GIF, extrai o texto de imagens e envia para dezenas de destinos, tudo com um atalho. Grátis, só para Windows, com mais de 41 mil estrelas no GitHub.\n\nQuantos prints você já perdeu? Comenta SHAREX que eu te envio o link no direct.\n\n#sharex #windows #opensource #produtividade #tecnologia"
+ },
+ {
+  "slug": "opencut-editor",
+  "repo": "OpenCut-app/OpenCut",
+  "site": "https://opencut.app",
+  "titulo": "A alternativa aberta ao CapCut",
+  "nome": "OpenCut",
+  "carimbo": "ABERTO",
+  "link": "https://github.com/OpenCut-app/OpenCut",
+  "destaques": "CapCut assinatura 100 mil OpenCut",
+  "pronuncia": "OpenCut=Ópen Cút; CapCut=Cép Cút; GitHub=Guít rãb",
+  "falas": [
+   "Editar vídeo sem pagar assinatura nem marca d'água? Esse projeto quer ser o CapCut aberto.",
+   "O OpenCut é um editor de vídeo de código aberto, que roda no navegador e promete privacidade.",
+   "Você corta, junta os clipes e coloca texto na linha do tempo. Mas atenção: o projeto ainda está em desenvolvimento.",
+   "É licença MIT e já tem mais de cem mil estrelas no GitHub, mesmo sendo novo, de dois mil e vinte e cinco.",
+   "Você trocaria o seu editor por um de código aberto? Comenta OPENCUT que eu te envio o link no direct."
+  ],
+  "a": [
+   [
+    "editar",
+    "assinatura",
+    "marca",
+    "capcut"
+   ],
+   [
+    "editor",
+    "privacidade"
+   ],
+   [
+    "desenvolvimento",
+    "corta"
+   ],
+   [
+    "estrelas",
+    "novo"
+   ],
+   [
+    "editor",
+    "opencut"
+   ]
+  ],
+  "f": [
+   [
+    "corta",
+    "seta",
+    "cortar"
+   ],
+   [
+    "junta",
+    "chip",
+    "juntar"
+   ],
+   [
+    "texto",
+    "cerebro",
+    "texto"
+   ]
+  ],
+  "t": [
+   "editar *sem* assinatura",
+   "o *OpenCut*",
+   "como *funciona*",
+   "código *aberto*",
+   "e você?"
+  ],
+  "m": [
+   "243_e_cara_de_dinheiro",
+   "118_engracado_sapo_colorido_gritando",
+   "161_interessante_explosao_mental",
+   "195_rindo_jogador_fazendo_careta"
+  ],
+  "mt": [
+   "assinatura cara",
+   "marca d'água?",
+   "cem mil estrelas",
+   "trocaria?"
+  ],
+  "serve": "editor de vídeo\nno *navegador*",
+  "chave": "grátis · em desenvolvimento",
+  "licenca": "MIT · código aberto",
+  "chave_cta": "OPENCUT",
+  "pergunta": "você trocaria\no seu *editor*?",
+  "revela": "editor *aberto*",
+  "legenda": "Editar vídeo sem assinatura nem marca d'água? O OpenCut é um editor de vídeo de código aberto que roda no navegador e quer ser a alternativa ao CapCut. Ainda está em desenvolvimento, mas já tem mais de 100 mil estrelas no GitHub.\n\nVocê trocaria o seu editor por um de código aberto? Comenta OPENCUT que eu te envio o link no direct.\n\n#opencut #capcut #opensource #edicaodevideo #tecnologia"
+ }
+]

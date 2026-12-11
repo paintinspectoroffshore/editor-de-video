@@ -1,0 +1,2653 @@
+{
+ "titulo": "o cérebro mente pra você",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.32,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "mente",
+  "raposa",
+  "uvas",
+  "dissonância",
+  "fumante",
+  "Festinger",
+  "seita",
+  "vinte",
+  "dezembro",
+  "desculpa",
+  "dólar",
+  "tarefa",
+  "chata",
+  "mas",
+  "pergunta",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 3.5,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 4.183,
+   "d": 1.9,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 6.083,
+   "d": 2.6,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 9.683,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 10.556,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 13.894,
+   "d": 2.2,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 16.25,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 17.122,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 19.597,
+   "d": 2.2,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 22.55,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 23.422,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 24.237,
+   "d": 2.2,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 26.117,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 26.989,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 29.322,
+   "d": 2.2,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 31.617,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 32.489,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 35.131,
+   "d": 2.2,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 36.683,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 37.555,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 40.884,
+   "d": 2.2,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 42.717,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 43.589,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 45.542,
+   "d": 2.2,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 47.95,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 48.822,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 51.66,
+   "d": 2.2,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 55.368,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 225,
+   "y": 532,
+   "pts": [
+    [
+     225,
+     532
+    ],
+    [
+     225,
+     680
+    ]
+   ],
+   "L": 148,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.268,
+   "da": 0.051
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.25,
+   "x": 622,
+   "y": 765,
+   "pts": [
+    [
+     622,
+     765
+    ],
+    [
+     645,
+     715
+    ]
+   ],
+   "L": 55,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.319,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.233,
+   "d": 0.3,
+   "x": 1076,
+   "y": 609,
+   "pts": [
+    [
+     1076,
+     609
+    ],
+    [
+     1109,
+     561
+    ],
+    [
+     1126,
+     538
+    ],
+    [
+     1137,
+     524
+    ],
+    [
+     1147,
+     513
+    ],
+    [
+     1154,
+     506
+    ],
+    [
+     1162,
+     500
+    ],
+    [
+     1170,
+     497
+    ],
+    [
+     1180,
+     495
+    ],
+    [
+     1199,
+     495
+    ]
+   ],
+   "L": 183,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.339,
+   "da": 0.064
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.583,
+   "d": 0.25,
+   "x": 1635,
+   "y": 547,
+   "pts": [
+    [
+     1635,
+     547
+    ],
+    [
+     1612,
+     585
+    ]
+   ],
+   "L": 44,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.402,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.468,
+   "d": 0.3,
+   "x": 1612,
+   "y": 615,
+   "pts": [
+    [
+     1612,
+     615
+    ],
+    [
+     1634,
+     615
+    ],
+    [
+     1647,
+     615
+    ],
+    [
+     1656,
+     615
+    ],
+    [
+     1665,
+     615
+    ],
+    [
+     1675,
+     615
+    ],
+    [
+     1686,
+     615
+    ],
+    [
+     1699,
+     615
+    ],
+    [
+     1719,
+     615
+    ],
+    [
+     1758,
+     615
+    ]
+   ],
+   "L": 146,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.418,
+   "da": 0.051
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.633,
+   "d": 0.3,
+   "x": 2082,
+   "y": 562,
+   "pts": [
+    [
+     2082,
+     562
+    ],
+    [
+     2109,
+     546
+    ],
+    [
+     2125,
+     539
+    ],
+    [
+     2140,
+     534
+    ],
+    [
+     2156,
+     531
+    ],
+    [
+     2174,
+     528
+    ],
+    [
+     2198,
+     527
+    ],
+    [
+     2227,
+     526
+    ],
+    [
+     2273,
+     525
+    ],
+    [
+     2367,
+     525
+    ]
+   ],
+   "L": 295,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.468,
+   "da": 0.103
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.983,
+   "d": 0.25,
+   "x": 2367,
+   "y": 552,
+   "pts": [
+    [
+     2367,
+     552
+    ],
+    [
+     2349,
+     579
+    ],
+    [
+     2341,
+     592
+    ],
+    [
+     2336,
+     601
+    ],
+    [
+     2332,
+     609
+    ],
+    [
+     2329,
+     615
+    ],
+    [
+     2327,
+     621
+    ],
+    [
+     2326,
+     628
+    ],
+    [
+     2325,
+     636
+    ],
+    [
+     2325,
+     652
+    ]
+   ],
+   "L": 113,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.571,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 16.2,
+   "d": 0.3,
+   "x": 2308,
+   "y": 1032,
+   "pts": [
+    [
+     2308,
+     1032
+    ],
+    [
+     2252,
+     1071
+    ],
+    [
+     2225,
+     1092
+    ],
+    [
+     2208,
+     1109
+    ],
+    [
+     2196,
+     1125
+    ],
+    [
+     2187,
+     1140
+    ],
+    [
+     2181,
+     1156
+    ],
+    [
+     2177,
+     1173
+    ],
+    [
+     2175,
+     1191
+    ],
+    [
+     2175,
+     1209
+    ],
+    [
+     2177,
+     1230
+    ],
+    [
+     2181,
+     1251
+    ],
+    [
+     2186,
+     1274
+    ],
+    [
+     2194,
+     1298
+    ],
+    [
+     2203,
+     1324
+    ],
+    [
+     2214,
+     1351
+    ],
+    [
+     2228,
+     1380
+    ],
+    [
+     2242,
+     1410
+    ],
+    [
+     2256,
+     1437
+    ],
+    [
+     2269,
+     1461
+    ],
+    [
+     2281,
+     1482
+    ],
+    [
+     2291,
+     1500
+    ],
+    [
+     2301,
+     1516
+    ],
+    [
+     2311,
+     1530
+    ],
+    [
+     2322,
+     1544
+    ],
+    [
+     2342,
+     1565
+    ]
+   ],
+   "L": 649,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.61,
+   "da": 0.226
+  },
+  {
+   "tipo": "trilho",
+   "t": 16.55,
+   "d": 0.25,
+   "x": 2342,
+   "y": 1697,
+   "pts": [
+    [
+     2342,
+     1697
+    ],
+    [
+     2325,
+     1800
+    ]
+   ],
+   "L": 104,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.836,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.217,
+   "d": 0.3,
+   "x": 2657,
+   "y": 2115,
+   "pts": [
+    [
+     2657,
+     2115
+    ],
+    [
+     2838,
+     2115
+    ]
+   ],
+   "L": 181,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.872,
+   "da": 0.063
+  },
+  {
+   "tipo": "trilho",
+   "t": 22.338,
+   "d": 0.462,
+   "x": 2838,
+   "y": 2295,
+   "pts": [
+    [
+     2838,
+     2295
+    ],
+    [
+     2609,
+     2295
+    ],
+    [
+     2498,
+     2295
+    ],
+    [
+     2429,
+     2294
+    ],
+    [
+     2377,
+     2292
+    ],
+    [
+     2341,
+     2290
+    ],
+    [
+     2313,
+     2288
+    ],
+    [
+     2294,
+     2285
+    ],
+    [
+     2282,
+     2282
+    ],
+    [
+     2278,
+     2278
+    ],
+    [
+     2273,
+     2267
+    ],
+    [
+     2268,
+     2248
+    ],
+    [
+     2261,
+     2222
+    ],
+    [
+     2254,
+     2188
+    ],
+    [
+     2245,
+     2147
+    ],
+    [
+     2236,
+     2098
+    ],
+    [
+     2226,
+     2042
+    ],
+    [
+     2214,
+     1978
+    ],
+    [
+     2203,
+     1921
+    ],
+    [
+     2193,
+     1872
+    ],
+    [
+     2182,
+     1829
+    ],
+    [
+     2172,
+     1793
+    ],
+    [
+     2161,
+     1763
+    ],
+    [
+     2149,
+     1739
+    ],
+    [
+     2132,
+     1719
+    ],
+    [
+     2101,
+     1692
+    ]
+   ],
+   "L": 1200,
+   "lw": 3,
+   "fina": 1,
+   "acende": 56.935,
+   "da": 0.417
+  },
+  {
+   "tipo": "trilho",
+   "t": 22.85,
+   "d": 0.25,
+   "x": 1215,
+   "y": 1692,
+   "pts": [
+    [
+     1215,
+     1692
+    ],
+    [
+     1215,
+     1820
+    ]
+   ],
+   "L": 128,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.352,
+   "da": 0.045
+  },
+  {
+   "tipo": "trilho",
+   "t": 24.004,
+   "d": 0.3,
+   "x": 1632,
+   "y": 1905,
+   "pts": [
+    [
+     1632,
+     1905
+    ],
+    [
+     1748,
+     1905
+    ]
+   ],
+   "L": 116,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.397,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 25.953,
+   "d": 0.414,
+   "x": 1748,
+   "y": 2175,
+   "pts": [
+    [
+     1748,
+     2175
+    ],
+    [
+     1510,
+     2175
+    ],
+    [
+     1396,
+     2175
+    ],
+    [
+     1324,
+     2174
+    ],
+    [
+     1270,
+     2172
+    ],
+    [
+     1233,
+     2170
+    ],
+    [
+     1204,
+     2168
+    ],
+    [
+     1184,
+     2165
+    ],
+    [
+     1172,
+     2162
+    ],
+    [
+     1168,
+     2158
+    ],
+    [
+     1163,
+     2148
+    ],
+    [
+     1157,
+     2131
+    ],
+    [
+     1149,
+     2107
+    ],
+    [
+     1141,
+     2076
+    ],
+    [
+     1129,
+     2032
+    ],
+    [
+     1114,
+     1974
+    ],
+    [
+     1091,
+     1881
+    ],
+    [
+     1045,
+     1688
+    ]
+   ],
+   "L": 1075,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.437,
+   "da": 0.374
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.417,
+   "d": 0.25,
+   "x": 165,
+   "y": 1688,
+   "pts": [
+    [
+     165,
+     1688
+    ],
+    [
+     165,
+     1775
+    ]
+   ],
+   "L": 87,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.811,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 31.567,
+   "d": 0.3,
+   "x": 158,
+   "y": 2199,
+   "pts": [
+    [
+     158,
+     2199
+    ],
+    [
+     110,
+     2252
+    ],
+    [
+     87,
+     2280
+    ],
+    [
+     73,
+     2301
+    ],
+    [
+     63,
+     2319
+    ],
+    [
+     56,
+     2337
+    ],
+    [
+     50,
+     2354
+    ],
+    [
+     47,
+     2372
+    ],
+    [
+     45,
+     2391
+    ],
+    [
+     45,
+     2409
+    ],
+    [
+     49,
+     2429
+    ],
+    [
+     56,
+     2451
+    ],
+    [
+     67,
+     2474
+    ],
+    [
+     81,
+     2498
+    ],
+    [
+     102,
+     2527
+    ],
+    [
+     131,
+     2561
+    ],
+    [
+     178,
+     2611
+    ],
+    [
+     275,
+     2710
+    ]
+   ],
+   "L": 648,
+   "lw": 3,
+   "fina": 1,
+   "acende": 57.841,
+   "da": 0.225
+  },
+  {
+   "tipo": "trilho",
+   "t": 31.917,
+   "d": 0.25,
+   "x": 615,
+   "y": 2850,
+   "pts": [
+    [
+     615,
+     2850
+    ],
+    [
+     572,
+     2895
+    ]
+   ],
+   "L": 62,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.066,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 33.919,
+   "d": 0.3,
+   "x": 572,
+   "y": 3315,
+   "pts": [
+    [
+     572,
+     3315
+    ],
+    [
+     678,
+     3315
+    ]
+   ],
+   "L": 106,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.088,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 36.633,
+   "d": 0.3,
+   "x": 1002,
+   "y": 3297,
+   "pts": [
+    [
+     1002,
+     3297
+    ],
+    [
+     1067,
+     3153
+    ],
+    [
+     1100,
+     3082
+    ],
+    [
+     1123,
+     3035
+    ],
+    [
+     1144,
+     2998
+    ],
+    [
+     1162,
+     2970
+    ],
+    [
+     1183,
+     2944
+    ],
+    [
+     1205,
+     2919
+    ],
+    [
+     1235,
+     2892
+    ],
+    [
+     1294,
+     2846
+    ]
+   ],
+   "L": 551,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.125,
+   "da": 0.192
+  },
+  {
+   "tipo": "trilho",
+   "t": 36.983,
+   "d": 0.25,
+   "x": 1335,
+   "y": 2846,
+   "pts": [
+    [
+     1335,
+     2846
+    ],
+    [
+     1335,
+     2867
+    ],
+    [
+     1335,
+     2878
+    ],
+    [
+     1335,
+     2887
+    ],
+    [
+     1335,
+     2895
+    ],
+    [
+     1335,
+     2904
+    ],
+    [
+     1335,
+     2914
+    ],
+    [
+     1335,
+     2926
+    ],
+    [
+     1335,
+     2944
+    ],
+    [
+     1335,
+     2980
+    ]
+   ],
+   "L": 134,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.316,
+   "da": 0.047
+  },
+  {
+   "tipo": "trilho",
+   "t": 42.667,
+   "d": 0.3,
+   "x": 1642,
+   "y": 2980,
+   "pts": [
+    [
+     1642,
+     2980
+    ],
+    [
+     1690,
+     2957
+    ],
+    [
+     1720,
+     2945
+    ],
+    [
+     1748,
+     2937
+    ],
+    [
+     1780,
+     2931
+    ],
+    [
+     1815,
+     2925
+    ],
+    [
+     1855,
+     2921
+    ],
+    [
+     1901,
+     2916
+    ],
+    [
+     1952,
+     2912
+    ],
+    [
+     2008,
+     2908
+    ],
+    [
+     2058,
+     2904
+    ],
+    [
+     2102,
+     2899
+    ],
+    [
+     2140,
+     2894
+    ],
+    [
+     2171,
+     2889
+    ],
+    [
+     2197,
+     2882
+    ],
+    [
+     2218,
+     2874
+    ],
+    [
+     2236,
+     2861
+    ],
+    [
+     2259,
+     2837
+    ]
+   ],
+   "L": 656,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.363,
+   "da": 0.228
+  },
+  {
+   "tipo": "trilho",
+   "t": 43.017,
+   "d": 0.25,
+   "x": 2715,
+   "y": 2837,
+   "pts": [
+    [
+     2715,
+     2837
+    ],
+    [
+     2682,
+     2895
+    ]
+   ],
+   "L": 67,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.591,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 47.9,
+   "d": 0.3,
+   "x": 2298,
+   "y": 3374,
+   "pts": [
+    [
+     2298,
+     3374
+    ],
+    [
+     2284,
+     3438
+    ],
+    [
+     2277,
+     3471
+    ],
+    [
+     2273,
+     3494
+    ],
+    [
+     2270,
+     3515
+    ],
+    [
+     2268,
+     3534
+    ],
+    [
+     2267,
+     3553
+    ],
+    [
+     2266,
+     3572
+    ],
+    [
+     2265,
+     3591
+    ],
+    [
+     2265,
+     3609
+    ],
+    [
+     2266,
+     3629
+    ],
+    [
+     2269,
+     3648
+    ],
+    [
+     2273,
+     3668
+    ],
+    [
+     2279,
+     3689
+    ],
+    [
+     2287,
+     3713
+    ],
+    [
+     2298,
+     3740
+    ],
+    [
+     2316,
+     3779
+    ],
+    [
+     2354,
+     3855
+    ]
+   ],
+   "L": 505,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.614,
+   "da": 0.176
+  },
+  {
+   "tipo": "trilho",
+   "t": 48.25,
+   "d": 0.25,
+   "x": 2354,
+   "y": 3991,
+   "pts": [
+    [
+     2354,
+     3991
+    ],
+    [
+     2295,
+     4071
+    ]
+   ],
+   "L": 99,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.79,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 51.81,
+   "d": 0.3,
+   "x": 2682,
+   "y": 4425,
+   "pts": [
+    [
+     2682,
+     4425
+    ],
+    [
+     2808,
+     4426
+    ]
+   ],
+   "L": 126,
+   "lw": 3,
+   "fina": 1,
+   "acende": 58.824,
+   "da": 0.044
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "o cérebro *mente*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 0.3,
+   "x": 420,
+   "y": 882,
+   "src": "pessoa",
+   "w": 380,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.079,
+   "x": 370,
+   "y": 1372,
+   "txt": "TÁ TUDO BEM",
+   "tam": 56,
+   "rot": -5
+  },
+  {
+   "tipo": "traco",
+   "t": -0.058,
+   "x": 870,
+   "y": 1142,
+   "src": "cerebro",
+   "w": 260,
+   "lw": 3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "balao",
+   "t": 0.527,
+   "x": 840,
+   "y": 662,
+   "txt": "eu QUERIA mesmo!",
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 0.827,
+   "x": 530,
+   "y": 1322,
+   "pts": [
+    [
+     530,
+     1322
+    ],
+    [
+     650,
+     1322
+    ],
+    [
+     740,
+     1282
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.4833,
+   "x": 1650,
+   "y": 432,
+   "txt": "a *raposa* e as uvas",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 4.7833,
+   "x": 1400,
+   "y": 802,
+   "src": "raposa",
+   "w": 400,
+   "prop": 0.7937,
+   "px": 508,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 5.718,
+   "x": 1920,
+   "y": 702,
+   "src": "uvas.jpg",
+   "w": 300,
+   "prop": 1.1724,
+   "seed": 11,
+   "ret": true,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 7.002,
+   "x": 1900,
+   "y": 1002,
+   "txt": "\"estavam *verdes*\"",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "gif",
+   "t": 8.871,
+   "x": 1900,
+   "y": 1242,
+   "src": "019_reacao_nao_me_importo",
+   "w": 300,
+   "gw": 307,
+   "gh": 307,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "nem queria mesmo"
+  },
+  {
+   "tipo": "linha",
+   "t": 5.103,
+   "x": 1560,
+   "y": 1032,
+   "pts": [
+    [
+     1560,
+     1032
+    ],
+    [
+     1490,
+     1122
+    ],
+    [
+     1450,
+     1192
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 9.171,
+   "x": 1450,
+   "y": 1322,
+   "txt": "sem uva,\n*com paz*",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.857,
+   "x": 1650,
+   "y": 1552,
+   "txt": "fábula de Esopo, recontada por La Fontaine",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 9.883300000000002,
+   "x": 2710,
+   "y": 432,
+   "txt": "a *dissonância*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 10.183300000000001,
+   "x": 2510,
+   "y": 842,
+   "src": "cigarro",
+   "w": 380,
+   "prop": 1.069,
+   "px": 1100,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 12.406,
+   "x": 2980,
+   "y": 712,
+   "w": 420,
+   "pad": 26,
+   "tam": 32,
+   "titulo": "DESCONFORTO",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "penso: faz mal",
+    "faço: fumo"
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "t": 11.909,
+   "x": 2980,
+   "y": 712,
+   "rx": 250,
+   "ry": 130,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 15.357,
+   "x": 2560,
+   "y": 1192,
+   "txt": "TODO MUNDO MORRE",
+   "tam": 48,
+   "rot": -4
+  },
+  {
+   "tipo": "linha",
+   "t": 14.094,
+   "x": 2860,
+   "y": 972,
+   "pts": [
+    [
+     2860,
+     972
+    ],
+    [
+     2800,
+     1082
+    ],
+    [
+     2730,
+     1142
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 15.757,
+   "x": 2830,
+   "y": 1332,
+   "txt": "desculpa *alivia*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.318,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Festinger · Teoria da Dissonância Cognitiva, 1957",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 16.450000000000003,
+   "x": 2710,
+   "y": 1577,
+   "txt": "a seita do *fim*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 16.750000000000004,
+   "x": 2480,
+   "y": 1977,
+   "src": "pessoa",
+   "w": 330,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 16.421,
+   "x": 2970,
+   "y": 1867,
+   "txt": "1954",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 16.821,
+   "x": 2970,
+   "y": 1887,
+   "rx": 190,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "traco",
+   "t": 21.467,
+   "x": 2980,
+   "y": 2257,
+   "src": "calendario",
+   "w": 260,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.603,
+   "x": 2480,
+   "y": 2187,
+   "txt": "Leon *Festinger*",
+   "centro": true,
+   "tam": 40,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.097,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Festinger, Riecken e Schachter · \"Quando a profecia falha\", 1956",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 22.750000000000004,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o mundo *não acabou*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 23.050000000000004,
+   "x": 1420,
+   "y": 1977,
+   "src": "disco",
+   "w": 400,
+   "prop": 1.3819,
+   "px": 1100,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.954,
+   "x": 1880,
+   "y": 1807,
+   "txt": "NADA ACONTECEU",
+   "tam": 40,
+   "rot": 7
+  },
+  {
+   "tipo": "gif",
+   "t": 24.254,
+   "x": 1920,
+   "y": 2087,
+   "src": "002_reacao_steve_olhar_triste",
+   "w": 320,
+   "gw": 256,
+   "gh": 292,
+   "prop": 0.8767,
+   "n": 14,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "e agora?",
+   "tema": true
+  },
+  {
+   "tipo": "xis",
+   "t": 25.686,
+   "x": 1550,
+   "y": 2397,
+   "s": 70
+  },
+  {
+   "tipo": "texto",
+   "t": 25.386,
+   "x": 1610,
+   "y": 2517,
+   "txt": "desistir? *nem pensar*",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 24.437,
+   "x": 1490,
+   "y": 2257,
+   "pts": [
+    [
+     1490,
+     2257
+    ],
+    [
+     1520,
+     2327
+    ],
+    [
+     1540,
+     2367
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.124,
+   "x": 1650,
+   "y": 2697,
+   "txt": "espera do fim: 21 de dezembro de 1954",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 26.316700000000004,
+   "x": 590,
+   "y": 1577,
+   "txt": "a fé *salvou* o mundo",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 26.616700000000005,
+   "x": 370,
+   "y": 1987,
+   "src": "multidao",
+   "w": 400,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 26.47,
+   "x": 860,
+   "y": 1877,
+   "w": 400,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "DESCULPA NOVA",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "\"nossa fé",
+    "salvou todos\""
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 29.822,
+   "x": 390,
+   "y": 2407,
+   "txt": "MAIS CONVENCIDOS",
+   "tam": 46,
+   "rot": -5
+  },
+  {
+   "tipo": "linha",
+   "t": 29.622,
+   "x": 690,
+   "y": 2157,
+   "pts": [
+    [
+     690,
+     2157
+    ],
+    [
+     730,
+     2237
+    ],
+    [
+     720,
+     2317
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 30.752,
+   "x": 700,
+   "y": 2527,
+   "txt": "saíram *espalhando*",
+   "centro": true,
+   "tam": 46,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 31.816700000000004,
+   "x": 590,
+   "y": 2722,
+   "txt": "admitir *dói*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 32.1167,
+   "x": 370,
+   "y": 3132,
+   "src": "espelho.jpg",
+   "w": 380,
+   "prop": 0.6681,
+   "seed": 47,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 32.844,
+   "x": 860,
+   "y": 3002,
+   "w": 380,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "OPÇÕES",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "1. admitir erro: dói",
+    "2. inventar desculpa: fácil"
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 34.169,
+   "x": 840,
+   "y": 3422,
+   "src": "169_inteligente_meu_genio_assusta",
+   "w": 300,
+   "gw": 216,
+   "gh": 162,
+   "prop": 1.3333,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 35.834,
+   "x": 440,
+   "y": 3582,
+   "txt": "ESCOLHE A DESCULPA",
+   "tam": 44,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 36.8834,
+   "x": 1650,
+   "y": 2722,
+   "txt": "1 dólar *ou* 20",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 37.183400000000006,
+   "x": 1420,
+   "y": 3132,
+   "src": "dolar.jpg",
+   "w": 420,
+   "prop": 1.4993,
+   "seed": 52,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 36.733,
+   "x": 1920,
+   "y": 2982,
+   "txt": "1959",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "cartao",
+   "t": 41.284,
+   "x": 1670,
+   "y": 3512,
+   "w": 620,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "TAREFA CHATA",
+   "ct": "azul",
+   "rot": 1,
+   "linhas": [
+    "mentir: \"foi divertida\"",
+    "pago: US$ 1 ou US$ 20"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 39.466,
+   "x": 1470,
+   "y": 3712,
+   "txt": "DE GRAÇA OU CARO",
+   "tam": 44,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.323,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Festinger e Carlsmith · Journal of Abnormal and Social Psychology, 1959",
+   "tam": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 42.9167,
+   "x": 2710,
+   "y": 2722,
+   "txt": "só 1 dólar: *gostou*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 43.2167,
+   "x": 2490,
+   "y": 3132,
+   "src": "tarefa.jpg",
+   "w": 360,
+   "prop": 0.7837,
+   "seed": 58,
+   "ret": true,
+   "rot": -4,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 43.355,
+   "x": 2970,
+   "y": 3022,
+   "txt": "US$ 1",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 43.755,
+   "x": 2970,
+   "y": 3042,
+   "rx": 200,
+   "ry": 105,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "linha",
+   "t": 44.749,
+   "x": 2910,
+   "y": 3182,
+   "pts": [
+    [
+     2910,
+     3182
+    ],
+    [
+     2840,
+     3302
+    ],
+    [
+     2770,
+     3392
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.824,
+   "x": 2490,
+   "y": 3512,
+   "txt": "20 dólares:\ndesculpa pronta",
+   "centro": true,
+   "tam": 42,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 47.401,
+   "x": 2860,
+   "y": 3692,
+   "txt": "sem desculpa,\n*muda a opinião*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "texto",
+   "t": 48.15,
+   "x": 2710,
+   "y": 3867,
+   "txt": "como *perceber*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 48.45,
+   "x": 2480,
+   "y": 4277,
+   "src": "pensando",
+   "w": 380,
+   "prop": 0.9787,
+   "px": 460,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 50.045,
+   "x": 2970,
+   "y": 4157,
+   "w": 420,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "ALERTA",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "\"todo mundo faz\"",
+    "\"nem era pra mim\""
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 52.06,
+   "x": 2960,
+   "y": 4517,
+   "src": "014_reacao_moca_olhando_de_lado",
+   "w": 280,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 54.474,
+   "x": 2690,
+   "y": 4767,
+   "rx": 330,
+   "ry": 90,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 53.041,
+   "x": 2690,
+   "y": 4767,
+   "txt": "mudei de ideia ou\n*aliviei a culpa?*",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 55.468,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "qual uva você chama de *verde*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu cérebro mente pra você todo dia, só pra você não se sentir mal. E tem nome pra isso.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Lembra da raposa que não alcançou as uvas e disse: elas estavam verdes mesmo? Ela não ganhou a uva, mas ganhou paz.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Isso é dissonância cognitiva: o desconforto de pensar uma coisa e fazer outra. Tipo o fumante que diz: todo mundo morre de alguma coisa.",
+   "blocos": [],
+   "duracao": 6.5667
+  },
+  {
+   "fala": "Em mil novecentos e cinquenta e quatro, o psicólogo Leon Festinger infiltrou gente numa seita que previa o fim do mundo para vinte e um de dezembro.",
+   "blocos": [],
+   "duracao": 6.3
+  },
+  {
+   "fala": "Chegou o dia, e o mundo não acabou. O normal seria o grupo desistir, né?",
+   "blocos": [],
+   "duracao": 3.5667
+  },
+  {
+   "fala": "Só que a líder disse que a fé deles tinha salvado o planeta. Eles ficaram mais convencidos e saíram espalhando a crença.",
+   "blocos": [],
+   "duracao": 5.5
+  },
+  {
+   "fala": "Por quê? Porque admitir o erro dói mais do que inventar uma desculpa. E o cérebro sempre escolhe a desculpa.",
+   "blocos": [],
+   "duracao": 5.0667
+  },
+  {
+   "fala": "Cinco anos depois, Festinger pagou um dólar a uns e vinte dólares a outros pra dizerem que uma tarefa chata era divertida.",
+   "blocos": [],
+   "duracao": 6.0333
+  },
+  {
+   "fala": "Quem ganhou só um dólar passou a achar a tarefa legal mesmo. Sem uma boa desculpa, a mente mudou a opinião.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "Pra perceber em você: quando pensar todo mundo faz, ou isso nem era pra mim, pare e pergunte: eu mudei de ideia ou só quero aliviar a culpa?",
+   "blocos": [],
+   "duracao": 7.0
+  },
+  {
+   "fala": "Então, qual uva você anda chamando de verde? Me conta nos comentários.",
+   "blocos": [],
+   "duracao": 3.0667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.9
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.159,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 0.627,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 3.717,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 5.003,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 5.918,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.071,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 5.077,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 10.403,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 15.437,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 10.538,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.317,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 23.27,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 24.034,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 24.454,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 23.344,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 29.902,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 32.317,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 34.369,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 35.914,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 37.383,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 39.546,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 38.543,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 43.417,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 48.67,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 52.26,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 55.468,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 56.268,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 61.045,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 58568
+}

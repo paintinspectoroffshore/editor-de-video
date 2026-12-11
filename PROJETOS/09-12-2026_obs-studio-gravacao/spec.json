@@ -1,0 +1,141 @@
+{
+ "slug": "obs-studio-gravacao",
+ "repo": "obsproject/obs-studio",
+ "site": "https://obsproject.com",
+ "titulo": "Grave e transmita de graça",
+ "nome": "OBS Studio",
+ "carimbo": "AO VIVO",
+ "link": "https://github.com/obsproject/obs-studio",
+ "destaques": "OBS grátis ao vivo gravar 80 mil",
+ "pronuncia": "OBS=ô bê ésse; GitHub=Guít rãb",
+ "falas": [
+  "Quer gravar a tela ou fazer live sem pagar nada?",
+  "O OBS Studio é o programa grátis que muita gente usa para isso.",
+  "Você monta uma cena, adiciona a tela ou a câmera e aperta gravar.",
+  "É código aberto e tem mais de oitenta mil estrelas no GitHub.",
+  "Qual vídeo você gravaria hoje? Comenta OBS que eu te envio o link no direct."
+ ],
+ "t": [
+  "grave e *transmita*",
+  "o *OBS Studio*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "gravar tela\ne fazer *live*",
+ "c1": "Windows, Mac e Linux",
+ "passos": [
+  "criar cena",
+  "adicionar tela",
+  "gravar"
+ ],
+ "chave": "grátis · sem marca d'água",
+ "licenca": "GPL · código aberto",
+ "pergunta": "qual vídeo\nvocê *gravaria*?",
+ "chave_cta": "OBS",
+ "revela": "*gravar* é fácil",
+ "m": [
+  "188_rindo_rapaz_no_microfone",
+  "140_medo_streamer_assustado",
+  "125_raiva_streamer_furioso",
+  "122_engracado_homem_rindo_para_o_alto"
+ ],
+ "mt": [
+  "estou ao vivo?",
+  "microfone mudo",
+  "a live caiu",
+  "gravou!"
+ ],
+ "legenda": "Quer gravar a tela ou fazer live sem pagar nada? O OBS Studio monta cenas com tela, câmera e áudio e grava ou transmite. Grátis, código aberto, mais de 80 mil estrelas no GitHub.\n\nQual vídeo você gravaria hoje? Comenta OBS que eu te envio o link no direct.\n\n#obs #live #opensource #gravacaodetela #tecnologia",
+ "estrelas": 80745,
+ "forks": 11536,
+ "ano": "2013",
+ "cenas": [
+  {
+   "t": "grave e *transmita*",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/obsproject/obs-studio",
+   "gif": "188_rindo_rapaz_no_microfone",
+   "gt": "estou ao vivo?",
+   "A": "o projeto: *OBS Studio*",
+   "car": "AO VIVO",
+   "tag": "GitHub · obsproject/obs-studio",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *OBS Studio*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "140_medo_streamer_assustado",
+   "gt": "microfone mudo",
+   "B": "gravar tela\ne fazer *live*",
+   "C": "Windows, Mac e Linux",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · obsproject.com",
+   "passos": [
+    "criar cena",
+    "adicionar tela",
+    "gravar"
+   ],
+   "tag": "grátis · sem marca d'água",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 80745,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "125_raiva_streamer_furioso",
+   "gt": "a live caiu",
+   "B": "GPL\ncódigo aberto",
+   "C": "11.536 forks",
+   "cota": "13 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "122_engracado_homem_rindo_para_o_alto",
+   "gt": "gravou!",
+   "gw": 330,
+   "B": "qual vídeo\nvocê *gravaria*?",
+   "car": "COMENTA OBS",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

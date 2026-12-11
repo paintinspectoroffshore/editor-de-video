@@ -1,0 +1,62 @@
+{
+ "gtx1050": {
+  "titulo": "EVGA GeForce GTX 1050 Superclocked, front",
+  "autor": "FreeMediaKid!",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:EVGA_GeForce_GTX_1050_Superclocked,_front.jpg"
+ },
+ "rtx3060": {
+  "titulo": "Zotac GeForce RTX 3060 12GB VRAM LHR video card",
+  "autor": "Qurren",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg"
+ },
+ "ferrari": {
+  "titulo": "Ferrari 458 Spider",
+  "autor": "Autoviva.com",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/60162857@N08/6143716075"
+ },
+ "pneu_bike": {
+  "titulo": "Mavic-R-SYS-SLR-2015-Rear-Wheel",
+  "autor": "Glory Cycles",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/29558127@N06/14881331552"
+ },
+ "ram": {
+  "titulo": "Corsair Vengeance LPX 64GB DDR4 DRAM 3200MHz C16 Memory Kit",
+  "autor": "shop8447",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/185514373@N06/49061059482"
+ },
+ "fonte": {
+  "titulo": "File:Corsair CX430.JPG",
+  "autor": "Santeri Viinamäki",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=37247787"
+ },
+ "notebook_gamer": {
+  "titulo": "MSI Gaming Laptop on wood floor",
+  "autor": "Kurt Kaiser",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=88145538"
+ },
+ "mineracao": {
+  "titulo": "Cryptocurrency Mining Rig GPU Farm",
+  "autor": "digicloudmedia",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/190906320@N06/53388290798"
+ },
+ "rtx4060": {
+  "titulo": "Video über die GeForce RTX 4060 (Geekerwan) 05",
+  "autor": "极客湾Geekerwan",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Video_über_die_GeForce_RTX_4060_(极客湾Geekerwan)_05.png"
+ },
+ "placa_nua": {
+  "titulo": "Video über die GeForce RTX 4060 (Geekerwan) 15",
+  "autor": "极客湾Geekerwan",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Video_über_die_GeForce_RTX_4060_(极客湾Geekerwan)_15.png"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "biblioteca": {
+  "titulo": "Library bookshelf",
+  "autor": "Mshuang2",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=99767589"
+ },
+ "teia": {
+  "titulo": "Dew on a spider's web",
+  "autor": "freestocks.org",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/135396164@N05/29163583261"
+ },
+ "fichario": {
+  "titulo": "File:Rvk mun arch file cabinets 2011.jpg",
+  "autor": "Jabbi",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=15664522"
+ },
+ "livros": {
+  "titulo": "Bookshop stacks stacks old books",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/3301849/free-photo-image-book-store-pile-books-blog"
+ },
+ "tesoura2": {
+  "titulo": "Shredded paper",
+  "autor": "deborah.soltesz",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/10836653@N05/3096570237"
+ },
+ "lupa": {
+  "titulo": "2196-book-magnifying-glass",
+  "autor": "BU Rennes 2",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/59505333@N03/17794651543"
+ },
+ "pastas": {
+  "titulo": null,
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5940202/free-public-domain-cc0-photo"
+ }
+}

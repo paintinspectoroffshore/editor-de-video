@@ -3,7 +3,27 @@
 Atualizado em 11/11/2026. **Prioridades:** qualidade > velocidade > economia de tokens.
 Regra de pesquisa (pedido do usuário): nunca confiar no primeiro resultado. Cada fato abaixo foi cruzado em 2 ou mais fontes, e só entra no sistema o que a documentação oficial e a comunidade confirmam.
 
-## 1. Arquitetura (o que roda sozinho)
+## 0. Caminho atual (29/11/2026): PC cria, Hermes publica
+
+`enviar.py reel <slug>` (Reel de TESTE; `--normal`, `--story`) ou `enviar.py carrossel <slug>` → Hermes avisa no app X-GO com link para ver/baixar → dono responde `ok N [horário]`, `ajustar N: ...`, `descartar N`, `story N` → Hermes agenda e publica com o PC desligado.
+- `enviar.py status` mostra a fila e os pedidos de ajuste. Corrigiu? Envie de novo: substitui a versão anterior.
+- O dono comanda em linguagem livre pelo chat do Hermes: dia, horário, teste, teste que libera sozinho, normal, só story, story em outro horário, remarcar, ajustar, liberar, republicar, pausar.
+- O pacote leva `previa.mp4` (540 px, leve) para abrir no celular; Reel acima de 100 MB é recomprimido.
+- Story: o PC corta em partes de até 59 s e manda sempre; só vai ao ar se o dono pedir (com Reel de teste, o story mostraria o vídeo aos seguidores).
+- Config: `segredos/hermes.json`. Tudo do lado do agente fica no projeto dele (`3- Agentes/Agentes/01- X-GO - Hermes`); **não misture**.
+- O caminho antigo (Telegram, `aprovar.py`, Agendador do Windows) está **desativado** para nada sair em dobro. As seções 1 e 4 ficam como histórico.
+
+### 0.1 Respostas por comentário (regra permanente de 04/12/2026)
+Vídeo de repositório ou com "Comenta X" / "Digite X nos comentários" na legenda → resposta automática no Hermes: resposta pública ("Te mandei no direct! 📩") + Direct "Oi @fulano! Aqui está o link que você pediu 👇 E me segue em @well.free…" com o link. Uma por pessoa e por post.
+- **Automático no `enviar.py reel|carrossel`:** depois que o post entra na fila, ele acha o CTA e o link (`link.txt` da pasta → produto da loja X-GO → GitHub citado no projeto) e grava no post (`instagram_fila replies`). Ao publicar, o Hermes transforma em regra daquele post. **Sem link:** o post vai sem resposta e o script imprime ⚠️ "PERGUNTE AO DONO".
+- **Avulso:** `enviar.py respostas <slug> [--palavra X] [--link URL] [--tipo carrossel] [--ensaio]` (fila ou já publicado; publicado vira `instagram_rules` com o `media_id`) · `enviar.py legenda <slug>` (troca a legenda de post ainda não publicado; o publicado só no app do Instagram).
+- **Roteiro de vídeo de repositório:** gravar `link.txt` (1 linha https) na pasta e pôr na legenda "Comenta NOME que eu te envio o link no direct".
+- **Como roda:** "ponte" por SSH (`PONTE` no `enviar.py`) carrega o plugin `instagram-autopilot` do servidor e chama as funções dele (`tools.handle_fila`, `tools.handle_rules`, `fila.set_caption`). Nenhum arquivo do Hermes muda. Use `PYTHONIOENCODING=utf-8 LC_ALL=C.UTF-8` e o payload por `repr()` (emoji quebrava com UnicodeEncodeError).
+- **Limites:** o 1º Direct (resposta privada ao comentário) é só texto, sem botão. Botão exige fluxo de 2 passos + automação do Direct ligada (hoje desligada, decisão do dono). App da Meta em desenvolvimento: o Direct pode só alcançar contas de teste.
+- **Legenda sem fontes nem créditos** (regra permanente de 04/12/2026): o `enviar.py` recusa; créditos em `CREDITOS.md`/`creditos-fotos.json`.
+- Registro do lado do agente: `3- Agentes/01- X-GO - Hermes/Acesso do Agente/RESPOSTAS_POR_COMENTARIO.md` (estado por post, desfazer, pendências).
+
+## 1. Arquitetura antiga (o que rodava sozinho)
 
 ```
 [Agendador do Claude, 1×/dia]  skill `piloto`

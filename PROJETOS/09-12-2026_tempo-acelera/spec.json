@@ -1,0 +1,87 @@
+{
+ "slug": "tempo-acelera",
+ "titulo": "Por que o tempo passa mais rápido",
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "relacionado": "consciencia-universo",
+ "destaques": "tempo ano dez cinquenta rotina memórias novo",
+ "pronuncia": "",
+ "falas": [
+  "Por que o ano passa voando depois que a gente cresce?",
+  "Aos dez anos, um ano é um décimo da vida. Aos cinquenta, é só um cinquenta avos.",
+  "Além disso, a rotina cria poucas memórias novas, e o cérebro resume o que se repete.",
+  "Por isso férias numa cidade nova parecem durar uma eternidade.",
+  "Quer esticar o tempo? Faça algo novo toda semana: o relógio não muda, mas a memória rende."
+ ],
+ "t": [
+  "o ano *voa*",
+  "uma questão de *proporção*",
+  "a rotina *comprime*",
+  "férias *eternas*",
+  "estique o *tempo*"
+ ],
+ "cenas": [
+  {
+   "t": "o ano *voa*",
+   "img": "i0.jpg",
+   "leg": "ampulheta",
+   "gif": "109_engracado_rosto_esticado",
+   "gt": "já é dezembro?",
+   "A": "a sensação de *pressa*",
+   "car": "CADÊ O ANO?"
+  },
+  {
+   "t": "uma questão de *proporção*",
+   "tam": 84,
+   "num": {
+    "v": "1/10"
+   },
+   "nl": "da vida aos *10* anos",
+   "gif": "206_confuso_mulher_fazendo_contas",
+   "gt": "fazendo a conta",
+   "C": "aos 50: só *1/50*",
+   "cota": "o mesmo ano, cada vez menor",
+   "ancs": {
+    "num": 0.15,
+    "cota": 0.4,
+    "C": 0.6,
+    "gif": 0.85
+   }
+  },
+  {
+   "t": "a rotina *comprime*",
+   "img": "i2.jpg",
+   "leg": "mesmo caminho, todo dia",
+   "gif": "234_trabalho_fingindo_ocupado",
+   "gt": "dia repetido",
+   "B": "poucas\nmemórias\n*novas*",
+   "C": "o cérebro *resume*"
+  },
+  {
+   "t": "férias *eternas*",
+   "img": "i3.jpg",
+   "leg": "cidade nova",
+   "gif": "045_danca_mulher_dancando_sala",
+   "gt": "dia 1 de viagem",
+   "A": "tudo é *novo*",
+   "car": "NOVIDADE"
+  },
+  {
+   "t": "estique o *tempo*",
+   "gif": "230_trabalho_boneco_sinal_de_ok",
+   "gt": "algo novo hoje",
+   "gw": 340,
+   "B": "faça algo\n*novo*\ntoda semana"
+  }
+ ],
+ "revela": "mais *novidade*",
+ "legenda": "Por que o ano passa voando depois que a gente cresce? Aos 10 anos, um ano é 1/10 da vida; aos 50, é 1/50. E a rotina cria poucas memórias novas, então o cérebro comprime o tempo.\n\nQuer esticar o tempo? Faça algo novo toda semana.\n\n#tempo #cerebro #psicologia #curiosidades #aprendizado",
+ "fontes": [
+  "Proporção da vida: teoria atribuída a Paul Janet (1877) e citada por William James, Princípios de Psicologia (1890).",
+  "Novidade e memória: Wittmann, Felt Time (MIT Press, 2016); Olhar Digital e BBC sobre percepção do tempo."
+ ],
+ "q": {
+  "i0": "hourglass sand",
+  "i2": "commuter train crowd",
+  "i3": "street market travel city"
+ }
+}

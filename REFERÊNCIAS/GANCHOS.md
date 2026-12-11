@@ -64,7 +64,7 @@ Estilos: **Impacto** (escuro, legenda cinética gigante), **Editorial** (papel, 
 **Não usar:** "Não conte pra ninguém / portal da abundância" (#2, 326 mil cur., 171 mil com.): funciona por superstição e corrente, não combina com conteúdo verdadeiro. Frase de filme com personagem protegido (#21 do ranking): direito autoral.
 
 ## Como usar na pauta
-Todo roteiro novo traz **3 opções de gancho** deste compilado, já adaptadas ao tema, com a recomendada marcada. Critério: (1) a fala cabe em ≤3 s, (2) o visual dos 3 s é possível no estilo escolhido, (3) o gancho faz sentido com o fim do vídeo (sem promessa que o vídeo não cumpre), (4) **as 3 opções usam motores diferentes** (A–F) e cada uma diz o som de abertura.
+Todo roteiro novo traz **3 opções de gancho** deste compilado, já adaptadas ao tema, com a recomendada marcada. Critério: (1) a fala cabe em ≤3 s, (2) o visual dos 3 s é possível no estilo escolhido, (3) o gancho faz sentido com o fim do vídeo (sem promessa que o vídeo não cumpre), (4) **as 3 opções usam motores diferentes** (A–F) e cada uma diz o som de abertura. (5) Gancho = 3 componentes ao mesmo tempo, sem repetir um ao outro: visual de 0–3 s (para o dedo), fala (abre o loop), título na tela (ancora a promessa sem som). Escreva as 3 colunas e dê nota 0–10 (fonte: `hook-system.md` da skill `ad-creative`). Viral novo para estudar: skill `ig-hook-extractor` (classifica em 10 fórmulas e devolve molde; traduza o molde para um dos 6 motores).
 
 Modelo (exemplo para "app grátis do GitHub que substitui o Photoshop"):
 

@@ -1,0 +1,6 @@
+duracao_s: 56.5
+resolucao: 720x1280  fps: 24.00  codec: h264
+volume_0-3s (media/pico dB): -16.5 / -2.4
+volume_total (media/pico dB): -17.0 / -1.0
+cortes_duros_s: [1.5, 3.08, 4.71, 5.83, 6.96, 9.0, 11.54, 12.67, 13.71, 15.5, 17.17, 21.96, 23.75, 32.83, 35.42, 41.0, 45.42, 49.04, 52.33]
+quadros_detalhe: 48 (a cada 1.2s)

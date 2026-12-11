@@ -1,0 +1,80 @@
+{
+ "mccarthy": {
+  "titulo": "File:John McCarthy Stanford.jpg",
+  "autor": "\"null0\"",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg"
+ },
+ "turing": {
+  "titulo": "File:Alan Turing (1951).jpg",
+  "autor": "Elliott & Fry",
+  "licenca": "PD",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg"
+ },
+ "perceptron": {
+  "titulo": "File:330-PSA-80-60 (USN 710739) (20897323365).jpg",
+  "autor": "National Museum of the U.S. Navy",
+  "licenca": "PD",
+  "pagina": "https://commons.wikimedia.org/wiki/File:330-PSA-80-60_(USN_710739)_(20897323365).jpg"
+ },
+ "deepblue": {
+  "titulo": "File:IBM Deep Blue at Computer History Museum (9361685537).jpg",
+  "autor": "Anton Chiang from Cupertino, CA, USA",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:IBM_Deep_Blue_at_Computer_History_Museum_(9361685537).jpg"
+ },
+ "gpu": {
+  "titulo": "File:NVIDIA@40nm@Fermi@GF110@GeForce GTX 580@UA10B338 1041A1 N2Y540.000 GF110-375-A1 DSC04152 (27576804994).jpg",
+  "autor": "Fritzchens Fritz from Berlin",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NVIDIA@40nm@Fermi@GF110@GeForce_GTX_580@UA10B338_1041A1_N2Y540.000_GF110-375-A1_DSC04152_(27576804994).jpg"
+ },
+ "leesedol": {
+  "titulo": "File:LG전자, 이세돌 9단과 함께 학생들의 꿈 그린다.jpg",
+  "autor": "LG Electronics",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:LG%EC%A0%84%EC%9E%90,_%EC%9D%B4%EC%84%B8%EB%8F%8C_9%EB%8B%A8%EA%B3%BC_%ED%95%A8%EA%BB%98_%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98_%EA%BF%88_%EA%B7%B8%EB%A6%B0%EB%8B%A4.jpg"
+ },
+ "hassabis": {
+  "titulo": "File:Demis Hassabis at 2024 Nobel Week 2.jpg",
+  "autor": "Jennifer 8. Lee",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_2024_Nobel_Week_2.jpg"
+ },
+ "tabuleiro_go": {
+  "titulo": "File:Go (13×13) -- 2021 -- 6737.jpg",
+  "autor": "Dietmar Rabich",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6737.jpg"
+ },
+ "humanoide": {
+  "titulo": "File:Unitree G1.jpg",
+  "autor": "Sayanesy",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg"
+ },
+ "kasparov": {
+  "titulo": "File:Optiebeurs schaakvierkamp Garri Kasparov, Bestanddeelnr 934-2506.jpg",
+  "autor": "Rob Croes / Anefo",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Optiebeurs_schaakvierkamp_Garri_Kasparov,_Bestanddeelnr_934-2506.jpg"
+ },
+ "dartmouth": {
+  "titulo": "File:Baker Library under construction 1927.jpg",
+  "autor": "Desconhecido",
+  "licenca": "PD",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Baker_Library_under_construction_1927.jpg"
+ },
+ "altman": {
+  "titulo": "Sam Altman speaking at TED (cropped)",
+  "autor": "Steve Jurvetson",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=170912794"
+ },
+ "hinton": {
+  "titulo": "Geoffrey Hinton at Collision 2024 in Toronto (cropped)",
+  "autor": "Vaughn Ridley/Collision via Sportsfile - Collision Conf",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=153696453"
+ }
+}

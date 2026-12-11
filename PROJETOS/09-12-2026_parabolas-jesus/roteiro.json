@@ -1,0 +1,3091 @@
+{
+ "titulo": "por que Jesus ensinava em parábolas",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.32,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "parábolas",
+  "história",
+  "semeador",
+  "pródigo",
+  "samaritano",
+  "mostarda",
+  "terço",
+  "Green",
+  "Brock",
+  "Bower",
+  "Clark",
+  "curioso",
+  "lista",
+  "dúvida",
+  "conta",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 3.5,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 4.65,
+   "d": 1.9,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 6.55,
+   "d": 2.6,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 9.717,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 10.59,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 12.045,
+   "d": 2.2,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 15.817,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 16.689,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 20.139,
+   "d": 2.2,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 21.85,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 22.723,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 26.063,
+   "d": 2.2,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 28.217,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 29.09,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 31.876,
+   "d": 2.2,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 33.75,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 34.622,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 36.611,
+   "d": 2.2,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 39.283,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 40.155,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 45.222,
+   "d": 2.2,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 46.217,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 47.089,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 52.396,
+   "d": 2.2,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 53.517,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 54.389,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 58.121,
+   "d": 2.2,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 59.457,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 260,
+   "y": 541,
+   "pts": [
+    [
+     260,
+     541
+    ],
+    [
+     195,
+     650
+    ]
+   ],
+   "L": 127,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.357,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.693,
+   "d": 0.307,
+   "x": 592,
+   "y": 765,
+   "pts": [
+    [
+     592,
+     765
+    ],
+    [
+     817,
+     765
+    ],
+    [
+     928,
+     762
+    ],
+    [
+     999,
+     755
+    ],
+    [
+     1056,
+     745
+    ],
+    [
+     1100,
+     732
+    ],
+    [
+     1139,
+     712
+    ],
+    [
+     1176,
+     685
+    ],
+    [
+     1216,
+     642
+    ],
+    [
+     1282,
+     552
+    ]
+   ],
+   "L": 798,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.388,
+   "da": 0.195
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.507,
+   "d": 0.3,
+   "x": 1335,
+   "y": 552,
+   "pts": [
+    [
+     1335,
+     552
+    ],
+    [
+     1335,
+     980
+    ]
+   ],
+   "L": 428,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.583,
+   "da": 0.105
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.901,
+   "d": 0.3,
+   "x": 1562,
+   "y": 1185,
+   "pts": [
+    [
+     1562,
+     1185
+    ],
+    [
+     1733,
+     1185
+    ]
+   ],
+   "L": 171,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.688,
+   "da": 0.042
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.667,
+   "d": 0.3,
+   "x": 2087,
+   "y": 1185,
+   "pts": [
+    [
+     2087,
+     1185
+    ],
+    [
+     2162,
+     945
+    ],
+    [
+     2199,
+     828
+    ],
+    [
+     2222,
+     756
+    ],
+    [
+     2240,
+     701
+    ],
+    [
+     2253,
+     664
+    ],
+    [
+     2264,
+     635
+    ],
+    [
+     2272,
+     614
+    ],
+    [
+     2278,
+     602
+    ],
+    [
+     2282,
+     598
+    ],
+    [
+     2287,
+     594
+    ],
+    [
+     2293,
+     591
+    ],
+    [
+     2300,
+     587
+    ],
+    [
+     2308,
+     584
+    ],
+    [
+     2319,
+     580
+    ],
+    [
+     2332,
+     576
+    ],
+    [
+     2353,
+     571
+    ],
+    [
+     2395,
+     560
+    ]
+   ],
+   "L": 743,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.729,
+   "da": 0.182
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.135,
+   "d": 0.3,
+   "x": 2805,
+   "y": 560,
+   "pts": [
+    [
+     2805,
+     560
+    ],
+    [
+     2805,
+     607
+    ]
+   ],
+   "L": 47,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.911,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.767,
+   "d": 0.3,
+   "x": 3157,
+   "y": 977,
+   "pts": [
+    [
+     3157,
+     977
+    ],
+    [
+     3173,
+     1204
+    ],
+    [
+     3180,
+     1314
+    ],
+    [
+     3183,
+     1383
+    ],
+    [
+     3184,
+     1436
+    ],
+    [
+     3182,
+     1472
+    ],
+    [
+     3178,
+     1502
+    ],
+    [
+     3172,
+     1525
+    ],
+    [
+     3161,
+     1544
+    ],
+    [
+     3136,
+     1565
+    ]
+   ],
+   "L": 617,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.923,
+   "da": 0.151
+  },
+  {
+   "tipo": "trilho",
+   "t": 16.117,
+   "d": 0.25,
+   "x": 2284,
+   "y": 1692,
+   "pts": [
+    [
+     2284,
+     1692
+    ],
+    [
+     2235,
+     1846
+    ]
+   ],
+   "L": 162,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.073,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.114,
+   "d": 0.3,
+   "x": 2652,
+   "y": 2388,
+   "pts": [
+    [
+     2652,
+     2388
+    ],
+    [
+     2717,
+     2450
+    ],
+    [
+     2749,
+     2480
+    ],
+    [
+     2770,
+     2498
+    ],
+    [
+     2787,
+     2512
+    ],
+    [
+     2800,
+     2521
+    ],
+    [
+     2814,
+     2528
+    ],
+    [
+     2826,
+     2533
+    ],
+    [
+     2841,
+     2535
+    ],
+    [
+     2868,
+     2535
+    ]
+   ],
+   "L": 275,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.113,
+   "da": 0.067
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.464,
+   "d": 0.636,
+   "x": 2868,
+   "y": 2595,
+   "pts": [
+    [
+     2868,
+     2595
+    ],
+    [
+     2829,
+     2595
+    ],
+    [
+     2800,
+     2593
+    ],
+    [
+     2770,
+     2588
+    ],
+    [
+     2733,
+     2581
+    ],
+    [
+     2690,
+     2572
+    ],
+    [
+     2639,
+     2560
+    ],
+    [
+     2580,
+     2546
+    ],
+    [
+     2512,
+     2529
+    ],
+    [
+     2438,
+     2511
+    ],
+    [
+     2371,
+     2494
+    ],
+    [
+     2314,
+     2479
+    ],
+    [
+     2266,
+     2466
+    ],
+    [
+     2227,
+     2454
+    ],
+    [
+     2196,
+     2445
+    ],
+    [
+     2175,
+     2438
+    ],
+    [
+     2162,
+     2432
+    ],
+    [
+     2158,
+     2428
+    ],
+    [
+     2154,
+     2422
+    ],
+    [
+     2151,
+     2415
+    ],
+    [
+     2147,
+     2406
+    ],
+    [
+     2143,
+     2394
+    ],
+    [
+     2139,
+     2381
+    ],
+    [
+     2136,
+     2366
+    ],
+    [
+     2132,
+     2349
+    ],
+    [
+     2128,
+     2331
+    ],
+    [
+     2122,
+     2312
+    ],
+    [
+     2114,
+     2295
+    ],
+    [
+     2103,
+     2277
+    ],
+    [
+     2090,
+     2260
+    ],
+    [
+     2074,
+     2244
+    ],
+    [
+     2056,
+     2228
+    ],
+    [
+     2036,
+     2212
+    ],
+    [
+     2014,
+     2198
+    ],
+    [
+     1992,
+     2184
+    ],
+    [
+     1970,
+     2173
+    ],
+    [
+     1949,
+     2164
+    ],
+    [
+     1928,
+     2156
+    ],
+    [
+     1908,
+     2151
+    ],
+    [
+     1889,
+     2147
+    ],
+    [
+     1869,
+     2145
+    ],
+    [
+     1851,
+     2145
+    ],
+    [
+     1834,
+     2145
+    ],
+    [
+     1819,
+     2144
+    ],
+    [
+     1806,
+     2142
+    ],
+    [
+     1794,
+     2140
+    ],
+    [
+     1785,
+     2138
+    ],
+    [
+     1778,
+     2135
+    ],
+    [
+     1772,
+     2132
+    ],
+    [
+     1768,
+     2128
+    ],
+    [
+     1763,
+     2121
+    ],
+    [
+     1758,
+     2109
+    ],
+    [
+     1751,
+     2094
+    ],
+    [
+     1744,
+     2076
+    ],
+    [
+     1735,
+     2053
+    ],
+    [
+     1726,
+     2027
+    ],
+    [
+     1716,
+     1997
+    ],
+    [
+     1704,
+     1963
+    ],
+    [
+     1695,
+     1931
+    ],
+    [
+     1686,
+     1902
+    ],
+    [
+     1679,
+     1874
+    ],
+    [
+     1673,
+     1848
+    ],
+    [
+     1669,
+     1822
+    ],
+    [
+     1666,
+     1795
+    ],
+    [
+     1665,
+     1762
+    ],
+    [
+     1665,
+     1701
+    ]
+   ],
+   "L": 1744,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.18,
+   "da": 0.426
+  },
+  {
+   "tipo": "trilho",
+   "t": 22.15,
+   "d": 0.25,
+   "x": 1346,
+   "y": 1701,
+   "pts": [
+    [
+     1346,
+     1701
+    ],
+    [
+     1305,
+     1817
+    ]
+   ],
+   "L": 123,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.606,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 28.167,
+   "d": 0.3,
+   "x": 1168,
+   "y": 1817,
+   "pts": [
+    [
+     1168,
+     1817
+    ],
+    [
+     1163,
+     1778
+    ],
+    [
+     1159,
+     1759
+    ],
+    [
+     1157,
+     1747
+    ],
+    [
+     1154,
+     1737
+    ],
+    [
+     1152,
+     1729
+    ],
+    [
+     1149,
+     1722
+    ],
+    [
+     1145,
+     1717
+    ],
+    [
+     1142,
+     1712
+    ],
+    [
+     1138,
+     1708
+    ],
+    [
+     1133,
+     1705
+    ],
+    [
+     1127,
+     1701
+    ],
+    [
+     1120,
+     1699
+    ],
+    [
+     1112,
+     1696
+    ],
+    [
+     1101,
+     1693
+    ],
+    [
+     1088,
+     1691
+    ],
+    [
+     1067,
+     1688
+    ],
+    [
+     1025,
+     1683
+    ]
+   ],
+   "L": 236,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.636,
+   "da": 0.058
+  },
+  {
+   "tipo": "trilho",
+   "t": 28.517,
+   "d": 0.25,
+   "x": 155,
+   "y": 1683,
+   "pts": [
+    [
+     155,
+     1683
+    ],
+    [
+     105,
+     1861
+    ]
+   ],
+   "L": 185,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.694,
+   "da": 0.045
+  },
+  {
+   "tipo": "trilho",
+   "t": 33.096,
+   "d": 0.3,
+   "x": 522,
+   "y": 2373,
+   "pts": [
+    [
+     522,
+     2373
+    ],
+    [
+     574,
+     2454
+    ],
+    [
+     600,
+     2493
+    ],
+    [
+     619,
+     2517
+    ],
+    [
+     634,
+     2535
+    ],
+    [
+     648,
+     2547
+    ],
+    [
+     662,
+     2556
+    ],
+    [
+     678,
+     2562
+    ],
+    [
+     699,
+     2565
+    ],
+    [
+     738,
+     2565
+    ]
+   ],
+   "L": 321,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.739,
+   "da": 0.078
+  },
+  {
+   "tipo": "trilho",
+   "t": 33.7,
+   "d": 0.3,
+   "x": 738,
+   "y": 2625,
+   "pts": [
+    [
+     738,
+     2625
+    ],
+    [
+     471,
+     2625
+    ],
+    [
+     342,
+     2625
+    ],
+    [
+     262,
+     2626
+    ],
+    [
+     201,
+     2628
+    ],
+    [
+     160,
+     2630
+    ],
+    [
+     128,
+     2632
+    ],
+    [
+     105,
+     2635
+    ],
+    [
+     92,
+     2638
+    ],
+    [
+     88,
+     2642
+    ],
+    [
+     86,
+     2646
+    ],
+    [
+     85,
+     2651
+    ],
+    [
+     85,
+     2655
+    ],
+    [
+     87,
+     2661
+    ],
+    [
+     91,
+     2667
+    ],
+    [
+     97,
+     2675
+    ],
+    [
+     109,
+     2687
+    ],
+    [
+     133,
+     2710
+    ]
+   ],
+   "L": 755,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.818,
+   "da": 0.185
+  },
+  {
+   "tipo": "trilho",
+   "t": 34.05,
+   "d": 0.25,
+   "x": 165,
+   "y": 2828,
+   "pts": [
+    [
+     165,
+     2828
+    ],
+    [
+     168,
+     2976
+    ]
+   ],
+   "L": 148,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.002,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 35.471,
+   "d": 0.3,
+   "x": 352,
+   "y": 2976,
+   "pts": [
+    [
+     352,
+     2976
+    ],
+    [
+     723,
+     2925
+    ]
+   ],
+   "L": 374,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.038,
+   "da": 0.091
+  },
+  {
+   "tipo": "trilho",
+   "t": 38.245,
+   "d": 0.3,
+   "x": 735,
+   "y": 3568,
+   "pts": [
+    [
+     735,
+     3568
+    ],
+    [
+     778,
+     3615
+    ]
+   ],
+   "L": 64,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.13,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.223,
+   "d": 0.311,
+   "x": 1062,
+   "y": 3574,
+   "pts": [
+    [
+     1062,
+     3574
+    ],
+    [
+     1101,
+     3300
+    ],
+    [
+     1122,
+     3167
+    ],
+    [
+     1138,
+     3083
+    ],
+    [
+     1152,
+     3019
+    ],
+    [
+     1166,
+     2973
+    ],
+    [
+     1182,
+     2935
+    ],
+    [
+     1201,
+     2904
+    ],
+    [
+     1228,
+     2877
+    ],
+    [
+     1282,
+     2842
+    ]
+   ],
+   "L": 807,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.145,
+   "da": 0.197
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.583,
+   "d": 0.25,
+   "x": 1335,
+   "y": 2842,
+   "pts": [
+    [
+     1335,
+     2842
+    ],
+    [
+     1335,
+     2959
+    ]
+   ],
+   "L": 117,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.343,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 44.18,
+   "d": 0.3,
+   "x": 1557,
+   "y": 3285,
+   "pts": [
+    [
+     1557,
+     3285
+    ],
+    [
+     1778,
+     3285
+    ]
+   ],
+   "L": 221,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.371,
+   "da": 0.054
+  },
+  {
+   "tipo": "trilho",
+   "t": 46.167,
+   "d": 0.3,
+   "x": 2022,
+   "y": 3270,
+   "pts": [
+    [
+     2022,
+     3270
+    ],
+    [
+     2312,
+     2850
+    ]
+   ],
+   "L": 510,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.425,
+   "da": 0.125
+  },
+  {
+   "tipo": "trilho",
+   "t": 52.446,
+   "d": 0.3,
+   "x": 2625,
+   "y": 2850,
+   "pts": [
+    [
+     2625,
+     2850
+    ],
+    [
+     2625,
+     3557
+    ]
+   ],
+   "L": 707,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.55,
+   "da": 0.173
+  },
+  {
+   "tipo": "trilho",
+   "t": 53.467,
+   "d": 0.3,
+   "x": 2872,
+   "y": 3765,
+   "pts": [
+    [
+     2872,
+     3765
+    ],
+    [
+     2958,
+     3765
+    ],
+    [
+     2999,
+     3765
+    ],
+    [
+     3026,
+     3766
+    ],
+    [
+     3046,
+     3768
+    ],
+    [
+     3061,
+     3770
+    ],
+    [
+     3073,
+     3772
+    ],
+    [
+     3082,
+     3775
+    ],
+    [
+     3088,
+     3778
+    ],
+    [
+     3092,
+     3782
+    ],
+    [
+     3095,
+     3787
+    ],
+    [
+     3098,
+     3792
+    ],
+    [
+     3100,
+     3799
+    ],
+    [
+     3102,
+     3806
+    ],
+    [
+     3104,
+     3815
+    ],
+    [
+     3105,
+     3824
+    ],
+    [
+     3105,
+     3834
+    ],
+    [
+     3105,
+     3846
+    ],
+    [
+     3105,
+     3856
+    ],
+    [
+     3104,
+     3865
+    ],
+    [
+     3102,
+     3874
+    ],
+    [
+     3100,
+     3881
+    ],
+    [
+     3098,
+     3888
+    ],
+    [
+     3095,
+     3893
+    ],
+    [
+     3092,
+     3898
+    ],
+    [
+     3088,
+     3902
+    ],
+    [
+     3084,
+     3905
+    ],
+    [
+     3079,
+     3908
+    ],
+    [
+     3074,
+     3910
+    ],
+    [
+     3068,
+     3912
+    ],
+    [
+     3061,
+     3914
+    ],
+    [
+     3053,
+     3915
+    ],
+    [
+     3040,
+     3915
+    ],
+    [
+     3014,
+     3915
+    ]
+   ],
+   "L": 439,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.723,
+   "da": 0.107
+  },
+  {
+   "tipo": "trilho",
+   "t": 53.817,
+   "d": 0.25,
+   "x": 2715,
+   "y": 3991,
+   "pts": [
+    [
+     2715,
+     3991
+    ],
+    [
+     2715,
+     4060
+    ],
+    [
+     2714,
+     4094
+    ],
+    [
+     2712,
+     4115
+    ],
+    [
+     2709,
+     4132
+    ],
+    [
+     2706,
+     4144
+    ],
+    [
+     2701,
+     4154
+    ],
+    [
+     2695,
+     4162
+    ],
+    [
+     2689,
+     4168
+    ],
+    [
+     2681,
+     4172
+    ],
+    [
+     2673,
+     4175
+    ],
+    [
+     2664,
+     4178
+    ],
+    [
+     2655,
+     4180
+    ],
+    [
+     2645,
+     4182
+    ],
+    [
+     2632,
+     4184
+    ],
+    [
+     2617,
+     4185
+    ],
+    [
+     2595,
+     4185
+    ],
+    [
+     2552,
+     4185
+    ]
+   ],
+   "L": 334,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.83,
+   "da": 0.082
+  },
+  {
+   "tipo": "trilho",
+   "t": 55.185,
+   "d": 0.3,
+   "x": 2552,
+   "y": 4245,
+   "pts": [
+    [
+     2552,
+     4245
+    ],
+    [
+     2738,
+     4245
+    ]
+   ],
+   "L": 186,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.912,
+   "da": 0.045
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "só *histórias*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 0.3,
+   "x": 360,
+   "y": 902,
+   "src": "sermao",
+   "w": 440,
+   "prop": 0.9164,
+   "px": 1008,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.307,
+   "x": 860,
+   "y": 662,
+   "txt": "SEM SERMÃO",
+   "tam": 54,
+   "rot": 8
+  },
+  {
+   "tipo": "cartao",
+   "t": 0.588,
+   "x": 850,
+   "y": 1102,
+   "w": 440,
+   "pad": 24,
+   "tam": 30,
+   "titulo": "MARCOS 4:34",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "nada ensinava",
+    "sem parábola"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 2.825,
+   "x": 670,
+   "y": 1292,
+   "pts": [
+    [
+     670,
+     1292
+    ],
+    [
+     560,
+     1322
+    ],
+    [
+     460,
+     1322
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "traco",
+   "t": 2.925,
+   "x": 340,
+   "y": 1392,
+   "src": "pessoa",
+   "w": 140,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 4.95,
+   "x": 1650,
+   "y": 432,
+   "txt": "lista *vs* filme",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 5.25,
+   "x": 1400,
+   "y": 772,
+   "w": 400,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "FÓRMULA",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "x² + y = ?"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "xis",
+   "t": 5.273,
+   "x": 1400,
+   "y": 802,
+   "s": 190
+  },
+  {
+   "tipo": "texto",
+   "t": 7.011,
+   "x": 1920,
+   "y": 772,
+   "txt": "filme\n*inteiro*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "linha",
+   "t": 7.254,
+   "x": 1880.0,
+   "y": 902,
+   "pts": [
+    [
+     1880.0,
+     902
+    ],
+    [
+     1912.0,
+     940.0
+    ],
+    [
+     1975.0,
+     852.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 11,
+   "d": 0.25
+  },
+  {
+   "tipo": "traco",
+   "t": 7.757,
+   "x": 1420,
+   "y": 1122,
+   "src": "cerebro",
+   "w": 260,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 8.444,
+   "x": 1560,
+   "y": 1152,
+   "pts": [
+    [
+     1560,
+     1152
+    ],
+    [
+     1690,
+     1182
+    ],
+    [
+     1790,
+     1222
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "gif",
+   "t": 9.151,
+   "x": 1910,
+   "y": 1302,
+   "src": "209_confuso_coala_fazendo_contas",
+   "w": 330,
+   "gw": 380,
+   "gh": 242,
+   "prop": 1.5702,
+   "n": 25,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "eu e a fórmula",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 8.351,
+   "x": 1420,
+   "y": 1332,
+   "txt": "guarda *história*",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.451,
+   "x": 1650,
+   "y": 1552,
+   "txt": "exemplo nosso · o cérebro retém narrativa melhor que lista solta",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 9.916700000000002,
+   "x": 2710,
+   "y": 432,
+   "txt": "*4* histórias",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 10.334,
+   "x": 2460,
+   "y": 662,
+   "txt": "1/3",
+   "centro": true,
+   "tam": 150,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 10.634,
+   "x": 2460,
+   "y": 692,
+   "rx": 190,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 10.888,
+   "x": 2460,
+   "y": 932,
+   "txt": "dos ensinos\nregistrados",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 11.385,
+   "x": 2980,
+   "y": 792,
+   "src": "sementes",
+   "w": 330,
+   "prop": 0.9556,
+   "px": 602,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 12.245,
+   "x": 2710,
+   "y": 1192,
+   "w": 700,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "AS 4 PARÁBOLAS",
+   "ct": "azul",
+   "rot": -1,
+   "linhas": [
+    "semeador · filho pródigo",
+    "bom samaritano · grão de mostarda"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 11.585,
+   "x": 2430,
+   "y": 1442,
+   "txt": "PARÁBOLAS",
+   "tam": 52,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.534,
+   "x": 2710,
+   "y": 1552,
+   "txt": "estudiosos · Wikipedia (Parábolas de Jesus) · bibliaon",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 16.0167,
+   "x": 2710,
+   "y": 1577,
+   "txt": "que terra *eu sou*?",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 16.3167,
+   "x": 2430,
+   "y": 2117,
+   "src": "semeador",
+   "w": 420,
+   "prop": 0.8118,
+   "px": 893,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 17.333,
+   "x": 2980,
+   "y": 1867,
+   "w": 400,
+   "pad": 22,
+   "tam": 30,
+   "titulo": "TERRAS",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "pedra",
+    "espinhos",
+    "terra boa"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 18.706,
+   "x": 2830,
+   "y": 2147,
+   "pts": [
+    [
+     2830,
+     2147
+    ],
+    [
+     2860,
+     2227
+    ],
+    [
+     2900,
+     2287
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 20.439,
+   "x": 2980,
+   "y": 2352,
+   "txt": "cada um\n*se pergunta*",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "gif",
+   "t": 21.364,
+   "x": 2980,
+   "y": 2587,
+   "src": "202_confuso_filhote_com_duvida",
+   "w": 200,
+   "gw": 344,
+   "gh": 344,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "e eu?",
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.088,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Marcos 4 · Almeida Revista e Corrigida / NVI · Millet, O Semeador, 1850",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 22.05,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o pai *corre*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 22.35,
+   "x": 1370,
+   "y": 2117,
+   "src": "prodigo",
+   "w": 380,
+   "prop": 0.66,
+   "px": 726,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 24.258,
+   "x": 1920,
+   "y": 1807,
+   "txt": "VERGONHA",
+   "tam": 52,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 23.37,
+   "x": 1920,
+   "y": 1987,
+   "txt": "volta\nsem nada",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "linha",
+   "t": 25.408,
+   "x": 1810,
+   "y": 2077,
+   "pts": [
+    [
+     1810,
+     2077
+    ],
+    [
+     1770,
+     2207
+    ],
+    [
+     1710,
+     2297
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 26.463,
+   "x": 1920,
+   "y": 2287,
+   "txt": "abraço",
+   "centro": true,
+   "tam": 84,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 26.763,
+   "x": 1920,
+   "y": 2307,
+   "rx": 190,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 27.01,
+   "x": 1900,
+   "y": 2497,
+   "txt": "perdão em\n*1 minuto*",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.152,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Lucas 15 · Rembrandt, O Regresso do Filho Pródigo, c. 1668 · Hermitage",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 28.416700000000002,
+   "x": 590,
+   "y": 1577,
+   "txt": "quem é meu *próximo*?",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 28.716700000000003,
+   "x": 310,
+   "y": 2117,
+   "src": "samaritano",
+   "w": 400,
+   "prop": 0.8191,
+   "px": 901,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "balao",
+   "t": 30.006,
+   "x": 820,
+   "y": 1787,
+   "txt": "quem é o meu próximo?"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 31.285,
+   "x": 850,
+   "y": 2017,
+   "txt": "SEM DEFINIÇÃO",
+   "tam": 48,
+   "rot": -7
+  },
+  {
+   "tipo": "xis",
+   "t": 31.485,
+   "x": 850,
+   "y": 2017,
+   "s": 150
+  },
+  {
+   "tipo": "linha",
+   "t": 32.176,
+   "x": 770,
+   "y": 2217,
+   "pts": [
+    [
+     770,
+     2217
+    ],
+    [
+     700,
+     2297
+    ],
+    [
+     630,
+     2337
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 33.146,
+   "x": 850,
+   "y": 2387,
+   "txt": "estrangeiro\n*ajudou*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "gif",
+   "t": 33.346,
+   "x": 850,
+   "y": 2607,
+   "src": "166_inteligente_dedo_na_testa_cerebros",
+   "w": 200,
+   "gw": 380,
+   "gh": 320,
+   "prop": 1.1875,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "base": "a resposta veio em cena",
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.64,
+   "x": 590,
+   "y": 2697,
+   "txt": "Lucas 10 · Van Gogh, O Bom Samaritano, 1890 · Kröller-Müller",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 33.949999999999996,
+   "x": 590,
+   "y": 2722,
+   "txt": "pequeno vira *gigante*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 34.25,
+   "x": 260,
+   "y": 3072,
+   "src": "sementes",
+   "w": 160,
+   "prop": 0.9556,
+   "px": 602,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 34.891,
+   "x": 260,
+   "y": 3212,
+   "txt": "menor\nsemente",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 35.509,
+   "x": 370,
+   "y": 3072,
+   "pts": [
+    [
+     370,
+     3072
+    ],
+    [
+     480,
+     3072
+    ],
+    [
+     570,
+     3072
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "foto",
+   "t": 35.721,
+   "x": 860,
+   "y": 3242,
+   "src": "mostarda",
+   "w": 250,
+   "prop": 0.3982,
+   "px": 438,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 36.285,
+   "x": 340,
+   "y": 3402,
+   "txt": "maior\n*planta*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "cartao",
+   "t": 36.911,
+   "x": 470,
+   "y": 3612,
+   "w": 520,
+   "pad": 22,
+   "tam": 30,
+   "titulo": "IDEIA GIGANTE",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "desenho de criança"
+   ]
+  },
+  {
+   "tipo": "gif",
+   "t": 38.495,
+   "x": 920,
+   "y": 3692,
+   "src": "185_rindo_rindo_com_a_mao_na_boca",
+   "w": 260,
+   "gw": 245,
+   "gh": 200,
+   "prop": 1.225,
+   "n": 22,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "até eu entendi",
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.324,
+   "x": 590,
+   "y": 3842,
+   "txt": "Mateus 13:31-32 · mostarda-branca (Sinapis alba)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 39.48329999999999,
+   "x": 1650,
+   "y": 2722,
+   "txt": "a defesa *baixa*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 39.7833,
+   "x": 1380,
+   "y": 3132,
+   "src": "leitor",
+   "w": 330,
+   "prop": 1.0257,
+   "px": 918,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 41.283,
+   "x": 1910,
+   "y": 3022,
+   "w": 440,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "GREEN E BROCK, 2000",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "quem entra na história",
+    "discute menos"
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "t": 43.774,
+   "x": 1910,
+   "y": 3092,
+   "rx": 250,
+   "ry": 70,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "traco",
+   "t": 44.43,
+   "x": 1900,
+   "y": 3392,
+   "src": "cerebro",
+   "w": 220,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.622,
+   "x": 1400,
+   "y": 3522,
+   "txt": "curioso,\n*não convencido*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "texto",
+   "t": 40.816,
+   "x": 1390,
+   "y": 3712,
+   "txt": "2000",
+   "centro": true,
+   "tam": 90,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.554,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Green e Brock · Journal of Personality and Social Psychology, 2000",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 46.416599999999995,
+   "x": 2710,
+   "y": 2722,
+   "txt": "história *gruda*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 46.7166,
+   "x": 2460,
+   "y": 3062,
+   "w": 400,
+   "pad": 24,
+   "tam": 30,
+   "titulo": "DECORAR LISTA",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "10 palavras soltas"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 50.999,
+   "x": 2970,
+   "y": 3062,
+   "w": 400,
+   "pad": 24,
+   "tam": 30,
+   "titulo": "NUMA HISTORINHA",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "lembrou bem mais"
+   ],
+   "tema": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 52.611,
+   "x": 2970,
+   "y": 3112,
+   "rx": 230,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "linha",
+   "t": 50.211,
+   "x": 2590,
+   "y": 3242,
+   "pts": [
+    [
+     2590,
+     3242
+    ],
+    [
+     2720,
+     3302
+    ],
+    [
+     2830,
+     3352
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 48.129,
+   "x": 2450,
+   "y": 3452,
+   "txt": "1969",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 49.653,
+   "x": 2960,
+   "y": 3452,
+   "txt": "Bower e\n*Clark*",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "gif",
+   "t": 52.696,
+   "x": 2710,
+   "y": 3682,
+   "src": "212_vergonha_capitao_pensativo",
+   "w": 300,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 17,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "decorando a lista",
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.973,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Bower e Clark · Psychonomic Science, 1969",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 53.71659999999999,
+   "x": 2710,
+   "y": 3867,
+   "txt": "e a *dúvida*?",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 54.0166,
+   "x": 2410,
+   "y": 4327,
+   "src": "multidao",
+   "w": 260,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "balao",
+   "t": 53.749,
+   "x": 2490,
+   "y": 4087,
+   "txt": "não entendi"
+  },
+  {
+   "tipo": "linha",
+   "t": 55.235,
+   "x": 2530,
+   "y": 4327,
+   "pts": [
+    [
+     2530,
+     4327
+    ],
+    [
+     2640,
+     4327
+    ],
+    [
+     2730,
+     4327
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "traco",
+   "t": 55.435,
+   "x": 2860,
+   "y": 4327,
+   "src": "pessoa",
+   "w": 220,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 55.779,
+   "x": 2710,
+   "y": 4577,
+   "w": 600,
+   "pad": 24,
+   "tam": 32,
+   "titulo": "A SÓS COM OS DISCÍPULOS",
+   "ct": "azul",
+   "rot": -1,
+   "linhas": [
+    "explicava tudo"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 58.621,
+   "x": 2710,
+   "y": 4827,
+   "txt": "CONVITE",
+   "tam": 60,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.535,
+   "x": 2710,
+   "y": 4987,
+   "txt": "Marcos 4:34 · Nova Versão Internacional",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 59.557,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "qual história a sua vida *conta*?",
+   "centro": true,
+   "tam": 120,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Segundo o evangelho de Marcos, Jesus quase nada ensinava sem contar uma história. Por que ele fugia do sermão?",
+   "blocos": [],
+   "duracao": 4.9
+  },
+  {
+   "fala": "Você esquece a fórmula da prova, mas lembra do filme inteiro. O cérebro guarda história, e não lista.",
+   "blocos": [],
+   "duracao": 4.9667
+  },
+  {
+   "fala": "Cerca de um terço dos ensinos dele são parábolas: o semeador, o filho pródigo, o bom samaritano, o grão de mostarda.",
+   "blocos": [],
+   "duracao": 6.1
+  },
+  {
+   "fala": "No semeador, as sementes caem na pedra, nos espinhos e na terra boa. Sem sermão, cada um se pergunta: que terra eu sou?",
+   "blocos": [],
+   "duracao": 6.0333
+  },
+  {
+   "fala": "No filho pródigo, o rapaz gasta tudo e volta com vergonha. O pai o vê de longe e corre para abraçar. Rembrandt pintou essa cena.",
+   "blocos": [],
+   "duracao": 6.3667
+  },
+  {
+   "fala": "No bom samaritano, perguntaram quem é o meu próximo. Jesus não deu definição: contou do estrangeiro que parou para ajudar.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "No grão de mostarda, a menor semente vira a maior planta da horta. Ideia gigante, num desenho que criança entende.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "A psicologia confirma. Em dois mil, Green e Brock mostraram que quem entra na história discute menos: está curioso, e não sendo convencido.",
+   "blocos": [],
+   "duracao": 6.9333
+  },
+  {
+   "fala": "E fica na memória. Em mil novecentos e sessenta e nove, Bower e Clark viram que quem amarrou palavras numa historinha lembrou bem mais que quem decorou a lista.",
+   "blocos": [],
+   "duracao": 7.3
+  },
+  {
+   "fala": "E a dúvida? Marcos conta que, a sós, ele explicava tudo aos discípulos. A história convida a perguntar.",
+   "blocos": [],
+   "duracao": 5.5667
+  },
+  {
+   "fala": "Uma boa história ensina sem brigar com ninguém. Então, qual história a sua vida conta?",
+   "blocos": [],
+   "duracao": 4.2
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.9667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.52,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 4.387,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 3.298,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 7.304,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 9.351,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 9.671,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.605,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 11.665,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 10.754,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 16.537,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 21.564,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 16.308,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 17.533,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 22.57,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 24.338,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 22.372,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 28.937,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 30.106,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 31.365,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 33.546,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 28.86,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 34.47,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 35.941,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 38.695,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 34.544,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 40.003,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 39.774,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 43.574,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 52.896,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 47.193,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 53.849,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 58.701,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 54.755,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 59.557,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 60.357,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 66.337,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 62657
+}

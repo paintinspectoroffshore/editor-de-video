@@ -1,0 +1,65 @@
+{
+ "bostrom": {
+  "titulo": "Prof Nick Bostrom 324-1.jpg",
+  "autor": "Future of Humanity Institute",
+  "licenca": "BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Prof_Nick_Bostrom_324-1.jpg"
+ },
+ "fabrica": {
+  "titulo": "Tesla Motors Assembly Line",
+  "autor": "jurvetson",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/44124348109@N01/6858583426"
+ },
+ "pilha_clipes": {
+  "titulo": "Büroklammern -- 2021 -- 6481.jpg",
+  "autor": "Dietmar Rabich",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:B%C3%BCroklammern_--_2021_--_6481.jpg"
+ },
+ "terra": {
+  "titulo": "The Earth seen from Apollo 17.jpg",
+  "autor": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+ },
+ "botao": {
+  "titulo": "Emergency Stop.jpg",
+  "autor": "Biso",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emergency_Stop.jpg"
+ },
+ "barco": {
+  "titulo": "SPEEDBOAT RACING AT GREEN BAY. IN THE BACKGROUND IS THE FORT HOWARD PAPER COMPAN",
+  "autor": "Ted Rozumalski",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:SPEEDBOAT_RACING_AT_GREEN_BAY._IN_THE_BACKGROUND_IS_THE_FORT_HOWARD_PAPER_COMPANY._PULP_AND_PAPER_CONSTITUTE_THE..._-_NARA_-_550879.jpg"
+ },
+ "lampada_genio": {
+  "titulo": "Andrew Topolosky, Brass Oil Lamp, c. 1939, NGA 24583.jpg",
+  "autor": "Andrew Topolosky",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andrew_Topolosky,_Brass_Oil_Lamp,_c._1939,_NGA_24583.jpg"
+ },
+ "chefe": {
+  "titulo": "Office Graph",
+  "autor": "Matt Moloney",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/office-graph-3PLFDQQZ5M"
+ },
+ "clipe": {
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bueroklammern.jpg",
+  "licenca": "PUBLIC DOMAIN",
+  "autor": "Wikimedia Commons"
+ },
+ "midas": {
+  "pagina": "https://commons.wikimedia.org/wiki/File:Midas_gold2.jpg",
+  "licenca": "PUBLIC DOMAIN",
+  "autor": "Walter Crane (ilustracao)"
+ },
+ "pao": {
+  "pagina": "https://commons.wikimedia.org/wiki/File:Branch_Mint_Sovereigns.jpg",
+  "licenca": "CC0",
+  "autor": "Wikimedia Commons"
+ }
+}

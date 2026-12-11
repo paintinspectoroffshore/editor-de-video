@@ -1,0 +1,88 @@
+{
+ "slug": "anki-memorizar",
+ "repo": "ankitects/anki",
+ "site": "https://apps.ankiweb.net",
+ "titulo": "Pare de esquecer o que estuda",
+ "nome": "Anki",
+ "carimbo": "ESQUECEU",
+ "link": "https://github.com/ankitects/anki",
+ "destaques": "esquece grátis flashcards 33 mil Anki",
+ "pronuncia": "Anki=Ânki; flashcards=flêchcards; GitHub=Guít rãb",
+ "falas": [
+  "Você estuda, estuda e esquece tudo na semana seguinte? Esse programa grátis resolve isso.",
+  "O Anki é um app de flashcards com repetição espaçada: cada cartão volta só na hora em que você ia esquecer.",
+  "Você cria os cartões, responde fácil ou difícil, e ele calcula sozinho quando revisar de novo. Roda no computador e no celular.",
+  "É de código aberto e já tem mais de trinta e três mil estrelas no GitHub. Estudante de medicina, idioma e concurso usa.",
+  "Quanto tempo você já perdeu estudando o que tinha esquecido? Comenta ANKI que eu te envio o link no direct."
+ ],
+ "a": [
+  [
+   "estuda",
+   "esquece",
+   "gratis",
+   "semana"
+  ],
+  [
+   "flashcards",
+   "esquecer"
+  ],
+  [
+   "celular",
+   "cria"
+  ],
+  [
+   "estrelas",
+   "medicina"
+  ],
+  [
+   "esquecido",
+   "anki"
+  ]
+ ],
+ "f": [
+  [
+   "cria",
+   "lampada",
+   "criar"
+  ],
+  [
+   "responde",
+   "grafico",
+   "avaliar"
+  ],
+  [
+   "revisar",
+   "calendario",
+   "revisar"
+  ]
+ ],
+ "t": [
+  "pare de *esquecer*",
+  "o *Anki*",
+  "como *funciona*",
+  "*grátis* e aberto",
+  "e você?"
+ ],
+ "m": [
+  "171_inteligente_cerebro_carregando",
+  "173_inteligente_cerebro_um_por_cento",
+  "220_comemoracao_grupo_comemorando",
+  "168_inteligente_cientista_pensando"
+ ],
+ "mt": [
+  "cérebro na prova",
+  "li e esqueci",
+  "na hora certa",
+  "e o que esqueci?"
+ ],
+ "serve": "cartões que voltam\nna hora de *lembrar*",
+ "chave": "grátis · PC e celular",
+ "licenca": "AGPL · código aberto",
+ "chave_cta": "ANKI",
+ "pergunta": "quanto tempo\nvocê *perdeu*?",
+ "revela": "estude *uma vez*",
+ "legenda": "Estuda, estuda e esquece em uma semana? O Anki mostra cada cartão só na hora em que você ia esquecer. Grátis, código aberto e com mais de 33 mil estrelas no GitHub.\n\nQuanto tempo você já perdeu estudando o que esqueceu? Comenta ANKI que eu te envio o link no direct.\n\n#anki #estudos #opensource #memorizacao #tecnologia",
+ "estrelas": 33372,
+ "forks": 3487,
+ "ano": "2012"
+}

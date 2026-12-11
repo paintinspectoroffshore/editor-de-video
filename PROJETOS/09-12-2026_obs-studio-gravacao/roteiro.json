@@ -1,0 +1,1228 @@
+{
+ "titulo": "Grave e transmita de graça",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 32.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "OBS": "ô bê ésse",
+  "GitHub": "Guít rãb"
+ },
+ "destaques": [
+  "OBS",
+  "grátis",
+  "ao",
+  "vivo",
+  "gravar",
+  "80",
+  "mil",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.2,
+   "d": 1.4,
+   "x": 650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.507,
+   "d": 0.4,
+   "x": 1022,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 1.857,
+   "d": 0.162,
+   "x": 1047,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.019,
+   "d": 0.162,
+   "x": 1072,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.181,
+   "d": 0.162,
+   "x": 1098,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.343,
+   "d": 0.162,
+   "x": 1123,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.505,
+   "d": 0.162,
+   "x": 1148,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 2.6,
+   "d": 2.0,
+   "x": 590,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 2.667,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 4.84,
+   "d": 0.4,
+   "x": 2082,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 4.967,
+   "d": 2.0,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 5.19,
+   "d": 0.162,
+   "x": 2107,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.352,
+   "d": 0.162,
+   "x": 2132,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.514,
+   "d": 0.162,
+   "x": 2158,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.676,
+   "d": 0.162,
+   "x": 2183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.838,
+   "d": 0.162,
+   "x": 2208,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.0,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 7.839,
+   "d": 0.4,
+   "x": 2632,
+   "y": 1002,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 8.189,
+   "d": 0.315,
+   "x": 2706,
+   "y": 1162,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 8.3,
+   "d": 2.0,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 8.504,
+   "d": 0.315,
+   "x": 2706,
+   "y": 1316,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 8.819,
+   "d": 0.315,
+   "x": 2706,
+   "y": 1470,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.135,
+   "d": 0.315,
+   "x": 2706,
+   "y": 1667,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.45,
+   "d": 0.315,
+   "x": 2706,
+   "y": 1875,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.765,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 11.334,
+   "d": 0.4,
+   "x": 2278,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 11.633,
+   "d": 2.0,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 11.684,
+   "d": 0.143,
+   "x": 2246,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 11.827,
+   "d": 0.143,
+   "x": 2214,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 11.97,
+   "d": 0.143,
+   "x": 2181,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 12.114,
+   "d": 0.143,
+   "x": 2149,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 12.257,
+   "d": 0.143,
+   "x": 2117,
+   "y": 1845,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 12.4,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 14.7,
+   "d": 2.0,
+   "x": 1650,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 15.699999999999998,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 17.9,
+   "d": 1.5,
+   "x": 1500.0,
+   "y": 1895.0,
+   "z": 0.34,
+   "r": 0
+  },
+  {
+   "t": 19.499999999999996,
+   "d": 1.5,
+   "x": 1810.0,
+   "y": 2225.0,
+   "z": 0.335,
+   "r": 0
+  },
+  {
+   "t": 20.9,
+   "d": 1.5,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.35,
+   "x": 165,
+   "y": 639,
+   "pts": [
+    [
+     165,
+     639
+    ],
+    [
+     165,
+     547
+    ]
+   ],
+   "L": 92,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.475,
+   "d": 0.81,
+   "x": 512,
+   "y": 735,
+   "pts": [
+    [
+     512,
+     735
+    ],
+    [
+     738,
+     735
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 16.6,
+   "da": 0.268
+  },
+  {
+   "tipo": "trilho",
+   "t": 1.857,
+   "d": 0.81,
+   "x": 1022,
+   "y": 717,
+   "pts": [
+    [
+     1022,
+     717
+    ],
+    [
+     1148,
+     675
+    ]
+   ],
+   "L": 133,
+   "lw": 9,
+   "lin": 1,
+   "acende": 16.868,
+   "da": 0.157
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.767,
+   "d": 0.35,
+   "x": 1305,
+   "y": 675,
+   "pts": [
+    [
+     1305,
+     675
+    ],
+    [
+     1307,
+     560
+    ]
+   ],
+   "L": 115,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.078,
+   "d": 0.81,
+   "x": 1572,
+   "y": 675,
+   "pts": [
+    [
+     1572,
+     675
+    ],
+    [
+     1798,
+     675
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 17.025,
+   "da": 0.268
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.19,
+   "d": 0.81,
+   "x": 2082,
+   "y": 660,
+   "pts": [
+    [
+     2082,
+     660
+    ],
+    [
+     2208,
+     645
+    ]
+   ],
+   "L": 127,
+   "lw": 9,
+   "lin": 1,
+   "acende": 17.293,
+   "da": 0.15
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.1,
+   "d": 0.35,
+   "x": 2385,
+   "y": 642,
+   "pts": [
+    [
+     2385,
+     642
+    ],
+    [
+     2385,
+     552
+    ]
+   ],
+   "L": 90,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.189,
+   "d": 1.576,
+   "x": 2632,
+   "y": 1002,
+   "pts": [
+    [
+     2632,
+     1002
+    ],
+    [
+     2718,
+     1105
+    ],
+    [
+     2761,
+     1156
+    ],
+    [
+     2791,
+     1191
+    ],
+    [
+     2817,
+     1221
+    ],
+    [
+     2839,
+     1246
+    ],
+    [
+     2861,
+     1269
+    ],
+    [
+     2881,
+     1290
+    ],
+    [
+     2901,
+     1311
+    ],
+    [
+     2919,
+     1329
+    ],
+    [
+     2938,
+     1348
+    ],
+    [
+     2955,
+     1367
+    ],
+    [
+     2973,
+     1386
+    ],
+    [
+     2990,
+     1404
+    ],
+    [
+     3006,
+     1423
+    ],
+    [
+     3022,
+     1442
+    ],
+    [
+     3038,
+     1461
+    ],
+    [
+     3052,
+     1479
+    ],
+    [
+     3066,
+     1501
+    ],
+    [
+     3077,
+     1525
+    ],
+    [
+     3086,
+     1552
+    ],
+    [
+     3094,
+     1582
+    ],
+    [
+     3099,
+     1620
+    ],
+    [
+     3103,
+     1666
+    ],
+    [
+     3105,
+     1736
+    ],
+    [
+     3105,
+     1875
+    ]
+   ],
+   "L": 1051,
+   "lw": 9,
+   "lin": 1,
+   "acende": 17.443,
+   "da": 1.244
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.865,
+   "d": 0.35,
+   "x": 2832,
+   "y": 1875,
+   "pts": [
+    [
+     2832,
+     1875
+    ],
+    [
+     2775,
+     1697
+    ]
+   ],
+   "L": 187,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 10.724,
+   "d": 0.81,
+   "x": 2832,
+   "y": 1875,
+   "pts": [
+    [
+     2832,
+     1875
+    ],
+    [
+     2562,
+     1845
+    ]
+   ],
+   "L": 272,
+   "lw": 9,
+   "lin": 1,
+   "acende": 18.687,
+   "da": 0.322
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.684,
+   "d": 0.716,
+   "x": 2278,
+   "y": 1845,
+   "pts": [
+    [
+     2278,
+     1845
+    ],
+    [
+     2117,
+     1845
+    ]
+   ],
+   "L": 161,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.009,
+   "da": 0.191
+  },
+  {
+   "tipo": "trilho",
+   "t": 12.5,
+   "d": 0.35,
+   "x": 1763,
+   "y": 1830,
+   "pts": [
+    [
+     1763,
+     1830
+    ],
+    [
+     1725,
+     1705
+    ]
+   ],
+   "L": 131,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.25,
+   "x": 300,
+   "y": 822,
+   "src": "p_repo.jpg",
+   "w": 400,
+   "prop": 1.466,
+   "seed": 3,
+   "ret": true,
+   "rot": -2,
+   "leg": "github.com/obsproject/obs-studio"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.6,
+   "x": 590,
+   "y": 432,
+   "txt": "grave e *transmita*",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "texto",
+   "t": 0.206,
+   "x": 300,
+   "y": 1122,
+   "txt": "o projeto: *OBS Studio*",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.235,
+   "x": 880,
+   "y": 802,
+   "src": "188_rindo_rapaz_no_microfone",
+   "w": 260,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "estou ao vivo?"
+  },
+  {
+   "tipo": "resgate",
+   "t": 0.529,
+   "x": 300,
+   "y": 1322,
+   "txt": "AO VIVO",
+   "seed": 9,
+   "tam": 70,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.529,
+   "x": 590,
+   "y": 1462,
+   "txt": "GitHub · obsproject/obs-studio",
+   "tam": 26
+  },
+  {
+   "tipo": "recorte",
+   "t": 2.6167,
+   "x": 1360,
+   "y": 822,
+   "src": "og.jpg",
+   "w": 400,
+   "prop": 2.0,
+   "seed": 9,
+   "ret": true,
+   "rot": 2,
+   "leg": "cartão do repositório"
+  },
+  {
+   "tipo": "texto",
+   "t": 2.9667,
+   "x": 1650,
+   "y": 432,
+   "txt": "o *OBS Studio*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "gif",
+   "t": 4.838,
+   "x": 1940,
+   "y": 802,
+   "src": "140_medo_streamer_assustado",
+   "w": 260,
+   "gw": 220,
+   "gh": 220,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "microfone mudo"
+  },
+  {
+   "tipo": "texto",
+   "t": 3.308,
+   "x": 1940,
+   "y": 1102,
+   "txt": "gravar tela\ne fazer *live*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.132,
+   "x": 1940,
+   "y": 1312,
+   "txt": "Windows, Mac e Linux",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.308,
+   "x": 1650,
+   "y": 1462,
+   "txt": "cartão do repositório no GitHub",
+   "tam": 26
+  },
+  {
+   "tipo": "recorte",
+   "t": 5.949999999999999,
+   "x": 2420,
+   "y": 822,
+   "src": "p_site.jpg",
+   "w": 400,
+   "prop": 1.5005,
+   "seed": 15,
+   "ret": true,
+   "rot": -2,
+   "leg": "site oficial · obsproject.com"
+  },
+  {
+   "tipo": "texto",
+   "t": 6.299999999999999,
+   "x": 2710,
+   "y": 432,
+   "txt": "como *funciona*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 6.2,
+   "x": 3000,
+   "y": 832,
+   "txt": "1. criar cena",
+   "centro": true,
+   "tam": 52,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 7.092,
+   "x": 3000,
+   "y": 982,
+   "txt": "2. adicionar tela",
+   "centro": true,
+   "tam": 49,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 7.729,
+   "x": 3000,
+   "y": 1132,
+   "txt": "3. gravar",
+   "centro": true,
+   "tam": 52,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.318,
+   "x": 2710,
+   "y": 1462,
+   "txt": "grátis · sem marca d'água",
+   "tam": 26
+  },
+  {
+   "tipo": "numero",
+   "t": 9.715,
+   "x": 3000,
+   "y": 1887,
+   "valor": 80745,
+   "pre": "",
+   "suf": "",
+   "tam": 118,
+   "cor": "vermelho",
+   "d": 0.5,
+   "hub": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 10.465,
+   "x": 3000,
+   "y": 1946.0,
+   "rx": 244.08,
+   "ry": 85.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 10.015,
+   "x": 3000,
+   "y": 2075,
+   "txt": "estrelas no *GitHub*",
+   "centro": true,
+   "tam": 44,
+   "solto": true
+  },
+  {
+   "tipo": "cota",
+   "t": 10.327,
+   "x": 2785,
+   "y": 2287,
+   "x2": 3215,
+   "y2": 2287,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 10.477,
+   "x": 3000,
+   "y": 2321,
+   "txt": "13 anos de projeto",
+   "centro": true,
+   "tam": 30,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 9.815,
+   "x": 2710,
+   "y": 1577,
+   "txt": "código *aberto*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 11.484,
+   "x": 2420,
+   "y": 1947,
+   "src": "125_raiva_streamer_furioso",
+   "w": 260,
+   "gw": 322,
+   "gh": 276,
+   "prop": 1.1667,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "a live caiu"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.896,
+   "x": 2420,
+   "y": 2247,
+   "txt": "GPL\ncódigo aberto",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 11.073,
+   "x": 2420,
+   "y": 2457,
+   "txt": "11.536 forks",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.915,
+   "x": 2710,
+   "y": 2607,
+   "txt": "GitHub · API · 09/12/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 12.699999999999998,
+   "x": 1650,
+   "y": 1577,
+   "txt": "e você?",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "gif",
+   "t": 12.349999999999998,
+   "x": 1940,
+   "y": 2007,
+   "src": "122_engracado_homem_rindo_para_o_alto",
+   "w": 330,
+   "gw": 332,
+   "gh": 332,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "gravou!"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.041,
+   "x": 1360,
+   "y": 2247,
+   "txt": "qual vídeo\nvocê *gravaria*?",
+   "centro": true,
+   "tam": 59,
+   "solto": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.469,
+   "x": 1650,
+   "y": 2467,
+   "txt": "COMENTA OBS",
+   "tam": 60,
+   "rot": -6,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 15.799999999999997,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*gravar* é fácil",
+   "centro": true,
+   "tam": 190,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Quer gravar a tela ou fazer live sem pagar nada?",
+   "blocos": [],
+   "duracao": 2.3667
+  },
+  {
+   "fala": "O OBS Studio é o programa grátis que muita gente usa para isso.",
+   "blocos": [],
+   "duracao": 3.3333
+  },
+  {
+   "fala": "Você monta uma cena, adiciona a tela ou a câmera e aperta gravar.",
+   "blocos": [],
+   "duracao": 3.3333
+  },
+  {
+   "fala": "É código aberto e tem mais de oitenta mil estrelas no GitHub.",
+   "blocos": [],
+   "duracao": 3.0667
+  },
+  {
+   "fala": "Qual vídeo você gravaria hoje? Comenta OBS que eu te envio o link no direct.",
+   "blocos": [],
+   "duracao": 3.5
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.7667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.435,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0.579,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0.749,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 2.817,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 5.038,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 3.528,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 6.15,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 6.538,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 9.715,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 11.684,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 10.135,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 12.55,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 14.549,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 15.7,
+   "arq": "earshot/sting.wav",
+   "vol": 0.15,
+   "dur": 0.8
+  },
+  {
+   "t": 16.6,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 18.364,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.3,
+ "capa_ms": 18900
+}

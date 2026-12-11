@@ -1,0 +1,1410 @@
+{
+ "titulo": "A evolução humana não parou",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Jiankui": "Djiankuêi",
+  "Bajau": "Badjáu",
+  "Neuralink": "Neurálink",
+  "Harbisson": "Rárbisson",
+  "CRISPR": "Críspêr",
+  "Darwin": "Dárwin"
+ },
+ "destaques": [
+  "2018",
+  "cadeia",
+  "1859",
+  "300",
+  "10",
+  "50%",
+  "Bajau",
+  "CRISPR",
+  "2020",
+  "três",
+  "100",
+  "21",
+  "xadrez",
+  "antena",
+  "97%",
+  "quântica",
+  "máquina",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.16,
+   "r": -1.2
+  },
+  {
+   "t": 2.465,
+   "d": 0.85,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 4.833,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.112,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 11.2,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.951,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 15.733,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 17.374,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.967,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 23.254,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 26.133,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 29.009,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 31.067,
+   "d": 0.85,
+   "x": 590,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 34.252,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 38.1,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 41.261,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 43.4,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 47.929,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 48.8,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4347,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 52.029,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4487,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 54.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4347,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 59.362,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 60.799899999999994,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "a evolução\n*não parou*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 360,
+   "y": 992,
+   "src": "darwin",
+   "w": 460,
+   "prop": 0.704,
+   "px": 597,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.25,
+   "x": 360,
+   "y": 1292,
+   "txt": "Charles Darwin",
+   "tam": 30,
+   "rot": -1
+  },
+  {
+   "tipo": "texto",
+   "t": 1.912,
+   "x": 870,
+   "y": 732,
+   "txt": "trocou de\n*motor*",
+   "centro": true,
+   "tam": 66
+  },
+  {
+   "tipo": "foto",
+   "t": 2.465,
+   "x": 880,
+   "y": 1022,
+   "src": "tesoura",
+   "w": 260,
+   "prop": 1.2826,
+   "px": 985,
+   "rot": 8
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.321,
+   "x": 790,
+   "y": 1292,
+   "txt": "DEU CADEIA",
+   "tam": 70,
+   "rot": -7
+  },
+  {
+   "tipo": "texto",
+   "t": 4.8833,
+   "x": 1650,
+   "y": 432,
+   "txt": "Darwin, *1859*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 5.1833,
+   "x": 1650,
+   "y": 662,
+   "txt": "a natureza escolhe\nquem *sobrevive*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "foto",
+   "t": 9.112,
+   "x": 1400,
+   "y": 1072,
+   "src": "cranio",
+   "w": 320,
+   "prop": 1.0043,
+   "px": 234,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.412,
+   "x": 1400,
+   "y": 1292,
+   "txt": "crânio de Jebel Irhoud, Marrocos",
+   "tam": 26
+  },
+  {
+   "tipo": "numero",
+   "t": 9.83,
+   "x": 1900,
+   "y": 932,
+   "valor": 300,
+   "pre": "~",
+   "suf": " mil",
+   "tam": 110,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 10.795,
+   "x": 1900,
+   "y": 1062,
+   "txt": "anos de espécie",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "gif",
+   "t": 10.895,
+   "x": 1910,
+   "y": 1322,
+   "src": "114_engracado_macaco_apresentando_filhote",
+   "w": 300,
+   "gw": 350,
+   "gh": 204,
+   "prop": 1.7157,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "apresento",
+   "base": "o Homo sapiens"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.368,
+   "x": 1650,
+   "y": 1552,
+   "txt": "A Origem das Espécies, 1859 · Nature, 2017",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 11.25,
+   "x": 2710,
+   "y": 432,
+   "txt": "ainda *evoluindo*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 11.549999999999999,
+   "x": 2460,
+   "y": 812,
+   "src": "leite",
+   "w": 380,
+   "prop": 0.6776,
+   "px": 290,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 12.974,
+   "x": 2960,
+   "y": 692,
+   "txt": "digerir leite\ndepois de adulto",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "numero",
+   "t": 14.757,
+   "x": 2940,
+   "y": 972,
+   "valor": 10,
+   "pre": "~",
+   "suf": " mil",
+   "tam": 120,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 14.151,
+   "x": 2870,
+   "y": 1132,
+   "txt": "anos: *mutação nova*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "balao",
+   "t": 15.51,
+   "x": 2560,
+   "y": 1372,
+   "txt": "seu corpo ainda\nestá em teste",
+   "tam": 54,
+   "rabo": "70%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.251,
+   "x": 2710,
+   "y": 1552,
+   "txt": "persistência da lactase · Canaltech · Univ. de Berkeley",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 15.7833,
+   "x": 2710,
+   "y": 1577,
+   "txt": "o povo *Bajau*",
+   "centro": true,
+   "tam": 104,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 16.0833,
+   "x": 2560,
+   "y": 1937,
+   "src": "bajau.jpg",
+   "w": 600,
+   "prop": 1.4993,
+   "rot": -1.5,
+   "leg": "nômades do mar · Indonésia",
+   "tl": 24
+  },
+  {
+   "tipo": "numero",
+   "t": 17.474,
+   "x": 2480,
+   "y": 2367,
+   "valor": 50,
+   "pre": "+",
+   "suf": "%",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 17.551,
+   "x": 2480,
+   "y": 2517,
+   "txt": "de *baço*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 18.94,
+   "x": 2990,
+   "y": 2397,
+   "txt": "herança de\ngerações\nmergulhando",
+   "centro": true,
+   "tam": 50,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.351,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Cell, 2018 · National Geographic Brasil",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 21.0166,
+   "x": 1650,
+   "y": 1577,
+   "txt": "cultura *>* DNA",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 21.3166,
+   "x": 1650,
+   "y": 1797,
+   "txt": "o DNA leva *milênios*\na cultura, *anos*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "foto",
+   "t": 23.354,
+   "x": 1370,
+   "y": 2167,
+   "src": "tesoura",
+   "w": 300,
+   "prop": 1.2826,
+   "px": 985,
+   "rot": -10
+  },
+  {
+   "tipo": "texto",
+   "t": 24.447,
+   "x": 1370,
+   "y": 2367,
+   "txt": "CRISPR",
+   "centro": true,
+   "tam": 72,
+   "cor": "azul"
+  },
+  {
+   "tipo": "foto",
+   "t": 24.776,
+   "x": 1900,
+   "y": 2217,
+   "src": "doudna",
+   "w": 340,
+   "prop": 0.5536,
+   "px": 444,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.076,
+   "x": 1900,
+   "y": 2437,
+   "txt": "Nobel de Química 2020",
+   "tam": 32,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.429,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Doudna e Charpentier · NobelPrize.org · Pesquisa FAPESP",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 26.1833,
+   "x": 590,
+   "y": 1577,
+   "txt": "*2018*: bebês editadas",
+   "centro": true,
+   "tam": 82,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 26.4833,
+   "x": 780,
+   "y": 1947,
+   "src": "p_hejiankui.jpg",
+   "w": 500,
+   "prop": 1.2333,
+   "rot": 2,
+   "leg": "Canaltech, abr/2022",
+   "tl": 24
+  },
+  {
+   "tipo": "foto",
+   "t": 27.404,
+   "x": 290,
+   "y": 1957,
+   "src": "hejiankui",
+   "w": 300,
+   "prop": 0.8818,
+   "px": 970,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.604,
+   "x": 290,
+   "y": 2147,
+   "txt": "He Jiankui",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 29.209,
+   "x": 470,
+   "y": 2307,
+   "txt": "gêmeas Lulu e Nana\ngene *CCR5*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "carimbo",
+   "t": 30.35,
+   "x": 590,
+   "y": 2517,
+   "txt": "3 ANOS DE PRISÃO",
+   "tam": 66,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.65,
+   "x": 590,
+   "y": 2697,
+   "txt": "condenado em 2019, solto em 2022 · Canaltech · NPR",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 31.1166,
+   "x": 590,
+   "y": 2722,
+   "txt": "embrião *com nota*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 31.4166,
+   "x": 360,
+   "y": 3082,
+   "src": "embriao.jpg",
+   "w": 460,
+   "prop": 1.4202,
+   "rot": -2,
+   "leg": "lâmina de embrião humano",
+   "tl": 22
+  },
+  {
+   "tipo": "numero",
+   "t": 34.588,
+   "x": 850,
+   "y": 2982,
+   "valor": 50,
+   "pre": "US$ ",
+   "suf": " mil",
+   "tam": 96,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 35.746,
+   "x": 850,
+   "y": 3112,
+   "txt": "por *100* embriões",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "balao",
+   "t": 37.235,
+   "x": 820,
+   "y": 3442,
+   "txt": "filho na\nversão premium",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "texto",
+   "t": 36.67,
+   "x": 390,
+   "y": 3582,
+   "txt": "ganho real: *incerto*",
+   "centro": true,
+   "tam": 54,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.552,
+   "x": 590,
+   "y": 3842,
+   "txt": "Heliospect · denúncia do jornal Guardian, out/2024",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 38.149899999999995,
+   "x": 1650,
+   "y": 2722,
+   "txt": "chip no *cérebro*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 38.4499,
+   "x": 1870,
+   "y": 3087,
+   "src": "p_neuralink.jpg",
+   "w": 340,
+   "prop": 0.897,
+   "rot": 2,
+   "leg": "Olhar Digital, 2026",
+   "tl": 24
+  },
+  {
+   "tipo": "numero",
+   "t": 39.312,
+   "x": 1370,
+   "y": 3002,
+   "valor": 21,
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 39.894,
+   "x": 1370,
+   "y": 3172,
+   "txt": "pessoas com\nimplante",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "foto",
+   "t": 41.361,
+   "x": 1320,
+   "y": 3532,
+   "src": "neuralink",
+   "w": 170,
+   "prop": 0.3314,
+   "px": 172,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 41.661,
+   "x": 1390,
+   "y": 3752,
+   "txt": "Elon Musk, dono da Neuralink",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 42.09,
+   "x": 1910,
+   "y": 3512,
+   "txt": "xadrez\n*com a mente*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.806,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Neuralink, 28/01/2026 · Reuters · Olhar Digital",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 43.44989999999999,
+   "x": 2710,
+   "y": 2722,
+   "txt": "ele *ouve* cores",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 43.7499,
+   "x": 2460,
+   "y": 3162,
+   "src": "harbisson",
+   "w": 440,
+   "prop": 1.0926,
+   "px": 354,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 45.418,
+   "x": 2980,
+   "y": 3077,
+   "src": "p_harbisson.jpg",
+   "w": 300,
+   "prop": 0.8043,
+   "rot": 3,
+   "leg": "Olhar Digital",
+   "tl": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 48.029,
+   "x": 2980,
+   "y": 3482,
+   "txt": "antena até\nno *passaporte*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "gif",
+   "t": 48.429,
+   "x": 2470,
+   "y": 3622,
+   "src": "033_desenho_bender_andando",
+   "w": 280,
+   "gw": 296,
+   "gh": 340,
+   "prop": 0.8706,
+   "n": 20,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "eu indo tirar",
+   "base": "o passaporte"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 45.967,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Neil Harbisson, desde 2004 · Olhar Digital · Guinness",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 48.84989999999999,
+   "x": 2710,
+   "y": 3867,
+   "txt": "pensamento *→ fala*",
+   "centro": true,
+   "tam": 96,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 49.149899999999995,
+   "x": 2460,
+   "y": 4207,
+   "src": "cerebro",
+   "w": 380,
+   "prop": 1.2903,
+   "px": 769,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 49.347,
+   "x": 2960,
+   "y": 4127,
+   "txt": "+ inteligência\nartificial",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul"
+  },
+  {
+   "tipo": "numero",
+   "t": 52.129,
+   "x": 2940,
+   "y": 4377,
+   "valor": 97,
+   "suf": "%",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 53.506,
+   "x": 2940,
+   "y": 4527,
+   "txt": "de acerto",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "gif",
+   "t": 51.959,
+   "x": 2480,
+   "y": 4707,
+   "src": "052_robo_filme_exmachina_tocando_rosto",
+   "w": 340,
+   "gw": 380,
+   "gh": 190,
+   "prop": 2.0,
+   "n": 32,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "metade gente",
+   "base": "metade máquina"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.212,
+   "x": 2710,
+   "y": 4987,
+   "txt": "Univ. da Califórnia em Davis, 2024 · paciente com ELA",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 54.21659999999999,
+   "x": 1650,
+   "y": 3867,
+   "txt": "consciência *quântica*?",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 54.5166,
+   "x": 1370,
+   "y": 4157,
+   "src": "penrose",
+   "w": 280,
+   "prop": 0.9404,
+   "px": 884,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.666599999999995,
+   "x": 1370,
+   "y": 4317,
+   "txt": "Roger Penrose",
+   "tam": 28
+  },
+  {
+   "tipo": "impresso",
+   "t": 55.941,
+   "x": 1900,
+   "y": 4177,
+   "src": "microtubulo.jpg",
+   "w": 260,
+   "prop": 0.678,
+   "rot": 3,
+   "leg": "microtúbulos de uma célula",
+   "tl": 22
+  },
+  {
+   "tipo": "carimbo",
+   "t": 56.352,
+   "x": 1650,
+   "y": 4467,
+   "txt": "HIPÓTESE POLÊMICA",
+   "tam": 62,
+   "rot": -4
+  },
+  {
+   "tipo": "gif",
+   "t": 56.974,
+   "x": 1350,
+   "y": 4657,
+   "src": "118_engracado_sapo_colorido_gritando",
+   "w": 260,
+   "gw": 380,
+   "gh": 280,
+   "prop": 1.3571,
+   "n": 27,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "minha cabeça",
+   "base": "quântica"
+  },
+  {
+   "tipo": "balao",
+   "t": 59.462,
+   "x": 1850,
+   "y": 4727,
+   "txt": "biológico\nou máquina?",
+   "tam": 62,
+   "rabo": "30%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 55.138,
+   "x": 1650,
+   "y": 4987,
+   "txt": "Penrose e Hameroff, anos 1990 · sem consenso científico",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 60.899899999999995,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "biológico ou *máquina*?",
+   "centro": true,
+   "tam": 200,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "A evolução humana não parou. Ela só trocou de motor. E em 2018, mexer nela deu cadeia.",
+   "blocos": [],
+   "duracao": 4.8333
+  },
+  {
+   "fala": "Darwin mostrou em 1859: a natureza escolhe quem sobrevive. E a nossa espécie tem uns 300 mil anos.",
+   "blocos": [],
+   "duracao": 6.3667
+  },
+  {
+   "fala": "E a gente segue evoluindo. Digerir leite depois de adulto é uma mutação de uns 10 mil anos.",
+   "blocos": [],
+   "duracao": 4.5333
+  },
+  {
+   "fala": "O povo Bajau, da Indonésia, tem o baço 50% maior. Herança de gerações mergulhando atrás de comida.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "Só que a cultura corre mais rápido que o DNA. E veio a tesoura genética, o CRISPR, Nobel em 2020.",
+   "blocos": [],
+   "duracao": 5.1667
+  },
+  {
+   "fala": "Em 2018, o chinês He Jiankui editou o DNA de duas gêmeas. Pegou três anos de prisão.",
+   "blocos": [],
+   "duracao": 4.9333
+  },
+  {
+   "fala": "Hoje, startups escolhem embriões por pontuação genética. Uma cobra 50 mil dólares por 100 embriões e promete filhos mais inteligentes.",
+   "blocos": [],
+   "duracao": 7.0333
+  },
+  {
+   "fala": "Em janeiro, a Neuralink tinha 21 pessoas com chip no cérebro. O primeiro joga xadrez só com a mente.",
+   "blocos": [],
+   "duracao": 5.3
+  },
+  {
+   "fala": "Neil Harbisson não enxerga cores. Pôs uma antena no crânio e hoje ouve as cores. Ela aparece até no passaporte.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "E com inteligência artificial, um implante já transformou pensamento em fala com 97% de acerto.",
+   "blocos": [],
+   "duracao": 5.3667
+  },
+  {
+   "fala": "Tem até quem diga que a consciência é quântica. Hipótese polêmica. E pra você: o próximo passo da evolução é biológico ou máquina?",
+   "blocos": [],
+   "duracao": 6.7333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.5
+  },
+  {
+   "t": 0.47,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 2.685,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 4.401,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 9.332,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.632,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.095,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 8.588,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.77,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 15.61,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 14.471,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 16.303,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 17.571,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 21.017,
+   "arq": "earshot/whoosh_soft.wav",
+   "vol": 0.12,
+   "dur": 0.4
+  },
+  {
+   "t": 23.574,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 24.996,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 25.296,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 25.649,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 26.703,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 26.483,
+   "arq": "earshot/papel.wav",
+   "vol": 0.1,
+   "dur": 0.6
+  },
+  {
+   "t": 27.624,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 27.824,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 30.43,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 30.87,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 31.637,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 32.408,
+   "arq": "earshot/batimento.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 37.335,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 34.772,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 38.67,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 40.353,
+   "arq": "earshot/zap.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 41.581,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 41.881,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 41.026,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 43.97,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 45.485,
+   "arq": "earshot/scanner.wav",
+   "vol": 0.1,
+   "dur": 1.2
+  },
+  {
+   "t": 45.638,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 48.629,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 46.187,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 49.37,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 48.935,
+   "arq": "earshot/glitch.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 52.159,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 50.432,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 54.737,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 54.887,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 56.161,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 56.432,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 57.174,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 59.562,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 55.358,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 59.3,
+   "arq": "earshot/riser.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 60.8,
+   "arq": "earshot/sting.wav",
+   "vol": 0.16,
+   "dur": 0.8
+  }
+ ],
+ "cta": 64.212,
+ "sfx": "assets/sfx.flac"
+}

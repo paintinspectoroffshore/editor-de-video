@@ -1,0 +1,903 @@
+{
+ "titulo": "Desenhe suas ideias grátis",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Excalidraw": "Ékscalidrô",
+  "SVG": "ésse vê gê",
+  "GitHub": "Guít rãb"
+ },
+ "destaques": [
+  "ideia",
+  "grátis",
+  "diagramas",
+  "137",
+  "mil",
+  "Excalidraw",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1,
+   "i": 0
+  },
+  {
+   "t": 0.008,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.9,
+   "d": 0.2,
+   "x": 390,
+   "y": 932,
+   "z": 1.2,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 1.7,
+   "d": 0.2,
+   "x": 790,
+   "y": 1032,
+   "z": 1.2,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.5,
+   "d": 0.3,
+   "x": 590,
+   "y": 992,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 5.0,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 6.5,
+   "d": 0.5,
+   "x": 1790,
+   "y": 952,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 7.9,
+   "d": 0.5,
+   "x": 1500,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 9.254,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 10.3,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 10.308,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 11.8,
+   "d": 0.5,
+   "x": 2570,
+   "y": 952,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 13.2,
+   "d": 0.5,
+   "x": 2860,
+   "y": 1052,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 16.267,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5,
+   "i": 0
+  },
+  {
+   "t": 17.767,
+   "d": 0.5,
+   "x": 2850,
+   "y": 2097,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.167,
+   "d": 0.5,
+   "x": 2560,
+   "y": 2197,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 21.195,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 22.967,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5,
+   "i": 0
+  },
+  {
+   "t": 24.467,
+   "d": 0.5,
+   "x": 1510,
+   "y": 2097,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.867,
+   "d": 0.5,
+   "x": 1800,
+   "y": 2197,
+   "z": 1.08,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 26.966699999999996,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "ideias *desenhadas*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.2,
+   "x": 590,
+   "y": 817,
+   "src": "p_repo.jpg",
+   "w": 700,
+   "prop": 1.466,
+   "rot": -1
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.715,
+   "x": 810,
+   "y": 1122,
+   "txt": "RABISCO",
+   "tam": 64,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.228,
+   "x": 830,
+   "y": 1292,
+   "txt": "Excalidraw",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "linha",
+   "t": 2.015,
+   "x": 820,
+   "y": 1187,
+   "pts": [
+    [
+     820,
+     1187
+    ],
+    [
+     825,
+     1227
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "gif",
+   "t": 4.451,
+   "x": 370,
+   "y": 1292,
+   "src": "217_vergonha_falam_qualquer_coisa",
+   "w": 290,
+   "gw": 380,
+   "gh": 367,
+   "prop": 1.0354,
+   "n": 11,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "slide chato"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.508,
+   "x": 590,
+   "y": 1457,
+   "txt": "GitHub · excalidraw/excalidraw",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 5.05,
+   "x": 1650,
+   "y": 422,
+   "txt": "o *Excalidraw*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 5.35,
+   "x": 1650,
+   "y": 802,
+   "src": "og.jpg",
+   "w": 640,
+   "prop": 2.0,
+   "rot": 1
+  },
+  {
+   "tipo": "linha",
+   "t": 7.054,
+   "x": 1650,
+   "y": 972,
+   "pts": [
+    [
+     1650,
+     972
+    ],
+    [
+     1650,
+     1032
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 7.054,
+   "x": 1650,
+   "y": 1042,
+   "txt": "diagramas e mapas\n*mentais* à mão",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "gif",
+   "t": 9.354,
+   "x": 1650,
+   "y": 1372,
+   "src": "208_confuso_homem_e_formulas",
+   "w": 240,
+   "gw": 254,
+   "gh": 182,
+   "prop": 1.3956,
+   "n": 29,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "entendi nada"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.454,
+   "x": 1650,
+   "y": 1457,
+   "txt": "cartão do repositório no GitHub",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 10.350000000000001,
+   "x": 2710,
+   "y": 422,
+   "txt": "como *funciona*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.65,
+   "x": 2710,
+   "y": 742,
+   "src": "p_site.jpg",
+   "w": 560,
+   "prop": 1.5005,
+   "rot": -1
+  },
+  {
+   "tipo": "traco",
+   "t": 12.736,
+   "x": 2350,
+   "y": 1082,
+   "src": "chip",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.936,
+   "x": 2350,
+   "y": 1182,
+   "txt": "formas",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "traco",
+   "t": 13.259,
+   "x": 2710,
+   "y": 1082,
+   "src": "lampada",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.459,
+   "x": 2710,
+   "y": 1182,
+   "txt": "escrever",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 13.159,
+   "x": 2440,
+   "y": 1082,
+   "pts": [
+    [
+     2440,
+     1082
+    ],
+    [
+     2615,
+     1082
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "traco",
+   "t": 14.152,
+   "x": 3070,
+   "y": 1082,
+   "src": "multidao",
+   "w": 130,
+   "lw": 4,
+   "d": 0.6,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 14.351999999999999,
+   "x": 3070,
+   "y": 1182,
+   "txt": "amigos",
+   "centro": true,
+   "tam": 36,
+   "vel": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 14.052,
+   "x": 2800,
+   "y": 1082,
+   "pts": [
+    [
+     2800,
+     1082
+    ],
+    [
+     2975,
+     1082
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.431,
+   "x": 2710,
+   "y": 1372,
+   "txt": "grátis · sem cadastro",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.831,
+   "x": 2710,
+   "y": 1457,
+   "txt": "site oficial · excalidraw.com",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 16.3167,
+   "x": 2710,
+   "y": 1567,
+   "txt": "código *aberto*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 20.066,
+   "x": 2710,
+   "y": 1767,
+   "valor": 137137,
+   "tam": 170,
+   "cor": "vermelho",
+   "d": 0.8
+  },
+  {
+   "tipo": "elipse",
+   "t": 21.066,
+   "x": 2710,
+   "y": 1852.0,
+   "rx": 364.40000000000003,
+   "ry": 113.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 20.166,
+   "x": 2710,
+   "y": 2005.0,
+   "txt": "estrelas no *GitHub*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "linha",
+   "t": 21.095,
+   "x": 2460,
+   "y": 2045.0,
+   "pts": [
+    [
+     2460,
+     2045.0
+    ],
+    [
+     2460,
+     2090.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 6,
+   "d": 0.25,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.395,
+   "x": 2460,
+   "y": 2145.0,
+   "txt": "MIT · código aberto",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.795,
+   "x": 2460,
+   "y": 2245.0,
+   "txt": "16.544 forks",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.095,
+   "x": 2460,
+   "y": 2345.0,
+   "txt": "desde 2020",
+   "tam": 40,
+   "rot": -1,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "gif",
+   "t": 20.666,
+   "x": 2960,
+   "y": 2295.0,
+   "src": "222_comemoracao_jogador_comemorando",
+   "w": 320,
+   "gw": 342,
+   "gh": 192,
+   "prop": 1.7812,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "ficou claro"
+  },
+  {
+   "tipo": "texto",
+   "t": 20.566,
+   "x": 2710,
+   "y": 2602,
+   "txt": "GitHub · API · 09/12/2026",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 23.0167,
+   "x": 1650,
+   "y": 1567,
+   "txt": "e você?",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 23.3167,
+   "x": 1650,
+   "y": 1737,
+   "txt": "qual ideia merece\nvirar *desenho*?",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "gif",
+   "t": 24.09,
+   "x": 1650,
+   "y": 2127,
+   "src": "166_inteligente_dedo_na_testa_cerebros",
+   "w": 380,
+   "gw": 380,
+   "gh": 320,
+   "prop": 1.1875,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "rot": -1,
+   "topo": "qual ideia?"
+  },
+  {
+   "tipo": "linha",
+   "t": 24.733,
+   "x": 1650,
+   "y": 2337,
+   "pts": [
+    [
+     1650,
+     2337
+    ],
+    [
+     1650,
+     2427
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.3,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.033,
+   "x": 1650,
+   "y": 2537,
+   "txt": "COMENTA EXCALIDRAW",
+   "tam": 52,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 27.066699999999997,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "ideia *clara*",
+   "centro": true,
+   "tam": 230,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Precisa explicar uma ideia e só tem slide chato? Esse quadro branco grátis desenha como se fosse à mão.",
+   "blocos": [],
+   "duracao": 5.0
+  },
+  {
+   "fala": "O Excalidraw é um quadro virtual para criar diagramas, mapas mentais e desenhos com traço de rabisco.",
+   "blocos": [],
+   "duracao": 5.3
+  },
+  {
+   "fala": "Abre no navegador, sem cadastro. Você arrasta as formas, escreve e chama os amigos para desenhar junto, em tempo real.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "É código aberto, licença MIT, e tem mais de cento e trinta e sete mil estrelas no GitHub. Exporta em imagem ou SVG.",
+   "blocos": [],
+   "duracao": 6.7
+  },
+  {
+   "fala": "Qual ideia sua merece virar desenho? Comenta EXCALIDRAW que eu te envio o link no direct.",
+   "blocos": [],
+   "duracao": 4.1
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.8333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.795,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 3.448,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 4.651,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 5.57,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.554,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 7.054,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 10.87,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 11.651,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 12.736,
+   "arq": "earshot/tick.wav",
+   "vol": 0.12,
+   "dur": 0.3
+  },
+  {
+   "t": 20.066,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 21.615,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 22.015,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 22.315,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.866,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 24.29,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 25.113,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 25.033,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  }
+ ],
+ "cta": 29.802,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 30166
+}

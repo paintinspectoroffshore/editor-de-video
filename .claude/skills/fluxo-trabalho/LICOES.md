@@ -1,0 +1,1 @@
+2026-12-04 | [catalogo] catalogar.py auto deu 100 repetido e detalhar quebrou com "auto" | proximo() lia name[:2]; escolhas não guardava o número | número = texto antes do "_"; salvar regrava escolhas.txt com o número real (corrigido)

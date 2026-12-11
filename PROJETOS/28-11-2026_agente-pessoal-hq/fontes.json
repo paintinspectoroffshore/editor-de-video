@@ -1,0 +1,46 @@
+[
+ {
+  "nome": "zuck_previsao",
+  "url": "https://techcrunch.com/2026/07/29/mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in-five-years/",
+  "largura": 560,
+  "altura": 700,
+  "frase": "billions of people will have personal AI agents in five years",
+  "espera": 3000,
+  "carrega": "domcontentloaded"
+ },
+ {
+  "nome": "meta_carta",
+  "url": "https://about.fb.com/news/2026/08/the-future-is-for-everyone/",
+  "largura": 560,
+  "altura": 700,
+  "frase": "Everyone will have an exceptionally capable personal agent",
+  "espera": 3000
+ },
+ {
+  "nome": "openai",
+  "url": "https://www.theregister.com/2026/02/16/open_ai_grabs_openclaw",
+  "largura": 560,
+  "altura": 700,
+  "frase": "drive the next generation of personal agents",
+  "espera": 3000,
+  "carrega": "domcontentloaded"
+ },
+ {
+  "nome": "google",
+  "url": "https://techcrunch.com/2026/05/19/google-introduces-gemini-spark-a-24-7-agentic-assistant-with-gmail-integration/",
+  "largura": 560,
+  "altura": 700,
+  "frase": "Gemini Spark, a 24/7 agentic assistant",
+  "espera": 3000,
+  "carrega": "domcontentloaded"
+ },
+ {
+  "nome": "menlo",
+  "url": "https://menlovc.com/perspective/2026-the-state-of-consumer-ai/",
+  "largura": 560,
+  "altura": 700,
+  "frase": "41% of AI users have tried an AI agent, 24% use one regularly",
+  "espera": 15000,
+  "carrega": "domcontentloaded"
+ }
+]

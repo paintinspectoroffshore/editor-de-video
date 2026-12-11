@@ -1,0 +1,1528 @@
+{
+ "titulo": "Empresas de uma pessoa só?",
+ "composicao": "Pincel",
+ "perfil": "@well.free",
+ "duracaoMax": 80,
+ "respiroFinal": 1.2,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.4,
+   "similarity_boost": 0.85
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.08,
+  "limiarSilencio": "-32dB",
+  "tag": [
+   "confiante",
+   "intenso"
+  ]
+ },
+ "pronuncia": {
+  "Sam Altman": "Sém Óltman",
+  "Anthropic": "Ântropic",
+  "Medvi": "Médvi",
+  "OpenAI": "open ei ai",
+  "IA": "í á"
+ },
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.08,
+ "destaques": [
+  "única",
+  "sócio",
+  "escritório",
+  "equipe",
+  "agentes",
+  "bilhão",
+  "só",
+  "2026",
+  "agora",
+  "quarto",
+  "terço",
+  "Medvi",
+  "20",
+  "401",
+  "irmão",
+  "outro",
+  "alerta",
+  "médicos",
+  "parceiros",
+  "sim",
+  "gente",
+  "multiplica",
+  "erro",
+  "você",
+  "sozinho"
+ ],
+ "cenas": [
+  {
+   "fala": "Seu próximo concorrente pode ser uma única pessoa.",
+   "fundo": "#141022",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "splashVermelho",
+     "x": 540,
+     "y": 800,
+     "w": 1350,
+     "em": 0,
+     "entra": "pop",
+     "gira": 0.25
+    },
+    {
+     "tipo": "des",
+     "d": "explosao",
+     "x": 540,
+     "y": 800,
+     "w": 1250,
+     "em": "@única",
+     "entra": "pop",
+     "gira": -0.6
+    },
+    {
+     "tipo": "des",
+     "d": "pessoa",
+     "x": 540,
+     "y": 840,
+     "w": 760,
+     "em": 0.05,
+     "dur": 0.7
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "SEU PRÓXIMO",
+      "CONCORRENTE"
+     ],
+     "y": 300,
+     "tam": 118,
+     "cor": "#fffaf0",
+     "em": 0
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "1 PESSOA"
+     ],
+     "y": 1255,
+     "tam": 190,
+     "cor": "#17101f",
+     "faixa": "faixaAmarela",
+     "em": "@única",
+     "rot": -4
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto-trailer.mp3",
+     "em": 0,
+     "vol": 0.28
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@única",
+     "vol": 0.4
+    },
+    {
+     "tipo": "treme",
+     "em": "@única"
+    }
+   ],
+   "duracao": 2.7333
+  },
+  {
+   "fala": "Sem sócio, sem escritório, sem equipe. Só ela e um exército de agentes de IA.",
+   "fundo": "creme",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "socio",
+     "x": 230,
+     "y": 450,
+     "w": 380,
+     "em": "@sócio",
+     "dur": 0.45,
+     "ate": "@só"
+    },
+    {
+     "tipo": "des",
+     "d": "xis",
+     "x": 230,
+     "y": 450,
+     "w": 360,
+     "em": "@sócio+0.3",
+     "dur": 0.25,
+     "entra": "carimbo",
+     "ate": "@só"
+    },
+    {
+     "tipo": "des",
+     "d": "escritorio",
+     "x": 820,
+     "y": 560,
+     "w": 430,
+     "em": "@escritório",
+     "dur": 0.45,
+     "ate": "@só"
+    },
+    {
+     "tipo": "des",
+     "d": "xis",
+     "x": 820,
+     "y": 560,
+     "w": 380,
+     "em": "@escritório+0.35",
+     "dur": 0.25,
+     "entra": "carimbo",
+     "ate": "@só"
+    },
+    {
+     "tipo": "des",
+     "d": "equipe",
+     "x": 480,
+     "y": 1020,
+     "w": 800,
+     "em": "@equipe",
+     "dur": 0.45,
+     "ate": "@só"
+    },
+    {
+     "tipo": "des",
+     "d": "xis",
+     "x": 480,
+     "y": 1020,
+     "w": 520,
+     "em": "@equipe+0.3",
+     "dur": 0.25,
+     "entra": "carimbo",
+     "ate": "@só"
+    },
+    {
+     "tipo": "des",
+     "d": "splashAmarelo",
+     "x": 540,
+     "y": 780,
+     "w": 1150,
+     "em": "@só",
+     "entra": "pop",
+     "gira": 0.4
+    },
+    {
+     "tipo": "des",
+     "d": "pessoa",
+     "x": 540,
+     "y": 800,
+     "w": 520,
+     "em": "@só",
+     "dur": 0.4
+    },
+    {
+     "tipo": "des",
+     "d": "roboA",
+     "x": 200,
+     "y": 420,
+     "w": 330,
+     "em": "@exército",
+     "entra": "pop",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboB",
+     "x": 860,
+     "y": 450,
+     "w": 330,
+     "em": "@exército+0.18",
+     "entra": "pop",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboC",
+     "x": 170,
+     "y": 1100,
+     "w": 320,
+     "em": "@agentes",
+     "entra": "pop",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboD",
+     "x": 900,
+     "y": 1120,
+     "w": 320,
+     "em": "@agentes+0.18",
+     "entra": "pop",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboE",
+     "x": 540,
+     "y": 290,
+     "w": 300,
+     "em": "@de+0.1",
+     "entra": "pop",
+     "flutua": 18
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "AGENTES DE IA"
+     ],
+     "y": 1310,
+     "tam": 112,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@agentes",
+     "rot": -2
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@sócio+0.3"
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@escritório+0.35"
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@equipe+0.3"
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@exército"
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@agentes"
+    },
+    {
+     "tipo": "treme",
+     "em": "@equipe+0.3"
+    }
+   ],
+   "duracao": 4.6333
+  },
+  {
+   "fala": "Em 2024, Sam Altman, da OpenAI, revelou uma aposta entre chefes de tecnologia: quando nasce a primeira empresa de 1 bilhão de dólares com uma pessoa só?",
+   "fundo": "#2540ff",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "equipe",
+     "x": 540,
+     "y": 1140,
+     "w": 860,
+     "em": "@revelou",
+     "dur": 0.6,
+     "ate": "@primeira"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "2024"
+     ],
+     "y": 300,
+     "tam": 230,
+     "cor": "#ffc800",
+     "em": 0
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "SAM ALTMAN",
+      "OpenAI"
+     ],
+     "y": 520,
+     "tam": 96,
+     "cor": "#fffaf0",
+     "em": "@sam"
+    },
+    {
+     "tipo": "des",
+     "d": "ficha",
+     "x": 250,
+     "y": 760,
+     "w": 340,
+     "em": "@aposta",
+     "entra": "cai",
+     "gira": 0.8,
+     "ate": "@primeira"
+    },
+    {
+     "tipo": "des",
+     "d": "ficha",
+     "x": 800,
+     "y": 790,
+     "w": 340,
+     "em": "@aposta+0.2",
+     "entra": "cai",
+     "gira": -0.9,
+     "ate": "@primeira"
+    },
+    {
+     "tipo": "des",
+     "d": "interrogacao",
+     "x": 540,
+     "y": 780,
+     "w": 240,
+     "em": "@quando",
+     "dur": 0.4,
+     "ate": "@primeira",
+     "flutua": 14
+    },
+    {
+     "tipo": "des",
+     "d": "splashAmarelo",
+     "x": 540,
+     "y": 1000,
+     "w": 860,
+     "em": "@primeira",
+     "entra": "pop",
+     "gira": 0.3
+    },
+    {
+     "tipo": "des",
+     "d": "moeda",
+     "x": 540,
+     "y": 990,
+     "w": 520,
+     "em": "@primeira",
+     "dur": 0.5,
+     "flutua": 12
+    },
+    {
+     "tipo": "numero",
+     "valor": 1,
+     "de": 0,
+     "prefixo": "US$ ",
+     "sufixo": " BI",
+     "y": 1330,
+     "tam": 175,
+     "cor": "#fffaf0",
+     "faixa": "faixaVermelha",
+     "em": "@bilhão",
+     "dur": 0.5
+    },
+    {
+     "tipo": "des",
+     "d": "pessoa",
+     "x": 890,
+     "y": 760,
+     "w": 330,
+     "em": "@pessoa",
+     "entra": "pop"
+    },
+    {
+     "tipo": "fonte",
+     "texto": "Fonte: Fortune, fev/2024"
+    },
+    {
+     "tipo": "som",
+     "arq": "moedas.mp3",
+     "em": "@primeira",
+     "vol": 0.25
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@aposta"
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@bilhão",
+     "vol": 0.3
+    }
+   ],
+   "duracao": 8.8333
+  },
+  {
+   "fala": "Em 2025, o chefe da Anthropic cravou a data: 2026. Ou seja: agora.",
+   "fundo": "#8424e0",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "linhas": [
+      "CHEFE DA",
+      "ANTHROPIC"
+     ],
+     "y": 330,
+     "tam": 120,
+     "cor": "#fffaf0",
+     "em": "@chefe"
+    },
+    {
+     "tipo": "des",
+     "d": "calendario",
+     "x": 540,
+     "y": 890,
+     "w": 780,
+     "em": 0.1,
+     "dur": 0.8
+    },
+    {
+     "tipo": "numero",
+     "valor": 2026,
+     "de": 2019,
+     "y": 950,
+     "tam": 230,
+     "cor": "#17101f",
+     "semSep": true,
+     "em": "@data+0.15",
+     "dur": 0.6
+    },
+    {
+     "tipo": "des",
+     "d": "circulo",
+     "x": 540,
+     "y": 960,
+     "w": 820,
+     "em": "@2026+0.25",
+     "dur": 0.35
+    },
+    {
+     "tipo": "des",
+     "d": "explosao",
+     "x": 540,
+     "y": 900,
+     "w": 1300,
+     "em": "@agora",
+     "entra": "pop",
+     "gira": 0.7
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "AGORA."
+     ],
+     "y": 1325,
+     "tam": 210,
+     "cor": "#17101f",
+     "faixa": "faixaAmarela",
+     "em": "@agora",
+     "rot": -5
+    },
+    {
+     "tipo": "fonte",
+     "texto": "Dario Amodei, mai/2025 · OfficeChai"
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@2026+0.25"
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@agora",
+     "vol": 0.35
+    },
+    {
+     "tipo": "treme",
+     "em": "@agora"
+    }
+   ],
+   "duracao": 5.1
+  },
+  {
+   "fala": "E o movimento já aparece: entre as startups novas, as de um fundador só saíram de quase um quarto, em 2019, para mais de um terço em 2025.",
+   "fundo": "creme",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "linhas": [
+      "STARTUPS COM",
+      "1 FUNDADOR SÓ"
+     ],
+     "y": 300,
+     "tam": 104,
+     "cor": "#17101f",
+     "em": "@startups"
+    },
+    {
+     "tipo": "des",
+     "d": "seta",
+     "x": 540,
+     "y": 700,
+     "w": 560,
+     "em": "@movimento",
+     "dur": 0.5,
+     "ate": "@quase"
+    },
+    {
+     "tipo": "des",
+     "d": "barraBaixa",
+     "x": 300,
+     "y": 880,
+     "w": 360,
+     "em": "@quase",
+     "dur": 0.4,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "numero",
+     "valor": 23.7,
+     "de": 0,
+     "casas": 1,
+     "sufixo": "%",
+     "x": 300,
+     "y": 785,
+     "tam": 108,
+     "cor": "#2540ff",
+     "em": "@quarto",
+     "dur": 0.5
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "2019"
+     ],
+     "x": 300,
+     "y": 1305,
+     "tam": 78,
+     "cor": "#17101f",
+     "em": "@2019"
+    },
+    {
+     "tipo": "des",
+     "d": "barraAlta",
+     "x": 770,
+     "y": 880,
+     "w": 360,
+     "em": "@mais",
+     "dur": 0.45,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "numero",
+     "valor": 36.3,
+     "de": 23.7,
+     "casas": 1,
+     "sufixo": "%",
+     "x": 770,
+     "y": 595,
+     "tam": 128,
+     "cor": "#ff2038",
+     "em": "@terço",
+     "dur": 0.5
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "2025*"
+     ],
+     "x": 770,
+     "y": 1305,
+     "tam": 78,
+     "cor": "#17101f",
+     "em": "@2025"
+    },
+    {
+     "tipo": "des",
+     "d": "foguete",
+     "x": 920,
+     "y": 340,
+     "w": 220,
+     "em": "@terço+0.3",
+     "entra": "sobe",
+     "flutua": 20
+    },
+    {
+     "tipo": "fonte",
+     "texto": "Carta, Solo Founders Report · *1º semestre"
+    },
+    {
+     "tipo": "som",
+     "arq": "whoosh.wav",
+     "em": "@quase"
+    },
+    {
+     "tipo": "som",
+     "arq": "whoosh.wav",
+     "em": "@mais"
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@terço"
+    }
+   ],
+   "duracao": 7.8
+  },
+  {
+   "fala": "O caso mais barulhento é a Medvi: começou com 20 mil dólares e, segundo o New York Times, vendeu 401 milhões de dólares no primeiro ano completo.",
+   "fundo": "#00b862",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "linhas": [
+      "O CASO"
+     ],
+     "y": 260,
+     "tam": 100,
+     "cor": "#17101f",
+     "em": 0
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "MEDVI"
+     ],
+     "y": 420,
+     "tam": 220,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@medvi",
+     "rot": -3
+    },
+    {
+     "tipo": "des",
+     "d": "frasco",
+     "x": 540,
+     "y": 920,
+     "w": 440,
+     "em": "@medvi+0.2",
+     "dur": 0.4,
+     "ate": "@começou",
+     "flutua": 14
+    },
+    {
+     "tipo": "des",
+     "d": "moeda",
+     "x": 540,
+     "y": 880,
+     "w": 380,
+     "em": "@começou",
+     "entra": "cai",
+     "ate": "@vendeu",
+     "gira": 0.5
+    },
+    {
+     "tipo": "numero",
+     "valor": 20,
+     "de": 0,
+     "prefixo": "US$ ",
+     "sufixo": " MIL",
+     "y": 1230,
+     "tam": 150,
+     "cor": "#fffaf0",
+     "faixa": "faixaAzul",
+     "em": "@20",
+     "dur": 0.4,
+     "ate": "@vendeu"
+    },
+    {
+     "tipo": "des",
+     "d": "splashAmarelo",
+     "x": 540,
+     "y": 900,
+     "w": 1100,
+     "em": "@vendeu",
+     "entra": "pop",
+     "gira": -0.3
+    },
+    {
+     "tipo": "des",
+     "d": "dinheiro",
+     "x": 540,
+     "y": 820,
+     "w": 760,
+     "em": "@vendeu",
+     "dur": 0.4,
+     "flutua": 12
+    },
+    {
+     "tipo": "des",
+     "d": "moeda",
+     "x": 160,
+     "y": 700,
+     "w": 220,
+     "em": "@401",
+     "entra": "cai",
+     "gira": 1.2
+    },
+    {
+     "tipo": "des",
+     "d": "moeda",
+     "x": 930,
+     "y": 760,
+     "w": 250,
+     "em": "@401+0.15",
+     "entra": "cai",
+     "gira": -1
+    },
+    {
+     "tipo": "des",
+     "d": "moeda",
+     "x": 880,
+     "y": 540,
+     "w": 170,
+     "em": "@401+0.3",
+     "entra": "cai",
+     "gira": 1.5
+    },
+    {
+     "tipo": "numero",
+     "valor": 401,
+     "de": 0,
+     "prefixo": "US$ ",
+     "sufixo": " MI",
+     "y": 1230,
+     "tam": 185,
+     "cor": "#17101f",
+     "faixa": "faixaBranca",
+     "em": "@401",
+     "dur": 0.9
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "VENDAS · 1º ANO COMPLETO"
+     ],
+     "y": 1370,
+     "tam": 56,
+     "cor": "#fffaf0",
+     "em": "@primeiro"
+    },
+    {
+     "tipo": "fonte",
+     "texto": "The New York Times (abr/2026), via citybiz"
+    },
+    {
+     "tipo": "som",
+     "arq": "moeda-game.mp3",
+     "em": "@começou",
+     "vol": 0.2
+    },
+    {
+     "tipo": "som",
+     "arq": "moedas.mp3",
+     "em": "@401",
+     "vol": 0.3
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@medvi",
+     "vol": 0.3
+    },
+    {
+     "tipo": "treme",
+     "em": "@401"
+    }
+   ],
+   "duracao": 8.2667
+  },
+  {
+   "fala": "A equipe? O fundador e o irmão.",
+   "fundo": "creme",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "splashRosa",
+     "x": 540,
+     "y": 850,
+     "w": 1150,
+     "em": 0,
+     "entra": "pop",
+     "gira": 0.35
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "A EQUIPE?"
+     ],
+     "y": 360,
+     "tam": 160,
+     "cor": "#17101f",
+     "em": 0
+    },
+    {
+     "tipo": "des",
+     "d": "dupla",
+     "x": 540,
+     "y": 860,
+     "w": 960,
+     "em": "@fundador",
+     "dur": 0.5
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "2 PESSOAS"
+     ],
+     "y": 1280,
+     "tam": 175,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@fundador+0.45",
+     "rot": -4
+    },
+    {
+     "tipo": "fonte",
+     "texto": "The New York Times, via imprensa"
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@fundador+0.45"
+    },
+    {
+     "tipo": "treme",
+     "em": "@fundador+0.45"
+    }
+   ],
+   "duracao": 1.9667
+  },
+  {
+   "fala": "Parece perfeito? Então olha o outro lado.",
+   "fundo": "#141022",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "splashRoxo",
+     "x": 540,
+     "y": 800,
+     "w": 1250,
+     "em": 0,
+     "entra": "pop",
+     "gira": 0.5
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "PERFEITO?"
+     ],
+     "y": 520,
+     "tam": 190,
+     "cor": "#fffaf0",
+     "em": "@parece"
+    },
+    {
+     "tipo": "des",
+     "d": "alerta",
+     "x": 540,
+     "y": 920,
+     "w": 560,
+     "em": "@olha",
+     "entra": "carimbo",
+     "flutua": 8
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "O OUTRO LADO"
+     ],
+     "y": 1300,
+     "tam": 130,
+     "cor": "#fffaf0",
+     "faixa": "faixaVermelha",
+     "em": "@outro",
+     "rot": 3
+    },
+    {
+     "tipo": "som",
+     "arq": "sirene.mp3",
+     "em": "@olha",
+     "vol": 0.12
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@outro",
+     "vol": 0.35
+    },
+    {
+     "tipo": "treme",
+     "em": "@outro"
+    }
+   ],
+   "duracao": 2.1667
+  },
+  {
+   "fala": "A agência de saúde americana mandou um alerta por propaganda enganosa, e surgiram anúncios com médicos que pareciam não existir. A empresa culpa afiliados.",
+   "fundo": "#ff2038",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "linhas": [
+      "FDA: ALERTA"
+     ],
+     "y": 290,
+     "tam": 150,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@alerta",
+     "rot": -2
+    },
+    {
+     "tipo": "des",
+     "d": "envelope",
+     "x": 540,
+     "y": 820,
+     "w": 720,
+     "em": "@mandou",
+     "entra": "lado",
+     "ate": "@surgiram"
+    },
+    {
+     "tipo": "des",
+     "d": "alerta",
+     "x": 780,
+     "y": 660,
+     "w": 280,
+     "em": "@alerta",
+     "entra": "carimbo",
+     "ate": "@surgiram"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "PROPAGANDA ENGANOSA"
+     ],
+     "y": 1220,
+     "tam": 82,
+     "cor": "#17101f",
+     "faixa": "faixaAmarela",
+     "em": "@propaganda",
+     "ate": "@surgiram"
+    },
+    {
+     "tipo": "des",
+     "d": "splashAmarelo",
+     "x": 540,
+     "y": 840,
+     "w": 1050,
+     "em": "@surgiram",
+     "entra": "pop"
+    },
+    {
+     "tipo": "des",
+     "d": "medico",
+     "x": 310,
+     "y": 860,
+     "w": 480,
+     "em": "@médicos",
+     "dur": 0.45
+    },
+    {
+     "tipo": "des",
+     "d": "interrogacao",
+     "x": 790,
+     "y": 780,
+     "w": 330,
+     "em": "@pareciam",
+     "dur": 0.35,
+     "flutua": 16
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "MÉDICOS DE IA?"
+     ],
+     "y": 1220,
+     "tam": 108,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@existir",
+     "ate": "@empresa",
+     "rot": -3
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "A EMPRESA CULPA",
+      "AFILIADOS"
+     ],
+     "y": 1240,
+     "tam": 90,
+     "cor": "#17101f",
+     "faixa": "faixaBranca",
+     "em": "@empresa"
+    },
+    {
+     "tipo": "fonte",
+     "texto": "FDA, 20/02/2026 · Drug Discovery & Development"
+    },
+    {
+     "tipo": "som",
+     "arq": "whoosh-cine.mp3",
+     "em": "@mandou",
+     "vol": 0.2
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@alerta"
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@pareciam"
+    },
+    {
+     "tipo": "treme",
+     "em": "@alerta"
+    }
+   ],
+   "duracao": 7.4
+  },
+  {
+   "fala": "E quem cuida dos médicos, das receitas e das entregas? Empresas parceiras.",
+   "fundo": "creme",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "linhas": [
+      "E QUEM FAZ",
+      "O RESTO?"
+     ],
+     "y": 340,
+     "tam": 130,
+     "cor": "#17101f",
+     "em": 0
+    },
+    {
+     "tipo": "des",
+     "d": "rede",
+     "x": 540,
+     "y": 860,
+     "w": 900,
+     "em": "@cuida",
+     "dur": 1.4
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "MÉDICOS"
+     ],
+     "x": 230,
+     "y": 660,
+     "tam": 62,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@médicos"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "RECEITAS"
+     ],
+     "x": 850,
+     "y": 650,
+     "tam": 62,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@receitas"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "ENTREGAS"
+     ],
+     "x": 230,
+     "y": 1135,
+     "tam": 62,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@entregas"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "PARCEIROS"
+     ],
+     "y": 1330,
+     "tam": 160,
+     "cor": "#fffaf0",
+     "faixa": "faixaAzul",
+     "em": "@parceiras",
+     "rot": -3
+    },
+    {
+     "tipo": "fonte",
+     "texto": "Parceiros citados na imprensa: CareValidate e OpenLoop"
+    },
+    {
+     "tipo": "som",
+     "arq": "click.wav",
+     "em": "@médicos"
+    },
+    {
+     "tipo": "som",
+     "arq": "click.wav",
+     "em": "@receitas"
+    },
+    {
+     "tipo": "som",
+     "arq": "click.wav",
+     "em": "@entregas"
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@parceiras"
+    }
+   ],
+   "duracao": 3.7667
+  },
+  {
+   "fala": "Então, estamos caminhando pra isso? Sim. Mas ter um dono só não é fazer tudo sem gente.",
+   "fundo": "#ff7a00",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "seta",
+     "x": 540,
+     "y": 920,
+     "w": 700,
+     "em": "@caminhando",
+     "dur": 0.6,
+     "ate": "@sim"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "ESTAMOS",
+      "CAMINHANDO?"
+     ],
+     "y": 330,
+     "tam": 140,
+     "cor": "#17101f",
+     "em": 0
+    },
+    {
+     "tipo": "des",
+     "d": "splashVerde",
+     "x": 540,
+     "y": 860,
+     "w": 1050,
+     "em": "@sim",
+     "entra": "pop",
+     "gira": 0.3,
+     "ate": "@mas"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "SIM."
+     ],
+     "y": 860,
+     "tam": 380,
+     "cor": "#fffaf0",
+     "contorno": 16,
+     "em": "@sim",
+     "ate": "@mas",
+     "rot": -6
+    },
+    {
+     "tipo": "des",
+     "d": "pessoa",
+     "x": 540,
+     "y": 800,
+     "w": 430,
+     "em": "@mas",
+     "dur": 0.35
+    },
+    {
+     "tipo": "des",
+     "d": "equipe",
+     "x": 540,
+     "y": 1110,
+     "w": 880,
+     "em": "@fazer",
+     "dur": 0.45
+    },
+    {
+     "tipo": "des",
+     "d": "roboA",
+     "x": 170,
+     "y": 700,
+     "w": 270,
+     "em": "@tudo",
+     "entra": "pop",
+     "flutua": 16
+    },
+    {
+     "tipo": "des",
+     "d": "roboB",
+     "x": 910,
+     "y": 700,
+     "w": 270,
+     "em": "@tudo+0.15",
+     "entra": "pop",
+     "flutua": 16
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "1 DONO ≠ 0 GENTE"
+     ],
+     "y": 1365,
+     "tam": 100,
+     "cor": "#fffaf0",
+     "faixa": "faixaPreta",
+     "em": "@gente",
+     "rot": -2
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@sim",
+     "vol": 0.35
+    },
+    {
+     "tipo": "som",
+     "arq": "whoosh.wav",
+     "em": "@mas"
+    },
+    {
+     "tipo": "som",
+     "arq": "carimbo.wav",
+     "em": "@gente"
+    },
+    {
+     "tipo": "treme",
+     "em": "@sim"
+    }
+   ],
+   "duracao": 4.8
+  },
+  {
+   "fala": "A inteligência artificial multiplica quem executa. Mas quando dá erro, quem responde é você.",
+   "fundo": "#141022",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "linhas": [
+      "A IA",
+      "MULTIPLICA"
+     ],
+     "y": 330,
+     "tam": 150,
+     "cor": "#fffaf0",
+     "em": "@multiplica",
+     "ate": "@quando"
+    },
+    {
+     "tipo": "des",
+     "d": "roboA",
+     "x": 540,
+     "y": 900,
+     "w": 430,
+     "em": 0.05,
+     "entra": "pop",
+     "ate": "@quando",
+     "flutua": 10
+    },
+    {
+     "tipo": "des",
+     "d": "roboB",
+     "x": 220,
+     "y": 760,
+     "w": 300,
+     "em": "@multiplica",
+     "entra": "pop",
+     "ate": "@quando",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboC",
+     "x": 860,
+     "y": 760,
+     "w": 300,
+     "em": "@multiplica+0.12",
+     "entra": "pop",
+     "ate": "@quando",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboD",
+     "x": 260,
+     "y": 1130,
+     "w": 300,
+     "em": "@multiplica+0.24",
+     "entra": "pop",
+     "ate": "@quando",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "roboE",
+     "x": 820,
+     "y": 1130,
+     "w": 300,
+     "em": "@multiplica+0.36",
+     "entra": "pop",
+     "ate": "@quando",
+     "flutua": 18
+    },
+    {
+     "tipo": "des",
+     "d": "splashAzul",
+     "x": 540,
+     "y": 850,
+     "w": 1200,
+     "em": "@quando",
+     "entra": "pop",
+     "gira": -0.3
+    },
+    {
+     "tipo": "des",
+     "d": "timao",
+     "x": 540,
+     "y": 840,
+     "w": 720,
+     "em": "@quando",
+     "dur": 0.55,
+     "gira": 0.55
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "QUEM RESPONDE?"
+     ],
+     "y": 330,
+     "tam": 118,
+     "cor": "#fffaf0",
+     "em": "@responde"
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "VOCÊ."
+     ],
+     "y": 1310,
+     "tam": 240,
+     "cor": "#17101f",
+     "faixa": "faixaAmarela",
+     "em": "@você",
+     "rot": -4
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@multiplica"
+    },
+    {
+     "tipo": "som",
+     "arq": "whoosh-cine.mp3",
+     "em": "@quando",
+     "vol": 0.2
+    },
+    {
+     "tipo": "som",
+     "arq": "impacto.mp3",
+     "em": "@você",
+     "vol": 0.4
+    },
+    {
+     "tipo": "treme",
+     "em": "@você"
+    }
+   ],
+   "duracao": 4.6667
+  },
+  {
+   "fala": "E você, tocaria uma empresa sozinho? Comenta aqui e segue o @well.free.",
+   "fundo": "creme",
+   "blocos": [
+    {
+     "tipo": "des",
+     "d": "splashCiano",
+     "x": 540,
+     "y": 560,
+     "w": 1150,
+     "em": 0,
+     "entra": "pop",
+     "gira": 0.25
+    },
+    {
+     "tipo": "des",
+     "d": "balao",
+     "x": 540,
+     "y": 600,
+     "w": 960,
+     "em": 0,
+     "dur": 0.5,
+     "flutua": 8
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "VOCÊ TOCARIA",
+      "UMA EMPRESA",
+      "SOZINHO?"
+     ],
+     "y": 550,
+     "tam": 98,
+     "cor": "#17101f",
+     "em": "@tocaria"
+    },
+    {
+     "tipo": "des",
+     "d": "pessoa",
+     "x": 220,
+     "y": 1050,
+     "w": 300,
+     "em": "@empresa",
+     "entra": "pop"
+    },
+    {
+     "tipo": "des",
+     "d": "interrogacao",
+     "x": 880,
+     "y": 1030,
+     "w": 200,
+     "em": "@sozinho",
+     "dur": 0.35,
+     "flutua": 16
+    },
+    {
+     "tipo": "texto",
+     "linhas": [
+      "COMENTA"
+     ],
+     "x": 560,
+     "y": 1030,
+     "tam": 100,
+     "cor": "#fffaf0",
+     "faixa": "faixaVermelha",
+     "em": "@comenta",
+     "rot": -4
+    },
+    {
+     "tipo": "cta",
+     "y": 1260,
+     "em": "@segue"
+    },
+    {
+     "tipo": "som",
+     "arq": "pop.wav",
+     "em": "@comenta"
+    },
+    {
+     "tipo": "som",
+     "arq": "notificacao.mp3",
+     "em": "@segue",
+     "vol": 0.25
+    }
+   ],
+   "duracao": 5.7667
+  }
+ ]
+}

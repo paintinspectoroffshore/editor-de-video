@@ -1,0 +1,650 @@
+{
+ "titulo": "Organize os documentos da família",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Paperless-ngx": "Pêiperles én-gi-éks",
+  "GitHub": "Guít Râb"
+ },
+ "destaques": [
+  "certidão",
+  "Paperless-ngx",
+  "gratuito",
+  "texto",
+  "idiomas",
+  "etiquetas",
+  "palavra",
+  "computador",
+  "nuvem",
+  "estrelas",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.458,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 4.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 6.869,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 11.231,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.567,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 17.302,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 18.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 20.75,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 23.3332,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "achou em *3 segundos*?",
+   "centro": true,
+   "tam": 85,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 0.1,
+   "x": 400,
+   "y": 822,
+   "src": "gaveta",
+   "w": 500,
+   "prop": 1.2449,
+   "px": 854,
+   "rot": -2
+  },
+  {
+   "tipo": "traco",
+   "t": 0.2,
+   "x": 910,
+   "y": 662,
+   "src": "relogio",
+   "w": 260,
+   "lw": 5,
+   "d": 1.0,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.919,
+   "x": 840,
+   "y": 932,
+   "txt": "CERTIDÃO?",
+   "tam": 62,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 1.742,
+   "x": 820,
+   "y": 1292,
+   "src": "142_medo_sapo_roendo_unhas",
+   "w": 380,
+   "gw": 380,
+   "gh": 209,
+   "prop": 1.8182,
+   "n": 25,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.758,
+   "x": 400,
+   "y": 1322,
+   "txt": "se precisou pensar...",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.45,
+   "x": 1650,
+   "y": 422,
+   "txt": "conheça o *Paperless-ngx*",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.75,
+   "x": 1610,
+   "y": 742,
+   "src": "p_ssdnodes.jpg",
+   "w": 760,
+   "prop": 2.5763,
+   "rot": -1.5,
+   "leg": "SSD Nodes, guia em português, nov/2026",
+   "tl": 28
+  },
+  {
+   "tipo": "carimbo",
+   "t": 6.331,
+   "x": 1940,
+   "y": 942,
+   "txt": "GRÁTIS",
+   "tam": 70,
+   "rot": 8
+  },
+  {
+   "tipo": "foto",
+   "t": 7.346,
+   "x": 1390,
+   "y": 1262,
+   "src": "pilha",
+   "w": 380,
+   "prop": 1.3333,
+   "px": 1024,
+   "rot": -3
+  },
+  {
+   "tipo": "traco",
+   "t": 7.938,
+   "x": 1670,
+   "y": 1252,
+   "src": "seta",
+   "w": 160,
+   "lw": 5,
+   "d": 0.5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.815,
+   "x": 1900,
+   "y": 1252,
+   "txt": "arquivo digital",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.215,
+   "x": 1650,
+   "y": 1462,
+   "txt": "código aberto · licença GPL-3.0",
+   "tam": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 9.383300000000002,
+   "x": 2710,
+   "y": 422,
+   "txt": "ele *lê* o texto sozinho",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 9.683300000000001,
+   "x": 2450,
+   "y": 872,
+   "src": "celular_doc",
+   "w": 330,
+   "prop": 0.468,
+   "px": 190,
+   "rot": -2
+  },
+  {
+   "tipo": "traco",
+   "t": 11.024,
+   "x": 3000,
+   "y": 712,
+   "src": "cerebro",
+   "w": 260,
+   "lw": 5,
+   "d": 0.8,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "numero",
+   "t": 12.505,
+   "x": 2720,
+   "y": 1172,
+   "valor": 100,
+   "pre": "+",
+   "suf": " idiomas",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.547,
+   "x": 2940,
+   "y": 932,
+   "txt": "leitura de texto (OCR)",
+   "tam": 38,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 13.039,
+   "x": 2710,
+   "y": 1492,
+   "txt": "documentação oficial do Paperless-ngx",
+   "centro": true,
+   "tam": 28,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 13.616600000000002,
+   "x": 2710,
+   "y": 1567,
+   "txt": "*etiquetas* sozinho",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.401,
+   "x": 2460,
+   "y": 1777,
+   "txt": "conta de luz",
+   "tam": 62,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.016,
+   "x": 2520,
+   "y": 1907,
+   "txt": "receita",
+   "tam": 62,
+   "rot": -3,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.677,
+   "x": 2460,
+   "y": 2037,
+   "txt": "contrato",
+   "tam": 62,
+   "rot": 3,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.502,
+   "x": 2960,
+   "y": 1887,
+   "txt": "buscar: luz",
+   "tam": 58,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 18.425,
+   "x": 2960,
+   "y": 2077,
+   "txt": "ACHOU!",
+   "tam": 86,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 18.575,
+   "x": 2710,
+   "y": 2437,
+   "src": "105_robo_danca_robos_dancando_com_cao",
+   "w": 400,
+   "gw": 380,
+   "gh": 209,
+   "prop": 1.8182,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 18.949900000000003,
+   "x": 1650,
+   "y": 1567,
+   "txt": "sem *nuvem*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.249900000000004,
+   "x": 1420,
+   "y": 1917,
+   "src": "notebook.png",
+   "w": 460,
+   "prop": 1.5101,
+   "rot": -2,
+   "leg": "tudo no seu computador",
+   "tl": 28
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.6,
+   "x": 1890,
+   "y": 1807,
+   "txt": "NA SUA CASA",
+   "tam": 56,
+   "rot": 6
+  },
+  {
+   "tipo": "gif",
+   "t": 20.38,
+   "x": 1920,
+   "y": 2077,
+   "src": "079_robo_ia_robozinho_dando_tchau",
+   "w": 300,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 28,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3
+  },
+  {
+   "tipo": "numero",
+   "t": 21.127,
+   "x": 1650,
+   "y": 2367,
+   "valor": 48862,
+   "suf": " estrelas",
+   "tam": 118,
+   "cor": "vermelho",
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 22.996,
+   "x": 1650,
+   "y": 2517,
+   "txt": "no GitHub, conferido em 02/12/2026",
+   "centro": true,
+   "tam": 44,
+   "cor": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 23.196,
+   "x": 1650,
+   "y": 2697,
+   "txt": "fonte: API do GitHub, 02/12/2026",
+   "centro": true,
+   "tam": 30,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 23.433200000000003,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "papel *em ordem*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Rápido: onde está a certidão de nascimento do seu filho? Se você precisou pensar, isso é pra você.",
+   "blocos": [],
+   "duracao": 4.4
+  },
+  {
+   "fala": "Esse é o Paperless-ngx: um programa gratuito que transforma a papelada da casa num arquivo digital.",
+   "blocos": [],
+   "duracao": 4.9333
+  },
+  {
+   "fala": "Você escaneia ou tira foto, e ele lê o texto sozinho, em mais de cem idiomas.",
+   "blocos": [],
+   "duracao": 4.2333
+  },
+  {
+   "fala": "Depois põe etiquetas sozinho: conta de luz, receita, contrato. Digitou uma palavra, achou.",
+   "blocos": [],
+   "duracao": 5.3333
+  },
+  {
+   "fala": "Tudo fica no seu computador, sem nuvem. Quase quarenta e nove mil estrelas no GitHub.",
+   "blocos": [],
+   "duracao": 4.5333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.32,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.999,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 1.942,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 2.978,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.411,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 7.566,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.035,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.435,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.767,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.621,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.236,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.897,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.722,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.505,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 18.775,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 19.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.68,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 20.58,
+   "arq": "pop.wav",
+   "vol": 0.14
+  }
+ ],
+ "cta": 26.896,
+ "sfx": "assets/sfx.flac"
+}

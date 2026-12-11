@@ -1,0 +1,88 @@
+{
+ "slug": "sharex-captura",
+ "repo": "ShareX/ShareX",
+ "site": "https://getsharex.com",
+ "titulo": "Print e gravação de tela grátis",
+ "nome": "ShareX",
+ "carimbo": "PRINT",
+ "link": "https://github.com/ShareX/ShareX",
+ "destaques": "print grátis atalho 41 mil ShareX",
+ "pronuncia": "ShareX=Xérecs; GIF=guife; GPL=gê pê éle; GitHub=Guít rãb",
+ "falas": [
+  "Você ainda tira print e perde a imagem no meio da pasta? Esse programa grátis faz tudo com um atalho.",
+  "O ShareX captura a tela, grava vídeo e GIF, e ainda tira o texto de qualquer imagem.",
+  "Você aperta uma tecla, marca a área, e ele salva, edita e envia para dezenas de destinos. Só para Windows.",
+  "É código aberto, licença GPL, e tem mais de quarenta e um mil estrelas no GitHub. Está na estrada há mais de dez anos.",
+  "Quantos prints você já perdeu? Comenta SHAREX que eu te envio o link no direct."
+ ],
+ "a": [
+  [
+   "print",
+   "pasta",
+   "gratis",
+   "atalho"
+  ],
+  [
+   "captura",
+   "texto"
+  ],
+  [
+   "windows",
+   "aperta"
+  ],
+  [
+   "estrelas",
+   "anos"
+  ],
+  [
+   "perdeu",
+   "sharex"
+  ]
+ ],
+ "f": [
+  [
+   "aperta",
+   "engrenagem",
+   "capturar"
+  ],
+  [
+   "edita",
+   "brilho",
+   "editar"
+  ],
+  [
+   "envia",
+   "globo",
+   "enviar"
+  ]
+ ],
+ "t": [
+  "print *sem dor*",
+  "o *ShareX*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "m": [
+  "157_dor_gatinho_machucado",
+  "145_susto_streamer_estranhando",
+  "193_rindo_gargalhada_de_corpo_todo",
+  "219_vergonha_boneco_celular_facepalm"
+ ],
+ "mt": [
+  "print perdido",
+  "cadê o print?",
+  "um atalho",
+  "quantos perdeu?"
+ ],
+ "serve": "print, vídeo e\n*texto* da tela",
+ "chave": "grátis · Windows",
+ "licenca": "GPL · código aberto",
+ "chave_cta": "SHAREX",
+ "pergunta": "quantos prints\nvocê *perdeu*?",
+ "revela": "um *atalho*",
+ "legenda": "Ainda tira print e perde a imagem no meio da pasta? O ShareX captura a tela, grava vídeo e GIF, extrai o texto de imagens e envia para dezenas de destinos, tudo com um atalho. Grátis, só para Windows, com mais de 41 mil estrelas no GitHub.\n\nQuantos prints você já perdeu? Comenta SHAREX que eu te envio o link no direct.\n\n#sharex #windows #opensource #produtividade #tecnologia",
+ "estrelas": 41871,
+ "forks": 4157,
+ "ano": "2013"
+}

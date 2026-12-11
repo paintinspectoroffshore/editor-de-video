@@ -1,5 +1,7 @@
 # Melhorias do projeto (pesquisa de 11/11/2026)
 
+> Varredura do GitHub (30/11/2026: skills de carrossel, motion, roteiro e memes): `REFERÊNCIAS/GITHUB-REFERENCIAS.md`.
+
 > **Conferência do orquestrador (11/11/2026):**
 > - ✅ **Licença confirmada na central de ajuda oficial da ElevenLabs:** o plano grátis **não permite uso comercial** e exige "elevenlabs.io" no título do conteúdo publicado ([help center](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)). A decisão (assinar ou trocar a voz) é do usuário.
 > - ♻️ **Item "with-timestamps + cache": já existe.** O `eleven.py` já pega o tempo de cada palavra da ElevenLabs (Whisper dispensado) e guarda cache por texto em `cache/eleven`. As "2 gerações" do produtor foram 1 cobrada + ajuste local de `tempo`.
@@ -87,7 +89,7 @@ ffmpeg -i video.mp4 -i voz.wav -stream_loop -1 -i musica.mp3 -filter_complex \
 - Tendências de motion 2026 (3D/2.5D, transições): a pesquisa não achou fonte confiável; o garimpo de Reels virais (AUTOMACAO §7) é melhor fonte que listas de blog.
 
 ## Candidatos externos — a validar (pesquisa de 16/11/2026)
-Detalhes, fontes e atividade de cada um: `REFERÊNCIAS/PESQUISA-SKILLS-2026-11-16.md`. Nada foi instalado de terceiros. Status atualizado em 16/11/2026 após implementação.
+Nada foi instalado de terceiros. Status atualizado em 16/11/2026 após implementação.
 
 | # | Frente | Candidato | Próximo passo | Esforço | Veredito |
 |---|---|---|---|---|---|

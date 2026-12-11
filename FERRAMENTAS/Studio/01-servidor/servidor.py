@@ -1,0 +1,240 @@
+"""X-GO Studio: servidor local (só 127.0.0.1). Sem dependências: biblioteca padrão do Python.
+
+    python FERRAMENTAS/Studio/01-servidor/servidor.py [--porta 4340] [--sem-abrir]
+
+Serve o app (02-app), a API (05-docs/03-API.md) e as mídias do projeto (/midia/...), com Range para vídeo.
+"""
+from __future__ import annotations
+
+import json
+import mimetypes
+import re
+import sys
+import threading
+import webbrowser
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, unquote, urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import nucleo as N  # noqa: E402
+
+APP = N.STUDIO / "02-app"
+mimetypes.add_type("text/javascript", ".js")
+mimetypes.add_type("text/css", ".css")
+mimetypes.add_type("image/svg+xml", ".svg")
+mimetypes.add_type("video/mp4", ".mp4")
+
+
+class Erro(Exception):
+    def __init__(self, msg, cod=400):
+        super().__init__(msg)
+        self.cod = cod
+
+
+class Studio(BaseHTTPRequestHandler):
+    server_version = "XGOStudio/1.0"
+    protocol_version = "HTTP/1.1"
+
+    def log_message(self, fmt, *args):  # log curto
+        if "/api/" in self.path and not self.path.startswith("/api/pedidos/"):
+            sys.stderr.write("%s %s\n" % (self.command, self.path[:120]))
+
+    # ------------------------------------------------ respostas
+    def _json(self, dado, cod=200):
+        corpo = json.dumps(dado, ensure_ascii=False).encode("utf-8")
+        self.send_response(cod)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(corpo)
+
+    def _arquivo(self, p: Path, cache="no-store"):
+        tam = p.stat().st_size
+        tipo = mimetypes.guess_type(p.name)[0] or "application/octet-stream"
+        if tipo.startswith("text/") or tipo in ("text/javascript", "application/json", "image/svg+xml"):
+            tipo += "; charset=utf-8"
+        rng = self.headers.get("Range")
+        ini, fim = 0, tam - 1
+        m = re.match(r"bytes=(\d*)-(\d*)", rng or "")
+        if m and tam:
+            if m.group(1):
+                ini = int(m.group(1))
+                fim = int(m.group(2)) if m.group(2) else tam - 1
+            elif m.group(2):
+                ini = max(0, tam - int(m.group(2)))
+            fim = min(fim, tam - 1)
+            if ini > fim:
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{tam}")
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
+            self.send_response(206)
+            self.send_header("Content-Range", f"bytes {ini}-{fim}/{tam}")
+        else:
+            self.send_response(200)
+        n = fim - ini + 1
+        self.send_header("Content-Type", tipo)
+        self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Content-Length", str(n))
+        self.send_header("Cache-Control", cache)
+        self.end_headers()
+        if self.command == "HEAD":
+            return
+        with p.open("rb") as fh:
+            fh.seek(ini)
+            while n > 0:
+                bloco = fh.read(min(256 * 1024, n))
+                if not bloco:
+                    break
+                try:
+                    self.wfile.write(bloco)
+                except (ConnectionResetError, BrokenPipeError, ConnectionAbortedError):
+                    return
+                n -= len(bloco)
+
+    # ------------------------------------------------ GET
+    def do_HEAD(self):
+        self.do_GET()
+
+    def do_GET(self):
+        u = urlparse(self.path)
+        q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        cam = unquote(u.path)
+        try:
+            if cam == "/api/miniatura":  # poster JPG de um vídeo (ffmpeg, cache)
+                p = N.miniatura(q.get("u", ""))
+                if not p:
+                    raise Erro("sem miniatura", 404)
+                return self._arquivo(p, "max-age=86400")
+            if cam.startswith("/api/"):
+                return self._json(self._get_api(cam[5:], q))
+            if cam.startswith("/midia/"):
+                _, _, raiz, rel = cam.split("/", 3) if cam.count("/") >= 3 else ("", "", "", "")
+                p = N.caminho_midia(raiz, rel)
+                if not p:
+                    raise Erro("arquivo não encontrado", 404)
+                return self._arquivo(p, "max-age=300")
+            rel = "index.html" if cam in ("/", "") else cam.lstrip("/")
+            p = (APP / rel).resolve()
+            p.relative_to(APP.resolve())
+            if not p.is_file():
+                raise Erro("página não encontrada", 404)
+            return self._arquivo(p)
+        except Erro as e:
+            self._json({"ok": False, "erro": str(e)}, e.cod)
+        except ValueError:
+            self._json({"ok": False, "erro": "caminho inválido"}, 400)
+        except Exception as e:  # nunca derruba o servidor
+            self._json({"ok": False, "erro": f"erro interno: {e}"}, 500)
+
+    def _get_api(self, r, q):
+        if r == "estado":
+            return N.estado()
+        if r == "estilos":
+            return N.estilos(q.get("grupo"), q.get("busca", ""))
+        if r.startswith("estilo/"):
+            e = N.estilo(r[7:])
+            if not e:
+                raise Erro("estilo não encontrado", 404)
+            return e
+        if r == "projetos":
+            return N.projetos(q.get("tipo", "todos"))
+        if r.startswith("projeto/"):
+            p = N.projeto(r[8:], q.get("tipo", "reels"))
+            if not p:
+                raise Erro("projeto não encontrado", 404)
+            return p
+        if r == "biblioteca":
+            return N.biblioteca()
+        if r == "skills":
+            return N.skills()
+        if r == "memoria":
+            return N.memoria()
+        if r.startswith("memoria/"):
+            m = N.memoria(r[8:])
+            if not m:
+                raise Erro("memória não encontrada", 404)
+            return m
+        if r == "conexoes":
+            return N.conexoes()
+        if r == "config":
+            return N.config()
+        if r == "pedidos":
+            return N.listar_pedidos(q.get("status"))
+        if r.startswith("pedidos/"):
+            p = N.ler_pedido(r[8:])
+            if not p:
+                raise Erro("pedido não encontrado", 404)
+            return p
+        raise Erro("rota não existe", 404)
+
+    # ------------------------------------------------ POST
+    def do_POST(self):
+        try:
+            orig = self.headers.get("Origin")
+            porta = self.server.server_address[1]
+            if self.headers.get("X-Studio") != "1" or (orig and orig not in (f"http://127.0.0.1:{porta}", f"http://localhost:{porta}")):
+                raise Erro("pedido recusado: só o próprio Studio pode enviar ações", 403)
+            n = int(self.headers.get("Content-Length") or 0)
+            if n > 30_000_000:
+                raise Erro("corpo grande demais", 413)
+            corpo = json.loads(self.rfile.read(n) or b"{}") if n else {}
+            self._json(self._post_api(unquote(urlparse(self.path).path)[5:], corpo))
+        except Erro as e:
+            self._json({"ok": False, "erro": str(e)}, e.cod)
+        except (ValueError, RuntimeError) as e:
+            self._json({"ok": False, "erro": str(e)}, 400)
+        except Exception as e:
+            self._json({"ok": False, "erro": f"erro interno: {e}"}, 500)
+
+    def _post_api(self, r, c):
+        if r == "enviar":
+            return N.enviar(c.get("aba", "studio"), c.get("prompt", ""), c.get("motor") or N.config()["motor"],
+                            c.get("modelo") or N.config()["modelo"], c.get("estilo_id"), c.get("titulo"))
+        if r == "chat":
+            return N.enviar("chat", c.get("mensagem", ""), "fundo", c.get("modelo") or N.config()["modelo"],
+                            titulo="Chat: " + (c.get("mensagem", "")[:60]), sessao=c.get("sessao"))
+        m = re.fullmatch(r"pedidos/([\w-]+)/parar", r)
+        if m:
+            return N.parar(m.group(1))
+        if r == "projeto/novo":
+            return N.criar_projeto(c.get("estilo_id", ""), c.get("slug", ""))
+        if r == "uso/eleven":
+            return N.saldo_eleven()
+        if r == "audiencia/instagram":
+            return N.instagram()
+        if r == "agenda":
+            return N.agenda()
+        if r == "imagem":
+            return N.salvar_imagem(c.get("nome", "imagem"), c.get("png", ""))
+        if r == "config":
+            return N.config(c)
+        if r == "abrir":
+            return N.abrir_pasta(c.get("caminho", ""))
+        raise Erro("rota não existe", 404)
+
+
+def main():
+    porta = N.config()["porta"]
+    if "--porta" in sys.argv:
+        porta = int(sys.argv[sys.argv.index("--porta") + 1])
+    srv = ThreadingHTTPServer(("127.0.0.1", porta), Studio)
+    srv.daemon_threads = True
+    url = f"http://127.0.0.1:{porta}/"
+    (N.DADOS / "servidor.url").write_text(url, encoding="utf-8")
+    print(f"X-GO Studio no ar: {url}  (Ctrl+C para parar)", flush=True)
+    N.atualizar_uso()
+    threading.Thread(target=N.aquecer, daemon=True).start()
+    if "--sem-abrir" not in sys.argv and N.config().get("abrir_navegador", True):
+        threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()

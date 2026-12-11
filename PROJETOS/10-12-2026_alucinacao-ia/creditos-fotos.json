@@ -1,0 +1,38 @@
+{
+ "papagaio": {
+  "titulo": "Macaw Profile",
+  "autor": "AcrylicArtist",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/50898682@N07/14798377731"
+ },
+ "webb": {
+  "titulo": "James Webb Space Telescope 2009 top.jpg",
+  "autor": "NASA",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_2009_top.jpg"
+ },
+ "aviao_ac": {
+  "titulo": "Airplane in flight against cloudy sky, Bangladesh 03.jpg",
+  "autor": "A S M Jobaer",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Airplane_in_flight_against_cloudy_sky,_Bangladesh_03.jpg"
+ },
+ "biblioteca": {
+  "titulo": "Books and Bookshelves in Mansueto Library.jpg",
+  "autor": "Micheal Kaluba",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Books_and_Bookshelves_in_Mansueto_Library.jpg"
+ },
+ "martelo_juiz": {
+  "titulo": "Legal Gavel (27571702173).jpg",
+  "autor": "Blogtrepreneur",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
+ },
+ "prova": {
+  "titulo": "Sleeping students.jpg",
+  "autor": "Love Krittaya",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sleeping_students.jpg"
+ }
+}

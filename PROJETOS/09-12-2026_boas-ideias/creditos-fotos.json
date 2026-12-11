@@ -1,0 +1,44 @@
+{
+ "lampada": {
+  "titulo": "Falling lamp (Unsplash).jpg",
+  "autor": "Robert Wiedemann antilumen",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Falling_lamp_(Unsplash).jpg"
+ },
+ "ampulheta": {
+  "titulo": "Sand Clock.jpg",
+  "autor": "Thamizhpparithi Maari",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sand_Clock.jpg"
+ },
+ "lego": {
+  "titulo": "Lego Color Bricks.jpg",
+  "autor": "Alan Chia",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg"
+ },
+ "cafe": {
+  "titulo": "Central District Tour, 2011-05 (9017206789).jpg",
+  "autor": "Seattle City Council from Seattle",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Central_District_Tour,_2011-05_(9017206789).jpg"
+ },
+ "darwin": {
+  "titulo": "Charles Robert Darwin by John Collier-crop.jpg",
+  "autor": "John Collier",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Robert_Darwin_by_John_Collier-crop.jpg"
+ },
+ "johnson": {
+  "titulo": "Author Steven Johnson, How We Got to Now, Innovative Initiatives workshop, Innov",
+  "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Author_Steven_Johnson,_How_We_Got_to_Now,_Innovative_Initiatives_workshop,_Innovative_Technology_Partnerships_Office_(IPTO)_(15780573201).jpg"
+ },
+ "caderno": {
+  "titulo": "Notebook with english handwriting.jpg",
+  "autor": "Lewis Ronald",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Notebook_with_english_handwriting.jpg"
+ }
+}

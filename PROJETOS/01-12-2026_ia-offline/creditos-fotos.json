@@ -1,0 +1,56 @@
+{
+ "notebook": {
+  "titulo": "Laptop Computer",
+  "autor": "Tomasz Bazylinski",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/laptop-computer-S6L2DPGXUW"
+ },
+ "memoria": {
+  "titulo": "Computer Ram",
+  "autor": "Tim Sullivan",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/computer-ram-CK6OQK6JVN"
+ },
+ "lhama": {
+  "titulo": "Alpaca contemplating life",
+  "autor": "StockyPics",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/135371437@N04/21560205042"
+ },
+ "tartaruga": {
+  "titulo": "Baby Desert Tortoise Walking",
+  "autor": "Joshua Tree National Park",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/115357548@N08/15490143732"
+ },
+ "cofre": {
+  "titulo": "Safe...",
+  "autor": "Henrique Vicente",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/51314820@N00/277157180"
+ },
+ "mouse": {
+  "titulo": "Computer mouse, technology",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/6020645/photo-image-public-domain-hand-person"
+ },
+ "espiao": {
+  "titulo": "EDUCAUSE Scopes",
+  "autor": "cogdogblog",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/37996646802@N01/4833489844"
+ },
+ "roteador2": {
+  "titulo": "Wireless router clip art, realistic",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/6326212/image-sticker-public-domain-black"
+ },
+ "cabo": {
+  "titulo": "Network Cable",
+  "autor": "Lenharth Systems",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/network-cable-QVKM5X26VN"
+ }
+}

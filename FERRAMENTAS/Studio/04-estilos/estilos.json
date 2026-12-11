@@ -1,0 +1,113 @@
+{
+  "_leia": "Registro dos estilos de PRODUÇÃO do projeto (o que cada cartão chama). Fonte: REFERÊNCIAS/ESTILOS.md. Os 99 Opuscar, o atlas 3D e o catálogo de inspiração são lidos automaticamente pelo servidor (01-servidor/nucleo.py). Para um estilo novo: copie um bloco, troque id/nome/comando/skill/prompt. Lacunas do prompt vão [EM COLCHETES]. <slug> no comando vira o slug digitado.",
+  "estilos": [
+    {
+      "id": "01", "nome": "Quadro de briefing (padrão 01)", "familia": "Quadro branco", "formato": "9:16", "status": "ATIVO (padrão)",
+      "skill": "quadro", "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"],
+      "passos": ["padrao01.py novo <slug>", "escrever ROTEIRO.md e montar.py (skill quadro)", "padrao01.py voz <slug> (gasta ElevenLabs)", "padrao01.py previa <slug>", "padrao01.py entrega <slug> (envia ao Hermes)"],
+      "video": "prontos/123-blockchain-caderno.mp4",
+      "descricao": "Quadro branco filmado: fio fino que chega e vira seta, câmera contínua com ponte entre cenas, fotos recortadas, 2 a 5 memes, objetos 3D. Grafite = fato, azul = medida, vermelho = destaque.",
+      "bom_para": "Qualquer tema explicado para leigos. É o padrão quando o pedido não diz estilo.",
+      "prompt": "Quero um Reel no PADRÃO 01 (skill quadro) sobre: [TEMA DO VÍDEO EM 1 FRASE].\n\n- Gancho dos 3 primeiros segundos: [AFIRMAÇÃO CHOCANTE, NÚMERO, PARADOXO OU PERGUNTA; se não souber, o estúdio propõe 3].\n- O que a pessoa tem que entender no fim: [A CONCLUSÃO OU A PERGUNTA FINAL].\n- Fatos ou números que precisam aparecer: [LISTA CURTA, ou \"pesquise 2 fontes\"].\n- Duração: até [SEGUNDOS] s.\n- Link para o comentário (se for repositório ou produto): [LINK, ou \"nenhum\"]."
+    },
+    {
+      "id": "01-B", "nome": "Quadro com fala real", "familia": "Quadro branco", "formato": "9:16", "status": "ATIVO",
+      "skill": "quadro", "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"],
+      "passos": ["fala.py buscar/achar/pegar (trecho real dublado em PT-BR)", "padrao01.py novo/voz/previa/entrega"],
+      "video": "prontos/61-superinteligencia-dario.mp4",
+      "descricao": "O padrão 01 com um trecho real de entrevista, podcast ou palestra tocando numa TV, celular ou polaroid dentro do quadro, com legenda.",
+      "bom_para": "\"O que fulano disse sobre X\": personalidades, entrevistas, palestras.",
+      "prompt": "Quero um Reel no PADRÃO 01 variante FALA REAL (skill quadro § Fala real) sobre: [TEMA].\n\n- Quem fala: [PESSOA] em [ENTREVISTA, PODCAST OU PALESTRA; link se tiver].\n- O trecho que importa: [O QUE ELA DIZ, ou \"ache o melhor trecho\"].\n- Conclusão do vídeo: [O DESFECHO OU A PERGUNTA FINAL].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "01-C", "nome": "Quadro pixel misto", "familia": "Quadro branco", "formato": "9:16", "status": "ATIVO",
+      "skill": "quadro", "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"],
+      "passos": ["pixelar.py nas imagens", "padrao01.py novo/voz/previa/entrega"],
+      "video": "prontos/70-dia-em-2050.mp4",
+      "descricao": "O quadro do padrão 01 misturado com cenas em pixel art.",
+      "bom_para": "Temas de futuro, jogos, nostalgia e tecnologia retrô.",
+      "prompt": "Quero um Reel no PADRÃO 01 variante PIXEL MISTO (pixelar.py) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Cenas em pixel art: [QUAIS MOMENTOS, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "01-D", "nome": "Quadro papel rasgado (Vox)", "familia": "Quadro branco", "formato": "9:16", "status": "ATIVO",
+      "skill": "vox-director", "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"],
+      "passos": ["padrao01.py novo", "cenas com q.recorte e q.resgate (skill vox-director)", "padrao01.py voz/previa/entrega"],
+      "video": null,
+      "descricao": "Papercraft e colagem no estilo Vox: recortes rasgados, papel, scrapbook, dentro do fluxo do padrão 01.",
+      "bom_para": "Documentário curto, história, política, economia.",
+      "prompt": "Quero um Reel no PADRÃO 01 variante PAPEL RASGADO (skill vox-director, q.recorte/q.resgate) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fotos de época ou recortes que precisam aparecer: [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "01-R", "nome": "Quadro de repositório GitHub", "familia": "Quadro branco", "formato": "9:16", "status": "ATIVO",
+      "skill": "quadro", "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"],
+      "passos": ["repo_video.py gerar <lote.json> <slug> (pasta, ROTEIRO, LEGENDA, link.txt, imagens)", "padrao01.py voz/previa/entrega"],
+      "video": "prontos/100-excalidraw-diagramas.mp4",
+      "descricao": "Vídeo de um projeto do GitHub no padrão 01, com prints reais do repositório e CTA \"comenta NOME\" ligado ao Direct.",
+      "bom_para": "Apresentar um app ou repositório grátis (a esteira da X-GO).",
+      "prompt": "Quero um Reel de REPOSITÓRIO no padrão 01 (repo_video.py, memória esteira-repositorios).\n\n- Repositório: [LINK DO GITHUB].\n- Para que serve, em 1 frase de leigo: [FRASE, ou \"descubra no README\"].\n- Palavra do CTA \"Comenta ___\": [PALAVRA].\n- Link que vai no Direct: [LINK DA X-GO OU DO GITHUB]."
+    },
+    {
+      "id": "102", "nome": "Colagem vintage", "familia": "Colagem", "formato": "9:16", "status": "SOB PEDIDO",
+      "skill": "quadro", "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"],
+      "passos": ["padrao01.py novo", "montar.py com `from colagem import Colagem` (modelo PROJETOS/08-12-2026_paradoxo-escolha/montar.py)", "padrao01.py voz/previa/entrega"],
+      "video": "prontos/95-paradoxo-escolha.mp4",
+      "descricao": "Colagem vintage em papel antigo com etiquetas de código. Biblioteca em CATALOGO/102_*/BIBLIOTECA.",
+      "bom_para": "Filosofia, psicologia, paradoxos, histórias antigas.",
+      "prompt": "Quero um Reel no ESTILO 102 COLAGEM VINTAGE (colagem.py; BIBLIOTECA em REFERÊNCIAS/CATALOGO/102_*/BIBLIOTECA/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "103", "nome": "Isométrico editorial", "familia": "Isométrico", "formato": "9:16", "status": "SOB PEDIDO",
+      "skill": "quadro", "comando_novo": ["00-SISTEMA/bin/isometrico.py", "novo", "<slug>"],
+      "passos": ["isometrico.py novo <slug>", "isometrico.py voz <slug> [--gratis]", "padrao01.py previa/entrega"],
+      "video": "prontos/151-psicologia-reversa-ia.mp4",
+      "descricao": "Documentário de negócios em isométrico: maquetes, caixa de seleção azul, câmera que passeia.",
+      "bom_para": "Empresas, mercado, processos, \"como funciona por dentro\".",
+      "prompt": "Quero um Reel no ESTILO 103 ISOMÉTRICO EDITORIAL (isometrico.py; BIBLIOTECA em REFERÊNCIAS/CATALOGO/103_*/BIBLIOTECA/LEIA.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Cenas/objetos isométricos principais: [LISTA, ou \"você escolhe\"].\n- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "P", "nome": "Pincel (p5.brush)", "familia": "Pincel", "formato": "9:16", "status": "SOB PEDIDO",
+      "skill": "reel", "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"],
+      "passos": ["produzir.py novo", "composição Pincel (skill reel)", "produzir.py rapido/entrega"],
+      "video": "prontos/54-uma-pessoa-varios-negocios.mp4",
+      "descricao": "Pinceladas vivas desenhadas ao vivo, cores fortes, gancho agressivo.",
+      "bom_para": "Motivação, negócios, ideias fortes.",
+      "prompt": "Quero um Reel no estilo PINCEL (composição Pincel, skill reel) sobre: [TEMA].\n\n- Gancho agressivo: [FRASE OU \"proponha 3\"].\n- Conclusão: [DESFECHO].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "HQ", "nome": "HQ cartoon", "familia": "HQ", "formato": "9:16", "status": "SOB PEDIDO",
+      "skill": "reel", "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"],
+      "passos": ["produzir.py novo", "arte gerada fora + movimento (composição HQ, skill reel)", "produzir.py rapido/entrega"],
+      "video": "prontos/22-agente-pessoal-hq.mp4",
+      "descricao": "Quadrinho cartoon com muito movimento e recortes em PT-BR.",
+      "bom_para": "Histórias com personagem, humor, situações do dia a dia.",
+      "prompt": "Quero um Reel no estilo HQ CARTOON (composição HQ, skill reel) sobre: [TEMA].\n\n- Personagem principal: [QUEM].\n- A história em 3 quadros: [INÍCIO, VIRADA, FIM, ou \"você escreve\"].\n- Duração: até [SEGUNDOS] s."
+    },
+    {
+      "id": "C01", "nome": "Carrossel animado em fluxo", "familia": "Carrossel", "formato": "4:5", "status": "ATIVO (padrão)",
+      "skill": "carrossel-animado", "comando_novo": ["00-SISTEMA/bin/produzir.py", "carrossel-novo", "<slug>"],
+      "passos": ["produzir.py carrossel-novo <slug>", "preencher carrossel-animado.json (skill carrossel-animado)", "produzir.py carrossel-animado <slug> previa", "enviar.py carrossel <slug>"],
+      "video": "carrosseis/01-12-2026_agente-como-funciona/paginas/pagina01.mp4",
+      "descricao": "Cada página é um vídeo 4:5 no quadro do padrão 01 em que um diagrama se monta (ref. 57).",
+      "bom_para": "Explicar um fluxo, um passo a passo ou como algo funciona, para salvar.",
+      "prompt": "Quero um CARROSSEL ANIMADO C01 (skill carrossel-animado) sobre: [TEMA].\n\n- Páginas (até 10): [O QUE CADA PÁGINA MOSTRA, ou \"você divide\"].\n- Página final (pedido de salvar/seguir): [TEXTO, ou \"padrão\"]."
+    },
+    {
+      "id": "C-EST", "nome": "Carrossel estático", "familia": "Carrossel", "formato": "4:5", "status": "SOB PEDIDO",
+      "skill": "ig-carousel-planner", "comando_novo": ["00-SISTEMA/bin/produzir.py", "carrossel-novo", "<slug>"],
+      "passos": ["produzir.py carrossel-novo <slug>", "preencher carrossel.json", "produzir.py carrossel <slug>"],
+      "video": null, "poster": "carrosseis/11-11-2026_sobrecarga-progressiva/_MOSAICO.jpg",
+      "descricao": "Slides parados 1080×1350 com mosaico de conferência.",
+      "bom_para": "Listas, dicas rápidas, antes e depois.",
+      "prompt": "Quero um CARROSSEL ESTÁTICO (produzir.py carrossel; skill ig-carousel-planner) sobre: [TEMA].\n\n- Fórmula: [LISTA, ANTES/DEPOIS, MITO/VERDADE, MÉTODO, ou \"você escolhe\"].\n- Número de slides: [ATÉ 10]."
+    },
+    {
+      "id": "3D", "nome": "Motion 3D em código (do zero)", "familia": "3D", "formato": "16:9", "status": "ATIVO",
+      "skill": "motion-3d-por-referencia", "comando_novo": null,
+      "passos": ["skill motion-3d-por-referencia (mede a referência e parte de um modelo testado)", "FERRAMENTAS/Motor3D (render.mjs video)", "entra no padrão 01 como q.clipe"],
+      "video": null, "poster": "atlas/14-como-nasce-uma-moto/poster.jpg",
+      "descricao": "Cena 3D de alto padrão em three.js, só com código, a partir de uma referência sua (vídeo, imagem ou link) ou de uma ideia.",
+      "bom_para": "Abertura de impacto, produto em 3D, maquete, vista explodida.",
+      "prompt": "Quero um motion graphic 3D em código (three.js) com a skill motion-3d-por-referencia.\n\n- Referência: [LINK, CAMINHO DO VÍDEO/IMAGEM, ou \"sem referência\"].\n- O que acontece na cena: [DESCRIÇÃO CURTA].\n- Textos na tela: [TEXTOS EM PT-BR, ou \"nenhum\"].\n- Formato: [16:9 OU 9:16], [SEGUNDOS] s."
+    }
+  ]
+}

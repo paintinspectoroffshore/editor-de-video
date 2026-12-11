@@ -1,0 +1,80 @@
+{
+ "tesoura": {
+  "titulo": "Scissors",
+  "autor": "James Bowe",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/29848680@N08/3708293822"
+ },
+ "moedas": {
+  "titulo": "Piles of Coins",
+  "autor": "chrstphre",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/12457246@N03/46892121174"
+ },
+ "gpu": {
+  "titulo": "Pieces of Nvidia GeForce 4 Ti Graphics Card and MSI K9A2 Neo (CF) Mainboard 3/3",
+  "autor": "qubodup",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/21051491@N02/8278033751"
+ },
+ "livro": {
+  "titulo": "Pencil bridge between stacks of books",
+  "autor": "Horia Varlan",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/10361931@N06/4329173343"
+ },
+ "bandeira": {
+  "titulo": "Brazil Flag",
+  "autor": "markhillary",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/56087830@N00/5688453651"
+ },
+ "tesoura0": {
+  "titulo": "Scissors",
+  "autor": "James Bowe",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/29848680@N08/3708293822"
+ },
+ "moedas4": {
+  "titulo": "Pound Coins",
+  "autor": "Images_of_Money",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/59937401@N07/5929558175"
+ },
+ "gpu0": {
+  "titulo": "Graphics Card",
+  "autor": "Sean MacEntee",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/18090920@N07/6421430821"
+ },
+ "livro0": {
+  "titulo": "Pencil bridge between stacks of books",
+  "autor": "Horia Varlan",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/10361931@N06/4329173343"
+ },
+ "bandeira3": {
+  "titulo": "Brazil flag",
+  "autor": "Shinagawa",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/75062593@N00/5518767074"
+ },
+ "gpu1": {
+  "titulo": "Graphics Card",
+  "autor": "Sean MacEntee",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/18090920@N07/6421487495"
+ },
+ "gpu2": {
+  "titulo": "Graphics Card",
+  "autor": "Sean MacEntee",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/18090920@N07/6421468805"
+ },
+ "gpu3": {
+  "titulo": "Graphics Card",
+  "autor": "Sean MacEntee",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/18090920@N07/6421478367"
+ }
+}

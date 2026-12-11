@@ -1,0 +1,24 @@
+# idioma: en (1.00)
+[  0.0-  2.5] Stop using AI video models.
+[  2.5-  4.9] Everything moving on your screen is code,
+[  4.9-  7.1] and Claude wrote every line.
+[  7.1-  9.1] Here's the problem with video models.
+[  9.1- 12.6] You pay for a clip, the style changes, a hand melts,
+[ 12.6- 13.8] and you pay again.
+[ 13.8- 15.5] You're basically gambling.
+[ 15.5- 17.2] Code doesn't gamble.
+[ 17.2- 19.4] If I want this bird two inches higher,
+[ 19.4- 22.0] I just say it, and only the bird moves.
+[ 22.0- 23.8] So here's what I do instead.
+[ 23.8- 26.8] I find my favorite style image and give it to Claude,
+[ 26.8- 28.2] along with my story.
+[ 28.2- 31.1] Claude uses the Higgs Field MCP to generate
+[ 31.1- 33.0] every image in that style.
+[ 33.0- 35.4] Then I turn on one custom skill,
+[ 35.4- 37.5] and this is where it gets crazy.
+[ 37.5- 40.7] Claude takes each picture apart piece by piece,
+[ 40.7- 44.1] like a paper puppet, and tells every piece how to move,
+[ 44.1- 45.5] right on my voice.
+[ 45.5- 46.6] Don't like something?
+[ 46.6- 49.1] Say it in plain English and it's fixed.
+[ 49.1- 52.4] Comment skill, and I'll send you the exact one I used.

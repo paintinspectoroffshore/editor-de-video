@@ -1,0 +1,79 @@
+{
+ "slug": "vies-confirmacao",
+ "titulo": "Você só vê o que quer ver",
+ "relacionado": "padroes-mentais",
+ "destaques": "viés confirmação Wason 1960 2 4 6 bolha",
+ "pronuncia": "Wason=Uêison",
+ "falas": [
+  "Por que a gente sempre acha provas de que está certo?",
+  "Em mil novecentos e sessenta, o psicólogo Peter Wason deu aos voluntários a sequência dois, quatro, seis.",
+  "Eles chutavam a regra e só testavam exemplos que confirmavam o chute.",
+  "Poucos tentaram provar que estavam errados, e por isso demoravam a acertar.",
+  "Hoje o feed repete o que você já pensa. Teste a sua ideia tentando derrubá-la."
+ ],
+ "cenas": [
+  {
+   "t": "sempre estou *certo*?",
+   "img": "i0.jpg",
+   "leg": "só acho prova a favor",
+   "gif": "192_rindo_olhar_de_canto",
+   "gt": "eu sabia!",
+   "A": "achamos *provas*",
+   "car": "EU SABIA"
+  },
+  {
+   "t": "o teste de *1960*",
+   "num": {
+    "v": "2, 4, 6"
+   },
+   "nl": "qual é a *regra*?",
+   "gif": "205_confuso_muito_confuso",
+   "gt": "qual é a regra?",
+   "C": "Peter Wason, psicólogo",
+   "cota": "3 números, 1 regra",
+   "ancs": {
+    "num": 0.5,
+    "cota": 0.65,
+    "C": 0.8,
+    "gif": 0.9
+   }
+  },
+  {
+   "t": "só *confirmavam* o chute",
+   "tam": 84,
+   "img": "i2.jpg",
+   "leg": "testando só o que já acha",
+   "gif": "184_rindo_streamer_prendendo_riso",
+   "gt": "8, 10, 12",
+   "B": "exemplos\nque *combinam*",
+   "C": "quase ninguém tenta errar"
+  },
+  {
+   "t": "demoravam a *acertar*",
+   "img": "i3.jpg",
+   "leg": "lupa",
+   "gif": "203_confuso_caranguejo_desorientado",
+   "gt": "cadê a regra?",
+   "A": "só provar errado *resolve*",
+   "car": "DEMORA"
+  },
+  {
+   "t": "tente se *derrubar*",
+   "gif": "166_inteligente_dedo_na_testa_cerebros",
+   "gt": "e se eu errei?",
+   "gw": 340,
+   "B": "tente\n*derrubar*\nsua ideia"
+  }
+ ],
+ "revela": "duvide de *você*",
+ "legenda": "Por que a gente sempre acha provas de que está certo? Em 1960, Peter Wason pediu que voluntários descobrissem a regra da sequência 2, 4, 6. Quase todos só testavam exemplos que confirmavam o próprio chute.\n\nHoje o feed repete o que você já pensa. Teste sua ideia tentando derrubá-la.\n\n#viesdeconfirmacao #psicologia #pensamentocritico #cerebro #curiosidades",
+ "fontes": [
+  "Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. Quarterly Journal of Experimental Psychology.",
+  "Viés de confirmação: Nickerson, Review of General Psychology, 1998."
+ ],
+ "q": {
+  "i0": "hand thumbs up crowd",
+  "i2": "person pointing at whiteboard numbers",
+  "i3": "magnifying glass book"
+ }
+}

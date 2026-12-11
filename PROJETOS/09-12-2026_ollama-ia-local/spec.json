@@ -1,0 +1,141 @@
+{
+ "slug": "ollama-ia-local",
+ "repo": "ollama/ollama",
+ "site": "https://ollama.com",
+ "titulo": "Inteligência artificial no seu PC",
+ "nome": "Ollama",
+ "carimbo": "OFFLINE",
+ "link": "https://github.com/ollama/ollama",
+ "destaques": "Ollama offline modelos 189 mil",
+ "pronuncia": "Ollama=Olama; Llama=Lama; GitHub=Guít rãb",
+ "falas": [
+  "E se a inteligência artificial rodasse no seu computador, sem internet?",
+  "O Ollama baixa modelos de IA abertos e roda tudo na sua máquina.",
+  "Você instala, escolhe um modelo e já pode conversar, sem pagar assinatura.",
+  "É código aberto e tem mais de cento e oitenta e nove mil estrelas no GitHub.",
+  "Qual pergunta você faria sem ninguém olhando? Comenta OLLAMA que eu te envio o link no direct."
+ ],
+ "t": [
+  "IA *sem internet*",
+  "o *Ollama*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "modelos de IA\nna *sua* máquina",
+ "c1": "privado e offline",
+ "passos": [
+  "instalar",
+  "escolher modelo",
+  "conversar"
+ ],
+ "chave": "grátis · offline",
+ "licenca": "MIT · código aberto",
+ "pergunta": "o que você\nperguntaria *offline*?",
+ "chave_cta": "OLLAMA",
+ "revela": "IA *sua*",
+ "m": [
+  "143_medo_gato_desenho_tenso",
+  "189_rindo_bigode_sorriso_de_lado",
+  "176_surpresa_maos_na_boca",
+  "162_interessante_heroi_pensativo"
+ ],
+ "mt": [
+  "sem wifi",
+  "IA no PC?",
+  "funcionou",
+  "perguntas secretas"
+ ],
+ "legenda": "E se a inteligência artificial rodasse no seu computador, sem internet? O Ollama baixa modelos abertos e roda tudo na sua máquina, sem assinatura. Código aberto e mais de 189 mil estrelas no GitHub.\n\nQual pergunta você faria sem ninguém olhando? Comenta OLLAMA que eu te envio o link no direct.\n\n#ollama #ia #opensource #inteligenciaartificial #tecnologia",
+ "estrelas": 189672,
+ "forks": 19488,
+ "ano": "2023",
+ "cenas": [
+  {
+   "t": "IA *sem internet*",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/ollama/ollama",
+   "gif": "143_medo_gato_desenho_tenso",
+   "gt": "sem wifi",
+   "A": "o projeto: *Ollama*",
+   "car": "OFFLINE",
+   "tag": "GitHub · ollama/ollama",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *Ollama*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "189_rindo_bigode_sorriso_de_lado",
+   "gt": "IA no PC?",
+   "B": "modelos de IA\nna *sua* máquina",
+   "C": "privado e offline",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · ollama.com",
+   "passos": [
+    "instalar",
+    "escolher modelo",
+    "conversar"
+   ],
+   "tag": "grátis · offline",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 189672,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "176_surpresa_maos_na_boca",
+   "gt": "funcionou",
+   "B": "MIT\ncódigo aberto",
+   "C": "19.488 forks",
+   "cota": "3 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "162_interessante_heroi_pensativo",
+   "gt": "perguntas secretas",
+   "gw": 330,
+   "B": "o que você\nperguntaria *offline*?",
+   "car": "COMENTA OLLAMA",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

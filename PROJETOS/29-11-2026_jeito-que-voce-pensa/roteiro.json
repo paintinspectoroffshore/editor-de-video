@@ -1,0 +1,1908 @@
+{
+ "titulo": "O obstáculo é o jeito que você pensa (quadro)",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMax": 120,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Kahneman": "Cânemã",
+  "Harvard": "Rárvard",
+  "MIT": "ême ai tí",
+  "Princeton": "Prínston",
+  "James Clear": "Djêimes Clír",
+  "Science": "Sáiens",
+  "ChatGPT": "tchét gê pê tê",
+  "uma IA": "uma i á",
+  "a IA": "a i á"
+ },
+ "destaques": [
+  "obstáculo",
+  "pensa",
+  "teste",
+  "dez",
+  "metade",
+  "cinco",
+  "Nobel",
+  "rápido",
+  "devagar",
+  "automático",
+  "atalho",
+  "preguiça",
+  "47%",
+  "feliz",
+  "confirmação",
+  "prova",
+  "sistemas",
+  "artificial",
+  "bolso",
+  "20%",
+  "meses",
+  "40%",
+  "18%",
+  "muleta",
+  "tutor",
+  "errado",
+  "pensa",
+  "trava"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.18,
+   "r": -1.2
+  },
+  {
+   "t": 0.4,
+   "d": 1.8,
+   "x": 590,
+   "y": 1002,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 3.2,
+   "d": 0.85,
+   "x": 1650,
+   "y": 922,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 6.991,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1022,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 10.067,
+   "d": 0.85,
+   "x": 2710,
+   "y": 922,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 12.661,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1012,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 17.233,
+   "d": 0.75,
+   "x": 2710,
+   "y": 2117,
+   "z": 1.04,
+   "r": 0.7
+  },
+  {
+   "t": 21.267,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2087,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 23.379,
+   "d": 0.85,
+   "x": 1610,
+   "y": 2187,
+   "z": 1.04,
+   "r": -0.7
+  },
+  {
+   "t": 26.326,
+   "d": 0.85,
+   "x": 1690,
+   "y": 2197,
+   "z": 1.04,
+   "r": 0.7
+  },
+  {
+   "t": 29.567,
+   "d": 0.85,
+   "x": 590,
+   "y": 2067,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 33.291,
+   "d": 0.85,
+   "x": 590,
+   "y": 2177,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 37.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 42.359,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.7
+  },
+  {
+   "t": 44.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3212,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 49.381,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3332,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 51.433,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 58.688,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3322,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 63.767,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4397,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 70.433,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4377,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 75.312,
+   "d": 0.85,
+   "x": 1670,
+   "y": 4427,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 78.367,
+   "d": 0.85,
+   "x": 590,
+   "y": 4327,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 82.8,
+   "d": 0.85,
+   "x": 590,
+   "y": 4487,
+   "z": 1.02,
+   "r": -0.6
+  },
+  {
+   "t": 86.86660000000002,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 427,
+   "txt": "o maior obstáculo\nda sua vida",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 560,
+   "y": 992,
+   "src": "pug",
+   "w": 540,
+   "prop": 0.9562,
+   "px": 655,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 1.375,
+   "x": 930,
+   "y": 732,
+   "txt": "sou eu?",
+   "tam": 72,
+   "rabo": "15%",
+   "rot": 4
+  },
+  {
+   "tipo": "foto",
+   "t": 2.025,
+   "x": 890,
+   "y": 1292,
+   "src": "cerebro",
+   "w": 270,
+   "prop": 0.9072,
+   "px": 938,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 2.125,
+   "x": 430,
+   "y": 1292,
+   "txt": "o jeito que\nvocê *pensa*",
+   "centro": true,
+   "tam": 112,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 3.25,
+   "x": 1650,
+   "y": 432,
+   "txt": "teste *rápido*",
+   "centro": true,
+   "tam": 120,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 3.7,
+   "x": 1780,
+   "y": 707,
+   "src": "cheetah",
+   "w": 520,
+   "prop": 2.5751,
+   "px": 1097,
+   "rot": -2
+  },
+  {
+   "tipo": "cota",
+   "t": 4.91,
+   "x": 1250,
+   "y": 942,
+   "x2": 2050,
+   "y2": 942,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 4.91,
+   "x": 1650,
+   "y": 812,
+   "txt": "taco + bola = R$ 1,10",
+   "centro": true,
+   "tam": 82,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 7.291,
+   "x": 1250,
+   "y": 1142,
+   "pts": [
+    [
+     1250,
+     1142
+    ],
+    [
+     1950,
+     1142
+    ]
+   ],
+   "lw": 34,
+   "cor": "#b5803f",
+   "d": 0.4
+  },
+  {
+   "tipo": "ima",
+   "t": 8.685,
+   "x": 2040,
+   "y": 1142,
+   "s": 80,
+   "cor": "#e8e4da"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.291,
+   "x": 1650,
+   "y": 1197,
+   "txt": "taco = bola + R$ 1",
+   "centro": true,
+   "tam": 82,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 9.237,
+   "x": 1650,
+   "y": 1342,
+   "txt": "bola = *?*",
+   "centro": true,
+   "tam": 150,
+   "vel": 16
+  },
+  {
+   "tipo": "texto",
+   "t": 10.366700000000002,
+   "x": 2710,
+   "y": 432,
+   "txt": "10 centavos?",
+   "centro": true,
+   "tam": 130,
+   "vel": 24
+  },
+  {
+   "tipo": "linha",
+   "t": 11.692,
+   "x": 2330,
+   "y": 512,
+   "pts": [
+    [
+     2330,
+     512
+    ],
+    [
+     3090,
+     492
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "foto",
+   "t": 10.616700000000002,
+   "x": 2440,
+   "y": 882,
+   "src": "burro",
+   "w": 300,
+   "prop": 0.5718,
+   "px": 239,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 11.792,
+   "x": 2910,
+   "y": 722,
+   "txt": "eu errei\ntambém",
+   "tam": 66,
+   "rabo": "10%",
+   "rot": 3
+  },
+  {
+   "tipo": "numero",
+   "t": 12.348,
+   "x": 2920,
+   "y": 862,
+   "valor": 50,
+   "pre": "> ",
+   "suf": "%",
+   "tam": 150,
+   "d": 0.6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 13.661,
+   "x": 2920,
+   "y": 1082,
+   "txt": "Harvard",
+   "tam": 48,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.388,
+   "x": 2920,
+   "y": 1177,
+   "txt": "MIT",
+   "tam": 48,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.827,
+   "x": 2920,
+   "y": 1272,
+   "txt": "Princeton",
+   "tam": 48,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 15.634,
+   "x": 2440,
+   "y": 1122,
+   "txt": "errou",
+   "centro": true,
+   "tam": 96,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 16.353,
+   "x": 2710,
+   "y": 1457,
+   "rx": 330,
+   "ry": 95,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 16.253,
+   "x": 2710,
+   "y": 1377,
+   "txt": "R$ 0,05",
+   "centro": true,
+   "tam": 140,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.343,
+   "x": 2710,
+   "y": 1582,
+   "txt": "Frederick, 2005, citado por Kahneman",
+   "tam": 28
+  },
+  {
+   "tipo": "foto",
+   "t": 17.5334,
+   "x": 2430,
+   "y": 1987,
+   "src": "coruja",
+   "w": 420,
+   "prop": 0.9202,
+   "px": 496
+  },
+  {
+   "tipo": "balao",
+   "t": 17.452,
+   "x": 2650,
+   "y": 1707,
+   "txt": "eu li",
+   "tam": 66,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "caixa",
+   "t": 17.7334,
+   "x": 2690,
+   "y": 1807,
+   "w": 430,
+   "h": 560,
+   "cor": "grafite",
+   "hach": "#d9d5ca",
+   "lw": 8,
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 18.634,
+   "x": 2905,
+   "y": 1857,
+   "txt": "*rápido*\ne\ndevagar",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 20.771,
+   "x": 2905,
+   "y": 2257,
+   "txt": "2011",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.171,
+   "x": 2710,
+   "y": 2402,
+   "txt": "Daniel Kahneman",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.021,
+   "x": 2710,
+   "y": 2577,
+   "txt": "Nobel de Economia, 2002",
+   "tam": 52,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 21.3667,
+   "x": 1650,
+   "y": 1572,
+   "txt": "sua mente",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 21.6167,
+   "x": 1650,
+   "y": 1827,
+   "src": "cerebro",
+   "w": 270,
+   "prop": 0.9072,
+   "px": 938
+  },
+  {
+   "tipo": "linha",
+   "t": 22.329,
+   "x": 1590,
+   "y": 1977,
+   "pts": [
+    [
+     1590,
+     1977
+    ],
+    [
+     1400,
+     2077
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "linha",
+   "t": 22.479,
+   "x": 1710,
+   "y": 1977,
+   "pts": [
+    [
+     1710,
+     1977
+    ],
+    [
+     1900,
+     2077
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 23.379,
+   "x": 1390,
+   "y": 2087,
+   "txt": "Sistema 1",
+   "centro": true,
+   "tam": 84,
+   "cor": "vermelho",
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 26.526,
+   "x": 1910,
+   "y": 2087,
+   "txt": "Sistema 2",
+   "centro": true,
+   "tam": 84,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 24.097,
+   "x": 1415,
+   "y": 2317,
+   "src": "cheetah",
+   "w": 400,
+   "prop": 2.5751,
+   "px": 1097,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 24.597,
+   "x": 1410,
+   "y": 2437,
+   "txt": "automático,\natalho",
+   "centro": true,
+   "tam": 62,
+   "vel": 20
+  },
+  {
+   "tipo": "foto",
+   "t": 26.726,
+   "x": 1910,
+   "y": 2357,
+   "src": "preguica",
+   "w": 300,
+   "prop": 0.7672,
+   "px": 323,
+   "rot": 3
+  },
+  {
+   "tipo": "balao",
+   "t": 28.529,
+   "x": 1980,
+   "y": 2617,
+   "txt": "depois\neu penso",
+   "tam": 58,
+   "rabo": "30%",
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 29.5867,
+   "x": 590,
+   "y": 1577,
+   "txt": "aí vem o *problema*",
+   "centro": true,
+   "tam": 96,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 30.0167,
+   "x": 350,
+   "y": 1967,
+   "src": "gatopc",
+   "w": 350,
+   "prop": 0.8013,
+   "px": 742,
+   "rot": -3
+  },
+  {
+   "tipo": "balao",
+   "t": 30.76,
+   "x": 830,
+   "y": 1772,
+   "txt": "e se eu virasse\numa nuvem?",
+   "tam": 50,
+   "rabo": "10%"
+  },
+  {
+   "tipo": "numero",
+   "t": 31.26,
+   "x": 820,
+   "y": 1922,
+   "valor": 47,
+   "suf": "%",
+   "tam": 210,
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 32.479,
+   "x": 820,
+   "y": 2147,
+   "txt": "do tempo acordado",
+   "centro": true,
+   "tam": 58,
+   "vel": 40
+  },
+  {
+   "tipo": "caixa",
+   "t": 31.46,
+   "x": 160,
+   "y": 2267,
+   "w": 404,
+   "h": 90,
+   "hach": "#d9321f",
+   "d": 0.4
+  },
+  {
+   "tipo": "caixa",
+   "t": 31.66,
+   "x": 564,
+   "y": 2267,
+   "w": 456,
+   "h": 90,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 33.291,
+   "x": 362,
+   "y": 2372,
+   "txt": "cabeça longe",
+   "centro": true,
+   "tam": 60,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 33.947,
+   "x": 795,
+   "y": 2372,
+   "txt": "aqui, agora",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.666,
+   "x": 590,
+   "y": 2502,
+   "txt": "Killingsworth e Gilbert, Science, 2010 (46,9%)",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 36.933,
+   "x": 590,
+   "y": 2562,
+   "txt": "= menos *feliz*",
+   "centro": true,
+   "tam": 110,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 37.800000000000004,
+   "x": 590,
+   "y": 2727,
+   "txt": "viés de *confirmação*",
+   "centro": true,
+   "tam": 86,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 38.1,
+   "x": 300,
+   "y": 3042,
+   "src": "cerebro",
+   "w": 300,
+   "prop": 0.9072,
+   "px": 938,
+   "rot": -4
+  },
+  {
+   "tipo": "linha",
+   "t": 39.795,
+   "x": 480,
+   "y": 3042,
+   "pts": [
+    [
+     480,
+     3042
+    ],
+    [
+     640,
+     3042
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "cor": "azul",
+   "d": 0.3
+  },
+  {
+   "tipo": "ima",
+   "t": 39.795,
+   "x": 720,
+   "y": 2932,
+   "s": 60,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 39.865,
+   "x": 840,
+   "y": 2932,
+   "s": 60,
+   "cor": "#b9b6ae"
+  },
+  {
+   "tipo": "ima",
+   "t": 39.935,
+   "x": 960,
+   "y": 2932,
+   "s": 60,
+   "cor": "#b9b6ae"
+  },
+  {
+   "tipo": "ima",
+   "t": 40.005,
+   "x": 720,
+   "y": 3042,
+   "s": 60,
+   "cor": "#b9b6ae"
+  },
+  {
+   "tipo": "ima",
+   "t": 40.075,
+   "x": 840,
+   "y": 3042,
+   "s": 60,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 40.145,
+   "x": 960,
+   "y": 3042,
+   "s": 60,
+   "cor": "#d9321f"
+  },
+  {
+   "tipo": "ima",
+   "t": 40.215,
+   "x": 720,
+   "y": 3152,
+   "s": 60,
+   "cor": "#b9b6ae"
+  },
+  {
+   "tipo": "ima",
+   "t": 40.285000000000004,
+   "x": 840,
+   "y": 3152,
+   "s": 60,
+   "cor": "#b9b6ae"
+  },
+  {
+   "tipo": "ima",
+   "t": 40.355000000000004,
+   "x": 960,
+   "y": 3152,
+   "s": 60,
+   "cor": "#b9b6ae"
+  },
+  {
+   "tipo": "elipse",
+   "t": 40.67,
+   "x": 720,
+   "y": 2932,
+   "rx": 55,
+   "ry": 52,
+   "lw": 7,
+   "d": 0.25
+  },
+  {
+   "tipo": "elipse",
+   "t": 40.82,
+   "x": 840,
+   "y": 3042,
+   "rx": 55,
+   "ry": 52,
+   "lw": 7,
+   "d": 0.25
+  },
+  {
+   "tipo": "elipse",
+   "t": 40.97,
+   "x": 960,
+   "y": 3042,
+   "rx": 55,
+   "ry": 52,
+   "lw": 7,
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 40.67,
+   "x": 825,
+   "y": 3237,
+   "txt": "só o que combina",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "foto",
+   "t": 42.359,
+   "x": 410,
+   "y": 3572,
+   "src": "betty",
+   "w": 540,
+   "prop": 1.2282,
+   "px": 872,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 42.975,
+   "x": 850,
+   "y": 3412,
+   "txt": "eu não consigo",
+   "tam": 62,
+   "rabo": "12%",
+   "rot": 2
+  },
+  {
+   "tipo": "carimbo",
+   "t": 44.216,
+   "x": 890,
+   "y": 3582,
+   "txt": "PROVA 1",
+   "tam": 60,
+   "rot": -6
+  },
+  {
+   "tipo": "carimbo",
+   "t": 44.528,
+   "x": 910,
+   "y": 3712,
+   "txt": "PROVA 2",
+   "tam": 60,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 44.95,
+   "x": 1650,
+   "y": 2727,
+   "txt": "força de vontade?",
+   "centro": true,
+   "tam": 98,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 45.25000000000001,
+   "x": 1390,
+   "y": 3142,
+   "src": "caooculos",
+   "w": 350,
+   "prop": 0.641,
+   "px": 391
+  },
+  {
+   "tipo": "balao",
+   "t": 45.588,
+   "x": 1880,
+   "y": 2932,
+   "txt": "eu me garanto",
+   "tam": 58,
+   "rabo": "10%",
+   "rot": 3
+  },
+  {
+   "tipo": "linha",
+   "t": 46.568,
+   "x": 1210,
+   "y": 2792,
+   "pts": [
+    [
+     1210,
+     2792
+    ],
+    [
+     2090,
+     2777
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 11,
+   "d": 0.25
+  },
+  {
+   "tipo": "cartao",
+   "t": 47.454,
+   "x": 1900,
+   "y": 3172,
+   "w": 440,
+   "pad": 30,
+   "tam": 32,
+   "titulo": "Hábitos Atômicos",
+   "ct": "vermelho",
+   "rot": 3,
+   "linhas": [
+    "James Clear, 2018"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 49.712,
+   "x": 1230,
+   "y": 3452,
+   "pts": [
+    [
+     1230,
+     3452
+    ],
+    [
+     1440,
+     3452
+    ],
+    [
+     1440,
+     3522
+    ]
+   ],
+   "lw": 9,
+   "d": 0.2
+  },
+  {
+   "tipo": "linha",
+   "t": 49.842000000000006,
+   "x": 1440,
+   "y": 3522,
+   "pts": [
+    [
+     1440,
+     3522
+    ],
+    [
+     1650,
+     3522
+    ],
+    [
+     1650,
+     3592
+    ]
+   ],
+   "lw": 9,
+   "d": 0.2
+  },
+  {
+   "tipo": "linha",
+   "t": 49.972,
+   "x": 1650,
+   "y": 3592,
+   "pts": [
+    [
+     1650,
+     3592
+    ],
+    [
+     1860,
+     3592
+    ],
+    [
+     1860,
+     3662
+    ]
+   ],
+   "lw": 9,
+   "d": 0.2
+  },
+  {
+   "tipo": "linha",
+   "t": 50.102000000000004,
+   "x": 1860,
+   "y": 3662,
+   "pts": [
+    [
+     1860,
+     3662
+    ],
+    [
+     2070,
+     3662
+    ],
+    [
+     2070,
+     3732
+    ]
+   ],
+   "lw": 9,
+   "d": 0.2
+  },
+  {
+   "tipo": "foto",
+   "t": 49.712,
+   "x": 1330,
+   "y": 3377,
+   "src": "homem3g",
+   "w": 56,
+   "prop": 0.359,
+   "px": 382
+  },
+  {
+   "tipo": "texto",
+   "t": 49.512,
+   "x": 1500,
+   "y": 3372,
+   "txt": "metas",
+   "centro": true,
+   "tam": 66
+  },
+  {
+   "tipo": "texto",
+   "t": 50.668,
+   "x": 1460,
+   "y": 3752,
+   "txt": "seus *sistemas*",
+   "centro": true,
+   "tam": 90,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 51.533300000000004,
+   "x": 2710,
+   "y": 2722,
+   "txt": "Sistema 2 *de bolso*",
+   "centro": true,
+   "tam": 92,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 51.8333,
+   "x": 2420,
+   "y": 3082,
+   "src": "nao",
+   "w": 290,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 52.808,
+   "x": 2420,
+   "y": 3367,
+   "txt": "IA",
+   "tam": 64,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "foto",
+   "t": 55.235,
+   "x": 2920,
+   "y": 3132,
+   "src": "macaco",
+   "w": 440,
+   "prop": 1.3029,
+   "px": 800,
+   "rot": 1,
+   "esp": true
+  },
+  {
+   "tipo": "balao",
+   "t": 57.11,
+   "x": 2910,
+   "y": 2887,
+   "txt": "a Terra é plana",
+   "tam": 50,
+   "rabo": "55%"
+  },
+  {
+   "tipo": "balao",
+   "t": 58.048,
+   "x": 2680,
+   "y": 3302,
+   "txt": "olha estes dados",
+   "tam": 46,
+   "rabo": "4%",
+   "rot": 2
+  },
+  {
+   "tipo": "numero",
+   "t": 59.156,
+   "x": 2910,
+   "y": 3382,
+   "valor": 20,
+   "pre": "−",
+   "suf": "%",
+   "tam": 190,
+   "de": 0,
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 59.938,
+   "x": 2910,
+   "y": 3582,
+   "txt": "de crença em\nconspiração",
+   "centro": true,
+   "tam": 70,
+   "vel": 34
+  },
+  {
+   "tipo": "cota",
+   "t": 62.372,
+   "x": 2270,
+   "y": 3622,
+   "x2": 2650,
+   "y2": 3622,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 63.06,
+   "x": 2460,
+   "y": 3647,
+   "txt": "2 meses\nou mais",
+   "centro": true,
+   "tam": 76,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 62.372,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Costello, Pennycook e Rand, Science, 2024",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 63.866600000000005,
+   "x": 2710,
+   "y": 3872,
+   "txt": "escrever com IA",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 64.1666,
+   "x": 2430,
+   "y": 4237,
+   "src": "robo",
+   "w": 310,
+   "prop": 0.6245,
+   "px": 687,
+   "rot": -3
+  },
+  {
+   "tipo": "numero",
+   "t": 66.947,
+   "x": 2910,
+   "y": 4037,
+   "valor": 40,
+   "suf": "%",
+   "tam": 210,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 68.041,
+   "x": 2910,
+   "y": 4262,
+   "txt": "mais rápido",
+   "centro": true,
+   "tam": 80,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 68.854,
+   "x": 2910,
+   "y": 4377,
+   "valor": 18,
+   "suf": "%",
+   "tam": 210,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 69.885,
+   "x": 2910,
+   "y": 4602,
+   "txt": "mais qualidade",
+   "centro": true,
+   "tam": 72,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 66.635,
+   "x": 2650,
+   "y": 4817,
+   "src": "cheetah",
+   "w": 560,
+   "prop": 2.5751,
+   "px": 1097,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 64.173,
+   "x": 2650,
+   "y": 4987,
+   "txt": "Noy e Zhang, MIT, Science, 2023",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 70.4833,
+   "x": 1650,
+   "y": 3867,
+   "txt": "mas *cuidado*",
+   "centro": true,
+   "tam": 130,
+   "vel": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 70.83330000000001,
+   "x": 1650,
+   "y": 4037,
+   "pts": [
+    [
+     1650,
+     4037
+    ],
+    [
+     1650,
+     4857
+    ]
+   ],
+   "cor": "cinza",
+   "dash": true,
+   "lw": 5,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 72.793,
+   "x": 1390,
+   "y": 4047,
+   "txt": "muleta",
+   "centro": true,
+   "tam": 108,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "foto",
+   "t": 71.449,
+   "x": 1390,
+   "y": 4367,
+   "src": "preguica",
+   "w": 330,
+   "prop": 0.7672,
+   "px": 323,
+   "rot": -3
+  },
+  {
+   "tipo": "balao",
+   "t": 71.824,
+   "x": 1400,
+   "y": 4637,
+   "txt": "faz pra mim",
+   "tam": 54,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 73.741,
+   "x": 1390,
+   "y": 4787,
+   "txt": "PIOR",
+   "tam": 100,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 76.312,
+   "x": 1910,
+   "y": 4047,
+   "txt": "tutor",
+   "centro": true,
+   "tam": 108,
+   "cor": "azul"
+  },
+  {
+   "tipo": "foto",
+   "t": 75.562,
+   "x": 1910,
+   "y": 4367,
+   "src": "coruja",
+   "w": 330,
+   "prop": 0.9202,
+   "px": 496,
+   "esp": true
+  },
+  {
+   "tipo": "balao",
+   "t": 76.612,
+   "x": 1920,
+   "y": 4637,
+   "txt": "me explica",
+   "tam": 54,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 77.68,
+   "x": 1910,
+   "y": 4787,
+   "txt": "OK",
+   "tam": 100,
+   "rot": 6,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 74.168,
+   "x": 1650,
+   "y": 4967,
+   "txt": "Bastani e outros, PNAS, 2025",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 78.4666,
+   "x": 590,
+   "y": 3867,
+   "txt": "troca a *pergunta*",
+   "centro": true,
+   "tam": 98,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 78.76660000000001,
+   "x": 270,
+   "y": 4257,
+   "src": "nao",
+   "w": 230,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 80.296,
+   "x": 760,
+   "y": 4087,
+   "txt": "faz pra mim",
+   "tam": 70,
+   "risca": 81.06,
+   "rot": -2
+  },
+  {
+   "tipo": "linha",
+   "t": 81.06,
+   "x": 760,
+   "y": 4167,
+   "pts": [
+    [
+     760,
+     4167
+    ],
+    [
+     760,
+     4257
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.25
+  },
+  {
+   "tipo": "balao",
+   "t": 81.39,
+   "x": 760,
+   "y": 4367,
+   "txt": "onde meu raciocínio\nestá errado?",
+   "tam": 64,
+   "rabo": "8%",
+   "rot": 1
+  },
+  {
+   "tipo": "foto",
+   "t": 82.925,
+   "x": 290,
+   "y": 4737,
+   "src": "caooculos",
+   "w": 260,
+   "prop": 0.641,
+   "px": 391,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 85.458,
+   "x": 760,
+   "y": 4577,
+   "txt": "te mostra\ncomo você\n*pensa*",
+   "centro": true,
+   "tam": 120,
+   "vel": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 86.96660000000001,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "qual *pensamento* te trava?",
+   "centro": true,
+   "tam": 220,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "E se o maior obstáculo da sua vida for o jeito que você pensa?",
+   "blocos": [],
+   "duracao": 3.2
+  },
+  {
+   "fala": "Faz um teste rápido comigo. Um taco e uma bola custam um real e dez. O taco custa um real a mais que a bola. Quanto custa a bola?",
+   "blocos": [],
+   "duracao": 6.8667
+  },
+  {
+   "fala": "Se você pensou dez centavos, relaxa: mais da metade dos alunos de Harvard, MIT e Princeton também errou. São cinco centavos.",
+   "blocos": [],
+   "duracao": 7.1667
+  },
+  {
+   "fala": "Quem conta isso é Daniel Kahneman, Nobel de Economia, no livro Rápido e Devagar.",
+   "blocos": [],
+   "duracao": 4.0333
+  },
+  {
+   "fala": "Ele divide a mente em dois sistemas. O Sistema 1 é rápido, automático e adora um atalho. O Sistema 2 pensa de verdade, mas tem uma preguiça danada.",
+   "blocos": [],
+   "duracao": 8.3
+  },
+  {
+   "fala": "Aí vem o problema. A gente passa 47% do tempo acordado com a cabeça em outro lugar, segundo um estudo de Harvard. E isso costuma deixar a gente menos feliz.",
+   "blocos": [],
+   "duracao": 8.1333
+  },
+  {
+   "fala": "Soma o viés de confirmação: seu cérebro procura só o que combina com o que você já acredita. Você pensa: eu não consigo. E ele sai atrás de prova.",
+   "blocos": [],
+   "duracao": 7.2
+  },
+  {
+   "fala": "Então é só ter força de vontade? Nem tanto. James Clear, em Hábitos Atômicos, diz que a gente cai ao nível dos nossos sistemas.",
+   "blocos": [],
+   "duracao": 6.5333
+  },
+  {
+   "fala": "E é aí que entra a inteligência artificial, como um Sistema 2 de bolso. Em 2024, na revista Science, conversar com uma IA reduziu em 20% a crença das pessoas em teorias da conspiração. E o efeito durou pelo menos dois meses.",
+   "blocos": [],
+   "duracao": 12.3333
+  },
+  {
+   "fala": "Em outro estudo, quem usou ChatGPT pra escrever terminou 40% mais rápido, e com 18% mais qualidade.",
+   "blocos": [],
+   "duracao": 6.6667
+  },
+  {
+   "fala": "Mas cuidado. Alunos que usaram a IA como muleta foram pior na prova quando ela sumiu. Com uma IA que age como tutor, o prejuízo quase desapareceu.",
+   "blocos": [],
+   "duracao": 7.9333
+  },
+  {
+   "fala": "Então troca a pergunta. Em vez de: faz pra mim, pede: onde meu raciocínio está errado?",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "A tecnologia não precisa pensar por você. Ela pode te mostrar como você pensa.",
+   "blocos": [],
+   "duracao": 4.1667
+  },
+  {
+   "fala": "E você, qual pensamento te trava hoje? Comenta aqui e segue o @well.free.",
+   "blocos": [],
+   "duracao": 5.5333
+  }
+ ],
+ "sons": [
+  {
+   "t": 1.475,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 2.245,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.92,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.837,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.892,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 13.881,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.608,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.047,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.563,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.753,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.552,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 19.241,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.837,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 24.317,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.946,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.629,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 30.237,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.86,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 34.886,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.32,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.579,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.075,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 44.296,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 44.608,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 45.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.688,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 49.932,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.053,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 53.028,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 55.455,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 57.21,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 58.148,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 62.592,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 64.387,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 66.855,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 64.393,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 71.669,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 71.924,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 73.821,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 75.782,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 76.712,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 77.76,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 74.388,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 78.987,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 80.516,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 81.49,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 83.145,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 89.576
+}

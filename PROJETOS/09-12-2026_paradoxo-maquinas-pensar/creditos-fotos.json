@@ -1,0 +1,62 @@
+{
+ "robo": {
+  "titulo": "Toyota Robot at Toyota Kaikan.jpg",
+  "autor": "?",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Robot_at_Toyota_Kaikan.jpg"
+ },
+ "cerebro": {
+  "titulo": "Human brain midsagittal cut.JPG",
+  "autor": "John A Beal, PhD (LSU Health Shreveport)",
+  "licenca": "BY 2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Human_brain_midsagittal_cut.JPG"
+ },
+ "celular": {
+  "titulo": "Smartphone-mobile-hand-technology-internet-finger.jpg",
+  "autor": "Unknown authorUnknown author",
+  "licenca": "cc0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Smartphone-mobile-hand-technology-internet-finger.jpg"
+ },
+ "mae": {
+  "titulo": "Woman talking on phone in a modern indoor space closeup.jpg",
+  "autor": "Shixart1985",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Woman_talking_on_phone_in_a_modern_indoor_space_closeup.jpg"
+ },
+ "busca": {
+  "titulo": "Aerial view of a man using computer laptop on wooden table",
+  "autor": "Rawpixel Ltd",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/147875007@N03/26666495377"
+ },
+ "gps": {
+  "titulo": "2011 Jaguar XJ Supersport - Flickr - NRMA New Cars (9).jpg",
+  "autor": "NRMA Motoring and Services from Sydney, Australia",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2011_Jaguar_XJ_Supersport_-_Flickr_-_NRMA_New_Cars_(9).jpg"
+ },
+ "halteres": {
+  "titulo": "Gym-dynamic-gradient.png",
+  "autor": "Vijay Verma",
+  "licenca": "cc0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gym-dynamic-gradient.png"
+ },
+ "calculadora": {
+  "titulo": "Citizen SLD-100NR calculator.jpg",
+  "autor": "LoMit",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Citizen_SLD-100NR_calculator.jpg"
+ },
+ "relogio": {
+  "titulo": "East Slovak Museum in Kosice - Lehrner Kassan exhibition - travel alarm clock",
+  "autor": "ZemplinTemplar",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:East_Slovak_Museum_in_Ko%C5%A1ice_-_%27Lehrner_Kass%C3%A1n%27_temporary_exhibition_-_Travel_alarm_clock_by_Lehrner_from_1825_(01).jpg"
+ },
+ "pensador": {
+  "titulo": "Jardin du Musee Rodin Paris Le Penseur 20050402 (02).jpg",
+  "autor": "Satyakamk",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jardin_du_Musee_Rodin_Paris_Le_Penseur_20050402_(02).jpg"
+ }
+}

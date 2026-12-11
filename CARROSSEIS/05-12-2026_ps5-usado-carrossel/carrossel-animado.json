@@ -1,0 +1,388 @@
+{
+ "composicao": "CarrosselQuadro",
+ "paginas": [
+  {
+   "dur": 9,
+   "layout": "estrela",
+   "inicio": 0.7,
+   "passo": 0.8,
+   "kicker": "PS5 USADO · GUIA COMPLETO",
+   "titulo": "Pagou o PS5 e veio *fubá*",
+   "sub": "O guia pra não cair. *Salva antes de comprar.*",
+   "fonte": "TecMundo, 08/01/2026",
+   "nos": [
+    {
+     "txt": "Caso real",
+     "sub": "comprou pela internet,\nrecebeu fubá",
+     "tag": "NOTÍCIA",
+     "fala": "Comprou um PS5 e recebeu *fubá*.",
+     "ico": "Newspaper"
+    },
+    {
+     "ico": "Gamepad2",
+     "txt": "Os modelos",
+     "sub": "qual vale a pena",
+     "fala": "Qual *modelo* comprar."
+    },
+    {
+     "ico": "TrendingUp",
+     "txt": "Efeito GTA 6",
+     "sub": "procura e preço",
+     "fala": "O que o *GTA 6* mudou."
+    },
+    {
+     "ico": "ClipboardCheck",
+     "txt": "5 testes",
+     "sub": "na frente\ndo vendedor",
+     "cor": "vermelho",
+     "fala": "Os *5 testes* na hora."
+    },
+    {
+     "ico": "ShieldAlert",
+     "txt": "Golpes",
+     "sub": "os mais comuns",
+     "fala": "E os *golpes* mais comuns."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "149_susto_policial_e_esqueletos",
+     "x": 540,
+     "y": 1010,
+     "w": 250,
+     "t": 5.0,
+     "rot": -2,
+     "leg": "abrindo a caixa",
+     "gw": 360,
+     "gh": 360,
+     "n": 9,
+     "cols": 3,
+     "fps": 12
+    }
+   ],
+   "legendas": [
+    {
+     "t": 6.0,
+     "txt": "Arrasta que é *rápido*."
+    }
+   ],
+   "area": [
+    390,
+    880
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "OS MODELOS",
+   "titulo": "Qual *PS5* comprar?",
+   "sub": "O que muda: *armazenamento e leitor de disco.*",
+   "fonte": "Sony · Hardware.com.br, 18/01/2024 · Canaltech, 03/04/2024 · Hardware.com.br, 26/09/2024",
+   "nos": [
+    {
+     "img": "ps5_fat.png",
+     "txt": "Original (2020)",
+     "sub": "825 GB · com leitor",
+     "fala": "O *original* tem 825 GB."
+    },
+    {
+     "img": "ps5_digital.png",
+     "txt": "Digital",
+     "sub": "825 GB · sem leitor\nsó jogo baixado",
+     "fala": "O *Digital* não lê disco."
+    },
+    {
+     "ico": "Disc",
+     "num": "1 TB",
+     "txt": "Slim (2023)",
+     "sub": "leitor destacável:\nà parte por R$ 699,90",
+     "cor": "vermelho",
+     "fala": "O *Slim* tem 1 TB e leitor destacável."
+    },
+    {
+     "img": "ps5_pro.jpg",
+     "txt": "Pro (2024)",
+     "sub": "2 TB · sem leitor\nroda mais bonito",
+     "fala": "O *Pro* tem 2 TB e vem sem leitor."
+    }
+   ],
+   "notas": [
+    {
+     "x": 540,
+     "y": 1090,
+     "txt": "Slim novo pode vir com 825 GB:\nconfira em Configurações",
+     "t": 5.4,
+     "tam": 34,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    980
+   ],
+   "inicio": 0.6,
+   "passo": 0.7,
+   "kicker": "PREÇO E EFEITO GTA 6",
+   "titulo": "Novo, usado e *isca*",
+   "sub": "GTA 6 saiu em 19/11/2026 *só pra console*.",
+   "fonte": "Olhar Digital, 27/03 e 05/12/2026 · Hardware.com.br, 24/11/2026 · anúncios OLX, dez/2026 (preço pedido)",
+   "nos": [
+    {
+     "ico": "Store",
+     "num": "5.099",
+     "txt": "reais: PS5 com leitor, novo",
+     "sub": "preço sugerido",
+     "fala": "Novo: *R$ 5.099,90*."
+    },
+    {
+     "ico": "Crown",
+     "num": "7.499",
+     "txt": "reais: PS5 Pro, novo",
+     "sub": "preço sugerido",
+     "fala": "O *Pro*: R$ 7.499,90."
+    },
+    {
+     "ico": "Tag",
+     "num": "~3.500",
+     "txt": "reais: Slim usado na OLX",
+     "sub": "anúncios de R$ 3.350 a 3.600",
+     "cor": "grafite",
+     "fala": "Usado: *uns 3,5 mil*."
+    },
+    {
+     "ico": "TrendingUp",
+     "num": "6x",
+     "txt": "vendas de consoles",
+     "sub": "na KaBuM! após o GTA 6",
+     "fala": "E a procura *disparou*."
+    },
+    {
+     "ico": "Fish",
+     "num": "350",
+     "txt": "reais: PS5 anunciado",
+     "sub": "não é promoção:\né isca",
+     "cor": "vermelho",
+     "fala": "PS5 a R$ 350? *Isca.*"
+    }
+   ],
+   "gifs": [
+    {
+     "src": "007_reacao_olhar_desconfiado",
+     "x": 800,
+     "y": 1010,
+     "w": 230,
+     "t": 6.0,
+     "rot": 2,
+     "leg": "R$ 350? sei...",
+     "gw": 380,
+     "gh": 377,
+     "n": 36,
+     "cols": 6,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "dur": 11,
+   "layout": "cobra",
+   "cols": 2,
+   "area": [
+    390,
+    1000
+   ],
+   "inicio": 0.6,
+   "passo": 0.9,
+   "circuito": true,
+   "kicker": "NA HORA DA COMPRA",
+   "titulo": "Os *5 testes*",
+   "sub": "Tudo na frente do vendedor, *antes de pagar*.",
+   "fonte": "Canaltech, 12/10/2025 · PlayStation Brasil (suporte)",
+   "nos": [
+    {
+     "ico": "Barcode",
+     "txt": "1. Etiqueta",
+     "sub": "modelo CFI e nº de série\n= caixa = nota fiscal",
+     "fala": "*Etiqueta* bate com a caixa e a nota."
+    },
+    {
+     "ico": "Thermometer",
+     "txt": "2. 15 min de jogo",
+     "sub": "barulho de turbina\nou desligou? tchau",
+     "fala": "*15 minutos* de jogo pesado."
+    },
+    {
+     "ico": "Gamepad2",
+     "txt": "3. Controle",
+     "sub": "drift, gatilhos,\nvibração e touch",
+     "fala": "Controle sem *drift*."
+    },
+    {
+     "ico": "LogIn",
+     "txt": "4. Sua conta",
+     "sub": "entre e abra a PS Store:\nbanido não entra",
+     "cor": "vermelho",
+     "fala": "Abra a *PS Store* na sua conta."
+    },
+    {
+     "ico": "ShieldCheck",
+     "txt": "5. Plataforma",
+     "sub": "pague só dentro\ndo site ou app",
+     "fala": "Pague só na *plataforma*."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "134_medo_cachorro_no_escuro",
+     "x": 800,
+     "y": 1040,
+     "w": 220,
+     "t": 6.5,
+     "rot": 2,
+     "leg": "barulho de turbina",
+     "gw": 380,
+     "gh": 380,
+     "n": 3,
+     "cols": 2,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    1000
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "FIQUE ESPERTO",
+   "titulo": "Os *golpes* mais comuns",
+   "sub": "Viu um desses? *Sai fora.*",
+   "fonte": "Hardware.com.br, 20/10 e 24/11/2026 · TecMundo · Canaltech, 12/10/2025",
+   "nos": [
+    {
+     "ico": "Banknote",
+     "txt": "Pix adiantado",
+     "sub": "“manda R$ 50\npro combustível”",
+     "fala": "*Pix adiantado* pro frete."
+    },
+    {
+     "ico": "Link",
+     "txt": "Link falso",
+     "sub": "anuncios-olx.site\n(oficial: olx.com.br)",
+     "cor": "vermelho",
+     "fala": "Link *falso* com olx no nome."
+    },
+    {
+     "ico": "Package",
+     "txt": "Caixa trocada",
+     "sub": "fubá, azeite,\ngarrafa d’água",
+     "fala": "Caixa com *fubá* dentro."
+    },
+    {
+     "ico": "UserX",
+     "txt": "Conta do vendedor",
+     "sub": "ele recupera a conta\ne os jogos somem",
+     "fala": "Conta do *vendedor* no console."
+    },
+    {
+     "ico": "Ban",
+     "txt": "Console banido",
+     "sub": "não entra na PSN\nnem na PS Store",
+     "cor": "grafite",
+     "fala": "Console *banido*."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "011_reacao_dedo_negando_neon",
+     "x": 800,
+     "y": 1040,
+     "w": 240,
+     "t": 5.8,
+     "rot": -2,
+     "leg": "nem pensar",
+     "gw": 380,
+     "gh": 214,
+     "n": 19,
+     "cols": 4,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "cobra",
+   "cols": 2,
+   "area": [
+    390,
+    960
+   ],
+   "inicio": 0.6,
+   "passo": 0.9,
+   "circuito": true,
+   "kicker": "ANTES DE PAGAR",
+   "titulo": "Fechou? *Confere isso*",
+   "sub": "E se cair: *aja na hora.*",
+   "fonte": "Sony Brasil (garantia e desativar console) · Canaltech",
+   "seguir": 8.2,
+   "nos": [
+    {
+     "ico": "PackageOpen",
+     "txt": "Abra a caixa",
+     "sub": "na frente do vendedor",
+     "fala": "Abra a *caixa* ali mesmo."
+    },
+    {
+     "ico": "MonitorX",
+     "txt": "Desativar console",
+     "sub": "peça pro vendedor\ntirar a conta dele",
+     "fala": "Peça pra *desativar* a conta dele."
+    },
+    {
+     "ico": "FileText",
+     "txt": "Garantia Sony",
+     "sub": "12 meses, do 1º dono:\nnão passa pra você",
+     "cor": "vermelho",
+     "fala": "Garantia *não* passa pra você."
+    },
+    {
+     "ico": "Landmark",
+     "txt": "Caiu?",
+     "sub": "MED no banco na hora\n+ boletim de ocorrência",
+     "fala": "Caiu? *MED* no banco e BO."
+    }
+   ],
+   "carimbos": [
+    {
+     "x": 300,
+     "y": 1040,
+     "txt": "SEM GOLPE ✓",
+     "t": 4.6,
+     "rot": -8,
+     "tam": 44
+    }
+   ],
+   "legendas": [
+    {
+     "t": 6.5,
+     "txt": "*Salva* e manda pro amigo que vai comprar."
+    },
+    {
+     "t": 8.2,
+     "txt": "Segue o *@well.free* pra mais."
+    }
+   ]
+  }
+ ]
+}

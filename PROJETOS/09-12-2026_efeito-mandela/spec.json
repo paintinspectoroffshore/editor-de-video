@@ -1,0 +1,79 @@
+{
+ "slug": "efeito-mandela",
+ "titulo": "Memórias que nunca aconteceram",
+ "relacionado": "consciencia-universo",
+ "destaques": "efeito Mandela memória falsa 2009 Broome",
+ "pronuncia": "Mandela=Mandéla; Broome=Brum",
+ "falas": [
+  "Você jura que lembra de algo que nunca aconteceu?",
+  "A blogueira Fiona Broome batizou isso de efeito Mandela, em dois mil e nove.",
+  "Muita gente lembrava, com certeza, do Mandela morrendo na prisão, nos anos oitenta.",
+  "Mas ele saiu em mil novecentos e noventa, virou presidente e morreu em dois mil e treze.",
+  "A explicação é simples: a memória não grava vídeo, ela reconstrói a cada vez."
+ ],
+ "cenas": [
+  {
+   "t": "lembra *errado*?",
+   "img": "i0.jpg",
+   "leg": "memória",
+   "gif": "022_reacao_piscando_sem_entender",
+   "gt": "eu juro que era",
+   "A": "certeza de algo *falso*",
+   "car": "JURO"
+  },
+  {
+   "t": "efeito *Mandela*",
+   "num": {
+    "v": 2009
+   },
+   "nl": "nome criado por Fiona Broome",
+   "gif": "181_surpresa_cachorro_olhando_celular",
+   "gt": "li no blog",
+   "C": "memória *coletiva* falsa",
+   "cota": "muita gente com a mesma falha",
+   "ancs": {
+    "num": 0.45,
+    "cota": 0.6,
+    "C": 0.7,
+    "gif": 0.85
+   }
+  },
+  {
+   "t": "morreu na prisão?",
+   "tam": 88,
+   "img": "i2.jpg",
+   "leg": "Nelson Mandela",
+   "gif": "135_medo_caveira_encarando",
+   "gt": "anos 80 (falso)",
+   "B": "memória\n*falsa*",
+   "C": "muita gente lembrava"
+  },
+  {
+   "t": "saiu em *1990*",
+   "img": "i3.jpg",
+   "leg": "presidente em 1994",
+   "gif": "220_comemoracao_grupo_comemorando",
+   "gt": "liberdade!",
+   "A": "presidente em *1994*",
+   "car": "1990"
+  },
+  {
+   "t": "memória *reconstrói*",
+   "gif": "173_inteligente_cerebro_um_por_cento",
+   "gt": "salvando de novo",
+   "gw": 340,
+   "B": "não grava\nvídeo,\n*reconstrói*"
+  }
+ ],
+ "revela": "lembrar é *recriar*",
+ "legenda": "Você jura que lembra de algo que nunca aconteceu? O efeito Mandela, nome dado por Fiona Broome em 2009, mostra que muita gente guarda a mesma memória falsa: Mandela não morreu na prisão, saiu em 1990 e morreu em 2013.\n\nA memória não grava vídeo: ela reconstrói a cada vez.\n\n#efeitomandela #memoria #psicologia #curiosidades #cerebro",
+ "fontes": [
+  "Fiona Broome criou o termo em 2009; Mandela libertado em 11/02/1990, presidente em 1994, morreu em 05/12/2013: Britannica e BBC.",
+  "Memória reconstrutiva: Elizabeth Loftus, pesquisas sobre memória falsa; Olhar Digital."
+ ],
+ "q": {
+  "i0": "brain memory illustration",
+  "i2": "Nelson Mandela portrait",
+  "i3": "Nelson Mandela president 1994"
+ }
+}

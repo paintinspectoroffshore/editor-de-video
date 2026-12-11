@@ -1,0 +1,141 @@
+{
+ "slug": "open-webui-chat-local",
+ "repo": "open-webui/open-webui",
+ "site": "https://openwebui.com",
+ "titulo": "Seu ChatGPT, só seu",
+ "nome": "Open WebUI",
+ "carimbo": "SEU CHAT",
+ "link": "https://github.com/open-webui/open-webui",
+ "destaques": "Open WebUI ChatGPT local 160 mil",
+ "pronuncia": "Open WebUI=Ópen Ueb iú ai; ChatGPT=Chat Gê Pê Tê; Ollama=Olama; GitHub=Guít rãb",
+ "falas": [
+  "Um chat igual ao ChatGPT, rodando no seu computador.",
+  "O Open WebUI é uma interface de conversa para inteligência artificial que fica com você.",
+  "Você conecta um modelo, como o Ollama, e conversa sem mandar nada pra fora.",
+  "Tem mais de cento e sessenta mil estrelas no GitHub.",
+  "O que você nunca perguntaria na nuvem? Comenta OPENWEBUI que eu te envio o link no direct."
+ ],
+ "t": [
+  "um *chat* só seu",
+  "o *Open WebUI*",
+  "como *funciona*",
+  "*160 mil* fãs",
+  "e você?"
+ ],
+ "serve": "chat de IA\nna *sua* casa",
+ "c1": "funciona offline",
+ "passos": [
+  "instalar",
+  "conectar modelo",
+  "conversar"
+ ],
+ "chave": "grátis · autohospedado",
+ "licenca": "interface aberta",
+ "pergunta": "o que você não\nperguntaria na *nuvem*?",
+ "chave_cta": "OPENWEBUI",
+ "revela": "chat *seu*",
+ "m": [
+  "110_engracado_menina_olhar_de_lado",
+  "192_rindo_olhar_de_canto",
+  "039_desenho_rapaz_com_caveiras",
+  "205_confuso_muito_confuso"
+ ],
+ "mt": [
+  "mandei pra nuvem?",
+  "sério isso",
+  "dados seguros",
+  "qual pergunta?"
+ ],
+ "legenda": "Um chat igual ao ChatGPT, mas rodando no seu computador. O Open WebUI conecta modelos como o Ollama e mantém as conversas com você. Grátis e com mais de 160 mil estrelas no GitHub.\n\nO que você nunca perguntaria na nuvem? Comenta OPENWEBUI que eu te envio o link no direct.\n\n#openwebui #ia #opensource #privacidade #tecnologia",
+ "estrelas": 160585,
+ "forks": 23296,
+ "ano": "2023",
+ "cenas": [
+  {
+   "t": "um *chat* só seu",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/open-webui/open-webui",
+   "gif": "110_engracado_menina_olhar_de_lado",
+   "gt": "mandei pra nuvem?",
+   "A": "o projeto: *Open WebUI*",
+   "car": "SEU CHAT",
+   "tag": "GitHub · open-webui/open-webui",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *Open WebUI*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "192_rindo_olhar_de_canto",
+   "gt": "sério isso",
+   "B": "chat de IA\nna *sua* casa",
+   "C": "funciona offline",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · openwebui.com",
+   "passos": [
+    "instalar",
+    "conectar modelo",
+    "conversar"
+   ],
+   "tag": "grátis · autohospedado",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "*160 mil* fãs",
+   "tam": 96,
+   "num": {
+    "v": 160585,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "039_desenho_rapaz_com_caveiras",
+   "gt": "dados seguros",
+   "B": "interface aberta",
+   "C": "23.296 forks",
+   "cota": "3 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "205_confuso_muito_confuso",
+   "gt": "qual pergunta?",
+   "gw": 330,
+   "B": "o que você não\nperguntaria na *nuvem*?",
+   "car": "COMENTA OPENWEBUI",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "slug": "penpot-design",
+ "repo": "penpot/penpot",
+ "site": "https://penpot.app",
+ "titulo": "O Figma aberto",
+ "nome": "Penpot",
+ "carimbo": "ABERTO",
+ "link": "https://github.com/penpot/penpot",
+ "destaques": "Penpot design Figma aberto 63 mil",
+ "pronuncia": "Penpot=Pênpot; Figma=Fígma; SVG=ésse vê gê; GitHub=Guít rãb",
+ "falas": [
+  "Quer desenhar telas e protótipos sem pagar licença de design?",
+  "O Penpot é uma plataforma de design aberta, que roda no navegador.",
+  "Você desenha, monta o protótipo e entrega o código para quem programa.",
+  "É código aberto e tem mais de sessenta e três mil estrelas no GitHub.",
+  "Que tela você desenharia primeiro? Comenta PENPOT que eu te envio o link no direct."
+ ],
+ "t": [
+  "o *Figma* aberto",
+  "o *Penpot*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "design e protótipo\nno *navegador*",
+ "c1": "designer e dev juntos",
+ "passos": [
+  "desenhar telas",
+  "montar protótipo",
+  "entregar código"
+ ],
+ "chave": "grátis · no navegador",
+ "licenca": "MPL · código aberto",
+ "pergunta": "que tela você\ndesenharia *primeiro*?",
+ "chave_cta": "PENPOT",
+ "revela": "design *livre*",
+ "m": [
+  "119_engracado_streamer_sorriso_torto",
+  "214_vergonha_bicho_roxo_facepalm",
+  "110_engracado_menina_olhar_de_lado",
+  "185_rindo_rindo_com_a_mao_na_boca"
+ ],
+ "mt": [
+  "só mais um ajuste",
+  "cliente quer outra cor",
+  "pixel torto",
+  "ficou lindo"
+ ],
+ "legenda": "Quer desenhar telas e protótipos sem pagar licença? O Penpot é uma plataforma de design aberta que roda no navegador, e entrega o código para quem programa. Grátis, código aberto, mais de 63 mil estrelas no GitHub.\n\nQue tela você desenharia primeiro? Comenta PENPOT que eu te envio o link no direct.\n\n#penpot #design #opensource #uiux #tecnologia",
+ "estrelas": 63317,
+ "forks": 4551,
+ "ano": "2015",
+ "cenas": [
+  {
+   "t": "o *Figma* aberto",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/penpot/penpot",
+   "gif": "119_engracado_streamer_sorriso_torto",
+   "gt": "só mais um ajuste",
+   "A": "o projeto: *Penpot*",
+   "car": "ABERTO",
+   "tag": "GitHub · penpot/penpot",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *Penpot*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "214_vergonha_bicho_roxo_facepalm",
+   "gt": "cliente quer outra cor",
+   "B": "design e protótipo\nno *navegador*",
+   "C": "designer e dev juntos",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · penpot.app",
+   "passos": [
+    "desenhar telas",
+    "montar protótipo",
+    "entregar código"
+   ],
+   "tag": "grátis · no navegador",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 63317,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "110_engracado_menina_olhar_de_lado",
+   "gt": "pixel torto",
+   "B": "MPL\ncódigo aberto",
+   "C": "4.551 forks",
+   "cota": "11 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "185_rindo_rindo_com_a_mao_na_boca",
+   "gt": "ficou lindo",
+   "gw": 330,
+   "B": "que tela você\ndesenharia *primeiro*?",
+   "car": "COMENTA PENPOT",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

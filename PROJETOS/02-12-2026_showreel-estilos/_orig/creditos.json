@@ -1,0 +1,38 @@
+{
+ "hamburguer": {
+  "titulo": "Beef Burger Isolated On White Background",
+  "autor": "personalgraphic.official",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/198895458@N04/53097399019"
+ },
+ "cafe": {
+  "titulo": "Free latte art coffee top",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5926452/photo-image-public-domain-art-hand"
+ },
+ "bolo": {
+  "titulo": "Free chocolate cake slice image",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5906755/photo-image-public-domain-food-chocolate"
+ },
+ "tenis": {
+  "titulo": "Running Shoes",
+  "autor": "JESHOOTS.com",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/running-shoes-645GI8G1W4"
+ },
+ "loja": {
+  "titulo": "Woman clothes in the store. Fashion store. Shopping mall.",
+  "autor": "Artem Beliaikin",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/157635012@N07/49174901528"
+ },
+ "pizza": {
+  "titulo": "pizza quattro stagioni",
+  "autor": "marcostetter",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/149556095@N03/34870120685"
+ }
+}

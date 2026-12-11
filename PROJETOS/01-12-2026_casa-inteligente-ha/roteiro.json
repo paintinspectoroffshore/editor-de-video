@@ -1,0 +1,928 @@
+{
+ "titulo": "Transforme sua casa em uma casa inteligente",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Home Assistant": "Rôum Assístent",
+  "GitHub": "Guít Râb",
+  "HOME ASSISTANT": "RÔUM ASSÍSTENT"
+ },
+ "destaques": [
+  "cinco",
+  "lâmpada",
+  "Home",
+  "92",
+  "painel",
+  "nuvem",
+  "internet",
+  "desliga",
+  "gelando",
+  "milhões",
+  "graça",
+  "HOME",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.7,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 2.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 7.694,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 9.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 11.519,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 15.067,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 17.378,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 19.733,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 21.142,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 24.167,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 26.195,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.133,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 28.189,
+   "d": 0.85,
+   "x": 590,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 28.966599999999996,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "5 apps pra *1 lâmpada*?",
+   "centro": true,
+   "tam": 81,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.35,
+   "x": 400,
+   "y": 792,
+   "src": "p_celular.jpg",
+   "w": 560,
+   "prop": 1.4993,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 2.075,
+   "x": 920,
+   "y": 742,
+   "src": "p_lampada.jpg",
+   "w": 320,
+   "prop": 1.4993,
+   "rot": 5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.712,
+   "x": 320,
+   "y": 1082,
+   "txt": "app da lâmpada",
+   "tam": 46,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.962,
+   "x": 320,
+   "y": 1197,
+   "txt": "app da tomada",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.212,
+   "x": 320,
+   "y": 1312,
+   "txt": "app do ar",
+   "tam": 46,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.462,
+   "x": 320,
+   "y": 1427,
+   "txt": "app da câmera",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "gif",
+   "t": 1.8,
+   "x": 880,
+   "y": 1292,
+   "src": "205_confuso_muito_confuso",
+   "w": 380,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 2.9499999999999997,
+   "x": 1650,
+   "y": 422,
+   "txt": "conheça o *Home Assistant*",
+   "centro": true,
+   "tam": 71,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.25,
+   "x": 1650,
+   "y": 802,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.181,
+   "x": 1400,
+   "y": 1222,
+   "txt": "código aberto",
+   "tam": 58,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 7.994,
+   "x": 1860,
+   "y": 1312,
+   "txt": "TOP DO GITHUB",
+   "tam": 60,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 8.356,
+   "x": 1650,
+   "y": 1432,
+   "txt": "um dos mais *populares*\ndo planeta",
+   "centro": true,
+   "tam": 62,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 9.3833,
+   "x": 2710,
+   "y": 422,
+   "txt": "tudo num *painel só*",
+   "centro": true,
+   "tam": 94,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.6833,
+   "x": 2940,
+   "y": 832,
+   "src": "p_ha.jpg",
+   "w": 560,
+   "prop": 1.1523,
+   "rot": 2,
+   "leg": "demonstração oficial",
+   "tl": 26,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.633,
+   "x": 2380,
+   "y": 592,
+   "txt": "lâmpada",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.227,
+   "x": 2380,
+   "y": 712,
+   "txt": "tomada",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.619,
+   "x": 2380,
+   "y": 832,
+   "txt": "câmera",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.328,
+   "x": 2380,
+   "y": 952,
+   "txt": "cafeteira",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.078,
+   "x": 2710,
+   "y": 1192,
+   "txt": "de *marcas diferentes*",
+   "centro": true,
+   "tam": 80,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.131,
+   "x": 2710,
+   "y": 1392,
+   "txt": "1 PAINEL SÓ",
+   "tam": 96,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 15.1166,
+   "x": 2710,
+   "y": 1567,
+   "txt": "funciona *sem internet*",
+   "centro": true,
+   "tam": 81,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 15.416599999999999,
+   "x": 2510,
+   "y": 1747,
+   "txt": "roda na *sua casa*",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 16.898,
+   "x": 3010,
+   "y": 1737,
+   "txt": "nuvem",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "xis",
+   "t": 17.248,
+   "x": 3010,
+   "y": 1792,
+   "s": 120,
+   "lw": 12,
+   "d": 0.2
+  },
+  {
+   "tipo": "impresso",
+   "t": 16.029,
+   "x": 2480,
+   "y": 2117,
+   "src": "p_ha2.jpg",
+   "w": 480,
+   "prop": 1.267,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 17.678,
+   "x": 2990,
+   "y": 2137,
+   "src": "018_reacao_mulher_surpresa",
+   "w": 340,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "caiu a internet"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 18.225,
+   "x": 2710,
+   "y": 2537,
+   "txt": "A LUZ ACENDE",
+   "tam": 100,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 19.7833,
+   "x": 1650,
+   "y": 1567,
+   "txt": "a casa *obedece*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 20.0833,
+   "x": 1380,
+   "y": 1717,
+   "txt": "saiu",
+   "centro": true,
+   "tam": 96,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.695,
+   "x": 1380,
+   "y": 1867,
+   "txt": "tudo desliga",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 21.342,
+   "x": 1920,
+   "y": 1717,
+   "txt": "chegou",
+   "centro": true,
+   "tam": 96,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.835,
+   "x": 1920,
+   "y": 1867,
+   "txt": "luz acende",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.01,
+   "x": 1920,
+   "y": 1977,
+   "txt": "ar gelando",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "linha",
+   "t": 20.2333,
+   "x": 1650,
+   "y": 1717,
+   "pts": [
+    [
+     1650,
+     1717
+    ],
+    [
+     1654,
+     2017
+    ]
+   ],
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "conversa",
+   "t": 21.642,
+   "x": 1650,
+   "y": 2277,
+   "nome": "Casa",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "Bem-vindo! Ar em 21 °C",
+     "t": 23.21
+    },
+    {
+     "de": "eu",
+     "txt": "casa, eu te amo",
+     "t": 24.01
+    }
+   ],
+   "w": 600
+  },
+  {
+   "tipo": "texto",
+   "t": 24.2166,
+   "x": 590,
+   "y": 1567,
+   "txt": "quem já *usa*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 24.455,
+   "x": 590,
+   "y": 1717,
+   "valor": 2,
+   "pre": "+ de ",
+   "suf": " milhões",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 25.255,
+   "x": 590,
+   "y": 1917,
+   "txt": "de casas",
+   "centro": true,
+   "tam": 90,
+   "vel": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 26.345,
+   "x": 470,
+   "y": 2177,
+   "txt": "DE GRAÇA",
+   "tam": 90,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 26.645,
+   "x": 870,
+   "y": 2467,
+   "src": "006_reacao_amigos_comemorando",
+   "w": 340,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.7666,
+   "x": 590,
+   "y": 2687,
+   "txt": "estimativa da Open Home Foundation, 2025",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 27.1833,
+   "x": 590,
+   "y": 2712,
+   "txt": "digite nos *comentários*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 27.433,
+   "x": 590,
+   "y": 2922,
+   "txt": "HOME ASSISTANT",
+   "tam": 89,
+   "rot": -3
+  },
+  {
+   "tipo": "conversa",
+   "t": 27.4833,
+   "x": 590,
+   "y": 3222,
+   "nome": "Comentários",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "HOME ASSISTANT",
+     "t": 27.733
+    },
+    {
+     "de": "ele",
+     "txt": "Te mandei o link no direct!",
+     "t": 28.889
+    }
+   ],
+   "w": 640
+  },
+  {
+   "tipo": "texto",
+   "t": 29.066599999999998,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "comenta *HOME ASSISTANT*",
+   "centro": true,
+   "tam": 230,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 29.366599999999995,
+   "x": 1650,
+   "y": 3132,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 29.566599999999998,
+   "x": 2710,
+   "y": 3132,
+   "src": "p_ha.jpg",
+   "w": 700,
+   "prop": 1.1523,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Você precisa de cinco aplicativos só pra acender uma lâmpada?",
+   "blocos": [],
+   "duracao": 2.9
+  },
+  {
+   "fala": "Então conhece o Home Assistant: 92 mil estrelas no GitHub, um dos projetos de código aberto mais populares do planeta.",
+   "blocos": [],
+   "duracao": 6.4333
+  },
+  {
+   "fala": "Ele junta lâmpada, tomada, ar-condicionado, câmera e até a cafeteira, de marcas diferentes, num painel só.",
+   "blocos": [],
+   "duracao": 5.7333
+  },
+  {
+   "fala": "E roda dentro da sua casa, não na nuvem. A internet caiu? A luz acende do mesmo jeito.",
+   "blocos": [],
+   "duracao": 4.6667
+  },
+  {
+   "fala": "Saiu de casa, tudo desliga. Chegou, a luz acende e o ar já está gelando.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Mais de dois milhões de casas já usam. E é de graça.",
+   "blocos": [],
+   "duracao": 2.9667
+  },
+  {
+   "fala": "Comenta HOME ASSISTANT que eu te envio o link.",
+   "blocos": [],
+   "duracao": 1.9333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.295,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.932,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 1.182,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 1.432,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 1.682,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.0,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.401,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.074,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 9.903,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.853,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.447,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.839,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.548,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.211,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 16.249,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.878,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 18.305,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 20.915,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.055,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.23,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.862,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.21,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.01,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 26.425,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 26.845,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 24.987,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 27.513,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 27.703,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.733,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.889,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.587,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.787,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 32.529,
+ "sfx": "assets/sfx.flac"
+}

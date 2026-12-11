@@ -1,0 +1,141 @@
+{
+ "slug": "handbrake-converter-video",
+ "repo": "HandBrake/HandBrake",
+ "site": "https://handbrake.fr",
+ "titulo": "Converta vídeo sem perder qualidade",
+ "nome": "HandBrake",
+ "carimbo": "MENOR",
+ "link": "https://github.com/HandBrake/HandBrake",
+ "destaques": "HandBrake converter vídeo comprimir 25 mil",
+ "pronuncia": "HandBrake=Rendbreik; MP4=ême pê quatro; GitHub=Guít rãb",
+ "falas": [
+  "Seu vídeo ficou pesado demais para enviar?",
+  "O HandBrake converte e comprime vídeo, de graça, em poucos cliques.",
+  "Você abre o arquivo, escolhe o formato e ele encolhe o tamanho.",
+  "É código aberto e tem mais de vinte e cinco mil estrelas no GitHub.",
+  "Qual vídeo seu está pesado demais? Comenta HANDBRAKE que eu te envio o link no direct."
+ ],
+ "t": [
+  "vídeo *pesado* demais?",
+  "o *HandBrake*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "converte e comprime\n*vídeo*",
+ "c1": "MP4 e MKV",
+ "passos": [
+  "abrir o vídeo",
+  "escolher formato",
+  "converter"
+ ],
+ "chave": "grátis · Windows, Mac e Linux",
+ "licenca": "GPL · código aberto",
+ "pergunta": "qual vídeo seu\nestá *pesado*?",
+ "chave_cta": "HANDBRAKE",
+ "revela": "vídeo *leve*",
+ "m": [
+  "160_dor_dor_nas_costas",
+  "141_medo_gato_boca_aberta",
+  "178_surpresa_gata_chocada",
+  "194_rindo_lol"
+ ],
+ "mt": [
+  "arquivo de 4 GB",
+  "erro ao enviar",
+  "ficou leve",
+  "lol"
+ ],
+ "legenda": "Seu vídeo ficou pesado demais para enviar? O HandBrake converte e comprime vídeo em poucos cliques, de graça. Código aberto e mais de 25 mil estrelas no GitHub.\n\nQual vídeo seu está pesado demais? Comenta HANDBRAKE que eu te envio o link no direct.\n\n#handbrake #video #opensource #edicaodevideo #tecnologia",
+ "estrelas": 25292,
+ "forks": 1778,
+ "ano": "2015",
+ "cenas": [
+  {
+   "t": "vídeo *pesado* demais?",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/HandBrake/HandBrake",
+   "gif": "160_dor_dor_nas_costas",
+   "gt": "arquivo de 4 GB",
+   "A": "o projeto: *HandBrake*",
+   "car": "MENOR",
+   "tag": "GitHub · HandBrake/HandBrake",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *HandBrake*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "141_medo_gato_boca_aberta",
+   "gt": "erro ao enviar",
+   "B": "converte e comprime\n*vídeo*",
+   "C": "MP4 e MKV",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · handbrake.fr",
+   "passos": [
+    "abrir o vídeo",
+    "escolher formato",
+    "converter"
+   ],
+   "tag": "grátis · Windows, Mac e Linux",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 25292,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "178_surpresa_gata_chocada",
+   "gt": "ficou leve",
+   "B": "GPL\ncódigo aberto",
+   "C": "1.778 forks",
+   "cota": "11 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "194_rindo_lol",
+   "gt": "lol",
+   "gw": 330,
+   "B": "qual vídeo seu\nestá *pesado*?",
+   "car": "COMENTA HANDBRAKE",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

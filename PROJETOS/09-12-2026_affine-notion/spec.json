@@ -1,0 +1,88 @@
+{
+ "slug": "affine-notion",
+ "repo": "toeverything/AFFiNE",
+ "site": "https://affine.pro",
+ "titulo": "Alternativa ao Notion e Miro",
+ "nome": "AFFiNE",
+ "carimbo": "2 EM 1",
+ "link": "https://github.com/toeverything/AFFiNE",
+ "destaques": "Notion Miro grátis 82 mil AFFiNE",
+ "pronuncia": "AFFiNE=Afáin; Notion=Nóchon; Miro=Míro; GitHub=Guít rãb",
+ "falas": [
+  "Pagando Notion e Miro só pra organizar a vida? Esse projeto grátis junta os dois.",
+  "O AFFiNE é uma base de conhecimento open source: documentos, quadro branco e banco de dados no mesmo lugar.",
+  "Você escreve, desenha e organiza tudo no mesmo espaço. Funciona offline, e seus dados ficam com você.",
+  "É código aberto e já tem mais de oitenta e dois mil estrelas no GitHub. Roda no navegador, no computador e no celular.",
+  "Você ainda paga por tudo isso separado? Comenta AFFINE que eu te envio o link no direct."
+ ],
+ "a": [
+  [
+   "pagando",
+   "notion",
+   "gratis",
+   "miro"
+  ],
+  [
+   "documentos",
+   "dados"
+  ],
+  [
+   "offline",
+   "escreve"
+  ],
+  [
+   "estrelas",
+   "navegador"
+  ],
+  [
+   "separado",
+   "affine"
+  ]
+ ],
+ "f": [
+  [
+   "escreve",
+   "cerebro",
+   "escrever"
+  ],
+  [
+   "desenha",
+   "brilho",
+   "desenhar"
+  ],
+  [
+   "organiza",
+   "engrenagem",
+   "organizar"
+  ]
+ ],
+ "t": [
+  "adeus *Notion*?",
+  "o *AFFiNE*",
+  "tudo num *lugar*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "m": [
+  "197_confuso_interrogacoes",
+  "242_e_explodindo",
+  "221_comemoracao_danca_em_festa",
+  "165_interessante_conte_me_mais"
+ ],
+ "mt": [
+  "Notion e Miro?",
+  "mente explodiu",
+  "tudo junto",
+  "paga separado?"
+ ],
+ "serve": "docs, quadro e\nbanco de *dados*",
+ "chave": "grátis · offline",
+ "licenca": "código aberto",
+ "chave_cta": "AFFINE",
+ "pergunta": "quanto você paga\n*separado*?",
+ "revela": "tudo *junto*",
+ "legenda": "Pagando Notion e Miro só pra organizar a vida? O AFFiNE junta documentos, quadro branco e banco de dados no mesmo lugar. Código aberto, funciona offline e tem mais de 82 mil estrelas no GitHub.\n\nVocê ainda paga por tudo separado? Comenta AFFINE que eu te envio o link no direct.\n\n#affine #notion #opensource #produtividade #tecnologia",
+ "estrelas": 82642,
+ "forks": 6102,
+ "ano": "2022"
+}

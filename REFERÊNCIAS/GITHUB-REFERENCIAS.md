@@ -1,0 +1,85 @@
+# Referências do GitHub (varredura de 30/11/2026)
+
+Busca pela API do GitHub (~150 repositórios, 22 buscas), ordenados por estrelas e conferidos um a um: licença, última atualização e o que o README promete. **Nada foi instalado.** Estrelas altas em repositório de poucos meses podem ser infladas (OpenMontage 84 mil em 8 meses): leia o código antes de confiar.
+
+Regras de uso:
+- **Ler e estudar sempre pode.** Para instalar, leia antes o `SKILL.md` e os scripts (uma skill roda código na sua máquina).
+- **AGPL-3.0** (OpenMontage, guizang, pireel): copiar o código obriga a abrir o seu. Só estude; reescreva a ideia com palavras e código nossos.
+- Já temos: `hyperframes` (skill instalada), `remotion-best-practices`, `barty-motion` e `vox-ai` em `FERRAMENTAS/refs-motion/`.
+
+## 1. Carrossel (o ponto mais fraco hoje: só 1 carrossel feito)
+
+| Repo | ★ | Licença | O que tem | Veredito |
+|---|---|---|---|---|
+| [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) | 977 | MIT | ✅ INSTALADA 30/11 (4 skills `ig-*`). 9 skills de Instagram: Carousel Planner (gancho que abre um loop, valor no começo, slide final que pede salvar), Caption Writer (gancho nos 125 primeiros caracteres), Hook Extractor (10 fórmulas), Hashtag 3–5, Content Planner semanal, Repurposer | **INSTALAR** (o melhor achado; casa com a regra de 5 hashtags) |
+| [op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | 8,3 mil | AGPL | Carrossel em HTML de arquivo único → PNG, estilo editorial suíço, script que confere cada slide | ESTUDAR (o visual e o validador) |
+| [helloianneo/ian-xhs-carousel](https://github.com/helloianneo/ian-xhs-carousel) | 360 | MIT | 20 modelos de slide, claro e escuro, de artigo para carrossel | ESTUDAR (ideias de layout para o `carrossel.json`) |
+| [itchernetski/threads-carousel-claude-skill](https://github.com/itchernetski/threads-carousel-claude-skill) | 135 | MIT | Texto → slides para Threads, Instagram, LinkedIn e TikTok, com tipos de slide | ESTUDAR |
+| [Maartenlouis/remotion-ads](https://github.com/Maartenlouis/remotion-ads) | 74 | MIT | Reels e carrossel de anúncio em Remotion, de URL para vídeo | ESTUDAR (é o mesmo motor nosso) |
+| [dean9703111/ig-card-generator](https://github.com/dean9703111/ig-card-generator) | 16 | — | Markdown → verificação → Puppeteer → PNG 1080×1350 (nosso formato) | ESTUDAR (a etapa de verificação antes de gerar) |
+
+## 2. Estilos de vídeo e refinamento (motion)
+
+| Repo | ★ | Licença | O que tem | Veredito |
+|---|---|---|---|---|
+| [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 1,9 mil | Apache | Regras medidas de motion profissional: cortar em movimento, nenhum quadro parado por mais de 3 quadros, objeto que chega desacelera e que sai acelera, grão e luz em todo fundo | **ESTUDAR JÁ** (vira checagem automática no `auditar.py`/mosaico) |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 23 mil | Apache | 124 receitas de tomada em Remotion, roteiro de cenas, corte no ritmo da música, conferência quadro a quadro | ESTUDAR (biblioteca de tomadas para o padrão 01) |
+| [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 868 | MIT | 14 skills: ficha da marca, briefing de motion, "referência → prompt de cenas" | ESTUDAR (o `reference-to-motion` reforça a skill `catalogo`) |
+| [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2,5 mil | MIT | 19 pacotes; os que servem: `tiktok-video-skills` (legenda animada, contagem regressiva, tarja de nome), `kinetic-typography-skills`, `text-message-video-skills` (história em conversa de celular) | ESTUDAR (formato "conversa de WhatsApp" é ótimo para meme) |
+| [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | 3,3 mil | MIT | Aberturas, tipografia cinética, 5 estilos de explicação, galeria | ESTUDAR |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 1,6 mil | ? | 11 estilos: low-poly, voxel tipo Minecraft, cartoon 3D, estilo Kurzgesagt | ESTUDAR (licença não declarada: não copiar) |
+| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 9,3 mil | MIT | Roteiro → vídeo de bonequinho de palito, 20+ estilos, kit de capa | TESTAR (estilo barato e engraçado, bom para humor) |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 13 mil | MIT | 41 ferramentas FFmpeg com modo de teste e saída JSON curta | DEPOIS (já temos `video-audio`; vale se a edição crescer) |
+| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | 3,3 mil | ? | 15 skills de edição de vídeo gravado (Reels, Shorts) | DEPOIS (só quando o usuário gravar talking head) |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 84 mil | AGPL | 12 linhas de produção (explicação, documentário com stock grátis, fábrica de cortes) | ESTUDAR a "Documentary Montage" (Pexels, Archive.org, NASA, Wikimedia) |
+
+## 3. Roteiro e gancho
+
+| Repo | ★ | Licença | O que tem | Veredito |
+|---|---|---|---|---|
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63 mil | MIT | Skills de copywriting, criativo de anúncio (qual gancho manter ou matar), testes A/B | **INSTALAR só `ad-creative` e copywriting** (julgamento de gancho) |
+| [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) → Hook Extractor | — | MIT | Destrincha o gancho de um Reel viral em fórmula e devolve molde | junto com o item 1 (reforça `GANCHOS.md`) |
+| [fendouai/ViralForge](https://github.com/fendouai/ViralForge) | 564 | Apache | Desmonta vídeo viral e remonta; projeto ancorado em palavra (igual às nossas âncoras) | ESTUDAR |
+| [johannships/reels-engine](https://github.com/johannships/reels-engine) | 16 | MIT | Pesquisa de tendência → roteiro conferido contra uma "bíblia de ofício" → Remotion | ESTUDAR (ideia: nota do roteiro contra `ROTEIRO.md` antes de mostrar) |
+| [tsensei/OpenReels](https://github.com/tsensei/OpenReels) | 253 | MIT | Tema → Short pronto, com "arquétipos" de vídeo e custo por vídeo | ESTUDAR os arquétipos |
+
+## 4. Memes e Shorts virais
+
+| Repo | ★ | Licença | O que tem | Veredito |
+|---|---|---|---|---|
+| [iart-ai/text-message-video-skills](https://github.com/iart-ai/text-message-video-skills) | 9 | MIT | Vídeo de "print de conversa" animado | TESTAR (formato meme forte no Brasil) |
+| [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | 5,7 mil | MIT | Shorts de história com personagem 2D num mundo 3D (three.js + Remotion) | ESTUDAR (pesado para a GTX 750: testar 1 quadro antes; ver memória do holograma) |
+| Geradores "brainrot"/Reddit (ViralContent-Factory, brainrotbot, Reelit) | <30 | vários | História do Reddit + gameplay de fundo + voz | NÃO (baixa qualidade, risco de direito autoral; o nosso padrão 01 com fundo do jogo MUNDO já faz melhor) |
+
+## 5. Outras habilidades úteis
+
+| Repo | ★ | Licença | Para quê | Veredito |
+|---|---|---|---|---|
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 18 mil | MIT | Coletar dados de Instagram/TikTok (virais, comentários, métricas) | TESTAR (alternativa ao garimpo pelo Chrome; tem custo por uso) |
+| [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | 3,1 mil | — | Lista de 180 repos de vídeo com selo de segurança | REFERÊNCIA (onde procurar da próxima vez) |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills), [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 80 mil / 37 mil | — | Listas gerais de skills | REFERÊNCIA |
+| [remotion-dev/template-tiktok](https://github.com/remotion-dev/template-tiktok) | 310 | oficial | Legenda estilo TikTok com destaque de palavra | já listado em `MELHORIAS.md` #11 |
+
+## Top 5 (ordem sugerida)
+
+1. **Instalar `sergebulaev/instagram-skills`** (Carousel Planner + Caption Writer + Hook Extractor + Hashtag). Ganho: carrossel com estrutura testada e legenda melhor em todo post. Ajustar para pt-BR e para o nosso `carrossel.json`.
+2. **Regras do `motionmaxxing` viram checagem**: no mosaico/`auditar.py`, avisar quadro parado demais e saída sem aceleração. Ganho: cara de "editado por profissional" sem custo de token.
+3. **Biblioteca de tomadas do `video-shotcraft`**: escolher 10–15 receitas que casam com o padrão 01 e virar componentes em `src/componentes/motion/`.
+4. **Formato "conversa de celular"** (iart text-message) como bloco novo do padrão 01: meme barato, sem foto, muito compartilhável.
+5. **`marketingskills` só o `ad-creative`**: dar nota às 3 opções de gancho antes de mostrar ao usuário.
+
+## Feito em 30/11/2026
+- ✅ Instaladas: `ig-carousel-planner`, `ig-caption-writer`, `ig-hashtag-strategist`, `ig-hook-extractor`, `ad-creative` (`.claude/skills/`, com nota de adaptação ao projeto).
+- ✅ `motionmaxxing` → `AVISO TELA PARADA` na CHECAGEM + § Acabamento em `TECNICAS-MOTION.md`.
+- ✅ `iart text-message` → item `conversa` do padrão 01 (skill `quadro`).
+- ✅ Gancho em 3 colunas (`hook-system`) na skill `quadro` e em `GANCHOS.md`; carrossel com `ig-carousel-planner` na skill `fabrica`.
+- 📁 Baixados para estudo (sem mídia): motionmaxxing, video-shotcraft, charlie-motion, iart-tiktok, iart-text-message, stickman, viralforge, reels-engine, ig-card-generator, xhs-carousel.
+- ⏳ Falta: receitas do `video-shotcraft/references/shots` virarem componentes; estilo bonequinho (stickman) como estilo novo; Apify MCP (pago por uso, decisão do usuário).
+
+## Efeitos sonoros (04/12/2026)
+| Repo | ★ | Licença | O que tem | Veredito |
+|---|---|---|---|---|
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | 6,4 mil | MIT, sons de uso livre | 922 sons gerados por código (base em gravações de domínio público), kit `film`, CLI, MCP e plugin do Claude Code | ✅ **INSTALADO 04/12** (32 sons em `assets/sfx/earshot/`) |
+| [romainsimon/uisfx](https://github.com/romainsimon/uisfx) | 979 | MIT + áudio CC0 | 936 sons de interface, sintetizados em Web Audio | ESTUDAR (é de app, não de vídeo) |
+| [kapishdima/soundcn](https://github.com/kapishdima/soundcn) | 975 | MIT; sons quase todos CC0 (Kenney), exceto 110 do WoW | 700+ sons de interface | NÃO (mistura de licença) |
+| [GFXER/sfx-library](https://github.com/GFXER/sfx-library) | 2 | sem licença; packs Envato e myinstants | skill do Claude Code com 1.666 sons para edição, regras de qual som em qual evento | NÃO (licença); as regras de uso foram resumidas no `LEIA.md` |

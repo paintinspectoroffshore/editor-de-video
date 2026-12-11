@@ -1,0 +1,1342 @@
+{
+ "titulo": "O cofre do Bitcoin",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.42,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Satoshi": "Satôshi",
+  "Shor": "Xór",
+  "Google": "Gúgol",
+  "BIP 360": "bip trezentos e sessenta",
+  "terawatts-hora": "terauóts hora"
+ },
+ "destaques": [
+  "Satoshi",
+  "milhão",
+  "sorteio",
+  "zeros",
+  "3,125",
+  "190",
+  "21",
+  "20",
+  "pizzas",
+  "593",
+  "256",
+  "78",
+  "padrão",
+  "quântico",
+  "500",
+  "1.200",
+  "35%",
+  "congelaria",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.16,
+   "r": -1.2
+  },
+  {
+   "t": 4.73,
+   "d": 0.85,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 7.233,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.358,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 13.033,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 15.83,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 20.567,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 22.49,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 24.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 27.961,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.933,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 34.013,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 37.433,
+   "d": 0.85,
+   "x": 590,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 40.083,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 41.566,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 44.618,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 48.2,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 52.563,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 54.833,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4347,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 56.522,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4487,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 59.133,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4347,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 61.902,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 63.46639999999999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "a carteira que\n*ninguém abre*",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 420,
+   "y": 1052,
+   "src": "satoshi",
+   "w": 540,
+   "prop": 1.1145,
+   "px": 1100,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.25,
+   "x": 440,
+   "y": 1372,
+   "txt": "busto de Satoshi, Budapeste",
+   "tam": 30,
+   "rot": -1
+  },
+  {
+   "tipo": "texto",
+   "t": 0.658,
+   "x": 860,
+   "y": 632,
+   "txt": "~1,1 *milhão*\nde BTC",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 1.437,
+   "x": 860,
+   "y": 772,
+   "txt": "estimativa",
+   "tam": 28,
+   "rot": 2
+  },
+  {
+   "tipo": "impresso",
+   "t": 2.338,
+   "x": 920,
+   "y": 1092,
+   "src": "genese.jpg",
+   "w": 250,
+   "prop": 0.7321,
+   "rot": 4,
+   "leg": "1º bloco: 03/01/2009",
+   "tl": 24
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.646,
+   "x": 420,
+   "y": 1242,
+   "txt": "PARADOS",
+   "tam": 84,
+   "rot": -7
+  },
+  {
+   "tipo": "foto",
+   "t": 4.83,
+   "x": 890,
+   "y": 1432,
+   "src": "quantico",
+   "w": 220,
+   "prop": 0.9202,
+   "px": 496,
+   "rot": -5
+  },
+  {
+   "tipo": "balao",
+   "t": -0.1,
+   "x": 580,
+   "y": 1492,
+   "txt": "ainda não existe",
+   "tam": 50,
+   "rabo": "85%"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.2833,
+   "x": 1650,
+   "y": 432,
+   "txt": "minerar = *sorteio*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.5832999999999995,
+   "x": 1570,
+   "y": 822,
+   "src": "mineradora.jpg",
+   "w": 660,
+   "prop": 1.7766,
+   "rot": -1.5,
+   "leg": "fazenda de mineração",
+   "tl": 26
+  },
+  {
+   "tipo": "foto",
+   "t": 9.6,
+   "x": 1970,
+   "y": 1132,
+   "src": "asic",
+   "w": 330,
+   "prop": 1.2022,
+   "px": 1100,
+   "rot": 4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.9,
+   "x": 1950,
+   "y": 1322,
+   "txt": "máquina mineradora",
+   "tam": 34
+  },
+  {
+   "tipo": "balao",
+   "t": 10.558,
+   "x": 1430,
+   "y": 1132,
+   "txt": "chuta, chuta, chuta…",
+   "tam": 52,
+   "rabo": "70%"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.327,
+   "x": 1570,
+   "y": 1392,
+   "txt": "00000000000000000*0a3f9c…*",
+   "centro": true,
+   "tam": 54,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.927,
+   "x": 1570,
+   "y": 1482,
+   "txt": "o código premiado começa com zeros",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 13.083300000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "*3,125 BTC* por bloco",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 13.3833,
+   "x": 2410,
+   "y": 702,
+   "src": "moeda",
+   "w": 290,
+   "prop": 1.5097,
+   "px": 545,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 13.6333,
+   "x": 2440,
+   "y": 872,
+   "txt": "desde abr/2024 · CoinGecko",
+   "tam": 28
+  },
+  {
+   "tipo": "foto",
+   "t": 17.633,
+   "x": 2960,
+   "y": 762,
+   "src": "torradeira",
+   "w": 380,
+   "prop": 1.2907,
+   "px": 968,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.072,
+   "x": 2960,
+   "y": 942,
+   "txt": "minerador caseiro",
+   "tam": 44,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 18.453,
+   "x": 2450,
+   "y": 1262,
+   "src": "179_surpresa_que_chocante",
+   "w": 360,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 19,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "a torradeira",
+   "base": "ganhou o bloco"
+  },
+  {
+   "tipo": "numero",
+   "t": 19.013,
+   "x": 2930,
+   "y": 1162,
+   "valor": 190,
+   "pre": "US$ ",
+   "suf": " mil",
+   "tam": 96,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 20.087,
+   "x": 2930,
+   "y": 1312,
+   "txt": "chance: 1 em 1.650 por ano",
+   "centro": true,
+   "tam": 38
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.087,
+   "x": 2710,
+   "y": 1552,
+   "txt": "The Block, 23/11/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 20.616600000000002,
+   "x": 2710,
+   "y": 1577,
+   "txt": "por que *vale*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.916600000000003,
+   "x": 2930,
+   "y": 1837,
+   "src": "p_istoe.jpg",
+   "w": 480,
+   "prop": 3.7895,
+   "rot": 3,
+   "leg": "IstoÉ Dinheiro, 30/11/2026",
+   "tl": 24
+  },
+  {
+   "tipo": "numero",
+   "t": 22.09,
+   "x": 2420,
+   "y": 1837,
+   "valor": 21,
+   "suf": " mi",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 21.952,
+   "x": 2420,
+   "y": 1987,
+   "txt": "e nunca mais",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "linha",
+   "t": 23.518,
+   "x": 2290,
+   "y": 2287,
+   "pts": [
+    [
+     2290,
+     2287
+    ],
+    [
+     3130,
+     2287
+    ]
+   ],
+   "cor": "grafite",
+   "lw": 46,
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 23.718,
+   "x": 2290,
+   "y": 2287,
+   "pts": [
+    [
+     2290,
+     2287
+    ],
+    [
+     3095,
+     2287
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 46,
+   "d": 1.0
+  },
+  {
+   "tipo": "texto",
+   "t": 24.15,
+   "x": 2710,
+   "y": 2407,
+   "txt": "~20,12 mi já saíram (95,8%)",
+   "centro": true,
+   "tam": 60,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.45,
+   "x": 2710,
+   "y": 2697,
+   "txt": "blockchain.info, 04/12/2026",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 24.949900000000003,
+   "x": 1650,
+   "y": 1577,
+   "txt": "2010: *2 pizzas*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 25.249900000000004,
+   "x": 1390,
+   "y": 1987,
+   "src": "pizza",
+   "w": 430,
+   "prop": 0.717,
+   "px": 651,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 26.334,
+   "x": 1900,
+   "y": 1807,
+   "txt": "10.000 BTC",
+   "centro": true,
+   "tam": 86,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 27.492,
+   "x": 1900,
+   "y": 1947,
+   "txt": "pagos em\n2 pizzas",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "texto",
+   "t": 28.749,
+   "x": 1850,
+   "y": 2177,
+   "txt": "hoje ≈ *US$ 593 mi*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "gif",
+   "t": 28.461,
+   "x": 1900,
+   "y": 2467,
+   "src": "015_reacao_bico_de_chateada",
+   "w": 340,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 11,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "topo": "2 pizzas",
+   "base": "593 milhões"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.442,
+   "x": 1650,
+   "y": 2697,
+   "txt": "CoinDesk · cálculo a US$ 59 mil",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 30.983200000000004,
+   "x": 590,
+   "y": 1577,
+   "txt": "o *cofre*",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 31.283200000000004,
+   "x": 260,
+   "y": 1937,
+   "src": "cofre.jpg",
+   "w": 300,
+   "prop": 0.5621,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 32.339,
+   "x": 780,
+   "y": 1807,
+   "txt": "chave de\n*256 bits*",
+   "centro": true,
+   "tam": 80
+  },
+  {
+   "tipo": "texto",
+   "t": 34.213,
+   "x": 650,
+   "y": 2207,
+   "txt": "115.792.089.237.316.195.423.570.985.\n008.687.907.853.269.984.665.640.564.\n039.457.584.007.913.129.639.936",
+   "centro": true,
+   "tam": 38,
+   "cor": "grafite",
+   "vel": 90
+  },
+  {
+   "tipo": "numero",
+   "t": 34.379,
+   "x": 760,
+   "y": 2417,
+   "valor": 78,
+   "suf": " dígitos",
+   "tam": 100,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 36.179,
+   "x": 390,
+   "y": 2587,
+   "txt": "IMPOSSÍVEL",
+   "tam": 72,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.765,
+   "x": 590,
+   "y": 2697,
+   "txt": "2^256 combinações · cálculo",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 37.4832,
+   "x": 590,
+   "y": 2722,
+   "txt": "e a *IA*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 37.7832,
+   "x": 360,
+   "y": 3122,
+   "src": "051_robo_filme_exmachina_mascaras",
+   "w": 400,
+   "gw": 320,
+   "gh": 150,
+   "prop": 2.1333,
+   "n": 35,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "IA procurando",
+   "base": "padrão no aleatório"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 38.551,
+   "x": 840,
+   "y": 2982,
+   "txt": "NÃO QUEBRA",
+   "tam": 66,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 39.548,
+   "x": 860,
+   "y": 3222,
+   "txt": "ela acha\n*padrão*",
+   "centro": true,
+   "tam": 74
+  },
+  {
+   "tipo": "texto",
+   "t": 40.183,
+   "x": 590,
+   "y": 3542,
+   "txt": "número aleatório =\n*sem padrão*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.689,
+   "x": 590,
+   "y": 3842,
+   "txt": "avaliação de especialistas, não estudo",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 41.616499999999995,
+   "x": 1650,
+   "y": 2722,
+   "txt": "o perigo: *quântico*",
+   "centro": true,
+   "tam": 90,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 41.9165,
+   "x": 1320,
+   "y": 3012,
+   "src": "quantico",
+   "w": 290,
+   "prop": 0.9202,
+   "px": 496,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.1665,
+   "x": 1350,
+   "y": 3192,
+   "txt": "chip quântico (IBM)",
+   "tam": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 43.197,
+   "x": 1820,
+   "y": 2992,
+   "src": "p_infomoney.jpg",
+   "w": 600,
+   "prop": 2.7204,
+   "rot": 2,
+   "leg": "InfoMoney/Reuters, 08/07/2026",
+   "tl": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 44.718,
+   "x": 1650,
+   "y": 3382,
+   "txt": "precisa: < *500 mil* qubits",
+   "centro": true,
+   "tam": 70
+  },
+  {
+   "tipo": "texto",
+   "t": 46.47,
+   "x": 1650,
+   "y": 3522,
+   "txt": "maior hoje: ~1.200",
+   "centro": true,
+   "tam": 70,
+   "cor": "azul"
+  },
+  {
+   "tipo": "balao",
+   "t": 47.73,
+   "x": 1910,
+   "y": 3672,
+   "txt": "falta muito",
+   "tam": 50,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 43.875,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Google Quantum AI, 31/03/2026 · conta teórica",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 48.24979999999999,
+   "x": 2710,
+   "y": 2722,
+   "txt": "*25 a 35%* expostos",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 48.5498,
+   "x": 2590,
+   "y": 3052,
+   "src": "p_blocktrends.jpg",
+   "w": 580,
+   "prop": 2.1818,
+   "rot": -2,
+   "leg": "Blocktrends, 06/05/2026",
+   "tl": 24
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.975,
+   "x": 3040,
+   "y": 3212,
+   "txt": "estimativas",
+   "tam": 44,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 51.114,
+   "x": 2460,
+   "y": 3302,
+   "txt": "chave pública\n*à mostra*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "gif",
+   "t": 53.246,
+   "x": 2450,
+   "y": 3612,
+   "src": "012_reacao_rosto_em_preto_e_branco",
+   "w": 330,
+   "gw": 380,
+   "gh": 201,
+   "prop": 1.8905,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "adivinha",
+   "base": "de quem é"
+  },
+  {
+   "tipo": "foto",
+   "t": 53.799,
+   "x": 2970,
+   "y": 3522,
+   "src": "satoshi",
+   "w": 340,
+   "prop": 1.1145,
+   "px": 1100,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.299,
+   "x": 2970,
+   "y": 3752,
+   "txt": "~1,1 mi BTC",
+   "tam": 44
+  },
+  {
+   "tipo": "texto",
+   "t": 54.88309999999999,
+   "x": 2710,
+   "y": 3867,
+   "txt": "trocar o *cofre*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 55.183099999999996,
+   "x": 2710,
+   "y": 4237,
+   "src": "p_bip.jpg",
+   "w": 600,
+   "prop": 1.6364,
+   "rot": -1.5,
+   "leg": "Blocktrends, 26/04/2026",
+   "tl": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 55.568,
+   "x": 2710,
+   "y": 4597,
+   "txt": "BIP-360: esconde a chave",
+   "centro": true,
+   "tam": 58,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 57.141,
+   "x": 2710,
+   "y": 4767,
+   "txt": "moeda de quem *sumiu*:\nninguém mexe",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "texto",
+   "t": 59.18309999999999,
+   "x": 1650,
+   "y": 3867,
+   "txt": "abre ou *congela*?",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 59.48309999999999,
+   "x": 1370,
+   "y": 4197,
+   "src": "moeda",
+   "w": 300,
+   "prop": 1.5097,
+   "px": 545,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 60.175,
+   "x": 1650,
+   "y": 4197,
+   "txt": "vs",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "foto",
+   "t": 59.765,
+   "x": 1930,
+   "y": 4197,
+   "src": "quantico",
+   "w": 280,
+   "prop": 0.9202,
+   "px": 496,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 61.113,
+   "x": 1650,
+   "y": 4487,
+   "txt": "o milhão do *Satoshi*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "balao",
+   "t": 62.14,
+   "x": 1650,
+   "y": 4727,
+   "txt": "você congelaria?",
+   "tam": 74,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "texto",
+   "t": 63.566399999999994,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "*abre* ou *congela*?",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Existe mais de um milhão de bitcoins parados desde 2009. São do criador, que ninguém sabe quem é. E uma máquina que ainda não existe pode abrir essa carteira.",
+   "blocos": [],
+   "duracao": 7.2333
+  },
+  {
+   "fala": "Minerar bitcoin não é cavar. É um sorteio: máquinas do mundo todo chutam números até uma achar um código cheio de zeros.",
+   "blocos": [],
+   "duracao": 5.8
+  },
+  {
+   "fala": "Quem acerta leva 3,125 bitcoins. Em novembro, um minerador caseiro, quase uma torradeira, ganhou um bloco de 190 mil dólares.",
+   "blocos": [],
+   "duracao": 7.5333
+  },
+  {
+   "fala": "E por que vale tanto? Só vão existir 21 milhões, e mais de 20 milhões já saíram.",
+   "blocos": [],
+   "duracao": 4.3333
+  },
+  {
+   "fala": "Em 2010, alguém pagou 10 mil bitcoins em duas pizzas. Hoje, isso daria uns 593 milhões de dólares.",
+   "blocos": [],
+   "duracao": 6.0333
+  },
+  {
+   "fala": "A carteira é protegida por uma chave de 256 bits: um número de 78 dígitos. Chutar é impossível na prática.",
+   "blocos": [],
+   "duracao": 6.5
+  },
+  {
+   "fala": "E a inteligência artificial não quebra isso: ela acha padrão, e número aleatório não tem padrão.",
+   "blocos": [],
+   "duracao": 4.1333
+  },
+  {
+   "fala": "O perigo é o computador quântico. Em março, o Google calculou que menos de 500 mil qubits bastariam. O maior hoje tem uns 1.200.",
+   "blocos": [],
+   "duracao": 6.6333
+  },
+  {
+   "fala": "E de 25 a 35% dos bitcoins já mostraram a chave pública, nas estimativas. Incluindo, adivinha, o milhão do Satoshi.",
+   "blocos": [],
+   "duracao": 6.6333
+  },
+  {
+   "fala": "Já existe proposta pra trocar o cofre. O problema: ninguém mexe nas moedas de quem sumiu.",
+   "blocos": [],
+   "duracao": 4.3
+  },
+  {
+   "fala": "Então, quando o quântico chegar: alguém abre o milhão do Satoshi, ou você congelaria essas moedas antes?",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.2667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.47,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 1.657,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.558,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.726,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 5.05,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.0,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 7.803,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.12,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.658,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 13.147,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.603,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.853,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.292,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.653,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 20.307,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.137,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 24.67,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.661,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 30.662,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.503,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.259,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 35.985,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.983,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 38.631,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 39.909,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.136,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.386,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 43.417,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.83,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 44.095,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 48.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.195,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 53.446,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 54.019,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 54.519,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 55.403,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 59.703,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 59.985,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 62.24,
+   "arq": "pop.wav",
+   "vol": 0.16
+  }
+ ],
+ "cta": 66.678,
+ "sfx": "assets/sfx.flac"
+}

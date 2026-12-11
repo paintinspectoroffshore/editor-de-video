@@ -1,0 +1,2212 @@
+{
+ "perfil": "@well.free",
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.4,
+   "similarity_boost": 0.85
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.08,
+  "limiarSilencio": "-32dB",
+  "tag": [
+   "confiante",
+   "intenso"
+  ]
+ },
+ "titulo": "Você vive em uma simulação? (quadro)",
+ "composicao": "Quadro",
+ "duracaoMax": 110,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.06,
+ "pronuncia": {
+  "Bostrom": "Bóstrom",
+  "Musk": "Mâsk",
+  "David Chalmers": "Dêivid Tchálmers",
+  "Neil deGrasse Tyson": "Níl de Grás Táisson",
+  "Vopson": "Vópson",
+  "Genie 3": "Djíni três",
+  "Pong": "Pongue",
+  "NPC": "ene pê cê",
+  "A IA": "a inteligência artificial",
+  "IA": "á í"
+ },
+ "destaques": [
+  "provar",
+  "simulação",
+  "discordar",
+  "2003",
+  "três",
+  "dentro",
+  "bilhões",
+  "1972",
+  "real",
+  "25%",
+  "50%",
+  "meio",
+  "máxima",
+  "medida",
+  "olha",
+  "gravidade",
+  "dados",
+  "25",
+  "festa",
+  "mundos",
+  "mil",
+  "original",
+  "ninguém",
+  "impossível",
+  "simulação",
+  "jogador",
+  "NPC"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 872,
+   "z": 1.2,
+   "r": -1.4
+  },
+  {
+   "t": 0.3,
+   "d": 2,
+   "x": 590,
+   "y": 992,
+   "z": 1.02,
+   "r": 0
+  },
+  {
+   "t": 2.6,
+   "d": 0.85,
+   "x": 630,
+   "y": 1072,
+   "z": 1.08,
+   "r": 1
+  },
+  {
+   "t": 5.133,
+   "d": 0.85,
+   "x": 1650,
+   "y": 932,
+   "z": 1.02,
+   "r": -0.8
+  },
+  {
+   "t": 7.8,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0.7
+  },
+  {
+   "t": 10.933,
+   "d": 0.85,
+   "x": 2710,
+   "y": 932,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 16.146,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.04,
+   "r": -0.8
+  },
+  {
+   "t": 18.4,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.03,
+   "r": 0.8
+  },
+  {
+   "t": 20.092,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2157,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 23.833,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2137,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 27.153,
+   "d": 0.85,
+   "x": 1610,
+   "y": 2137,
+   "z": 1.04,
+   "r": -0.8
+  },
+  {
+   "t": 28.535,
+   "d": 0.85,
+   "x": 1680,
+   "y": 2157,
+   "z": 1.03,
+   "r": 0.8
+  },
+  {
+   "t": 30.833,
+   "d": 0.85,
+   "x": 570,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 34.36,
+   "d": 0.85,
+   "x": 610,
+   "y": 2077,
+   "z": 1.02,
+   "r": 0.8
+  },
+  {
+   "t": 37.004,
+   "d": 0.85,
+   "x": 590,
+   "y": 2177,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 39.833,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 44.039,
+   "d": 0.85,
+   "x": 590,
+   "y": 3352,
+   "z": 1.02,
+   "r": -0.8
+  },
+  {
+   "t": 48.1,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3212,
+   "z": 1.02,
+   "r": -0.6
+  },
+  {
+   "t": 51.007,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3292,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 53.8,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3182,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 57.176,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 63.367,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4357,
+   "z": 1.02,
+   "r": 0
+  },
+  {
+   "t": 66.898,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4447,
+   "z": 1.0,
+   "r": 0.7
+  },
+  {
+   "t": 68.767,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4327,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 72.049,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4447,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 76.534,
+   "d": 0.85,
+   "x": 590,
+   "y": 4327,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 81.124,
+   "d": 0.85,
+   "x": 590,
+   "y": 4517,
+   "z": 1.03,
+   "r": -0.8
+  },
+  {
+   "t": 82.66680000000001,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 432,
+   "txt": "posso provar que\nvocê vive em uma",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "texto",
+   "t": 1.433,
+   "x": 590,
+   "y": 657,
+   "txt": "*simulação*",
+   "centro": true,
+   "tam": 170,
+   "vel": 22
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 570,
+   "y": 1172,
+   "src": "gatocara",
+   "w": 330,
+   "prop": 0.4579,
+   "px": 386,
+   "bug": 1.733,
+   "bugDur": 0.8
+  },
+  {
+   "tipo": "balao",
+   "t": 2.734,
+   "x": 890,
+   "y": 932,
+   "txt": "eu já sabia",
+   "tam": 62,
+   "rabo": "12%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.005,
+   "x": 590,
+   "y": 1532,
+   "txt": "discorda até o final",
+   "tam": 54,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 5.6334,
+   "x": 1530,
+   "y": 732,
+   "src": "bostrom",
+   "w": 640,
+   "prop": 1.1011,
+   "px": 1100,
+   "rot": -1
+  },
+  {
+   "tipo": "texto",
+   "t": 5.3,
+   "x": 1990,
+   "y": 462,
+   "txt": "2003",
+   "centro": true,
+   "tam": 120,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.6,
+   "x": 1530,
+   "y": 1047,
+   "txt": "Nick Bostrom · Oxford",
+   "tam": 54
+  },
+  {
+   "tipo": "impresso",
+   "t": 8.233,
+   "x": 1820,
+   "y": 1332,
+   "src": "p_bostrom.jpg",
+   "w": 500,
+   "prop": 1.6923,
+   "rot": 3,
+   "leg": "artigo original, 2003",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 9.54,
+   "x": 1340,
+   "y": 1252,
+   "txt": "uma é\n*verdade*",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "texto",
+   "t": 11.3334,
+   "x": 2270,
+   "y": 502,
+   "txt": "1",
+   "centro": true,
+   "tam": 180,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 11.35,
+   "x": 2370,
+   "y": 652,
+   "txt": "acaba antes",
+   "centro": false,
+   "tam": 78,
+   "vel": 36
+  },
+  {
+   "tipo": "linha",
+   "t": 11.1,
+   "x": 2230,
+   "y": 777,
+   "pts": [
+    [
+     2230,
+     777
+    ],
+    [
+     3190,
+     774
+    ]
+   ],
+   "cor": "cinza",
+   "lw": 4,
+   "dash": true,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 11.5834,
+   "x": 2270,
+   "y": 862,
+   "txt": "2",
+   "centro": true,
+   "tam": 180,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 14.58,
+   "x": 2370,
+   "y": 1012,
+   "txt": "não quer",
+   "centro": false,
+   "tam": 78,
+   "vel": 36
+  },
+  {
+   "tipo": "linha",
+   "t": 14.33,
+   "x": 2230,
+   "y": 1137,
+   "pts": [
+    [
+     2230,
+     1137
+    ],
+    [
+     3190,
+     1134
+    ]
+   ],
+   "cor": "cinza",
+   "lw": 4,
+   "dash": true,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 11.8334,
+   "x": 2270,
+   "y": 1222,
+   "txt": "3",
+   "centro": true,
+   "tam": 180,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.496000000000002,
+   "x": 2550,
+   "y": 1372,
+   "txt": "*já estamos dentro*",
+   "centro": false,
+   "tam": 66,
+   "vel": 36
+  },
+  {
+   "tipo": "desenho",
+   "t": 12.072,
+   "x": 3040,
+   "y": 572,
+   "src": "explosao",
+   "w": 240,
+   "cor": "vermelho",
+   "lw": 6
+  },
+  {
+   "tipo": "foto",
+   "t": 14.899,
+   "x": 3110,
+   "y": 962,
+   "src": "homem3g",
+   "w": 100,
+   "prop": 0.359,
+   "px": 382
+  },
+  {
+   "tipo": "balao",
+   "t": 15.624,
+   "x": 2910,
+   "y": 882,
+   "txt": "preguiça",
+   "tam": 52,
+   "rabo": "70%"
+  },
+  {
+   "tipo": "foto",
+   "t": 16.871,
+   "x": 2420,
+   "y": 1382,
+   "src": "nao",
+   "w": 170,
+   "prop": 0.5664,
+   "px": 623,
+   "bug": 17.771
+  },
+  {
+   "tipo": "elipse",
+   "t": 17.771,
+   "x": 2860,
+   "y": 1412,
+   "rx": 340,
+   "ry": 90,
+   "d": 0.5
+  },
+  {
+   "tipo": "foto",
+   "t": 18.7501,
+   "x": 2510,
+   "y": 1947,
+   "src": "muskcar",
+   "w": 470,
+   "prop": 0.6418,
+   "px": 706,
+   "rot": -3,
+   "bug": 21.858
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.667,
+   "x": 2500,
+   "y": 2337,
+   "txt": "Elon Musk",
+   "tam": 62
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.333,
+   "x": 3000,
+   "y": 1867,
+   "src": "p_musk.jpg",
+   "w": 330,
+   "prop": 0.698,
+   "rot": 4,
+   "leg": "2025, com motosserra",
+   "tl": 26
+  },
+  {
+   "tipo": "numero",
+   "t": 22.558,
+   "x": 2710,
+   "y": 2427,
+   "valor": 1,
+   "suf": " em bilhões",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 21.858,
+   "x": 2710,
+   "y": 2577,
+   "txt": "de ser a realidade original",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.125,
+   "x": 2710,
+   "y": 2692,
+   "txt": "Code Conference, 2016 · caricatura: DonkeyHotey",
+   "tam": 30
+  },
+  {
+   "tipo": "balao",
+   "t": 23.225,
+   "x": 2970,
+   "y": 2267,
+   "txt": "confia",
+   "tam": 64,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "texto",
+   "t": 24.0,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o motivo?",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "foto",
+   "t": 24.769,
+   "x": 1395,
+   "y": 2017,
+   "src": "pong",
+   "w": 400,
+   "prop": 0.8883,
+   "px": 835,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 24.969,
+   "x": 1395,
+   "y": 2317,
+   "txt": "1972",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "texto",
+   "t": 27.153,
+   "x": 1395,
+   "y": 2447,
+   "txt": "2 riscos e\n1 bolinha",
+   "centro": true,
+   "tam": 74
+  },
+  {
+   "tipo": "linha",
+   "t": 28.535,
+   "x": 1580,
+   "y": 2377,
+   "pts": [
+    [
+     1580,
+     2377
+    ],
+    [
+     1770,
+     2377
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.35
+  },
+  {
+   "tipo": "foto",
+   "t": 28.535,
+   "x": 1905,
+   "y": 2017,
+   "src": "gatopc",
+   "w": 400,
+   "prop": 0.8013,
+   "px": 742,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 28.735,
+   "x": 1905,
+   "y": 2317,
+   "txt": "hoje",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho",
+   "vel": 14
+  },
+  {
+   "tipo": "balao",
+   "t": 30.535,
+   "x": 1930,
+   "y": 2592,
+   "txt": "é real?",
+   "tam": 62,
+   "rabo": "20%",
+   "rot": 3
+  },
+  {
+   "tipo": "foto",
+   "t": 31.233399999999996,
+   "x": 290,
+   "y": 1867,
+   "src": "chalmers",
+   "w": 230,
+   "prop": 0.3609,
+   "px": 397
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 31.766,
+   "x": 310,
+   "y": 2162,
+   "txt": "David Chalmers",
+   "tam": 42
+  },
+  {
+   "tipo": "numero",
+   "t": 33.033,
+   "x": 310,
+   "y": 2212,
+   "valor": 25,
+   "suf": "%",
+   "pre": "≥ ",
+   "tam": 120,
+   "d": 0.5
+  },
+  {
+   "tipo": "foto",
+   "t": 32.3334,
+   "x": 840,
+   "y": 1867,
+   "src": "tyson",
+   "w": 480,
+   "prop": 0.9369,
+   "px": 921
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.972,
+   "x": 840,
+   "y": 2162,
+   "txt": "Neil deGrasse Tyson",
+   "tam": 42
+  },
+  {
+   "tipo": "numero",
+   "t": 35.794,
+   "x": 840,
+   "y": 2212,
+   "valor": 50,
+   "suf": "%",
+   "tam": 120,
+   "de": 25,
+   "d": 0.5
+  },
+  {
+   "tipo": "linha",
+   "t": 37.004,
+   "x": 130,
+   "y": 2372,
+   "pts": [
+    [
+     130,
+     2372
+    ],
+    [
+     1050,
+     2369
+    ]
+   ],
+   "lw": 5,
+   "cor": "cinza",
+   "dash": true,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 37.537,
+   "x": 590,
+   "y": 2397,
+   "txt": "Columbia: quase meio a meio",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "caixa",
+   "t": 38.204,
+   "x": 170,
+   "y": 2492,
+   "w": 400,
+   "h": 90,
+   "hach": "#1f4fc4",
+   "d": 0.4
+  },
+  {
+   "tipo": "caixa",
+   "t": 38.404,
+   "x": 570,
+   "y": 2492,
+   "w": 440,
+   "h": 90,
+   "hach": "#d9321f",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 38.892,
+   "x": 370,
+   "y": 2592,
+   "txt": "simulação",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 39.426,
+   "x": 790,
+   "y": 2592,
+   "txt": "realidade",
+   "centro": true,
+   "tam": 56,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.892,
+   "x": 590,
+   "y": 2697,
+   "txt": "fontes: Reality+ · Scientific American",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 40.2,
+   "x": 590,
+   "y": 2722,
+   "txt": "repara nos *sinais*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "cota",
+   "t": 41.372,
+   "x": 170,
+   "y": 2992,
+   "x2": 1010,
+   "y2": 2992,
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 41.772,
+   "x": 590,
+   "y": 2852,
+   "txt": "luz: 299.792 km/s",
+   "centro": true,
+   "tam": 84,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.839,
+   "x": 590,
+   "y": 3092,
+   "txt": "limite de processador?",
+   "tam": 50,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 44.039,
+   "x": 330,
+   "y": 3522,
+   "src": "gatosusto",
+   "w": 400,
+   "prop": 0.8036,
+   "px": 884,
+   "rot": -3,
+   "bug": 44.472,
+   "bugDur": 1
+  },
+  {
+   "tipo": "balao",
+   "t": 45.572,
+   "x": 670,
+   "y": 3252,
+   "txt": "não olha!",
+   "tam": 64,
+   "rabo": "8%"
+  },
+  {
+   "tipo": "ima",
+   "t": 44.189,
+   "x": 710,
+   "y": 3452,
+   "cor": "#1f4fc4",
+   "s": 46
+  },
+  {
+   "tipo": "ima",
+   "t": 44.309,
+   "x": 840,
+   "y": 3452,
+   "cor": "#1f4fc4",
+   "s": 46,
+   "ate": 47.005
+  },
+  {
+   "tipo": "ima",
+   "t": 44.429,
+   "x": 970,
+   "y": 3452,
+   "cor": "#1f4fc4",
+   "s": 46
+  },
+  {
+   "tipo": "ima",
+   "t": 44.549,
+   "x": 710,
+   "y": 3562,
+   "cor": "#1f4fc4",
+   "s": 46,
+   "ate": 47.005
+  },
+  {
+   "tipo": "ima",
+   "t": 44.669,
+   "x": 840,
+   "y": 3562,
+   "cor": "#1f4fc4",
+   "s": 46
+  },
+  {
+   "tipo": "ima",
+   "t": 44.789,
+   "x": 970,
+   "y": 3562,
+   "cor": "#1f4fc4",
+   "s": 46,
+   "ate": 47.005
+  },
+  {
+   "tipo": "texto",
+   "t": 47.005,
+   "x": 835,
+   "y": 3642,
+   "txt": "só carrega o\nque você *olha*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "impresso",
+   "t": 48.500099999999996,
+   "x": 1460,
+   "y": 2972,
+   "src": "p_vopson.jpg",
+   "w": 560,
+   "prop": 1.4,
+   "rot": -2,
+   "leg": "Melvin Vopson · AIP Advances, 2025",
+   "tl": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 48.2,
+   "x": 2000,
+   "y": 2732,
+   "txt": "2025",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "foto",
+   "t": 51.007,
+   "x": 1980,
+   "y": 3292,
+   "src": "pombo",
+   "w": 370,
+   "prop": 0.8011,
+   "px": 588,
+   "rot": 2
+  },
+  {
+   "tipo": "balao",
+   "t": 51.357,
+   "x": 1980,
+   "y": 2962,
+   "txt": "gravidade?\nnem ligo",
+   "tam": 50,
+   "rabo": "40%"
+  },
+  {
+   "tipo": "linha",
+   "t": 52.773,
+   "x": 1170,
+   "y": 3602,
+   "pts": [
+    [
+     1170,
+     3602
+    ],
+    [
+     1320,
+     3602
+    ]
+   ],
+   "lw": 10,
+   "seta": true,
+   "cor": "azul",
+   "d": 0.3
+  },
+  {
+   "tipo": "linha",
+   "t": 52.773,
+   "x": 1730,
+   "y": 3602,
+   "pts": [
+    [
+     1730,
+     3602
+    ],
+    [
+     1580,
+     3602
+    ]
+   ],
+   "lw": 10,
+   "seta": true,
+   "cor": "azul",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 52.673,
+   "x": 1450,
+   "y": 3472,
+   "txt": "universo.zip",
+   "tam": 72,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 53.14,
+   "x": 1450,
+   "y": 3652,
+   "txt": "*dados*",
+   "centro": true,
+   "tam": 150
+  },
+  {
+   "tipo": "foto",
+   "t": 53.933,
+   "x": 2400,
+   "y": 2982,
+   "src": "robo",
+   "w": 290,
+   "prop": 0.6245,
+   "px": 687,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 55.0,
+   "x": 2900,
+   "y": 2742,
+   "txt": "a IA\n*acelera*",
+   "centro": true,
+   "tam": 130
+  },
+  {
+   "tipo": "impresso",
+   "t": 56.243,
+   "x": 2920,
+   "y": 3212,
+   "src": "p_small.jpg",
+   "w": 470,
+   "prop": 2.0,
+   "rot": 3,
+   "leg": "Stanford e Google, 2023",
+   "tl": 28
+  },
+  {
+   "tipo": "ima",
+   "t": 57.176,
+   "x": 2270,
+   "y": 3342,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.226,
+   "x": 2350,
+   "y": 3342,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.276,
+   "x": 2430,
+   "y": 3342,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.326,
+   "x": 2510,
+   "y": 3342,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.376000000000005,
+   "x": 2590,
+   "y": 3342,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.426,
+   "x": 2270,
+   "y": 3422,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.476,
+   "x": 2350,
+   "y": 3422,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.526,
+   "x": 2430,
+   "y": 3422,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.576,
+   "x": 2510,
+   "y": 3422,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.626000000000005,
+   "x": 2590,
+   "y": 3422,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.676,
+   "x": 2270,
+   "y": 3502,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.726,
+   "x": 2350,
+   "y": 3502,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.776,
+   "x": 2430,
+   "y": 3502,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.826,
+   "x": 2510,
+   "y": 3502,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.876000000000005,
+   "x": 2590,
+   "y": 3502,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.926,
+   "x": 2270,
+   "y": 3582,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 57.976,
+   "x": 2350,
+   "y": 3582,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.026,
+   "x": 2430,
+   "y": 3582,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.076,
+   "x": 2510,
+   "y": 3582,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.126000000000005,
+   "x": 2590,
+   "y": 3582,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.176,
+   "x": 2270,
+   "y": 3662,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.226,
+   "x": 2350,
+   "y": 3662,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.276,
+   "x": 2430,
+   "y": 3662,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.326,
+   "x": 2510,
+   "y": 3662,
+   "cor": "#1f4fc4",
+   "s": 56
+  },
+  {
+   "tipo": "ima",
+   "t": 58.376000000000005,
+   "x": 2590,
+   "y": 3662,
+   "cor": "#33353b",
+   "s": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 57.676,
+   "x": 2440,
+   "y": 3737,
+   "txt": "25 agentes",
+   "centro": true,
+   "tam": 76,
+   "cor": "azul"
+  },
+  {
+   "tipo": "balao",
+   "t": 60.254,
+   "x": 2900,
+   "y": 3507,
+   "txt": "festa hoje!",
+   "tam": 68,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "balao",
+   "t": 61.521,
+   "x": 3080,
+   "y": 3642,
+   "txt": "bora!",
+   "tam": 56,
+   "rabo": "60%",
+   "rot": 4
+  },
+  {
+   "tipo": "balao",
+   "t": 62.321,
+   "x": 2880,
+   "y": 3762,
+   "txt": "vem comigo?",
+   "tam": 50,
+   "rabo": "20%",
+   "rot": -4
+  },
+  {
+   "tipo": "impresso",
+   "t": 63.7168,
+   "x": 2710,
+   "y": 4207,
+   "src": "p_genie.jpg",
+   "w": 640,
+   "prop": 1.0579,
+   "rot": -1.5,
+   "leg": "Genie 3 · Google DeepMind, 2025",
+   "tl": 30,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 67.398,
+   "x": 2430,
+   "y": 4687,
+   "txt": "1 frase",
+   "tam": 66
+  },
+  {
+   "tipo": "linha",
+   "t": 67.598,
+   "x": 2590,
+   "y": 4687,
+   "pts": [
+    [
+     2590,
+     4687
+    ],
+    [
+     2730,
+     4687
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 67.548,
+   "x": 2980,
+   "y": 4647,
+   "txt": "*mundo inteiro*",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 68.023,
+   "x": 2730,
+   "y": 4867,
+   "txt": "TEMPO REAL",
+   "tam": 104,
+   "rot": -4,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 68.9668,
+   "x": 1210,
+   "y": 4007,
+   "pts": [
+    [
+     1210,
+     4007
+    ],
+    [
+     2100,
+     4003
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "texto",
+   "t": 70.2,
+   "x": 1280,
+   "y": 4027,
+   "txt": "Pong",
+   "centro": true,
+   "tam": 62,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 70.634,
+   "x": 1540,
+   "y": 4027,
+   "txt": "hoje",
+   "centro": true,
+   "tam": 62,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 71.602,
+   "x": 1940,
+   "y": 4027,
+   "txt": "+1.000 anos",
+   "centro": true,
+   "tam": 62,
+   "cor": "azul"
+  },
+  {
+   "tipo": "foto",
+   "t": 70.2,
+   "x": 1280,
+   "y": 3907,
+   "src": "pong",
+   "w": 130,
+   "prop": 0.8883,
+   "px": 835
+  },
+  {
+   "tipo": "foto",
+   "t": 70.634,
+   "x": 1540,
+   "y": 3907,
+   "src": "gatopc",
+   "w": 120,
+   "prop": 0.8013,
+   "px": 742
+  },
+  {
+   "tipo": "texto",
+   "t": 71.602,
+   "x": 1930,
+   "y": 3872,
+   "txt": "*???*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.169,
+   "x": 1220,
+   "y": 4177,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.219,
+   "x": 1370,
+   "y": 4177,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.26899999999999,
+   "x": 1520,
+   "y": 4177,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.319,
+   "x": 1670,
+   "y": 4177,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.369,
+   "x": 1820,
+   "y": 4177,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.419,
+   "x": 1970,
+   "y": 4177,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.469,
+   "x": 1220,
+   "y": 4269,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.51899999999999,
+   "x": 1370,
+   "y": 4269,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.569,
+   "x": 1520,
+   "y": 4269,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.619,
+   "x": 1670,
+   "y": 4269,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.669,
+   "x": 1820,
+   "y": 4269,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.719,
+   "x": 1970,
+   "y": 4269,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.76899999999999,
+   "x": 1220,
+   "y": 4361,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.819,
+   "x": 1370,
+   "y": 4361,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.869,
+   "x": 1520,
+   "y": 4361,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.919,
+   "x": 1670,
+   "y": 4361,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 71.969,
+   "x": 1820,
+   "y": 4361,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.01899999999999,
+   "x": 1970,
+   "y": 4361,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.069,
+   "x": 1220,
+   "y": 4453,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.119,
+   "x": 1370,
+   "y": 4453,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.169,
+   "x": 1520,
+   "y": 4453,
+   "w": 104,
+   "h": 64,
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.219,
+   "x": 1670,
+   "y": 4453,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.26899999999999,
+   "x": 1820,
+   "y": 4453,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.319,
+   "x": 1970,
+   "y": 4453,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.369,
+   "x": 1220,
+   "y": 4545,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.419,
+   "x": 1370,
+   "y": 4545,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.469,
+   "x": 1520,
+   "y": 4545,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.51899999999999,
+   "x": 1670,
+   "y": 4545,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.569,
+   "x": 1820,
+   "y": 4545,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 72.619,
+   "x": 1970,
+   "y": 4545,
+   "w": 104,
+   "h": 64,
+   "cor": "azul",
+   "lw": 4,
+   "d": 0.2
+  },
+  {
+   "tipo": "elipse",
+   "t": 74.049,
+   "x": 1572,
+   "y": 4485,
+   "rx": 100,
+   "ry": 66,
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 72.882,
+   "x": 1650,
+   "y": 4697,
+   "txt": "bilhões de mundos falsos",
+   "tam": 48
+  },
+  {
+   "tipo": "texto",
+   "t": 74.785,
+   "x": 1650,
+   "y": 4762,
+   "txt": "e você está justo\nno *original*?",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 77.466,
+   "x": 590,
+   "y": 3867,
+   "txt": "ninguém *provou*",
+   "centro": true,
+   "tam": 108
+  },
+  {
+   "tipo": "impresso",
+   "t": 78.585,
+   "x": 400,
+   "y": 4247,
+   "src": "p_ubc.jpg",
+   "w": 500,
+   "prop": 1.1966,
+   "rot": -2,
+   "leg": "UBC Okanagan, out/2025",
+   "tl": 28
+  },
+  {
+   "tipo": "carimbo",
+   "t": 80.474,
+   "x": 800,
+   "y": 4237,
+   "txt": "IMPOSSÍVEL?",
+   "tam": 68,
+   "rot": -10
+  },
+  {
+   "tipo": "foto",
+   "t": 81.124,
+   "x": 870,
+   "y": 4737,
+   "src": "gatobully",
+   "w": 330,
+   "prop": 0.6782,
+   "px": 746,
+   "rot": 2,
+   "bug": 82.257,
+   "bugDur": 0.6
+  },
+  {
+   "tipo": "balao",
+   "t": 81.791,
+   "x": 400,
+   "y": 4737,
+   "txt": "é o que uma\nsimulação diria",
+   "tam": 68,
+   "rabo": "75%"
+  },
+  {
+   "tipo": "texto",
+   "t": 82.7668,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "você é *jogador* ou *NPC*?",
+   "centro": true,
+   "tam": 220,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Posso provar que você vive em uma simulação!",
+   "blocos": [],
+   "duracao": 2.5667
+  },
+  {
+   "fala": "Duvida? Então tenta discordar até o final.",
+   "blocos": [],
+   "duracao": 2.5667
+  },
+  {
+   "fala": "Em 2003, o filósofo Nick Bostrom, de Oxford, soltou a bomba: uma destas três frases é verdade.",
+   "blocos": [],
+   "duracao": 5.8
+  },
+  {
+   "fala": "Um: a humanidade acaba antes de criar mundos simulados. Dois: ela consegue, mas não quer. Três: a gente já está dentro de um.",
+   "blocos": [],
+   "duracao": 7.4667
+  },
+  {
+   "fala": "Elon Musk foi mais longe: a chance de isto aqui ser a realidade original é de uma em bilhões.",
+   "blocos": [],
+   "duracao": 5.4333
+  },
+  {
+   "fala": "O motivo? Em 1972, videogame era isso: dois riscos e uma bolinha. Hoje, você quase não distingue do real.",
+   "blocos": [],
+   "duracao": 7.0
+  },
+  {
+   "fala": "O filósofo David Chalmers fala em pelo menos 25%. Neil deGrasse Tyson já falou em 50%. E um astrônomo de Columbia fez a conta: quase meio a meio.",
+   "blocos": [],
+   "duracao": 9.0
+  },
+  {
+   "fala": "Agora repara nos sinais. A luz tem velocidade máxima, igual processador. E a partícula muda de comportamento quando é medida, tipo jogo que só carrega o que você olha.",
+   "blocos": [],
+   "duracao": 8.2667
+  },
+  {
+   "fala": "Em 2025, o físico Melvin Vopson publicou: a gravidade pode ser o universo compactando dados.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "E a inteligência artificial acelera tudo. Em 2023, 25 agentes viveram numa cidade virtual. Um queria dar uma festa: eles espalharam o convite e até marcaram encontros.",
+   "blocos": [],
+   "duracao": 9.5667
+  },
+  {
+   "fala": "Em 2025, o Genie 3, do Google, criou mundos inteiros a partir de uma frase. Em tempo real.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Se em cinquenta anos fomos do Pong até aqui, imagina em mil. Bilhões de mundos falsos e um só original. Qual a chance de você estar justo no original?",
+   "blocos": [],
+   "duracao": 7.7667
+  },
+  {
+   "fala": "Provar mesmo, ninguém provou. Um estudo de 2025 até diz que é impossível. Mas não é isso que uma simulação diria?",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "E você: é jogador ou é NPC? Comenta aqui e segue o @well.free.",
+   "blocos": [],
+   "duracao": 5.9667
+  }
+ ],
+ "sons": [
+  {
+   "t": 1.733,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.834,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 4.225,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.82,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.119,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.724,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 17.091,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.771,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.858,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.887,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.553,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.345,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.325,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 24.989,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.755,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.635,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 31.453,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.986,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.553,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.192,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.112,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 43.059,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 44.259,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.472,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 45.672,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 48.72,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 51.227,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 51.457,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 52.893,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 54.153,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 56.463,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 57.176,
+   "arq": "tick.wav",
+   "vol": 0.15
+  },
+  {
+   "t": 60.354,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 61.621,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 62.421,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 63.937,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 67.618,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 68.103,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 70.42,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 70.854,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 73.102,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 78.805,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 80.554,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 81.344,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 82.257,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 81.891,
+   "arq": "pop.wav",
+   "vol": 0.16
+  }
+ ],
+ "cta": 85.719
+}

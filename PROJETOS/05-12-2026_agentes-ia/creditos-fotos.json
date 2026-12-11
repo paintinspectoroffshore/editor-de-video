@@ -1,0 +1,56 @@
+{
+ "musk": {
+  "titulo": "Elon Musk 2011 Shankbone",
+  "autor": "david_shankbone",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/27865228@N06/5656734052"
+ },
+ "estagiarios": {
+  "titulo": "Confident Business",
+  "autor": "Matt Moloney",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/confident-business-4Q1S53WMQ6"
+ },
+ "rebelde": {
+  "titulo": "File:Confidence is key (unsplash).jpg",
+  "autor": "Dami Adebayo https://unsplash.com/@dammypayne",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=69447957"
+ },
+ "notebook": {
+  "titulo": "Free isolated laptop image",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5907652/photo-image-background-public-domain-technology"
+ },
+ "p_muse": {
+  "titulo": "Print de reportagem",
+  "autor": "TV Sim Brasil",
+  "licenca": "print de página (citação)",
+  "pagina": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/03/muse-agente-ia-meta-chega-graca-brasil"
+ },
+ "p_dots": {
+  "titulo": "Print de reportagem",
+  "autor": "Tecnoblog",
+  "licenca": "print de página (citação)",
+  "pagina": "https://tecnoblog.net/noticias/chatgpt-dots-openai-lanca-agentes-de-ia-que-trabalham-sozinhos/"
+ },
+ "p_plus": {
+  "titulo": "Print de reportagem",
+  "autor": "Tele.Síntese",
+  "licenca": "print de página (citação)",
+  "pagina": "https://telesintese.com.br/openai-libera-agente-de-ia-24h-para-assinantes-do-chatgpt-plus/"
+ },
+ "p_grok": {
+  "titulo": "Print de reportagem",
+  "autor": "Hora de Codar",
+  "licenca": "print de página (citação)",
+  "pagina": "https://horadecodar.com.br/grok-bot/"
+ },
+ "p_mentiu": {
+  "titulo": "Print de reportagem",
+  "autor": "Tecnoblog",
+  "licenca": "print de página (citação)",
+  "pagina": "https://tecnoblog.net/noticias/grok-bot-tentou-acessar-contas-sem-autorizacao-e-depois-mentiu/"
+ }
+}

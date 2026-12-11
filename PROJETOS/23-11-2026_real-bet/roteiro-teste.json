@@ -1,0 +1,77 @@
+{
+  "titulo": "Teste do estilo Observação (não é o roteiro do vídeo)",
+  "composicao": "Observacao",
+  "serie": "OBSERVAÇÃO Nº 01 · REAL BET",
+  "perfil": "@well.free",
+  "destaques": ["odd", "margem", "chance", "padrão"],
+  "cenas": [
+    {
+      "fala": "Observe comigo. Toda odd esconde uma chance que ninguém te mostra.",
+      "duracao": 5.5,
+      "fundo": "mesa",
+      "blocos": [
+        { "tipo": "monitor", "y": 700, "em": 0, "rotulo": "sala de análise · canal 01", "fonte": "cálculo 1/odd",
+          "painel": { "titulo": "chance implícita · 1x2", "canal": "ao vivo", "sufixo": "%", "casas": 1,
+            "itens": [ { "nome": "casa 2,10", "valor": 47.6 }, { "nome": "empate 3,40", "valor": 29.4 }, { "nome": "fora 3,60", "valor": 27.8 } ],
+            "nota": "odds de exemplo", "fonte": "1 ÷ odd" } },
+        { "tipo": "etiqueta", "texto": "caso nº 01", "x": 300, "y": 1160, "rot": -3, "em": "@chance" }
+      ]
+    },
+    {
+      "fala": "A partida vira uma ficha no mural. Casa, empate e fora.",
+      "duracao": 5,
+      "fundo": "mural",
+      "blocos": [
+        { "tipo": "polaroid", "x": 540, "y": 700, "rot": -2, "em": 0, "legenda": "ficha do jogo",
+          "ficha": { "liga": "rodada · exemplo", "casa": "CAS", "fora": "VIS", "probs": [47.6, 29.4, 27.8] } },
+        { "tipo": "etiqueta", "texto": "probabilidade implícita", "y": 1150, "em": "@mural" },
+        { "tipo": "postit", "texto": "soma passa de 100%?", "x": 800, "y": 340, "rot": 5, "tam": 0.8, "em": "@empate" }
+      ]
+    },
+    {
+      "fala": "Três sinais de que a conta não fecha.",
+      "duracao": 5,
+      "fundo": "mesa",
+      "blocos": [
+        { "tipo": "lista", "titulo": "sinais · real bet", "sub": "dossiê nº 01", "y": 760, "em": 0,
+          "itens": [ { "t": "soma acima de 100%", "em": "@sinais" }, { "t": "margem da casa", "em": "@conta" }, { "t": "odd sem valor", "em": "@fecha" } ] }
+      ]
+    },
+    {
+      "fala": "Somando tudo dá cento e quatro vírgula oito por cento. A margem fica com a casa.",
+      "duracao": 6,
+      "fundo": "preto",
+      "blocos": [
+        { "tipo": "numero", "valor": 104.8, "casas": 1, "sufixo": "%", "rotulo": "soma das chances", "fonte": "1/2,10 + 1/3,40 + 1/3,60", "y": 720, "em": 0 },
+        { "tipo": "carimbo", "texto": "margem 4,8%", "y": 1080, "em": "@margem" }
+      ]
+    },
+    {
+      "fala": "A prova está no papel. O modelo calcula a chance real.",
+      "duracao": 6,
+      "fundo": "mural-vazio",
+      "blocos": [
+        { "tipo": "papel", "y": 760, "tam": 0.85, "em": 0, "revista": "nota técnica · real bet", "titulo": "Probabilidade implícita e margem",
+          "autores": "cálculo: p = 1 / odd", "linhas": ["Odd 2,10 equivale a 47,6%.", "Soma 1X2 do exemplo: 104,8%.", "Excesso de 4,8% = margem."], "marca": 2,
+          "carimbo": "conferido", "carimboEm": "@modelo", "circulo": { "x": 50, "y": 470, "w": 520, "h": 60, "em": "@papel" } }
+      ]
+    },
+    {
+      "fala": "E agora observe o padrão que se repete.",
+      "duracao": 4.5,
+      "fundo": "mural",
+      "blocos": [
+        { "tipo": "mascote", "pose": "celular", "y": 1000, "em": 0 },
+        { "tipo": "etiqueta", "texto": "reconheça o padrão", "y": 300, "em": "@padrão", "rot": 2 }
+      ]
+    },
+    {
+      "fala": "Me segue que eu te conto tudo que eu observei.",
+      "duracao": 5,
+      "fundo": "mesa",
+      "blocos": [
+        { "tipo": "seguir", "y": 820, "em": 0, "nome": "Well Machado", "posts": "120", "seguidores": "8.4 mil", "seguindo": "210", "bio": "Projetos do GitHub em poucos cliques", "circuloEm": "@conto", "cliqueEm": "@observei" }
+      ]
+    }
+  ]
+}

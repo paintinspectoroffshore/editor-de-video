@@ -1,0 +1,78 @@
+{
+ "slug": "paradoxo-fermi",
+ "titulo": "Cadê todo mundo?",
+ "relacionado": "consciencia-universo",
+ "destaques": "Fermi 1950 bilhões estrelas silêncio filtro",
+ "pronuncia": "Fermi=Férmi",
+ "falas": [
+  "Há centenas de bilhões de estrelas na galáxia. Então cadê todo mundo?",
+  "Em mil novecentos e cinquenta, o físico Enrico Fermi fez essa pergunta num almoço.",
+  "Se a vida fosse comum, alguém já teria nos achado ou nos mandado um sinal.",
+  "Mas o céu está em silêncio: ou somos raros, ou existe um grande filtro no caminho.",
+  "E se o filtro estiver atrás de nós? Ou, pior, à nossa frente?"
+ ],
+ "cenas": [
+  {
+   "t": "cadê *todo mundo*?",
+   "img": "i0.jpg",
+   "leg": "Via Láctea",
+   "gif": "112_engracado_rato_sorrindo",
+   "gt": "alguém aí?",
+   "A": "centenas de *bilhões*\nde estrelas",
+   "car": "SILÊNCIO"
+  },
+  {
+   "t": "o *almoço* de Fermi",
+   "num": {
+    "v": 1950
+   },
+   "nl": "Enrico Fermi, físico",
+   "gif": "113_engracado_gato_na_porta",
+   "gt": "cadê todo mundo?",
+   "C": "a pergunta de *almoço*",
+   "cota": "70+ anos sem resposta",
+   "ancs": {
+    "num": 0.5,
+    "cota": 0.65,
+    "C": 0.8,
+    "gif": 0.9
+   }
+  },
+  {
+   "t": "se fosse *comum*",
+   "img": "i2.jpg",
+   "leg": "radiotelescópio",
+   "gif": "177_surpresa_tartaruga_espantada",
+   "gt": "nenhum sinal",
+   "B": "alguém já\nteria nos\n*achado*",
+   "C": "mas o céu *calou*"
+  },
+  {
+   "t": "o grande *filtro*",
+   "img": "i3.jpg",
+   "leg": "céu noturno",
+   "gif": "134_medo_cachorro_no_escuro",
+   "gt": "silêncio demais",
+   "A": "ou somos *raros*\nou há um *filtro*",
+   "car": "FILTRO"
+  },
+  {
+   "t": "atrás ou à *frente*?",
+   "gif": "017_reacao_figura_no_escuro",
+   "gt": "ou à frente?",
+   "gw": 340,
+   "B": "o filtro\nestá onde?"
+  }
+ ],
+ "revela": "filtro *onde*?",
+ "legenda": "Há centenas de bilhões de estrelas na galáxia. Então cadê todo mundo? Em 1950, Enrico Fermi fez essa pergunta num almoço: se a vida fosse comum, alguém já teria nos achado. O céu está em silêncio. Somos raros, ou existe um grande filtro no caminho.\n\nE se o filtro estiver à nossa frente?\n\n#paradoxodefermi #universo #astronomia #ciencia #curiosidades",
+ "fontes": [
+  "Paradoxo de Fermi: almoço em Los Alamos, 1950; Hart, 1975; Hanson, The Great Filter, 1998.",
+  "Via Láctea: entre 100 e 400 bilhões de estrelas, estimativa da NASA/ESA."
+ ],
+ "q": {
+  "i0": "Milky Way galaxy night sky",
+  "i2": "radio telescope array",
+  "i3": "starry sky desert night"
+ }
+}

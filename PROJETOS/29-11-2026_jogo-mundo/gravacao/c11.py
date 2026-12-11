@@ -1,0 +1,8 @@
+cena('rua',6,"__hora(1010)",foco=(1300,1370,90),antes=75,camf="return [1335-t*5,24-t*.6,1440-t*6,1180,4,1270,52]")
+cena('aviao',6,"__hora(1000)",foco=(340,1400,300),antes=75,camf="return [520-t*10,34,1480-t*4,330,10,1345,50]")
+cena('espaco',9,"__hora(800);__her(1080,1300,1700,0.3,-0.75,6)",[(0,"__key(' ','Space');__key('shift','ShiftLeft')")]+[(3+i/30,f"__avatarDbg.look({0.3+i*.003},{-0.75+i*.002},6)") for i in range(0,90)],antes=30)
+print(j.js("JSON.stringify([__avatar.root.position.toArray(),__orbit])"))
+j.js("__solta()")
+cena('orbita',7,"__hora(800);__her(1080,1300,30000,0.3,-0.45,6)",[(0,"__key('w');__key('shift','ShiftLeft')")]+[(i/30,f"__avatarDbg.look({0.3+i*.0025},-0.42,6)") for i in range(0,200)],antes=90)
+cena('mergulho',9,"__hora(1010);__her(1080,1500,5200,0.2,-1.1,6)",[(.2,"__key('x')"),(.5,"__key('c')")],antes=60)
+print(j.js("JSON.stringify([__avatar.root.position.toArray(),__orbit])"))

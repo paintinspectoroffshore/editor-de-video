@@ -1,0 +1,79 @@
+{
+ "slug": "procrastinacao",
+ "titulo": "Por que você deixa para depois",
+ "relacionado": "cerebro-prisao",
+ "destaques": "procrastinação cérebro recompensa imediata depois cinco minutos",
+ "pronuncia": "",
+ "falas": [
+  "Você sabe que precisa fazer, e mesmo assim deixa para depois.",
+  "Não é preguiça: o cérebro prefere a recompensa de agora à do futuro.",
+  "Assistir a um vídeo dá prazer imediato; a prova daqui a duas semanas, só ansiedade.",
+  "Aí a tarefa vira um bicho, e a fuga vira o hábito.",
+  "O truque é começar por cinco minutos: quando você começa, o resto anda."
+ ],
+ "cenas": [
+  {
+   "t": "deixar para *depois*",
+   "img": "i0.jpg",
+   "leg": "amanhã eu faço",
+   "gif": "233_trabalho_preciso_desse_emprego",
+   "gt": "amanhã eu faço",
+   "A": "eu *sei* que preciso",
+   "car": "DEPOIS"
+  },
+  {
+   "t": "não é *preguiça*",
+   "num": {
+    "v": "agora"
+   },
+   "nl": "contra o *futuro*",
+   "gif": "124_raiva_patrick_bravo",
+   "gt": "é o cérebro!",
+   "C": "prefere o *prazer* de já",
+   "cota": "semanas de distância",
+   "ancs": {
+    "num": 0.4,
+    "cota": 0.6,
+    "C": 0.7,
+    "gif": 0.85
+   }
+  },
+  {
+   "t": "vídeo *agora*, prova *depois*",
+   "tam": 80,
+   "img": "i2.jpg",
+   "leg": "só mais um vídeo",
+   "gif": "194_rindo_lol",
+   "gt": "só mais um",
+   "B": "prazer\nimediato",
+   "C": "prova: 2 semanas"
+  },
+  {
+   "t": "a tarefa vira *bicho*",
+   "img": "i3.jpg",
+   "leg": "pilha crescendo",
+   "gif": "142_medo_sapo_roendo_unhas",
+   "gt": "ansiedade",
+   "A": "foge *de novo*",
+   "car": "BICHO"
+  },
+  {
+   "t": "comece por *5 minutos*",
+   "gif": "223_trabalho_gato_digitando",
+   "gt": "só 5 minutos",
+   "gw": 340,
+   "B": "começar\né *metade*"
+  }
+ ],
+ "revela": "*5 minutos* bastam",
+ "legenda": "Você sabe que precisa fazer e deixa para depois. Não é preguiça: o cérebro prefere a recompensa de agora à do futuro. A tarefa vira um bicho e a fuga vira hábito.\n\nO truque: comece por cinco minutos.\n\n#procrastinacao #produtividade #cerebro #foco #psicologia",
+ "fontes": [
+  "Desconto hiperbólico e viés do presente: Laibson, 1997; Piers Steel, meta-análise sobre procrastinação, Psychological Bulletin, 2007.",
+  "Procrastinar é falha de regulação de emoção, não de tempo: Tim Pychyl e Fuschia Sirois, 2013."
+ ],
+ "q": {
+  "i0": "alarm clock bedroom morning",
+  "i2": "person watching tv couch",
+  "i3": "pile of papers desk"
+ }
+}

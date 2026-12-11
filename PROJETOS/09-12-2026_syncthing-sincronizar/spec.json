@@ -1,0 +1,141 @@
+{
+ "slug": "syncthing-sincronizar",
+ "repo": "syncthing/syncthing",
+ "site": "https://syncthing.net",
+ "titulo": "Sincronize sem nuvem",
+ "nome": "Syncthing",
+ "carimbo": "SEM NUVEM",
+ "link": "https://github.com/syncthing/syncthing",
+ "destaques": "Syncthing sincronizar sem nuvem 91 mil",
+ "pronuncia": "Syncthing=Sink-thing; GitHub=Guít rãb",
+ "falas": [
+  "Dá para manter seus arquivos iguais em todos os aparelhos, sem nuvem?",
+  "O Syncthing sincroniza pastas direto entre os seus dispositivos.",
+  "Você liga os aparelhos, escolhe a pasta, e ela se atualiza criptografada.",
+  "É código aberto e tem mais de noventa e um mil estrelas no GitHub.",
+  "Que pasta sua merece ficar só com você? Comenta SYNCTHING que eu te envio o link no direct."
+ ],
+ "t": [
+  "arquivos *sem nuvem*",
+  "o *Syncthing*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "pastas iguais em\ntodos os *aparelhos*",
+ "c1": "direto, criptografado",
+ "passos": [
+  "ligar aparelhos",
+  "escolher pasta",
+  "sincronizar"
+ ],
+ "chave": "grátis · sem servidor de terceiros",
+ "licenca": "MPL · código aberto",
+ "pergunta": "que pasta merece\nficar só *com você*?",
+ "chave_cta": "SYNCTHING",
+ "revela": "tudo *igual*",
+ "m": [
+  "111_engracado_gato_andando_em_pe",
+  "154_dor_senhor_sorrindo_montanha_russa",
+  "184_rindo_streamer_prendendo_riso",
+  "113_engracado_gato_na_porta"
+ ],
+ "mt": [
+  "fugindo da nuvem",
+  "a nuvem lotou",
+  "sincronizou",
+  "chegou!"
+ ],
+ "legenda": "Dá para manter seus arquivos iguais em todos os aparelhos, sem nuvem? O Syncthing sincroniza pastas direto entre os seus dispositivos, de forma criptografada. Grátis, código aberto e mais de 91 mil estrelas no GitHub.\n\nQue pasta sua merece ficar só com você? Comenta SYNCTHING que eu te envio o link no direct.\n\n#syncthing #privacidade #opensource #sincronizacao #tecnologia",
+ "estrelas": 91546,
+ "forks": 5660,
+ "ano": "2013",
+ "cenas": [
+  {
+   "t": "arquivos *sem nuvem*",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/syncthing/syncthing",
+   "gif": "111_engracado_gato_andando_em_pe",
+   "gt": "fugindo da nuvem",
+   "A": "o projeto: *Syncthing*",
+   "car": "SEM NUVEM",
+   "tag": "GitHub · syncthing/syncthing",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *Syncthing*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "154_dor_senhor_sorrindo_montanha_russa",
+   "gt": "a nuvem lotou",
+   "B": "pastas iguais em\ntodos os *aparelhos*",
+   "C": "direto, criptografado",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · syncthing.net",
+   "passos": [
+    "ligar aparelhos",
+    "escolher pasta",
+    "sincronizar"
+   ],
+   "tag": "grátis · sem servidor de terceiros",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 91546,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "184_rindo_streamer_prendendo_riso",
+   "gt": "sincronizou",
+   "B": "MPL\ncódigo aberto",
+   "C": "5.660 forks",
+   "cota": "13 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "113_engracado_gato_na_porta",
+   "gt": "chegou!",
+   "gw": 330,
+   "B": "que pasta merece\nficar só *com você*?",
+   "car": "COMENTA SYNCTHING",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

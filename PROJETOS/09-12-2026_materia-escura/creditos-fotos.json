@@ -1,0 +1,50 @@
+{
+ "galaxia": {
+  "titulo": "Andromeda galaxy Ssc2005-20a1.jpg",
+  "autor": "NASA/JPL-Caltech/K. Gordon (University of Arizona)",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy_Ssc2005-20a1.jpg"
+ },
+ "iceberg": {
+  "titulo": "Iceberg in the Arctic with its underside exposed, brightened underwater.jpg",
+  "autor": "AWeith",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed,_brightened_underwater.jpg"
+ },
+ "rubin": {
+  "titulo": "Vera Rubin measuring spectra.jpg",
+  "autor": "NOIRLab/NSF/AURA",
+  "licenca": "BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vera_Rubin_measuring_spectra.jpg"
+ },
+ "coma": {
+  "titulo": "Hubble close-up on the Coma Cluster.jpg",
+  "autor": "ESA/Hubble &amp; NASA; D. Carter (LJMU)\n\nAcknowledgement: Ni",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hubble_close-up_on_the_Coma_Cluster.jpg"
+ },
+ "lente": {
+  "titulo": "Abell 1689 (heic0805d).jpg",
+  "autor": "NASA; ESA; L. Bradley (Johns Hopkins University); R. Bouwens",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Abell_1689_(heic0805d).jpg"
+ },
+ "bala": {
+  "titulo": "1E 0657-56 (Aglomerado da Bala)",
+  "autor": "NASA/CXC/CfA/M. Markevitch et al.; óptico: NASA/STScI, Magellan/U.Arizona/D. Clowe et al.",
+  "licenca": "Domínio público (NASA)",
+  "pagina": "https://chandra.harvard.edu/photo/2006/1e0657/"
+ },
+ "planck": {
+  "titulo": "Planck and the Cosmic Microwave Background (PIA17449)",
+  "autor": "NASA/JPL-Caltech",
+  "licenca": "Domínio público (NASA)",
+  "pagina": "https://images.nasa.gov/details/PIA17449"
+ },
+ "supernova": {
+  "titulo": "Hubble Supernova Bubble (GSFC_20171208_Archive_e001934)",
+  "autor": "NASA/ESA Hubble",
+  "licenca": "Domínio público (NASA)",
+  "pagina": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001934"
+ }
+}

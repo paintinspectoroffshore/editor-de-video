@@ -1,0 +1,419 @@
+{
+ "composicao": "CarrosselQuadro",
+ "paginas": [
+  {
+   "dur": 9,
+   "layout": "estrela",
+   "inicio": 0.7,
+   "passo": 0.8,
+   "area": [
+    390,
+    880
+   ],
+   "kicker": "O FUTURO DOS EMPREGOS · 2027",
+   "titulo": "O que muda no *seu trabalho* até 2032",
+   "sub": "1.500 empresas grandes responderam. *Salva pra montar seu plano.*",
+   "fonte": "Fórum Econômico Mundial, O Futuro dos Empregos 2027 · Diário do Comércio, 03/12/2026",
+   "nos": [
+    {
+     "txt": "O relatório",
+     "sub": "1.500+ empresas\n55 países",
+     "tag": "NOVO",
+     "fala": "Saiu o novo *relatório*.",
+     "ico": "FileText"
+    },
+    {
+     "ico": "Briefcase",
+     "txt": "Vagas",
+     "sub": "quais nascem\ne quais somem",
+     "fala": "Quais *vagas* vêm aí."
+    },
+    {
+     "ico": "Brain",
+     "txt": "Habilidades",
+     "sub": "o que mais cresce",
+     "fala": "As *habilidades* que crescem."
+    },
+    {
+     "ico": "Code",
+     "txt": "Programação",
+     "sub": "perdeu espaço",
+     "fala": "O que houve com a *programação*."
+    },
+    {
+     "ico": "Users",
+     "txt": "Os 14 de 100",
+     "sub": "quem fica\nsem treino",
+     "cor": "vermelho",
+     "fala": "E quem fica *pra trás*."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "164_interessante_homem_tomando_refrigerante",
+     "x": 540,
+     "y": 1010,
+     "w": 170,
+     "t": 5.0,
+     "rot": -2,
+     "leg": "lendo o relatório",
+     "gw": 214,
+     "gh": 380,
+     "n": 35,
+     "cols": 8,
+     "fps": 12
+    }
+   ],
+   "legendas": [
+    {
+     "t": 6.0,
+     "txt": "Arrasta que é *rápido*."
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    1000
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "O RELATÓRIO EM 4 NÚMEROS",
+   "titulo": "Mais vagas, mas *outras* vagas",
+   "sub": "São *expectativas* de empresas com 500+ funcionários.",
+   "fonte": "Fórum Econômico Mundial · Diário do Comércio e A Crítica (Agência Estado), 03/12/2026",
+   "nos": [
+    {
+     "ico": "TrendingUp",
+     "num": "+217 mi",
+     "txt": "vagas criadas",
+     "sub": "até 2032",
+     "fala": "*217 milhões* de vagas novas."
+    },
+    {
+     "ico": "TrendingDown",
+     "num": "−128 mi",
+     "txt": "vagas que somem",
+     "sub": "até 2032",
+     "cor": "grafite",
+     "fala": "*128 milhões* somem."
+    },
+    {
+     "ico": "Scale",
+     "num": "+89 mi",
+     "txt": "de saldo",
+     "sub": "diferença entre\nas duas",
+     "fala": "Saldo: *89 milhões* a mais."
+    },
+    {
+     "ico": "RefreshCw",
+     "num": "40%",
+     "txt": "das habilidades mudam",
+     "sub": "em só 5 anos",
+     "cor": "vermelho",
+     "fala": "E *40%* das habilidades mudam."
+    }
+   ],
+   "notas": [
+    {
+     "x": 780,
+     "y": 1010,
+     "txt": "seu currículo tem\nprazo de validade",
+     "t": 5.4,
+     "tam": 34,
+     "rot": -2
+    }
+   ],
+   "fotos": [
+    {
+     "src": "multidao.jpg",
+     "x": 330,
+     "y": 1000,
+     "w": 280,
+     "t": 5.0,
+     "rot": -2,
+     "leg": "1.500 empresas, 55 países"
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    960
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "A CONTA DA INTELIGÊNCIA ARTIFICIAL",
+   "titulo": "A IA cria e *apaga* vagas",
+   "sub": "Saldo da IA: *quase empate.* Quem aprende fica do lado certo.",
+   "fonte": "Fórum Econômico Mundial · A Crítica (Agência Estado) e Diário do Comércio, 03/12/2026",
+   "nos": [
+    {
+     "ico": "Sparkles",
+     "num": "+19 mi",
+     "txt": "vagas criadas pela IA",
+     "sub": "até 2032",
+     "fala": "A IA cria *19 milhões*."
+    },
+    {
+     "ico": "Eraser",
+     "num": "−18 mi",
+     "txt": "vagas apagadas pela IA",
+     "sub": "até 2032",
+     "cor": "vermelho",
+     "fala": "E apaga *18 milhões*."
+    },
+    {
+     "ico": "ShoppingCart",
+     "txt": "Caixa de loja",
+     "sub": "entre as que\nmais caem",
+     "cor": "grafite",
+     "fala": "*Caixa* está entre as que caem."
+    },
+    {
+     "ico": "FileStack",
+     "txt": "Assistente\nadministrativo",
+     "sub": "também em queda",
+     "cor": "grafite",
+     "fala": "E *assistente administrativo*."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "087_robo_real_robo_maos_trabalhando",
+     "x": 760,
+     "y": 1005,
+     "w": 210,
+     "t": 6.0,
+     "rot": 2,
+     "leg": "eu, o novo colega",
+     "gw": 375,
+     "gh": 229,
+     "n": 31,
+     "cols": 5,
+     "fps": 12
+    }
+   ],
+   "fotos": [
+    {
+     "src": "p_ac.jpg",
+     "x": 330,
+     "y": 1005,
+     "w": 330,
+     "t": 5.5,
+     "rot": -1.5,
+     "leg": "A Crítica, 03/12/2026"
+    }
+   ]
+  },
+  {
+   "dur": 11,
+   "layout": "cobra",
+   "cols": 2,
+   "area": [
+    390,
+    940
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "circuito": true,
+   "kicker": "HABILIDADES",
+   "titulo": "As que mais *crescem*",
+   "sub": "4 de tecnologia, *6 humanas.* E a programação caiu.",
+   "fonte": "Fórum Econômico Mundial · A Crítica, 03/12/2026 · Diário do Comércio, 03/12/2026 (programação)",
+   "nos": [
+    {
+     "ico": "Bot",
+     "txt": "1. Letramento em IA",
+     "sub": "saber usar no trabalho\n(nº 1 das essenciais)",
+     "cor": "vermelho",
+     "fala": "Nº 1: *saber usar IA*."
+    },
+    {
+     "ico": "Database",
+     "txt": "Dados e cibersegurança",
+     "sub": "automação, redes\ne tecnologia",
+     "fala": "Depois *dados* e *segurança*."
+    },
+    {
+     "ico": "Lightbulb",
+     "txt": "Criatividade",
+     "sub": "e pensamento\nanalítico",
+     "fala": "Aí vêm as *humanas*."
+    },
+    {
+     "ico": "Compass",
+     "txt": "Curiosidade",
+     "sub": "e aprender\no tempo todo",
+     "fala": "*Curiosidade* e aprender sempre."
+    },
+    {
+     "txt": "Liderança e equipe",
+     "sub": "e jogo de cintura\n(agilidade)",
+     "fala": "*Liderança* e equipe.",
+     "ico": "Users"
+    },
+    {
+     "ico": "Code",
+     "num": "13%",
+     "txt": "programação essencial",
+     "sub": "era 17%",
+     "cor": "grafite",
+     "fala": "Programação *caiu*."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "013_reacao_moca_decepcionada",
+     "x": 830,
+     "y": 1085,
+     "w": 170,
+     "t": 8.0,
+     "rot": 2,
+     "leg": "eu que fiz curso",
+     "gw": 380,
+     "gh": 380,
+     "n": 19,
+     "cols": 5,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "grade",
+   "cols": 2,
+   "area": [
+    390,
+    960
+   ],
+   "inicio": 0.6,
+   "passo": 0.8,
+   "kicker": "SE O MUNDO TIVESSE 100 TRABALHADORES",
+   "titulo": "Os *14* que ficam de fora",
+   "sub": "64 vão precisar de treino até 2032. *14 não vão ter.*",
+   "fonte": "Fórum Econômico Mundial · A Crítica (Agência Estado), 03/12/2026",
+   "nos": [
+    {
+     "ico": "Coffee",
+     "num": "36",
+     "txt": "seguem tranquilos",
+     "sub": "sem treino relevante",
+     "cor": "grafite",
+     "fala": "*36* seguem como estão."
+    },
+    {
+     "num": "31",
+     "txt": "aprendem no cargo",
+     "sub": "treino no próprio\ntrabalho",
+     "fala": "*31* aprendem no cargo.",
+     "ico": "GraduationCap"
+    },
+    {
+     "ico": "ArrowLeftRight",
+     "num": "19",
+     "txt": "trocam de função",
+     "sub": "requalificação",
+     "fala": "*19* trocam de função."
+    },
+    {
+     "ico": "UserX",
+     "num": "14",
+     "txt": "ficam sem treino",
+     "sub": "eram 11 no\nrelatório anterior",
+     "cor": "vermelho",
+     "fala": "E *14* ficam sem. Eram 11."
+    }
+   ],
+   "gifs": [
+    {
+     "src": "156_dor_senhor_e_casa_pegando_fogo",
+     "x": 800,
+     "y": 1050,
+     "w": 220,
+     "t": 6.0,
+     "rot": -2,
+     "leg": "tá tudo bem",
+     "gw": 380,
+     "gh": 380,
+     "n": 36,
+     "cols": 6,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "layout": "cobra",
+   "cols": 2,
+   "area": [
+    390,
+    940
+   ],
+   "inicio": 0.6,
+   "passo": 0.9,
+   "circuito": true,
+   "kicker": "PLANO PRA 2027",
+   "titulo": "Como *sair dos 14*",
+   "sub": "Não espera a empresa: *começa esta semana.*",
+   "fonte": "Fórum Econômico Mundial, O Futuro dos Empregos 2027",
+   "seguir": 8.2,
+   "nos": [
+    {
+     "txt": "Hora na agenda",
+     "sub": "aprender tem\nhorário marcado",
+     "fala": "Põe *hora na agenda*.",
+     "ico": "CalendarClock"
+    },
+    {
+     "ico": "Bot",
+     "txt": "Use IA no seu trabalho",
+     "sub": "uma tarefa real\npor semana",
+     "cor": "vermelho",
+     "fala": "Use *IA* numa tarefa real."
+    },
+    {
+     "ico": "Hammer",
+     "txt": "Aprende fazendo",
+     "sub": "no dia a dia,\ncom feedback",
+     "fala": "Aprende *no dia a dia*."
+    },
+    {
+     "ico": "MessageCircle",
+     "txt": "Pede pra quem sabe",
+     "sub": "colega e gestor\nensinam",
+     "fala": "Pede pra *quem sabe* ensinar."
+    },
+    {
+     "ico": "Heart",
+     "txt": "Treina o humano",
+     "sub": "criatividade,\nliderança, equipe",
+     "fala": "E treina o *lado humano*."
+    }
+   ],
+   "legendas": [
+    {
+     "t": 7.2,
+     "txt": "Segue pra *mais* desse jeito."
+    }
+   ],
+   "fotos": [
+    {
+     "src": "agenda.png",
+     "x": 830,
+     "y": 1040,
+     "w": 250,
+     "t": 5.0,
+     "rot": 3,
+     "leg": "começa aqui"
+    }
+   ]
+  }
+ ]
+}

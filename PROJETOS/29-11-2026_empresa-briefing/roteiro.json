@@ -1,0 +1,2102 @@
+{
+ "titulo": "Empresa de uma pessoa só? (quadro de briefing)",
+ "perfil": "@well.free",
+ "duracaoMax": 80,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.4,
+   "similarity_boost": 0.85
+  },
+  "tempo": 1.2,
+  "pausas": 0.12,
+  "respiro": 0.08,
+  "limiarSilencio": "-32dB",
+  "tag": [
+   "confiante",
+   "intenso"
+  ]
+ },
+ "pronuncia": {
+  "Sam Altman": "Sém Óltman",
+  "Anthropic": "Ântropic",
+  "Medvi": "Médvi",
+  "OpenAI": "open ei ai",
+  "IA": "í á"
+ },
+ "destaques": [
+  "única",
+  "sócio",
+  "escritório",
+  "equipe",
+  "agentes",
+  "bilhão",
+  "só",
+  "2026",
+  "agora",
+  "quarto",
+  "terço",
+  "Medvi",
+  "20",
+  "401",
+  "irmão",
+  "outro",
+  "alerta",
+  "médicos",
+  "parceiros",
+  "sim",
+  "gente",
+  "multiplica",
+  "erro",
+  "você",
+  "sozinho"
+ ],
+ "composicao": "Quadro",
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 610,
+   "y": 842,
+   "z": 1.42,
+   "r": -1.6
+  },
+  {
+   "t": 0.35,
+   "d": 2.2,
+   "x": 600,
+   "y": 952,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 2.75,
+   "d": 0.8,
+   "x": 480,
+   "y": 972,
+   "z": 1.3,
+   "r": 1.2
+  },
+  {
+   "t": 5.15,
+   "d": 1.0,
+   "x": 590,
+   "y": 992,
+   "z": 0.98,
+   "r": 0
+  },
+  {
+   "t": 7.2,
+   "d": 0.85,
+   "x": 1650,
+   "y": 932,
+   "z": 1.05,
+   "r": -0.8
+  },
+  {
+   "t": 10.3,
+   "d": 0.8,
+   "x": 1650,
+   "y": 1032,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 12.2,
+   "d": 0.95,
+   "x": 2710,
+   "y": 992,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 14.6,
+   "d": 1.0,
+   "x": 2710,
+   "y": 1102,
+   "z": 1.06,
+   "r": -0.8
+  },
+  {
+   "t": 16.15,
+   "d": 0.85,
+   "x": 2690,
+   "y": 2047,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 18.0,
+   "d": 0.9,
+   "x": 2710,
+   "y": 2157,
+   "z": 1.0,
+   "r": 0.7
+  },
+  {
+   "t": 20.5,
+   "d": 0.6,
+   "x": 2730,
+   "y": 2157,
+   "z": 1.04,
+   "r": -1.4
+  },
+  {
+   "t": 21.3,
+   "d": 1.0,
+   "x": 1650,
+   "y": 2137,
+   "z": 0.98,
+   "r": 0
+  },
+  {
+   "t": 27.0,
+   "d": 1.2,
+   "x": 1650,
+   "y": 2137,
+   "z": 1.04,
+   "r": 0.6
+  },
+  {
+   "t": 28.9,
+   "d": 0.9,
+   "x": 590,
+   "y": 2077,
+   "z": 1.05,
+   "r": -0.6
+  },
+  {
+   "t": 32.4,
+   "d": 0.8,
+   "x": 590,
+   "y": 2177,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 33.55,
+   "d": 0.8,
+   "x": 590,
+   "y": 3272,
+   "z": 1.0,
+   "r": 0.8
+  },
+  {
+   "t": 35.7,
+   "d": 1.0,
+   "x": 590,
+   "y": 3342,
+   "z": 1.04,
+   "r": 0
+  },
+  {
+   "t": 37.15,
+   "d": 0.75,
+   "x": 1650,
+   "y": 3282,
+   "z": 0.98,
+   "r": -0.6
+  },
+  {
+   "t": 39.35,
+   "d": 0.8,
+   "x": 1660,
+   "y": 3282,
+   "z": 1.08,
+   "r": 0.8
+  },
+  {
+   "t": 40.25,
+   "d": 0.75,
+   "x": 2710,
+   "y": 3132,
+   "z": 1.06,
+   "r": -1.4
+  },
+  {
+   "t": 42.4,
+   "d": 0.8,
+   "x": 2710,
+   "y": 3172,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 44.9,
+   "d": 0.9,
+   "x": 2710,
+   "y": 3402,
+   "z": 1.06,
+   "r": 0.8
+  },
+  {
+   "t": 48.75,
+   "d": 0.8,
+   "x": 2710,
+   "y": 4427,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 52.65,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4397,
+   "z": 0.98,
+   "r": -0.6
+  },
+  {
+   "t": 54.9,
+   "d": 0.9,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 57.35,
+   "d": 0.8,
+   "x": 590,
+   "y": 4317,
+   "z": 1.02,
+   "r": 0
+  },
+  {
+   "t": 59.9,
+   "d": 0.9,
+   "x": 590,
+   "y": 4537,
+   "z": 1.06,
+   "r": -0.8
+  },
+  {
+   "t": 62.1,
+   "d": 1.9,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 590,
+   "y": 1052,
+   "src": "homem3g",
+   "w": 250,
+   "prop": 0.359,
+   "px": 382
+  },
+  {
+   "tipo": "texto",
+   "t": -1.5,
+   "x": 590,
+   "y": 432,
+   "txt": "seu próximo\nconcorrente",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "cota",
+   "t": 1.2,
+   "x": 780,
+   "y": 707,
+   "x2": 780,
+   "y2": 1397,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 1.95,
+   "x": 802,
+   "y": 1002,
+   "txt": "1 pessoa",
+   "centro": false,
+   "tam": 74,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 2.2,
+   "x": 400,
+   "y": 1404,
+   "pts": [
+    [
+     400,
+     1404
+    ],
+    [
+     740,
+     1404
+    ]
+   ],
+   "cor": "cinza",
+   "lw": 5,
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.95,
+   "x": 285,
+   "y": 772,
+   "txt": "sócio",
+   "risca": 3.35,
+   "rot": -3,
+   "tam": 54
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.6,
+   "x": 285,
+   "y": 952,
+   "txt": "escritório",
+   "risca": 4.05,
+   "rot": 2,
+   "tam": 54
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.5,
+   "x": 285,
+   "y": 1132,
+   "txt": "equipe",
+   "risca": 4.85,
+   "rot": -2,
+   "tam": 54
+  },
+  {
+   "tipo": "foto",
+   "t": 5.85,
+   "x": 195,
+   "y": 1372,
+   "src": "nao",
+   "w": 190,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": -4
+  },
+  {
+   "tipo": "foto",
+   "t": 6.05,
+   "x": 985,
+   "y": 1372,
+   "src": "robo",
+   "w": 190,
+   "prop": 0.6245,
+   "px": 687,
+   "rot": 5
+  },
+  {
+   "tipo": "foto",
+   "t": 6.25,
+   "x": 375,
+   "y": 1462,
+   "src": "nao",
+   "w": 150,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": 3
+  },
+  {
+   "tipo": "foto",
+   "t": 6.449999999999999,
+   "x": 820,
+   "y": 1467,
+   "src": "robo",
+   "w": 150,
+   "prop": 0.6245,
+   "px": 687,
+   "rot": -5
+  },
+  {
+   "tipo": "foto",
+   "t": 6.6499999999999995,
+   "x": 985,
+   "y": 802,
+   "src": "nao",
+   "w": 170,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": 4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.9,
+   "x": 590,
+   "y": 1497,
+   "txt": "agentes de IA",
+   "tam": 56,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "foto",
+   "t": 7.75,
+   "x": 1530,
+   "y": 802,
+   "src": "altman2",
+   "w": 640,
+   "prop": 1.0271,
+   "px": 1100,
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.9,
+   "x": 1530,
+   "y": 1157,
+   "txt": "Sam Altman · OpenAI",
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 7.5,
+   "x": 1970,
+   "y": 572,
+   "txt": "2024",
+   "centro": true,
+   "tam": 120,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "texto",
+   "t": 10.6,
+   "x": 1530,
+   "y": 1217,
+   "txt": "a aposta",
+   "centro": true,
+   "tam": 150,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "linha",
+   "t": 11.1,
+   "x": 1250,
+   "y": 1392,
+   "pts": [
+    [
+     1250,
+     1392
+    ],
+    [
+     1820,
+     1384
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 9,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 11.25,
+   "x": 1580,
+   "y": 1417,
+   "txt": "entre chefes de tecnologia",
+   "centro": true,
+   "tam": 60,
+   "vel": 50
+  },
+  {
+   "tipo": "desenho",
+   "t": 10.75,
+   "x": 1980,
+   "y": 1052,
+   "src": "ficha",
+   "w": 230,
+   "lw": 7,
+   "cor": "azul",
+   "d": 0.6
+  },
+  {
+   "tipo": "linha",
+   "t": 12.2,
+   "x": 1980,
+   "y": 1392,
+   "pts": [
+    [
+     1980,
+     1392
+    ],
+    [
+     2090,
+     1322
+    ],
+    [
+     2250,
+     1122
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 12.6,
+   "x": 2710,
+   "y": 442,
+   "txt": "quando nasce a 1ª empresa de",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "foto",
+   "t": 13.3,
+   "x": 2700,
+   "y": 812,
+   "src": "moeda",
+   "w": 500,
+   "prop": 0.9953,
+   "px": 1051,
+   "rot": -6
+  },
+  {
+   "tipo": "numero",
+   "t": 14.05,
+   "x": 2710,
+   "y": 1102,
+   "valor": 1,
+   "pre": "US$ ",
+   "suf": " bilhão",
+   "tam": 148,
+   "d": 0.35
+  },
+  {
+   "tipo": "linha",
+   "t": 14.9,
+   "x": 2310,
+   "y": 1292,
+   "pts": [
+    [
+     2310,
+     1292
+    ],
+    [
+     3110,
+     1288
+    ]
+   ],
+   "lw": 8,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 15.2,
+   "x": 2520,
+   "y": 1432,
+   "src": "homem3g",
+   "w": 92,
+   "prop": 0.359,
+   "px": 382
+  },
+  {
+   "tipo": "texto",
+   "t": 15.3,
+   "x": 2600,
+   "y": 1377,
+   "txt": "1 pessoa só?",
+   "centro": false,
+   "tam": 96
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.6,
+   "x": 2900,
+   "y": 1537,
+   "txt": "fonte: Fortune, fev/2024",
+   "tam": 32,
+   "rot": 2
+  },
+  {
+   "tipo": "foto",
+   "t": 16.6,
+   "x": 2560,
+   "y": 1902,
+   "src": "amodei1",
+   "w": 560,
+   "prop": 0.9413,
+   "px": 706,
+   "rot": 1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.5,
+   "x": 2560,
+   "y": 2222,
+   "txt": "chefe da Anthropic",
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 16.4,
+   "x": 3050,
+   "y": 1657,
+   "txt": "2025",
+   "centro": true,
+   "tam": 104,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "linha",
+   "t": 18.1,
+   "x": 2280,
+   "y": 2427,
+   "pts": [
+    [
+     2280,
+     2427
+    ],
+    [
+     3150,
+     2423
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.6
+  },
+  {
+   "tipo": "linha",
+   "t": 18.3,
+   "x": 2370,
+   "y": 2399,
+   "pts": [
+    [
+     2370,
+     2399
+    ],
+    [
+     2370,
+     2455
+    ]
+   ],
+   "lw": 6,
+   "d": 0.12
+  },
+  {
+   "tipo": "texto",
+   "t": 18.4,
+   "x": 2370,
+   "y": 2472,
+   "txt": "2024",
+   "centro": true,
+   "tam": 80,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "linha",
+   "t": 18.48,
+   "x": 2690,
+   "y": 2399,
+   "pts": [
+    [
+     2690,
+     2399
+    ],
+    [
+     2690,
+     2455
+    ]
+   ],
+   "lw": 6,
+   "d": 0.12
+  },
+  {
+   "tipo": "texto",
+   "t": 18.58,
+   "x": 2690,
+   "y": 2472,
+   "txt": "2025",
+   "centro": true,
+   "tam": 80,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "linha",
+   "t": 18.66,
+   "x": 3010,
+   "y": 2399,
+   "pts": [
+    [
+     3010,
+     2399
+    ],
+    [
+     3010,
+     2455
+    ]
+   ],
+   "lw": 6,
+   "d": 0.12
+  },
+  {
+   "tipo": "texto",
+   "t": 19.05,
+   "x": 3010,
+   "y": 2462,
+   "txt": "2026",
+   "centro": true,
+   "tam": 128,
+   "cor": "azul",
+   "vel": 16
+  },
+  {
+   "tipo": "elipse",
+   "t": 19.7,
+   "x": 3010,
+   "y": 2535,
+   "rx": 185,
+   "ry": 98,
+   "d": 0.45,
+   "lw": 10
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.8,
+   "x": 2965,
+   "y": 2077,
+   "txt": "AGORA",
+   "tam": 118,
+   "rot": -9
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.4,
+   "x": 2490,
+   "y": 2617,
+   "txt": "fonte: OfficeChai, mai/2025",
+   "tam": 32,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 22.3,
+   "x": 1650,
+   "y": 1582,
+   "txt": "startups com\n*1 fundador só*",
+   "centro": true,
+   "tam": 112
+  },
+  {
+   "tipo": "linha",
+   "t": 23.6,
+   "x": 1210,
+   "y": 2537,
+   "pts": [
+    [
+     1210,
+     2537
+    ],
+    [
+     2090,
+     2537
+    ]
+   ],
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.3,
+   "x": 1350,
+   "y": 2193.35,
+   "w": 210,
+   "h": 343.65,
+   "hach": "#1f4fc4",
+   "cor": "grafite",
+   "lw": 7,
+   "d": 0.6
+  },
+  {
+   "tipo": "numero",
+   "t": 25.6,
+   "x": 1455,
+   "y": 2063.35,
+   "valor": 23.7,
+   "casas": 1,
+   "suf": "%",
+   "tam": 112,
+   "d": 0.6
+  },
+  {
+   "tipo": "texto",
+   "t": 26.3,
+   "x": 1455,
+   "y": 2557,
+   "txt": "2019",
+   "centro": true,
+   "tam": 84
+  },
+  {
+   "tipo": "linha",
+   "t": 27.0,
+   "x": 1560,
+   "y": 2193.35,
+   "pts": [
+    [
+     1560,
+     2193.35
+    ],
+    [
+     2070,
+     2193.35
+    ]
+   ],
+   "cor": "cinza",
+   "dash": true,
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "caixa",
+   "t": 27.3,
+   "x": 1740,
+   "y": 2010.65,
+   "w": 210,
+   "h": 526.3499999999999,
+   "hach": "#d9321f",
+   "cor": "grafite",
+   "lw": 7,
+   "d": 0.6
+  },
+  {
+   "tipo": "numero",
+   "t": 27.7,
+   "x": 1845,
+   "y": 1880.65,
+   "valor": 36.3,
+   "de": 23.7,
+   "casas": 1,
+   "suf": "%",
+   "tam": 112,
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 28.25,
+   "x": 1845,
+   "y": 2557,
+   "txt": "2025",
+   "centro": true,
+   "tam": 84
+  },
+  {
+   "tipo": "cota",
+   "t": 28.2,
+   "x": 2020,
+   "y": 2193.35,
+   "x2": 2020,
+   "y2": 2010.65,
+   "d": 0.35
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.1,
+   "x": 1650,
+   "y": 2697,
+   "txt": "fonte: Carta (2025 = 1º sem.)",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 29.3,
+   "x": 590,
+   "y": 1592,
+   "txt": "o caso mais barulhento",
+   "centro": true,
+   "tam": 74
+  },
+  {
+   "tipo": "foto",
+   "t": 30.0,
+   "x": 365,
+   "y": 2067,
+   "src": "frasco",
+   "w": 310,
+   "prop": 0.4795,
+   "px": 444,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.4,
+   "x": 365,
+   "y": 2437,
+   "txt": "Medvi",
+   "tam": 74,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "foto",
+   "t": 31.3,
+   "x": 830,
+   "y": 1887,
+   "src": "moeda",
+   "w": 150,
+   "prop": 0.9953,
+   "px": 1051
+  },
+  {
+   "tipo": "texto",
+   "t": 31.05,
+   "x": 840,
+   "y": 2017,
+   "txt": "começou com",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "numero",
+   "t": 31.5,
+   "x": 840,
+   "y": 2097,
+   "valor": 20,
+   "pre": "US$ ",
+   "suf": " mil",
+   "tam": 88,
+   "d": 0.4
+  },
+  {
+   "tipo": "impresso",
+   "t": 32.6,
+   "x": 845,
+   "y": 2397,
+   "src": "nyt2.jpg",
+   "w": 290,
+   "prop": 1.1,
+   "rot": 3,
+   "leg": "segundo o NYT",
+   "tl": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 33.3,
+   "x": 365,
+   "y": 2517,
+   "pts": [
+    [
+     365,
+     2517
+    ],
+    [
+     365,
+     2617
+    ],
+    [
+     530,
+     2737
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.4
+  },
+  {
+   "tipo": "foto",
+   "t": 33.95,
+   "x": 590,
+   "y": 3052,
+   "src": "dolar3",
+   "w": 860,
+   "prop": 1.6871,
+   "px": 1100,
+   "rot": -2
+  },
+  {
+   "tipo": "numero",
+   "t": 34.3,
+   "x": 590,
+   "y": 3360,
+   "valor": 401,
+   "pre": "US$ ",
+   "suf": " milhões",
+   "tam": 116,
+   "d": 0.9
+  },
+  {
+   "tipo": "elipse",
+   "t": 35.9,
+   "x": 590,
+   "y": 3422,
+   "rx": 450,
+   "ry": 115,
+   "d": 0.5,
+   "lw": 9
+  },
+  {
+   "tipo": "cota",
+   "t": 35.6,
+   "x": 150,
+   "y": 3592,
+   "x2": 1030,
+   "y2": 3592,
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 36.2,
+   "x": 590,
+   "y": 3617,
+   "txt": "vendas no 1º ano completo",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 36.9,
+   "x": 650,
+   "y": 3717,
+   "txt": "20 mil → cabe neste ponto",
+   "centro": true,
+   "tam": 48,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "linha",
+   "t": 36.8,
+   "x": 340,
+   "y": 3744,
+   "pts": [
+    [
+     340,
+     3744
+    ],
+    [
+     342,
+     3745
+    ]
+   ],
+   "cor": "azul",
+   "lw": 16,
+   "d": 0.1
+  },
+  {
+   "tipo": "texto",
+   "t": 37.45,
+   "x": 1650,
+   "y": 2782,
+   "txt": "a equipe?",
+   "centro": true,
+   "tam": 150
+  },
+  {
+   "tipo": "desenho",
+   "t": 37.6,
+   "x": 1430,
+   "y": 3162,
+   "src": "pessoa",
+   "w": 330,
+   "lw": 8,
+   "d": 0.5
+  },
+  {
+   "tipo": "desenho",
+   "t": 38.25,
+   "x": 1870,
+   "y": 3162,
+   "src": "pessoa",
+   "w": 330,
+   "lw": 8,
+   "d": 0.5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.1,
+   "x": 1430,
+   "y": 3472,
+   "txt": "fundador",
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.75,
+   "x": 1870,
+   "y": 3472,
+   "txt": "irmão",
+   "tam": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 38.95,
+   "x": 1650,
+   "y": 3507,
+   "txt": "= 2",
+   "centro": true,
+   "tam": 160,
+   "cor": "azul",
+   "vel": 14
+  },
+  {
+   "tipo": "texto",
+   "t": 40.3,
+   "x": 2710,
+   "y": 2742,
+   "txt": "e o *outro lado*?",
+   "centro": true,
+   "tam": 116,
+   "vel": 24
+  },
+  {
+   "tipo": "linha",
+   "t": 41.0,
+   "x": 2650,
+   "y": 2882,
+   "pts": [
+    [
+     2650,
+     2882
+    ],
+    [
+     3060,
+     2876
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 10,
+   "d": 0.25
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.85,
+   "x": 2550,
+   "y": 3152,
+   "src": "fda.jpg",
+   "w": 560,
+   "prop": 1.45,
+   "rot": -2,
+   "leg": "agência de saúde dos EUA (FDA)",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 43.0,
+   "x": 2900,
+   "y": 3092,
+   "txt": "ALERTA",
+   "tam": 104,
+   "rot": 9
+  },
+  {
+   "tipo": "texto",
+   "t": 43.65,
+   "x": 2720,
+   "y": 3402,
+   "txt": "propaganda enganosa",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "desenho",
+   "t": 45.2,
+   "x": 2420,
+   "y": 3662,
+   "src": "medico",
+   "w": 250,
+   "lw": 6,
+   "dash": true,
+   "cor": "cinza",
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 46.2,
+   "x": 2595,
+   "y": 3532,
+   "txt": "?",
+   "centro": true,
+   "tam": 200,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 45.75,
+   "x": 2925,
+   "y": 3532,
+   "txt": "médicos que pareciam\nnão existir",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 47.6,
+   "x": 2910,
+   "y": 3722,
+   "txt": "empresa culpa afiliados",
+   "tam": 36,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 44.6,
+   "x": 2900,
+   "y": 3822,
+   "txt": "fonte: Drug Discovery & Dev., abr/2026",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 49.0,
+   "x": 2710,
+   "y": 3907,
+   "txt": "quem faz o resto?",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 49.6,
+   "x": 2400,
+   "y": 4337,
+   "txt": "médicos",
+   "tam": 52
+  },
+  {
+   "tipo": "desenho",
+   "t": 49.45,
+   "x": 2400,
+   "y": 4167,
+   "src": "medico",
+   "w": 170,
+   "lw": 6,
+   "d": 0.5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.3,
+   "x": 2710,
+   "y": 4337,
+   "txt": "receitas",
+   "tam": 52
+  },
+  {
+   "tipo": "foto",
+   "t": 50.15,
+   "x": 2710,
+   "y": 4172,
+   "src": "frasco",
+   "w": 115,
+   "prop": 0.4795,
+   "px": 444
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 50.95,
+   "x": 3020,
+   "y": 4337,
+   "txt": "entregas",
+   "tam": 52
+  },
+  {
+   "tipo": "foto",
+   "t": 50.8,
+   "x": 3020,
+   "y": 4167,
+   "src": "caixa",
+   "w": 230,
+   "prop": 0.8957,
+   "px": 721
+  },
+  {
+   "tipo": "linha",
+   "t": 51.4,
+   "x": 2400,
+   "y": 4387,
+   "pts": [
+    [
+     2400,
+     4387
+    ],
+    [
+     2601.5,
+     4597
+    ]
+   ],
+   "cor": "azul",
+   "lw": 7,
+   "seta": true,
+   "d": 0.35
+  },
+  {
+   "tipo": "linha",
+   "t": 51.4,
+   "x": 2710,
+   "y": 4387,
+   "pts": [
+    [
+     2710,
+     4387
+    ],
+    [
+     2710.0,
+     4597
+    ]
+   ],
+   "cor": "azul",
+   "lw": 7,
+   "seta": true,
+   "d": 0.35
+  },
+  {
+   "tipo": "linha",
+   "t": 51.4,
+   "x": 3020,
+   "y": 4387,
+   "pts": [
+    [
+     3020,
+     4387
+    ],
+    [
+     2818.5,
+     4597
+    ]
+   ],
+   "cor": "azul",
+   "lw": 7,
+   "seta": true,
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 51.6,
+   "x": 2710,
+   "y": 4617,
+   "txt": "empresas\n*parceiras*",
+   "centro": true,
+   "tam": 150,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 53.0,
+   "x": 1650,
+   "y": 3872,
+   "txt": "estamos caminhando\npra isso?",
+   "centro": true,
+   "tam": 92,
+   "vel": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 54.45,
+   "x": 1650,
+   "y": 4262,
+   "txt": "SIM",
+   "tam": 180,
+   "rot": -7,
+   "cor": "azul"
+  },
+  {
+   "tipo": "foto",
+   "t": 55.15,
+   "x": 1360,
+   "y": 4617,
+   "src": "homem3g",
+   "w": 130,
+   "prop": 0.359,
+   "px": 382
+  },
+  {
+   "tipo": "texto",
+   "t": 55.3,
+   "x": 1360,
+   "y": 4827,
+   "txt": "1 dono",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "texto",
+   "t": 55.95,
+   "x": 1650,
+   "y": 4557,
+   "txt": "≠",
+   "centro": true,
+   "tam": 200,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "desenho",
+   "t": 56.3,
+   "x": 1920,
+   "y": 4617,
+   "src": "equipe",
+   "w": 390,
+   "lw": 6,
+   "dash": true,
+   "cor": "grafite",
+   "d": 0.6
+  },
+  {
+   "tipo": "xis",
+   "t": 56.95,
+   "x": 1920,
+   "y": 4617,
+   "s": 150
+  },
+  {
+   "tipo": "texto",
+   "t": 56.6,
+   "x": 1920,
+   "y": 4827,
+   "txt": "zero gente",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "foto",
+   "t": 57.75,
+   "x": 320,
+   "y": 4177,
+   "src": "robo",
+   "w": 330,
+   "prop": 0.6245,
+   "px": 687,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 58.4,
+   "x": 805,
+   "y": 3937,
+   "txt": "a IA\n*multiplica*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": 58.85,
+   "x": 635,
+   "y": 4317,
+   "src": "nao",
+   "w": 112,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": 4
+  },
+  {
+   "tipo": "foto",
+   "t": 58.95,
+   "x": 800,
+   "y": 4317,
+   "src": "nao",
+   "w": 112,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": -4
+  },
+  {
+   "tipo": "foto",
+   "t": 59.050000000000004,
+   "x": 965,
+   "y": 4317,
+   "src": "nao",
+   "w": 112,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": 4
+  },
+  {
+   "tipo": "foto",
+   "t": 59.15,
+   "x": 635,
+   "y": 4532,
+   "src": "nao",
+   "w": 112,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": -4
+  },
+  {
+   "tipo": "foto",
+   "t": 59.25,
+   "x": 800,
+   "y": 4532,
+   "src": "nao",
+   "w": 112,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": 4
+  },
+  {
+   "tipo": "foto",
+   "t": 59.35,
+   "x": 965,
+   "y": 4532,
+   "src": "nao",
+   "w": 112,
+   "prop": 0.5664,
+   "px": 623,
+   "rot": -4
+  },
+  {
+   "tipo": "linha",
+   "t": 60.0,
+   "x": 150,
+   "y": 4652,
+   "pts": [
+    [
+     150,
+     4652
+    ],
+    [
+     1030,
+     4647
+    ]
+   ],
+   "lw": 7,
+   "cor": "cinza",
+   "dash": true,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 60.15,
+   "x": 375,
+   "y": 4682,
+   "txt": "deu erro?",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "texto",
+   "t": 60.85,
+   "x": 350,
+   "y": 4797,
+   "txt": "quem responde:",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "linha",
+   "t": 61.1,
+   "x": 570,
+   "y": 4830,
+   "pts": [
+    [
+     570,
+     4830
+    ],
+    [
+     665,
+     4830
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 61.5,
+   "x": 865,
+   "y": 4727,
+   "txt": "*VOCÊ*",
+   "centro": true,
+   "tam": 140,
+   "vel": 16
+  },
+  {
+   "tipo": "elipse",
+   "t": 61.85,
+   "x": 865,
+   "y": 4809,
+   "rx": 185,
+   "ry": 112,
+   "d": 0.35,
+   "lw": 9
+  },
+  {
+   "tipo": "cartao",
+   "t": 60.5,
+   "x": 1650,
+   "y": 3772,
+   "w": 900,
+   "pad": 24,
+   "tam": 25,
+   "titulo": "Fotos",
+   "ct": "azul",
+   "rot": 0.6,
+   "linhas": [
+    "Altman/Amodei: TechCrunch · CC BY 2.0",
+    "Robô: T. Quine · Figura: J. Furman · Moeda: J. St. John",
+    "NYT: R. Orendovici (CC BY 2.0) · FDA: domínio público"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 62.25,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "você tocaria *sozinho*?",
+   "centro": true,
+   "tam": 268,
+   "vel": 26
+  },
+  {
+   "tipo": "linha",
+   "t": 7.6,
+   "x": 1180,
+   "y": 572,
+   "pts": [
+    [
+     1180,
+     572
+    ],
+    [
+     1180,
+     1412
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 13.0,
+   "x": 3160,
+   "y": 572,
+   "pts": [
+    [
+     3160,
+     572
+    ],
+    [
+     3160,
+     1412
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 16.5,
+   "x": 2220,
+   "y": 1717,
+   "pts": [
+    [
+     2220,
+     1717
+    ],
+    [
+     2220,
+     2557
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 22.5,
+   "x": 1180,
+   "y": 1717,
+   "pts": [
+    [
+     1180,
+     1717
+    ],
+    [
+     1180,
+     2557
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 29.6,
+   "x": 590,
+   "y": 1717,
+   "pts": [
+    [
+     590,
+     1717
+    ],
+    [
+     590,
+     2557
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 41.6,
+   "x": 3200,
+   "y": 2862,
+   "pts": [
+    [
+     3200,
+     2862
+    ],
+    [
+     3200,
+     3702
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 49.2,
+   "x": 3200,
+   "y": 4007,
+   "pts": [
+    [
+     3200,
+     4007
+    ],
+    [
+     3200,
+     4847
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 53.2,
+   "x": 1160,
+   "y": 4407,
+   "pts": [
+    [
+     1160,
+     4407
+    ],
+    [
+     1160,
+     4847
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "dash": true,
+   "d": 0.8
+  }
+ ],
+ "sons": [
+  {
+   "t": 3.1700000000000004,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 3.8200000000000003,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 4.72,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 6.069999999999999,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 6.27,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 6.47,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 6.669999999999999,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 6.869999999999999,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 7.12,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 7.97,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 9.120000000000001,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 13.520000000000001,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 15.42,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 15.82,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 16.82,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 17.72,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 20.88,
+   "arq": "carimbo.wav",
+   "vol": 0.22
+  },
+  {
+   "t": 19.619999999999997,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 28.32,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 30.22,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 30.619999999999997,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 31.52,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 32.82,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 34.17,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 38.32,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 38.97,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 41.07,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 43.08,
+   "arq": "carimbo.wav",
+   "vol": 0.22
+  },
+  {
+   "t": 47.82,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 44.82,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 49.82,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 50.519999999999996,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 50.37,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 51.17,
+   "arq": "tick.wav",
+   "vol": 0.09
+  },
+  {
+   "t": 51.019999999999996,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 54.53,
+   "arq": "carimbo.wav",
+   "vol": 0.22
+  },
+  {
+   "t": 55.37,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 57.97,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 59.07,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 59.17,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 59.27,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 59.37,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 59.47,
+   "arq": "click.wav",
+   "vol": 0.07
+  },
+  {
+   "t": 59.57,
+   "arq": "click.wav",
+   "vol": 0.07
+  }
+ ],
+ "cta": 64.95,
+ "cenas": [
+  {
+   "fala": "Seu próximo concorrente pode ser uma única pessoa.",
+   "duracao": 2.7333,
+   "blocos": []
+  },
+  {
+   "fala": "Sem sócio, sem escritório, sem equipe. Só ela e um exército de agentes de IA.",
+   "duracao": 4.6333,
+   "blocos": []
+  },
+  {
+   "fala": "Em 2024, Sam Altman, da OpenAI, revelou uma aposta entre chefes de tecnologia: quando nasce a primeira empresa de 1 bilhão de dólares com uma pessoa só?",
+   "duracao": 8.8333,
+   "blocos": []
+  },
+  {
+   "fala": "Em 2025, o chefe da Anthropic cravou a data: 2026. Ou seja: agora.",
+   "duracao": 5.1,
+   "blocos": []
+  },
+  {
+   "fala": "E o movimento já aparece: entre as startups novas, as de um fundador só saíram de quase um quarto, em 2019, para mais de um terço em 2025.",
+   "duracao": 7.8,
+   "blocos": []
+  },
+  {
+   "fala": "O caso mais barulhento é a Medvi: começou com 20 mil dólares e, segundo o New York Times, vendeu 401 milhões de dólares no primeiro ano completo.",
+   "duracao": 8.2667,
+   "blocos": []
+  },
+  {
+   "fala": "A equipe? O fundador e o irmão.",
+   "duracao": 1.9667,
+   "blocos": []
+  },
+  {
+   "fala": "Parece perfeito? Então olha o outro lado.",
+   "duracao": 2.1667,
+   "blocos": []
+  },
+  {
+   "fala": "A agência de saúde americana mandou um alerta por propaganda enganosa, e surgiram anúncios com médicos que pareciam não existir. A empresa culpa afiliados.",
+   "duracao": 7.4,
+   "blocos": []
+  },
+  {
+   "fala": "E quem cuida dos médicos, das receitas e das entregas? Empresas parceiras.",
+   "duracao": 3.7667,
+   "blocos": []
+  },
+  {
+   "fala": "Então, estamos caminhando pra isso? Sim. Mas ter um dono só não é fazer tudo sem gente.",
+   "duracao": 4.8,
+   "blocos": []
+  },
+  {
+   "fala": "A inteligência artificial multiplica quem executa. Mas quando dá erro, quem responde é você.",
+   "duracao": 4.6667,
+   "blocos": []
+  },
+  {
+   "fala": "E você, tocaria uma empresa sozinho? Comenta aqui e segue o @well.free.",
+   "duracao": 5.7667,
+   "blocos": []
+  }
+ ]
+}

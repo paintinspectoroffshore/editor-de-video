@@ -1,4 +1,4 @@
-"""Banco de vídeos grátis (Mixkit: licença livre, inclusive comercial, sem atribuição).
+"""Banco de vídeos grátis (Mixkit). ATENÇÃO: cada clipe tem sua licença; confira na página (Free = livre, Restricted = não usar em vídeo comercial).
 
   python 00-SISTEMA/bin/stock.py buscar gym weightlifting      -> baixa prévias 360p + _STOCK.jpg (mosaico numerado)
   python 00-SISTEMA/bin/stock.py pegar <projeto> 52112 52094 ... -> baixa 1080p para PROJETOS/<projeto>/assets/stock/<id>.mp4

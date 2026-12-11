@@ -1,0 +1,56 @@
+{
+ "ceu": {
+  "titulo": "035 Vertical panorama of the Milky Way during Perseids seen from Oeschinensee Ph",
+  "autor": "Giles Laurent",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:035_Vertical_panorama_of_the_Milky_Way_during_Perseids_seen_from_Oeschinensee_Photo_by_Giles_Laurent.jpg"
+ },
+ "raio": {
+  "titulo": "Lightning in Dallas 2015.jpg",
+  "autor": "NOAA Photo Library",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lightning_in_Dallas_2015.jpg"
+ },
+ "lua": {
+  "titulo": "FullMoon2010.jpg",
+  "autor": "Gregory H. Revera",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+ },
+ "sol": {
+  "titulo": "Sun Releases Strong Solar Flare on October 23, 2024 (SVS14709 - SDO X3pt3 10-23-",
+  "autor": "NASA's Scientific Visualization Studio - eMITS/Scott Wiessin",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sun_Releases_Strong_Solar_Flare_on_October_23,_2024_(SVS14709_-_SDO_X3pt3_10-23-2024_0340_131-304-171).jpg"
+ },
+ "proxima": {
+  "titulo": "New shot of Proxima Centauri, our nearest neighbour.jpg",
+  "autor": "ESA/Hubble &amp; NASA",
+  "licenca": "BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour.jpg"
+ },
+ "sn": {
+  "titulo": "Supernova 1987A (1991-03-34).jpg",
+  "autor": "NASA and ESA",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Supernova_1987A_(1991-03-34).jpg"
+ },
+ "andromeda": {
+  "titulo": "Andromeda Galaxy 2025.png",
+  "autor": "Brody Wesner",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.png"
+ },
+ "webb": {
+  "titulo": "Webb's First Deep Field (adjusted).jpg",
+  "autor": "NASA, ESA, CSA, and STScI",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field_(adjusted).jpg"
+ },
+ "campo": {
+  "titulo": "NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+  "autor": "NASA, ESA, H. Teplitz and M. Rafelski (IPAC/Caltech), A. Koe",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg"
+ }
+}

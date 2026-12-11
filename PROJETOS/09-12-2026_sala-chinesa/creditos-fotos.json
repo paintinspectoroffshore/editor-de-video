@@ -1,0 +1,62 @@
+{
+ "turing": {
+  "titulo": "Alan Turing (1951) (crop).jpg",
+  "autor": "desconhecido",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951)_(crop).jpg"
+ },
+ "balanca": {
+  "titulo": "3D Scales of Justice",
+  "autor": "ccPixs.com",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/86530412@N02/7953227784"
+ },
+ "conversa": {
+  "titulo": "Woman using laptop while holding a cup of coffee - Credit to https://homegets.com/",
+  "autor": "homegets.com",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/141436406@N04/49675580438"
+ },
+ "robo": {
+  "titulo": "Ameca Generation 1.jpg",
+  "autor": "Willy Jackson",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ameca_Generation_1.jpg"
+ },
+ "searle": {
+  "titulo": "John Searle speaking at Google 1.jpg",
+  "autor": "FranksValli",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:John_Searle_speaking_at_Google_1.jpg"
+ },
+ "sala": {
+  "titulo": "Funchal (Madeira, Portugal), Rua de Santa Maria 87 -- 2025 -- 0869.jpg",
+  "autor": "Dietmar Rabich",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_de_Santa_Maria_87_--_2025_--_0869.jpg"
+ },
+ "chines": {
+  "titulo": "Stele of Chinese characters Zhaoshan Ancient Temple.jpg",
+  "autor": "Unknown",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stele_of_Chinese_characters_Zhaoshan_Ancient_Temple.jpg"
+ },
+ "bolo": {
+  "titulo": "Birthday Cake Bloomsburg, Pennsylvania.jpg",
+  "autor": "Tim-desser",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Birthday_Cake_Bloomsburg,_Pennsylvania.jpg"
+ },
+ "cerebro": {
+  "titulo": "Human brain 01.jpg",
+  "autor": "?",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Human_brain_01.jpg"
+ },
+ "ucsd": {
+  "titulo": "Geisel Library, UC San Diego.jpg",
+  "autor": "Stephen Bay",
+  "licenca": "BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Geisel_Library,_UC_San_Diego.jpg"
+ }
+}

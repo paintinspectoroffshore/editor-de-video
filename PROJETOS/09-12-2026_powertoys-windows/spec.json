@@ -1,0 +1,141 @@
+{
+ "slug": "powertoys-windows",
+ "repo": "microsoft/PowerToys",
+ "site": "https://learn.microsoft.com/pt-br/windows/powertoys/",
+ "titulo": "Superpoderes escondidos no Windows",
+ "nome": "PowerToys",
+ "carimbo": "SECRETO",
+ "link": "https://github.com/microsoft/PowerToys",
+ "destaques": "Windows superpoderes régua cor 141 mil",
+ "pronuncia": "PowerToys=Páuer Tóis; GitHub=Guít rãb",
+ "falas": [
+  "Seu Windows tem superpoderes escondidos, e a Microsoft dá de graça.",
+  "O PowerToys é um pacote de utilitários extras para o Windows.",
+  "Você aperta um atalho e ele mede a tela, pega uma cor ou organiza as janelas.",
+  "É código aberto e tem mais de cento e quarenta e um mil estrelas no GitHub.",
+  "Qual atalho você ainda faz no braço? Comenta POWERTOYS que eu te envio o link no direct."
+ ],
+ "t": [
+  "*superpoderes* no Windows",
+  "o *PowerToys*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "utilitários extras\npro *Windows*",
+ "c1": "régua · cor · janelas",
+ "passos": [
+  "régua de tela",
+  "pegar cor",
+  "janelas"
+ ],
+ "chave": "grátis · Windows",
+ "licenca": "MIT · código aberto",
+ "pergunta": "qual atalho\nvocê faz no *braço*?",
+ "chave_cta": "POWERTOYS",
+ "revela": "*atalho* certo",
+ "m": [
+  "108_engracado_cabelo_maluco_com_cafe",
+  "119_engracado_streamer_sorriso_torto",
+  "045_danca_mulher_dancando_sala",
+  "163_interessante_gato_apoiado_na_mesa"
+ ],
+ "mt": [
+  "Windows normal",
+  "achei um segredo",
+  "atalho feito",
+  "qual atalho?"
+ ],
+ "legenda": "Seu Windows tem superpoderes escondidos. O PowerToys, da própria Microsoft, traz régua de tela, seletor de cor, organizador de janelas e mais. Grátis, código aberto e com mais de 141 mil estrelas no GitHub.\n\nQual atalho você ainda faz no braço? Comenta POWERTOYS que eu te envio o link no direct.\n\n#powertoys #windows #opensource #produtividade #tecnologia",
+ "estrelas": 141964,
+ "forks": 8798,
+ "ano": "2019",
+ "cenas": [
+  {
+   "t": "*superpoderes* no Windows",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/microsoft/PowerToys",
+   "gif": "108_engracado_cabelo_maluco_com_cafe",
+   "gt": "Windows normal",
+   "A": "o projeto: *PowerToys*",
+   "car": "SECRETO",
+   "tag": "GitHub · microsoft/PowerToys",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *PowerToys*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "119_engracado_streamer_sorriso_torto",
+   "gt": "achei um segredo",
+   "B": "utilitários extras\npro *Windows*",
+   "C": "régua · cor · janelas",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · learn.microsoft.com/pt-br/windows/powertoys",
+   "passos": [
+    "régua de tela",
+    "pegar cor",
+    "janelas"
+   ],
+   "tag": "grátis · Windows",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 141964,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "045_danca_mulher_dancando_sala",
+   "gt": "atalho feito",
+   "B": "MIT\ncódigo aberto",
+   "C": "8.798 forks",
+   "cota": "7 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "163_interessante_gato_apoiado_na_mesa",
+   "gt": "qual atalho?",
+   "gw": 330,
+   "B": "qual atalho\nvocê faz no *braço*?",
+   "car": "COMENTA POWERTOYS",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

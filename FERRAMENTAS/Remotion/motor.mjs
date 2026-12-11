@@ -7,8 +7,10 @@ import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import {fileURLToPath} from 'node:url';
 
-const AQUI = path.dirname(new URL(import.meta.url).pathname).replace(/^\/([A-Z]:)/, '$1');
+// fileURLToPath decodifica %20 (pastas com espaço, ex.: "1- Projetos") — o .pathname cru quebrava o scandir
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const CACHE = path.join(AQUI, '.cache');
 
 function hashSrc() {
@@ -26,6 +28,16 @@ function hashSrc() {
 	return h.digest('hex').slice(0, 12);
 }
 
+// espelho por link físico: 450 MB de clipes deixam de ser copiados a cada prévia (29/11)
+function liga(de, para) {
+	fs.mkdirSync(para, {recursive: true});
+	for (const e of fs.readdirSync(de, {withFileTypes: true})) {
+		const a = path.join(de, e.name), b = path.join(para, e.name);
+		if (e.isDirectory()) liga(a, b);
+		else try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); }
+	}
+}
+
 async function pacote() {
 	const id = hashSrc();
 	const dir = path.join(CACHE, `bundle-${id}`);
@@ -38,7 +50,7 @@ async function pacote() {
 	} else {
 		// espelha a pasta public (só a mídia do projeto atual) — sem reempacotar e sem acumular projetos antigos
 		fs.rmSync(path.join(dir, 'public'), {recursive: true, force: true});
-		fs.cpSync(path.join(AQUI, 'public'), path.join(dir, 'public'), {recursive: true, force: true});
+		liga(path.join(AQUI, 'public'), path.join(dir, 'public'));
 		console.log('  bundle reaproveitado do cache');
 	}
 	return dir;
@@ -47,28 +59,31 @@ async function pacote() {
 const [modo, propsArq, comp, saida, lista] = process.argv.slice(2);
 const inputProps = JSON.parse(fs.readFileSync(propsArq, 'utf8'));
 const t0 = Date.now();
+const ENV = {REMOTION_DECOD: process.env.MOTOR_DECOD || 'media'};
 const serveUrl = await pacote();
 // GL e núcleos ajustáveis por ambiente (benchmark: REFERÊNCIAS/AUTOMACAO.md §8)
 const GL = process.env.MOTOR_GL || 'angle'; // GPU: ~23% mais rápido que o padrão (benchmark 11/11)
 const browser = await openBrowser('chrome', {chromiumOptions: GL ? {gl: GL} : {}});
-const composition = await selectComposition({serveUrl, id: comp, inputProps, puppeteerInstance: browser});
+const composition = await selectComposition({serveUrl, id: comp, inputProps, puppeteerInstance: browser, envVariables: ENV});
 
 if (modo === 'previa') {
 	fs.mkdirSync(saida, {recursive: true});
 	const quadros = lista.split(',').map(Number);
-	await Promise.all(
-		quadros.map((frame, i) =>
-			renderStill({composition, serveUrl, inputProps, frame, puppeteerInstance: browser, imageFormat: 'jpeg', jpegQuality: 85,
-				output: path.join(saida, `cena${String(i + 1).padStart(2, '0')}.jpg`)}),
-		),
-	);
+	// 4 por vez: com fundo em vídeo, todas juntas estouravam o tempo do extrator (29/11)
+	const fila = quadros.map((frame, i) => ({frame, i}));
+	await Promise.all([0, 1, 2, 3].map(async () => {
+		for (let n; (n = fila.shift()); )
+			await renderStill({composition, serveUrl, inputProps, frame: n.frame, puppeteerInstance: browser, envVariables: ENV, imageFormat: 'jpeg', jpegQuality: 85, timeoutInMilliseconds: 120000,
+				output: path.join(saida, `cena${String(n.i + 1).padStart(2, '0')}.jpg`)});
+	}));
 	console.log(`  ${quadros.length} prévias em ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 } else {
 	let ult = -1;
 	await renderMedia({
-		composition, serveUrl, inputProps, codec: 'h264', outputLocation: saida, puppeteerInstance: browser,
-		crf: 18, pixelFormat: 'yuv420p', colorSpace: 'bt709', x264Preset: 'veryfast', imageFormat: 'jpeg', jpegQuality: 90,
-		concurrency: Number(process.env.MOTOR_CONC) || Math.max(1, os.cpus().length - 1),
+		composition, serveUrl, inputProps, codec: 'h264', outputLocation: saida, puppeteerInstance: browser, envVariables: ENV,
+		...(process.env.MOTOR_CACHE_MB ? {offthreadVideoCacheSizeInBytes: process.env.MOTOR_CACHE_MB * 1048576} : {}),
+		timeoutInMilliseconds: 120000, crf: 18, pixelFormat: 'yuv420p', colorSpace: 'bt709', x264Preset: process.env.MOTOR_X264 || 'veryfast', imageFormat: 'jpeg', jpegQuality: 90, ...(process.env.MOTOR_HW ? {hardwareAcceleration: 'if-possible', crf: null, videoBitrate: '14M', x264Preset: null} : {}),
+		concurrency: Number(process.env.MOTOR_CONC) || Math.max(1, Math.floor(os.cpus().length / 2)), // 29/11: 4 abas = 24 s, 7 abas = 46 s (120 quadros, 1 medição)
 		frameRange: process.env.MOTOR_FRAMES ? process.env.MOTOR_FRAMES.split('-').map(Number) : null,
 		chromiumOptions: GL ? {gl: GL} : {},
 		onProgress: ({progress}) => {

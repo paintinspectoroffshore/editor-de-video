@@ -1,0 +1,38 @@
+{
+ "pizza": {
+  "titulo": "Italian Pizza Top-View On Dark Surface",
+  "autor": "personalgraphic.official",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/198895458@N04/53097409424"
+ },
+ "pao": {
+  "titulo": "Bread Loaf",
+  "autor": "Teuobk",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/13261823@N05/2104039823"
+ },
+ "casa": {
+  "titulo": "Modern house exterior with red roof and landscaped garden under clear blue sky",
+  "autor": "Shixart1985",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=189521339"
+ },
+ "carrinho": {
+  "titulo": "Shopping Carts",
+  "autor": "Shlomi Fish",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/81969889@N00/3968828323"
+ },
+ "croissant": {
+  "titulo": "Almond croissant",
+  "autor": "joyosity",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/33993074@N00/8315653004"
+ },
+ "cheeseburger": {
+  "titulo": null,
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5963498/free-public-domain-cc0-photo"
+ }
+}

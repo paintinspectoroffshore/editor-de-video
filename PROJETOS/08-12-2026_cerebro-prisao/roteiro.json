@@ -1,0 +1,1824 @@
+{
+ "titulo": "O cérebro é uma prisão? Seus sentidos escondem a realidade",
+ "perfil": "@well.free",
+ "composicao": "Colagem",
+ "duracaoMin": 30,
+ "duracaoMax": 72.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "escuro",
+  "crânio",
+  "alucinação",
+  "vestido",
+  "janela",
+  "abelha",
+  "ultravioleta",
+  "cobra",
+  "morcego",
+  "camarão",
+  "dezesseis",
+  "bilhão",
+  "dez",
+  "ponto",
+  "cego",
+  "oitenta",
+  "ícones",
+  "Platão",
+  "caverna",
+  "telescópio",
+  "janelas",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "cenas": [
+  {
+   "fala": "Seu cérebro nunca viu uma cor. Ele vive trancado numa caixa escura. Salva esse vídeo, porque essa caixa é você.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "Lá dentro só chegam sinais elétricos, e ele inventa sozinho a cor, o som e o cheiro do café.",
+   "blocos": [],
+   "duracao": 4.9667
+  },
+  {
+   "fala": "O neurocientista Anil Seth chama isso de alucinação controlada. Quando todo mundo concorda, vira realidade. Quando não, vira a briga do vestido azul.",
+   "blocos": [],
+   "duracao": 7.3667
+  },
+  {
+   "fala": "E a janela da cela é minúscula: o olho só pega luz de trezentos e oitenta a setecentos e cinquenta nanômetros.",
+   "blocos": [],
+   "duracao": 5.8667
+  },
+  {
+   "fala": "A abelha vê ultravioleta. A cobra vê calor. O morcego vê com som. E você aí, orgulhoso dos seus três cones.",
+   "blocos": [],
+   "duracao": 6.7
+  },
+  {
+   "fala": "O camarão louva-a-deus tem dezesseis receptores de cor e, num estudo de dois mil e catorze, separou cor pior que você.",
+   "blocos": [],
+   "duracao": 6.0
+  },
+  {
+   "fala": "O gargalo é o cérebro: os sentidos recebem um bilhão de bits por segundo, e a consciência processa uns dez.",
+   "blocos": [],
+   "duracao": 5.6
+  },
+  {
+   "fala": "Então ele corta e preenche. Cada olho tem um ponto cego, e você nunca viu o buraco.",
+   "blocos": [],
+   "duracao": 4.3667
+  },
+  {
+   "fala": "Donald Hoffman diz que a gente vê ícones, não a realidade. A pastinha não é o arquivo: ela só te ajuda a não morrer.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "É a caverna de Platão, só que a caverna pesa um quilo e pouco e fica atrás dos seus olhos.",
+   "blocos": [],
+   "duracao": 4.2333
+  },
+  {
+   "fala": "Mas essa prisão inventou o telescópio e a câmera térmica. A gente não sai da cela, aprende a abrir janelas. O que você está deixando de ver agora?",
+   "blocos": [],
+   "duracao": 7.0667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.1667
+  }
+ ],
+ "fundo": "quadro",
+ "planos": [
+  {
+   "t": 0,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 0,
+     "x": 540,
+     "y": 1000,
+     "w": 620,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 0.05,
+     "x": 540,
+     "y": 980,
+     "src": "gaiola.png",
+     "w": 700,
+     "mono": true,
+     "entra": "desce",
+     "de": 0.35,
+     "mov": "balanca",
+     "amp": 0.4
+    },
+    {
+     "tipo": "img",
+     "t": 0.1,
+     "x": 540,
+     "y": 1060,
+     "src": "cerebro.png",
+     "w": 380,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "pulsa",
+     "cdur": 1.4,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 0.28,
+     "x": 540,
+     "y": 1060,
+     "w": 394,
+     "h": 467,
+     "linhas": [
+      "cerebro.ver()",
+      "cores vistas {9→0}"
+     ],
+     "seguir": 2,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "palavra",
+     "t": 0.08,
+     "x": 540,
+     "y": 260,
+     "txt": "NUNCA VIU",
+     "tam": 160
+    },
+    {
+     "tipo": "palavra",
+     "t": 1.354,
+     "x": 540,
+     "y": 410,
+     "txt": "UMA COR",
+     "tam": 140,
+     "rot": -3,
+     "cor": "#2F2A22"
+    },
+    {
+     "tipo": "etq",
+     "t": 2.183,
+     "x": 820,
+     "y": 1300,
+     "linhas": [
+      "caixa.escura",
+      "luz {100→0}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "folhas",
+     "t": 0,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 80
+    }
+   ]
+  },
+  {
+   "t": 3.608,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "faixa",
+     "t": 3.638,
+     "x": 540,
+     "y": 200,
+     "txt": "Salva esse vídeo",
+     "passo": "aviso",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 3.738,
+     "x": 540,
+     "y": 1000,
+     "src": "homem_vintage.png",
+     "w": 520,
+     "mono": true,
+     "entra": "sobe",
+     "mov": "balanca",
+     "amp": 0.4,
+     "cdur": 0.4,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 3.918,
+     "x": 540,
+     "y": 1000,
+     "w": 534,
+     "h": 877,
+     "linhas": [
+      "caixa.dono",
+      "você ✔"
+     ],
+     "seguir": 1,
+     "lado": "tr",
+     "cd": 1.5099999999999998
+    },
+    {
+     "tipo": "palavra",
+     "t": 5.268,
+     "x": 540,
+     "y": 420,
+     "txt": "É VOCÊ",
+     "tam": 170,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "t": 5.747,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 5.747,
+     "x": 540,
+     "y": 860,
+     "w": 560,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 5.817,
+     "x": 540,
+     "y": 860,
+     "src": "cranio.png",
+     "w": 600,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "pulsa",
+     "cdur": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 5.997,
+     "x": 540,
+     "y": 860,
+     "w": 614,
+     "h": 632,
+     "linhas": [
+      "cranio.dentro",
+      "luz: 0 · som: 0"
+     ],
+     "seguir": 1,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "etq",
+     "t": 6.752,
+     "x": 820,
+     "y": 420,
+     "linhas": [
+      "entrada",
+      "sinal.eletrico ⚡"
+     ],
+     "entra": "cresce",
+     "cdur": 0.6
+    },
+    {
+     "tipo": "linha",
+     "t": 6.952,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       760,
+       470
+      ],
+      [
+       700,
+       600
+      ],
+      [
+       660,
+       680
+      ]
+     ]
+    },
+    {
+     "tipo": "etq",
+     "t": 7.982,
+     "x": 260,
+     "y": 1300,
+     "linhas": [
+      "cerebro.inventar()",
+      "modo: sozinho"
+     ],
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 9.029,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "palavra",
+     "t": 9.079,
+     "x": 300,
+     "y": 520,
+     "txt": "COR",
+     "tam": 170,
+     "rot": -5
+    },
+    {
+     "tipo": "palavra",
+     "t": 9.51,
+     "x": 760,
+     "y": 760,
+     "txt": "SOM",
+     "tam": 170,
+     "rot": 4,
+     "cor": "#2F2A22"
+    },
+    {
+     "tipo": "nota",
+     "t": 9.964,
+     "x": 540,
+     "y": 1120,
+     "txt": "e o cheiro\ndo café ☕",
+     "w": 560,
+     "cps": 30
+    },
+    {
+     "tipo": "etq",
+     "t": 10.372,
+     "x": 780,
+     "y": 1300,
+     "linhas": [
+      "café.cheirar()",
+      "inventado {0→100}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.6
+    }
+   ]
+  },
+  {
+   "t": 10.713,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 10.713,
+     "x": 300,
+     "y": 600,
+     "w": 460,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 10.783,
+     "x": 380,
+     "y": 1060,
+     "src": "homem_vintage.png",
+     "w": 560,
+     "mono": true,
+     "entra": "sobe",
+     "mov": "balanca",
+     "amp": 0.4,
+     "cdur": 1.0,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 10.963,
+     "x": 380,
+     "y": 1060,
+     "w": 574,
+     "h": 943,
+     "linhas": [
+      "percepcao.gerar()",
+      "modo: alucinação"
+     ],
+     "seguir": 1,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "tag",
+     "t": 12.748,
+     "x": 760,
+     "y": 420,
+     "txt": "ALUCINAÇÃO CONTROLADA",
+     "sup": "Anil Seth · 2021",
+     "entra": "desce",
+     "mov": "balanca",
+     "tam": 54,
+     "w": 520,
+     "fio": 380
+    },
+    {
+     "tipo": "etq",
+     "t": 11.033,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Anil Seth · Being You (2021)"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 14.366,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "etq",
+     "t": 14.446,
+     "x": 300,
+     "y": 420,
+     "linhas": [
+      "todos.concordam()",
+      "realidade ✔"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "palavra",
+     "t": 15.85,
+     "x": 540,
+     "y": 640,
+     "txt": "REALIDADE",
+     "tam": 140
+    },
+    {
+     "tipo": "gif",
+     "t": 16.677,
+     "x": 540,
+     "y": 1060,
+     "src": "022_reacao_piscando_sem_entender",
+     "w": 420,
+     "gw": 380,
+     "gh": 213,
+     "n": 27,
+     "cols": 4,
+     "fps": 12,
+     "leg": "azul ou dourado?",
+     "rot": 4,
+     "entra": "cresce"
+    },
+    {
+     "tipo": "xis",
+     "t": 17.829,
+     "x": 540,
+     "y": 640,
+     "w": 260
+    },
+    {
+     "tipo": "etq",
+     "t": 17.514,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "o vestido · Current Biology 2015"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 18.08,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "faixa",
+     "t": 18.15,
+     "x": 540,
+     "y": 200,
+     "txt": "A janela da cela",
+     "passo": "passo 2",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 18.2,
+     "x": 540,
+     "y": 820,
+     "src": "olho.png",
+     "w": 420,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "pulsa",
+     "cdur": 0.6,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 18.38,
+     "x": 540,
+     "y": 820,
+     "w": 434,
+     "h": 436,
+     "linhas": [
+      "olho.janela",
+      "tamanho: minúsculo"
+     ],
+     "seguir": 1,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "etq",
+     "t": 20.708,
+     "x": 300,
+     "y": 1180,
+     "linhas": [
+      "luz.visivel",
+      "faixa estreita"
+     ],
+     "entra": "cresce",
+     "cdur": 0.6
+    },
+    {
+     "tipo": "etq",
+     "t": 18.4,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "NASA · Luz visível"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 20.955,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "palavra",
+     "t": 20.985,
+     "x": 300,
+     "y": 560,
+     "txt": "380",
+     "tam": 210
+    },
+    {
+     "tipo": "palavra",
+     "t": 22.031,
+     "x": 680,
+     "y": 860,
+     "txt": "750 nm",
+     "tam": 170,
+     "rot": -3,
+     "cor": "#2F2A22"
+    },
+    {
+     "tipo": "linha",
+     "t": 22.131,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       380,
+       680
+      ],
+      [
+       520,
+       760
+      ],
+      [
+       600,
+       800
+      ]
+     ]
+    },
+    {
+     "tipo": "barra",
+     "t": 22.715,
+     "x": 540,
+     "y": 1160,
+     "lab": "o que o olho pega",
+     "n": 10,
+     "entra": "cresce",
+     "ate0": 1,
+     "dur": 0.6,
+     "fmt": "{0→1}/10"
+    }
+   ]
+  },
+  {
+   "t": 23.947,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.0419999999999998
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "faixa",
+     "t": 24.017,
+     "x": 540,
+     "y": 200,
+     "txt": "Cada bicho, uma janela",
+     "passo": "passo 3",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 24.213,
+     "x": 290,
+     "y": 560,
+     "src": "abelha.png",
+     "w": 300,
+     "mono": true,
+     "entra": "esq",
+     "mov": "flutua",
+     "cdur": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 24.393,
+     "x": 290,
+     "y": 560,
+     "w": 314,
+     "h": 201,
+     "linhas": [
+      "abelha.ver()",
+      "ultravioleta ✔"
+     ],
+     "seguir": 1,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "img",
+     "t": 25.867,
+     "x": 790,
+     "y": 760,
+     "src": "cobra.png",
+     "w": 380,
+     "mono": true,
+     "entra": "dir",
+     "mov": "balanca",
+     "cdur": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 26.047,
+     "x": 790,
+     "y": 760,
+     "w": 394,
+     "h": 165,
+     "linhas": [
+      "cobra.ver()",
+      "calor ✔"
+     ],
+     "seguir": 3,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "img",
+     "t": 26.935,
+     "x": 330,
+     "y": 1000,
+     "src": "morcego.png",
+     "w": 420,
+     "mono": true,
+     "entra": "desce",
+     "mov": "flutua",
+     "cdur": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 27.115,
+     "x": 330,
+     "y": 1000,
+     "w": 434,
+     "h": 214,
+     "linhas": [
+      "morcego.ver()",
+      "som ✔"
+     ],
+     "seguir": 5,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "img",
+     "t": 28.219,
+     "x": 780,
+     "y": 1180,
+     "src": "olho.png",
+     "w": 280,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "pulsa",
+     "cdur": 0.6,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 28.399,
+     "x": 780,
+     "y": 1180,
+     "w": 294,
+     "h": 295,
+     "linhas": [
+      "voce.cones",
+      "cones {0→3}"
+     ],
+     "seguir": 7,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "linha",
+     "t": 28.419,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       440,
+       600
+      ],
+      [
+       600,
+       720
+      ]
+     ]
+    },
+    {
+     "tipo": "linha",
+     "t": 28.519,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       500,
+       1000
+      ],
+      [
+       640,
+       1140
+      ]
+     ]
+    },
+    {
+     "tipo": "gif",
+     "t": 28.957,
+     "x": 560,
+     "y": 1290,
+     "src": "169_inteligente_meu_genio_assusta",
+     "w": 230,
+     "gw": 216,
+     "gh": 162,
+     "n": 36,
+     "cols": 6,
+     "fps": 12,
+     "rot": -5,
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 30.647,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 30.647,
+     "x": 760,
+     "y": 620,
+     "w": 480,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 30.717,
+     "x": 540,
+     "y": 860,
+     "src": "camarao.png",
+     "w": 760,
+     "mono": true,
+     "entra": "dir",
+     "mov": "balanca",
+     "amp": 0.4,
+     "cdur": 0.7,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 30.897,
+     "x": 540,
+     "y": 860,
+     "w": 774,
+     "h": 488,
+     "linhas": [
+      "camarao.receptores",
+      "cor {3→16}"
+     ],
+     "seguir": 1,
+     "lado": "tl",
+     "cd": 1.265200000000001
+    },
+    {
+     "tipo": "palavra",
+     "t": 32.052,
+     "x": 300,
+     "y": 420,
+     "txt": "16",
+     "tam": 260
+    },
+    {
+     "tipo": "etq",
+     "t": 32.352,
+     "x": 790,
+     "y": 1220,
+     "linhas": [
+      "você",
+      "receptores: 3"
+     ],
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 33.816,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "tag",
+     "t": 35.059,
+     "x": 540,
+     "y": 520,
+     "txt": "SEPAROU COR PIOR",
+     "sup": "estudo · 2014",
+     "sub": "16 sensores < 3 cones",
+     "entra": "desce",
+     "mov": "balanca",
+     "tam": 66,
+     "w": 560,
+     "fio": 300
+    },
+    {
+     "tipo": "img",
+     "t": 33.846,
+     "x": 540,
+     "y": 1040,
+     "src": "camarao.png",
+     "w": 520,
+     "mono": true,
+     "entra": "corte",
+     "mov": "treme",
+     "amp": 0.3
+    },
+    {
+     "tipo": "barra",
+     "t": 35.805,
+     "x": 540,
+     "y": 1300,
+     "lab": "acerto de cor",
+     "n": 10,
+     "entra": "cresce",
+     "de0": 9,
+     "ate0": 3,
+     "dur": 0.7,
+     "fmt": ""
+    },
+    {
+     "tipo": "etq",
+     "t": 34.046,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Thoen e colegas · Science 2014"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 36.647,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 36.647,
+     "x": 760,
+     "y": 860,
+     "w": 480,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 36.717,
+     "x": 380,
+     "y": 880,
+     "src": "cerebro.png",
+     "w": 460,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "treme",
+     "amp": 0.3,
+     "cdur": 1.6,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 36.897,
+     "x": 380,
+     "y": 880,
+     "w": 474,
+     "h": 563,
+     "linhas": [
+      "consciencia.banda",
+      "bits/s {1000000000→10}"
+     ],
+     "seguir": 1,
+     "lado": "tr",
+     "cd": 4.048200000000006
+    },
+    {
+     "tipo": "palavra",
+     "t": 36.767,
+     "x": 540,
+     "y": 300,
+     "txt": "GARGALO",
+     "tam": 150
+    },
+    {
+     "tipo": "palavra",
+     "t": 39.374,
+     "x": 540,
+     "y": 470,
+     "txt": "1.000.000.000",
+     "tam": 120
+    }
+   ]
+  },
+  {
+   "t": 40.435,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "barra",
+     "t": 40.535,
+     "x": 540,
+     "y": 420,
+     "lab": "sentidos (bits/s)",
+     "n": 10,
+     "entra": "cresce",
+     "ate0": 10,
+     "dur": 0.4,
+     "fmt": "{0→100}%"
+    },
+    {
+     "tipo": "palavra",
+     "t": 42.128,
+     "x": 400,
+     "y": 820,
+     "txt": "10",
+     "tam": 320,
+     "rot": -4
+    },
+    {
+     "tipo": "gif",
+     "t": 41.389,
+     "x": 760,
+     "y": 1120,
+     "src": "133_medo_gato_olhos_arregalados",
+     "w": 300,
+     "gw": 366,
+     "gh": 380,
+     "n": 11,
+     "cols": 4,
+     "fps": 12,
+     "leg": "eu com 10 bits",
+     "rot": 4,
+     "entra": "cresce"
+    },
+    {
+     "tipo": "etq",
+     "t": 40.835,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Zheng e Meister · Neuron 2024"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 42.247,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "etq",
+     "t": 42.367,
+     "x": 300,
+     "y": 400,
+     "linhas": [
+      "cerebro.cortar()",
+      "cerebro.preencher()"
+     ],
+     "entra": "cresce",
+     "cdur": 0.6
+    },
+    {
+     "tipo": "palavra",
+     "t": 42.759,
+     "x": 700,
+     "y": 420,
+     "txt": "CORTA",
+     "tam": 150,
+     "rot": -4
+    },
+    {
+     "tipo": "palavra",
+     "t": 43.344,
+     "x": 560,
+     "y": 620,
+     "txt": "PREENCHE",
+     "tam": 130,
+     "rot": 3,
+     "cor": "#2F2A22"
+    },
+    {
+     "tipo": "img",
+     "t": 43.977,
+     "x": 540,
+     "y": 1030,
+     "src": "olho.png",
+     "w": 460,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "pulsa",
+     "cdur": 0.6,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 44.157,
+     "x": 540,
+     "y": 1030,
+     "w": 474,
+     "h": 476,
+     "linhas": [
+      "ponto.cego",
+      "buraco: escondido ✔"
+     ],
+     "seguir": 3,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "xis",
+     "t": 46.195,
+     "x": 540,
+     "y": 1030,
+     "w": 160
+    }
+   ]
+  },
+  {
+   "t": 46.613,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "tag",
+     "t": 46.733,
+     "x": 560,
+     "y": 480,
+     "txt": "A GENTE VÊ ÍCONES",
+     "sup": "Donald Hoffman · 2019",
+     "sub": "não a realidade",
+     "entra": "desce",
+     "mov": "balanca",
+     "tam": 64,
+     "w": 600,
+     "fio": 320
+    },
+    {
+     "tipo": "gif",
+     "t": 48.11,
+     "x": 540,
+     "y": 1030,
+     "src": "035_desenho_pessoa_oculos_vr",
+     "w": 440,
+     "gw": 380,
+     "gh": 277,
+     "n": 36,
+     "cols": 6,
+     "fps": 12,
+     "leg": "eu vendo a realidade",
+     "rot": -3,
+     "entra": "cresce"
+    },
+    {
+     "tipo": "etq",
+     "t": 46.933,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Donald Hoffman · The Case Against Reality (2019)"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 49.691,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.03,
+     0.946
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "nota",
+     "t": 49.741,
+     "x": 540,
+     "y": 560,
+     "txt": "📁 a pastinha\nnão é o arquivo",
+     "w": 620,
+     "cps": 30
+    },
+    {
+     "tipo": "etq",
+     "t": 50.741,
+     "x": 300,
+     "y": 900,
+     "linhas": [
+      "pasta.abrir()",
+      "realidade: oculta"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "palavra",
+     "t": 51.721,
+     "x": 540,
+     "y": 1150,
+     "txt": "NÃO MORRER",
+     "tam": 130,
+     "rot": -3
+    },
+    {
+     "tipo": "etq",
+     "t": 51.428,
+     "x": 790,
+     "y": 920,
+     "linhas": [
+      "percepcao.meta",
+      "sobreviver ✔"
+     ],
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 52.313,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "faixa",
+     "t": 52.383,
+     "x": 540,
+     "y": 200,
+     "txt": "A caverna de Platão",
+     "passo": "~380 a.C.",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 52.434,
+     "x": 540,
+     "y": 780,
+     "src": "caverna_platao.jpg",
+     "w": 900,
+     "mono": true,
+     "rasg": 3,
+     "entra": "pousa",
+     "vz": 0.008
+    },
+    {
+     "tipo": "etq",
+     "t": 53.379,
+     "x": 330,
+     "y": 1130,
+     "linhas": [
+      "sombra.parede",
+      "realidade? {sim→não}"
+     ],
+     "entra": "cresce",
+     "cdur": 1.0
+    },
+    {
+     "tipo": "img",
+     "t": 54.271,
+     "x": 760,
+     "y": 1190,
+     "src": "cranio.png",
+     "w": 360,
+     "mono": true,
+     "entra": "dir",
+     "mov": "balanca",
+     "cdur": 0.7,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 54.451,
+     "x": 760,
+     "y": 1190,
+     "w": 374,
+     "h": 385,
+     "linhas": [
+      "caverna.peso",
+      "≈ 1,4 kg"
+     ],
+     "seguir": 3,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "etq",
+     "t": 52.633,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Platão · A República, livro VII"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 56.547,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 56.547,
+     "x": 380,
+     "y": 900,
+     "w": 540,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 56.617,
+     "x": 380,
+     "y": 900,
+     "src": "telescopio.png",
+     "w": 540,
+     "mono": true,
+     "entra": "esq",
+     "mov": "balanca",
+     "amp": 0.3,
+     "cdur": 0.8,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 56.797,
+     "x": 380,
+     "y": 900,
+     "w": 554,
+     "h": 775,
+     "linhas": [
+      "janela.abrir()",
+      "telescópio ✔"
+     ],
+     "seguir": 1,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "etq",
+     "t": 58.659,
+     "x": 800,
+     "y": 640,
+     "linhas": [
+      "camera.termica",
+      "calor: visível ✔"
+     ],
+     "entra": "cresce",
+     "cdur": 0.6
+    },
+    {
+     "tipo": "palavra",
+     "t": 56.617,
+     "x": 760,
+     "y": 330,
+     "txt": "MAS",
+     "tam": 170,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "t": 59.726,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.084
+    ],
+    "x": [
+     0,
+     15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "palavra",
+     "t": 61.384,
+     "x": 540,
+     "y": 300,
+     "txt": "JANELAS",
+     "tam": 170
+    },
+    {
+     "tipo": "img",
+     "t": 59.756,
+     "x": 540,
+     "y": 880,
+     "src": "gaiola.png",
+     "w": 560,
+     "mono": true,
+     "entra": "corte",
+     "mov": "balanca",
+     "amp": 0.3
+    },
+    {
+     "tipo": "etq",
+     "t": 60.402,
+     "x": 820,
+     "y": 640,
+     "linhas": [
+      "cela.sair()",
+      "não · janela.abrir() ✔"
+     ],
+     "entra": "cresce",
+     "cdur": 0.5
+    },
+    {
+     "tipo": "nota",
+     "t": 62.111,
+     "x": 600,
+     "y": 1300,
+     "txt": "o que você está\ndeixando de ver?",
+     "w": 600,
+     "cps": 30
+    }
+   ]
+  },
+  {
+   "t": 63.613,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.0,
+     1.056
+    ],
+    "x": [
+     0,
+     -15
+    ],
+    "y": [
+     0,
+     -10
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "faixa",
+     "t": 63.683,
+     "x": 540,
+     "y": 200,
+     "txt": "Abra mais janelas",
+     "passo": "conclusão",
+     "entra": "desce"
+    },
+    {
+     "tipo": "cta",
+     "t": 66.429,
+     "x": 540,
+     "y": 1050,
+     "entra": "pousa"
+    },
+    {
+     "tipo": "palavra",
+     "t": 66.729,
+     "x": 540,
+     "y": 1290,
+     "txt": "SEGUE",
+     "tam": 120,
+     "rot": -3
+    },
+    {
+     "tipo": "etq",
+     "t": 67.25,
+     "x": 540,
+     "y": 640,
+     "linhas": [
+      "well.postar()",
+      "todo dia: sim"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "etq",
+     "t": 65.613,
+     "x": 300,
+     "y": 470,
+     "linhas": [
+      "evoluir()",
+      "{0→100}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "etq",
+     "t": 66.041,
+     "x": 790,
+     "y": 520,
+     "linhas": [
+      "aprender()",
+      "{0→100}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "img",
+     "t": 67.673,
+     "x": 860,
+     "y": 820,
+     "src": "cerebro.png",
+     "w": 170,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "flutua",
+     "vr": 12
+    }
+   ]
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 5.268,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.214,
+   "arq": "earshot/maquina_escrever.wav",
+   "vol": 0.08
+  },
+  {
+   "t": 15.85,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 20.985,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.057,
+   "arq": "earshot/pop.wav",
+   "vol": 0.08
+  },
+  {
+   "t": 32.052,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 36.767,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.128,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 51.721,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 55.867,
+   "arq": "earshot/riser.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 61.384,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  }
+ ]
+}

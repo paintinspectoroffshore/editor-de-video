@@ -1,0 +1,1417 @@
+{
+ "titulo": "Os riscos de a humanidade acabar",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Ord": "Órd",
+  "Oxford": "Óksford",
+  "Nasa": "Nása"
+ },
+ "destaques": [
+  "Oxford",
+  "seis",
+  "roleta-russa",
+  "bomba",
+  "1918",
+  "50",
+  "presidente",
+  "ganho",
+  "12",
+  "80%",
+  "sol",
+  "5",
+  "85",
+  "recorde",
+  "66",
+  "10",
+  "Nasa",
+  "32",
+  "milhão",
+  "mil",
+  "30",
+  "inteligência",
+  "40",
+  "seis",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.16,
+   "r": -1.2
+  },
+  {
+   "t": 4.76,
+   "d": 0.85,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 7.167,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.871,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.6
+  },
+  {
+   "t": 15.1,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 18.449,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0.6
+  },
+  {
+   "t": 19.533,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 23.532,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 25.533,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 27.749,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 30.6,
+   "d": 0.85,
+   "x": 590,
+   "y": 2057,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 32.418,
+   "d": 0.85,
+   "x": 590,
+   "y": 2197,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 35.033,
+   "d": 0.85,
+   "x": 590,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 37.779,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 40.4,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 44.36,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 45.8,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3202,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 48.264,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 51.667,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4347,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 55.057,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4487,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 56.467,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4347,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 62.263,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 63.1667,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "catástrofe sem volta\nneste século: *1 em 6*",
+   "centro": true,
+   "tam": 84
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 390,
+   "y": 1012,
+   "src": "terra",
+   "w": 520,
+   "prop": 1.0009,
+   "px": 1100,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.25,
+   "x": 390,
+   "y": 1322,
+   "txt": "a Terra vista do espaço · NASA",
+   "tam": 28,
+   "rot": -1
+  },
+  {
+   "tipo": "foto",
+   "t": 0.076,
+   "x": 910,
+   "y": 792,
+   "src": "ord",
+   "w": 220,
+   "prop": 0.91,
+   "px": 1001,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.588,
+   "x": 910,
+   "y": 942,
+   "txt": "Toby Ord, Oxford",
+   "tam": 30,
+   "rot": 2
+  },
+  {
+   "tipo": "foto",
+   "t": 4.354,
+   "x": 890,
+   "y": 1122,
+   "src": "dado",
+   "w": 200,
+   "prop": 0.8746,
+   "px": 614,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 4.96,
+   "x": 870,
+   "y": 1252,
+   "txt": "= *roleta-russa*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "balao",
+   "t": 6.486,
+   "x": 470,
+   "y": 1442,
+   "txt": "e não é a bomba",
+   "tam": 54,
+   "rabo": "80%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.654,
+   "x": 590,
+   "y": 1552,
+   "txt": "O Precipício (2020) · estimativa do autor",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 7.2166999999999994,
+   "x": 1650,
+   "y": 432,
+   "txt": "*1918*: gripe espanhola",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.516699999999999,
+   "x": 1560,
+   "y": 822,
+   "src": "gripe1918.jpg",
+   "w": 640,
+   "prop": 1.3356,
+   "rot": -1.5,
+   "leg": "enfermaria no Kansas (EUA), 1918",
+   "tl": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 10.871,
+   "x": 1650,
+   "y": 1092,
+   "txt": "*1/3* do mundo infectado",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "numero",
+   "t": 12.047,
+   "x": 1400,
+   "y": 1282,
+   "valor": 50,
+   "pre": "~",
+   "suf": " mi",
+   "tam": 96,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 12.629,
+   "x": 1400,
+   "y": 1402,
+   "txt": "de mortos",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "foto",
+   "t": 14.047,
+   "x": 1950,
+   "y": 1322,
+   "src": "rodrigues",
+   "w": 210,
+   "prop": 0.7645,
+   "px": 841,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.347,
+   "x": 1950,
+   "y": 1492,
+   "txt": "Rodrigues Alves, †1919",
+   "tam": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.629,
+   "x": 1400,
+   "y": 1552,
+   "txt": "CDC · Fiocruz",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 15.15,
+   "x": 2710,
+   "y": 417,
+   "txt": "vírus *turbinado*\nde propósito",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 15.45,
+   "x": 2450,
+   "y": 912,
+   "src": "laboratorio.jpg",
+   "w": 330,
+   "prop": 0.6579,
+   "rot": -2,
+   "leg": "laboratório de biossegurança · CDC",
+   "tl": 22
+  },
+  {
+   "tipo": "foto",
+   "t": 16.618,
+   "x": 3000,
+   "y": 792,
+   "src": "virus",
+   "w": 300,
+   "prop": 1.0,
+   "px": 892,
+   "rot": 4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.247,
+   "x": 3000,
+   "y": 972,
+   "txt": "H5N1 ao microscópio",
+   "tam": 28
+  },
+  {
+   "tipo": "carimbo",
+   "t": 18.599,
+   "x": 2520,
+   "y": 1262,
+   "txt": "GANHO DE FUNÇÃO",
+   "tam": 54,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 19.184,
+   "x": 3050,
+   "y": 1352,
+   "src": "017_reacao_figura_no_escuro",
+   "w": 280,
+   "gw": 380,
+   "gh": 209,
+   "prop": 1.8182,
+   "n": 32,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "o vírus",
+   "base": "melhorado"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.924,
+   "x": 2710,
+   "y": 1552,
+   "txt": "H5N1 em 2012 · EUA cortaram verbas em 2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 19.5833,
+   "x": 2710,
+   "y": 1577,
+   "txt": "a *bomba*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.883300000000002,
+   "x": 2930,
+   "y": 1867,
+   "src": "p_sipri.jpg",
+   "w": 480,
+   "prop": 2.0556,
+   "rot": 3,
+   "leg": "relatório SIPRI 2026",
+   "tl": 24
+  },
+  {
+   "tipo": "numero",
+   "t": 21.514,
+   "x": 2430,
+   "y": 1807,
+   "valor": 12,
+   "pre": "~",
+   "suf": " mil",
+   "tam": 120,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 22.155,
+   "x": 2430,
+   "y": 1947,
+   "txt": "ogivas",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "impresso",
+   "t": 22.379,
+   "x": 2450,
+   "y": 2317,
+   "src": "missil.jpg",
+   "w": 400,
+   "prop": 1.4993,
+   "rot": -3,
+   "leg": "teste de míssil · EUA",
+   "tl": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 23.732,
+   "x": 2960,
+   "y": 2167,
+   "txt": "EUA + Rússia:\n*~83%*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "gif",
+   "t": 24.867,
+   "x": 2960,
+   "y": 2477,
+   "src": "021_reacao_olhar_serio_no_carro",
+   "w": 300,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "83%",
+   "base": "em dois países"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.155,
+   "x": 2710,
+   "y": 2697,
+   "txt": "SIPRI, Anuário 2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 25.5833,
+   "x": 1650,
+   "y": 1577,
+   "txt": "o sol *apagado*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 25.883300000000002,
+   "x": 1410,
+   "y": 1967,
+   "src": "cogumelo",
+   "w": 420,
+   "prop": 1.0,
+   "px": 892,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 27.151,
+   "x": 1910,
+   "y": 1837,
+   "txt": "fumaça cobre\no céu por anos",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "numero",
+   "t": 28.779,
+   "x": 1850,
+   "y": 2217,
+   "valor": 5,
+   "pre": "+",
+   "suf": " bilhões",
+   "tam": 100,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 30.043,
+   "x": 1750,
+   "y": 2367,
+   "txt": "de mortos de *fome*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.949,
+   "x": 1650,
+   "y": 2697,
+   "txt": "estudo Xia et al., Nature Food, 2022",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 30.650000000000002,
+   "x": 590,
+   "y": 1577,
+   "txt": "*85 s* da meia-noite",
+   "centro": true,
+   "tam": 96,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 30.950000000000003,
+   "x": 590,
+   "y": 1947,
+   "src": "p_relogio.jpg",
+   "w": 620,
+   "prop": 1.6087,
+   "rot": -1.5,
+   "leg": "jan/2026",
+   "tl": 24
+  },
+  {
+   "tipo": "foto",
+   "t": 31.265,
+   "x": 300,
+   "y": 2387,
+   "src": "relogio",
+   "w": 300,
+   "prop": 1.0,
+   "px": 960,
+   "rot": -4
+  },
+  {
+   "tipo": "numero",
+   "t": 32.518,
+   "x": 820,
+   "y": 2267,
+   "valor": 85,
+   "suf": " s",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 34.39,
+   "x": 820,
+   "y": 2537,
+   "txt": "RECORDE",
+   "tam": 70,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.982,
+   "x": 590,
+   "y": 2697,
+   "txt": "Boletim dos Cientistas Atômicos, 27/01/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 35.0833,
+   "x": 590,
+   "y": 2722,
+   "txt": "há *66 milhões* de anos",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.383300000000006,
+   "x": 390,
+   "y": 3092,
+   "src": "asteroide.jpg",
+   "w": 500,
+   "prop": 1.25,
+   "rot": -2,
+   "leg": "ilustração · NASA",
+   "tl": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 38.22,
+   "x": 890,
+   "y": 2952,
+   "txt": "pedra de\n*10 km*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "foto",
+   "t": 39.444,
+   "x": 840,
+   "y": 3492,
+   "src": "dino",
+   "w": 380,
+   "prop": 0.8703,
+   "px": 624,
+   "rot": 3
+  },
+  {
+   "tipo": "gif",
+   "t": 39.256,
+   "x": 330,
+   "y": 3612,
+   "src": "039_desenho_rapaz_com_caveiras",
+   "w": 300,
+   "gw": 358,
+   "gh": 358,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "dinossauros",
+   "base": "game over"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.744,
+   "x": 590,
+   "y": 3842,
+   "txt": "cratera de Chicxulub, México: ~180 km",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 40.45,
+   "x": 1650,
+   "y": 2722,
+   "txt": "a *defesa* da Nasa",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.75000000000001,
+   "x": 1850,
+   "y": 3032,
+   "src": "p_dart.jpg",
+   "w": 520,
+   "prop": 1.816,
+   "rot": 2,
+   "leg": "out/2022",
+   "tl": 24
+  },
+  {
+   "tipo": "impresso",
+   "t": 42.442,
+   "x": 1370,
+   "y": 3042,
+   "src": "dart.jpg",
+   "w": 400,
+   "prop": 2.1695,
+   "rot": -4,
+   "leg": "ilustração · NASA",
+   "tl": 22
+  },
+  {
+   "tipo": "numero",
+   "t": 44.56,
+   "x": 1450,
+   "y": 3452,
+   "valor": 32,
+   "suf": " min",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 45.23,
+   "x": 1450,
+   "y": 3602,
+   "txt": "de órbita a menos",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "balao",
+   "t": 45.53,
+   "x": 1930,
+   "y": 3562,
+   "txt": "funcionou",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.694,
+   "x": 1650,
+   "y": 3842,
+   "txt": "NASA, missão DART, 2022",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 45.85,
+   "x": 2710,
+   "y": 2722,
+   "txt": "as contas de *Ord*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 46.150000000000006,
+   "x": 2310,
+   "y": 2982,
+   "src": "ord",
+   "w": 160,
+   "prop": 0.91,
+   "px": 1001,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 46.689,
+   "x": 2770,
+   "y": 3082,
+   "txt": "asteroide: 1 em 1.000.000",
+   "centro": true,
+   "tam": 54,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 48.364,
+   "x": 2770,
+   "y": 3232,
+   "txt": "guerra nuclear: 1 em 1.000",
+   "centro": true,
+   "tam": 54,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 50.06,
+   "x": 2730,
+   "y": 3382,
+   "txt": "vírus de laboratório: *1 em 30*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "balao",
+   "t": 51.607,
+   "x": 2710,
+   "y": 3642,
+   "txt": "e o primeiro da lista?",
+   "tam": 66,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.065,
+   "x": 2710,
+   "y": 3842,
+   "txt": "O Precipício, 2020 · estimativas do autor",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 51.7167,
+   "x": 2710,
+   "y": 3867,
+   "txt": "1º da lista: *IA*",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 52.01670000000001,
+   "x": 2470,
+   "y": 4227,
+   "src": "054_robo_filme_exterminador_garra",
+   "w": 400,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "o primeiro",
+   "base": "da lista"
+  },
+  {
+   "tipo": "texto",
+   "t": 54.313,
+   "x": 2980,
+   "y": 4127,
+   "txt": "*1 em 10*",
+   "centro": true,
+   "tam": 120
+  },
+  {
+   "tipo": "texto",
+   "t": 55.157,
+   "x": 2970,
+   "y": 4347,
+   "txt": "vírus + armas\n+ ataques",
+   "centro": true,
+   "tam": 60,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 55.746,
+   "x": 2710,
+   "y": 4657,
+   "txt": "pesquisa com 2.778 cientistas de IA:\nchance mediana de *5%*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.513,
+   "x": 2710,
+   "y": 4987,
+   "txt": "O Precipício, 2020 · AI Impacts, 2023",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 56.5167,
+   "x": 1650,
+   "y": 3867,
+   "txt": "*40 mil* moléculas tóxicas",
+   "centro": true,
+   "tam": 72,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 56.816700000000004,
+   "x": 1370,
+   "y": 4187,
+   "src": "moleculas",
+   "w": 290,
+   "prop": 1.2941,
+   "px": 1100,
+   "rot": -3
+  },
+  {
+   "tipo": "numero",
+   "t": 61.032,
+   "x": 1900,
+   "y": 4127,
+   "valor": 6,
+   "pre": "em ",
+   "suf": " h",
+   "tam": 120,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 58.426,
+   "x": 1690,
+   "y": 4437,
+   "txt": "IA feita para criar remédios",
+   "centro": true,
+   "tam": 48,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 60.526,
+   "x": 1650,
+   "y": 4567,
+   "txt": "nenhuma foi fabricada · Nature Mach. Intell., 2022",
+   "tam": 28
+  },
+  {
+   "tipo": "balao",
+   "t": 62.463,
+   "x": 1650,
+   "y": 4787,
+   "txt": "qual chega primeiro?",
+   "tam": 70,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "texto",
+   "t": 63.2667,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "qual chega *primeiro*?",
+   "centro": true,
+   "tam": 230,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Um filósofo de Oxford calculou: a chance de uma catástrofe sem volta neste século é de uma em seis. Roleta-russa. E o maior risco não é a bomba.",
+   "blocos": [],
+   "duracao": 7.1667
+  },
+  {
+   "fala": "Primeiro, os vírus. Em 1918, a gripe espanhola infectou um terço do mundo e matou uns 50 milhões. No Brasil, matou até o presidente eleito.",
+   "blocos": [],
+   "duracao": 7.9333
+  },
+  {
+   "fala": "Hoje, laboratórios conseguem deixar um vírus mais contagioso de propósito. É o ganho de função.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Depois, a bomba. Existem cerca de 12 mil ogivas nucleares, e Estados Unidos e Rússia têm mais de 80%.",
+   "blocos": [],
+   "duracao": 6.0
+  },
+  {
+   "fala": "Uma guerra total cobriria o sol de fumaça. Um estudo calculou mais de 5 bilhões de mortos de fome.",
+   "blocos": [],
+   "duracao": 5.0667
+  },
+  {
+   "fala": "Em janeiro, o Relógio do Juízo Final chegou a 85 segundos da meia-noite. Recorde.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "E tem a natureza. Há 66 milhões de anos, uma pedra de 10 quilômetros acabou com os dinossauros.",
+   "blocos": [],
+   "duracao": 5.3667
+  },
+  {
+   "fala": "Mas a Nasa já treinou a defesa: bateu uma nave num asteroide e encurtou a órbita dele em 32 minutos.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Nas contas de Ord: asteroide, 1 em 1 milhão. Guerra nuclear, 1 em mil. Vírus de laboratório, 1 em 30.",
+   "blocos": [],
+   "duracao": 5.8667
+  },
+  {
+   "fala": "E o primeiro da lista é a inteligência artificial: 1 em 10. Porque ela pode acelerar todos os outros.",
+   "blocos": [],
+   "duracao": 4.8
+  },
+  {
+   "fala": "Em 2022, uma inteligência artificial de remédios inventou 40 mil moléculas tóxicas em seis horas. Pra você, qual chega primeiro?",
+   "blocos": [],
+   "duracao": 6.8
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.2
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.5
+  },
+  {
+   "t": 0.47,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0.296,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0.808,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 4.574,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 6.586,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 4.874,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 7.737,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 7.747,
+   "arq": "earshot/batimento.wav",
+   "vol": 0.12,
+   "dur": 2.5
+  },
+  {
+   "t": 14.267,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 14.567,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 12.849,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 15.67,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 16.838,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 17.467,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 18.679,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 19.384,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 18.144,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.583,
+   "arq": "earshot/alarme.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 20.103,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 22.599,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 25.067,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 22.375,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 26.103,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 26.951,
+   "arq": "earshot/geiger.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 28.169,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 31.17,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 31.265,
+   "arq": "earshot/relogio.wav",
+   "vol": 0.14,
+   "dur": 1.2
+  },
+  {
+   "t": 31.485,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 34.47,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 34.202,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 35.603,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 37.879,
+   "arq": "earshot/explosao.wav",
+   "vol": 0.18,
+   "dur": 1.8
+  },
+  {
+   "t": 39.664,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 39.456,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 39.964,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 40.97,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 42.662,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 42.13,
+   "arq": "earshot/whoosh_soft.wav",
+   "vol": 0.12,
+   "dur": 0.4
+  },
+  {
+   "t": 45.63,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 40.914,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 46.37,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 51.707,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 46.285,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 52.217,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 52.567,
+   "arq": "earshot/glitch.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 54.733,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 57.037,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 60.746,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 62.563,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 61.667,
+   "arq": "earshot/riser.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 63.167,
+   "arq": "earshot/sting.wav",
+   "vol": 0.16,
+   "dur": 0.8
+  }
+ ],
+ "cta": 66.226,
+ "sfx": "assets/sfx.flac"
+}

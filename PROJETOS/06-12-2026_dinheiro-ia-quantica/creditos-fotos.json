@@ -1,0 +1,62 @@
+{
+ "carteira": {
+  "titulo": "Cash money.",
+  "autor": "dslrninja",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/65694461@N00/262023293"
+ },
+ "celular": {
+  "titulo": "Businessman Call",
+  "autor": "Burst",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/businessman-call-0MQJHREWOL"
+ },
+ "videochamada": {
+  "titulo": "Laptop Work",
+  "autor": "Matt Moloney",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/laptop-work-ABBPKYTMY5"
+ },
+ "bitcoin": {
+  "titulo": "2014 Pure Gold Physical Bitcoin China Mint",
+  "autor": "Bits86",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=180943529"
+ },
+ "quantico": {
+  "titulo": "IBM Q system (Fraunhofer 2)",
+  "autor": "IBM Research",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=108205707"
+ },
+ "saylor": {
+  "titulo": "Michael Saylor 2022",
+  "autor": "ReasonTV",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=121359272"
+ },
+ "vitalik": {
+  "titulo": "Vitalik Buterin TechCrunch London 2015 (cropped)",
+  "autor": "John Phillips",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=110048533"
+ },
+ "chave": {
+  "titulo": "The YubiKey",
+  "autor": "Håkan Dahlström",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/93755244@N00/4188244058"
+ },
+ "hwallet": {
+  "titulo": "Trezor Model T",
+  "autor": "FlippyFlink",
+  "licenca": "CC0 1.0",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=144134435"
+ },
+ "cadeado": {
+  "titulo": "Padlock",
+  "autor": "stebulus",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/69017177@N00/297522471"
+ }
+}

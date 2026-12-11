@@ -1,0 +1,675 @@
+{
+ "titulo": "A data da superinteligência",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Amodei": "Amodêi",
+  "Anthropic": "Ântropic",
+  "data center": "dêita cênter"
+ },
+ "destaques": [
+  "superinteligência",
+  "data",
+  "Anthropic",
+  "gênios",
+  "2028",
+  "milhões",
+  "Nobel",
+  "dois",
+  "preparado",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.725,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 4.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.302,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 10.633,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 11.883,
+   "d": 4.5,
+   "x": 2710,
+   "y": 972,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 16.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 22.533,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 24.814,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 26.333299999999998,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "a *data* da superinteligência",
+   "centro": true,
+   "tam": 63,
+   "vel": 36
+  },
+  {
+   "tipo": "traco",
+   "t": 0,
+   "x": 340,
+   "y": 802,
+   "src": "relogio",
+   "w": 400,
+   "lw": 5,
+   "d": 1.2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.2,
+   "x": 840,
+   "y": 692,
+   "txt": "CEO de gigante da IA",
+   "tam": 44,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.025,
+   "x": 390,
+   "y": 1122,
+   "txt": "DATA MARCADA",
+   "tam": 54,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 0.15,
+   "x": 840,
+   "y": 1222,
+   "src": "050_robo_filme_eu_robo_olhos_vermelhos",
+   "w": 360,
+   "gw": 380,
+   "gh": 329,
+   "prop": 1.155,
+   "n": 17,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 4.95,
+   "x": 1650,
+   "y": 422,
+   "txt": "um *país de gênios*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "traco",
+   "t": 6.969,
+   "x": 1320,
+   "y": 742,
+   "src": "bandeira",
+   "w": 250,
+   "lw": 5,
+   "d": 0.9,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.269,
+   "x": 1320,
+   "y": 932,
+   "txt": "um país",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "traco",
+   "t": 7.438,
+   "x": 1650,
+   "y": 742,
+   "src": "lampada",
+   "w": 250,
+   "lw": 5,
+   "d": 0.9,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.7379999999999995,
+   "x": 1650,
+   "y": 932,
+   "txt": "de gênios",
+   "tam": 40,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "traco",
+   "t": 8.281,
+   "x": 1980,
+   "y": 742,
+   "src": "servidor",
+   "w": 250,
+   "lw": 5,
+   "d": 0.9,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.581000000000001,
+   "x": 1980,
+   "y": 932,
+   "txt": "num data center",
+   "tam": 40,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.8,
+   "x": 1650,
+   "y": 1112,
+   "txt": "Dario Amodei · CEO da Anthropic",
+   "tam": 48,
+   "rot": -2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 9.802,
+   "x": 1650,
+   "y": 1322,
+   "txt": "o que ele disse em *fev/2026*:",
+   "centro": true,
+   "tam": 60,
+   "vel": 60
+  },
+  {
+   "tipo": "linha",
+   "t": 10.502,
+   "x": 1900,
+   "y": 1412,
+   "pts": [
+    [
+     1900,
+     1412
+    ],
+    [
+     2070,
+     1532
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.683300000000001,
+   "x": 2710,
+   "y": 422,
+   "txt": "nas palavras *dele*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "fala",
+   "t": 10.683300000000001,
+   "x": 2710,
+   "y": 922,
+   "src": "dario",
+   "w": 800,
+   "ini": 0.5,
+   "fim": 16.283,
+   "moldura": "tv",
+   "nome": "Dario Amodei",
+   "cargo": "CEO da Anthropic",
+   "fonte": "Podcast Dwarkesh Patel · fev/2026 · dublado pelo YouTube",
+   "leg": [
+    {
+     "t": 10.733,
+     "ate": 13.033,
+     "txt": "Eu acho plausível que, em 2028,"
+    },
+    {
+     "t": 13.033,
+     "ate": 16.283,
+     "txt": "teremos o verdadeiro país dos gênios num data center."
+    }
+   ],
+   "tf": 28,
+   "px": 50,
+   "py": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 11.8833,
+   "x": 2380,
+   "y": 1372,
+   "src": "calendario",
+   "w": 200,
+   "lw": 4,
+   "d": 0.8,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 12.183300000000001,
+   "x": 2380,
+   "y": 1492,
+   "txt": "2028",
+   "centro": true,
+   "tam": 46,
+   "cor": "vermelho",
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 14.9833,
+   "x": 2710,
+   "y": 1372,
+   "src": "lampada",
+   "w": 200,
+   "lw": 4,
+   "d": 0.8,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.2833,
+   "x": 2710,
+   "y": 1492,
+   "txt": "gênios",
+   "centro": true,
+   "tam": 46,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "traco",
+   "t": 15.583300000000001,
+   "x": 3040,
+   "y": 1372,
+   "src": "servidor",
+   "w": 200,
+   "lw": 4,
+   "d": 0.8,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 15.883300000000002,
+   "x": 3040,
+   "y": 1492,
+   "txt": "data center",
+   "centro": true,
+   "tam": 46,
+   "cor": "grafite",
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 16.383300000000002,
+   "x": 2710,
+   "y": 1567,
+   "txt": "*milhões* de cópias",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "traco",
+   "t": 17.308,
+   "x": 2450,
+   "y": 1887,
+   "src": "multidao",
+   "w": 420,
+   "lw": 5,
+   "d": 1.0
+  },
+  {
+   "tipo": "traco",
+   "t": 19.408,
+   "x": 2980,
+   "y": 1887,
+   "src": "cerebro",
+   "w": 320,
+   "lw": 5,
+   "d": 1.0,
+   "cor": "azul"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.733,
+   "x": 2940,
+   "y": 2107,
+   "txt": "> UM NOBEL",
+   "tam": 56,
+   "rot": -5
+  },
+  {
+   "tipo": "traco",
+   "t": 21.102,
+   "x": 2430,
+   "y": 2367,
+   "src": "engrenagem",
+   "w": 260,
+   "lw": 5,
+   "d": 0.9
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.633,
+   "x": 2430,
+   "y": 2557,
+   "txt": "ao mesmo tempo",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "gif",
+   "t": 16.483,
+   "x": 2970,
+   "y": 2437,
+   "src": "053_robo_filme_exmachina_rosto",
+   "w": 330,
+   "gw": 245,
+   "gh": 135,
+   "prop": 1.8148,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 17.658,
+   "x": 2710,
+   "y": 2697,
+   "txt": "ensaio de Amodei, out/2024",
+   "centro": true,
+   "tam": 30,
+   "cor": "cinza",
+   "vel": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 22.5833,
+   "x": 1650,
+   "y": 1567,
+   "txt": "faltam *2 anos*?",
+   "centro": true,
+   "tam": 116,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 24.071,
+   "x": 1400,
+   "y": 1807,
+   "valor": 2,
+   "suf": " anos",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.5
+  },
+  {
+   "tipo": "texto",
+   "t": 24.421,
+   "x": 1400,
+   "y": 1997,
+   "txt": "2028 − 2026",
+   "centro": true,
+   "tam": 50,
+   "cor": "cinza"
+  },
+  {
+   "tipo": "traco",
+   "t": 23.052,
+   "x": 1930,
+   "y": 1877,
+   "src": "calendario",
+   "w": 300,
+   "lw": 5,
+   "d": 1.0,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "gif",
+   "t": 25.285,
+   "x": 1650,
+   "y": 2397,
+   "src": "049_robo_filme_eu_robo_voce_consegue",
+   "w": 420,
+   "gw": 250,
+   "gh": 200,
+   "prop": 1.25,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "a gente tá pronto?"
+  },
+  {
+   "tipo": "texto",
+   "t": 26.4333,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "um *país de gênios*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "O chefe de uma das maiores empresas de inteligência artificial do mundo já marcou a data da superinteligência.",
+   "blocos": [],
+   "duracao": 4.9
+  },
+  {
+   "fala": "Dario Amodei, da Anthropic, chama isso de um país de gênios dentro de um data center. E olha o que ele disse em fevereiro:",
+   "blocos": [],
+   "duracao": 5.7333
+  },
+  {
+   "fala": "",
+   "silencio": 5.7,
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "Na visão dele, são milhões de cópias de uma inteligência artificial mais inteligente que um ganhador do Nobel, trabalhando ao mesmo tempo.",
+   "blocos": [],
+   "duracao": 6.2
+  },
+  {
+   "fala": "Se ele estiver certo, faltam só dois anos. Você acha que a gente está preparado?",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.1
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.42,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 3.105,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 0.35,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 7.489,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.958,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 8.801,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.02,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.633,
+   "arq": "whoosh.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 20.813,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 21.853,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.683,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 25.485,
+   "arq": "pop.wav",
+   "vol": 0.14
+  }
+ ],
+ "cta": 30.208,
+ "sfx": "assets/sfx.flac"
+}

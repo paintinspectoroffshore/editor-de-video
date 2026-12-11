@@ -1,0 +1,1095 @@
+{
+ "titulo": "O que são tokens e por que você paga por eles?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 902,
+   "z": 1.12,
+   "r": -1
+  },
+  {
+   "t": 2.295,
+   "d": 1.0,
+   "x": 590,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 3.633,
+   "d": 0.85,
+   "x": 1650,
+   "y": 912,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 5.718,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 7.148,
+   "d": 0.7,
+   "x": 2710,
+   "y": 952,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.4,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 13.2,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2057,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 14.459,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 17.039,
+   "d": 0.6,
+   "x": 590,
+   "y": 2117,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 19.1,
+   "d": 0.85,
+   "x": 590,
+   "y": 3222,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 21.295,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 22.067,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3222,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 26.591,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3242,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.733,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4387,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 29.143,
+   "d": 0.6,
+   "x": 1650,
+   "y": 4407,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 31.9334,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 472,
+   "txt": "você paga\npor *PEDAÇO*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 790,
+   "y": 822,
+   "src": "tesoura",
+   "w": 380,
+   "prop": 2.2485,
+   "px": 769,
+   "rot": -12
+  },
+  {
+   "tipo": "texto",
+   "t": 0.2,
+   "x": 590,
+   "y": 1032,
+   "txt": "pa | la | vra",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "foto",
+   "t": 2.395,
+   "x": 780,
+   "y": 1372,
+   "src": "moedas4",
+   "w": 380,
+   "prop": 2.1402,
+   "px": 1023,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.529,
+   "x": 420,
+   "y": 1192,
+   "txt": "NÃO É POR PERGUNTA",
+   "tam": 40,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 3.6833,
+   "x": 1650,
+   "y": 432,
+   "txt": "isso é o *TOKEN*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 3.9833000000000003,
+   "x": 1250.0,
+   "y": 672.0,
+   "w": 240,
+   "h": 200,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 4.0333000000000006,
+   "x": 1370,
+   "y": 762,
+   "txt": "ba",
+   "centro": true,
+   "tam": 100,
+   "vel": 20
+  },
+  {
+   "tipo": "caixa",
+   "t": 4.1033,
+   "x": 1530.0,
+   "y": 672.0,
+   "w": 240,
+   "h": 200,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 4.153300000000001,
+   "x": 1650,
+   "y": 762,
+   "txt": "na",
+   "centro": true,
+   "tam": 100,
+   "vel": 20
+  },
+  {
+   "tipo": "caixa",
+   "t": 4.2233,
+   "x": 1810.0,
+   "y": 672.0,
+   "w": 240,
+   "h": 200,
+   "lw": 8,
+   "hach": "#c9b48a",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 4.273300000000001,
+   "x": 1930,
+   "y": 762,
+   "txt": "na",
+   "centro": true,
+   "tam": 100,
+   "vel": 20
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.2333,
+   "x": 1650,
+   "y": 932,
+   "txt": "exemplo ilustrativo",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 5.718,
+   "x": 1500,
+   "y": 1112,
+   "txt": "não lê *letras*",
+   "centro": true,
+   "tam": 76,
+   "vel": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 6.32,
+   "x": 1500,
+   "y": 1252,
+   "txt": "lê *fatias*",
+   "centro": true,
+   "tam": 76,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 6.52,
+   "x": 1940,
+   "y": 1212,
+   "src": "tesoura",
+   "w": 260,
+   "prop": 2.2485,
+   "px": 769,
+   "rot": 20,
+   "esp": true
+  },
+  {
+   "tipo": "texto",
+   "t": 7.148,
+   "x": 2710,
+   "y": 432,
+   "txt": "quantos *pedaços*?",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 7.348,
+   "x": 2710,
+   "y": 632,
+   "txt": "inconstitucionalmente",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "caixa",
+   "t": 8.442,
+   "x": 2325.0,
+   "y": 787.0,
+   "w": 110,
+   "h": 150,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 8.492,
+   "x": 2380,
+   "y": 852,
+   "txt": "in",
+   "centro": true,
+   "tam": 54,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 8.592,
+   "x": 2445.0,
+   "y": 787.0,
+   "w": 230,
+   "h": 150,
+   "lw": 7,
+   "hach": "#9fb7e0",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 8.642000000000001,
+   "x": 2560,
+   "y": 852,
+   "txt": "constit",
+   "centro": true,
+   "tam": 54,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 8.742,
+   "x": 2685.0,
+   "y": 787.0,
+   "w": 240,
+   "h": 150,
+   "lw": 7,
+   "hach": "#c9b48a",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 8.792000000000002,
+   "x": 2805,
+   "y": 852,
+   "txt": "ucional",
+   "centro": true,
+   "tam": 54,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 8.892,
+   "x": 2935.0,
+   "y": 787.0,
+   "w": 160,
+   "h": 150,
+   "lw": 7,
+   "hach": "#9fb7e0",
+   "d": 0.25
+  },
+  {
+   "tipo": "texto",
+   "t": 8.942,
+   "x": 3015,
+   "y": 852,
+   "txt": "mente",
+   "centro": true,
+   "tam": 54,
+   "vel": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 8.742,
+   "x": 2590,
+   "y": 1132,
+   "valor": 4,
+   "suf": " tokens",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.042,
+   "x": 2710,
+   "y": 1552,
+   "txt": "divisão real · tokenizador da OpenAI (o200k)",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 9.450000000000001,
+   "x": 2710,
+   "y": 1577,
+   "txt": "em *inglês*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 10.065,
+   "x": 2560,
+   "y": 1837,
+   "valor": 100,
+   "suf": " tokens",
+   "tam": 96,
+   "cor": "azul",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 10.518,
+   "x": 2710,
+   "y": 1977,
+   "txt": "≈",
+   "centro": true,
+   "tam": 110,
+   "vel": 10
+  },
+  {
+   "tipo": "numero",
+   "t": 11.549,
+   "x": 2840,
+   "y": 2107,
+   "valor": 75,
+   "suf": " palavras",
+   "tam": 96,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "cartao",
+   "t": 12.432,
+   "x": 2710,
+   "y": 2417,
+   "w": 640,
+   "pad": 30,
+   "tam": 40,
+   "titulo": "Central de Ajuda da OpenAI",
+   "ct": "azul",
+   "rot": -2,
+   "linhas": [
+    "“O que são tokens",
+    "e como contá-los”",
+    "",
+    "regra prática para o inglês"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.932,
+   "x": 2710,
+   "y": 2697,
+   "txt": "estimativa da própria OpenAI",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 13.25,
+   "x": 1650,
+   "y": 1577,
+   "txt": "e em *português*?",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 13.549999999999999,
+   "x": 1530,
+   "y": 1987,
+   "src": "p_hora.jpg",
+   "w": 600,
+   "prop": 1.2073,
+   "rot": -2,
+   "leg": "Hora de Codar, 19/08/2026",
+   "tl": 28,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "numero",
+   "t": 14.159,
+   "x": 1900,
+   "y": 2417,
+   "valor": 50,
+   "pre": "+",
+   "suf": "%",
+   "tam": 150,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 16.112,
+   "x": 1900,
+   "y": 2557,
+   "txt": "de tokens",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "elipse",
+   "t": 17.044,
+   "x": 1550,
+   "y": 2122,
+   "rx": 200,
+   "ry": 50,
+   "lw": 7,
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.244,
+   "x": 1650,
+   "y": 2697,
+   "txt": "um teste · tokenizador da era GPT-4",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 17.039,
+   "x": 590,
+   "y": 1577,
+   "txt": "sai mais *CARO*",
+   "centro": true,
+   "tam": 104,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.339000000000002,
+   "x": 390,
+   "y": 1987,
+   "src": "bandeira3.jpg",
+   "w": 440,
+   "prop": 1.3333,
+   "rot": -3,
+   "leg": "nosso idioma",
+   "tl": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.974,
+   "x": 490,
+   "y": 1807,
+   "txt": "+50%",
+   "tam": 60,
+   "rot": 8,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 18.421,
+   "x": 820,
+   "y": 2357,
+   "src": "041_desenho_anime_chorando",
+   "w": 360,
+   "gw": 480,
+   "gh": 480,
+   "prop": 1.0,
+   "n": 1,
+   "cols": 1,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 19.150000000000002,
+   "x": 590,
+   "y": 2722,
+   "txt": "cada token = *conta*",
+   "centro": true,
+   "tam": 84,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.450000000000003,
+   "x": 470,
+   "y": 3112,
+   "src": "gpu1.jpg",
+   "w": 560,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "placa de vídeo",
+   "tl": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 19.988,
+   "x": 850,
+   "y": 2892,
+   "txt": "1 token",
+   "centro": true,
+   "tam": 64,
+   "cor": "azul",
+   "vel": 20
+  },
+  {
+   "tipo": "linha",
+   "t": 20.188,
+   "x": 850,
+   "y": 2942,
+   "pts": [
+    [
+     850,
+     2942
+    ],
+    [
+     750,
+     3032
+    ]
+   ],
+   "lw": 7,
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 21.395,
+   "x": 590,
+   "y": 3502,
+   "txt": "⚡ *energia*",
+   "centro": true,
+   "tam": 110,
+   "vel": 20
+  },
+  {
+   "tipo": "carimbo",
+   "t": 21.695,
+   "x": 850,
+   "y": 3662,
+   "txt": "GASTA",
+   "tam": 60,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 22.1167,
+   "x": 1650,
+   "y": 2722,
+   "txt": "*preço* da resposta",
+   "centro": true,
+   "tam": 84,
+   "vel": 34
+  },
+  {
+   "tipo": "cartao",
+   "t": 22.416700000000002,
+   "x": 1650,
+   "y": 3052,
+   "w": 620,
+   "pad": 30,
+   "tam": 42,
+   "titulo": "GPT-5 Pro · preço de tabela",
+   "ct": "azul",
+   "rot": 1,
+   "linhas": [
+    "por milhão de tokens",
+    "site da OpenAI em pt-BR"
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "t": 25.781,
+   "x": 1270.0,
+   "y": 3352.0,
+   "w": 360,
+   "h": 300,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 25.881,
+   "x": 1450,
+   "y": 3392,
+   "txt": "entrada",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "numero",
+   "t": 24.391,
+   "x": 1450,
+   "y": 3512,
+   "valor": 15,
+   "pre": "US$ ",
+   "tam": 100,
+   "cor": "azul",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 26.181,
+   "x": 1450,
+   "y": 3612,
+   "txt": "sua pergunta",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 26.591,
+   "x": 2710,
+   "y": 2722,
+   "txt": "e a *saída*…",
+   "centro": true,
+   "tam": 100,
+   "vel": 30
+  },
+  {
+   "tipo": "caixa",
+   "t": 26.891000000000002,
+   "x": 2330.0,
+   "y": 2912.0,
+   "w": 440,
+   "h": 340,
+   "lw": 8,
+   "hach": "#e7a99e",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 26.941000000000003,
+   "x": 2550,
+   "y": 2952,
+   "txt": "saída",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "numero",
+   "t": 27.091,
+   "x": 2550,
+   "y": 3082,
+   "valor": 120,
+   "pre": "US$ ",
+   "tam": 110,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 27.091,
+   "x": 2550,
+   "y": 3202,
+   "txt": "a resposta",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 27.391,
+   "x": 2910,
+   "y": 3532,
+   "src": "206_confuso_mulher_fazendo_contas",
+   "w": 360,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 13,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 27.191000000000003,
+   "x": 2710,
+   "y": 3842,
+   "txt": "preço de tabela da OpenAI · GPT-5 Pro",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 27.7834,
+   "x": 2710,
+   "y": 3867,
+   "txt": "*8x* mais caro",
+   "centro": true,
+   "tam": 110,
+   "vel": 20
+  },
+  {
+   "tipo": "texto",
+   "t": 28.0834,
+   "x": 2710,
+   "y": 4087,
+   "txt": "US$ 120 ÷ US$ 15 = *8*",
+   "centro": true,
+   "tam": 72,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 28.086,
+   "x": 2710,
+   "y": 4467,
+   "src": "003_reacao_homem_gritando",
+   "w": 420,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.386,
+   "x": 2710,
+   "y": 4987,
+   "txt": "saída custa 8 vezes a entrada",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 29.143,
+   "x": 1650,
+   "y": 3867,
+   "txt": "como *economizar*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 29.343,
+   "x": 1650,
+   "y": 4077,
+   "txt": "1. peça resposta *curta*",
+   "centro": true,
+   "tam": 62,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 30.525,
+   "x": 1650,
+   "y": 4227,
+   "txt": "2. não cole o *livro* todo",
+   "centro": true,
+   "tam": 62,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 30.931,
+   "x": 1500,
+   "y": 4597,
+   "src": "livro.jpg",
+   "w": 300,
+   "prop": 0.667,
+   "rot": -4,
+   "leg": "o livro inteiro",
+   "tl": 30
+  },
+  {
+   "tipo": "xis",
+   "t": 31.048,
+   "x": 1500,
+   "y": 4577,
+   "s": 150,
+   "lw": 12,
+   "d": 0.25
+  },
+  {
+   "tipo": "balao",
+   "t": 31.319,
+   "x": 1880,
+   "y": 4527,
+   "txt": "só o trecho!",
+   "tam": 54,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "texto",
+   "t": 32.0334,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "menos texto,\nmenos *conta*.",
+   "centro": true,
+   "tam": 230,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Você não paga a inteligência artificial por pergunta. Paga por pedaço de palavra.",
+   "blocos": [],
+   "duracao": 3.6333
+  },
+  {
+   "fala": "Esse pedaço é o token. A máquina não lê letras, lê fatias. \"Inconstitucionalmente\" vira várias.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "Em inglês, cem tokens dão umas 75 palavras, diz a OpenAI.",
+   "blocos": [],
+   "duracao": 3.8
+  },
+  {
+   "fala": "Em português, um teste achou até 50% mais tokens pro mesmo texto. Pois é, nosso idioma sai mais caro.",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Cada token é conta de placa de vídeo, e isso gasta energia.",
+   "blocos": [],
+   "duracao": 2.9667
+  },
+  {
+   "fala": "E a resposta custa mais: no GPT-5 Pro, 15 dólares por milhão de tokens de entrada e 120 de saída.",
+   "blocos": [],
+   "duracao": 5.6667
+  },
+  {
+   "fala": "Oito vezes mais. Então peça resposta curta e não cole o livro inteiro sem precisar.",
+   "blocos": [],
+   "duracao": 4.3
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.5
+  }
+ ],
+ "sons": [
+  {
+   "t": 2.615,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.609,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 4.453,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.74,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.262,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.152,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.464,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 17.559,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.194,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.621,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 19.67,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.775,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 27.591,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 27.411,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.286,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 28.606,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.151,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.419,
+   "arq": "pop.wav",
+   "vol": 0.16
+  }
+ ],
+ "cta": 35.315,
+ "sfx": "assets/sfx.flac"
+}

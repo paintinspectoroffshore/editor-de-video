@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xgo-studio": {
+      "command": "python",
+      "args": ["FERRAMENTAS/Studio/03-mcp/mcp_studio.py"]
+    }
+  }
+}

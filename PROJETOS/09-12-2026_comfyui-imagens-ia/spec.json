@@ -1,0 +1,141 @@
+{
+ "slug": "comfyui-imagens-ia",
+ "repo": "Comfy-Org/ComfyUI",
+ "site": "https://www.comfy.org",
+ "titulo": "Crie imagens com IA no seu PC",
+ "nome": "ComfyUI",
+ "carimbo": "POR NÓS",
+ "link": "https://github.com/Comfy-Org/ComfyUI",
+ "destaques": "ComfyUI imagens nós 150 mil",
+ "pronuncia": "ComfyUI=Cômfi iú ai; GitHub=Guít rãb",
+ "falas": [
+  "Gerar imagem com inteligência artificial ligando caixinhas?",
+  "O ComfyUI monta cada etapa como um fluxo de nós que você conecta.",
+  "Você escolhe o modelo, escreve o pedido e liga os blocos até sair a imagem.",
+  "É código aberto e tem mais de cento e cinquenta mil estrelas no GitHub.",
+  "Que imagem você pediria primeiro? Comenta COMFYUI que eu te envio o link no direct."
+ ],
+ "t": [
+  "IA *ligando* caixinhas",
+  "o *ComfyUI*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "imagens por IA\ncom *fluxo* de nós",
+ "c1": "roda no seu PC",
+ "passos": [
+  "escolher modelo",
+  "escrever pedido",
+  "ligar blocos"
+ ],
+ "chave": "grátis · exige placa de vídeo",
+ "licenca": "GPL · código aberto",
+ "pergunta": "que imagem você\npediria *primeiro*?",
+ "chave_cta": "COMFYUI",
+ "revela": "*liga* e gera",
+ "m": [
+  "204_confuso_confusao_visivel",
+  "115_engracado_boneco_estranho_andando",
+  "150_susto_lingua_para_fora_arco_iris",
+  "180_surpresa_gato_boquiaberto"
+ ],
+ "mt": [
+  "quantos fios",
+  "ficou estranho",
+  "a mão tem 6 dedos",
+  "saiu!"
+ ],
+ "legenda": "Gerar imagem com inteligência artificial ligando caixinhas? O ComfyUI monta cada etapa como um fluxo de nós e roda no seu PC. Grátis, código aberto, mais de 150 mil estrelas no GitHub.\n\nQue imagem você pediria primeiro? Comenta COMFYUI que eu te envio o link no direct.\n\n#comfyui #ia #opensource #imagensia #tecnologia",
+ "estrelas": 150569,
+ "forks": 18045,
+ "ano": "2023",
+ "cenas": [
+  {
+   "t": "IA *ligando* caixinhas",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/Comfy-Org/ComfyUI",
+   "gif": "204_confuso_confusao_visivel",
+   "gt": "quantos fios",
+   "A": "o projeto: *ComfyUI*",
+   "car": "POR NÓS",
+   "tag": "GitHub · Comfy-Org/ComfyUI",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *ComfyUI*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "115_engracado_boneco_estranho_andando",
+   "gt": "ficou estranho",
+   "B": "imagens por IA\ncom *fluxo* de nós",
+   "C": "roda no seu PC",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · www.comfy.org",
+   "passos": [
+    "escolher modelo",
+    "escrever pedido",
+    "ligar blocos"
+   ],
+   "tag": "grátis · exige placa de vídeo",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 150569,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "150_susto_lingua_para_fora_arco_iris",
+   "gt": "a mão tem 6 dedos",
+   "B": "GPL\ncódigo aberto",
+   "C": "18.045 forks",
+   "cota": "3 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "180_surpresa_gato_boquiaberto",
+   "gt": "saiu!",
+   "gw": 330,
+   "B": "que imagem você\npediria *primeiro*?",
+   "car": "COMENTA COMFYUI",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

@@ -1,0 +1,1080 @@
+{
+ "titulo": "Quem sabe pouco acha que sabe muito",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 32.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Dunning-Kruger": "Dâning Crúguer"
+ },
+ "destaques": [
+  "Dunning",
+  "Kruger",
+  "sabe",
+  "pouco",
+  "confiança",
+  "1999",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.2,
+   "d": 1.4,
+   "x": 650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.436,
+   "d": 0.4,
+   "x": 594,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 2.6,
+   "d": 2.0,
+   "x": 590,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 2.786,
+   "d": 0.233,
+   "x": 602,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.019,
+   "d": 0.233,
+   "x": 757,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.252,
+   "d": 0.233,
+   "x": 913,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.484,
+   "d": 0.233,
+   "x": 1068,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.717,
+   "d": 0.233,
+   "x": 1223,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.95,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 5.2,
+   "d": 2.0,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 5.835,
+   "d": 0.4,
+   "x": 2082,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 6.185,
+   "d": 0.15,
+   "x": 2107,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.335,
+   "d": 0.15,
+   "x": 2132,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.484,
+   "d": 0.15,
+   "x": 2158,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.634,
+   "d": 0.15,
+   "x": 2183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.783,
+   "d": 0.15,
+   "x": 2208,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.933,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 8.464,
+   "d": 0.4,
+   "x": 2706,
+   "y": 944,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 8.814,
+   "d": 0.257,
+   "x": 2706,
+   "y": 1097,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.071,
+   "d": 0.257,
+   "x": 2706,
+   "y": 1267,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.233,
+   "d": 2.0,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 9.328,
+   "d": 0.257,
+   "x": 2706,
+   "y": 1436,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.586,
+   "d": 0.257,
+   "x": 2706,
+   "y": 1606,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.843,
+   "d": 0.257,
+   "x": 2706,
+   "y": 1775,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 10.1,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 12.207,
+   "d": 0.4,
+   "x": 2278,
+   "y": 1935,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 12.4,
+   "d": 2.0,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 12.557,
+   "d": 0.162,
+   "x": 2240,
+   "y": 1935,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 12.719,
+   "d": 0.162,
+   "x": 2202,
+   "y": 1935,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 12.881,
+   "d": 0.162,
+   "x": 2163,
+   "y": 1935,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.043,
+   "d": 0.162,
+   "x": 2125,
+   "y": 1935,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.205,
+   "d": 0.162,
+   "x": 2087,
+   "y": 1935,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.367,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 15.667,
+   "d": 2.0,
+   "x": 1650,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 17.5334,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.7334,
+   "d": 1.5,
+   "x": 1500.0,
+   "y": 1895.0,
+   "z": 0.34,
+   "r": 0
+  },
+  {
+   "t": 21.3334,
+   "d": 1.5,
+   "x": 1810.0,
+   "y": 2225.0,
+   "z": 0.335,
+   "r": 0
+  },
+  {
+   "t": 22.7334,
+   "d": 1.5,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.35,
+   "x": 225,
+   "y": 735,
+   "pts": [
+    [
+     225,
+     735
+    ],
+    [
+     225,
+     552
+    ]
+   ],
+   "L": 183,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.786,
+   "d": 1.164,
+   "x": 447,
+   "y": 735,
+   "pts": [
+    [
+     447,
+     735
+    ],
+    [
+     1223,
+     735
+    ]
+   ],
+   "L": 776,
+   "lw": 9,
+   "lin": 1,
+   "acende": 18.433,
+   "da": 0.743
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.05,
+   "d": 0.35,
+   "x": 1275,
+   "y": 730,
+   "pts": [
+    [
+     1275,
+     730
+    ],
+    [
+     1275,
+     547
+    ]
+   ],
+   "L": 183,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.225,
+   "d": 0.81,
+   "x": 1497,
+   "y": 730,
+   "pts": [
+    [
+     1497,
+     730
+    ],
+    [
+     1798,
+     675
+    ]
+   ],
+   "L": 306,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.177,
+   "da": 0.293
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.185,
+   "d": 0.748,
+   "x": 2082,
+   "y": 645,
+   "pts": [
+    [
+     2082,
+     645
+    ],
+    [
+     2208,
+     645
+    ]
+   ],
+   "L": 126,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.47,
+   "da": 0.121
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.033,
+   "d": 0.35,
+   "x": 2265,
+   "y": 642,
+   "pts": [
+    [
+     2265,
+     642
+    ],
+    [
+     2265,
+     517
+    ]
+   ],
+   "L": 125,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.402,
+   "d": 0.81,
+   "x": 2632,
+   "y": 675,
+   "pts": [
+    [
+     2632,
+     675
+    ],
+    [
+     2858,
+     675
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.59,
+   "da": 0.216
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.814,
+   "d": 1.286,
+   "x": 3142,
+   "y": 944,
+   "pts": [
+    [
+     3142,
+     944
+    ],
+    [
+     3177,
+     995
+    ],
+    [
+     3194,
+     1031
+    ],
+    [
+     3203,
+     1068
+    ],
+    [
+     3210,
+     1113
+    ],
+    [
+     3214,
+     1165
+    ],
+    [
+     3216,
+     1237
+    ],
+    [
+     3216,
+     1329
+    ],
+    [
+     3213,
+     1475
+    ],
+    [
+     3205,
+     1775
+    ]
+   ],
+   "L": 857,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.807,
+   "da": 0.821
+  },
+  {
+   "tipo": "trilho",
+   "t": 10.2,
+   "d": 0.35,
+   "x": 2795,
+   "y": 1775,
+   "pts": [
+    [
+     2795,
+     1775
+    ],
+    [
+     2745,
+     1697
+    ]
+   ],
+   "L": 93,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.099,
+   "d": 0.81,
+   "x": 2795,
+   "y": 1815,
+   "pts": [
+    [
+     2795,
+     1815
+    ],
+    [
+     2562,
+     1815
+    ]
+   ],
+   "L": 233,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.627,
+   "da": 0.223
+  },
+  {
+   "tipo": "trilho",
+   "t": 12.557,
+   "d": 0.81,
+   "x": 2278,
+   "y": 1935,
+   "pts": [
+    [
+     2278,
+     1935
+    ],
+    [
+     2087,
+     1935
+    ]
+   ],
+   "L": 191,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.85,
+   "da": 0.183
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.467,
+   "d": 0.35,
+   "x": 1793,
+   "y": 1922,
+   "pts": [
+    [
+     1793,
+     1922
+    ],
+    [
+     1755,
+     1697
+    ]
+   ],
+   "L": 228,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "texto",
+   "t": 0.6,
+   "x": 590,
+   "y": 432,
+   "txt": "certeza *demais*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 0.147,
+   "x": 300,
+   "y": 1222,
+   "txt": "falar com *certeza*",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 0.25,
+   "x": 300,
+   "y": 882,
+   "src": "190_rindo_homem_fazendo_bico",
+   "w": 270,
+   "gw": 324,
+   "gh": 324,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "eu sei tudo"
+  },
+  {
+   "tipo": "resgate",
+   "t": 1.059,
+   "x": 300,
+   "y": 1322,
+   "txt": "CONFIANTE",
+   "seed": 8,
+   "tam": 39,
+   "solto": true
+  },
+  {
+   "tipo": "numero",
+   "t": 3.9,
+   "x": 1360,
+   "y": 742,
+   "valor": 1999,
+   "pre": "",
+   "suf": "",
+   "tam": 118,
+   "cor": "vermelho",
+   "d": 0.5,
+   "hub": true,
+   "semSep": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 4.65,
+   "x": 1360,
+   "y": 801.0,
+   "rx": 182.72,
+   "ry": 85.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 4.2,
+   "x": 1360,
+   "y": 945,
+   "txt": "Cornell, Estados Unidos",
+   "centro": true,
+   "tam": 34,
+   "solto": true
+  },
+  {
+   "tipo": "cota",
+   "t": 5.012,
+   "x": 1145,
+   "y": 1142,
+   "x2": 1575,
+   "y2": 1142,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 5.162,
+   "x": 1360,
+   "y": 1176,
+   "txt": "mais de 20 anos de estudos",
+   "centro": true,
+   "tam": 30,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 4.0,
+   "x": 1650,
+   "y": 432,
+   "txt": "o *teste* de 1999",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "gif",
+   "t": 5.985,
+   "x": 1940,
+   "y": 802,
+   "src": "168_inteligente_cientista_pensando",
+   "w": 260,
+   "gw": 320,
+   "gh": 380,
+   "prop": 0.8421,
+   "n": 9,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "vamos testar"
+  },
+  {
+   "tipo": "texto",
+   "t": 5.482,
+   "x": 1940,
+   "y": 1312,
+   "txt": "Dunning e Kruger",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 6.8833,
+   "x": 2420,
+   "y": 822,
+   "src": "i2.jpg",
+   "w": 400,
+   "prop": 1.4995,
+   "seed": 15,
+   "ret": true,
+   "rot": -2,
+   "leg": "prova de lógica"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.2333,
+   "x": 2710,
+   "y": 432,
+   "txt": "foi mal, achou que *foi bem*",
+   "centro": true,
+   "tam": 65
+  },
+  {
+   "tipo": "gif",
+   "t": 8.162,
+   "x": 3000,
+   "y": 802,
+   "src": "186_rindo_cachorro_apontando_e_rindo",
+   "w": 260,
+   "gw": 344,
+   "gh": 344,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "tirei dez"
+  },
+  {
+   "tipo": "texto",
+   "t": 7.398,
+   "x": 3000,
+   "y": 1102,
+   "txt": "nota baixa,\nconfiança\n*alta*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 8.015,
+   "x": 3000,
+   "y": 1382,
+   "txt": "o erro é invisível",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 10.05,
+   "x": 3000,
+   "y": 1967,
+   "src": "i3.jpg",
+   "w": 386,
+   "prop": 1.3333,
+   "seed": 20,
+   "ret": true,
+   "rot": 2,
+   "leg": "sem enxergar o erro"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.4,
+   "x": 2710,
+   "y": 1577,
+   "txt": "falta o *radar*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 10.153,
+   "x": 3000,
+   "y": 2267,
+   "txt": "faltam as *duas*\nhabilidades",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 11.859,
+   "x": 2420,
+   "y": 1947,
+   "src": "196_confuso_homem_sem_entender",
+   "w": 260,
+   "gw": 268,
+   "gh": 274,
+   "prop": 0.9781,
+   "n": 25,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "onde errei?"
+  },
+  {
+   "tipo": "resgate",
+   "t": 11.506,
+   "x": 3000,
+   "y": 2467,
+   "txt": "PONTO CEGO",
+   "seed": 26,
+   "tam": 35,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 13.6667,
+   "x": 1650,
+   "y": 1577,
+   "txt": "duvidar é *bom*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 13.3167,
+   "x": 1940,
+   "y": 2027,
+   "src": "162_interessante_heroi_pensativo",
+   "w": 270,
+   "gw": 380,
+   "gh": 262,
+   "prop": 1.4504,
+   "n": 11,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "topo": "será que sei?"
+  },
+  {
+   "tipo": "texto",
+   "t": 14.127,
+   "x": 1360,
+   "y": 2247,
+   "txt": "quem *duvida*\naprende",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 17.6334,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "duvide *mais*",
+   "centro": true,
+   "tam": 190,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que quem sabe pouco costuma falar com tanta certeza?",
+   "blocos": [],
+   "duracao": 2.6
+  },
+  {
+   "fala": "Em mil novecentos e noventa e nove, dois psicólogos, Dunning e Kruger, testaram isso.",
+   "blocos": [],
+   "duracao": 4.0333
+  },
+  {
+   "fala": "Quem foi mal nos testes de lógica e gramática achava que tinha ido bem.",
+   "blocos": [],
+   "duracao": 3.1667
+  },
+  {
+   "fala": "Falta justamente a habilidade que permitiria enxergar o próprio erro.",
+   "blocos": [],
+   "duracao": 3.2667
+  },
+  {
+   "fala": "Moral da história: quanto mais você aprende, mais dúvida ganha. Duvidar é um bom sinal.",
+   "blocos": [],
+   "duracao": 4.3667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.5667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.45,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 1.109,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.9,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 6.185,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 7.083,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.362,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 10.25,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.059,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 11.556,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 13.517,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 17.533,
+   "arq": "earshot/sting.wav",
+   "vol": 0.15,
+   "dur": 0.8
+  },
+  {
+   "t": 18.433,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 20.052,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.3,
+ "capa_ms": 20733
+}

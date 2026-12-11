@@ -1,4 +1,4 @@
-"""Cardápio e montagem de roteiro do estilo Traço (usado por produzir.py: `cardapio traco` e `montar <slug>`).
+"""Cardápio e montagem de roteiro dos estilos Traço e Observação (`estilo: Observacao`, `formato: yt` → ObservacaoYt) (usado por produzir.py: `cardapio traco` e `montar <slug>`).
 
 ROTEIRO.md (fonte única) -> roteiro.json. Formato:
     # Título (opcional)
@@ -22,6 +22,13 @@ TSX = RAIZ / "FERRAMENTAS" / "Remotion" / "src" / "traco" / "VideoTraco.tsx"
 DOC = SISTEMA / "templates" / "traco_doc.md"          # doc original dos blocos (fonte do cardápio, junto com o .tsx)
 CARDAPIO = SISTEMA / "templates" / "traco_blocos.md"
 PADROES = SISTEMA / "templates" / "traco_padroes.json"
+# estilos que o `montar` conhece (cabeçalho `estilo:`). Observação (ref. 83): cardápio à mão em templates/observacao_blocos.md
+ESTILOS = {
+    "traco": {"tsx": TSX, "comp": "Traco", "padroes": PADROES, "extra": {}},
+    "observacao": {"tsx": RAIZ / "FERRAMENTAS" / "Remotion" / "src" / "observacao" / "VideoObservacao.tsx", "comp": "Observacao",
+                   "padroes": None, "extra": {"linha": ["a", "b", "curva", "duracao", "pinos"],
+                                              "seguir": ["nome", "perfil", "posts", "seguidores", "seguindo", "bio", "titulo", "selo", "circuloEm", "cliqueEm"]}},
+}
 
 VOZES = {"well": "i8rv83UTKnzq0PzTrxjL", "chris": "iP95p4xoKVk53GoZ742B"}
 VOZ_WELL = {"motor": "eleven", "id": VOZES["well"], "modelo": "eleven_v4", "idioma": "pt",
@@ -56,9 +63,9 @@ OVERRIDE = {
 
 
 # ---------------------------------------------------------------- cardápio
-def _blocos_tsx() -> dict:
+def _blocos_tsx(tsx: Path = TSX) -> dict:
     """tipo -> lista de props lidas (b.xxx) no componente, direto do .tsx."""
-    linhas = TSX.read_text(encoding="utf-8").split("\n")
+    linhas = tsx.read_text(encoding="utf-8").split("\n")
     ini = next(i for i, l in enumerate(linhas) if l.startswith("const BLOCOS"))
     mapa = {}
     for l in linhas[ini + 1:]:
@@ -311,9 +318,14 @@ def montar(proj: Path, achar_projeto) -> None:
         sys.exit(f"Falta {md}")
     cab, cenas, titulo_h1 = {}, [], None
     erros = []
-    validos = _blocos_tsx()
-    props_ok = {t: set(p) | GERAIS for t, p in validos.items()}
-    padroes = json.loads(PADROES.read_text(encoding="utf-8")) if PADROES.exists() else {}
+    m_est = re.search(r"(?im)^[-*\s]*estilo\s*:\s*(\w+)", re.split(r"(?m)^\s*1\.\s", md.read_text(encoding="utf-8"))[0])
+    estilo = _norm(m_est.group(1)) if m_est else "traco"
+    if estilo not in ESTILOS:
+        sys.exit(f"montar conhece os estilos {list(ESTILOS)} (veio '{estilo}').")
+    cfg = ESTILOS[estilo]
+    validos = {**_blocos_tsx(cfg["tsx"]), **cfg["extra"]}
+    props_ok = {t: set(p) | GERAIS | {"rot", "tam", "yt"} for t, p in validos.items()}
+    padroes = json.loads(cfg["padroes"].read_text(encoding="utf-8")) if cfg["padroes"] and cfg["padroes"].exists() else {}
     atual = None
     avisados = set()
     for n, bruto in enumerate(md.read_text(encoding="utf-8").split("\n"), 1):
@@ -380,9 +392,6 @@ def montar(proj: Path, achar_projeto) -> None:
     if seq != list(range(1, len(cenas) + 1)):
         print(f"  aviso: numeração das falas não é 1..N contínua: {seq}")
 
-    estilo = _norm(str(cab.get("estilo", "Traco")))
-    if estilo != "traco":
-        sys.exit(f"montar só conhece o estilo Traco (veio '{cab['estilo']}').")
 
     # topo: base herdada < cabeçalho
     topo = {}
@@ -390,9 +399,10 @@ def montar(proj: Path, achar_projeto) -> None:
         bp = achar_projeto(str(cab["base"]))
         topo = {k: v for k, v in json.loads((bp / "roteiro.json").read_text(encoding="utf-8")).items() if k != "cenas"}
     topo.setdefault("perfil", "@well.free")
-    topo.setdefault("credito", "Telas: app X-GO")
-    topo["composicao"] = "Traco"
-    for k in ("titulo", "perfil", "credito", "trilha", "trilhaInicio", "volumeTrilha", "duracaoMax", "respiroFinal", "mascote", "paleta", "entrada", "fonteAcento"):
+    if estilo == "traco":
+        topo.setdefault("credito", "Telas: app X-GO")
+    topo["composicao"] = cfg["comp"] + ("Yt" if estilo == "observacao" and _norm(str(cab.get("formato", ""))) == "yt" else "")
+    for k in ("titulo", "perfil", "credito", "serie", "trilha", "trilhaInicio", "volumeTrilha", "duracaoMax", "respiroFinal", "mascote", "paleta", "entrada", "fonteAcento"):
         if k in cab:
             topo[k] = _valor_cab(k, str(cab[k]))
     if "titulo" not in topo:
@@ -442,9 +452,9 @@ def montar(proj: Path, achar_projeto) -> None:
         except json.JSONDecodeError:
             pass
     # paleta mono + forja = padrão desde 18/11/2026 (ref. 79); roteiro antigo sem `paleta` continua no laranja
-    if "paleta" not in topo and not (antigo_topo is not None and "paleta" not in antigo_topo):
+    if estilo == "traco" and "paleta" not in topo and not (antigo_topo is not None and "paleta" not in antigo_topo):
         topo["paleta"] = "mono"
-    ordem = ["titulo", "perfil", "credito", "composicao", "mascote", "paleta", "entrada", "fonteAcento", "trilha", "trilhaInicio", "volumeTrilha", "voz", "pronuncia", "destaques", "duracaoMax"]
+    ordem = ["titulo", "perfil", "credito", "serie", "composicao", "mascote", "paleta", "entrada", "fonteAcento", "trilha", "trilhaInicio", "volumeTrilha", "voz", "pronuncia", "destaques", "duracaoMax"]
     roteiro = {k: topo[k] for k in ordem if k in topo}
     roteiro.update({k: v for k, v in topo.items() if k not in roteiro})
     saida = []
@@ -470,4 +480,4 @@ def montar(proj: Path, achar_projeto) -> None:
 
 CHAVES = {k.lower(): k for k in ("estilo", "voz", "mascote", "trilha", "trilhaInicio", "tempo", "duracaoMax", "base", "titulo",
                                  "perfil", "credito", "volumeTrilha", "destaques", "pronuncia", "respiroFinal", "respiro", "pausas",
-                                 "paleta", "entrada", "estilovoz", "fonteAcento")}
+                                 "paleta", "entrada", "estilovoz", "fonteAcento", "serie", "formato")}

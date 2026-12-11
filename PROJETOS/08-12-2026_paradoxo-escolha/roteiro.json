@@ -1,0 +1,3719 @@
+{
+ "titulo": "O paradoxo da escolha: liberdade demais deixa a gente infeliz?",
+ "perfil": "@well.free",
+ "composicao": "Colagem",
+ "duracaoMin": 30,
+ "duracaoMax": 72.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "geleia",
+  "geleias",
+  "vinte",
+  "quatro",
+  "seis",
+  "sessenta",
+  "três",
+  "trinta",
+  "dez",
+  "paradoxo",
+  "escolha",
+  "pedágio",
+  "fantasma",
+  "maximizadores",
+  "satisfeitos",
+  "salários",
+  "zero",
+  "critério",
+  "liberdade",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "cenas": [
+  {
+   "fala": "Para de rolar o catálogo da Netflix: ter opção demais pode estar te deixando mais infeliz. Salva esse vídeo, porque a prova começa com geleia.",
+   "blocos": [],
+   "duracao": 6.9333
+  },
+  {
+   "fala": "No ano dois mil, num mercado da Califórnia, pesquisadores montaram uma mesa com vinte e quatro sabores de geleia. Em outros horários, só seis.",
+   "blocos": [],
+   "duracao": 6.4333
+  },
+  {
+   "fala": "A mesa gigante parou mais gente: sessenta por cento. Mas, de quem provou, só três por cento comprou.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Na mesa pequena, trinta por cento levaram o pote. Dez vezes mais vendas, com menos opção.",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "O psicólogo Barry Schwartz chamou isso de paradoxo da escolha: cada opção a mais cobra um pedágio do seu cérebro.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "Escolher entre muitas é comparar tudo com tudo. E a opção que ficou na prateleira vira fantasma: e se a outra fosse melhor?",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Pior para os maximizadores, que só aceitam o melhor. Os satisfeitos aceitam o bom o suficiente e dormem tranquilos.",
+   "blocos": [],
+   "duracao": 5.9333
+  },
+  {
+   "fala": "Num estudo com formandos, os maximizadores conseguiram salários vinte por cento maiores. E ficaram menos satisfeitos com o emprego.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "Mas tem reviravolta: uma revisão de cinquenta experimentos achou efeito médio perto de zero.",
+   "blocos": [],
+   "duracao": 4.7
+  },
+  {
+   "fala": "O excesso só pesa quando a escolha é difícil, as opções se parecem e você nem sabe o que quer. Ou seja: cardápio de delivery às onze da noite.",
+   "blocos": [],
+   "duracao": 7.0
+  },
+  {
+   "fala": "Então o vilão não é a liberdade. É escolher sem critério. Decida o que é bom o suficiente antes de olhar as opções, e a liberdade volta a dar paz.",
+   "blocos": [],
+   "duracao": 7.6
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.1333
+  }
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 0,
+     "x": 820,
+     "y": 520,
+     "w": 520,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 0,
+     "x": 540,
+     "y": 1700,
+     "n": 0,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 0,
+     "x": 600,
+     "y": 1830,
+     "n": 5,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 0,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 0.05,
+     "x": 540,
+     "y": 1060,
+     "src": "familia_tv.png",
+     "w": 820,
+     "mono": true,
+     "entra": "sobe",
+     "de": 0.35,
+     "mov": "balanca",
+     "amp": 0.5,
+     "cdur": 1.6,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 0.23,
+     "x": 540,
+     "y": 1060,
+     "w": 834,
+     "h": 511,
+     "linhas": [
+      "catalogo.rolar()",
+      "títulos {0→4812}"
+     ],
+     "seguir": 4,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "palavra",
+     "t": 0.08,
+     "x": 540,
+     "y": 330,
+     "txt": "PARE",
+     "tam": 250
+    }
+   ]
+  },
+  {
+   "t": 1.843,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.04,
+     0.9279999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 1.843,
+     "x": 260,
+     "y": 640,
+     "w": 480,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 1.843,
+     "x": 540,
+     "y": 1720,
+     "n": 2,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 1.843,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 2,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 1.873,
+     "x": 600,
+     "y": 980,
+     "src": "homem_confuso.png",
+     "w": 640,
+     "mono": true,
+     "entra": "dir",
+     "mov": "treme",
+     "amp": 0.35,
+     "cdur": 1.2,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 2.053,
+     "x": 600,
+     "y": 980,
+     "w": 654,
+     "h": 1035,
+     "linhas": [
+      "cerebro.escolher()",
+      "opções {6→9999}"
+     ],
+     "seguir": 3,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "gif",
+     "t": 3.781,
+     "x": 280,
+     "y": 560,
+     "src": "177_surpresa_tartaruga_espantada",
+     "w": 330,
+     "gw": 345,
+     "gh": 380,
+     "n": 12,
+     "cols": 4,
+     "fps": 12,
+     "leg": "eu na Netflix",
+     "rot": -5,
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 4.481,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.2240000000000002
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 4.481,
+     "x": 540,
+     "y": 820,
+     "w": 620,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 4.481,
+     "x": 540,
+     "y": 1680,
+     "n": 3,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 4.481,
+     "x": 400,
+     "y": 1820,
+     "n": 1,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 4.481,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 3,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 4.511,
+     "x": 540,
+     "y": 200,
+     "txt": "Salva esse vídeo",
+     "passo": "aviso",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 5.488,
+     "x": 540,
+     "y": 960,
+     "src": "geleia_pote.png",
+     "w": 460,
+     "entra": "cresce",
+     "mov": "flutua",
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 5.668,
+     "x": 540,
+     "y": 960,
+     "w": 474,
+     "h": 618,
+     "linhas": [
+      "prova[0]",
+      "geleia.carregar()"
+     ],
+     "seguir": 5,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    }
+   ]
+  },
+  {
+   "t": 6.913,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.0,
+     1.112
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 6.913,
+     "x": 800,
+     "y": 470,
+     "w": 440,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 6.913,
+     "x": 540,
+     "y": 1760,
+     "n": 4,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 6.913,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 6.983,
+     "x": 540,
+     "y": 200,
+     "txt": "Califórnia, ano 2000",
+     "passo": "passo 1",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 7.033,
+     "x": 540,
+     "y": 860,
+     "src": "mercearia.jpg",
+     "w": 860,
+     "mono": true,
+     "rasg": 3,
+     "entra": "pousa",
+     "vz": 0.008
+    },
+    {
+     "tipo": "etq",
+     "t": 7.241,
+     "x": 300,
+     "y": 520,
+     "linhas": [
+      "experimento.iniciar()",
+      "ano {1990→2000}"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "etq",
+     "t": 9.046,
+     "x": 760,
+     "y": 1210,
+     "linhas": [
+      "pesquisadores",
+      "mesa.montar()"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "etq",
+     "t": 7.233,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Iyengar e Lepper · 2000"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 10.011,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.06,
+     0.8919999999999999
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 10.011,
+     "x": 540,
+     "y": 420,
+     "w": 520,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 10.011,
+     "x": 540,
+     "y": 1760,
+     "n": 6,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 10.011,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 10.041,
+     "x": 180.0,
+     "y": 560.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 0,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.086,
+     "x": 314.4,
+     "y": 560.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 40,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.131,
+     "x": 448.8,
+     "y": 560.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 80,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.176,
+     "x": 583.2,
+     "y": 560.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 140,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.221,
+     "x": 717.6,
+     "y": 560.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 200,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.266,
+     "x": 852.0,
+     "y": 560.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 260,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.311,
+     "x": 180.0,
+     "y": 725.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 310,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.356,
+     "x": 314.4,
+     "y": 725.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 20,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.401,
+     "x": 448.8,
+     "y": 725.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 0,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.446,
+     "x": 583.2,
+     "y": 725.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 40,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.491,
+     "x": 717.6,
+     "y": 725.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 80,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.536,
+     "x": 852.0,
+     "y": 725.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 140,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.581,
+     "x": 180.0,
+     "y": 891.8,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 200,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.626,
+     "x": 314.4,
+     "y": 891.8,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 260,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.671,
+     "x": 448.8,
+     "y": 891.8,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 310,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.716,
+     "x": 583.2,
+     "y": 891.8,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 20,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.761,
+     "x": 717.6,
+     "y": 891.8,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 0,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.806,
+     "x": 852.0,
+     "y": 891.8,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 40,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.851,
+     "x": 180.0,
+     "y": 1057.7,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 80,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.896,
+     "x": 314.4,
+     "y": 1057.7,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 140,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.941,
+     "x": 448.8,
+     "y": 1057.7,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 200,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 10.986,
+     "x": 583.2,
+     "y": 1057.7,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 260,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 11.031,
+     "x": 717.6,
+     "y": 1057.7,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 310,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 11.076,
+     "x": 852.0,
+     "y": 1057.7,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 20,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "caixa",
+     "t": 10.441,
+     "x": 540,
+     "y": 830,
+     "w": 860,
+     "h": 640,
+     "linhas": [
+      "mesa.grande",
+      "sabores {0→24}"
+     ],
+     "lado": "tl",
+     "cdur": 1.0,
+     "cd": 0.0
+    }
+   ]
+  },
+  {
+   "t": 11.993,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 11.993,
+     "x": 260,
+     "y": 520,
+     "w": 460,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 11.993,
+     "x": 540,
+     "y": 1760,
+     "n": 7,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 11.993,
+     "x": 700,
+     "y": 1860,
+     "n": 0,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 11.993,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 4,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 12.023,
+     "x": 300.0,
+     "y": 760.0,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 0,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 12.083,
+     "x": 535.2,
+     "y": 760.0,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 40,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 12.143,
+     "x": 770.4000000000001,
+     "y": 760.0,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 80,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 12.203,
+     "x": 300.0,
+     "y": 1049.8,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 140,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 12.263,
+     "x": 535.2,
+     "y": 1049.8,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 200,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 12.323,
+     "x": 770.4000000000001,
+     "y": 1049.8,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 260,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "caixa",
+     "t": 12.976,
+     "x": 540,
+     "y": 900,
+     "w": 760,
+     "h": 560,
+     "linhas": [
+      "mesa.pequena",
+      "sabores {24→6}"
+     ],
+     "lado": "tl",
+     "cdur": 0.6,
+     "cd": 0
+    }
+   ]
+  },
+  {
+   "t": 13.347,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.112
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 13.347,
+     "x": 840,
+     "y": 420,
+     "w": 400,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 13.347,
+     "x": 540,
+     "y": 1760,
+     "n": 1,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 13.347,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 5,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 13.367,
+     "x": 180.0,
+     "y": 420.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 0,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.387,
+     "x": 314.4,
+     "y": 420.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 40,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.407,
+     "x": 448.8,
+     "y": 420.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 80,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.427,
+     "x": 583.2,
+     "y": 420.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 140,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.447,
+     "x": 717.6,
+     "y": 420.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 200,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.467,
+     "x": 852.0,
+     "y": 420.0,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 260,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.487,
+     "x": 180.0,
+     "y": 585.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 310,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.507,
+     "x": 314.4,
+     "y": 585.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 20,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.527,
+     "x": 448.8,
+     "y": 585.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 0,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.547,
+     "x": 583.2,
+     "y": 585.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 40,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.567,
+     "x": 717.6,
+     "y": 585.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 80,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.587,
+     "x": 852.0,
+     "y": 585.9,
+     "src": "geleia_pote.png",
+     "w": 120,
+     "cor": 140,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 13.467,
+     "x": 330,
+     "y": 1060,
+     "src": "mulher_compras.jpg",
+     "w": 500,
+     "mono": true,
+     "rasg": 5,
+     "entra": "esq",
+     "vx": 18,
+     "cdur": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 13.647,
+     "x": 330,
+     "y": 1060,
+     "w": 540,
+     "h": 412,
+     "linhas": [
+      "cliente.parar()",
+      "x {-420→0}"
+     ],
+     "seguir": 15,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "barra",
+     "t": 14.695,
+     "x": 790,
+     "y": 1180,
+     "lab": "pararam",
+     "n": 10,
+     "entra": "cresce",
+     "ate0": 6,
+     "dur": 0.9,
+     "fmt": "{0→60}%"
+    },
+    {
+     "tipo": "palavra",
+     "t": 15.095,
+     "x": 800,
+     "y": 950,
+     "txt": "60%",
+     "tam": 190
+    }
+   ]
+  },
+  {
+   "t": 16.317,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.08,
+     0.8559999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 16.317,
+     "x": 300,
+     "y": 560,
+     "w": 520,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 16.317,
+     "x": 540,
+     "y": 1760,
+     "n": 5,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 16.317,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 16.347,
+     "x": 700,
+     "y": 1030,
+     "src": "geleia_pote.png",
+     "w": 300,
+     "cor": 140,
+     "entra": "corte",
+     "mov": "balanca"
+    },
+    {
+     "tipo": "palavra",
+     "t": 17.701,
+     "x": 540,
+     "y": 620,
+     "txt": "3%",
+     "tam": 330
+    },
+    {
+     "tipo": "caixa",
+     "t": 17.024,
+     "x": 700,
+     "y": 1030,
+     "w": 330,
+     "h": 424,
+     "linhas": [
+      "compras / provaram",
+      "{60→3}%"
+     ],
+     "lado": "bl",
+     "cdur": 0.7
+    },
+    {
+     "tipo": "xis",
+     "t": 18.316,
+     "x": 700,
+     "y": 1030,
+     "w": 260
+    },
+    {
+     "tipo": "etq",
+     "t": 16.547,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Iyengar e Lepper · 2000"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 18.747,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 18.747,
+     "x": 800,
+     "y": 560,
+     "w": 480,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 18.747,
+     "x": 540,
+     "y": 1760,
+     "n": 2,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 18.747,
+     "x": 400,
+     "y": 1860,
+     "n": 6,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 18.747,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 6,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 18.767,
+     "x": 300.0,
+     "y": 720.0,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 0,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 18.767,
+     "x": 535.2,
+     "y": 720.0,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 40,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 18.767,
+     "x": 770.4000000000001,
+     "y": 720.0,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 80,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 18.767,
+     "x": 300.0,
+     "y": 1009.8,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 140,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 18.767,
+     "x": 535.2,
+     "y": 1009.8,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 200,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 18.767,
+     "x": 770.4000000000001,
+     "y": 1009.8,
+     "src": "geleia_pote.png",
+     "w": 210,
+     "cor": 260,
+     "entra": "corte",
+     "de": 0.3
+    },
+    {
+     "tipo": "palavra",
+     "t": 19.598,
+     "x": 540,
+     "y": 330,
+     "txt": "30%",
+     "tam": 250
+    },
+    {
+     "tipo": "barra",
+     "t": 20.275,
+     "x": 540,
+     "y": 1320,
+     "lab": "levaram o pote",
+     "n": 10,
+     "entra": "cresce",
+     "ate0": 3,
+     "dur": 0.6,
+     "fmt": "{0→30}%"
+    }
+   ]
+  },
+  {
+   "t": 21.292,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.05,
+     0.9099999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 21.292,
+     "x": 540,
+     "y": 760,
+     "w": 600,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 21.292,
+     "x": 540,
+     "y": 1760,
+     "n": 3,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 21.292,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 7,
+     "vento": 90
+    },
+    {
+     "tipo": "palavra",
+     "t": 21.322,
+     "x": 540,
+     "y": 560,
+     "txt": "10×",
+     "tam": 320
+    },
+    {
+     "tipo": "etq",
+     "t": 21.937,
+     "x": 290,
+     "y": 960,
+     "linhas": [
+      "24 sabores",
+      "compra 3%"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "etq",
+     "t": 22.245,
+     "x": 790,
+     "y": 960,
+     "linhas": [
+      "6 sabores",
+      "compra 30%"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "linha",
+     "t": 22.445,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       420,
+       1000
+      ],
+      [
+       540,
+       1060
+      ],
+      [
+       660,
+       1000
+      ]
+     ]
+    },
+    {
+     "tipo": "img",
+     "t": 22.891,
+     "x": 540,
+     "y": 1220,
+     "src": "geleia_pote.png",
+     "w": 220,
+     "cor": 260,
+     "entra": "cresce",
+     "mov": "pulsa"
+    }
+   ]
+  },
+  {
+   "t": 23.513,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.1680000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 23.513,
+     "x": 760,
+     "y": 760,
+     "w": 560,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 23.513,
+     "x": 540,
+     "y": 1760,
+     "n": 0,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 23.513,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 8,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 23.583,
+     "x": 400,
+     "y": 1180,
+     "src": "barry_schwartz.png",
+     "w": 420,
+     "mono": true,
+     "entra": "sobe",
+     "mov": "balanca",
+     "amp": 0.4,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 23.763,
+     "x": 400,
+     "y": 1180,
+     "w": 434,
+     "h": 989,
+     "linhas": [
+      "barry.schwartz",
+      "psicólogo"
+     ],
+     "seguir": 3,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "tag",
+     "t": 25.364,
+     "x": 760,
+     "y": 560,
+     "txt": "O PARADOXO DA ESCOLHA",
+     "sup": "livro · 2004",
+     "entra": "desce",
+     "mov": "balanca",
+     "tam": 62,
+     "w": 520,
+     "fio": 420
+    }
+   ]
+  },
+  {
+   "t": 26.782,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 26.782,
+     "x": 540,
+     "y": 620,
+     "w": 700,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 26.782,
+     "x": 540,
+     "y": 1760,
+     "n": 4,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 26.782,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 26.812,
+     "x": 560,
+     "y": 760,
+     "src": "cerebro.png",
+     "w": 560,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "pulsa",
+     "cdur": 1.6,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 26.992,
+     "x": 560,
+     "y": 760,
+     "w": 574,
+     "h": 471,
+     "linhas": [
+      "cerebro.energia",
+      "{100→12}%"
+     ],
+     "seguir": 3,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "img",
+     "t": 28.005,
+     "x": 330,
+     "y": 1210,
+     "src": "pedagio.jpg",
+     "w": 420,
+     "mono": true,
+     "entra": "esq",
+     "cdur": 0.8,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 28.185,
+     "x": 330,
+     "y": 1210,
+     "w": 434,
+     "h": 271,
+     "linhas": [
+      "pedagio.cobrar()",
+      "+{1→24} decisões"
+     ],
+     "seguir": 5,
+     "lado": "br",
+     "cd": 0.32999999999999996
+    }
+   ]
+  },
+  {
+   "t": 29.047,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.112
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 29.047,
+     "x": 540,
+     "y": 860,
+     "w": 520,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 29.047,
+     "x": 540,
+     "y": 1780,
+     "n": 7,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 29.047,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 29.067,
+     "x": 540,
+     "y": 530,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 0,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.117,
+     "x": 773,
+     "y": 627,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 40,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.167,
+     "x": 870,
+     "y": 860,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 80,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.217,
+     "x": 773,
+     "y": 1093,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 140,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.267,
+     "x": 540,
+     "y": 1190,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 200,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.317,
+     "x": 307,
+     "y": 1093,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 260,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.367,
+     "x": 210,
+     "y": 860,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 310,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "img",
+     "t": 29.417,
+     "x": 307,
+     "y": 627,
+     "src": "geleia_pote.png",
+     "w": 110,
+     "cor": 20,
+     "entra": "pousa",
+     "de": 0.3
+    },
+    {
+     "tipo": "linha",
+     "t": 30.236,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       773,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.281,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       870,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.326,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       773,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.371,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       540,
+       1190
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.416,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       307,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.461,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       210,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.506,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       530
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.551,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       627
+      ],
+      [
+       870,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.596,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       627
+      ],
+      [
+       773,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.641,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       627
+      ],
+      [
+       540,
+       1190
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.686,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       627
+      ],
+      [
+       307,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.731,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       627
+      ],
+      [
+       210,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.776,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       627
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.821,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       870,
+       860
+      ],
+      [
+       773,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.866,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       870,
+       860
+      ],
+      [
+       540,
+       1190
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.911,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       870,
+       860
+      ],
+      [
+       307,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 30.956,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       870,
+       860
+      ],
+      [
+       210,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.001,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       870,
+       860
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.046,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       1093
+      ],
+      [
+       540,
+       1190
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.091,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       1093
+      ],
+      [
+       307,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.136,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       1093
+      ],
+      [
+       210,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.181,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       773,
+       1093
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.226,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       1190
+      ],
+      [
+       307,
+       1093
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.271,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       1190
+      ],
+      [
+       210,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.316,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       540,
+       1190
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.361,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       307,
+       1093
+      ],
+      [
+       210,
+       860
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.406,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       307,
+       1093
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": 31.451,
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       210,
+       860
+      ],
+      [
+       307,
+       627
+      ]
+     ],
+     "lw": 2,
+     "d": 0.25
+    },
+    {
+     "tipo": "etq",
+     "t": 30.336,
+     "x": 540,
+     "y": 380,
+     "linhas": [
+      "comparar(tudo, tudo)",
+      "24 opções = {0→276} pares"
+     ],
+     "entra": "cresce",
+     "tam": 28,
+     "cdur": 1.4
+    }
+   ]
+  },
+  {
+   "t": 31.915,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.06,
+     0.8919999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 31.915,
+     "x": 820,
+     "y": 460,
+     "w": 440,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 31.915,
+     "x": 540,
+     "y": 1760,
+     "n": 5,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 31.915,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 9,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 31.945,
+     "x": 540,
+     "y": 740,
+     "src": "fantasma.jpg",
+     "w": 540,
+     "mono": true,
+     "rasg": 7,
+     "entra": "pousa",
+     "mov": "flutua"
+    },
+    {
+     "tipo": "nota",
+     "t": 33.85,
+     "x": 600,
+     "y": 1290,
+     "txt": "e se a outra\nfosse melhor?",
+     "w": 560,
+     "cps": 30
+    },
+    {
+     "tipo": "gif",
+     "t": 33.268,
+     "x": 830,
+     "y": 420,
+     "src": "210_confuso_boneco_olhando_para_tras",
+     "w": 300,
+     "gw": 369,
+     "gh": 380,
+     "n": 17,
+     "cols": 5,
+     "fps": 12,
+     "rot": 6,
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 34.947,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 34.947,
+     "x": 820,
+     "y": 600,
+     "w": 440,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 34.947,
+     "x": 540,
+     "y": 1760,
+     "n": 6,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 34.947,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 35.017,
+     "x": 540,
+     "y": 200,
+     "txt": "Maximizador",
+     "passo": "tipo 1",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 35.067,
+     "x": 520,
+     "y": 1040,
+     "src": "detetive_lupa.png",
+     "w": 560,
+     "mono": true,
+     "entra": "esq",
+     "mov": "anda",
+     "vx": 25,
+     "cdur": 2.2,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 35.247,
+     "x": 520,
+     "y": 1040,
+     "w": 574,
+     "h": 616,
+     "linhas": [
+      "maximizador.buscar()",
+      "opções vistas {0→24}"
+     ],
+     "seguir": 4,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "etq",
+     "t": 37.121,
+     "x": 790,
+     "y": 560,
+     "linhas": [
+      "aceita",
+      "só o melhor"
+     ],
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 37.881,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.05,
+     0.9099999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 37.881,
+     "x": 760,
+     "y": 760,
+     "w": 560,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 37.881,
+     "x": 540,
+     "y": 1760,
+     "n": 2,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 37.881,
+     "x": 700,
+     "y": 1860,
+     "n": 1,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 37.881,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 10,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 37.911,
+     "x": 540,
+     "y": 200,
+     "txt": "Satisfeito",
+     "passo": "tipo 2",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 38.011,
+     "x": 540,
+     "y": 1060,
+     "src": "rede.png",
+     "w": 860,
+     "mono": true,
+     "entra": "pousa",
+     "mov": "balanca",
+     "amp": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 38.191,
+     "x": 540,
+     "y": 1060,
+     "w": 874,
+     "h": 444,
+     "linhas": [
+      "satisfeito.aceitar()",
+      "bom o suficiente ✔"
+     ],
+     "seguir": 5,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "barra",
+     "t": 40.012,
+     "x": 790,
+     "y": 560,
+     "lab": "sono",
+     "n": 10,
+     "entra": "cresce",
+     "ate0": 10,
+     "dur": 0.8,
+     "fmt": "{0→100}%"
+    }
+   ]
+  },
+  {
+   "t": 40.88,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 40.88,
+     "x": 260,
+     "y": 560,
+     "w": 460,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 40.88,
+     "x": 540,
+     "y": 1760,
+     "n": 3,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 40.88,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 11,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 40.95,
+     "x": 540,
+     "y": 200,
+     "txt": "Estudo com formandos",
+     "passo": "2006",
+     "entra": "desce"
+    },
+    {
+     "tipo": "img",
+     "t": 41.0,
+     "x": 540,
+     "y": 1080,
+     "src": "formandos.png",
+     "w": 820,
+     "mono": true,
+     "entra": "sobe",
+     "mov": "balanca",
+     "amp": 0.3,
+     "cdur": 0.8,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 41.18,
+     "x": 540,
+     "y": 1080,
+     "w": 834,
+     "h": 1134,
+     "linhas": [
+      "maximizadores",
+      "salário +{0→20}%"
+     ],
+     "seguir": 4,
+     "lado": "tl",
+     "cd": 2.7110999999999996
+    },
+    {
+     "tipo": "img",
+     "t": 43.331,
+     "x": 800,
+     "y": 540,
+     "src": "dinheiro.png",
+     "w": 300,
+     "entra": "desce",
+     "mov": "flutua",
+     "vr": 8
+    },
+    {
+     "tipo": "palavra",
+     "t": 43.731,
+     "x": 330,
+     "y": 560,
+     "txt": "+20%",
+     "tam": 180
+    }
+   ]
+  },
+  {
+   "t": 45.212,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.06,
+     0.8919999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 45.212,
+     "x": 540,
+     "y": 600,
+     "w": 520,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 45.212,
+     "x": 540,
+     "y": 1760,
+     "n": 7,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 45.212,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "gif",
+     "t": 45.242,
+     "x": 540,
+     "y": 760,
+     "src": "153_dor_senhor_sorriso_de_dor",
+     "w": 560,
+     "gw": 320,
+     "gh": 320,
+     "n": 3,
+     "cols": 2,
+     "fps": 12,
+     "leg": "salário ótimo, alma nem tanto",
+     "tleg": 30,
+     "entra": "cresce"
+    },
+    {
+     "tipo": "barra",
+     "t": 45.611,
+     "x": 540,
+     "y": 1240,
+     "lab": "satisfação no emprego",
+     "n": 10,
+     "entra": "cresce",
+     "de0": 8,
+     "ate0": 3,
+     "dur": 0.8,
+     "fmt": "{80→30}"
+    },
+    {
+     "tipo": "etq",
+     "t": 45.442,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Iyengar, Wells e Schwartz · 2006"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 46.847,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.1680000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ],
+    "r": [
+     0,
+     -2
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 46.847,
+     "x": 540,
+     "y": 1100,
+     "w": 520,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 46.847,
+     "x": 540,
+     "y": 230,
+     "n": 0,
+     "w": 1500,
+     "entra": "corte",
+     "rot": 180
+    },
+    {
+     "tipo": "colina",
+     "t": 46.847,
+     "x": 380,
+     "y": 120,
+     "n": 4,
+     "w": 1500,
+     "entra": "corte",
+     "rot": 180
+    },
+    {
+     "tipo": "palavra",
+     "t": 46.917,
+     "x": 540,
+     "y": 820,
+     "txt": "REVIRAVOLTA",
+     "tam": 150,
+     "rot": -4
+    },
+    {
+     "tipo": "gif",
+     "t": 47.725,
+     "x": 540,
+     "y": 1210,
+     "src": "176_surpresa_maos_na_boca",
+     "w": 360,
+     "gw": 360,
+     "gh": 274,
+     "n": 35,
+     "cols": 6,
+     "fps": 12,
+     "rot": -3,
+     "entra": "cresce"
+    },
+    {
+     "tipo": "folhas",
+     "t": 46.847,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 12,
+     "vento": -60
+    }
+   ]
+  },
+  {
+   "t": 48.741,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.0,
+     1.112
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 48.741,
+     "x": 820,
+     "y": 520,
+     "w": 420,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 48.741,
+     "x": 540,
+     "y": 1760,
+     "n": 5,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 48.741,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 48.771,
+     "x": 330,
+     "y": 1020,
+     "src": "detetive_lupa.png",
+     "w": 440,
+     "mono": true,
+     "entra": "esq",
+     "mov": "balanca",
+     "cdur": 0.9,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 48.951,
+     "x": 330,
+     "y": 1020,
+     "w": 454,
+     "h": 487,
+     "linhas": [
+      "revisão",
+      "experimentos {0→50}"
+     ],
+     "seguir": 3,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "barra",
+     "t": 50.002,
+     "x": 760,
+     "y": 660,
+     "lab": "efeito médio",
+     "n": 10,
+     "entra": "cresce",
+     "de0": 10,
+     "ate0": 0,
+     "dur": 0.9,
+     "fmt": ""
+    },
+    {
+     "tipo": "palavra",
+     "t": 51.131,
+     "x": 760,
+     "y": 960,
+     "txt": "≈ 0",
+     "tam": 230
+    },
+    {
+     "tipo": "etq",
+     "t": 48.971,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Scheibehenne e colegas · 2010"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 51.547,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.112
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 51.547,
+     "x": 820,
+     "y": 460,
+     "w": 400,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 51.547,
+     "x": 540,
+     "y": 1760,
+     "n": 1,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 51.547,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 51.617,
+     "x": 540,
+     "y": 200,
+     "txt": "Quando o excesso pesa",
+     "passo": "3 sinais",
+     "entra": "desce"
+    },
+    {
+     "tipo": "nota",
+     "t": 53.181,
+     "x": 540,
+     "y": 560,
+     "txt": "1. escolha difícil",
+     "w": 720,
+     "cps": 40,
+     "tam": 40,
+     "seed": 0,
+     "entra": "dir",
+     "mov": "flutua",
+     "rot": -2
+    },
+    {
+     "tipo": "nota",
+     "t": 54.309,
+     "x": 540,
+     "y": 810,
+     "txt": "2. opções parecidas",
+     "w": 720,
+     "cps": 40,
+     "tam": 40,
+     "seed": 1,
+     "entra": "esq",
+     "mov": "flutua",
+     "rot": 2
+    },
+    {
+     "tipo": "nota",
+     "t": 55.048,
+     "x": 540,
+     "y": 1060,
+     "txt": "3. não sabe o que quer",
+     "w": 720,
+     "cps": 40,
+     "tam": 40,
+     "seed": 2,
+     "entra": "dir",
+     "mov": "flutua",
+     "rot": -1
+    },
+    {
+     "tipo": "palavra",
+     "t": 55.813,
+     "x": 700,
+     "y": 1300,
+     "txt": "✔ 3 de 3",
+     "tam": 90,
+     "rot": -6
+    },
+    {
+     "tipo": "etq",
+     "t": 51.867,
+     "x": 540,
+     "y": 1405,
+     "linhas": [
+      "Chernev e colegas · 2015"
+     ],
+     "entra": "corte",
+     "tam": 20
+    }
+   ]
+  },
+  {
+   "t": 56.069,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.05,
+     0.9099999999999999
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 56.069,
+     "x": 540,
+     "y": 700,
+     "w": 540,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 56.069,
+     "x": 540,
+     "y": 1760,
+     "n": 6,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 56.069,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 13,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 56.799,
+     "x": 330,
+     "y": 1080,
+     "src": "telefone.png",
+     "w": 380,
+     "mono": true,
+     "entra": "esq",
+     "mov": "treme",
+     "amp": 0.25,
+     "cdur": 1.0,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 56.979,
+     "x": 330,
+     "y": 1080,
+     "w": 394,
+     "h": 256,
+     "linhas": [
+      "delivery.abrir()",
+      "restaurantes {0→312}"
+     ],
+     "seguir": 3,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "img",
+     "t": 57.713,
+     "x": 800,
+     "y": 1120,
+     "src": "despertador.png",
+     "w": 260,
+     "mono": true,
+     "entra": "cresce",
+     "mov": "treme",
+     "amp": 0.4,
+     "cdur": 0.5,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 57.893,
+     "x": 800,
+     "y": 1120,
+     "w": 274,
+     "h": 399,
+     "linhas": [
+      "hora",
+      "{22→23}:00"
+     ],
+     "seguir": 5,
+     "lado": "tl",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "gif",
+     "t": 56.099,
+     "x": 540,
+     "y": 560,
+     "src": "206_confuso_mulher_fazendo_contas",
+     "w": 400,
+     "gw": 380,
+     "gh": 380,
+     "n": 13,
+     "cols": 4,
+     "fps": 12,
+     "leg": "eu às 23h",
+     "rot": -4,
+     "entra": "cresce"
+    }
+   ]
+  },
+  {
+   "t": 58.547,
+   "papel": 2,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 58.547,
+     "x": 760,
+     "y": 640,
+     "w": 500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 58.547,
+     "x": 540,
+     "y": 1760,
+     "n": 2,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 58.547,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 14,
+     "vento": 90
+    },
+    {
+     "tipo": "img",
+     "t": 58.617,
+     "x": 480,
+     "y": 1120,
+     "src": "casal_campo.png",
+     "w": 420,
+     "mono": true,
+     "entra": "pousa",
+     "mov": "anda",
+     "vx": -12,
+     "vz": 0.012
+    },
+    {
+     "tipo": "caixa",
+     "t": 58.797,
+     "x": 480,
+     "y": 1120,
+     "w": 434,
+     "h": 647,
+     "linhas": [
+      "liberdade",
+      "vilã? não"
+     ],
+     "seguir": 3,
+     "lado": "tr",
+     "cd": 0.32999999999999996
+    },
+    {
+     "tipo": "palavra",
+     "t": 59.767,
+     "x": 540,
+     "y": 420,
+     "txt": "LIBERDADE",
+     "tam": 150
+    },
+    {
+     "tipo": "palavra",
+     "t": 60.961,
+     "x": 540,
+     "y": 640,
+     "txt": "SEM CRITÉRIO",
+     "tam": 120,
+     "rot": 3,
+     "cor": "#2F2A22"
+    },
+    {
+     "tipo": "xis",
+     "t": 61.338,
+     "x": 540,
+     "y": 640,
+     "w": 230
+    }
+   ]
+  },
+  {
+   "t": 61.962,
+   "papel": 3,
+   "cam": {
+    "z": [
+     1.0,
+     1.1400000000000001
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 61.962,
+     "x": 260,
+     "y": 520,
+     "w": 460,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 61.962,
+     "x": 540,
+     "y": 1760,
+     "n": 3,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 61.962,
+     "x": 400,
+     "y": 1860,
+     "n": 0,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 61.962,
+     "x": 540,
+     "y": 760,
+     "n": 6,
+     "seed": 1,
+     "vento": 90
+    },
+    {
+     "tipo": "tag",
+     "t": 62.132,
+     "x": 560,
+     "y": 860,
+     "txt": "BOM O SUFICIENTE",
+     "sup": "1 critério",
+     "sub": "decida antes de olhar",
+     "entra": "desce",
+     "mov": "balanca",
+     "tam": 78,
+     "w": 600,
+     "fio": 260
+    },
+    {
+     "tipo": "caixa",
+     "t": 64.002,
+     "x": 560,
+     "y": 900,
+     "w": 660,
+     "h": 400,
+     "linhas": [
+      "criterio.definir()",
+      "antes: sim"
+     ],
+     "lado": "bl"
+    }
+   ]
+  },
+  {
+   "t": 64.657,
+   "papel": 0,
+   "cam": {
+    "z": [
+     1.0,
+     1.1960000000000002
+    ],
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 64.657,
+     "x": 540,
+     "y": 1160,
+     "w": 640,
+     "entra": "corte",
+     "vy": -60
+    },
+    {
+     "tipo": "colina",
+     "t": 64.657,
+     "x": 540,
+     "y": 1640,
+     "n": 1,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 64.657,
+     "x": 540,
+     "y": 1780,
+     "n": 5,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "img",
+     "t": 64.687,
+     "x": 540,
+     "y": 1280,
+     "src": "casal_campo.png",
+     "w": 300,
+     "mono": true,
+     "entra": "corte",
+     "mov": "anda",
+     "vy": -8,
+     "vz": -0.03
+    },
+    {
+     "tipo": "palavra",
+     "t": 65.764,
+     "x": 540,
+     "y": 520,
+     "txt": "PAZ",
+     "tam": 280
+    },
+    {
+     "tipo": "etq",
+     "t": 65.302,
+     "x": 540,
+     "y": 800,
+     "linhas": [
+      "liberdade + critério",
+      "paz {0→100}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "folhas",
+     "t": 64.657,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 15
+    }
+   ]
+  },
+  {
+   "t": 66.147,
+   "papel": 1,
+   "cam": {
+    "z": [
+     1.0,
+     1.112
+    ],
+    "x": [
+     0,
+     -40
+    ],
+    "y": [
+     0,
+     -25
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "sol",
+     "t": 66.147,
+     "x": 540,
+     "y": 700,
+     "w": 600,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 66.147,
+     "x": 540,
+     "y": 1760,
+     "n": 4,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "colina",
+     "t": 66.147,
+     "x": 700,
+     "y": 1860,
+     "n": 6,
+     "w": 1500,
+     "entra": "corte"
+    },
+    {
+     "tipo": "folhas",
+     "t": 66.147,
+     "x": 540,
+     "y": 760,
+     "n": 9,
+     "seed": 16,
+     "vento": 90
+    },
+    {
+     "tipo": "faixa",
+     "t": 66.217,
+     "x": 540,
+     "y": 200,
+     "txt": "Liberdade com critério",
+     "passo": "conclusão",
+     "entra": "desce"
+    },
+    {
+     "tipo": "cta",
+     "t": 69.018,
+     "x": 540,
+     "y": 1050,
+     "entra": "pousa"
+    },
+    {
+     "tipo": "palavra",
+     "t": 69.318,
+     "x": 540,
+     "y": 1290,
+     "txt": "SEGUE",
+     "tam": 120,
+     "rot": -3
+    },
+    {
+     "tipo": "etq",
+     "t": 69.745,
+     "x": 540,
+     "y": 640,
+     "linhas": [
+      "well.postar()",
+      "todo dia: sim"
+     ],
+     "entra": "cresce"
+    },
+    {
+     "tipo": "etq",
+     "t": 68.06,
+     "x": 300,
+     "y": 470,
+     "linhas": [
+      "evoluir()",
+      "{0→100}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "etq",
+     "t": 68.515,
+     "x": 790,
+     "y": 520,
+     "linhas": [
+      "aprender()",
+      "{0→100}%"
+     ],
+     "entra": "cresce",
+     "cdur": 0.8
+    },
+    {
+     "tipo": "img",
+     "t": 70.141,
+     "x": 860,
+     "y": 820,
+     "src": "geleia_pote.png",
+     "w": 150,
+     "cor": 200,
+     "entra": "cresce",
+     "mov": "flutua",
+     "vr": 12
+    }
+   ]
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 3.881,
+   "arq": "earshot/pop.wav",
+   "vol": 0.08
+  },
+  {
+   "t": 10.041,
+   "arq": "earshot/papel.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.701,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.322,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.012,
+   "arq": "earshot/success.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.731,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 45.967,
+   "arq": "earshot/riser.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 51.131,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 55.813,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 60.961,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 65.764,
+   "arq": "earshot/success.wav",
+   "vol": 0.12
+  }
+ ]
+}

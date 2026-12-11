@@ -1,0 +1,1487 @@
+{
+ "titulo": "Como uma IA enxerga",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.25,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 902,
+   "z": 1.06,
+   "r": -1
+  },
+  {
+   "t": 2.058,
+   "d": 0.9,
+   "x": 590,
+   "y": 1122,
+   "z": 1.05,
+   "r": 0.6
+  },
+  {
+   "t": 5.167,
+   "d": 0.6,
+   "x": 1650,
+   "y": 862,
+   "z": 1.03,
+   "r": 0.6
+  },
+  {
+   "t": 9.764,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1122,
+   "z": 1.04,
+   "r": -0.5
+  },
+  {
+   "t": 11.5,
+   "d": 0.6,
+   "x": 2710,
+   "y": 862,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 13.853,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1122,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 17.5,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2027,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 20.878,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2247,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 22.438,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2017,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 26.507,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2267,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 28.333,
+   "d": 0.6,
+   "x": 590,
+   "y": 2007,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 31.584,
+   "d": 0.6,
+   "x": 590,
+   "y": 2277,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 34.0,
+   "d": 0.6,
+   "x": 590,
+   "y": 3152,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 37.031,
+   "d": 0.7,
+   "x": 590,
+   "y": 3412,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 39.448,
+   "d": 0.5,
+   "x": 1650,
+   "y": 3222,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 40.618,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3402,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 41.833,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3152,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 45.156,
+   "d": 0.7,
+   "x": 2710,
+   "y": 3402,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 47.798,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4317,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 51.148,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4557,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 52.833,
+   "d": 0.5,
+   "x": 1650,
+   "y": 4297,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 55.668,
+   "d": 0.7,
+   "x": 1650,
+   "y": 4557,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 59.1,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "ISTO É UM\n*iPOD?*",
+   "centro": true,
+   "tam": 120
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 430,
+   "y": 1012,
+   "src": "macaipod",
+   "w": 540,
+   "prop": 0.9356,
+   "px": 900,
+   "rot": -3
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.5,
+   "x": 890,
+   "y": 862,
+   "src": "i_ipo.jpg",
+   "w": 350,
+   "prop": 1.7822,
+   "rot": 3,
+   "ima": "#1f4fc4",
+   "leg": "iPod de verdade",
+   "tl": 36
+  },
+  {
+   "tipo": "cartao",
+   "t": 2.806,
+   "x": 370,
+   "y": 1462,
+   "w": 500,
+   "pad": 26,
+   "tam": 48,
+   "titulo": "resposta da máquina",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "\"é um iPod\""
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.106,
+   "x": 805,
+   "y": 1217,
+   "txt": "ENGANADA",
+   "tam": 72,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 3.637,
+   "x": 890,
+   "y": 1432,
+   "src": "180_surpresa_gato_boquiaberto",
+   "w": 340,
+   "gw": 300,
+   "gh": 208,
+   "prop": 1.4423,
+   "n": 35,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 5.2166999999999994,
+   "x": 1650,
+   "y": 427,
+   "txt": "quem mostrou: *OpenAI*",
+   "centro": true,
+   "tam": 84,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 5.516699999999999,
+   "x": 1390,
+   "y": 792,
+   "src": "macaipod",
+   "w": 420,
+   "prop": 0.9356,
+   "px": 900,
+   "rot": 4
+  },
+  {
+   "tipo": "cartao",
+   "t": 7.077,
+   "x": 1885,
+   "y": 767,
+   "w": 470,
+   "pad": 32,
+   "tam": 52,
+   "titulo": "CLIP responde",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "iPod: quase certeza",
+    "maçã: quem?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 9.864,
+   "x": 1650,
+   "y": 997,
+   "txt": "a *arma* do crime",
+   "centro": true,
+   "tam": 90,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.18,
+   "x": 1400,
+   "y": 1297,
+   "src": "i_caneta.jpg",
+   "w": 460,
+   "prop": 1.676,
+   "rot": -3,
+   "ima": "#d9321f",
+   "leg": "prova A: uma caneta",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.81,
+   "x": 1920,
+   "y": 1297,
+   "src": "i_policial.jpg",
+   "w": 400,
+   "prop": 1.4993,
+   "rot": 4,
+   "leg": "perícia",
+   "tl": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.041,
+   "x": 1650,
+   "y": 1527,
+   "txt": "OpenAI, março de 2021 · etiqueta: montagem nossa",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 11.55,
+   "x": 2710,
+   "y": 427,
+   "txt": "ela vê uma *PLANILHA*",
+   "centro": true,
+   "tam": 88,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.75,
+   "x": 2450,
+   "y": 802,
+   "src": "i_macaq.jpg",
+   "w": 400,
+   "prop": 1.0,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "você vê",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.246,
+   "x": 2970,
+   "y": 802,
+   "src": "i_pix.jpg",
+   "w": 400,
+   "prop": 1.0,
+   "rot": 3,
+   "ima": "#d9321f",
+   "leg": "ela recebe pontinhos",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 13.981,
+   "x": 2500,
+   "y": 1292,
+   "src": "i_num.jpg",
+   "w": 490,
+   "prop": 1.2235,
+   "rot": -1,
+   "ima": "#1f4fc4",
+   "leg": "números reais desta foto",
+   "tl": 38
+  },
+  {
+   "tipo": "texto",
+   "t": 15.762,
+   "x": 3045,
+   "y": 1162,
+   "txt": "*vermelho*",
+   "centro": true,
+   "tam": 76,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 16.402,
+   "x": 3045,
+   "y": 1272,
+   "txt": "verde",
+   "centro": true,
+   "tam": 76,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 16.914,
+   "x": 3045,
+   "y": 1382,
+   "txt": "azul",
+   "centro": true,
+   "tam": 76,
+   "cor": "azul",
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 15.087,
+   "x": 3040,
+   "y": 1457,
+   "valor": 3,
+   "suf": " números",
+   "tam": 70,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 17.6,
+   "x": 2710,
+   "y": 1572,
+   "txt": "corta em *quadradinhos*",
+   "centro": true,
+   "tam": 84,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.26,
+   "x": 2530,
+   "y": 1722,
+   "txt": "um dos métodos mais usados",
+   "tam": 38,
+   "rot": -1
+  },
+  {
+   "tipo": "impresso",
+   "t": 18.0,
+   "x": 2490,
+   "y": 2102,
+   "src": "i_quad.jpg",
+   "w": 540,
+   "prop": 1.0,
+   "rot": -2,
+   "ima": "#d9321f",
+   "leg": "cada um vira uma palavra",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.374,
+   "x": 3040,
+   "y": 2007,
+   "src": "i_mosca.jpg",
+   "w": 360,
+   "prop": 0.9381,
+   "rot": 4,
+   "ima": "#1f4fc4",
+   "leg": "aprova o método",
+   "tl": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.8,
+   "x": 2980,
+   "y": 2567,
+   "src": "i_tinta.jpg",
+   "w": 460,
+   "prop": 1.5106,
+   "rot": 3
+  },
+  {
+   "tipo": "cartao",
+   "t": 21.674,
+   "x": 2450,
+   "y": 2552,
+   "w": 470,
+   "pad": 30,
+   "tam": 50,
+   "titulo": "a foto vira frase",
+   "ct": "azul",
+   "rot": -2,
+   "linhas": [
+    "pedaço, cabinho."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 22.438,
+   "x": 1650,
+   "y": 1572,
+   "txt": "o *artigo* do Google",
+   "centro": true,
+   "tam": 92,
+   "vel": 40
+  },
+  {
+   "tipo": "cartao",
+   "t": 22.688,
+   "x": 1650,
+   "y": 1922,
+   "w": 900,
+   "pad": 44,
+   "tam": 66,
+   "titulo": "título do estudo",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "Uma imagem vale",
+    "16 x 16 palavras"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "t": 24.81,
+   "x": 1400,
+   "y": 2127,
+   "valor": 16,
+   "tam": 180,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 25.322,
+   "x": 1650,
+   "y": 2147,
+   "txt": "x",
+   "centro": true,
+   "tam": 110,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "numero",
+   "t": 25.514,
+   "x": 1900,
+   "y": 2127,
+   "valor": 16,
+   "tam": 180,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "gif",
+   "t": 26.607,
+   "x": 1400,
+   "y": 2557,
+   "src": "183_rindo_homem_segurando_o_riso",
+   "w": 400,
+   "gw": 326,
+   "gh": 324,
+   "prop": 1.0062,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "impresso",
+   "t": 22.938,
+   "x": 1920,
+   "y": 2577,
+   "src": "i_oculos.jpg",
+   "w": 380,
+   "prop": 1.5038,
+   "rot": 3,
+   "ima": "#1f4fc4",
+   "leg": "humor acadêmico",
+   "tl": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 27.503,
+   "x": 1900,
+   "y": 2427,
+   "txt": "TROCADILHO",
+   "tam": 58,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.337999999999997,
+   "x": 1650,
+   "y": 2342,
+   "txt": "Dosovitskiy e outros, 2020 · título traduzido",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 28.383300000000002,
+   "x": 590,
+   "y": 1572,
+   "txt": "cachorro ou *muffin*?",
+   "centro": true,
+   "tam": 92,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 28.633300000000002,
+   "x": 350,
+   "y": 1987,
+   "src": "i_cquad.jpg",
+   "w": 470,
+   "prop": 1.0,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "pedaço compara com pedaço",
+   "tl": 38
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 29.674,
+   "x": 880,
+   "y": 1737,
+   "txt": "orelha",
+   "tam": 52,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.218,
+   "x": 910,
+   "y": 1827,
+   "txt": "focinho",
+   "tam": 52,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.918,
+   "x": 860,
+   "y": 1917,
+   "txt": "pelo",
+   "tam": 52,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 31.334,
+   "x": 850,
+   "y": 2067,
+   "txt": "CACHORRO",
+   "tam": 76,
+   "rot": -5
+  },
+  {
+   "tipo": "impresso",
+   "t": 31.434,
+   "x": 330,
+   "y": 2517,
+   "src": "i_chi.jpg",
+   "w": 420,
+   "prop": 1.125,
+   "rot": -3,
+   "ima": "#d9321f",
+   "leg": "ou isto?",
+   "tl": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 32.39,
+   "x": 860,
+   "y": 2337,
+   "src": "muffin2",
+   "w": 420,
+   "prop": 1.1754,
+   "px": 449,
+   "rot": 4
+  },
+  {
+   "tipo": "gif",
+   "t": 32.87,
+   "x": 880,
+   "y": 2617,
+   "src": "202_confuso_filhote_com_duvida",
+   "w": 220,
+   "gw": 344,
+   "gh": 344,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 34.05,
+   "x": 590,
+   "y": 2717,
+   "txt": "foto + *legenda*",
+   "centro": true,
+   "tam": 110,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 34.35,
+   "x": 340,
+   "y": 3112,
+   "src": "i_lab.jpg",
+   "w": 450,
+   "prop": 1.2361,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "cachorro no parque",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 36.204,
+   "x": 840,
+   "y": 3117,
+   "src": "i_feira.jpg",
+   "w": 450,
+   "prop": 1.3333,
+   "rot": 3,
+   "ima": "#d9321f",
+   "leg": "frutas na feira",
+   "tl": 42
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 36.492,
+   "x": 590,
+   "y": 3357,
+   "txt": "legendas: exemplos nossos",
+   "tam": 32
+  },
+  {
+   "tipo": "numero",
+   "t": 37.803,
+   "x": 590,
+   "y": 3462,
+   "valor": 400,
+   "suf": " milhões",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 38.739,
+   "x": 420,
+   "y": 3642,
+   "txt": "de pares",
+   "centro": true,
+   "tam": 90,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 37.131,
+   "x": 940,
+   "y": 3752,
+   "src": "cao",
+   "w": 190,
+   "prop": 0.7613,
+   "px": 472,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 37.431,
+   "x": 410,
+   "y": 3827,
+   "txt": "Radford e outros, 2021 (CLIP)",
+   "tam": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 39.448,
+   "x": 1650,
+   "y": 2717,
+   "txt": "álbum de *família*",
+   "centro": true,
+   "tam": 104,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 39.598,
+   "x": 1390,
+   "y": 3132,
+   "src": "i_album.jpg",
+   "w": 410,
+   "prop": 0.8651,
+   "rot": -4,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "impresso",
+   "t": 39.798,
+   "x": 1910,
+   "y": 3152,
+   "src": "i_casal.jpg",
+   "w": 350,
+   "prop": 0.7418,
+   "rot": 3,
+   "ima": "#d9321f",
+   "leg": "quem são?",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.118,
+   "x": 1400,
+   "y": 3632,
+   "src": "i_fotos.jpg",
+   "w": 490,
+   "prop": 1.2788,
+   "rot": -2,
+   "leg": "ninguém se conhece",
+   "tl": 42
+  },
+  {
+   "tipo": "conversa",
+   "t": 40.418,
+   "x": 1920,
+   "y": 3672,
+   "nome": "Álbum",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "Primo?",
+     "t": 40.718
+    },
+    {
+     "de": "ele",
+     "txt": "Nunca vi",
+     "t": 41.23
+    }
+   ],
+   "w": 460
+  },
+  {
+   "tipo": "texto",
+   "t": 41.8833,
+   "x": 2710,
+   "y": 2717,
+   "txt": "*2024*: o tropeço",
+   "centro": true,
+   "tam": 110,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 42.1333,
+   "x": 2460,
+   "y": 3092,
+   "src": "i_trilhos.jpg",
+   "w": 450,
+   "prop": 1.4993,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "hoje: muito melhor",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 43.236,
+   "x": 2960,
+   "y": 3107,
+   "src": "i_quebra.jpg",
+   "w": 430,
+   "prop": 1.3333,
+   "rot": 4,
+   "ima": "#d9321f",
+   "leg": "modelos famosos",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 45.256,
+   "x": 2500,
+   "y": 3567,
+   "src": "i_lin.jpg",
+   "w": 540,
+   "prop": 1.5625,
+   "rot": -1,
+   "ima": "#d9321f",
+   "leg": "quantos cruzamentos?",
+   "tl": 44
+  },
+  {
+   "tipo": "conversa",
+   "t": 46.08,
+   "x": 2975,
+   "y": 3682,
+   "nome": "Modelo",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "Quantas?",
+     "t": 46.3
+    },
+    {
+     "de": "ele",
+     "txt": "Uma. Três.",
+     "t": 47.24
+    }
+   ],
+   "w": 440
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.5,
+   "x": 2495,
+   "y": 3827,
+   "txt": "linhas e conversa: ilustração nossa",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 47.798,
+   "x": 2710,
+   "y": 3862,
+   "txt": "média de *4 modelos*",
+   "centro": true,
+   "tam": 94,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 47.998000000000005,
+   "x": 2490,
+   "y": 4257,
+   "src": "i_oculista.jpg",
+   "w": 530,
+   "prop": 1.2151,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "próxima letra, por favor",
+   "tl": 38
+  },
+  {
+   "tipo": "numero",
+   "t": 49.963,
+   "x": 3000,
+   "y": 4167,
+   "valor": 58,
+   "suf": "%",
+   "tam": 210,
+   "cor": "vermelho",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 50.007,
+   "x": 3000,
+   "y": 4437,
+   "txt": "de acerto",
+   "centro": true,
+   "tam": 68,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 51.148,
+   "x": 2910,
+   "y": 4767,
+   "src": "i_oculista2.jpg",
+   "w": 500,
+   "prop": 1.3055,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 51.867,
+   "x": 2410,
+   "y": 4767,
+   "src": "214_vergonha_bicho_roxo_facepalm",
+   "w": 340,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 13,
+   "cols": 4,
+   "fps": 12,
+   "alfa": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 51.398,
+   "x": 2860,
+   "y": 4607,
+   "txt": "REPROVADOS",
+   "tam": 80,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 48.398,
+   "x": 2710,
+   "y": 4987,
+   "txt": "Rahmanzadehgervi e outros, 2024 · 7 tarefas simples",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 52.8833,
+   "x": 1650,
+   "y": 3862,
+   "txt": "usa, mas *confere*",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "cartao",
+   "t": 53.287,
+   "x": 1360,
+   "y": 4167,
+   "w": 430,
+   "pad": 28,
+   "tam": 46,
+   "titulo": "ler nota",
+   "ct": "azul",
+   "rot": -3,
+   "linhas": [
+    "pão 8,00",
+    "café 12,00",
+    "total 20,00"
+   ]
+  },
+  {
+   "tipo": "impresso",
+   "t": 53.1333,
+   "x": 1920,
+   "y": 4177,
+   "src": "i_abaco4.jpg",
+   "w": 400,
+   "prop": 1.506,
+   "rot": 3,
+   "ima": "#1f4fc4",
+   "leg": "descrição: um ábaco",
+   "tl": 38
+  },
+  {
+   "tipo": "impresso",
+   "t": 55.051,
+   "x": 1920,
+   "y": 4517,
+   "src": "i_defeito.jpg",
+   "w": 440,
+   "prop": 2.1368,
+   "rot": -2,
+   "ima": "#d9321f",
+   "leg": "achei um defeito",
+   "tl": 38
+  },
+  {
+   "tipo": "texto",
+   "t": 56.728,
+   "x": 1350,
+   "y": 4407,
+   "txt": "ela vê *padrão*",
+   "centro": true,
+   "tam": 66,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 57.591,
+   "x": 1410,
+   "y": 4757,
+   "src": "comer",
+   "w": 420,
+   "prop": 0.9621,
+   "px": 915,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 57.819,
+   "x": 1800,
+   "y": 4737,
+   "txt": "é fruta,\neu provei",
+   "tam": 56,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "foto",
+   "t": 58.071,
+   "x": 2000,
+   "y": 4907,
+   "src": "macaipod",
+   "w": 190,
+   "prop": 0.9356,
+   "px": 900,
+   "rot": 6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.497,
+   "x": 1350,
+   "y": 4987,
+   "txt": "exemplos nossos",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 59.2,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "era uma *MAÇÃ*",
+   "centro": true,
+   "tam": 210,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Pega uma maçã, cola um papel escrito iPod. Parabéns, você enganou um modelo de ponta de 2021.",
+   "blocos": [],
+   "duracao": 5.1667
+  },
+  {
+   "fala": "Foi a própria OpenAI que mostrou. O CLIP teve quase certeza: aquilo era um iPod. A arma do crime foi uma caneta.",
+   "blocos": [],
+   "duracao": 6.3333
+  },
+  {
+   "fala": "É que a máquina não vê maçã. Vê uma planilha. Cada pontinho da foto são três números: vermelho, verde e azul.",
+   "blocos": [],
+   "duracao": 6.0
+  },
+  {
+   "fala": "Depois, num dos métodos mais usados, corta tudo em quadradinhos e trata cada um como palavra. O artigo do Google se chama: uma imagem vale dezesseis por dezesseis palavras. Cientista também faz trocadilho.",
+   "blocos": [],
+   "duracao": 10.8333
+  },
+  {
+   "fala": "Aí os quadradinhos se comparam. Orelha, focinho, pelo: cachorro. Ou um muffin com gotas de chocolate.",
+   "blocos": [],
+   "duracao": 5.6667
+  },
+  {
+   "fala": "Pra dar nome às coisas, ela treinou com pares de foto e legenda. No CLIP, foram 400 milhões. Um álbum de família em que ninguém é parente.",
+   "blocos": [],
+   "duracao": 7.8333
+  },
+  {
+   "fala": "Hoje está muito melhor, mas em 2024 modelos famosos ainda tropeçavam em teste de contar cruzamento de linhas. No teste todo, quatro deles acertaram em média 58 por cento. Reprovados no exame de vista.",
+   "blocos": [],
+   "duracao": 11.0
+  },
+  {
+   "fala": "Usa pra ler nota, descrever foto, achar defeito. Só confere, porque ela enxerga padrão. Quem conhece a fruta é você.",
+   "blocos": [],
+   "duracao": 6.3667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.1333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.72,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.186,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 3.837,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 5.737,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.4,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.03,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 8.261,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.97,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 12.466,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 14.201,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.48,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.594,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.02,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.807,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 23.158,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.583,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 23.558,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 28.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.894,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.438,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.138,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.414,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 31.654,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 32.61,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.07,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 34.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.424,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.712,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 37.351,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.651,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 39.818,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.018,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.338,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.638,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.718,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.23,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.353,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.456,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 45.476,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 46.3,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 46.3,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 47.24,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 46.72,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 48.218,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 51.368,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.067,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 51.478,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 48.618,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 53.353,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 55.271,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 57.811,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 57.919,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 58.291,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 54.717,
+   "arq": "tick.wav",
+   "vol": 0.12
+  }
+ ],
+ "cta": 62.876,
+ "sfx": "assets/sfx.flac"
+}

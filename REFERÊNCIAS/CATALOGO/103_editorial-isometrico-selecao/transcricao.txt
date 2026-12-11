@@ -1,0 +1,51 @@
+# idioma: en (1.00)
+[  0.0-  4.3] The man who ran Amazon's whole consumer business left to build factories.
+[  4.3-  7.4] And investors just handed him $2.1 billion?
+[  7.4-  9.2] So why would he leave Amazon to make things?
+[  9.2- 10.8] Because he thinks America forgot how.
+[ 10.8- 12.0] And he's buying the skill back.
+[ 12.0- 13.4] One factory at a time.
+[ 13.4- 15.8] His name is Jeff Wilkie, and his company is called Rebuild,
+[ 15.8- 17.8] a quiet company in Framingham, Massachusetts.
+[ 17.8- 20.2] In his words, the deindustrialization of America
+[ 20.2- 22.9] is an economic failure and national security risk.
+[ 22.9- 24.7] So Rebuild doesn't start from an empty field.
+[ 24.7- 26.2] It buys factories that already work,
+[ 26.2- 27.9] with the skilled people already inside.
+[ 27.9- 30.6] Since 2020, it has bought more than 10 businesses.
+[ 30.6- 32.1] Then it joins them into one network.
+[ 32.1- 34.6] Today, that's more than 2,100 people,
+[ 34.6- 36.4] over 450 engineers,
+[ 36.4- 39.3] and more than 2.4 million square feet of factory floor
+[ 39.3- 40.4] across the country.
+[ 40.4- 41.2] Picture one of them.
+[ 41.2- 42.5] New Kensington, Pennsylvania.
+[ 42.5- 45.4] An old industrial site of 175,000 square feet.
+[ 45.4- 47.8] Now building battery packs for military drones.
+[ 47.8- 50.6] Made to the rules the US military sets for drone parts.
+[ 50.6- 51.6] And it works two ways.
+[ 51.6- 52.8] A company brings it a product
+[ 52.8- 53.8] and rebuilds designs it,
+[ 53.8- 55.3] engineers it, and builds it.
+[ 55.3- 57.6] For aerospace, defense, energy and robotics.
+[ 57.6- 59.6] Or, Rebuild starts the company itself.
+[ 59.6- 60.8] That's where Slate comes from.
+[ 60.8- 62.6] Wilkie and his co-founder, Miles R. Known,
+[ 62.6- 65.6] came up with a cheap, bare-bones electric pickup in 2022,
+[ 65.6- 67.6] and spun it out in 2023.
+[ 67.6- 70.4] Slate has since raised at least $1.4 billion,
+[ 70.4- 72.6] including from Jeff Bezos' family office.
+[ 72.6- 75.1] Rebuild calls itself America's answer to Shenzhen,
+[ 75.1- 78.0] the Chinese city famous for turning ideas into products.
+[ 78.0- 80.7] So in October, general catalyst and JP Morgan Chase
+[ 80.7- 82.2] led the $2.1 billion.
+[ 82.2- 83.6] In Rock Hill, South Carolina,
+[ 83.6- 85.4] Rebuild is already tripling its factory,
+[ 85.4- 87.0] with a clean room for precision parts
+[ 87.0- 89.8] and 150 new jobs by 2028.
+[ 89.8- 90.8] Over the next 10 years,
+[ 90.8- 93.6] it says it will create tens of thousands of American jobs.
+[ 93.6- 95.9] So the man who helps sell you almost everything online
+[ 95.9- 97.8] now wants America to make it.
+[ 97.8- 99.1] Send this to the friend who says America
+[ 99.1-100.7] doesn't make anything anymore.

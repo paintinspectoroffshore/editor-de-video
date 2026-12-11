@@ -1,0 +1,79 @@
+{
+ "slug": "scroll-infinito",
+ "titulo": "Por que você não larga o celular",
+ "relacionado": "mercado-atencao",
+ "destaques": "scroll infinito caça-níquel recompensa 2006 Raskin",
+ "pronuncia": "Raskin=Rásquin",
+ "falas": [
+  "Você abriu o celular para ver uma coisa e sumiu meia hora.",
+  "O scroll infinito foi criado em dois mil e seis por Aza Raskin, que depois se arrependeu.",
+  "Ele funciona como um caça-níquel: você puxa, e às vezes aparece algo bom.",
+  "Essa recompensa imprevisível prende o cérebro, e a tela nunca acaba para você parar.",
+  "Para escapar, bote um limite: se o app nunca termina, o fim precisa ser seu."
+ ],
+ "cenas": [
+  {
+   "t": "meia hora *sumiu*",
+   "img": "i0.jpg",
+   "leg": "só ia ver uma coisa",
+   "gif": "145_susto_streamer_estranhando",
+   "gt": "cadê meu tempo?",
+   "A": "abriu *rapidinho*",
+   "car": "SUMIU"
+  },
+  {
+   "t": "criado em *2006*",
+   "num": {
+    "v": 2006
+   },
+   "nl": "por Aza Raskin",
+   "gif": "124_raiva_patrick_bravo",
+   "gt": "me arrependo",
+   "C": "ele mesmo *se arrependeu*",
+   "cota": "sem fim de página desde então",
+   "ancs": {
+    "num": 0.45,
+    "cota": 0.6,
+    "C": 0.7,
+    "gif": 0.85
+   }
+  },
+  {
+   "t": "um *caça-níquel* no bolso",
+   "tam": 86,
+   "img": "i2.jpg",
+   "leg": "puxa e torce",
+   "gif": "046_bicho_caes_jogando_poker",
+   "gt": "só mais uma",
+   "B": "puxa,\nrola,\n*puxa*",
+   "C": "às vezes dá *prêmio*"
+  },
+  {
+   "t": "a tela *nunca* acaba",
+   "img": "i3.jpg",
+   "leg": "rolagem sem fim",
+   "gif": "171_inteligente_cerebro_carregando",
+   "gt": "cérebro travou",
+   "A": "recompensa *imprevisível*",
+   "car": "VICIA"
+  },
+  {
+   "t": "o fim é *seu*",
+   "gif": "230_trabalho_boneco_sinal_de_ok",
+   "gt": "alarme: 15 min",
+   "gw": 340,
+   "B": "bote um\n*limite*"
+  }
+ ],
+ "revela": "o fim é *seu*",
+ "legenda": "Você abriu o celular para ver uma coisa e sumiu meia hora. O scroll infinito, criado em 2006 por Aza Raskin, funciona como um caça-níquel: recompensa imprevisível e tela que nunca acaba.\n\nSe o app não termina, o fim precisa ser seu. Bote um limite.\n\n#scrollinfinito #atencao #redessociais #psicologia #foco",
+ "fontes": [
+  "Aza Raskin criou o scroll infinito em 2006 e já se disse arrependido: BBC e Olhar Digital.",
+  "Recompensa variável: B. F. Skinner, esquemas de reforço; Natasha Dow Schüll, Addiction by Design (2012)."
+ ],
+ "q": {
+  "i0": "hand holding smartphone night",
+  "i2": "slot machine casino",
+  "i3": "person scrolling phone bed"
+ }
+}

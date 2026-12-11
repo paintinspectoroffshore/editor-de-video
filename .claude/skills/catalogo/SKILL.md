@@ -36,3 +36,17 @@ python -I 00-SISTEMA/bin/catalogar.py revisar REFERÊNCIAS/_lote
 3. Crie `FERRAMENTAS/Remotion/src/<estilo>/` com `tema.ts`, `blocos.tsx` e `Video<Estilo>.tsx`, seguindo `src/editorial/` como modelo. Registre em `src/Root.tsx` com `calculateMetadata`. Fontes: só os pesos usados e `subsets: ["latin","latin-ext"]`, porque carregar tudo deixa o render lento.
 4. Valide com `npx tsc --noEmit`. Faça um roteiro-teste de 2–3 cenas, rode `produzir.py previa` e mostre o `_MOSAICO.jpg`.
 5. Documente: uma seção nova na `FOLHA-DE-ESTILO.md` e a lista "Estilos implementados" na skill `reel`.
+
+## D. Aprender um estilo novo = BIBLIOTECA quadro a quadro (regra de 04/12/2026, obrigatória)
+Quando o usuário mandar um link "para aprender o estilo" (vídeo que vai virar modelo de produção), o DNA.md **não basta**: monte a **BIBLIOTECA** da referência, para que qualquer agente recrie o vídeo igual sem abrir o original. Modelo pronto: `CATALOGO/101_dark-particulas-matrix-legenda-fina/BIBLIOTECA/LEIA.md`.
+1. Abrir o link no Chrome do usuário (Claude in Chrome) para ver curtidas/legenda; baixar e salvar com `catalogar.py baixar → revisar → salvar` (seção A; `auto` já aceita número ≥ 100).
+2. `python -I 00-SISTEMA/bin/dissecar.py <video.mp4> <pasta_ref>` (~1,5 min p/ 70 s): gera `BIBLIOTECA/` com `cenas.json` (cenas, câmera, paleta hex), `dados.json` (15 qps: movimento, zoom, pan, giro, luz), `movimento.png`, `transicoes/Tnn.jpg` (12 quadros seguidos por troca), `texturas.jpg` (recortes 1:1), `legenda.json` (ritmo).
+3. Olhar, 1 imagem por vez: `quadros-detalhe-*.jpg` → `transicoes/` (só as trocas-chave) → `texturas.jpg` → `movimento.png`. Fazer `elementos.jpg` com recortes ampliados de cada peça (etiqueta, moldura, legenda, ícones) em resolução cheia.
+4. Escrever `BIBLIOTECA/LEIA.md` com as 13 seções do modelo 101: DNA em 1 frase · números · **câmera** · **personagens (aparência, expressão e como a expressão se move)** · elementos · **movimentos e transições quadro a quadro (com duração)** · **cor, luz e textura** · tipografia · legenda · som · roteiro cena a cena (tempo · etiqueta · visual · fala) · como recriar no Remotion · **checklist de conferência**. Marcar "medido" (script) × "visto" (quadro); nunca inventar o que não foi medido nem visto.
+5. Revisar a biblioteca contra os quadros (cada linha do roteiro cena a cena confere com um quadro de `quadros-detalhe`) e rodar `dissecar.py conferir <video_ref> <pasta_ref>` (autoteste: tudo ✅).
+6. Ao produzir no estilo: ler `BIBLIOTECA/LEIA.md` + `elementos.jpg` antes de qualquer código; antes de mostrar a prévia/final, rodar `dissecar.py conferir <nosso.mp4> <pasta_ref>` e marcar o checklist da §13. ⚠️ = corrigir antes de mostrar ao usuário.
+7. Limpeza: `catalogar.py fechar`, apagar `REFERÊNCIAS/_lote` e `.tmp-agente/`. Fica só a pasta da referência (com `BIBLIOTECA/`).
+Prioridade nos estudos: **movimento, expressões, movimento de câmera, cor e textura**. Economia: números vêm do script; olhos só nas folhas e recortes.
+
+## Técnicas de motion (refs externas)
+Índice das técnicas de repos de referência (status ✅/🟢/🟡/🔴) em `REFERÊNCIAS/TECNICAS-MOTION.md`; frames `M01–M18` em `_FRAMES/`. Consulte antes de criar estilo novo para reaproveitar componente.

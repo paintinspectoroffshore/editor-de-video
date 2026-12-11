@@ -1,0 +1,940 @@
+{
+ "titulo": "Vigilância residencial com IA",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Frigate": "Frígueit",
+  "FRIGATE": "FRÍGUEIT",
+  "GitHub": "Guít Râb",
+  "Home Assistant": "Rôum Assístent"
+ },
+ "destaques": [
+  "folha",
+  "Frigate",
+  "38",
+  "pessoa",
+  "carro",
+  "cachorro",
+  "importa",
+  "computador",
+  "nuvem",
+  "mensalidade",
+  "evento",
+  "FRIGATE",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.99,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 2.767,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 6.693,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 8.5,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 11.668,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.7,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 15.402,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 17.533,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 20.185,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 21.967,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 24.201,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 25.667,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 26.489,
+   "d": 0.85,
+   "x": 590,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 27.199899999999996,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "o alarme da *folha*",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.35,
+   "x": 390,
+   "y": 762,
+   "src": "p_camera.jpg",
+   "w": 540,
+   "prop": 1.5037,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 2.19,
+   "x": 910,
+   "y": 762,
+   "src": "p_folha.jpg",
+   "w": 340,
+   "prop": 1.3333,
+   "rot": 5
+  },
+  {
+   "tipo": "foto",
+   "t": 0.831,
+   "x": 260,
+   "y": 1232,
+   "src": "cel_notif",
+   "w": 280,
+   "prop": 0.5,
+   "px": 640,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 2.29,
+   "x": 570,
+   "y": 1082,
+   "txt": "3ª vez hoje",
+   "tam": 46,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 2.49,
+   "x": 920,
+   "y": 1292,
+   "src": "136_medo_homem_encarando_a_camera",
+   "w": 300,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 2.8167,
+   "x": 1650,
+   "y": 422,
+   "txt": "*Frigate*: câmera com IA",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.1167000000000002,
+   "x": 1650,
+   "y": 802,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.045,
+   "x": 1420,
+   "y": 1222,
+   "txt": "central de câmeras",
+   "tam": 50,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.92,
+   "x": 1950,
+   "y": 1222,
+   "txt": "código aberto",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 5.02,
+   "x": 1650,
+   "y": 1372,
+   "txt": "com *inteligência artificial*",
+   "centro": true,
+   "tam": 62,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 8.55,
+   "x": 2710,
+   "y": 422,
+   "txt": "ele *reconhece*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 8.85,
+   "x": 2550,
+   "y": 842,
+   "src": "p_frigate2.jpg",
+   "w": 640,
+   "prop": 1.4,
+   "rot": -1.5,
+   "leg": "detecção do Frigate",
+   "tl": 26,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.862,
+   "x": 3060,
+   "y": 632,
+   "txt": "pessoa",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.593,
+   "x": 3060,
+   "y": 747,
+   "txt": "carro",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.989,
+   "x": 3060,
+   "y": 862,
+   "txt": "cachorro",
+   "tam": 54,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.405,
+   "x": 3060,
+   "y": 977,
+   "txt": "gato",
+   "tam": 54,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 11.968,
+   "x": 2710,
+   "y": 1162,
+   "txt": "SÓ O QUE IMPORTA",
+   "tam": 76,
+   "rot": -4
+  },
+  {
+   "tipo": "gif",
+   "t": 12.561,
+   "x": 2980,
+   "y": 1392,
+   "src": "019_reacao_nao_me_importo",
+   "w": 300,
+   "gw": 307,
+   "gh": 307,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 2,
+   "topo": "a folha"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.936,
+   "x": 2460,
+   "y": 1412,
+   "txt": "folha liberada",
+   "tam": 56,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.75,
+   "x": 2710,
+   "y": 1567,
+   "txt": "*no seu* computador",
+   "centro": true,
+   "tam": 100,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.049999999999999,
+   "x": 2710,
+   "y": 1987,
+   "src": "p_frigate.jpg",
+   "w": 860,
+   "prop": 1.8692,
+   "rot": 1.5,
+   "leg": "painel do Frigate",
+   "tl": 26,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.509,
+   "x": 2450,
+   "y": 2327,
+   "txt": "nuvem",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "xis",
+   "t": 16.859,
+   "x": 2450,
+   "y": 2382,
+   "s": 120,
+   "lw": 12,
+   "d": 0.2
+  },
+  {
+   "tipo": "texto",
+   "t": 15.602,
+   "x": 2940,
+   "y": 2327,
+   "txt": "suas imagens\nficam *com você*",
+   "centro": true,
+   "tam": 60,
+   "vel": 40
+  },
+  {
+   "tipo": "carimbo",
+   "t": 16.877,
+   "x": 2710,
+   "y": 2587,
+   "txt": "PRIVACIDADE",
+   "tam": 90,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 17.5833,
+   "x": 1650,
+   "y": 1567,
+   "txt": "*sem* mensalidade",
+   "centro": true,
+   "tam": 113,
+   "vel": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 17.883300000000002,
+   "x": 1410,
+   "y": 1717,
+   "valor": 0,
+   "pre": "R$ ",
+   "suf": "/mês",
+   "tam": 130,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.038,
+   "x": 1940,
+   "y": 1737,
+   "txt": "câmeras IP comuns",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.017,
+   "x": 1940,
+   "y": 1857,
+   "txt": "+ Home Assistant",
+   "tam": 44,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 17.945,
+   "x": 1650,
+   "y": 2077,
+   "txt": "SEM ASSINATURA",
+   "tam": 84,
+   "rot": -4
+  },
+  {
+   "tipo": "gif",
+   "t": 20.485,
+   "x": 1420,
+   "y": 2417,
+   "src": "144_medo_esponja_na_janela",
+   "w": 340,
+   "gw": 333,
+   "gh": 252,
+   "prop": 1.3214,
+   "n": 14,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "o vigia da casa"
+  },
+  {
+   "tipo": "balao",
+   "t": 20.985,
+   "x": 1920,
+   "y": 2367,
+   "txt": "e não pede\naumento",
+   "tam": 48,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.133300000000002,
+   "x": 1650,
+   "y": 2687,
+   "txt": "Frigate+ (modelos extras) é opcional e pago",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 22.0166,
+   "x": 590,
+   "y": 1567,
+   "txt": "busca por *evento*",
+   "centro": true,
+   "tam": 106,
+   "vel": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.3166,
+   "x": 590,
+   "y": 1757,
+   "txt": "buscar: pessoa",
+   "tam": 64,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.323,
+   "x": 590,
+   "y": 1907,
+   "txt": "02:14 · pessoa no portão",
+   "tam": 48,
+   "rot": 1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.623,
+   "x": 590,
+   "y": 2022,
+   "txt": "02:15 · pessoa no portão",
+   "tam": 48,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.923,
+   "x": 590,
+   "y": 2137,
+   "txt": "06:40 · carro na garagem",
+   "tam": 48,
+   "rot": 1.5,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 24.195,
+   "x": 590,
+   "y": 2287,
+   "txt": "sem assistir\na *noite inteira*",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.214,
+   "x": 590,
+   "y": 2567,
+   "txt": "ACHOU EM 2 S",
+   "tam": 80,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 25.7166,
+   "x": 590,
+   "y": 2712,
+   "txt": "digite nos *comentários*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.967,
+   "x": 590,
+   "y": 2922,
+   "txt": "FRIGATE",
+   "tam": 120,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 26.0166,
+   "x": 330,
+   "y": 3472,
+   "src": "cel_com",
+   "w": 320,
+   "prop": 0.5,
+   "px": 640,
+   "rot": -2
+  },
+  {
+   "tipo": "foto",
+   "t": 26.989,
+   "x": 330,
+   "y": 3472,
+   "src": "cel_com2",
+   "w": 320,
+   "prop": 0.5,
+   "px": 640,
+   "rot": -2
+  },
+  {
+   "tipo": "balao",
+   "t": 26.567,
+   "x": 860,
+   "y": 3242,
+   "txt": "te envio o link\nno direct",
+   "tam": 50,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "linha",
+   "t": 27.189,
+   "x": 750,
+   "y": 3402,
+   "pts": [
+    [
+     750,
+     3402
+    ],
+    [
+     530,
+     3412
+    ]
+   ],
+   "lw": 9,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 27.299899999999997,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "comenta *FRIGATE*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.599899999999995,
+   "x": 1650,
+   "y": 3132,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 27.799899999999997,
+   "x": 2710,
+   "y": 3132,
+   "src": "p_frigate.jpg",
+   "w": 800,
+   "prop": 1.8692,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Sua câmera de segurança apita toda vez que passa uma folha?",
+   "blocos": [],
+   "duracao": 2.7667
+  },
+  {
+   "fala": "O Frigate resolve: é uma central de câmeras com inteligência artificial, com 38 mil estrelas no GitHub.",
+   "blocos": [],
+   "duracao": 5.7333
+  },
+  {
+   "fala": "Ele reconhece pessoa, carro, cachorro e gato, e só te avisa do que importa. A folha está liberada.",
+   "blocos": [],
+   "duracao": 5.2
+  },
+  {
+   "fala": "Tudo processado no seu computador. Suas imagens não vão pra nuvem de ninguém.",
+   "blocos": [],
+   "duracao": 3.8333
+  },
+  {
+   "fala": "E sem mensalidade: funciona com câmeras IP comuns e ainda conversa com o Home Assistant.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Apareceu alguém no portão? Você busca pelo evento, sem assistir a noite inteira.",
+   "blocos": [],
+   "duracao": 3.7
+  },
+  {
+   "fala": "Comenta FRIGATE que eu te envio o link.",
+   "blocos": [],
+   "duracao": 1.6333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.41,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.051,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.51,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 2.69,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.337,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.265,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.14,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.07,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.082,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.813,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.209,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.625,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.048,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 12.761,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 13.156,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.27,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.957,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 19.258,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.237,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.025,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 20.685,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 21.085,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 18.353,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.537,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.543,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.843,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.143,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.294,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 26.047,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 26.237,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.209,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.667,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 27.82,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 28.02,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 30.762,
+ "sfx": "assets/sfx.flac"
+}

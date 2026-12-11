@@ -9,6 +9,7 @@ if (-not (Tem node))   { winget install -e --id OpenJS.NodeJS.LTS --accept-sourc
 if (-not (Tem python)) { winget install -e --id Python.Python.3.12 --accept-source-agreements --accept-package-agreements }
 if (-not (Tem ffmpeg)) { winget install -e --id Gyan.FFmpeg --accept-source-agreements --accept-package-agreements }
 if (-not (Tem git))    { winget install -e --id Git.Git --accept-source-agreements --accept-package-agreements }
+if (-not (Test-Path "C:\Program Files\Blender Foundation\Blender*\blender.exe")) { winget install -e --id BlenderFoundation.Blender.LTS.4.5 --accept-source-agreements --accept-package-agreements }  # objetos 3D (obj3d.py)
 Write-Host "Se algum programa acabou de ser instalado, FECHE e ABRA o PowerShell e rode de novo este script." -ForegroundColor Yellow
 
 Write-Host "== 2/6 Python (voz, legendas, imagens) ==" -ForegroundColor Cyan

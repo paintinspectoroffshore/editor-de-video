@@ -10,3 +10,21 @@
 - [Visual mono + forja](visual-mono-forja.md) — padrão desde 18/11: cinza/preto/branco sem laranja, elementos desenhados em linha fina (ref. 79)
 - [Estilos de voz](voz-estilos-padrao.md) — professor/natural/apresentador por enredo; cabeçalho estilovoz
 - [Documentário 01–03 e raea](referencias-documentario-raea.md) — refs documentário (83/87/88), realismo 3D, decisão raea
+- [Estilo padrão 01](estilo-padrao-01.md) — 09/12: PADRÃO 01 = VÍDEO 01 blockchain-caderno (seta fina, traço fino, câmera contínua + ponte); copiar o montar.py sempre
+- [Agentes em paralelo](feedback_agentes_paralelos.md) — Sonnet+Haiku juntos ok; Opus nunca junto com outro Opus/Sonnet
+- [Fluxo de trabalho](fluxo-trabalho-modelos.md) — skill `fluxo-trabalho` enxuta: 1 vídeo por sessão, Haiku só em pesquisa; Opus extra só com permissão
+- [Estilo Pincel p5.brush](estilo-pincel-p5brush.md) — aprovado 29/11; cores vivas, gancho agressivo, voz Well; quer mais velocidade
+- [Holograma neon reprovado](holograma-neon-reprovado.md) — 3D em código ficou ruim; mostrar 1 quadro de amostra antes
+- [Estilo HQ cartoon](estilo-hq-cartoon.md) — mais movimento, Opus, sem ferramentas externas; recortes em pt-BR
+- [Estilo Quadro de briefing](estilo-quadro-briefing.md) — PADRÃO 01 (opuscar 87), imagens atuais e engraçadas; reaproveitar montar.py e recortes; quer velocidade
+- [Voz natural e dinâmica](voz-natural-dinamica.md) — sem tag intenso, tempo 1.28, stability 0.5; tela toda em pt-BR
+- [Baixar fotos sem pedir](baixar-fotos-sem-pedir.md) — autorizado sempre para fotos livres dos vídeos; só relatar e creditar
+- [CTA Well Machado](cta-well-machado.md) — fala final fixa nova; nunca repetir imagens de vídeos anteriores
+- [Memes em GIF](memes-gif-humor.md) — 2 a 5 por vídeo; sem logo ou nome sobreposto; regras em assets/memes/REGRAS.md
+- [Jogo MUNDO, fundo em vídeo](jogo-mundo-fundo-video.md) — padrão 01 com clipes do jogo no fundo; gravador e clipes reaproveitáveis
+- [Legenda sem fontes + CTA no Direct](legenda-sem-fontes-cta-direct.md) — regra 04/12: sem créditos na legenda; "comenta X" liga link no Direct via enviar.py
+- [Estilo do resumo final](resumo-final-estilo.md) — regra 04/12: seções com emoji, itens ✅/⬜/🔸 com rótulo em negrito, sem [x]
+- [Vídeos até 70 s](duracao-ate-70s.md) — pedido 04/12: ~240 palavras, 12 falas, duracaoMax 70
+- [Papercraft 01-D e ritmo](papercraft-ritmo.md) — 04/12: vox-director vira 01-D; onetake não comercial (só ideias); ritmo.py no entrega
+- [Setas e fluxo da ref. 87](setas-fluxo-ref87.md) — 06/12: toda cena com seta de fluxo, cota, ímã, carimbo, elipse; modelo muse-criador
+- [Seta fina + câmera ponte](seta-fina-camera-ponte.md) — 09/12: padrão 01 liga temas com seta fina e a câmera abre entre cenas; modelo blockchain-caderno; ≤40 s = 6 células + revela

@@ -1,0 +1,62 @@
+{
+ "husky": {
+  "titulo": "Siberian Husky Ivan portrait.jpg",
+  "autor": "Randi Hausken",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Siberian_Husky_Ivan_portrait.jpg"
+ },
+ "neve": {
+  "titulo": "Snow-covered rock outcrop in the winter landscape of Bludan in the 1980s.jpg",
+  "autor": "Salwa Farwaneh Dameh",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Snow-covered_rock_outcrop_in_the_winter_landscape_of_Bludan_in_the_1980s.jpg"
+ },
+ "go": {
+  "titulo": "Go board.jpg",
+  "autor": "Donarreiskoffer",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Go_board.jpg"
+ },
+ "leesedol": {
+  "titulo": "Lee Se-Dol.jpg",
+  "autor": "LG Electronics",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lee_Se-Dol.jpg"
+ },
+ "amodei": {
+  "titulo": "Dario Amodei at TechCrunch Disrupt 2023 07.jpg",
+  "autor": "TechCrunch",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_07.jpg"
+ },
+ "taxi": {
+  "titulo": "(USA-New York) NYC Medallion Cab Toyota RAV4 NY-Taxi-Y202490C 2024-06-15.jpg",
+  "autor": "S5A-0043",
+  "licenca": "BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:(USA-New_York)_NYC_Medallion_Cab_Toyota_RAV4_NY-Taxi-Y202490C_2024-06-15.jpg"
+ },
+ "cerebro_ia": {
+  "titulo": "EFTA00002629 - Server rack with multiple networking devices and cables connected",
+  "autor": "Federal Bureau of Investigation",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:EFTA00002629_-_Server_rack_with_multiple_networking_devices_and_cables_connected_showing_a_typical_data_center_setup.jpg"
+ },
+ "caixa_preta": {
+  "titulo": "Flight recorder 01.jpg",
+  "autor": "Beko",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Flight_recorder_01.jpg"
+ },
+ "lobo": {
+  "titulo": "Loup gris (Canis lupus ).jpg",
+  "autor": "Clément Bardot",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Loup_gris_(Canis_lupus_).jpg"
+ },
+ "ressonancia": {
+  "titulo": "MRI-Philips.JPG",
+  "autor": "Jan Ainali",
+  "licenca": "BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:MRI-Philips.JPG"
+ }
+}

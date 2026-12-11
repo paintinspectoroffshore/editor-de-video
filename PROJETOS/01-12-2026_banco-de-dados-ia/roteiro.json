@@ -1,0 +1,1558 @@
+{
+ "titulo": "Banco de dados para sua IA",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.25,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "pgvector": "pê gê véctor",
+  "Postgres": "Póstgres",
+  "Chroma": "Crôma",
+  "chatbot": "tchétbót",
+  "embedding": "embédin"
+ },
+ "destaques": [
+  "significado",
+  "embedding",
+  "rainha",
+  "limpa",
+  "corta",
+  "guarda",
+  "fonte",
+  "testa",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 932,
+   "z": 1.06,
+   "r": -1
+  },
+  {
+   "t": 2.36,
+   "d": 1.0,
+   "x": 590,
+   "y": 1102,
+   "z": 1.06,
+   "r": 0.6
+  },
+  {
+   "t": 4.433,
+   "d": 0.85,
+   "x": 1650,
+   "y": 862,
+   "z": 1.02,
+   "r": 0.6
+  },
+  {
+   "t": 6.067,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1122,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 9.685,
+   "d": 0.6,
+   "x": 2710,
+   "y": 872,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 10.978,
+   "d": 0.6,
+   "x": 2710,
+   "y": 1122,
+   "z": 1.04,
+   "r": 0.5
+  },
+  {
+   "t": 12.233,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2017,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 15.155,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2257,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 17.637,
+   "d": 0.5,
+   "x": 1650,
+   "y": 2077,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 18.737,
+   "d": 0.8,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.04,
+   "r": 0.4
+  },
+  {
+   "t": 19.233,
+   "d": 0.6,
+   "x": 590,
+   "y": 2027,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 22.146,
+   "d": 0.7,
+   "x": 590,
+   "y": 2267,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 25.1,
+   "d": 0.6,
+   "x": 590,
+   "y": 3152,
+   "z": 1.03,
+   "r": -0.5
+  },
+  {
+   "t": 27.336,
+   "d": 0.7,
+   "x": 590,
+   "y": 3412,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 31.067,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3172,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 32.227,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3322,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 33.389,
+   "d": 0.5,
+   "x": 2710,
+   "y": 3172,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 34.259,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3402,
+   "z": 1.02,
+   "r": -0.5
+  },
+  {
+   "t": 36.167,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4297,
+   "z": 1.02,
+   "r": 0.5
+  },
+  {
+   "t": 39.468,
+   "d": 0.7,
+   "x": 2710,
+   "y": 4557,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 41.433,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4297,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 44.282,
+   "d": 0.6,
+   "x": 1650,
+   "y": 4557,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 46.833,
+   "d": 0.6,
+   "x": 590,
+   "y": 4307,
+   "z": 1.02,
+   "r": -0.6
+  },
+  {
+   "t": 50.273,
+   "d": 0.7,
+   "x": 590,
+   "y": 4547,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 52.133399999999995,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "seu banco de dados\né *SURDO*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 450,
+   "y": 967,
+   "src": "i_bib.jpg",
+   "w": 640,
+   "prop": 1.3038,
+   "rot": -2,
+   "ima": "#1f4fc4",
+   "leg": "o setor de buscas",
+   "tl": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 0.3,
+   "x": 890,
+   "y": 1282,
+   "src": "balcao",
+   "w": 400,
+   "prop": 1.1205,
+   "px": 493,
+   "rot": 3
+  },
+  {
+   "tipo": "gif",
+   "t": 3.064,
+   "x": 330,
+   "y": 1422,
+   "src": "200_confuso_mulher_desconfiada_de_perto",
+   "w": 340,
+   "gw": 380,
+   "gh": 242,
+   "prop": 1.5702,
+   "n": 35,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "balao",
+   "t": 3.164,
+   "x": 920,
+   "y": 842,
+   "txt": "é com S\nou com Z?",
+   "tam": 60,
+   "rabo": "20%"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.48,
+   "x": 740,
+   "y": 1492,
+   "txt": "FICHA NÃO ACHADA",
+   "tam": 54,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 4.4833,
+   "x": 1650,
+   "y": 422,
+   "txt": "você *busca*",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 4.7333,
+   "x": 1440,
+   "y": 807,
+   "src": "i_gelc.jpg",
+   "w": 520,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#d9321f",
+   "leg": "geladeira",
+   "tl": 44
+  },
+  {
+   "tipo": "cartao",
+   "t": 5.337,
+   "x": 1950,
+   "y": 732,
+   "w": 430,
+   "pad": 28,
+   "tam": 50,
+   "titulo": "busca",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "geladeira pifou"
+   ]
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.367,
+   "x": 1350,
+   "y": 1317,
+   "src": "i_gel2.jpg",
+   "w": 300,
+   "prop": 0.7414,
+   "rot": 3,
+   "leg": "refrigerador",
+   "tl": 36,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "cartao",
+   "t": 7.179,
+   "x": 1860,
+   "y": 1202,
+   "w": 560,
+   "pad": 32,
+   "tam": 50,
+   "titulo": "no sistema",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "refrigerador",
+    "com defeito"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "t": 8.831,
+   "x": 1810,
+   "y": 1357,
+   "valor": 0,
+   "suf": " resultados",
+   "tam": 100,
+   "cor": "vermelho",
+   "d": 0.2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.335,
+   "x": 1840,
+   "y": 1492,
+   "txt": "exemplo ilustrativo",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 9.685,
+   "x": 2710,
+   "y": 432,
+   "txt": "sistema: *em paz*",
+   "centro": true,
+   "tam": 104,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 9.885,
+   "x": 2610,
+   "y": 867,
+   "src": "i_dorme.jpg",
+   "w": 620,
+   "prop": 1.4993,
+   "rot": -2,
+   "ima": "#1f4fc4",
+   "leg": "o sistema",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.978,
+   "x": 2810,
+   "y": 1317,
+   "src": "i_iogc.jpg",
+   "w": 660,
+   "prop": 1.4993,
+   "rot": 2,
+   "ima": "#d9321f",
+   "leg": "o seu iogurte",
+   "tl": 42
+  },
+  {
+   "tipo": "carimbo",
+   "t": 11.826,
+   "x": 2420,
+   "y": 1252,
+   "txt": "SEM SONO",
+   "tam": 62,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 12.2833,
+   "x": 2710,
+   "y": 1572,
+   "txt": "guarda *significado*",
+   "centro": true,
+   "tam": 92,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.5833,
+   "x": 2510,
+   "y": 2002,
+   "src": "i_fich.jpg",
+   "w": 560,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#1f4fc4",
+   "leg": "sem precisar soletrar",
+   "tl": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 14.181,
+   "x": 3050,
+   "y": 1807,
+   "txt": "geladeira",
+   "centro": true,
+   "tam": 66,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 14.431,
+   "x": 3045,
+   "y": 1957,
+   "txt": "= *refrigerador*",
+   "centro": true,
+   "tam": 48,
+   "vel": 40
+  },
+  {
+   "tipo": "cartao",
+   "t": 15.909,
+   "x": 2690,
+   "y": 2337,
+   "w": 920,
+   "pad": 40,
+   "tam": 58,
+   "titulo": "o texto vira números",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "[0,12 -0,83 0,40 ...]"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "t": 16.361,
+   "x": 3060,
+   "y": 2577,
+   "src": "contab",
+   "w": 230,
+   "prop": 0.8365,
+   "px": 527,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 16.855,
+   "x": 2540,
+   "y": 2547,
+   "txt": "*embedding*",
+   "centro": true,
+   "tam": 118,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.005,
+   "x": 2510,
+   "y": 2697,
+   "txt": "números ilustrativos",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 17.637,
+   "x": 1650,
+   "y": 1577,
+   "txt": "um *mapa* de ideias",
+   "centro": true,
+   "tam": 102,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 17.787,
+   "x": 1650,
+   "y": 2102,
+   "src": "i_mapa.jpg",
+   "w": 960,
+   "prop": 1.4641,
+   "rot": -1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.937,
+   "x": 1380,
+   "y": 1887,
+   "txt": "geladeira",
+   "tam": 44,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.057000000000002,
+   "x": 1450,
+   "y": 1997,
+   "txt": "refrigerador",
+   "tam": 44,
+   "rot": 2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.177,
+   "x": 1350,
+   "y": 2097,
+   "txt": "freezer",
+   "tam": 44,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.297,
+   "x": 1720,
+   "y": 2107,
+   "txt": "iogurte",
+   "tam": 44,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.417,
+   "x": 1960,
+   "y": 2257,
+   "txt": "boleto",
+   "tam": 44,
+   "rot": -4
+  },
+  {
+   "tipo": "elipse",
+   "t": 18.637,
+   "x": 1410,
+   "y": 1987,
+   "rx": 270,
+   "ry": 190,
+   "cor": "vermelho",
+   "lw": 12,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 18.537,
+   "x": 1590,
+   "y": 2527,
+   "txt": "perto = *parecido*",
+   "centro": true,
+   "tam": 100,
+   "vel": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.837,
+   "x": 1650,
+   "y": 2677,
+   "txt": "complementa o banco comum, não substitui",
+   "tam": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 19.2833,
+   "x": 590,
+   "y": 1577,
+   "txt": "dá até pra *fazer conta*",
+   "centro": true,
+   "tam": 80,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.372,
+   "x": 340,
+   "y": 1907,
+   "src": "i_rei.jpg",
+   "w": 480,
+   "prop": 1.6155,
+   "rot": -3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 20.422,
+   "x": 740,
+   "y": 1767,
+   "txt": "rei",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul",
+   "vel": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 21.012,
+   "x": 860,
+   "y": 1897,
+   "txt": "− homem",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 21.652,
+   "x": 860,
+   "y": 2027,
+   "txt": "+ mulher",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 22.991,
+   "x": 790,
+   "y": 2207,
+   "txt": "≈ *RAINHA*",
+   "centro": true,
+   "tam": 140,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 22.401,
+   "x": 320,
+   "y": 2437,
+   "src": "rainha1",
+   "w": 420,
+   "prop": 0.9472,
+   "px": 968,
+   "rot": -3
+  },
+  {
+   "tipo": "gif",
+   "t": 20.037,
+   "x": 860,
+   "y": 2497,
+   "src": "209_confuso_coala_fazendo_contas",
+   "w": 380,
+   "gw": 380,
+   "gh": 242,
+   "prop": 1.5702,
+   "n": 25,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.857,
+   "x": 590,
+   "y": 2697,
+   "txt": "Mikolov, Yih e Zweig · Microsoft Research, 2013",
+   "tam": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 25.150000000000002,
+   "x": 590,
+   "y": 2722,
+   "txt": "1. *limpa*",
+   "centro": true,
+   "tam": 120,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.400000000000002,
+   "x": 400,
+   "y": 3127,
+   "src": "i_esfreg.jpg",
+   "w": 580,
+   "prop": 1.5748,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "tratamento de dados",
+   "tl": 38
+  },
+  {
+   "tipo": "gif",
+   "t": 27.228,
+   "x": 935,
+   "y": 3092,
+   "src": "130_raiva_boneco_surtando_no_computador",
+   "w": 290,
+   "gw": 380,
+   "gh": 377,
+   "prop": 1.008,
+   "n": 2,
+   "cols": 2,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "cartao",
+   "t": 27.436,
+   "x": 590,
+   "y": 3472,
+   "w": 900,
+   "pad": 36,
+   "tam": 60,
+   "titulo": "arquivo",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "final_AGORA_VAI_3.xlsx"
+   ]
+  },
+  {
+   "tipo": "impresso",
+   "t": 29.831,
+   "x": 300,
+   "y": 3742,
+   "src": "i_boia.jpg",
+   "w": 250,
+   "prop": 1.0791,
+   "rot": -6
+  },
+  {
+   "tipo": "carimbo",
+   "t": 30.301,
+   "x": 760,
+   "y": 3682,
+   "txt": "SOCORRO",
+   "tam": 100,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.451,
+   "x": 820,
+   "y": 3792,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 31.1167,
+   "x": 1650,
+   "y": 2722,
+   "txt": "2. *corta* em trechos",
+   "centro": true,
+   "tam": 90,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 31.3667,
+   "x": 1650,
+   "y": 3092,
+   "src": "pao",
+   "w": 900,
+   "prop": 1.8417,
+   "px": 1024,
+   "rot": -2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 31.911,
+   "x": 1350,
+   "y": 3392,
+   "txt": "preço",
+   "tam": 56,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.061,
+   "x": 1640,
+   "y": 3392,
+   "txt": "prazo",
+   "tam": 56,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.211,
+   "x": 1930,
+   "y": 3392,
+   "txt": "garantia",
+   "tam": 56,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 32.427,
+   "x": 1650,
+   "y": 3562,
+   "txt": "1 trecho = *1 assunto*",
+   "centro": true,
+   "tam": 88,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.623,
+   "x": 1650,
+   "y": 3702,
+   "txt": "exemplo ilustrativo",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 33.389,
+   "x": 2710,
+   "y": 2722,
+   "txt": "3. modelo de *embedding*",
+   "centro": true,
+   "tam": 78,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 33.589000000000006,
+   "x": 2460,
+   "y": 3127,
+   "src": "i_calc.jpg",
+   "w": 430,
+   "prop": 0.9526,
+   "rot": -3,
+   "leg": "texto entra, número sai",
+   "tl": 34,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 33.889,
+   "x": 3000,
+   "y": 3127,
+   "src": "i_mulher.jpg",
+   "w": 370,
+   "prop": 0.8458,
+   "rot": 3
+  },
+  {
+   "tipo": "cartao",
+   "t": 34.571,
+   "x": 2710,
+   "y": 3572,
+   "w": 920,
+   "pad": 40,
+   "tam": 52,
+   "titulo": "grátis, no seu PC (Ollama)",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "nomic-embed-text",
+    "embeddinggemma"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 35.562,
+   "x": 2870,
+   "y": 3752,
+   "txt": "TEM GRÁTIS",
+   "tam": 82,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 35.612,
+   "x": 2420,
+   "y": 3832,
+   "txt": "documentação do Ollama",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 36.216699999999996,
+   "x": 2710,
+   "y": 3867,
+   "txt": "4. *guarda*",
+   "centro": true,
+   "tam": 120,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 36.466699999999996,
+   "x": 2490,
+   "y": 4282,
+   "src": "i_elef.jpg",
+   "w": 530,
+   "prop": 1.2616,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "o elefante do Postgres",
+   "tl": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 37.129,
+   "x": 3010,
+   "y": 4097,
+   "txt": "Postgres\n+ *pgvector*",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 38.727,
+   "x": 3020,
+   "y": 4357,
+   "txt": "ou *Chroma*",
+   "centro": true,
+   "tam": 76,
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 39.127,
+   "x": 2430,
+   "y": 4752,
+   "src": "i_fone.jpg",
+   "w": 390,
+   "prop": 1.1659,
+   "rot": 3,
+   "leg": "cobrança: ninguém ligou",
+   "tl": 30,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 39.806,
+   "x": 2930,
+   "y": 4617,
+   "txt": "R$ 0",
+   "tam": 130,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 40.624,
+   "x": 2950,
+   "y": 4817,
+   "txt": "código *aberto*",
+   "centro": true,
+   "tam": 72,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.848,
+   "x": 2730,
+   "y": 4987,
+   "txt": "licenças no GitHub: PostgreSQL, pgvector e Chroma",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 41.4534,
+   "x": 1650,
+   "y": 3852,
+   "txt": "5. *anota* a origem",
+   "centro": true,
+   "tam": 96,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 41.733399999999996,
+   "x": 1420,
+   "y": 4262,
+   "src": "i_cofre.jpg",
+   "w": 510,
+   "prop": 1.3333,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "nem tudo é público",
+   "tl": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 42.419,
+   "x": 1960,
+   "y": 4057,
+   "txt": "*+* fonte",
+   "centro": true,
+   "tam": 84,
+   "cor": "grafite",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 42.931,
+   "x": 1960,
+   "y": 4187,
+   "txt": "*+* data",
+   "centro": true,
+   "tam": 84,
+   "cor": "grafite",
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 43.954,
+   "x": 1960,
+   "y": 4317,
+   "txt": "*+* quem vê",
+   "centro": true,
+   "tam": 84,
+   "cor": "grafite",
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 43.854,
+   "x": 1950,
+   "y": 4487,
+   "src": "chave",
+   "w": 340,
+   "prop": 2.5344,
+   "px": 958,
+   "rot": -6
+  },
+  {
+   "tipo": "impresso",
+   "t": 44.382,
+   "x": 1375,
+   "y": 4752,
+   "src": "i_chefe.jpg",
+   "w": 430,
+   "prop": 1.1991,
+   "rot": 3,
+   "leg": "o chefe",
+   "tl": 38,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "conversa",
+   "t": 43.6334,
+   "x": 1895,
+   "y": 4737,
+   "nome": "Chatbot da firma",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "Quanto ganha o chefe?",
+     "t": 44.532
+    },
+    {
+     "de": "ele",
+     "txt": "Acesso negado",
+     "t": 45.702
+    }
+   ],
+   "w": 510
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.082,
+   "x": 1900,
+   "y": 4997,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 46.8534,
+   "x": 590,
+   "y": 3867,
+   "txt": "6. *testa*",
+   "centro": true,
+   "tam": 120,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 47.0834,
+   "x": 360,
+   "y": 4267,
+   "src": "i_prova.jpg",
+   "w": 510,
+   "prop": 1.3333,
+   "rot": -3,
+   "ima": "#1f4fc4",
+   "leg": "prova oral do sistema",
+   "tl": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 47.777,
+   "x": 880,
+   "y": 4107,
+   "valor": 20,
+   "tam": 230,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 47.969,
+   "x": 890,
+   "y": 4357,
+   "txt": "perguntas *reais*",
+   "centro": true,
+   "tam": 52,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 48.445,
+   "x": 890,
+   "y": 4467,
+   "txt": "20: sugestão nossa",
+   "tam": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 50.529,
+   "x": 330,
+   "y": 4737,
+   "src": "211_vergonha_mao_na_testa",
+   "w": 420,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 33,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "cartao",
+   "t": 51.26,
+   "x": 830,
+   "y": 4717,
+   "w": 500,
+   "pad": 30,
+   "tam": 44,
+   "titulo": "a culpada",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "final_AGORA",
+    "_VAI_4.xlsx"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 51.684,
+   "x": 800,
+   "y": 4907,
+   "txt": "REINCIDENTE",
+   "tam": 66,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 52.233399999999996,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "busca pelo *SENTIDO*",
+   "centro": true,
+   "tam": 200,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Banco de dados comum é aquele atendente que só acha sua ficha se você soletrar igualzinho.",
+   "blocos": [],
+   "duracao": 4.4333
+  },
+  {
+   "fala": "Você busca: geladeira pifou. No sistema está: refrigerador com defeito. Resultado: zero. O sistema dormiu tranquilo, e o seu iogurte não.",
+   "blocos": [],
+   "duracao": 7.8
+  },
+  {
+   "fala": "O banco pra inteligência artificial guarda significado. Cada texto vira uma lista de números, o embedding, que é um endereço num mapa de ideias.",
+   "blocos": [],
+   "duracao": 7.0
+  },
+  {
+   "fala": "Dá até pra fazer conta: rei, menos homem, mais mulher, cai pertinho de rainha. É de um artigo de 2013.",
+   "blocos": [],
+   "duracao": 5.8667
+  },
+  {
+   "fala": "Pra criar o seu. Um: limpa. Planilha chamada final agora vai três não é dado, é pedido de socorro.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "Dois: corta em trechos, um assunto por trecho. Três: passa por um modelo de embedding. Tem grátis.",
+   "blocos": [],
+   "duracao": 5.1
+  },
+  {
+   "fala": "Quatro: guarda no Postgres com pgvector, ou no Chroma. Os dois são gratuitos e de código aberto.",
+   "blocos": [],
+   "duracao": 5.2667
+  },
+  {
+   "fala": "Cinco: anota a fonte, a data e quem pode ver. Salário do chefe não é resposta de chatbot.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Seis: testa com vinte perguntas de verdade. Não achou o trecho certo? Antes de culpar a máquina, olha a planilha.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.1
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.52,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 3.264,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.264,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 3.56,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 4.953,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.587,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.555,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.105,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.198,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.906,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 12.803,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.581,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.225,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.007,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.157,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.277,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.397,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.517,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.637,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.057,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 20.592,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.621,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.237,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 24.077,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.62,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.428,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 30.051,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.381,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 30.671,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.587,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 32.131,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.281,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.431,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 32.843,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 33.809,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 34.109,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.642,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 35.832,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 36.687,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.347,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.886,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 41.068,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.953,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.074,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.602,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.532,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 45.702,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 46.302,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 47.303,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 48.665,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 50.729,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 51.764,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 55.781,
+ "sfx": "assets/sfx.flac"
+}

@@ -1,0 +1,46 @@
+{
+ "kindle": {
+  "titulo": "Kindle E-Reader",
+  "autor": "Aliis Sinisalu",
+  "licenca": "CC0 1.0",
+  "pagina": "https://stocksnap.io/photo/kindle-e-reader-YE3BR41KSE"
+ },
+ "mercado": {
+  "titulo": "20120106-OC-AMW-0081",
+  "autor": "USDAgov",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/41284017@N08/7008318683"
+ },
+ "mala": {
+  "titulo": "Free passport suitcase photo",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5920367/photo-image-public-domain-business-free"
+ },
+ "arara": {
+  "titulo": "Woman clothes in the store. Fashion store. Shopping mall.",
+  "autor": "Artem Beliaikin",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/157635012@N07/49174902563"
+ },
+ "remedios": {
+  "titulo": null,
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/5963152/free-public-domain-cc0-photo"
+ },
+ "celular": {
+  "titulo": "woman-holding-smartphone-sitting-in-front-of-laptop-on-table-1181255",
+  "autor": "publicitypod",
+  "licenca": "PDM 1.0",
+  "pagina": "https://www.flickr.com/photos/130413460@N04/49592760667"
+ },
+ "p_canaltech": {
+  "fonte": "canaltech.com.br 03/12/2026",
+  "licenca": "print de manchete"
+ },
+ "p_times": {
+  "fonte": "timesbrasil.com.br 03/12/2026",
+  "licenca": "print de manchete"
+ }
+}

@@ -1,0 +1,860 @@
+{
+ "titulo": "Um dia em 2050",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 45.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Hassabis": "Rassábis",
+  "Kurzweil": "Kúrz-uail",
+  "Musk": "Mãsk",
+  "Gates": "Gueits",
+  "Amodei": "Amodêi",
+  "Anthropic": "Ântropic"
+ },
+ "destaques": [
+  "2050",
+  "robô",
+  "sete",
+  "gente",
+  "café",
+  "doenças",
+  "trabalho",
+  "necessário",
+  "reunião",
+  "pensa",
+  "nuvem",
+  "cento",
+  "cinquenta",
+  "primeiro",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.889,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 5.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 10.61,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 12.133,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 15.499,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 17.167,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 22.095,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 22.9,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.362,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 28.6999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "um dia em *2050*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 290,
+   "y": 702,
+   "src": "despertador",
+   "w": 270,
+   "prop": 0.8649,
+   "px": 448,
+   "rot": -6,
+   "bug": 0.2
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.3,
+   "x": 290,
+   "y": 942,
+   "txt": "07:00",
+   "tam": 84,
+   "rot": -5
+  },
+  {
+   "tipo": "foto",
+   "t": 2.163,
+   "x": 900,
+   "y": 982,
+   "src": "optimus",
+   "w": 220,
+   "prop": 0.3027,
+   "px": 333,
+   "rot": 2
+  },
+  {
+   "tipo": "gif",
+   "t": 1.624,
+   "x": 300,
+   "y": 1292,
+   "src": "042_desenho_robozinho_acenando",
+   "w": 300,
+   "gw": 380,
+   "gh": 374,
+   "prop": 1.016,
+   "n": 12,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "rot": -3,
+   "topo": "bom dia, humano"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 3.089,
+   "x": 550,
+   "y": 1122,
+   "txt": "Elon Musk · Tesla",
+   "tam": 48,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.501,
+   "x": 740,
+   "y": 1362,
+   "txt": "mais robô que gente\nem *2040*",
+   "centro": true,
+   "tam": 54,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.724,
+   "x": 590,
+   "y": 1507,
+   "txt": "Olhar Digital, 30/10/2024",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 5.95,
+   "x": 1650,
+   "y": 422,
+   "txt": "check-up por *IA*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 6.25,
+   "x": 1340,
+   "y": 662,
+   "src": "cafe",
+   "w": 250,
+   "prop": 0.973,
+   "px": 504,
+   "rot": -4
+  },
+  {
+   "tipo": "foto",
+   "t": 7.085,
+   "x": 1620,
+   "y": 692,
+   "src": "estetoscopio",
+   "w": 250,
+   "prop": 1.0,
+   "px": 518,
+   "rot": 5
+  },
+  {
+   "tipo": "foto",
+   "t": 8.748,
+   "x": 1950,
+   "y": 802,
+   "src": "hassabis",
+   "w": 300,
+   "prop": 0.8082,
+   "px": 889,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 8.998,
+   "x": 1610,
+   "y": 982,
+   "txt": "Demis Hassabis · Google DeepMind · Nobel",
+   "tam": 40,
+   "rot": -1.5,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.81,
+   "x": 1650,
+   "y": 1132,
+   "txt": "curar *todas* as doenças",
+   "centro": true,
+   "tam": 70,
+   "vel": 40
+  },
+  {
+   "tipo": "foto",
+   "t": 11.299,
+   "x": 1330,
+   "y": 1332,
+   "src": "coracao",
+   "w": 210,
+   "prop": 0.7838,
+   "px": 406,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 11.699,
+   "x": 1910,
+   "y": 1332,
+   "src": "150_susto_lingua_para_fora_arco_iris",
+   "w": 300,
+   "gw": 370,
+   "gh": 318,
+   "prop": 1.1635,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.999,
+   "x": 1650,
+   "y": 1507,
+   "txt": "60 Minutes (CBS) e Olhar Digital · 2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 12.183300000000001,
+   "x": 2710,
+   "y": 422,
+   "txt": "e o *trabalho*?",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 12.4833,
+   "x": 2430,
+   "y": 712,
+   "src": "laptop",
+   "w": 340,
+   "prop": 1.0278,
+   "px": 518,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 12.753,
+   "x": 3000,
+   "y": 792,
+   "src": "gates",
+   "w": 300,
+   "prop": 0.5591,
+   "px": 615,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.256,
+   "x": 2490,
+   "y": 832,
+   "txt": "DISPENSADO",
+   "tam": 56,
+   "rot": -9
+  },
+  {
+   "tipo": "texto",
+   "t": 14.356,
+   "x": 2710,
+   "y": 1052,
+   "txt": "não *necessário* pra\nmaioria das coisas",
+   "centro": true,
+   "tam": 58,
+   "vel": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 15.599,
+   "x": 2460,
+   "y": 1332,
+   "src": "226_trabalho_cachorro_deitado_com_notebook",
+   "w": 330,
+   "gw": 380,
+   "gh": 275,
+   "prop": 1.3818,
+   "n": 2,
+   "cols": 2,
+   "fps": 12,
+   "alfa": false,
+   "rot": -3,
+   "base": "reunião em 2050"
+  },
+  {
+   "tipo": "foto",
+   "t": 16.629,
+   "x": 2940,
+   "y": 1322,
+   "src": "drink",
+   "w": 170,
+   "prop": 0.6216,
+   "px": 322,
+   "rot": 8
+  },
+  {
+   "tipo": "foto",
+   "t": 16.929,
+   "x": 3100,
+   "y": 1372,
+   "src": "oculos",
+   "w": 170,
+   "prop": 1.0571,
+   "px": 518,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.229,
+   "x": 2710,
+   "y": 1507,
+   "txt": "The Tonight Show (NBC) · fev/2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 17.2166,
+   "x": 2710,
+   "y": 1567,
+   "txt": "pensou, a *nuvem* respondeu",
+   "centro": true,
+   "tam": 68,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 17.967,
+   "x": 2390,
+   "y": 1837,
+   "src": "lampada",
+   "w": 230,
+   "prop": 0.6757,
+   "px": 350,
+   "rot": -5
+  },
+  {
+   "tipo": "linha",
+   "t": 18.396,
+   "x": 2520,
+   "y": 1837,
+   "pts": [
+    [
+     2520,
+     1837
+    ],
+    [
+     2650,
+     1837
+    ]
+   ],
+   "lw": 8,
+   "seta": true,
+   "d": 0.3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "foto",
+   "t": 18.596,
+   "x": 2750,
+   "y": 1837,
+   "src": "globo",
+   "w": 240,
+   "prop": 1.0,
+   "px": 518,
+   "rot": 4
+  },
+  {
+   "tipo": "foto",
+   "t": 19.598,
+   "x": 3040,
+   "y": 1967,
+   "src": "kurzweil",
+   "w": 270,
+   "prop": 0.7479,
+   "px": 697,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.848,
+   "x": 2930,
+   "y": 2157,
+   "txt": "Ray Kurzweil · futurista",
+   "tam": 36,
+   "rot": 2,
+   "ima": "#e0a100"
+  },
+  {
+   "tipo": "texto",
+   "t": 20.807,
+   "x": 2590,
+   "y": 2277,
+   "txt": "cérebro ligado à *internet*",
+   "centro": true,
+   "tam": 56,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 22.295,
+   "x": 2880,
+   "y": 2427,
+   "txt": "nos *anos 2030*",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 21.277,
+   "x": 2410,
+   "y": 2527,
+   "src": "043_desenho_cabeca_3d_olhando",
+   "w": 250,
+   "gw": 304,
+   "gh": 380,
+   "prop": 0.8,
+   "n": 32,
+   "cols": 7,
+   "fps": 12,
+   "alfa": false,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.895,
+   "x": 2710,
+   "y": 2652,
+   "txt": "Xataka Brasil e PC Gamer",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 22.9499,
+   "x": 1650,
+   "y": 1567,
+   "txt": "você aos *150*",
+   "centro": true,
+   "tam": 110,
+   "vel": 36
+  },
+  {
+   "tipo": "foto",
+   "t": 23.2499,
+   "x": 1360,
+   "y": 1857,
+   "src": "bolo",
+   "w": 290,
+   "prop": 0.7838,
+   "px": 406,
+   "rot": -4
+  },
+  {
+   "tipo": "numero",
+   "t": 24.365,
+   "x": 1810,
+   "y": 1837,
+   "valor": 150,
+   "suf": " anos",
+   "tam": 140,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 24.86,
+   "x": 1350,
+   "y": 2207,
+   "src": "idosa",
+   "w": 230,
+   "prop": 0.8378,
+   "px": 434,
+   "rot": 5
+  },
+  {
+   "tipo": "foto",
+   "t": 25.407,
+   "x": 1920,
+   "y": 2177,
+   "src": "amodei",
+   "w": 250,
+   "prop": 0.76,
+   "px": 836,
+   "rot": -3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.657,
+   "x": 1850,
+   "y": 2367,
+   "txt": "Dario Amodei · Anthropic",
+   "tam": 38,
+   "rot": 2,
+   "ima": "#33353b"
+  },
+  {
+   "tipo": "foto",
+   "t": 26.868,
+   "x": 1320,
+   "y": 2477,
+   "src": "ampulheta",
+   "w": 170,
+   "prop": 0.7027,
+   "px": 364,
+   "rot": -8
+  },
+  {
+   "tipo": "balao",
+   "t": 27.662,
+   "x": 1720,
+   "y": 2517,
+   "txt": "qual você quer primeiro?",
+   "tam": 58,
+   "rabo": "15%"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.639,
+   "x": 1650,
+   "y": 2652,
+   "txt": "ensaio Machines of Loving Grace · out/2024",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 28.7999,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "o futuro é *logo ali*",
+   "centro": true,
+   "tam": 230,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Dois mil e cinquenta, sete da manhã. Quem te acorda é um robô. Elon Musk diz que vai ter mais robô que gente já em dois mil e quarenta.",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Café pronto, e o check-up é a inteligência artificial que faz. Demis Hassabis, ganhador do Nobel, acha que ela pode curar todas as doenças.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "Trabalho? Bill Gates diz que humano não vai ser necessário pra maioria das coisas. Reunião, só se você quiser.",
+   "blocos": [],
+   "duracao": 5.0333
+  },
+  {
+   "fala": "No almoço, você pensa e a nuvem responde: Ray Kurzweil aposta no cérebro ligado à internet ainda nos anos trinta.",
+   "blocos": [],
+   "duracao": 5.7333
+  },
+  {
+   "fala": "E, com sorte, você chega aos cento e cinquenta anos. Dario Amodei, da Anthropic, acha possível. Qual dessas você quer primeiro?",
+   "blocos": [],
+   "duracao": 5.9
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.2,
+   "arq": "whoosh.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 0.38,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 2.383,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.824,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.309,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.944,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.305,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 8.968,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.218,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.519,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.899,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 12.219,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.703,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 12.973,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 14.336,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 15.799,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 16.849,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.149,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 17.449,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 18.187,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.816,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.818,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.068,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.477,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 23.115,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 23.47,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.08,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.627,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.877,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 27.088,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.762,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 28.859,
+   "arq": "tick.wav",
+   "vol": 0.12
+  }
+ ],
+ "cta": 32.288,
+ "sfx": "assets/sfx.flac"
+}

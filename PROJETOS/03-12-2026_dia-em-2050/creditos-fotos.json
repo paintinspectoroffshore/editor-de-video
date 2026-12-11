@@ -1,0 +1,32 @@
+{
+ "hassabis": {
+  "titulo": "File:Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry.jpg",
+  "autor": "Arthur Petron",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry.jpg"
+ },
+ "gates": {
+  "titulo": "File:Bill Gates - 2023 - P062021-967902 (cropped).jpg",
+  "autor": "European Commission - Photographer: Lukasz Kobus",
+  "licenca": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bill_Gates_-_2023_-_P062021-967902_(cropped).jpg"
+ },
+ "kurzweil": {
+  "titulo": "File:Ray-Kurzweil-at-SXSW 2024 5.jpg",
+  "autor": "Jay Dixit",
+  "licenca": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ray-Kurzweil-at-SXSW_2024_5.jpg"
+ },
+ "amodei": {
+  "titulo": "File:Dario Amodei at TechCrunch Disrupt 2023 03.jpg",
+  "autor": "TechCrunch",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg"
+ },
+ "optimus": {
+  "titulo": "File:Optimus bot at Tesla showroom - 20251118 - 01.jpg",
+  "autor": "Sikander",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Optimus_bot_at_Tesla_showroom_-_20251118_-_01.jpg"
+ }
+}

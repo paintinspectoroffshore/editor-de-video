@@ -1,0 +1,784 @@
+{
+ "titulo": "Seu próprio sistema de finanças",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 60.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.28,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {
+  "Actual Budget": "Ékchual Bâdjet",
+  "ACTUAL": "ÉKCHUAL",
+  "Actual": "Ékchual",
+  "GitHub": "Guít Râb",
+  "delivery": "delíveri"
+ },
+ "destaques": [
+  "sabe",
+  "mensalidade",
+  "Actual",
+  "30",
+  "aparelho",
+  "criptografia",
+  "internet",
+  "extrato",
+  "delivery",
+  "gratuito",
+  "servidor",
+  "ACTUAL",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 882,
+   "z": 1.14,
+   "r": -1
+  },
+  {
+   "t": 0.3,
+   "d": 1.8,
+   "x": 590,
+   "y": 922,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.762,
+   "d": 0.85,
+   "x": 590,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 3.033,
+   "d": 0.85,
+   "x": 1650,
+   "y": 907,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 4.195,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 4.967,
+   "d": 0.85,
+   "x": 2710,
+   "y": 907,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 8.283,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 9.933,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 13.524,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 15.067,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2052,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 18.386,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2192,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 20.433,
+   "d": 0.85,
+   "x": 590,
+   "y": 2052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 22.658,
+   "d": 0.85,
+   "x": 590,
+   "y": 2192,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 23.767,
+   "d": 0.85,
+   "x": 590,
+   "y": 3197,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 24.605,
+   "d": 0.85,
+   "x": 590,
+   "y": 3337,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 25.5333,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "quem *sabe* do seu dinheiro?",
+   "centro": true,
+   "tam": 65,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.35,
+   "x": 400,
+   "y": 782,
+   "src": "p_celular.jpg",
+   "w": 560,
+   "prop": 1.4993,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "gif",
+   "t": 1.181,
+   "x": 910,
+   "y": 792,
+   "src": "165_interessante_conte_me_mais",
+   "w": 300,
+   "gw": 380,
+   "gh": 236,
+   "prop": 1.6102,
+   "n": 28,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 4,
+   "topo": "seu app"
+  },
+  {
+   "tipo": "texto",
+   "t": 1.362,
+   "x": 590,
+   "y": 1162,
+   "txt": "o seu app sabe\n*mais que você*",
+   "centro": true,
+   "tam": 84,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 3.0833,
+   "x": 1650,
+   "y": 422,
+   "txt": "e ainda *cobra*",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "gif",
+   "t": 3.3833,
+   "x": 1420,
+   "y": 812,
+   "src": "109_engracado_rosto_esticado",
+   "w": 400,
+   "gw": 260,
+   "gh": 260,
+   "prop": 1.0,
+   "n": 21,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "a fatura"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.458,
+   "x": 1920,
+   "y": 692,
+   "txt": "MENSALIDADE",
+   "tam": 56,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.295,
+   "x": 1920,
+   "y": 852,
+   "txt": "todo mês",
+   "tam": 56,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 4.495,
+   "x": 1650,
+   "y": 1212,
+   "txt": "pra saber *da sua vida*",
+   "centro": true,
+   "tam": 76,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 5.0165999999999995,
+   "x": 2710,
+   "y": 422,
+   "txt": "o contrário: *Actual Budget*",
+   "centro": true,
+   "tam": 65,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 5.316599999999999,
+   "x": 2710,
+   "y": 802,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.297,
+   "x": 2460,
+   "y": 1222,
+   "txt": "código aberto",
+   "tam": 56,
+   "rot": -2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.39,
+   "x": 2960,
+   "y": 1222,
+   "txt": "gestão financeira",
+   "tam": 50,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 8.683,
+   "x": 2710,
+   "y": 1372,
+   "txt": "30 mil *estrelas*",
+   "centro": true,
+   "tam": 90,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 9.9833,
+   "x": 2710,
+   "y": 1567,
+   "txt": "seus dados, *seu aparelho*",
+   "centro": true,
+   "tam": 71,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.283299999999999,
+   "x": 2710,
+   "y": 1987,
+   "src": "p_actual2.jpg",
+   "w": 860,
+   "prop": 1.7789,
+   "rot": 1.5,
+   "leg": "tela do Actual Budget (exemplo)",
+   "tl": 26,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.758,
+   "x": 2500,
+   "y": 2307,
+   "txt": "fica no seu aparelho",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.639,
+   "x": 2940,
+   "y": 2417,
+   "txt": "criptografia opcional",
+   "tam": 44,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.287,
+   "x": 2710,
+   "y": 2587,
+   "txt": "SEM INTERNET",
+   "tam": 96,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 15.1166,
+   "x": 1650,
+   "y": 1567,
+   "txt": "pra onde foi o *salário*?",
+   "centro": true,
+   "tam": 74,
+   "vel": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 15.416599999999999,
+   "x": 1650,
+   "y": 1957,
+   "src": "p_actual.jpg",
+   "w": 820,
+   "prop": 1.7789,
+   "rot": -1.5,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.523,
+   "x": 1390,
+   "y": 2227,
+   "txt": "importa o extrato",
+   "tam": 46,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 16.705,
+   "x": 1880,
+   "y": 2227,
+   "txt": "separa por categoria",
+   "tam": 42,
+   "rot": 2,
+   "ima": "#2f9a3a"
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.019,
+   "x": 1390,
+   "y": 2507,
+   "src": "p_pizza.jpg",
+   "w": 360,
+   "prop": 1.3333,
+   "rot": -3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.755,
+   "x": 1845,
+   "y": 2367,
+   "txt": "SPOILER: DELIVERY",
+   "tam": 50,
+   "rot": -6
+  },
+  {
+   "tipo": "gif",
+   "t": 20.055,
+   "x": 1950,
+   "y": 2537,
+   "src": "218_vergonha_mao_nos_olhos",
+   "w": 260,
+   "gw": 380,
+   "gh": 215,
+   "prop": 1.7674,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 20.4833,
+   "x": 590,
+   "y": 1567,
+   "txt": "e o preço?",
+   "centro": true,
+   "tam": 120,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.7833,
+   "x": 590,
+   "y": 1877,
+   "txt": "GRÁTIS",
+   "tam": 150,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.758,
+   "x": 590,
+   "y": 2067,
+   "txt": "servidor próprio (opcional)",
+   "tam": 52,
+   "rot": 2,
+   "ima": "#1f4fc4"
+  },
+  {
+   "tipo": "texto",
+   "t": 22.708,
+   "x": 590,
+   "y": 2287,
+   "txt": "seus dados,\n*suas regras*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 23.8166,
+   "x": 590,
+   "y": 2712,
+   "txt": "digite nos *comentários*",
+   "centro": true,
+   "tam": 77,
+   "vel": 36
+  },
+  {
+   "tipo": "carimbo",
+   "t": 24.067,
+   "x": 590,
+   "y": 2922,
+   "txt": "ACTUAL",
+   "tam": 120,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 24.116600000000002,
+   "x": 900,
+   "y": 3432,
+   "src": "cel_dm",
+   "w": 300,
+   "prop": 0.5,
+   "px": 640,
+   "rot": 2
+  },
+  {
+   "tipo": "foto",
+   "t": 25.105,
+   "x": 900,
+   "y": 3432,
+   "src": "cel_dm2",
+   "w": 300,
+   "prop": 0.5,
+   "px": 640,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 24.886,
+   "x": 320,
+   "y": 3162,
+   "txt": "o link chega\n*no seu direct*",
+   "centro": true,
+   "tam": 62,
+   "vel": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 25.005,
+   "x": 330,
+   "y": 3532,
+   "src": "185_rindo_rindo_com_a_mao_na_boca",
+   "w": 300,
+   "gw": 245,
+   "gh": 200,
+   "prop": 1.225,
+   "n": 22,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "rot": -2,
+   "topo": "adeus, planilha"
+  },
+  {
+   "tipo": "texto",
+   "t": 25.633300000000002,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "comenta *ACTUAL*",
+   "centro": true,
+   "tam": 250,
+   "vel": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.9333,
+   "x": 1650,
+   "y": 3132,
+   "src": "p_github.jpg",
+   "w": 900,
+   "prop": 1.6667,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 26.133300000000002,
+   "x": 2710,
+   "y": 3132,
+   "src": "p_actual2.jpg",
+   "w": 820,
+   "prop": 1.7789,
+   "rot": -2,
+   "ima": "#1f4fc4"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu aplicativo de finanças sabe mais do seu dinheiro do que você.",
+   "blocos": [],
+   "duracao": 3.0333
+  },
+  {
+   "fala": "E ainda cobra mensalidade por isso.",
+   "blocos": [],
+   "duracao": 1.9333
+  },
+  {
+   "fala": "O Actual Budget é o contrário: gestão financeira de código aberto, com 30 mil estrelas no GitHub.",
+   "blocos": [],
+   "duracao": 4.9667
+  },
+  {
+   "fala": "Seus dados ficam no seu aparelho, com criptografia opcional de ponta a ponta. Funciona até sem internet.",
+   "blocos": [],
+   "duracao": 5.1333
+  },
+  {
+   "fala": "Você importa o extrato do banco, separa por categoria e descobre pra onde o salário fugiu. Spoiler: foi o delivery.",
+   "blocos": [],
+   "duracao": 5.3667
+  },
+  {
+   "fala": "O aplicativo é gratuito, e você pode até ter o seu próprio servidor.",
+   "blocos": [],
+   "duracao": 3.3333
+  },
+  {
+   "fala": "Comenta ACTUAL que eu te envio o link.",
+   "blocos": [],
+   "duracao": 1.8667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.7333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.57,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 1.381,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.583,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 3.538,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 4.515,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.537,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.517,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.61,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 10.503,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 10.978,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.859,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.367,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 15.637,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.743,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 16.925,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.239,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.835,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 20.255,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 20.863,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 22.978,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.147,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 24.337,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.325,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.205,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 26.153,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 26.353,
+   "arq": "click.wav",
+   "vol": 0.1
+  }
+ ],
+ "cta": 29.064,
+ "sfx": "assets/sfx.flac"
+}

@@ -1,0 +1,1154 @@
+{
+ "titulo": "Memórias que nunca aconteceram",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 32.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Mandela": "Mandéla",
+  "Broome": "Brum"
+ },
+ "destaques": [
+  "efeito",
+  "Mandela",
+  "memória",
+  "falsa",
+  "2009",
+  "Broome",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3950
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 590,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 1.2,
+   "d": 1.4,
+   "x": 650,
+   "y": 1032,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 2.6,
+   "d": 2.0,
+   "x": 590,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 2.663,
+   "d": 0.4,
+   "x": 1022,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 3.013,
+   "d": 0.162,
+   "x": 1062,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.175,
+   "d": 0.162,
+   "x": 1102,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.337,
+   "d": 0.162,
+   "x": 1143,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.499,
+   "d": 0.162,
+   "x": 1183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.661,
+   "d": 0.162,
+   "x": 1223,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 3.823,
+   "d": 0.7,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 4.867,
+   "d": 2.0,
+   "x": 1650,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 5.107,
+   "d": 0.4,
+   "x": 2082,
+   "y": 908,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 5.457,
+   "d": 0.162,
+   "x": 2107,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.619,
+   "d": 0.162,
+   "x": 2132,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.781,
+   "d": 0.162,
+   "x": 2158,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 5.943,
+   "d": 0.162,
+   "x": 2183,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.105,
+   "d": 0.162,
+   "x": 2208,
+   "y": 908,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 6.267,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1072,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 8.193,
+   "d": 0.4,
+   "x": 2706,
+   "y": 941,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 8.543,
+   "d": 0.265,
+   "x": 2706,
+   "y": 1107,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 8.567,
+   "d": 2.0,
+   "x": 2710,
+   "y": 1042,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 8.808,
+   "d": 0.265,
+   "x": 2706,
+   "y": 1277,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.073,
+   "d": 0.265,
+   "x": 2706,
+   "y": 1451,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.337,
+   "d": 0.265,
+   "x": 2706,
+   "y": 1623,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.602,
+   "d": 0.265,
+   "x": 2706,
+   "y": 1775,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 9.867,
+   "d": 0.7,
+   "x": 2710,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 12.167,
+   "d": 2.0,
+   "x": 2710,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 12.807,
+   "d": 0.4,
+   "x": 2278,
+   "y": 1875,
+   "z": 0.9,
+   "r": 0
+  },
+  {
+   "t": 13.157,
+   "d": 0.162,
+   "x": 2240,
+   "y": 1876,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.319,
+   "d": 0.162,
+   "x": 2202,
+   "y": 1877,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.481,
+   "d": 0.162,
+   "x": 2163,
+   "y": 1878,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.643,
+   "d": 0.162,
+   "x": 2125,
+   "y": 1879,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.805,
+   "d": 0.162,
+   "x": 2087,
+   "y": 1880,
+   "z": 0.9,
+   "r": 0,
+   "e": "lin"
+  },
+  {
+   "t": 13.967,
+   "d": 0.7,
+   "x": 1650,
+   "y": 2217,
+   "z": 1.0,
+   "r": 0
+  },
+  {
+   "t": 16.267,
+   "d": 2.0,
+   "x": 1650,
+   "y": 2187,
+   "z": 1.06,
+   "r": 0
+  },
+  {
+   "t": 17.900000000000002,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 20.1,
+   "d": 1.5,
+   "x": 1500.0,
+   "y": 1895.0,
+   "z": 0.34,
+   "r": 0
+  },
+  {
+   "t": 21.700000000000003,
+   "d": 1.5,
+   "x": 1810.0,
+   "y": 2225.0,
+   "z": 0.335,
+   "r": 0
+  },
+  {
+   "t": 23.1,
+   "d": 1.5,
+   "x": 1650.0,
+   "y": 2055.0,
+   "z": 0.32,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.4,
+   "d": 0.35,
+   "x": 225,
+   "y": 663,
+   "pts": [
+    [
+     225,
+     663
+    ],
+    [
+     225,
+     552
+    ]
+   ],
+   "L": 111,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.45,
+   "d": 0.688,
+   "x": 512,
+   "y": 735,
+   "pts": [
+    [
+     512,
+     735
+    ],
+    [
+     738,
+     735
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 18.8,
+   "da": 0.238
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.013,
+   "d": 0.81,
+   "x": 1022,
+   "y": 735,
+   "pts": [
+    [
+     1022,
+     735
+    ],
+    [
+     1223,
+     735
+    ]
+   ],
+   "L": 201,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.038,
+   "da": 0.211
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.923,
+   "d": 0.35,
+   "x": 1275,
+   "y": 730,
+   "pts": [
+    [
+     1275,
+     730
+    ],
+    [
+     1282,
+     552
+    ]
+   ],
+   "L": 178,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.478,
+   "d": 0.81,
+   "x": 1497,
+   "y": 730,
+   "pts": [
+    [
+     1497,
+     730
+    ],
+    [
+     1798,
+     675
+    ]
+   ],
+   "L": 306,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.249,
+   "da": 0.322
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.457,
+   "d": 0.81,
+   "x": 2082,
+   "y": 675,
+   "pts": [
+    [
+     2082,
+     675
+    ],
+    [
+     2208,
+     675
+    ]
+   ],
+   "L": 126,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.571,
+   "da": 0.132
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.367,
+   "d": 0.35,
+   "x": 2295,
+   "y": 663,
+   "pts": [
+    [
+     2295,
+     663
+    ],
+    [
+     2302,
+     543
+    ]
+   ],
+   "L": 120,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.266,
+   "d": 0.81,
+   "x": 2632,
+   "y": 675,
+   "pts": [
+    [
+     2632,
+     675
+    ],
+    [
+     2858,
+     675
+    ]
+   ],
+   "L": 226,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.703,
+   "da": 0.238
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.543,
+   "d": 1.324,
+   "x": 3142,
+   "y": 941,
+   "pts": [
+    [
+     3142,
+     941
+    ],
+    [
+     3190,
+     1095
+    ],
+    [
+     3212,
+     1175
+    ],
+    [
+     3224,
+     1232
+    ],
+    [
+     3232,
+     1285
+    ],
+    [
+     3235,
+     1332
+    ],
+    [
+     3236,
+     1379
+    ],
+    [
+     3234,
+     1427
+    ],
+    [
+     3229,
+     1476
+    ],
+    [
+     3221,
+     1524
+    ],
+    [
+     3214,
+     1568
+    ],
+    [
+     3206,
+     1607
+    ],
+    [
+     3198,
+     1642
+    ],
+    [
+     3190,
+     1671
+    ],
+    [
+     3180,
+     1697
+    ],
+    [
+     3169,
+     1719
+    ],
+    [
+     3154,
+     1741
+    ],
+    [
+     3124,
+     1775
+    ]
+   ],
+   "L": 883,
+   "lw": 9,
+   "lin": 1,
+   "acende": 19.941,
+   "da": 0.928
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.967,
+   "d": 0.35,
+   "x": 2876,
+   "y": 1775,
+   "pts": [
+    [
+     2876,
+     1775
+    ],
+    [
+     2835,
+     1697
+    ]
+   ],
+   "L": 88,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.689,
+   "d": 0.81,
+   "x": 2876,
+   "y": 1875,
+   "pts": [
+    [
+     2876,
+     1875
+    ],
+    [
+     2562,
+     1875
+    ]
+   ],
+   "L": 314,
+   "lw": 9,
+   "lin": 1,
+   "acende": 20.869,
+   "da": 0.33
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.157,
+   "d": 0.81,
+   "x": 2278,
+   "y": 1875,
+   "pts": [
+    [
+     2278,
+     1875
+    ],
+    [
+     2087,
+     1880
+    ]
+   ],
+   "L": 191,
+   "lw": 9,
+   "lin": 1,
+   "acende": 21.199,
+   "da": 0.201
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.067,
+   "d": 0.35,
+   "x": 1793,
+   "y": 1880,
+   "pts": [
+    [
+     1793,
+     1880
+    ],
+    [
+     1755,
+     1694
+    ]
+   ],
+   "L": 190,
+   "lw": 3,
+   "fino": 1
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.25,
+   "x": 300,
+   "y": 822,
+   "src": "i0.jpg",
+   "w": 400,
+   "prop": 1.7778,
+   "seed": 3,
+   "ret": true,
+   "rot": -2,
+   "leg": "memória"
+  },
+  {
+   "tipo": "texto",
+   "t": 0.6,
+   "x": 590,
+   "y": 432,
+   "txt": "lembra *errado*?",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 0.353,
+   "x": 300,
+   "y": 1122,
+   "txt": "certeza de algo *falso*",
+   "centro": true,
+   "tam": 37,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.088,
+   "x": 880,
+   "y": 802,
+   "src": "022_reacao_piscando_sem_entender",
+   "w": 260,
+   "gw": 380,
+   "gh": 213,
+   "prop": 1.784,
+   "n": 27,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "eu juro que era"
+  },
+  {
+   "tipo": "resgate",
+   "t": 0.941,
+   "x": 300,
+   "y": 1322,
+   "txt": "JURO",
+   "seed": 9,
+   "tam": 64,
+   "solto": true
+  },
+  {
+   "tipo": "numero",
+   "t": 3.773,
+   "x": 1360,
+   "y": 742,
+   "valor": 2009,
+   "pre": "",
+   "suf": "",
+   "tam": 118,
+   "cor": "vermelho",
+   "d": 0.5,
+   "hub": true,
+   "semSep": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 4.523,
+   "x": 1360,
+   "y": 801.0,
+   "rx": 182.72,
+   "ry": 85.0,
+   "cor": "azul",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 4.073,
+   "x": 1360,
+   "y": 945,
+   "txt": "nome criado por Fiona Broome",
+   "centro": true,
+   "tam": 28,
+   "solto": true
+  },
+  {
+   "tipo": "cota",
+   "t": 4.502,
+   "x": 1145,
+   "y": 1142,
+   "x2": 1575,
+   "y2": 1142,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 4.652,
+   "x": 1360,
+   "y": 1176,
+   "txt": "muita gente com a mesma falha",
+   "centro": true,
+   "tam": 30,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 3.873,
+   "x": 1650,
+   "y": 432,
+   "txt": "efeito *Mandela*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "gif",
+   "t": 5.238,
+   "x": 1940,
+   "y": 802,
+   "src": "181_surpresa_cachorro_olhando_celular",
+   "w": 260,
+   "gw": 380,
+   "gh": 372,
+   "prop": 1.0215,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "topo": "li no blog"
+  },
+  {
+   "tipo": "texto",
+   "t": 5.032,
+   "x": 1940,
+   "y": 1312,
+   "txt": "memória *coletiva* falsa",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 6.2167,
+   "x": 2420,
+   "y": 822,
+   "src": "i2.jpg",
+   "w": 400,
+   "prop": 1.7778,
+   "seed": 16,
+   "ret": true,
+   "rot": -2,
+   "leg": "Nelson Mandela"
+  },
+  {
+   "tipo": "texto",
+   "t": 6.5667,
+   "x": 2710,
+   "y": 432,
+   "txt": "morreu na prisão?",
+   "centro": true,
+   "tam": 88
+  },
+  {
+   "tipo": "gif",
+   "t": 8.026,
+   "x": 3000,
+   "y": 802,
+   "src": "135_medo_caveira_encarando",
+   "w": 260,
+   "gw": 380,
+   "gh": 372,
+   "prop": 1.0215,
+   "n": 5,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "topo": "anos 80 (falso)"
+  },
+  {
+   "tipo": "texto",
+   "t": 6.908,
+   "x": 3000,
+   "y": 1102,
+   "txt": "memória\n*falsa*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 8.026,
+   "x": 3000,
+   "y": 1312,
+   "txt": "muita gente lembrava",
+   "centro": true,
+   "tam": 36,
+   "solto": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 9.8167,
+   "x": 3000,
+   "y": 1967,
+   "src": "i3.jpg",
+   "w": 224,
+   "prop": 0.7731,
+   "seed": 21,
+   "ret": true,
+   "rot": 2,
+   "leg": "presidente em 1994"
+  },
+  {
+   "tipo": "texto",
+   "t": 10.1667,
+   "x": 2710,
+   "y": 1577,
+   "txt": "saiu em *1990*",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "texto",
+   "t": 9.92,
+   "x": 3000,
+   "y": 2267,
+   "txt": "presidente em *1994*",
+   "centro": true,
+   "tam": 40,
+   "solto": true
+  },
+  {
+   "tipo": "gif",
+   "t": 12.449,
+   "x": 2420,
+   "y": 1947,
+   "src": "220_comemoracao_grupo_comemorando",
+   "w": 260,
+   "gw": 220,
+   "gh": 136,
+   "prop": 1.6176,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "topo": "liberdade!"
+  },
+  {
+   "tipo": "resgate",
+   "t": 11.596,
+   "x": 3000,
+   "y": 2467,
+   "txt": "1990",
+   "seed": 27,
+   "tam": 64,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.2667,
+   "x": 1650,
+   "y": 1577,
+   "txt": "memória *reconstrói*",
+   "centro": true,
+   "tam": 94
+  },
+  {
+   "tipo": "gif",
+   "t": 13.9167,
+   "x": 1940,
+   "y": 2027,
+   "src": "173_inteligente_cerebro_um_por_cento",
+   "w": 270,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 14,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "topo": "salvando de novo"
+  },
+  {
+   "tipo": "texto",
+   "t": 14.902,
+   "x": 1360,
+   "y": 2247,
+   "txt": "não grava\nvídeo,\n*reconstrói*",
+   "centro": true,
+   "tam": 60,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.000000000000004,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "lembrar é *recriar*",
+   "centro": true,
+   "tam": 190,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Você jura que lembra de algo que nunca aconteceu?",
+   "blocos": [],
+   "duracao": 2.2667
+  },
+  {
+   "fala": "A blogueira Fiona Broome batizou isso de efeito Mandela, em dois mil e nove.",
+   "blocos": [],
+   "duracao": 3.7
+  },
+  {
+   "fala": "Muita gente lembrava, com certeza, do Mandela morrendo na prisão, nos anos oitenta.",
+   "blocos": [],
+   "duracao": 3.6
+  },
+  {
+   "fala": "Mas ele saiu em mil novecentos e noventa, virou presidente e morreu em dois mil e treze.",
+   "blocos": [],
+   "duracao": 4.1
+  },
+  {
+   "fala": "A explicação é simples: a memória não grava vídeo, ela reconstrói a cada vez.",
+   "blocos": [],
+   "duracao": 4.1333
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.8
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.288,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0.991,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.773,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.6
+  },
+  {
+   "t": 5.438,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 6.417,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.226,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 10.017,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.649,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 11.646,
+   "arq": "pop.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 14.117,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 17.9,
+   "arq": "earshot/sting.wav",
+   "vol": 0.15,
+   "dur": 0.8
+  },
+  {
+   "t": 18.8,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 20.616,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.3,
+ "capa_ms": 21100
+}

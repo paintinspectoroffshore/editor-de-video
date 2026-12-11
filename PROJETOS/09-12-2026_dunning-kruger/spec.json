@@ -1,0 +1,80 @@
+{
+ "slug": "dunning-kruger",
+ "titulo": "Quem sabe pouco acha que sabe muito",
+ "relacionado": "paradoxo-inteligencia",
+ "destaques": "Dunning Kruger sabe pouco confiança 1999",
+ "pronuncia": "Dunning-Kruger=Dâning Crúguer",
+ "falas": [
+  "Por que quem sabe pouco costuma falar com tanta certeza?",
+  "Em mil novecentos e noventa e nove, dois psicólogos, Dunning e Kruger, testaram isso.",
+  "Quem foi mal nos testes de lógica e gramática achava que tinha ido bem.",
+  "Falta justamente a habilidade que permitiria enxergar o próprio erro.",
+  "Moral da história: quanto mais você aprende, mais dúvida ganha. Duvidar é um bom sinal."
+ ],
+ "cenas": [
+  {
+   "t": "certeza *demais*",
+   "img": "i0.jpg",
+   "leg": "confiança total",
+   "gif": "190_rindo_homem_fazendo_bico",
+   "gt": "eu sei tudo",
+   "A": "falar com *certeza*",
+   "car": "CONFIANTE"
+  },
+  {
+   "t": "o *teste* de 1999",
+   "tam": 92,
+   "num": {
+    "v": 1999
+   },
+   "nl": "Cornell, Estados Unidos",
+   "gif": "168_inteligente_cientista_pensando",
+   "gt": "vamos testar",
+   "C": "Dunning e Kruger",
+   "cota": "mais de 20 anos de estudos",
+   "ancs": {
+    "num": 0.55,
+    "cota": 0.7,
+    "C": 0.8,
+    "gif": 0.9
+   }
+  },
+  {
+   "t": "foi mal, achou que *foi bem*",
+   "tam": 84,
+   "img": "i2.jpg",
+   "leg": "prova de lógica",
+   "gif": "186_rindo_cachorro_apontando_e_rindo",
+   "gt": "tirei dez",
+   "B": "nota baixa,\nconfiança\n*alta*",
+   "C": "o erro é invisível"
+  },
+  {
+   "t": "falta o *radar*",
+   "img": "i3.jpg",
+   "leg": "sem enxergar o erro",
+   "gif": "196_confuso_homem_sem_entender",
+   "gt": "onde errei?",
+   "A": "faltam as *duas*\nhabilidades",
+   "car": "PONTO CEGO"
+  },
+  {
+   "t": "duvidar é *bom*",
+   "gif": "162_interessante_heroi_pensativo",
+   "gt": "será que sei?",
+   "gw": 340,
+   "B": "quem *duvida*\naprende"
+  }
+ ],
+ "revela": "duvide *mais*",
+ "legenda": "Por que quem sabe pouco costuma falar com tanta certeza? Em 1999, Dunning e Kruger mostraram que quem foi mal em testes achava que tinha ido bem: faltava justamente a habilidade de enxergar o próprio erro.\n\nQuanto mais você aprende, mais dúvida ganha. Duvidar é bom sinal.\n\n#dunningkruger #psicologia #vieses #aprendizado #curiosidades",
+ "fontes": [
+  "Kruger & Dunning, \"Unskilled and Unaware of It\", Journal of Personality and Social Psychology, 1999.",
+  "Revisões e críticas estatísticas: Nuhfer et al., 2016; Olhar Digital."
+ ],
+ "q": {
+  "i0": "man pointing confident speaking",
+  "i2": "student exam classroom",
+  "i3": "blindfold person"
+ }
+}

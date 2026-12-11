@@ -1,0 +1,141 @@
+{
+ "slug": "uptime-kuma-monitor",
+ "repo": "louislam/uptime-kuma",
+ "site": "https://uptime.kuma.pet",
+ "titulo": "Saiba quando seu site cair",
+ "nome": "Uptime Kuma",
+ "carimbo": "CAIU",
+ "link": "https://github.com/louislam/uptime-kuma",
+ "destaques": "Uptime Kuma monitor site caiu 95 mil",
+ "pronuncia": "Uptime Kuma=Ápetaime Kuma; GitHub=Guít rãb",
+ "falas": [
+  "Seu site caiu e você só descobriu pelo cliente reclamando?",
+  "O Uptime Kuma fica vigiando seus sites e serviços o tempo todo.",
+  "Quando algo para de responder, ele manda aviso no Telegram, Discord ou e-mail.",
+  "É código aberto e tem mais de noventa e cinco mil estrelas no GitHub.",
+  "Quantos serviços seus ninguém vigia? Comenta KUMA que eu te envio o link no direct."
+ ],
+ "t": [
+  "seu site *caiu*?",
+  "o *Uptime Kuma*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "serve": "vigia sites e\nserviços *24 horas*",
+ "c1": "painel bonito e simples",
+ "passos": [
+  "adicionar site",
+  "checar sempre",
+  "avisar no celular"
+ ],
+ "chave": "grátis · no seu servidor",
+ "licenca": "MIT · código aberto",
+ "pergunta": "quantos serviços\nninguém *vigia*?",
+ "chave_cta": "KUMA",
+ "revela": "*avisa* antes",
+ "m": [
+  "138_medo_ator_desesperado_no_escritorio",
+  "133_medo_gato_olhos_arregalados",
+  "196_confuso_homem_sem_entender",
+  "148_susto_menino_e_aranha_gigante"
+ ],
+ "mt": [
+  "o site caiu",
+  "cliente ligando",
+  "por que caiu?",
+  "alguém vigia?"
+ ],
+ "legenda": "Seu site caiu e você só descobriu pelo cliente reclamando? O Uptime Kuma vigia seus sites e serviços e avisa no Telegram, Discord ou e-mail. Grátis, código aberto e mais de 95 mil estrelas no GitHub.\n\nQuantos serviços seus ninguém vigia? Comenta KUMA que eu te envio o link no direct.\n\n#uptimekuma #monitoramento #opensource #selfhosted #tecnologia",
+ "estrelas": 95359,
+ "forks": 8935,
+ "ano": "2021",
+ "cenas": [
+  {
+   "t": "seu site *caiu*?",
+   "tam": 92,
+   "img": "p_repo.jpg",
+   "leg": "github.com/louislam/uptime-kuma",
+   "gif": "138_medo_ator_desesperado_no_escritorio",
+   "gt": "o site caiu",
+   "A": "o projeto: *Uptime Kuma*",
+   "car": "CAIU",
+   "tag": "GitHub · louislam/uptime-kuma",
+   "ancs": {
+    "A": 0.1,
+    "car": 0.35,
+    "gif": 0.6
+   }
+  },
+  {
+   "t": "o *Uptime Kuma*",
+   "tam": 104,
+   "img": "og.jpg",
+   "leg": "cartão do repositório",
+   "gif": "133_medo_gato_olhos_arregalados",
+   "gt": "cliente ligando",
+   "B": "vigia sites e\nserviços *24 horas*",
+   "C": "painel bonito e simples",
+   "tag": "cartão do repositório no GitHub",
+   "ancs": {
+    "B": 0.25,
+    "C": 0.6,
+    "gif": 0.8
+   }
+  },
+  {
+   "t": "como *funciona*",
+   "tam": 96,
+   "img": "p_site.jpg",
+   "leg": "site oficial · uptime.kuma.pet",
+   "passos": [
+    "adicionar site",
+    "checar sempre",
+    "avisar no celular"
+   ],
+   "tag": "grátis · no seu servidor",
+   "ancs": {
+    "P": [
+     0.2,
+     0.45,
+     0.7
+    ]
+   }
+  },
+  {
+   "t": "código *aberto*",
+   "tam": 96,
+   "num": {
+    "v": 95359,
+    "suf": ""
+   },
+   "nl": "estrelas no *GitHub*",
+   "gif": "196_confuso_homem_sem_entender",
+   "gt": "por que caiu?",
+   "B": "MIT\ncódigo aberto",
+   "C": "8.935 forks",
+   "cota": "5 anos de projeto",
+   "tag": "GitHub · API · 09/12/2026",
+   "ancs": {
+    "num": 0.3,
+    "cota": 0.55,
+    "B": 0.7,
+    "C": 0.8,
+    "gif": 0.88
+   }
+  },
+  {
+   "t": "e você?",
+   "tam": 104,
+   "gif": "148_susto_menino_e_aranha_gigante",
+   "gt": "alguém vigia?",
+   "gw": 330,
+   "B": "quantos serviços\nninguém *vigia*?",
+   "car": "COMENTA KUMA",
+   "ancs": {
+    "B": 0.3,
+    "car": 0.62
+   }
+  }
+ ]
+}

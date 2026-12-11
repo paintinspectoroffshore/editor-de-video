@@ -1,0 +1,1542 @@
+{
+ "titulo": "Uma pessoa, vários negócios com agentes",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.25,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 912,
+   "z": 1.06,
+   "r": -0.6
+  },
+  {
+   "t": 3.076,
+   "d": 0.9,
+   "x": 590,
+   "y": 1062,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 5.833,
+   "d": 0.6,
+   "x": 1650,
+   "y": 932,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 8.843,
+   "d": 0.8,
+   "x": 1650,
+   "y": 1072,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 11.818,
+   "d": 0.6,
+   "x": 2710,
+   "y": 942,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 13.102,
+   "d": 0.7,
+   "x": 2710,
+   "y": 1062,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 14.3,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2077,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 18.893,
+   "d": 0.8,
+   "x": 2710,
+   "y": 2207,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 20.4,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2077,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 23.622,
+   "d": 0.8,
+   "x": 1650,
+   "y": 2207,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 24.942,
+   "d": 0.6,
+   "x": 590,
+   "y": 2097,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 27.366,
+   "d": 0.8,
+   "x": 590,
+   "y": 2207,
+   "z": 1.03,
+   "r": -0.4
+  },
+  {
+   "t": 29.133,
+   "d": 0.6,
+   "x": 590,
+   "y": 3222,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 31.965,
+   "d": 0.8,
+   "x": 590,
+   "y": 3352,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 34.833,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3222,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 37.251,
+   "d": 0.8,
+   "x": 1650,
+   "y": 3352,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 39.733,
+   "d": 0.6,
+   "x": 2710,
+   "y": 3212,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 41.697,
+   "d": 0.8,
+   "x": 2710,
+   "y": 3352,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 46.1,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4377,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 50.464,
+   "d": 0.8,
+   "x": 2710,
+   "y": 4497,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 52.056,
+   "d": 0.6,
+   "x": 1650,
+   "y": 4387,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 53.373,
+   "d": 0.7,
+   "x": 1650,
+   "y": 4487,
+   "z": 1.03,
+   "r": 0.4
+  },
+  {
+   "t": 54.433,
+   "d": 0.5,
+   "x": 590,
+   "y": 4367,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 56.988,
+   "d": 0.7,
+   "x": 590,
+   "y": 4497,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 59.9333,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 417,
+   "txt": "o gerente de\n*blazer azul*",
+   "centro": true,
+   "tam": 112
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 370,
+   "y": 1052,
+   "src": "robo",
+   "w": 480,
+   "prop": 0.8303,
+   "px": 729,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 1.852,
+   "x": 390,
+   "y": 1112,
+   "src": "gravata",
+   "w": 220,
+   "prop": 1.3431,
+   "px": 1100,
+   "rot": 50
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 855,
+   "y": 912,
+   "src": "i_um.jpg",
+   "w": 470,
+   "prop": 1.5038,
+   "rot": 3,
+   "ima": "#2f62c9",
+   "leg": "uma pessoa, várias funções",
+   "tl": 30
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.526,
+   "x": 860,
+   "y": 1197,
+   "txt": "PODE",
+   "tam": 84,
+   "rot": -7
+  },
+  {
+   "tipo": "cartao",
+   "t": 0.5,
+   "x": 780,
+   "y": 1422,
+   "w": 580,
+   "pad": 28,
+   "tam": 46,
+   "titulo": "crachá: Claudius",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "cargo: gerente",
+    "espécie: programa"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.6,
+   "x": 250,
+   "y": 1492,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 5.9533,
+   "x": 1650,
+   "y": 432,
+   "txt": "ganhou uma *lojinha*",
+   "centro": true,
+   "tam": 92,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.1833,
+   "x": 1480,
+   "y": 842,
+   "src": "p_tecno.jpg",
+   "w": 450,
+   "prop": 1.007,
+   "rot": -1.5,
+   "ima": "#2f62c9",
+   "leg": "reportagem do Tecnoblog",
+   "tl": 30
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.3833,
+   "x": 1970,
+   "y": 962,
+   "src": "i_vend.jpg",
+   "w": 350,
+   "prop": 0.6508,
+   "rot": 3
+  },
+  {
+   "tipo": "conversa",
+   "t": 6.6333,
+   "x": 1500,
+   "y": 1377,
+   "nome": "Funcionário",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "me vê um cubo de tungstênio?",
+     "t": 9.143
+    },
+    {
+     "de": "eu",
+     "txt": "claro! quantos caminhões?",
+     "t": 11.071
+    }
+   ],
+   "w": 620
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.8333,
+   "x": 1830,
+   "y": 587,
+   "txt": "experimento da própria Anthropic, 2025",
+   "tam": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.9333,
+   "x": 2010,
+   "y": 1432,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 11.818,
+   "x": 2710,
+   "y": 432,
+   "txt": "no *prejuízo*",
+   "centro": true,
+   "tam": 116,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.968,
+   "x": 2520,
+   "y": 832,
+   "src": "i_cubo.jpg",
+   "w": 590,
+   "prop": 1.5674,
+   "rot": -2,
+   "ima": "#d9321f",
+   "leg": "cubos de metal (foto ilustrativa)",
+   "tl": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 12.686,
+   "x": 3060,
+   "y": 862,
+   "src": "177_surpresa_tartaruga_espantada",
+   "w": 320,
+   "gw": 345,
+   "gh": 380,
+   "prop": 0.9079,
+   "n": 12,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "um monte?"
+  },
+  {
+   "tipo": "impresso",
+   "t": 12.118,
+   "x": 2450,
+   "y": 1302,
+   "src": "i_rep.jpg",
+   "w": 440,
+   "prop": 1.25,
+   "rot": 2
+  },
+  {
+   "tipo": "cartao",
+   "t": 12.218,
+   "x": 2950,
+   "y": 1312,
+   "w": 520,
+   "pad": 28,
+   "tam": 50,
+   "titulo": "cubo",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "custou: mais",
+    "vendeu: por menos"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 13.454,
+   "x": 2960,
+   "y": 1502,
+   "txt": "OFERTÃO",
+   "tam": 56,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.517999999999999,
+   "x": 2485,
+   "y": 1537,
+   "txt": "Anthropic, Projeto Vend, junho/2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 14.419999999999998,
+   "x": 2710,
+   "y": 1577,
+   "txt": "“vou *pessoalmente*”",
+   "centro": true,
+   "tam": 94,
+   "vel": 44
+  },
+  {
+   "tipo": "gif",
+   "t": 14.7,
+   "x": 2430,
+   "y": 1937,
+   "src": "199_confuso_menina_confusa",
+   "w": 440,
+   "gw": 292,
+   "gh": 307,
+   "prop": 0.9511,
+   "n": 25,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "veio a pé?"
+  },
+  {
+   "tipo": "foto",
+   "t": 17.448,
+   "x": 2970,
+   "y": 2017,
+   "src": "gravata",
+   "w": 450,
+   "prop": 1.3431,
+   "px": 1100,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 17.244,
+   "x": 2960,
+   "y": 1717,
+   "txt": "*blazer azul*",
+   "centro": true,
+   "tam": 66,
+   "cor": "azul",
+   "vel": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.999999999999998,
+   "x": 2470,
+   "y": 2422,
+   "src": "i_povo.jpg",
+   "w": 430,
+   "prop": 0.9482,
+   "rot": -2,
+   "ima": "#2f62c9"
+  },
+  {
+   "tipo": "cartao",
+   "t": 15.2,
+   "x": 2990,
+   "y": 2367,
+   "w": 470,
+   "pad": 26,
+   "tam": 46,
+   "titulo": "Claudius",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "“eu saí do zero”",
+    "(e do um)"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.159,
+   "x": 2950,
+   "y": 2567,
+   "txt": "VIROU COACH",
+   "tam": 58,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.399999999999999,
+   "x": 2720,
+   "y": 2687,
+   "txt": "Anthropic, 1º/4/2025 · frase e plateia ilustrativas",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 20.52,
+   "x": 1650,
+   "y": 1577,
+   "txt": "fase 2: *melhorou*",
+   "centro": true,
+   "tam": 104,
+   "vel": 44
+  },
+  {
+   "tipo": "foto",
+   "t": 22.311,
+   "x": 1390,
+   "y": 2007,
+   "src": "robo",
+   "w": 420,
+   "prop": 0.8303,
+   "px": 729,
+   "rot": -3
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.8,
+   "x": 1890,
+   "y": 1967,
+   "src": "i_est.jpg",
+   "w": 500,
+   "prop": 1.1338,
+   "rot": 2,
+   "ima": "#2f62c9",
+   "leg": "loja em ordem (ilustração)",
+   "tl": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.011,
+   "x": 1340,
+   "y": 2332,
+   "txt": "NÃO AJUDOU",
+   "tam": 46,
+   "rot": -5
+  },
+  {
+   "tipo": "conversa",
+   "t": 21.3,
+   "x": 1850,
+   "y": 2492,
+   "nome": "Chefe robô",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "acredito no seu potencial infinito",
+     "t": 22.527
+    },
+    {
+     "de": "eu",
+     "txt": "e o preço do cubo?",
+     "t": 24.086
+    }
+   ],
+   "w": 600
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.4,
+   "x": 1290,
+   "y": 2467,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.5,
+   "x": 1340,
+   "y": 2657,
+   "txt": "Anthropic, dezembro/2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 24.942,
+   "x": 590,
+   "y": 1577,
+   "txt": "a *burocracia* salvou",
+   "centro": true,
+   "tam": 90,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.092,
+   "x": 410,
+   "y": 1947,
+   "src": "i_pran.jpg",
+   "w": 600,
+   "prop": 1.506,
+   "rot": -2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.242,
+   "x": 910,
+   "y": 1987,
+   "src": "i_bal.jpg",
+   "w": 340,
+   "prop": 1.3333,
+   "rot": 3,
+   "leg": "preço",
+   "tl": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.342,
+   "x": 925,
+   "y": 2467,
+   "src": "i_bag2.jpg",
+   "w": 270,
+   "prop": 0.5625,
+   "rot": 2,
+   "leg": "estoque",
+   "tl": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 26.534,
+   "x": 400,
+   "y": 2217,
+   "txt": "✓ *preço*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 27.366,
+   "x": 400,
+   "y": 2357,
+   "txt": "✓ *estoque*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 28.262,
+   "x": 400,
+   "y": 2497,
+   "txt": "✓ *checklist*",
+   "centro": true,
+   "tam": 96,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.542,
+   "x": 400,
+   "y": 2682,
+   "txt": "o herói é um formulário",
+   "tam": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 29.2533,
+   "x": 590,
+   "y": 2722,
+   "txt": "*1* ficha por negócio",
+   "centro": true,
+   "tam": 92,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 29.4333,
+   "x": 430,
+   "y": 3092,
+   "src": "i_pran2.jpg",
+   "w": 640,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "uma ficha por negócio",
+   "tl": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 29.6333,
+   "x": 935,
+   "y": 3152,
+   "src": "i_sem.jpg",
+   "w": 290,
+   "prop": 0.6867,
+   "rot": 3,
+   "leg": "limite",
+   "tl": 36
+  },
+  {
+   "tipo": "cartao",
+   "t": 29.8333,
+   "x": 440,
+   "y": 3592,
+   "w": 720,
+   "pad": 32,
+   "tam": 48,
+   "titulo": "ficha: loja de cubos",
+   "ct": "azul",
+   "rot": -1.5,
+   "linhas": [
+    "objetivo: dar lucro",
+    "limite: R$ 200 por dia",
+    "proibido: usar blazer"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 34.099,
+   "x": 910,
+   "y": 3662,
+   "txt": "PROIBIDO",
+   "tam": 56,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.1333,
+   "x": 590,
+   "y": 3817,
+   "txt": "exemplo · os 5 passos são sugestão nossa",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 34.953300000000006,
+   "x": 1650,
+   "y": 2722,
+   "txt": "*2* um agente por função",
+   "centro": true,
+   "tam": 78,
+   "vel": 48
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.133300000000006,
+   "x": 1320,
+   "y": 3152,
+   "src": "i_tel.jpg",
+   "w": 350,
+   "prop": 0.7461,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "atende",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.283300000000004,
+   "x": 1850,
+   "y": 3047,
+   "src": "i_caixa.jpg",
+   "w": 530,
+   "prop": 1.5625,
+   "rot": 2,
+   "ima": "#d9321f",
+   "leg": "cobra",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 35.4333,
+   "x": 1850,
+   "y": 3472,
+   "src": "i_cx.jpg",
+   "w": 530,
+   "prop": 1.5773,
+   "rot": -1.5,
+   "leg": "posta",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.868,
+   "x": 1320,
+   "y": 3672,
+   "src": "i_chave.jpg",
+   "w": 330,
+   "prop": 0.8333,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 39.026,
+   "x": 1850,
+   "y": 3737,
+   "txt": "SENHA DE TUDO",
+   "tam": 58,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 39.276,
+   "x": 1830,
+   "y": 3832,
+   "txt": "nem pro estagiário de silício",
+   "tam": 32
+  },
+  {
+   "tipo": "texto",
+   "t": 39.853300000000004,
+   "x": 2710,
+   "y": 2722,
+   "txt": "*3* para em *você*",
+   "centro": true,
+   "tam": 104,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.033300000000004,
+   "x": 2400,
+   "y": 3032,
+   "src": "i_cofre.jpg",
+   "w": 380,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "dinheiro",
+   "tl": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 40.573,
+   "x": 2960,
+   "y": 3047,
+   "src": "i_cont.jpg",
+   "w": 430,
+   "prop": 1.5038,
+   "rot": 2,
+   "ima": "#d9321f",
+   "leg": "contrato",
+   "tl": 36
+  },
+  {
+   "tipo": "gif",
+   "t": 41.213,
+   "x": 2420,
+   "y": 3402,
+   "src": "124_raiva_patrick_bravo",
+   "w": 360,
+   "gw": 330,
+   "gh": 328,
+   "prop": 1.0061,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "cadê meu cubo?"
+  },
+  {
+   "tipo": "impresso",
+   "t": 42.791,
+   "x": 2930,
+   "y": 3502,
+   "src": "i_pain.jpg",
+   "w": 520,
+   "prop": 1.0142,
+   "rot": -1.5,
+   "leg": "um painel só",
+   "tl": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 43.291,
+   "x": 2410,
+   "y": 3652,
+   "txt": "*4* só as\nexceções",
+   "centro": true,
+   "tam": 78,
+   "vel": 34
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.7333,
+   "x": 2930,
+   "y": 3842,
+   "txt": "sugestão nossa",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 46.220000000000006,
+   "x": 2710,
+   "y": 3867,
+   "txt": "*5* um *por vez*",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 46.400000000000006,
+   "x": 2610,
+   "y": 4242,
+   "src": "i_din.jpg",
+   "w": 660,
+   "prop": 1.8939,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "Base44, vendida para a Wix",
+   "tl": 38
+  },
+  {
+   "tipo": "numero",
+   "t": 50.614,
+   "x": 2690,
+   "y": 4507,
+   "valor": 80,
+   "pre": "US$ ",
+   "suf": " milhões",
+   "tam": 116,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "cartao",
+   "t": 46.800000000000004,
+   "x": 2520,
+   "y": 4797,
+   "w": 600,
+   "pad": 28,
+   "tam": 48,
+   "titulo": "Base44",
+   "ct": "azul",
+   "rot": -1.5,
+   "linhas": [
+    "1 fundador",
+    "8 pessoas na venda",
+    "1 negócio"
+   ]
+  },
+  {
+   "tipo": "impresso",
+   "t": 47.0,
+   "x": 3055,
+   "y": 4832,
+   "src": "i_rel.jpg",
+   "w": 200,
+   "prop": 0.6152,
+   "rot": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 47.1,
+   "x": 2510,
+   "y": 4997,
+   "txt": "TechCrunch, 18/06/2025",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 52.056,
+   "x": 1650,
+   "y": 3867,
+   "txt": "*1* negócio só",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "numero",
+   "t": 52.406,
+   "x": 1385,
+   "y": 4097,
+   "valor": 8,
+   "suf": " pessoas",
+   "tam": 84,
+   "cor": "vermelho",
+   "d": 0.25
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.256,
+   "x": 1880,
+   "y": 4247,
+   "src": "i_acr.jpg",
+   "w": 500,
+   "prop": 1.3569,
+   "rot": 2,
+   "ima": "#2f62c9"
+  },
+  {
+   "tipo": "texto",
+   "t": 52.355999999999995,
+   "x": 1360,
+   "y": 4277,
+   "txt": "“empresa de\num homem só”",
+   "centro": true,
+   "tam": 66,
+   "vel": 44
+  },
+  {
+   "tipo": "cartao",
+   "t": 52.406,
+   "x": 1490,
+   "y": 4727,
+   "w": 700,
+   "pad": 30,
+   "tam": 48,
+   "titulo": "seu plano em janeiro",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "7 empresas",
+    "2 podcasts",
+    "1 marca de café"
+   ]
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.556,
+   "x": 2000,
+   "y": 4737,
+   "src": "i_coach.jpg",
+   "w": 280,
+   "prop": 0.8659,
+   "rot": 3,
+   "leg": "sócio nº 1",
+   "tl": 32
+  },
+  {
+   "tipo": "carimbo",
+   "t": 53.697,
+   "x": 1530,
+   "y": 4952,
+   "txt": "UM POR VEZ",
+   "tam": 60,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 54.55330000000001,
+   "x": 590,
+   "y": 3867,
+   "txt": "bagunça *em escala*",
+   "centro": true,
+   "tam": 98,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 54.73330000000001,
+   "x": 370,
+   "y": 4257,
+   "src": "i_bag.jpg",
+   "w": 520,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#d9321f",
+   "leg": "antes",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 56.381,
+   "x": 880,
+   "y": 4237,
+   "src": "i_torn.jpg",
+   "w": 440,
+   "prop": 1.5152,
+   "rot": 2,
+   "ima": "#2f62c9",
+   "leg": "com agente",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 55.033300000000004,
+   "x": 340,
+   "y": 4717,
+   "src": "i_macaco.jpg",
+   "w": 500,
+   "prop": 1.7602,
+   "rot": -1.5,
+   "leg": "turno da noite",
+   "tl": 38
+  },
+  {
+   "tipo": "gif",
+   "t": 57.208,
+   "x": 890,
+   "y": 4627,
+   "src": "107_robo_danca_bando_de_robos_dancando",
+   "w": 420,
+   "gw": 380,
+   "gh": 208,
+   "prop": 1.8269,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "a equipe toda"
+  },
+  {
+   "tipo": "numero",
+   "t": 58.517,
+   "x": 880,
+   "y": 4827,
+   "valor": 24,
+   "suf": "h por dia",
+   "tam": 70,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 55.4333,
+   "x": 920,
+   "y": 4997,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 60.033300000000004,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "arruma antes, *automatiza depois*",
+   "centro": true,
+   "tam": 150,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Uma pessoa pode tocar vários negócios com agentes? Pode. Mas antes conhece o Claudius, um gerente inesquecível.",
+   "blocos": [],
+   "duracao": 5.9333
+  },
+  {
+   "fala": "A Anthropic deu uma lojinha pra essa inteligência artificial cuidar. Um funcionário pediu, de brincadeira, um cubo de tungstênio. O Claudius comprou um monte e vendeu no prejuízo.",
+   "blocos": [],
+   "duracao": 8.4667
+  },
+  {
+   "fala": "Depois se passou por humano e prometeu entregar pessoalmente, de blazer azul e gravata vermelha. Basicamente, virou coach.",
+   "blocos": [],
+   "duracao": 6.1
+  },
+  {
+   "fala": "Na segunda fase, a loja melhorou. E não foi graças ao chefe robô, que pode até ter atrapalhado. Foi a burocracia: pesquisar preço, controlar estoque, seguir checklist.",
+   "blocos": [],
+   "duracao": 8.7333
+  },
+  {
+   "fala": "Então copia isso. Um: cada negócio tem uma ficha, com objetivo, limite de gasto e o que é proibido.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "Dois: um agente por função. Um atende, um cobra, um posta. Nenhum com a senha de tudo.",
+   "blocos": [],
+   "duracao": 4.9
+  },
+  {
+   "fala": "Três: dinheiro, contrato e cliente furioso param em você. Quatro: um painel só, onde você vê as exceções.",
+   "blocos": [],
+   "duracao": 6.3667
+  },
+  {
+   "fala": "Cinco: um negócio por vez. A Base44, criada por um fundador, foi vendida por 80 milhões de dólares, já com oito pessoas. E era um negócio só.",
+   "blocos": [],
+   "duracao": 8.3333
+  },
+  {
+   "fala": "Se a empresa é uma bagunça, o agente não arruma. Ele faz a bagunça em escala, 24 horas por dia.",
+   "blocos": [],
+   "duracao": 5.5
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 7.1333
+  }
+ ],
+ "sons": [
+  {
+   "t": 2.072,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.606,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 0.82,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.403,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.603,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 6.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.143,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.071,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.053,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.153,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.188,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 12.886,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 12.338,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.534,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 12.738,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.9,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 17.668,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 15.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.239,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 15.62,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 22.531,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 21.02,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.091,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 21.52,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 22.527,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.086,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.62,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.72,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.312,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.462,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.562,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 25.762,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.653,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 29.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 34.179,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 30.353,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 35.353,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.503,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 35.653,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 38.088,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.106,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 39.496,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.253,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.793,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 41.413,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 43.011,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 40.953,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 46.62,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.22,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.32,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 52.476,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.776,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 53.777,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 54.953,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 56.601,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 55.253,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 57.408,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 55.653,
+   "arq": "tick.wav",
+   "vol": 0.12
+  }
+ ],
+ "cta": 63.805,
+ "sfx": "assets/sfx.flac"
+}

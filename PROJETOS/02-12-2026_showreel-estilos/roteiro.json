@@ -1,0 +1,93 @@
+{
+ "titulo": "Showreel - escolha o seu estilo",
+ "perfil": "@well.free",
+ "composicao": "Showreel",
+ "duracaoMin": 30,
+ "duracaoMax": 30.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Promoção",
+  "Sistema",
+  "Aplicativo",
+  "Resultado",
+  "Serviço",
+  "Tecnologia",
+  "Empresa",
+  "número",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [],
+ "itens": [],
+ "cenas": [
+  {
+   "fala": "Seu negócio merece um vídeo que para o dedo.",
+   "blocos": [],
+   "duracao": 2.1667
+  },
+  {
+   "fala": "Promoção? Cor forte e preço na cara.",
+   "blocos": [],
+   "duracao": 2.3333
+  },
+  {
+   "fala": "Sistema? Eu mostro cada clique.",
+   "blocos": [],
+   "duracao": 2.0
+  },
+  {
+   "fala": "Aplicativo? Elegante, direto no celular.",
+   "blocos": [],
+   "duracao": 2.4667
+  },
+  {
+   "fala": "Resultado? Número gigante na tela.",
+   "blocos": [],
+   "duracao": 2.2
+  },
+  {
+   "fala": "Serviço? Explicado em traço fino.",
+   "blocos": [],
+   "duracao": 1.9333
+  },
+  {
+   "fala": "Tecnologia? Eu desenho por dentro.",
+   "blocos": [],
+   "duracao": 1.8
+  },
+  {
+   "fala": "Empresa? Um tour de mesa em mesa.",
+   "blocos": [],
+   "duracao": 2.0
+  },
+  {
+   "fala": "Escolhe o número, me chama no direct e eu faço o seu.",
+   "blocos": [],
+   "duracao": 4.9667
+  }
+ ]
+}

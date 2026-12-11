@@ -1,24 +1,26 @@
 ---
 name: piloto
-description: Piloto automático de conteúdo do @well.free, de ponta a ponta. Pesquisa o nicho, escolhe a pauta, escreve o roteiro, produz um Reel ou carrossel, manda para aprovação no Telegram e publica sozinho ao aprovar. Use em rodadas agendadas, quando o usuário disser "piloto", "rodada", "post automático", ou pedir para pesquisar, criar e postar sem a participação dele.
+description: Piloto automático de conteúdo do @well.free, de ponta a ponta. Pesquisa o nicho, escolhe a pauta, escreve o roteiro, produz um Reel ou carrossel, entrega ao Hermes, que pede o ok no app e publica. Use em rodadas agendadas, quando o usuário disser "piloto", "rodada", "post automático", ou pedir para pesquisar, criar e postar sem a participação dele.
 ---
 
 # Piloto automático (prioridades: qualidade > velocidade > economia de tokens)
+
+**Estilo padrão = PADRÃO 01 (Quadro de briefing).** Usuário não disse o estilo → use ele, sem perguntar e sem mostrar catálogo. Só muda se ele pedir outro pelo nome ou número. Skill `quadro`.
 
 Referência completa, com as fontes validadas: `REFERÊNCIAS/AUTOMACAO.md`. Abra o arquivo só se travar.
 
 ## 0. Fila primeiro (custa ~0 tokens)
 ```
-python 00-SISTEMA/bin/aprovar.py vigiar   # processa os cliques; o aprovado já é publicado aqui
-python 00-SISTEMA/bin/aprovar.py status
+python 00-SISTEMA/bin/enviar.py status   # fila do Hermes: aguardando, agendado, ajustar
 ```
-- Se aparecer `ajustar` com `pedido`: aplique o pedido no projeto, refaça só a etapa afetada, mande de novo com `aprovar.py enviar <slug>` e encerre a rodada.
-- Se já houver 2 projetos em `aguardando`, não produza mais nada. Encerre.
+- Se aparecer `ajustar` com `pedido`: aplique o pedido no projeto, refaça só a etapa afetada, envie de novo (substitui a anterior) e encerre a rodada.
+- Se já houver 2 em `aguardando`, não produza mais nada. Encerre.
 
 ## 1. Pesquisa (só leia o arquivo-resumo)
 - Com a API configurada, rode `python 00-SISTEMA/bin/insta.py pesquisa` e leia **apenas** `PROJETOS/_pesquisa/<hoje>.md` (top 20).
-- Uma vez por semana, rode também `insta.py desempenho 12` e anote 1 aprendizado em `REFERÊNCIAS/APRENDIZADOS.md`.
-- Sem a API: faça no máximo 3 buscas no Google pelo Chrome do usuário, filtradas para a "última semana", e use só o que tiver data visível de até 7 dias.
+- Uma vez por semana, rode também `insta.py desempenho 12` e anote 1 aprendizado em `REFERÊNCIAS/MELHORIA-CONTINUA.md`.
+- Sem a API: agente `garimpeiro` (Haiku) faz no máximo 3 buscas no Google pelo Chrome do usuário, filtradas para a "última semana", e devolve até 10 linhas (tema, data visível de até 7 dias, link). A pauta você escolhe.
+- Fatos do tema escolhido: agente `pesquisador` (Sonnet) → leia só o `PESQUISA.md`.
 - Nunca invente métrica, link ou data. Use 2 fontes para cada fato que for ao ar.
 
 ## 2. Pauta
@@ -34,7 +36,7 @@ python 00-SISTEMA/bin/aprovar.py status
 
 ## 3. Roteiro (regras validadas, sem exceção)
 - **Gancho** em até 3 s. Pode ser número, contraste ou dor. Não comece com "Eu".
-- Escreva 3 opções de gancho de `REFERÊNCIAS/GANCHOS.md` adaptadas ao tema, marque a recomendada e use-a (as outras vão no `ROTEIRO.md` e na aprovação do Telegram).
+- Escreva 3 opções de gancho de `REFERÊNCIAS/GANCHOS.md` adaptadas ao tema, marque a recomendada e use-a (as outras vão no `ROTEIRO.md`).
 - **2 pontos** no máximo. Uma ideia por cena ou por slide.
 - **Retenção** é o que o algoritmo mede (tempo assistido, envios por alcance, curtidas por alcance). Para isso:
   - dê o motivo para ficar até o fim já no início;
@@ -45,7 +47,7 @@ python 00-SISTEMA/bin/aprovar.py status
   - CTA de seguir @well.free;
   - **no máximo 5 hashtags**.
 - **Palavra de comentário** (1 palavra, MAIÚSCULA) só se existir mesmo o que entregar.
-- **Reel:** siga a skill `reel` (estrutura do `roteiro.json`, estilos Impacto ou Editorial, voz e âncoras).
+- **Reel:** siga a skill `quadro` (PADRÃO 01, voz Well).
 - **Carrossel:** de 7 a 10 slides em `carrossel.json`, com tipos capa, texto, lista, dado, imagem e cta. O slide 1 é o gancho, de 5 a 8 palavras. O último é o CTA (salvar, seguir, comentar).
 - **Porta de qualidade:** dê nota a si mesmo e só siga com **≥ 90/100**:
   - fontes e precisão: 30;
@@ -56,21 +58,19 @@ python 00-SISTEMA/bin/aprovar.py status
 
 ## 4. Produção (1 comando por formato; olhe só os mosaicos)
 - **Reel:**
-  1. `produzir.py novo <slug>`, depois escreva o `roteiro.json`.
-  2. `produzir.py rapido <slug>`, depois confira `previa/_MOSAICO.jpg`.
-  3. `produzir.py entrega <slug>`, depois confira a linha CHECAGEM e `_FINAL.jpg`.
+  1. `padrao01.py novo <slug>`, roteiro e montagem (skill `quadro`).
+  2. `padrao01.py voz <slug>` e `padrao01.py previa <slug>`, depois confira o mosaico.
+  3. `padrao01.py entrega <slug>`, depois confira a linha CHECAGEM e `_FINAL.jpg`.
 - **Carrossel:**
   1. `produzir.py carrossel-novo <slug>` cria `CARROSSEIS/<data>_<slug>/`. Escreva o `carrossel.json` e ponha as imagens em `assets/`.
   2. `produzir.py carrossel <slug>`, depois confira `CARROSSEIS/<data>_<slug>/_MOSAICO.jpg`. Os slides ficam em `slides/`.
 - Uma rodada de correção no máximo. Se ainda estiver ruim, simplifique o layout em vez de insistir.
-- Rode `eleven.py saldo`. Abaixo de 20%, mande `aprovar.py avisar "⚠️ ElevenLabs: X créditos"`.
+- Rode `eleven.py saldo`. Abaixo de 20%, avise no resumo da rodada.
 
-## 5. Aprovação e publicação
-- Escreva `legenda.txt` e `piloto.json` = `{"teste": true, "graduacao": "MANUAL"}`. Os valores de teste e graduação vêm do `nicho.json`.
-- `python 00-SISTEMA/bin/aprovar.py enviar <slug>` manda o vídeo ou os slides para o Telegram, com os botões.
-- **Encerre a rodada.** A publicação acontece sozinha no `vigiar` (agendado a cada 10 min) quando o usuário toca em ✅.
-- **Sem a API do Instagram** (`insta.py conferir` falha: falta `segredos/instagram.json`), o `vigiar` não publica sozinho. Caminho alternativo: depois do ✅, a sessão agenda pelo **MCP do Metricool** (`publicador`, item 1). Status 17/11: API **configurada e validada** (@well.free, token de página sem validade, `instagram_content_publish` ok); MCP do Metricool configurado, falta autenticar.
-- Nunca publique sem o ✅ do usuário. Nunca publique como Reel público se `publicar_como` for "teste".
+## 5. Entrega ao Hermes (aprovação e publicação são lá)
+- Legenda em `legenda.txt` ou `LEGENDA.md` (só texto, até 5 hashtags, sem fontes nem créditos). Vídeo de repositório: `link.txt` na pasta + "Comenta NOME que eu te envio o link no direct"; o `enviar.py` liga a resposta no Direct. Se ele avisar "PERGUNTE AO DONO" (sem link), registre no resumo da rodada.
+- `enviar.py reel <slug>` (Reel de TESTE) ou `enviar.py carrossel <slug>`. `--normal` e `--story` só se o usuário pedir. `--ensaio` confere sem enviar.
+- **Encerre a rodada.** O Hermes avisa no app, agenda e publica com o `ok` do dono. Nunca publique por `insta.py` o que está na fila.
 
 ## Economia de tokens
 - Leia só os resumos que os scripts imprimem e 1 imagem por etapa (os mosaicos).

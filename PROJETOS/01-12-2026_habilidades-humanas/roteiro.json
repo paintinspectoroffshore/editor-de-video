@@ -1,0 +1,1844 @@
+{
+ "titulo": "Habilidades humanas na era da IA",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.27,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 912,
+   "z": 1.05,
+   "r": -0.6
+  },
+  {
+   "t": 4.683,
+   "d": 0.9,
+   "x": 590,
+   "y": 1062,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 6.6,
+   "d": 0.6,
+   "x": 1650,
+   "y": 932,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 9.209,
+   "d": 0.8,
+   "x": 1650,
+   "y": 1062,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 10.954,
+   "d": 0.6,
+   "x": 2710,
+   "y": 952,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 12.042,
+   "d": 0.8,
+   "x": 2710,
+   "y": 1052,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 13.333,
+   "d": 0.6,
+   "x": 2710,
+   "y": 2077,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 16.616,
+   "d": 0.8,
+   "x": 2710,
+   "y": 2207,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 18.8,
+   "d": 0.6,
+   "x": 1650,
+   "y": 2077,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 21.049,
+   "d": 0.8,
+   "x": 1650,
+   "y": 2207,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 23.533,
+   "d": 0.6,
+   "x": 590,
+   "y": 2077,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 26.825,
+   "d": 0.8,
+   "x": 590,
+   "y": 2207,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 29.637,
+   "d": 0.6,
+   "x": 590,
+   "y": 3232,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 30.782,
+   "d": 0.7,
+   "x": 590,
+   "y": 3332,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 31.467,
+   "d": 0.6,
+   "x": 1650,
+   "y": 3222,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 35.334,
+   "d": 0.8,
+   "x": 1650,
+   "y": 3352,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 37.7,
+   "d": 0.5,
+   "x": 2710,
+   "y": 3222,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 39.95,
+   "d": 0.8,
+   "x": 2710,
+   "y": 3352,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 42.033,
+   "d": 0.6,
+   "x": 2710,
+   "y": 4367,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 45.571,
+   "d": 0.8,
+   "x": 2710,
+   "y": 4497,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 48.766,
+   "d": 0.5,
+   "x": 1650,
+   "y": 4367,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 51.129,
+   "d": 0.7,
+   "x": 1650,
+   "y": 4497,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 52.359,
+   "d": 0.5,
+   "x": 590,
+   "y": 4367,
+   "z": 1.02,
+   "r": 0.4
+  },
+  {
+   "t": 54.61,
+   "d": 0.7,
+   "x": 590,
+   "y": 4497,
+   "z": 1.02,
+   "r": -0.4
+  },
+  {
+   "t": 55.76649999999999,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 407,
+   "txt": "“parem de formar\n*radiologistas*”",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 360,
+   "y": 922,
+   "src": "hinton",
+   "w": 540,
+   "prop": 1.0459,
+   "px": 1070,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 875,
+   "y": 922,
+   "src": "i_raiox.jpg",
+   "w": 400,
+   "prop": 1.087,
+   "rot": 3,
+   "ima": "#2f62c9",
+   "leg": "o assunto",
+   "tl": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 2.325,
+   "x": 840,
+   "y": 1232,
+   "txt": "HOJE: NOBEL",
+   "tam": 50,
+   "rot": -5
+  },
+  {
+   "tipo": "impresso",
+   "t": -1,
+   "x": 350,
+   "y": 1387,
+   "src": "i_oraculo.jpg",
+   "w": 400,
+   "prop": 1.5,
+   "rot": -2,
+   "leg": "dramatização",
+   "tl": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 4.883,
+   "x": 840,
+   "y": 1302,
+   "valor": 5,
+   "suf": " anos",
+   "tam": 110,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "texto",
+   "t": 5.383,
+   "x": 860,
+   "y": 1417,
+   "txt": "(“talvez dez”,\ncompletou)",
+   "centro": true,
+   "tam": 48,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.6,
+   "x": 820,
+   "y": 1547,
+   "txt": "Hinton, 2016 · foto: Arthur Petron",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 6.72,
+   "x": 1650,
+   "y": 432,
+   "txt": "9 anos *depois*",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 6.9,
+   "x": 1560,
+   "y": 777,
+   "src": "p_tit.jpg",
+   "w": 740,
+   "prop": 2.84,
+   "rot": -1.5,
+   "ima": "#2f62c9",
+   "leg": "artigo da Medicina S/A, 23/05/2025",
+   "tl": 30
+  },
+  {
+   "tipo": "numero",
+   "t": 8.484,
+   "x": 1390,
+   "y": 1012,
+   "valor": 55,
+   "pre": "+",
+   "suf": "%",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 9.902,
+   "x": 1390,
+   "y": 1177,
+   "txt": "radiologistas",
+   "centro": true,
+   "tam": 64,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.1000000000000005,
+   "x": 1930,
+   "y": 1107,
+   "src": "i_hosp.jpg",
+   "w": 420,
+   "prop": 1.473,
+   "rot": 2,
+   "ima": "#d9321f",
+   "leg": "hospital (ilustração)",
+   "tl": 32
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.3,
+   "x": 1380,
+   "y": 1417,
+   "src": "i_mri.jpg",
+   "w": 400,
+   "prop": 1.5,
+   "rot": -2
+  },
+  {
+   "tipo": "cartao",
+   "t": 7.5,
+   "x": 1900,
+   "y": 1417,
+   "w": 480,
+   "pad": 26,
+   "tam": 46,
+   "titulo": "Mayo Clinic",
+   "ct": "azul",
+   "rot": 1.5,
+   "linhas": [
+    "2025: 400+",
+    "em 2016: menos"
+   ]
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.7,
+   "x": 1900,
+   "y": 1542,
+   "txt": "New York Times, maio/2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 10.954,
+   "x": 2710,
+   "y": 432,
+   "txt": "o *pior* conselho",
+   "centro": true,
+   "tam": 104,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.104000000000001,
+   "x": 2450,
+   "y": 862,
+   "src": "i_raiox3.jpg",
+   "w": 440,
+   "prop": 1.1514,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "profissão “extinta”",
+   "tl": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.254000000000001,
+   "x": 2970,
+   "y": 772,
+   "src": "i_lampada.jpg",
+   "w": 460,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "ideia de gênio",
+   "tl": 34
+  },
+  {
+   "tipo": "conversa",
+   "t": 11.204,
+   "x": 2945,
+   "y": 1242,
+   "nome": "Orientador",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "larga a radiologia",
+     "t": 11.554
+    },
+    {
+     "de": "eu",
+     "txt": "o senhor é gênio?",
+     "t": 12.254
+    }
+   ],
+   "w": 540
+  },
+  {
+   "tipo": "carimbo",
+   "t": 12.924,
+   "x": 2450,
+   "y": 1312,
+   "txt": "GÊNIO",
+   "tam": 88,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.554,
+   "x": 2480,
+   "y": 1522,
+   "txt": "dramatização · brincadeira nossa",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 13.453299999999999,
+   "x": 2710,
+   "y": 1577,
+   "txt": "ele *explicou*",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "cartao",
+   "t": 13.6833,
+   "x": 2480,
+   "y": 1912,
+   "w": 540,
+   "pad": 26,
+   "tam": 40,
+   "titulo": "Hinton, 2025",
+   "ct": "azul",
+   "rot": -1.5,
+   "linhas": [
+    "falava só da imagem",
+    "errou o prazo,",
+    "não a direção"
+   ]
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.133299999999998,
+   "x": 2720,
+   "y": 2162,
+   "src": "p_mayo.jpg",
+   "w": 900,
+   "prop": 12.9091,
+   "rot": 1
+  },
+  {
+   "tipo": "impresso",
+   "t": 13.8333,
+   "x": 3010,
+   "y": 1922,
+   "src": "i_olho.jpg",
+   "w": 320,
+   "prop": 1.024,
+   "rot": 3,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.716,
+   "x": 2710,
+   "y": 2247,
+   "txt": "radiologista *≠* olho",
+   "centro": true,
+   "tam": 88,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 14.3333,
+   "x": 2440,
+   "y": 2507,
+   "src": "i_mri.jpg",
+   "w": 430,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#2f62c9"
+  },
+  {
+   "tipo": "cartao",
+   "t": 17.844,
+   "x": 2960,
+   "y": 2482,
+   "w": 440,
+   "pad": 28,
+   "tam": 48,
+   "titulo": "crachá",
+   "ct": "vermelho",
+   "rot": 3,
+   "linhas": [
+    "nome: Olho",
+    "setor: Imagem"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 18.296,
+   "x": 2960,
+   "y": 2647,
+   "txt": "NÃO É ISSO",
+   "tam": 52,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.4333,
+   "x": 2580,
+   "y": 2687,
+   "txt": "New York Times, maio/2025 · crachá: dramatização",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 18.919999999999998,
+   "x": 1650,
+   "y": 1577,
+   "txt": "a máquina *não assina*",
+   "centro": true,
+   "tam": 88,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.099999999999998,
+   "x": 1420,
+   "y": 1902,
+   "src": "i_medico2.jpg",
+   "w": 500,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "junta o caso e conversa",
+   "tl": 34
+  },
+  {
+   "tipo": "impresso",
+   "t": 20.282,
+   "x": 1950,
+   "y": 1957,
+   "src": "i_balanca.jpg",
+   "w": 360,
+   "prop": 1.0773,
+   "rot": 3,
+   "leg": "decide",
+   "tl": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.4,
+   "x": 1450,
+   "y": 2407,
+   "src": "i_caneta.jpg",
+   "w": 540,
+   "prop": 1.3333,
+   "rot": 1.5,
+   "ima": "#d9321f",
+   "leg": "assina embaixo",
+   "tl": 38
+  },
+  {
+   "tipo": "cartao",
+   "t": 21.678,
+   "x": 1955,
+   "y": 2367,
+   "w": 400,
+   "pad": 28,
+   "tam": 44,
+   "titulo": "laudo",
+   "ct": "azul",
+   "rot": 2,
+   "linhas": [
+    "médico: ok",
+    "máquina: ___"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 23.165,
+   "x": 1950,
+   "y": 2587,
+   "txt": "NADA",
+   "tam": 100,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.7,
+   "x": 1290,
+   "y": 2677,
+   "txt": "ilustração",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 23.653299999999998,
+   "x": 590,
+   "y": 1577,
+   "txt": "o que é *essencial*?",
+   "centro": true,
+   "tam": 92,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 23.833299999999998,
+   "x": 390,
+   "y": 1952,
+   "src": "i_reuniao.jpg",
+   "w": 570,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "o que as empresas pedem",
+   "tl": 34
+  },
+  {
+   "tipo": "cartao",
+   "t": 24.033299999999997,
+   "x": 920,
+   "y": 1957,
+   "w": 340,
+   "pad": 24,
+   "tam": 42,
+   "titulo": "pesquisa",
+   "ct": "azul",
+   "rot": 3,
+   "linhas": [
+    "+ de 1.000",
+    "empresas",
+    "55 economias"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "t": 26.825,
+   "x": 400,
+   "y": 2287,
+   "txt": "*1º* pensamento\nanalítico",
+   "centro": true,
+   "tam": 76,
+   "vel": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 28.563,
+   "x": 900,
+   "y": 2287,
+   "valor": 7,
+   "suf": " em 10",
+   "tam": 110,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.1333,
+   "x": 110,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.1833,
+   "x": 208,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.2333,
+   "x": 306,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.283299999999997,
+   "x": 404,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.333299999999998,
+   "x": 502,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.3833,
+   "x": 600,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.4333,
+   "x": 698,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.4833,
+   "x": 796,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.533299999999997,
+   "x": 894,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 24.583299999999998,
+   "x": 992,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.663,
+   "x": 110,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.723,
+   "x": 208,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.783,
+   "x": 306,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.843,
+   "x": 404,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.903,
+   "x": 502,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 28.963,
+   "x": 600,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "caixa",
+   "t": 29.023,
+   "x": 698,
+   "y": 2482,
+   "w": 76,
+   "h": 120,
+   "lw": 7,
+   "hach": "#e08a7d",
+   "d": 0.2
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.533299999999997,
+   "x": 590,
+   "y": 2682,
+   "txt": "69% · Fórum Econômico Mundial, Futuro dos Empregos 2025",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 29.637,
+   "x": 590,
+   "y": 2722,
+   "txt": "desconfie da *bonita*",
+   "centro": true,
+   "tam": 92,
+   "vel": 44
+  },
+  {
+   "tipo": "gif",
+   "t": 29.737000000000002,
+   "x": 320,
+   "y": 3122,
+   "src": "190_rindo_homem_fazendo_bico",
+   "w": 460,
+   "gw": 324,
+   "gh": 324,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "bonita demais..."
+  },
+  {
+   "tipo": "impresso",
+   "t": 29.837,
+   "x": 860,
+   "y": 3072,
+   "src": "i_lampada.jpg",
+   "w": 460,
+   "prop": 1.3333,
+   "rot": 2,
+   "leg": "brilha muito",
+   "tl": 36
+  },
+  {
+   "tipo": "conversa",
+   "t": 29.787,
+   "x": 770,
+   "y": 3582,
+   "nome": "Robô",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "confia, é assim mesmo",
+     "t": 30.137
+    },
+    {
+     "de": "eu",
+     "txt": "e a fonte?",
+     "t": 30.737
+    }
+   ],
+   "w": 600
+  },
+  {
+   "tipo": "texto",
+   "t": 30.237000000000002,
+   "x": 270,
+   "y": 3582,
+   "txt": "*duvidar*\né serviço",
+   "centro": true,
+   "tam": 76,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.237000000000002,
+   "x": 270,
+   "y": 3802,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 31.586599999999997,
+   "x": 1650,
+   "y": 2722,
+   "txt": "*2º* resiliência",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "foto",
+   "t": 31.766599999999997,
+   "x": 1340,
+   "y": 3112,
+   "src": "mola",
+   "w": 330,
+   "prop": 0.7624,
+   "px": 385,
+   "rot": 12
+  },
+  {
+   "tipo": "numero",
+   "t": 33.791,
+   "x": 1850,
+   "y": 2912,
+   "valor": 67,
+   "suf": "%",
+   "tam": 160,
+   "cor": "vermelho",
+   "d": 0.35
+  },
+  {
+   "tipo": "texto",
+   "t": 32.688,
+   "x": 1840,
+   "y": 3097,
+   "txt": "e *flexibilidade*",
+   "centro": true,
+   "tam": 80,
+   "vel": 40
+  },
+  {
+   "tipo": "impresso",
+   "t": 32.066599999999994,
+   "x": 1430,
+   "y": 3522,
+   "src": "i_pcv1.jpg",
+   "w": 520,
+   "prop": 1.5242,
+   "rot": -2,
+   "ima": "#d9321f",
+   "leg": "sistema, sexta, 17h59",
+   "tl": 36
+  },
+  {
+   "tipo": "impresso",
+   "t": 36.158,
+   "x": 1930,
+   "y": 3412,
+   "src": "i_rede.jpg",
+   "w": 430,
+   "prop": 1.5,
+   "rot": 2,
+   "ima": "#2f62c9",
+   "leg": "você",
+   "tl": 44
+  },
+  {
+   "tipo": "gif",
+   "t": 36.994,
+   "x": 1940,
+   "y": 3712,
+   "src": "230_trabalho_boneco_sinal_de_ok",
+   "w": 270,
+   "gw": 348,
+   "gh": 348,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "carimbo",
+   "t": 35.912,
+   "x": 1430,
+   "y": 3452,
+   "txt": "CAIU",
+   "tam": 84,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 32.3666,
+   "x": 1500,
+   "y": 3837,
+   "txt": "Fórum Econômico Mundial, 2025 · cena ilustrativa",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 37.8199,
+   "x": 2710,
+   "y": 2722,
+   "txt": "*3º* liderança",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 37.94989999999999,
+   "x": 2460,
+   "y": 3082,
+   "src": "i_lider.jpg",
+   "w": 460,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "reger gente",
+   "tl": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 38.511,
+   "x": 2990,
+   "y": 3042,
+   "valor": 61,
+   "suf": "%",
+   "tam": 190,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "impresso",
+   "t": 38.19989999999999,
+   "x": 2450,
+   "y": 3547,
+   "src": "i_louca.jpg",
+   "w": 420,
+   "prop": 1.3333,
+   "rot": 2,
+   "ima": "#d9321f",
+   "leg": "louça, 3º dia",
+   "tl": 36
+  },
+  {
+   "tipo": "conversa",
+   "t": 38.4999,
+   "x": 2960,
+   "y": 3422,
+   "nome": "Filho",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "lava a louça?",
+     "t": 39.95
+    },
+    {
+     "de": "ele",
+     "txt": "já vou",
+     "t": 40.806
+    }
+   ],
+   "w": 500
+  },
+  {
+   "tipo": "gif",
+   "t": 41.072,
+   "x": 2950,
+   "y": 3732,
+   "src": "014_reacao_moca_olhando_de_lado",
+   "w": 420,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.59989999999999,
+   "x": 2540,
+   "y": 3827,
+   "txt": "Fórum Econômico Mundial, 2025 · dramatização",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 42.1532,
+   "x": 2710,
+   "y": 3867,
+   "txt": "*4º* criatividade",
+   "centro": true,
+   "tam": 110,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 42.3332,
+   "x": 2460,
+   "y": 4232,
+   "src": "i_ideias1.jpg",
+   "w": 490,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "ideias da máquina",
+   "tl": 36
+  },
+  {
+   "tipo": "numero",
+   "t": 42.941,
+   "x": 3000,
+   "y": 4107,
+   "valor": 57,
+   "suf": "%",
+   "tam": 180,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "numero",
+   "t": 44.924,
+   "x": 2990,
+   "y": 4307,
+   "valor": 1000,
+   "suf": " ideias",
+   "tam": 66,
+   "d": 0.3
+  },
+  {
+   "tipo": "foto",
+   "t": 42.633199999999995,
+   "x": 2440,
+   "y": 4687,
+   "src": "lixeira",
+   "w": 480,
+   "prop": 1.6476,
+   "px": 893,
+   "rot": -6
+  },
+  {
+   "tipo": "foto",
+   "t": 47.051,
+   "x": 2820,
+   "y": 4807,
+   "src": "lixeira",
+   "w": 340,
+   "prop": 1.6476,
+   "px": 893,
+   "rot": 40
+  },
+  {
+   "tipo": "numero",
+   "t": 47.051,
+   "x": 3000,
+   "y": 4437,
+   "valor": 999,
+   "tam": 180,
+   "cor": "vermelho",
+   "d": 0.3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 48.279,
+   "x": 2990,
+   "y": 4667,
+   "txt": "PRO LIXO",
+   "tam": 60,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 48.529,
+   "x": 2440,
+   "y": 4857,
+   "txt": "sobra *1*",
+   "centro": true,
+   "tam": 88,
+   "vel": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.93319999999999,
+   "x": 2710,
+   "y": 4982,
+   "txt": "Fórum Econômico Mundial, 2025 · “mil ideias” é ilustração",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 48.8865,
+   "x": 1650,
+   "y": 3867,
+   "txt": "treine *4 verbos*",
+   "centro": true,
+   "tam": 112,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 49.01649999999999,
+   "x": 1385,
+   "y": 4187,
+   "src": "i_pcv.jpg",
+   "w": 430,
+   "prop": 1.3333,
+   "rot": -2,
+   "ima": "#2f62c9"
+  },
+  {
+   "tipo": "impresso",
+   "t": 49.116499999999995,
+   "x": 1915,
+   "y": 4187,
+   "src": "i_camaleao1.jpg",
+   "w": 320,
+   "prop": 1.0,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 49.216499999999996,
+   "x": 1385,
+   "y": 4697,
+   "src": "i_conversa.jpg",
+   "w": 420,
+   "prop": 1.2353,
+   "rot": 2,
+   "ima": "#d9321f"
+  },
+  {
+   "tipo": "impresso",
+   "t": 49.3165,
+   "x": 1915,
+   "y": 4692,
+   "src": "i_escolher.jpg",
+   "w": 440,
+   "prop": 1.5,
+   "rot": -2,
+   "ima": "#2f62c9"
+  },
+  {
+   "tipo": "texto",
+   "t": 50.004,
+   "x": 1385,
+   "y": 4377,
+   "txt": "*duvidar*",
+   "centro": true,
+   "tam": 76,
+   "vel": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 50.715,
+   "x": 1915,
+   "y": 4377,
+   "txt": "*adaptar*",
+   "centro": true,
+   "tam": 76,
+   "vel": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 51.279,
+   "x": 1385,
+   "y": 4902,
+   "txt": "*convencer*",
+   "centro": true,
+   "tam": 76,
+   "vel": 50
+  },
+  {
+   "tipo": "texto",
+   "t": 52.004,
+   "x": 1915,
+   "y": 4877,
+   "txt": "*escolher*",
+   "centro": true,
+   "tam": 76,
+   "vel": 50
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 49.66649999999999,
+   "x": 1650,
+   "y": 5007,
+   "txt": "sugestão nossa",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 52.359,
+   "x": 590,
+   "y": 3867,
+   "txt": "lençol de *elástico*",
+   "centro": true,
+   "tam": 92,
+   "vel": 44
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.479,
+   "x": 330,
+   "y": 4257,
+   "src": "i_cama1.jpg",
+   "w": 350,
+   "prop": 0.75,
+   "rot": -2,
+   "ima": "#2f62c9",
+   "leg": "antes",
+   "tl": 42
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.609,
+   "x": 840,
+   "y": 4247,
+   "src": "i_lencol2.jpg",
+   "w": 500,
+   "prop": 1.5,
+   "rot": 2,
+   "ima": "#d9321f",
+   "leg": "“dobrado”",
+   "tl": 42
+  },
+  {
+   "tipo": "gif",
+   "t": 53.745,
+   "x": 820,
+   "y": 4647,
+   "src": "208_confuso_homem_e_formulas",
+   "w": 500,
+   "gw": 254,
+   "gh": 182,
+   "prop": 1.3956,
+   "n": 29,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "cadê a ponta?"
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.859,
+   "x": 320,
+   "y": 4777,
+   "src": "i_medico2.jpg",
+   "w": 440,
+   "prop": 1.5,
+   "rot": 2,
+   "leg": "nem com junta médica",
+   "tl": 32
+  },
+  {
+   "tipo": "carimbo",
+   "t": 55.03,
+   "x": 810,
+   "y": 4897,
+   "txt": "NEM HUMANO",
+   "tam": 68,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 52.959,
+   "x": 850,
+   "y": 5002,
+   "txt": "dramatização",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 55.866499999999995,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "duvidar, adaptar, *convencer, escolher*",
+   "centro": true,
+   "tam": 105,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Em 2016, Geoffrey Hinton, hoje prêmio Nobel, disse pra parar de formar radiologistas. Em cinco anos a máquina faria melhor.",
+   "blocos": [],
+   "duracao": 6.7
+  },
+  {
+   "fala": "Nove anos depois, a Mayo Clinic tinha 55 por cento mais radiologistas. Foi o pior conselho de carreira dado por um gênio.",
+   "blocos": [],
+   "duracao": 6.7333
+  },
+  {
+   "fala": "Ele já explicou que falava só de analisar imagem. E aí está a lição: radiologista não é um olho de crachá.",
+   "blocos": [],
+   "duracao": 5.4667
+  },
+  {
+   "fala": "Ele junta o caso, conversa, decide e assina embaixo. A máquina não assina nada.",
+   "blocos": [],
+   "duracao": 4.7333
+  },
+  {
+   "fala": "O Fórum Econômico Mundial perguntou às empresas o que é essencial. Em primeiro, pensamento analítico: 7 em cada 10. É desconfiar de resposta bonita.",
+   "blocos": [],
+   "duracao": 7.9333
+  },
+  {
+   "fala": "Depois, resiliência e flexibilidade, 67 por cento. O sistema cai na sexta, e você não cai junto.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "Liderança, 61. Porque nenhum robô convenceu um adolescente a lavar a louça.",
+   "blocos": [],
+   "duracao": 4.3333
+  },
+  {
+   "fala": "E criatividade, 57. A máquina te dá mil ideias. Alguém precisa ter coragem de jogar 999 fora.",
+   "blocos": [],
+   "duracao": 6.7333
+  },
+  {
+   "fala": "Treina quatro verbos: duvidar, adaptar, convencer e escolher. Dobrar lençol de elástico pode deixar, isso nem humano sabe.",
+   "blocos": [],
+   "duracao": 7.0
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.8
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 2.405,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": -0.78,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 0.82,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.12,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.32,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.52,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 7.92,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 11.324,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.474,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.424,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 11.554,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 12.254,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 13.004,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 11.774,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.353,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 14.053,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 14.553,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 18.376,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 14.653,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.32,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.502,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 19.62,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.245,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 19.92,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.053,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 24.753,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.937,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 30.057,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.007,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 30.137,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.737,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 30.457,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 31.987,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 32.287,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 36.378,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 37.194,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 35.992,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 32.587,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.17,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 38.42,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 38.72,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.95,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 40.806,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.272,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 38.82,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.553,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 47.271,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 48.359,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 43.153,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 49.236,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 49.336,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 49.436,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 49.536,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 49.886,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 52.699,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 52.829,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 53.945,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 53.079,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 55.11,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 53.179,
+   "arq": "tick.wav",
+   "vol": 0.12
+  }
+ ],
+ "cta": 59.295,
+ "sfx": "assets/sfx.flac"
+}

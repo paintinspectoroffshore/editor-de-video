@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "xgo-studio",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["FERRAMENTAS/Studio/01-servidor/servidor.py", "--sem-abrir"],
+      "port": 4340
+    }
+  ]
+}

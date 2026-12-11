@@ -1,0 +1,2208 @@
+{
+ "titulo": "O mercado da atenção: o produto é o seu dia",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.27,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "HBO": "agá bê ó"
+ },
+ "destaques": [
+  "Netflix",
+  "travesseiro",
+  "sono",
+  "internet",
+  "dias",
+  "graça",
+  "anúncio",
+  "Google",
+  "gatinho",
+  "atenção",
+  "rolagem",
+  "infinita",
+  "arrependeu",
+  "segundos",
+  "família",
+  "Europa",
+  "produto",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 390,
+   "y": 692,
+   "z": 1.3,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 0.3,
+   "d": 0.22,
+   "x": 590,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 1.295,
+   "d": 0.25,
+   "x": 440,
+   "y": 992,
+   "z": 1.12,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 2.198,
+   "d": 0.25,
+   "x": 590,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 4.033,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 6.326,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 8.331,
+   "d": 0.3,
+   "x": 1770,
+   "y": 1192,
+   "z": 1.14,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 9.8,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 12.782,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.6,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 18.124,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 21.567,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 24.459,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 26.067,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 30.865,
+   "d": 0.85,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 33.133,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 35.527,
+   "d": 0.85,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 38.367,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 41.284,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 43.421,
+   "d": 0.3,
+   "x": 1830,
+   "y": 3462,
+   "z": 1.15,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 44.133,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 46.486,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 48.267,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 52.174,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 54.8,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 57.391,
+   "d": 0.85,
+   "x": 1650,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 59.436,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 4.133,
+   "d": 0.3,
+   "x": 1052,
+   "y": 600,
+   "pts": [
+    [
+     1052,
+     600
+    ],
+    [
+     1153,
+     560
+    ]
+   ],
+   "L": 109,
+   "lw": 4,
+   "acende": 60.336,
+   "da": 0.052
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.566,
+   "d": 0.434,
+   "x": 1607,
+   "y": 934,
+   "pts": [
+    [
+     1607,
+     934
+    ],
+    [
+     1834,
+     1040
+    ],
+    [
+     1944,
+     1091
+    ],
+    [
+     2012,
+     1124
+    ],
+    [
+     2064,
+     1149
+    ],
+    [
+     2099,
+     1166
+    ],
+    [
+     2127,
+     1180
+    ],
+    [
+     2146,
+     1191
+    ],
+    [
+     2158,
+     1198
+    ],
+    [
+     2162,
+     1202
+    ],
+    [
+     2166,
+     1213
+    ],
+    [
+     2170,
+     1231
+    ],
+    [
+     2173,
+     1256
+    ],
+    [
+     2177,
+     1289
+    ],
+    [
+     2182,
+     1336
+    ],
+    [
+     2187,
+     1399
+    ],
+    [
+     2194,
+     1499
+    ],
+    [
+     2208,
+     1706
+    ]
+   ],
+   "L": 1128,
+   "lw": 4,
+   "acende": 60.388,
+   "da": 0.536
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.667,
+   "d": 0.3,
+   "x": 2208,
+   "y": 1785,
+   "pts": [
+    [
+     2208,
+     1785
+    ],
+    [
+     1696,
+     1785
+    ]
+   ],
+   "L": 512,
+   "lw": 4,
+   "acende": 60.923,
+   "da": 0.243
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.167,
+   "d": 0.3,
+   "x": 1164,
+   "y": 1785,
+   "pts": [
+    [
+     1164,
+     1785
+    ],
+    [
+     472,
+     1755
+    ]
+   ],
+   "L": 693,
+   "lw": 4,
+   "acende": 61.167,
+   "da": 0.329
+  },
+  {
+   "tipo": "trilho",
+   "t": 33.233,
+   "d": 0.3,
+   "x": 108,
+   "y": 2212,
+   "pts": [
+    [
+     108,
+     2212
+    ],
+    [
+     81,
+     2234
+    ],
+    [
+     69,
+     2253
+    ],
+    [
+     62,
+     2276
+    ],
+    [
+     58,
+     2305
+    ],
+    [
+     56,
+     2340
+    ],
+    [
+     55,
+     2382
+    ],
+    [
+     56,
+     2432
+    ],
+    [
+     58,
+     2488
+    ],
+    [
+     62,
+     2552
+    ],
+    [
+     66,
+     2609
+    ],
+    [
+     70,
+     2659
+    ],
+    [
+     74,
+     2701
+    ],
+    [
+     79,
+     2737
+    ],
+    [
+     84,
+     2767
+    ],
+    [
+     91,
+     2791
+    ],
+    [
+     100,
+     2813
+    ],
+    [
+     118,
+     2840
+    ]
+   ],
+   "L": 671,
+   "lw": 4,
+   "acende": 61.496,
+   "da": 0.319
+  },
+  {
+   "tipo": "trilho",
+   "t": 43.911,
+   "d": 0.622,
+   "x": 602,
+   "y": 3184,
+   "pts": [
+    [
+     602,
+     3184
+    ],
+    [
+     823,
+     3201
+    ],
+    [
+     946,
+     3210
+    ],
+    [
+     1045,
+     3215
+    ],
+    [
+     1146,
+     3219
+    ],
+    [
+     1247,
+     3221
+    ],
+    [
+     1374,
+     3223
+    ],
+    [
+     1527,
+     3224
+    ],
+    [
+     1757,
+     3225
+    ],
+    [
+     2218,
+     3225
+    ]
+   ],
+   "L": 1618,
+   "lw": 4,
+   "acende": 61.814,
+   "da": 0.768
+  },
+  {
+   "tipo": "trilho",
+   "t": 48.367,
+   "d": 0.3,
+   "x": 2218,
+   "y": 3242,
+   "pts": [
+    [
+     2218,
+     3242
+    ],
+    [
+     2213,
+     3260
+    ],
+    [
+     2210,
+     3280
+    ],
+    [
+     2208,
+     3307
+    ],
+    [
+     2207,
+     3344
+    ],
+    [
+     2207,
+     3390
+    ],
+    [
+     2206,
+     3458
+    ],
+    [
+     2206,
+     3546
+    ],
+    [
+     2207,
+     3689
+    ],
+    [
+     2208,
+     3984
+    ]
+   ],
+   "L": 744,
+   "lw": 4,
+   "acende": 62.583,
+   "da": 0.353
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "seu *SONO* à venda",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.12,
+   "x": 800,
+   "y": 932,
+   "src": "travesseiro.jpg",
+   "w": 480,
+   "prop": 0.75,
+   "seed": 4,
+   "ret": true,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 0.3,
+   "x": 290,
+   "y": 632,
+   "txt": "NETFLIX\n*vs*",
+   "centro": true,
+   "tam": 84
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.278,
+   "x": 310,
+   "y": 822,
+   "txt": "CONCORRENTE",
+   "tam": 50,
+   "rot": -9
+  },
+  {
+   "tipo": "texto",
+   "t": 1.395,
+   "x": 290,
+   "y": 1012,
+   "txt": "HBO",
+   "centro": true,
+   "tam": 96
+  },
+  {
+   "tipo": "xis",
+   "t": 1.845,
+   "x": 290,
+   "y": 1012,
+   "s": 170
+  },
+  {
+   "tipo": "linha",
+   "t": 2.098,
+   "x": 290,
+   "y": 1112,
+   "pts": [
+    [
+     290,
+     1112
+    ],
+    [
+     340,
+     1252
+    ],
+    [
+     530,
+     1242
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 2.448,
+   "x": 340,
+   "y": 1362,
+   "txt": "o *travesseiro*",
+   "centro": true,
+   "tam": 66
+  },
+  {
+   "tipo": "elipse",
+   "t": 2.698,
+   "x": 800,
+   "y": 952,
+   "rx": 260,
+   "ry": 170,
+   "cor": "vermelho",
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.193,
+   "x": 790,
+   "y": 1442,
+   "txt": "SALVA ESSA",
+   "tam": 52,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 4.0832999999999995,
+   "x": 1650,
+   "y": 432,
+   "txt": "o *chefe* disse",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": 4.383299999999999,
+   "x": 1380,
+   "y": 747,
+   "src": "hastings",
+   "w": 430,
+   "prop": 1.2291,
+   "px": 1100,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 5.534,
+   "x": 1910,
+   "y": 722,
+   "src": "p_olhar_t.jpg",
+   "w": 480,
+   "prop": 2.0499,
+   "rot": 3
+  },
+  {
+   "tipo": "linha",
+   "t": 6.226,
+   "x": 1380,
+   "y": 952,
+   "pts": [
+    [
+     1380,
+     952
+    ],
+    [
+     1370,
+     1032
+    ],
+    [
+     1410,
+     1082
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 6.526,
+   "x": 1470,
+   "y": 1182,
+   "w": 600,
+   "pad": 26,
+   "tam": 40,
+   "titulo": "Reed Hastings, 2017",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "“estamos competindo",
+    "com o sono”"
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "t": 7.437,
+   "x": 1470,
+   "y": 1212,
+   "rx": 330,
+   "ry": 130,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35
+  },
+  {
+   "tipo": "gif",
+   "t": 8.608,
+   "x": 1950,
+   "y": 1322,
+   "src": "047_bicho_gato_no_chapeu",
+   "w": 300,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "o sono: oi?"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.167,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Olhar Digital e CNBC · abril de 2017",
+   "tam": 28
+  },
+  {
+   "tipo": "carimbo",
+   "t": 7.887,
+   "x": 2040,
+   "y": 912,
+   "txt": "2017",
+   "tam": 60,
+   "rot": 9
+  },
+  {
+   "tipo": "texto",
+   "t": 9.850000000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "9h13 *por dia*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "impresso",
+   "t": 10.15,
+   "x": 2710,
+   "y": 757,
+   "src": "celular_cama.jpg",
+   "w": 660,
+   "prop": 1.7778,
+   "rot": -2
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.763,
+   "x": 2420,
+   "y": 552,
+   "txt": "BRASILEIRO",
+   "tam": 44,
+   "rot": -8
+  },
+  {
+   "tipo": "linha",
+   "t": 12.682,
+   "x": 2330,
+   "y": 952,
+   "pts": [
+    [
+     2330,
+     952
+    ],
+    [
+     2310,
+     1042
+    ],
+    [
+     2380,
+     1102
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 13.132,
+   "x": 2550,
+   "y": 1132,
+   "txt": "*140* dias",
+   "centro": true,
+   "tam": 120
+  },
+  {
+   "tipo": "cota",
+   "t": 14.09,
+   "x": 2280,
+   "y": 1252,
+   "x2": 2820,
+   "y2": 1252,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 14.29,
+   "x": 2550,
+   "y": 1347,
+   "txt": "por ano (conta nossa)",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "recorte",
+   "t": 14.518,
+   "x": 3010,
+   "y": 1182,
+   "src": "praia.jpg",
+   "w": 340,
+   "prop": 1.5453,
+   "seed": 29,
+   "ret": true,
+   "rot": 4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 15.154,
+   "x": 3000,
+   "y": 1372,
+   "txt": "SEM PRAIA",
+   "tam": 50,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.246,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Bain Consumer Pulse, jan/2025 · internet em todas as telas",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 15.650000000000002,
+   "x": 2710,
+   "y": 1577,
+   "txt": "de graça? *quem paga?*",
+   "centro": true,
+   "tam": 86
+  },
+  {
+   "tipo": "foto",
+   "t": 15.950000000000001,
+   "x": 2430,
+   "y": 1907,
+   "src": "zuck",
+   "w": 420,
+   "prop": 1.1111,
+   "px": 1100,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 17.889,
+   "x": 2660,
+   "y": 1877,
+   "pts": [
+    [
+     2660,
+     1877
+    ],
+    [
+     2750,
+     1837
+    ],
+    [
+     2830,
+     1867
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "foto",
+   "t": 17.989,
+   "x": 3010,
+   "y": 1897,
+   "src": "dinheiro",
+   "w": 400,
+   "prop": 1.5048,
+   "px": 1100,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 18.474,
+   "x": 2710,
+   "y": 2242,
+   "txt": "*US$ 196 bi*",
+   "centro": true,
+   "tam": 130
+  },
+  {
+   "tipo": "cota",
+   "t": 19.936,
+   "x": 2330,
+   "y": 2377,
+   "x2": 3090,
+   "y2": 2377,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 20.561,
+   "x": 2710,
+   "y": 2482,
+   "txt": "só com anúncio, em 2025",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.961,
+   "x": 2910,
+   "y": 2592,
+   "txt": "97% DE TUDO",
+   "tam": 52,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.089,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Meta, relatório anual 2025 (US$ 196,2 bi de US$ 201 bi)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 21.6167,
+   "x": 1650,
+   "y": 1577,
+   "txt": "e o *Google*?",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "texto",
+   "t": 21.916700000000002,
+   "x": 1430,
+   "y": 1797,
+   "txt": "quase\n*US$ 300 bi*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "elipse",
+   "t": 22.979,
+   "x": 1430,
+   "y": 1847,
+   "rx": 300,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "linha",
+   "t": 23.814,
+   "x": 1740,
+   "y": 1877,
+   "pts": [
+    [
+     1740,
+     1877
+    ],
+    [
+     1880,
+     1917
+    ],
+    [
+     1920,
+     2007
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 24.659,
+   "x": 1480,
+   "y": 2197,
+   "src": "gatinho.jpg",
+   "w": 560,
+   "prop": 1.4953,
+   "seed": 45,
+   "ret": true,
+   "rot": -3
+  },
+  {
+   "tipo": "gif",
+   "t": 25.295,
+   "x": 1970,
+   "y": 2397,
+   "src": "171_inteligente_cerebro_carregando",
+   "w": 330,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 6,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false,
+   "base": "só mais um vídeo"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.695,
+   "x": 1430,
+   "y": 2517,
+   "txt": "TE SEGURA",
+   "tam": 54,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.693,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Google 2025: US$ 294,7 bi em anúncios (Statista)",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 26.1167,
+   "x": 590,
+   "y": 1577,
+   "txt": "ele *avisou* em 1971",
+   "centro": true,
+   "tam": 92
+  },
+  {
+   "tipo": "recorte",
+   "t": 26.416700000000002,
+   "x": 290,
+   "y": 1937,
+   "src": "simon.jpg",
+   "w": 340,
+   "prop": 0.6464,
+   "seed": 50,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 28.758,
+   "x": 490,
+   "y": 1857,
+   "pts": [
+    [
+     490,
+     1857
+    ],
+    [
+     570,
+     1837
+    ],
+    [
+     630,
+     1867
+    ]
+   ],
+   "cor": "azul",
+   "lw": 6,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 28.958,
+   "x": 840,
+   "y": 1917,
+   "w": 520,
+   "pad": 26,
+   "tam": 38,
+   "titulo": "Herbert Simon",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "“a riqueza de informação",
+    "cria pobreza",
+    "de atenção”"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 31.115,
+   "x": 360,
+   "y": 2277,
+   "txt": "NOBEL 1978",
+   "tam": 56,
+   "rot": -9
+  },
+  {
+   "tipo": "texto",
+   "t": 31.592,
+   "x": 330,
+   "y": 2467,
+   "txt": "a gente:",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "gif",
+   "t": 31.887,
+   "x": 810,
+   "y": 2407,
+   "src": "044_danca_breakdance",
+   "w": 340,
+   "gw": 253,
+   "gh": 142,
+   "prop": 1.7817,
+   "n": 34,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "dedão atlético"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 28.272,
+   "x": 590,
+   "y": 2697,
+   "txt": "ensaio de 1971 · Meio & Mensagem, TechRadar",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 33.1834,
+   "x": 590,
+   "y": 2722,
+   "txt": "rolagem *infinita*",
+   "centro": true,
+   "tam": 104
+  },
+  {
+   "tipo": "recorte",
+   "t": 33.4834,
+   "x": 360,
+   "y": 3012,
+   "src": "raskin.jpg",
+   "w": 460,
+   "prop": 1.4388,
+   "seed": 58,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 33.316,
+   "x": 360,
+   "y": 3202,
+   "txt": "Aza Raskin",
+   "centro": true,
+   "tam": 50
+  },
+  {
+   "tipo": "linha",
+   "t": 33.972,
+   "x": 890,
+   "y": 2862,
+   "pts": [
+    [
+     890,
+     2862
+    ],
+    [
+     890,
+     2972
+    ]
+   ],
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.2,
+   "seta": true
+  },
+  {
+   "tipo": "linha",
+   "t": 34.122,
+   "x": 890,
+   "y": 3012,
+   "pts": [
+    [
+     890,
+     3012
+    ],
+    [
+     890,
+     3122
+    ]
+   ],
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.2,
+   "seta": true
+  },
+  {
+   "tipo": "linha",
+   "t": 34.272,
+   "x": 890,
+   "y": 3162,
+   "pts": [
+    [
+     890,
+     3162
+    ],
+    [
+     890,
+     3272
+    ]
+   ],
+   "cor": "azul",
+   "lw": 8,
+   "d": 0.2,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 34.45,
+   "x": 1020,
+   "y": 3012,
+   "txt": "∞",
+   "centro": true,
+   "tam": 130,
+   "cor": "azul"
+  },
+  {
+   "tipo": "cartao",
+   "t": 35.727,
+   "x": 490,
+   "y": 3432,
+   "w": 660,
+   "pad": 26,
+   "tam": 40,
+   "titulo": "o próprio inventor, 2018",
+   "ct": "vermelho",
+   "rot": -1,
+   "linhas": [
+    "é como espalhar “cocaína",
+    "comportamental” na tela"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 37.603,
+   "x": 690,
+   "y": 3682,
+   "txt": "SE ARREPENDEU",
+   "tam": 62,
+   "rot": -8
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.889,
+   "x": 590,
+   "y": 3842,
+   "txt": "BBC, via Oficina da Net · 2018",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 38.4167,
+   "x": 1650,
+   "y": 2722,
+   "txt": "atenção *encolhendo*",
+   "centro": true,
+   "tam": 98
+  },
+  {
+   "tipo": "impresso",
+   "t": 38.7167,
+   "x": 1650,
+   "y": 2992,
+   "src": "p_gloria_t.jpg",
+   "w": 640,
+   "prop": 2.4626,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 41.484,
+   "x": 1360,
+   "y": 3332,
+   "txt": "2 min 30",
+   "centro": true,
+   "tam": 80,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 41.884,
+   "x": 1360,
+   "y": 3497,
+   "txt": "em 2004",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "linha",
+   "t": 42.365,
+   "x": 1570,
+   "y": 3372,
+   "pts": [
+    [
+     1570,
+     3372
+    ],
+    [
+     1680,
+     3382
+    ],
+    [
+     1760,
+     3412
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 42.615,
+   "x": 1940,
+   "y": 3412,
+   "txt": "*47 s*",
+   "centro": true,
+   "tam": 170
+  },
+  {
+   "tipo": "elipse",
+   "t": 43.421,
+   "x": 1940,
+   "y": 3432,
+   "rx": 220,
+   "ry": 120,
+   "cor": "vermelho",
+   "lw": 8,
+   "d": 0.4
+  },
+  {
+   "tipo": "cota",
+   "t": 43.521,
+   "x": 1220,
+   "y": 3592,
+   "x2": 2080,
+   "y2": 3592,
+   "ext": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 43.621,
+   "x": 1650,
+   "y": 3702,
+   "txt": "atenção numa mesma tela",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.997,
+   "x": 1650,
+   "y": 3842,
+   "txt": "Gloria Mark, UC Irvine · média 2016–2020 · CNN Brasil",
+   "tam": 26
+  },
+  {
+   "tipo": "carimbo",
+   "t": 43.671,
+   "x": 1450,
+   "y": 3432,
+   "txt": "MENOS DE 1 MIN",
+   "tam": 44,
+   "rot": -7
+  },
+  {
+   "tipo": "texto",
+   "t": 44.1834,
+   "x": 2710,
+   "y": 2722,
+   "txt": "foi *interrompido*?",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "foto",
+   "t": 44.4834,
+   "x": 2410,
+   "y": 3042,
+   "src": "relogio",
+   "w": 360,
+   "prop": 0.9581,
+   "px": 961,
+   "rot": -5,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 45.077,
+   "x": 2630,
+   "y": 3012,
+   "pts": [
+    [
+     2630,
+     3012
+    ],
+    [
+     2730,
+     2992
+    ],
+    [
+     2790,
+     3022
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.327,
+   "x": 2980,
+   "y": 2972,
+   "txt": "*~25 min*",
+   "centro": true,
+   "tam": 100
+  },
+  {
+   "tipo": "texto",
+   "t": 46.285,
+   "x": 2980,
+   "y": 3162,
+   "txt": "pra voltar",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "conversa",
+   "t": 46.485,
+   "x": 2520,
+   "y": 3482,
+   "nome": "Grupo da família",
+   "msgs": [
+    {
+     "de": "ele",
+     "txt": "BOM DIA!!! 🌞🌹",
+     "t": 46.686
+    },
+    {
+     "de": "ele",
+     "txt": "olha esse vídeo",
+     "t": 47.584
+    }
+   ],
+   "w": 560
+  },
+  {
+   "tipo": "gif",
+   "t": 47.505,
+   "x": 3030,
+   "y": 3602,
+   "src": "126_raiva_homem_no_corredor",
+   "w": 280,
+   "gw": 328,
+   "gh": 268,
+   "prop": 1.2239,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 44.353,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Gloria Mark · CNN Brasil, Silicon Canals",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 48.3167,
+   "x": 2710,
+   "y": 3867,
+   "txt": "a *conta* chegou",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "foto",
+   "t": 48.6167,
+   "x": 2410,
+   "y": 4127,
+   "src": "martelo",
+   "w": 380,
+   "prop": 1.4513,
+   "px": 775,
+   "rot": -6,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 49.21,
+   "x": 2930,
+   "y": 4137,
+   "w": 540,
+   "pad": 26,
+   "tam": 36,
+   "titulo": "Los Angeles, mar/2026",
+   "ct": "vermelho",
+   "rot": 2,
+   "linhas": [
+    "Meta e YouTube:",
+    "negligentes",
+    "(vão recorrer)"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 50.822,
+   "x": 2550,
+   "y": 4367,
+   "txt": "NEGLIGENTES",
+   "tam": 58,
+   "rot": -8
+  },
+  {
+   "tipo": "linha",
+   "t": 52.374,
+   "x": 2330,
+   "y": 4407,
+   "pts": [
+    [
+     2330,
+     4407
+    ],
+    [
+     2290,
+     4507
+    ],
+    [
+     2360,
+     4577
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 52.574,
+   "x": 2710,
+   "y": 4657,
+   "src": "p_ue.jpg",
+   "w": 820,
+   "prop": 2.368,
+   "rot": -1
+  },
+  {
+   "tipo": "xis",
+   "t": 53.808,
+   "x": 3070,
+   "y": 4847,
+   "s": 110
+  },
+  {
+   "tipo": "texto",
+   "t": 53.236,
+   "x": 2630,
+   "y": 4847,
+   "txt": "desligar a rolagem?",
+   "centro": true,
+   "tam": 52
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 49.41,
+   "x": 2710,
+   "y": 4987,
+   "txt": "CNBC, NPR · Agência Brasil, 10/07/2026 (preliminar)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 54.849999999999994,
+   "x": 1650,
+   "y": 3867,
+   "txt": "o produto é\n*o seu dia*",
+   "centro": true,
+   "tam": 108
+  },
+  {
+   "tipo": "texto",
+   "t": 55.35,
+   "x": 1410,
+   "y": 4197,
+   "txt": "app: *R$ 0*",
+   "centro": true,
+   "tam": 80
+  },
+  {
+   "tipo": "linha",
+   "t": 56.008,
+   "x": 1630,
+   "y": 4207,
+   "pts": [
+    [
+     1630,
+     4207
+    ],
+    [
+     1740,
+     4227
+    ],
+    [
+     1820,
+     4287
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.35,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 57.236,
+   "x": 1900,
+   "y": 4407,
+   "txt": "preço:\n*suas horas*",
+   "centro": true,
+   "tam": 72
+  },
+  {
+   "tipo": "elipse",
+   "t": 57.636,
+   "x": 1900,
+   "y": 4447,
+   "rx": 260,
+   "ry": 140,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "balao",
+   "t": 57.591,
+   "x": 1650,
+   "y": 4727,
+   "txt": "quantas horas deu o seu? 👇"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 58.106,
+   "x": 1650,
+   "y": 4987,
+   "txt": "Ajustes → Tempo de uso (iPhone) · Bem-estar digital (Android)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 59.536,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "o produto é\n*o seu dia*",
+   "centro": true,
+   "tam": 140,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "O maior concorrente da Netflix não é a HBO. É o seu travesseiro. Salva essa.",
+   "blocos": [],
+   "duracao": 4.0333
+  },
+  {
+   "fala": "Quem disse foi o próprio chefe da Netflix: \"estamos competindo com o sono\". E o sono nem sabia que tava na briga.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "O brasileiro passa nove horas e treze por dia na internet. São uns cento e quarenta dias por ano. Férias sem praia.",
+   "blocos": [],
+   "duracao": 5.8
+  },
+  {
+   "fala": "E se é de graça, quem paga? Em 2025, a Meta fez cento e noventa e seis bilhões de dólares só com anúncio.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "O Google, quase trezentos bilhões. Tudo pra descobrir qual vídeo de gatinho te segura.",
+   "blocos": [],
+   "duracao": 4.5
+  },
+  {
+   "fala": "Em 1971, Herbert Simon avisou: muita informação cria pobreza de atenção. Ele ganhou um Nobel. A gente, um dedão atlético.",
+   "blocos": [],
+   "duracao": 7.0667
+  },
+  {
+   "fala": "Aza Raskin criou a rolagem infinita e depois comparou com cocaína espalhada no aplicativo. E se arrependeu.",
+   "blocos": [],
+   "duracao": 5.2333
+  },
+  {
+   "fala": "A pesquisadora Gloria Mark mediu: a atenção numa tela caiu de dois minutos e meio pra quarenta e sete segundos.",
+   "blocos": [],
+   "duracao": 5.7667
+  },
+  {
+   "fala": "Foi interrompido? Leva uns vinte e cinco minutos pra voltar. Obrigado, grupo da família.",
+   "blocos": [],
+   "duracao": 4.1333
+  },
+  {
+   "fala": "A conta chegou: um júri considerou Meta e YouTube negligentes, e eles vão recorrer. E a Europa quer desligar a rolagem infinita.",
+   "blocos": [],
+   "duracao": 6.5333
+  },
+  {
+   "fala": "O aplicativo é de graça, mas o produto é o seu dia. Quantas horas de tela deu o seu? Comenta.",
+   "blocos": [],
+   "duracao": 4.8
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.3
+  }
+ ],
+ "sons": [
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.7
+  },
+  {
+   "t": 0.32,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0.358,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 3.273,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 2.448,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 4.603,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 5.754,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.808,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 5.387,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 7.967,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 10.37,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.843,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 14.718,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 15.234,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 12.466,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 13.132,
+   "arq": "earshot/hit.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 16.17,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 18.209,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 21.041,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 18.309,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 18.474,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.13,
+   "dur": 0.7
+  },
+  {
+   "t": 24.859,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 25.495,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 25.775,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 21.913,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 26.617,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 31.195,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 32.087,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 28.492,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 31.115,
+   "arq": "earshot/tick.wav",
+   "vol": 0.15,
+   "dur": 0.3
+  },
+  {
+   "t": 33.683,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 37.683,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 34.109,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 37.603,
+   "arq": "earshot/sting.wav",
+   "vol": 0.13,
+   "dur": 0.7
+  },
+  {
+   "t": 38.937,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 39.217,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 42.615,
+   "arq": "earshot/hit.wav",
+   "vol": 0.13,
+   "dur": 0.5
+  },
+  {
+   "t": 43.751,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 44.703,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 46.705,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 46.686,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 47.584,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 47.705,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 44.573,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 48.837,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 50.902,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 52.794,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 49.63,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 50.822,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.13,
+   "dur": 0.7
+  },
+  {
+   "t": 57.691,
+   "arq": "pop.wav",
+   "vol": 0.16,
+   "dur": 1.5
+  },
+  {
+   "t": 58.326,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 60.336,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 62.787,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 62636
+}

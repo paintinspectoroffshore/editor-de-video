@@ -1,0 +1,88 @@
+{
+ "slug": "opencut-editor",
+ "repo": "OpenCut-app/OpenCut",
+ "site": "https://opencut.app",
+ "titulo": "A alternativa aberta ao CapCut",
+ "nome": "OpenCut",
+ "carimbo": "ABERTO",
+ "link": "https://github.com/OpenCut-app/OpenCut",
+ "destaques": "CapCut assinatura 100 mil OpenCut",
+ "pronuncia": "OpenCut=Ópen Cút; CapCut=Cép Cút; GitHub=Guít rãb",
+ "falas": [
+  "Editar vídeo sem pagar assinatura nem marca d'água? Esse projeto quer ser o CapCut aberto.",
+  "O OpenCut é um editor de vídeo de código aberto, que roda no navegador e promete privacidade.",
+  "Você corta, junta os clipes e coloca texto na linha do tempo. Mas atenção: o projeto ainda está em desenvolvimento.",
+  "É licença MIT e já tem mais de cem mil estrelas no GitHub, mesmo sendo novo, de dois mil e vinte e cinco.",
+  "Você trocaria o seu editor por um de código aberto? Comenta OPENCUT que eu te envio o link no direct."
+ ],
+ "a": [
+  [
+   "editar",
+   "assinatura",
+   "marca",
+   "capcut"
+  ],
+  [
+   "editor",
+   "privacidade"
+  ],
+  [
+   "desenvolvimento",
+   "corta"
+  ],
+  [
+   "estrelas",
+   "novo"
+  ],
+  [
+   "editor",
+   "opencut"
+  ]
+ ],
+ "f": [
+  [
+   "corta",
+   "seta",
+   "cortar"
+  ],
+  [
+   "junta",
+   "chip",
+   "juntar"
+  ],
+  [
+   "texto",
+   "cerebro",
+   "texto"
+  ]
+ ],
+ "t": [
+  "editar *sem* assinatura",
+  "o *OpenCut*",
+  "como *funciona*",
+  "código *aberto*",
+  "e você?"
+ ],
+ "m": [
+  "243_e_cara_de_dinheiro",
+  "118_engracado_sapo_colorido_gritando",
+  "161_interessante_explosao_mental",
+  "195_rindo_jogador_fazendo_careta"
+ ],
+ "mt": [
+  "assinatura cara",
+  "marca d'água?",
+  "cem mil estrelas",
+  "trocaria?"
+ ],
+ "serve": "editor de vídeo\nno *navegador*",
+ "chave": "grátis · em desenvolvimento",
+ "licenca": "MIT · código aberto",
+ "chave_cta": "OPENCUT",
+ "pergunta": "você trocaria\no seu *editor*?",
+ "revela": "editor *aberto*",
+ "legenda": "Editar vídeo sem assinatura nem marca d'água? O OpenCut é um editor de vídeo de código aberto que roda no navegador e quer ser a alternativa ao CapCut. Ainda está em desenvolvimento, mas já tem mais de 100 mil estrelas no GitHub.\n\nVocê trocaria o seu editor por um de código aberto? Comenta OPENCUT que eu te envio o link no direct.\n\n#opencut #capcut #opensource #edicaodevideo #tecnologia",
+ "estrelas": 100129,
+ "forks": 10053,
+ "ano": "2025"
+}

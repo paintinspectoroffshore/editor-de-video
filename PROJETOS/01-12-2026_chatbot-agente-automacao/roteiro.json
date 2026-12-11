@@ -1,0 +1,1550 @@
+{
+ "titulo": "Chatbot, agente ou automação?",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 160.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB"
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.85,
+   "x": 590,
+   "y": 932,
+   "z": 1.1,
+   "r": -1
+  },
+  {
+   "t": 1.873,
+   "d": 1.0,
+   "x": 590,
+   "y": 992,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 3.867,
+   "d": 0.85,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 6.957,
+   "d": 0.85,
+   "x": 1650,
+   "y": 1052,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 8.633,
+   "d": 0.85,
+   "x": 2710,
+   "y": 912,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 12.22,
+   "d": 0.85,
+   "x": 2710,
+   "y": 1062,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 14.333,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 17.118,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2207,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 19.267,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 22.076,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2207,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 25.2,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 27.352,
+   "d": 0.85,
+   "x": 590,
+   "y": 2207,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 28.706,
+   "d": 0.7,
+   "x": 590,
+   "y": 3212,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 31.403,
+   "d": 0.85,
+   "x": 590,
+   "y": 3342,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 32.633,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3202,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 36.071,
+   "d": 0.7,
+   "x": 1650,
+   "y": 3342,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 37.771,
+   "d": 0.7,
+   "x": 2710,
+   "y": 3242,
+   "z": 1.0,
+   "r": 0.5
+  },
+  {
+   "t": 39.602,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3282,
+   "z": 1.04,
+   "r": -0.4
+  },
+  {
+   "t": 40.367,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4367,
+   "z": 1.0,
+   "r": -0.5
+  },
+  {
+   "t": 44.18,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4477,
+   "z": 1.03,
+   "r": 0.5
+  },
+  {
+   "t": 45.666599999999995,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 472,
+   "txt": "3 robôs,\n1 *PEDIDO*",
+   "centro": true,
+   "tam": 110
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 260,
+   "y": 1002,
+   "src": "robo4",
+   "w": 230,
+   "prop": 0.5455,
+   "px": 600,
+   "rot": -4
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 590,
+   "y": 1022,
+   "src": "robo21",
+   "w": 250,
+   "prop": 0.6355,
+   "px": 272,
+   "rot": 2
+  },
+  {
+   "tipo": "foto",
+   "t": -1,
+   "x": 905,
+   "y": 1002,
+   "src": "robo3",
+   "w": 280,
+   "prop": 0.9871,
+   "px": 689,
+   "rot": 3
+  },
+  {
+   "tipo": "balao",
+   "t": 1.973,
+   "x": 590,
+   "y": 777,
+   "txt": "cancela minha reunião",
+   "tam": 52,
+   "rabo": "50%"
+  },
+  {
+   "tipo": "xis",
+   "t": 2.985,
+   "x": 260,
+   "y": 1012,
+   "s": 165,
+   "lw": 14,
+   "d": 0.25
+  },
+  {
+   "tipo": "xis",
+   "t": 3.165,
+   "x": 590,
+   "y": 1012,
+   "s": 165,
+   "lw": 14,
+   "d": 0.25
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.101,
+   "x": 590,
+   "y": 1372,
+   "txt": "SÓ UM CANCELOU",
+   "tam": 64,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.4,
+   "x": 590,
+   "y": 1462,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 3.9166999999999996,
+   "x": 1650,
+   "y": 432,
+   "txt": "1. *CHATBOT*",
+   "centro": true,
+   "tam": 108,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 4.1667,
+   "x": 1300,
+   "y": 862,
+   "src": "robo4",
+   "w": 260,
+   "prop": 0.5455,
+   "px": 600,
+   "rot": -4
+  },
+  {
+   "tipo": "conversa",
+   "t": 4.2166999999999994,
+   "x": 1820,
+   "y": 862,
+   "nome": "Chatbot",
+   "msgs": [
+    {
+     "de": "eu",
+     "txt": "Cancela minha reunião",
+     "t": 4.367
+    },
+    {
+     "de": "ele",
+     "txt": "Cancelar reuniões pode ser libertador",
+     "t": 5.087
+    },
+    {
+     "de": "ele",
+     "txt": "Quer um poema sobre isso?",
+     "t": 6.857
+    }
+   ],
+   "w": 560
+  },
+  {
+   "tipo": "foto",
+   "t": 6.921,
+   "x": 1380,
+   "y": 1342,
+   "src": "maquesc",
+   "w": 300,
+   "prop": 0.9365,
+   "px": 339,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 7.627,
+   "x": 1850,
+   "y": 1342,
+   "txt": "ele *conversa*",
+   "centro": true,
+   "tam": 96,
+   "vel": 26
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.4666999999999994,
+   "x": 1650,
+   "y": 1552,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 8.6834,
+   "x": 2710,
+   "y": 432,
+   "txt": "2. *AUTOMAÇÃO*",
+   "centro": true,
+   "tam": 108,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 8.9334,
+   "x": 2420,
+   "y": 862,
+   "src": "robo21",
+   "w": 320,
+   "prop": 0.6355,
+   "px": 272,
+   "rot": -3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.395,
+   "x": 2420,
+   "y": 1122,
+   "txt": "NEM LEU",
+   "tam": 56,
+   "rot": -8
+  },
+  {
+   "tipo": "foto",
+   "t": 10.791,
+   "x": 2970,
+   "y": 772,
+   "src": "despert",
+   "w": 320,
+   "prop": 1.099,
+   "px": 755,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 11.091,
+   "x": 2960,
+   "y": 1012,
+   "txt": "sexta, *17h*",
+   "centro": true,
+   "tam": 90,
+   "vel": 28
+  },
+  {
+   "tipo": "caixa",
+   "t": 12.32,
+   "x": 2260.0,
+   "y": 1237.0,
+   "w": 560,
+   "h": 240,
+   "lw": 8,
+   "hach": "#9fb7e0",
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 12.42,
+   "x": 2540,
+   "y": 1292,
+   "txt": "SE sexta 17h",
+   "centro": true,
+   "tam": 56,
+   "vel": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 12.566,
+   "x": 2540,
+   "y": 1377,
+   "txt": "ENTÃO cancela",
+   "centro": true,
+   "tam": 56,
+   "vel": 40,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "gif",
+   "t": 13.089,
+   "x": 3030,
+   "y": 1332,
+   "src": "037_desenho_cara_de_paisagem",
+   "w": 310,
+   "gw": 380,
+   "gh": 380,
+   "prop": 1.0,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.2334,
+   "x": 2710,
+   "y": 1552,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 14.383400000000002,
+   "x": 2710,
+   "y": 1577,
+   "txt": "3. *AGENTE*",
+   "centro": true,
+   "tam": 108,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 14.633400000000002,
+   "x": 2440,
+   "y": 1957,
+   "src": "robo3",
+   "w": 430,
+   "prop": 0.9871,
+   "px": 689,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 14.602,
+   "x": 2940,
+   "y": 1787,
+   "txt": "1. abriu a agenda",
+   "centro": true,
+   "tam": 54,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 15.525,
+   "x": 2940,
+   "y": 1912,
+   "txt": "2. cancelou",
+   "centro": true,
+   "tam": 54,
+   "vel": 36
+  },
+  {
+   "tipo": "texto",
+   "t": 16.018,
+   "x": 2940,
+   "y": 2037,
+   "txt": "3. avisou todo mundo",
+   "centro": true,
+   "tam": 54,
+   "vel": 36
+  },
+  {
+   "tipo": "gif",
+   "t": 16.552,
+   "x": 2980,
+   "y": 2247,
+   "src": "072_robo_comedia_robo_na_reuniao",
+   "w": 400,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 21,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 17.633,
+   "x": 2380,
+   "y": 2457,
+   "txt": "*objetivo*",
+   "centro": true,
+   "tam": 80,
+   "vel": 30
+  },
+  {
+   "tipo": "linha",
+   "t": 18.187,
+   "x": 2560,
+   "y": 2467,
+   "pts": [
+    [
+     2560,
+     2467
+    ],
+    [
+     2700,
+     2467
+    ]
+   ],
+   "lw": 9,
+   "cor": "grafite"
+  },
+  {
+   "tipo": "texto",
+   "t": 18.287,
+   "x": 2920,
+   "y": 2457,
+   "txt": "ele escolhe\nos *passos*",
+   "centro": true,
+   "tam": 84,
+   "vel": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.9334,
+   "x": 2710,
+   "y": 2697,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 19.3167,
+   "x": 1650,
+   "y": 1597,
+   "txt": "agente *sempre*\nganha?",
+   "centro": true,
+   "tam": 100,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 19.5667,
+   "x": 1910,
+   "y": 1997,
+   "src": "robo3",
+   "w": 360,
+   "prop": 0.9871,
+   "px": 689,
+   "rot": 4
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.705,
+   "x": 1910,
+   "y": 2027,
+   "txt": "NÃO",
+   "tam": 130,
+   "rot": -10
+  },
+  {
+   "tipo": "foto",
+   "t": 21.192,
+   "x": 1360,
+   "y": 2007,
+   "src": "robo21",
+   "w": 290,
+   "prop": 0.6355,
+   "px": 272,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 21.399,
+   "x": 1450,
+   "y": 2297,
+   "txt": "tarefa *repetida*",
+   "centro": true,
+   "tam": 66,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 22.176,
+   "x": 1400,
+   "y": 2407,
+   "txt": "regra *fixa*",
+   "centro": true,
+   "tam": 66,
+   "vel": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 22.915,
+   "x": 1470,
+   "y": 2547,
+   "txt": "= *AUTOMAÇÃO*",
+   "centro": true,
+   "tam": 84,
+   "vel": 30,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.606,
+   "x": 1960,
+   "y": 2317,
+   "txt": "mais barata",
+   "tam": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.442,
+   "x": 1960,
+   "y": 2427,
+   "txt": "não tem ideias",
+   "tam": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 23.906,
+   "x": 1650,
+   "y": 2697,
+   "txt": "regra geral, depende do caso",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 25.25,
+   "x": 590,
+   "y": 1597,
+   "txt": "chatbot dá\n*PROCESSO*",
+   "centro": true,
+   "tam": 108,
+   "vel": 30
+  },
+  {
+   "tipo": "foto",
+   "t": 25.55,
+   "x": 340,
+   "y": 2007,
+   "src": "martelo",
+   "w": 420,
+   "prop": 1.4393,
+   "px": 960,
+   "rot": -3
+  },
+  {
+   "tipo": "foto",
+   "t": 26.898,
+   "x": 780,
+   "y": 2287,
+   "src": "aviao",
+   "w": 620,
+   "prop": 3.4483,
+   "px": 1100,
+   "rot": 2
+  },
+  {
+   "tipo": "texto",
+   "t": 27.098,
+   "x": 860,
+   "y": 2077,
+   "txt": "Air Canada",
+   "centro": true,
+   "tam": 80,
+   "vel": 28,
+   "cor": "azul"
+  },
+  {
+   "tipo": "cartao",
+   "t": 27.452,
+   "x": 400,
+   "y": 2527,
+   "w": 640,
+   "pad": 26,
+   "tam": 36,
+   "titulo": "Chatbot da empresa",
+   "ct": "vermelho",
+   "rot": -2,
+   "linhas": [
+    "desconto por luto:",
+    "“peça depois da viagem”"
+   ]
+  },
+  {
+   "tipo": "carimbo",
+   "t": 27.848,
+   "x": 920,
+   "y": 2577,
+   "txt": "ERRADO",
+   "tam": 64,
+   "rot": -7
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.9,
+   "x": 590,
+   "y": 2697,
+   "txt": "Moffatt contra Air Canada, 2024 · avião ilustrativo",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 28.706,
+   "x": 590,
+   "y": 2722,
+   "txt": "a *DEFESA*:",
+   "centro": true,
+   "tam": 104,
+   "vel": 34
+  },
+  {
+   "tipo": "gif",
+   "t": 29.006,
+   "x": 460,
+   "y": 3062,
+   "src": "074_robo_comedia_robo_no_escritorio",
+   "w": 520,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 21,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "não fui eu, foi ele"
+  },
+  {
+   "tipo": "foto",
+   "t": 29.706,
+   "x": 920,
+   "y": 3152,
+   "src": "robo4",
+   "w": 210,
+   "prop": 0.5455,
+   "px": 600,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 30.198,
+   "x": 590,
+   "y": 3452,
+   "txt": "“entidade legal *separada*”",
+   "centro": true,
+   "tam": 66,
+   "vel": 34
+  },
+  {
+   "tipo": "carimbo",
+   "t": 31.553,
+   "x": 590,
+   "y": 3677,
+   "txt": "PERDEU",
+   "tam": 130,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 31.703,
+   "x": 590,
+   "y": 3842,
+   "txt": "tribunal da Colúmbia Britânica",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 32.683299999999996,
+   "x": 1650,
+   "y": 2722,
+   "txt": "agentes de *verdade*",
+   "centro": true,
+   "tam": 94,
+   "vel": 34
+  },
+  {
+   "tipo": "foto",
+   "t": 32.9833,
+   "x": 1940,
+   "y": 3052,
+   "src": "robo3",
+   "w": 340,
+   "prop": 0.9871,
+   "px": 689,
+   "rot": 4
+  },
+  {
+   "tipo": "texto",
+   "t": 34.718,
+   "x": 1430,
+   "y": 2972,
+   "txt": "*milhares*\nde fornecedores",
+   "centro": true,
+   "tam": 70,
+   "vel": 34
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.818,
+   "x": 1217.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.848,
+   "x": 1291.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.878,
+   "x": 1365.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.908,
+   "x": 1439.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.937999999999995,
+   "x": 1513.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.967999999999996,
+   "x": 1587.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 34.998,
+   "x": 1661.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.028,
+   "x": 1735.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.058,
+   "x": 1809.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.088,
+   "x": 1883.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.117999999999995,
+   "x": 1957.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.147999999999996,
+   "x": 2031.0,
+   "y": 3289.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.178,
+   "x": 1217.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.208,
+   "x": 1291.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.238,
+   "x": 1365.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.268,
+   "x": 1439.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.297999999999995,
+   "x": 1513.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.327999999999996,
+   "x": 1587.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15,
+   "hach": "#d9321f"
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.358,
+   "x": 1661.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.388,
+   "x": 1735.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.418,
+   "x": 1809.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.448,
+   "x": 1883.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.477999999999994,
+   "x": 1957.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "caixa",
+   "t": 35.507999999999996,
+   "x": 2031.0,
+   "y": 3369.0,
+   "w": 46,
+   "h": 46,
+   "lw": 5,
+   "d": 0.15
+  },
+  {
+   "tipo": "numero",
+   "t": 36.321,
+   "x": 1590,
+   "y": 3602,
+   "valor": 130,
+   "pre": "~",
+   "tam": 230,
+   "cor": "vermelho",
+   "d": 0.35
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 33.2333,
+   "x": 1650,
+   "y": 3842,
+   "txt": "estimativa da Gartner, 25/06/2025",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 37.771,
+   "x": 2710,
+   "y": 2722,
+   "txt": "crachá *novo*",
+   "centro": true,
+   "tam": 108,
+   "vel": 32
+  },
+  {
+   "tipo": "foto",
+   "t": 38.021,
+   "x": 2440,
+   "y": 3242,
+   "src": "robo4",
+   "w": 340,
+   "prop": 0.5455,
+   "px": 600,
+   "rot": -3
+  },
+  {
+   "tipo": "cartao",
+   "t": 38.887,
+   "x": 2940,
+   "y": 3102,
+   "w": 500,
+   "pad": 26,
+   "tam": 40,
+   "titulo": "CRACHÁ",
+   "ct": "azul",
+   "rot": 0,
+   "linhas": [
+    "Nome: Robô",
+    "Cargo: chatbot"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "t": 39.502,
+   "x": 2880,
+   "y": 3154,
+   "pts": [
+    [
+     2880,
+     3154
+    ],
+    [
+     3060,
+     3160
+    ]
+   ],
+   "lw": 9,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 39.602,
+   "x": 2960,
+   "y": 3272,
+   "txt": "*AGENTE*",
+   "centro": true,
+   "tam": 80,
+   "vel": 24
+  },
+  {
+   "tipo": "gif",
+   "t": 39.76,
+   "x": 2940,
+   "y": 3582,
+   "src": "119_engracado_streamer_sorriso_torto",
+   "w": 400,
+   "gw": 366,
+   "gh": 286,
+   "prop": 1.2797,
+   "n": 33,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.171,
+   "x": 2710,
+   "y": 3842,
+   "txt": "dramatização",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 40.416599999999995,
+   "x": 2710,
+   "y": 3867,
+   "txt": "guarda *assim*",
+   "centro": true,
+   "tam": 108,
+   "vel": 32
+  },
+  {
+   "tipo": "foto",
+   "t": 40.943,
+   "x": 2330,
+   "y": 4107,
+   "src": "robo4",
+   "w": 100,
+   "prop": 0.5455,
+   "px": 600,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 41.043,
+   "x": 2820,
+   "y": 4107,
+   "txt": "chatbot *fala*",
+   "centro": true,
+   "tam": 76,
+   "vel": 32
+  },
+  {
+   "tipo": "foto",
+   "t": 41.797,
+   "x": 2330,
+   "y": 4327,
+   "src": "robo21",
+   "w": 122,
+   "prop": 0.6355,
+   "px": 272,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 41.897,
+   "x": 2820,
+   "y": 4327,
+   "txt": "automação *obedece*",
+   "centro": true,
+   "tam": 76,
+   "vel": 32
+  },
+  {
+   "tipo": "foto",
+   "t": 42.932,
+   "x": 2330,
+   "y": 4547,
+   "src": "robo3",
+   "w": 165,
+   "prop": 0.9871,
+   "px": 689,
+   "rot": -3
+  },
+  {
+   "tipo": "texto",
+   "t": 43.032,
+   "x": 2820,
+   "y": 4547,
+   "txt": "agente *decide*",
+   "centro": true,
+   "tam": 76,
+   "vel": 32
+  },
+  {
+   "tipo": "carimbo",
+   "t": 44.403,
+   "x": 2710,
+   "y": 4807,
+   "txt": "QUEM RESPONDE É VOCÊ",
+   "tam": 64,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 45.7666,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "fala, obedece, *decide*.",
+   "centro": true,
+   "tam": 170,
+   "vel": 30
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Três robôs receberam o mesmo pedido: cancela minha reunião. Só um cancelou.",
+   "blocos": [],
+   "duracao": 3.8667
+  },
+  {
+   "fala": "O chatbot respondeu: cancelar reuniões pode ser libertador, quer um poema sobre isso? Ele conversa.",
+   "blocos": [],
+   "duracao": 4.7667
+  },
+  {
+   "fala": "A automação nem leu. Ela só cancela reunião sexta, às cinco da tarde. Segue regra e não quer saber da sua vida.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "O agente abriu a agenda, cancelou e avisou todo mundo. Ele recebe um objetivo e escolhe os passos.",
+   "blocos": [],
+   "duracao": 4.9333
+  },
+  {
+   "fala": "Então agente sempre ganha? Não. Tarefa repetida, com regra fixa, é automação. Mais barata, e não tem ideias.",
+   "blocos": [],
+   "duracao": 5.9333
+  },
+  {
+   "fala": "E chatbot também dá processo. O da Air Canada informou errado um desconto, e a defesa sugeriu que o robô era uma entidade legal separada. Perdeu para o passageiro.",
+   "blocos": [],
+   "duracao": 7.4333
+  },
+  {
+   "fala": "Sobre agentes, a Gartner estima que, de milhares de fornecedores, só uns 130 são de verdade. Muito agente por aí é chatbot de crachá novo.",
+   "blocos": [],
+   "duracao": 7.7333
+  },
+  {
+   "fala": "Guarda assim: chatbot fala, automação obedece, agente decide. E quem responde por ele é você.",
+   "blocos": [],
+   "duracao": 5.4
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.6333
+  }
+ ],
+ "sons": [
+  {
+   "t": 2.073,
+   "arq": "pop.wav",
+   "vol": 0.16
+  },
+  {
+   "t": 3.181,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 0.62,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 4.387,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.437,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.367,
+   "arq": "pop.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 5.087,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 6.857,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 7.141,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 4.687,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.153,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 9.475,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 11.011,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 13.289,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 9.453,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 14.853,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 16.752,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 15.153,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 19.787,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 20.785,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 21.412,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 23.826,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.662,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 24.126,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.77,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.118,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 27.928,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 26.12,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 29.206,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 29.926,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 31.633,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  },
+  {
+   "t": 31.923,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 33.203,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 33.453,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 38.241,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 39.96,
+   "arq": "pop.wav",
+   "vol": 0.14
+  },
+  {
+   "t": 38.391,
+   "arq": "tick.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 41.163,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 42.017,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 43.152,
+   "arq": "click.wav",
+   "vol": 0.1
+  },
+  {
+   "t": 44.483,
+   "arq": "carimbo.wav",
+   "vol": 0.28
+  }
+ ],
+ "cta": 48.995,
+ "sfx": "assets/sfx.flac"
+}

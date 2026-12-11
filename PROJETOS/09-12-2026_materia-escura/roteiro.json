@@ -1,0 +1,2567 @@
+{
+ "titulo": "85% do universo é invisível",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.34,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "invisível",
+  "cinco",
+  "iceberg",
+  "Zwicky",
+  "Rubin",
+  "carrossel",
+  "lente",
+  "Bala",
+  "fantasma",
+  "cola",
+  "quilômetro",
+  "acelerado",
+  "Nobel",
+  "enfraquecendo",
+  "quase",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.01,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 3.5,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 5.183,
+   "d": 1.9,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 7.083,
+   "d": 2.6,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 10.75,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 11.623,
+   "d": 0.85,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 13.343,
+   "d": 2.2,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 17.117,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 17.989,
+   "d": 0.85,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 22.121,
+   "d": 2.2,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 23.083,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 23.956,
+   "d": 0.85,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 25.282,
+   "d": 2.2,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 30.017,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 30.89,
+   "d": 0.85,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 32.706,
+   "d": 2.2,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 35.083,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 35.955,
+   "d": 0.85,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 38.349,
+   "d": 2.2,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 42.117,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 42.989,
+   "d": 0.85,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 43.651,
+   "d": 2.2,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 47.983,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 48.855,
+   "d": 0.85,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 51.268,
+   "d": 2.2,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 53.683,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 54.555,
+   "d": 0.85,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 56.039,
+   "d": 2.2,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 59.099,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2610.0,
+   "z": 0.284,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 228,
+   "y": 528,
+   "pts": [
+    [
+     228,
+     528
+    ],
+    [
+     198,
+     808
+    ]
+   ],
+   "L": 282,
+   "lw": 3,
+   "fina": 1,
+   "acende": 59.999,
+   "da": 0.103
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.01,
+   "d": 0.3,
+   "x": 782,
+   "y": 808,
+   "pts": [
+    [
+     782,
+     808
+    ],
+    [
+     825,
+     758
+    ]
+   ],
+   "L": 66,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.102,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.233,
+   "d": 0.3,
+   "x": 1052,
+   "y": 566,
+   "pts": [
+    [
+     1052,
+     566
+    ],
+    [
+     1307,
+     525
+    ]
+   ],
+   "L": 258,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.127,
+   "da": 0.095
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.583,
+   "d": 0.25,
+   "x": 1307,
+   "y": 552,
+   "pts": [
+    [
+     1307,
+     552
+    ],
+    [
+     1294,
+     579
+    ],
+    [
+     1287,
+     593
+    ],
+    [
+     1283,
+     605
+    ],
+    [
+     1280,
+     616
+    ],
+    [
+     1278,
+     628
+    ],
+    [
+     1277,
+     642
+    ],
+    [
+     1277,
+     658
+    ],
+    [
+     1277,
+     683
+    ],
+    [
+     1278,
+     733
+    ]
+   ],
+   "L": 189,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.221,
+   "da": 0.069
+  },
+  {
+   "tipo": "trilho",
+   "t": 10.7,
+   "d": 0.3,
+   "x": 1862,
+   "y": 765,
+   "pts": [
+    [
+     1862,
+     765
+    ],
+    [
+     1969,
+     765
+    ],
+    [
+     2022,
+     761
+    ],
+    [
+     2058,
+     754
+    ],
+    [
+     2088,
+     743
+    ],
+    [
+     2113,
+     729
+    ],
+    [
+     2138,
+     707
+    ],
+    [
+     2163,
+     678
+    ],
+    [
+     2195,
+     631
+    ],
+    [
+     2253,
+     534
+    ]
+   ],
+   "L": 522,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.291,
+   "da": 0.192
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.05,
+   "d": 0.25,
+   "x": 2295,
+   "y": 534,
+   "pts": [
+    [
+     2295,
+     534
+    ],
+    [
+     2295,
+     556
+    ],
+    [
+     2295,
+     567
+    ],
+    [
+     2295,
+     576
+    ],
+    [
+     2295,
+     584
+    ],
+    [
+     2295,
+     592
+    ],
+    [
+     2295,
+     601
+    ],
+    [
+     2295,
+     612
+    ],
+    [
+     2295,
+     628
+    ],
+    [
+     2295,
+     660
+    ]
+   ],
+   "L": 126,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.482,
+   "da": 0.046
+  },
+  {
+   "tipo": "trilho",
+   "t": 17.067,
+   "d": 0.3,
+   "x": 2288,
+   "y": 944,
+   "pts": [
+    [
+     2288,
+     944
+    ],
+    [
+     2278,
+     1160
+    ],
+    [
+     2275,
+     1265
+    ],
+    [
+     2274,
+     1332
+    ],
+    [
+     2274,
+     1385
+    ],
+    [
+     2277,
+     1424
+    ],
+    [
+     2282,
+     1459
+    ],
+    [
+     2289,
+     1488
+    ],
+    [
+     2301,
+     1519
+    ],
+    [
+     2327,
+     1565
+    ]
+   ],
+   "L": 638,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.528,
+   "da": 0.234
+  },
+  {
+   "tipo": "trilho",
+   "t": 17.417,
+   "d": 0.25,
+   "x": 2355,
+   "y": 1701,
+   "pts": [
+    [
+     2355,
+     1701
+    ],
+    [
+     2355,
+     1750
+    ]
+   ],
+   "L": 49,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.762,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.033,
+   "d": 0.3,
+   "x": 2338,
+   "y": 1755,
+   "pts": [
+    [
+     2338,
+     1755
+    ],
+    [
+     2320,
+     1755
+    ],
+    [
+     2306,
+     1754
+    ],
+    [
+     2289,
+     1753
+    ],
+    [
+     2268,
+     1750
+    ],
+    [
+     2243,
+     1747
+    ],
+    [
+     2208,
+     1742
+    ],
+    [
+     2162,
+     1736
+    ],
+    [
+     2089,
+     1726
+    ],
+    [
+     1938,
+     1705
+    ]
+   ],
+   "L": 403,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.78,
+   "da": 0.148
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.383,
+   "d": 0.25,
+   "x": 1635,
+   "y": 1705,
+   "pts": [
+    [
+     1635,
+     1705
+    ],
+    [
+     1635,
+     1828
+    ]
+   ],
+   "L": 123,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.928,
+   "da": 0.045
+  },
+  {
+   "tipo": "trilho",
+   "t": 29.014,
+   "d": 0.3,
+   "x": 1672,
+   "y": 2085,
+   "pts": [
+    [
+     1672,
+     2085
+    ],
+    [
+     1738,
+     2115
+    ]
+   ],
+   "L": 72,
+   "lw": 3,
+   "fina": 1,
+   "acende": 60.973,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 29.799,
+   "d": 0.468,
+   "x": 1738,
+   "y": 2235,
+   "pts": [
+    [
+     1738,
+     2235
+    ],
+    [
+     1517,
+     2235
+    ],
+    [
+     1410,
+     2234
+    ],
+    [
+     1343,
+     2231
+    ],
+    [
+     1291,
+     2227
+    ],
+    [
+     1255,
+     2221
+    ],
+    [
+     1225,
+     2214
+    ],
+    [
+     1203,
+     2205
+    ],
+    [
+     1189,
+     2196
+    ],
+    [
+     1181,
+     2184
+    ],
+    [
+     1174,
+     2168
+    ],
+    [
+     1166,
+     2146
+    ],
+    [
+     1159,
+     2120
+    ],
+    [
+     1151,
+     2088
+    ],
+    [
+     1144,
+     2051
+    ],
+    [
+     1136,
+     2009
+    ],
+    [
+     1129,
+     1961
+    ],
+    [
+     1121,
+     1909
+    ],
+    [
+     1114,
+     1862
+    ],
+    [
+     1108,
+     1822
+    ],
+    [
+     1102,
+     1788
+    ],
+    [
+     1096,
+     1760
+    ],
+    [
+     1091,
+     1738
+    ],
+    [
+     1086,
+     1722
+    ],
+    [
+     1082,
+     1712
+    ],
+    [
+     1078,
+     1708
+    ],
+    [
+     1073,
+     1705
+    ],
+    [
+     1066,
+     1702
+    ],
+    [
+     1059,
+     1700
+    ],
+    [
+     1049,
+     1698
+    ],
+    [
+     1037,
+     1696
+    ],
+    [
+     1021,
+     1695
+    ],
+    [
+     996,
+     1695
+    ],
+    [
+     946,
+     1695
+    ]
+   ],
+   "L": 1217,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.0,
+   "da": 0.446
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.317,
+   "d": 0.25,
+   "x": 234,
+   "y": 1665,
+   "pts": [
+    [
+     234,
+     1665
+    ],
+    [
+     198,
+     1704
+    ]
+   ],
+   "L": 53,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.446,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 35.033,
+   "d": 0.3,
+   "x": 198,
+   "y": 2310,
+   "pts": [
+    [
+     198,
+     2310
+    ],
+    [
+     171,
+     2367
+    ],
+    [
+     159,
+     2398
+    ],
+    [
+     151,
+     2421
+    ],
+    [
+     145,
+     2444
+    ],
+    [
+     141,
+     2465
+    ],
+    [
+     138,
+     2488
+    ],
+    [
+     136,
+     2512
+    ],
+    [
+     135,
+     2537
+    ],
+    [
+     135,
+     2563
+    ],
+    [
+     136,
+     2587
+    ],
+    [
+     137,
+     2608
+    ],
+    [
+     139,
+     2627
+    ],
+    [
+     142,
+     2644
+    ],
+    [
+     146,
+     2659
+    ],
+    [
+     151,
+     2672
+    ],
+    [
+     159,
+     2687
+    ],
+    [
+     177,
+     2710
+    ]
+   ],
+   "L": 428,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.466,
+   "da": 0.157
+  },
+  {
+   "tipo": "trilho",
+   "t": 35.383,
+   "d": 0.25,
+   "x": 195,
+   "y": 2828,
+   "pts": [
+    [
+     195,
+     2828
+    ],
+    [
+     198,
+     2938
+    ]
+   ],
+   "L": 110,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.623,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 41.035,
+   "d": 0.3,
+   "x": 782,
+   "y": 3135,
+   "pts": [
+    [
+     782,
+     3135
+    ],
+    [
+     825,
+     3088
+    ]
+   ],
+   "L": 64,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.663,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 42.067,
+   "d": 0.3,
+   "x": 1042,
+   "y": 2816,
+   "pts": [
+    [
+     1042,
+     2816
+    ],
+    [
+     1265,
+     2775
+    ]
+   ],
+   "L": 227,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.687,
+   "da": 0.083
+  },
+  {
+   "tipo": "trilho",
+   "t": 42.417,
+   "d": 0.25,
+   "x": 1275,
+   "y": 2833,
+   "pts": [
+    [
+     1275,
+     2833
+    ],
+    [
+     1278,
+     3010
+    ]
+   ],
+   "L": 177,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.77,
+   "da": 0.065
+  },
+  {
+   "tipo": "trilho",
+   "t": 44.198,
+   "d": 0.3,
+   "x": 1278,
+   "y": 3314,
+   "pts": [
+    [
+     1278,
+     3314
+    ],
+    [
+     1275,
+     3456
+    ]
+   ],
+   "L": 142,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.835,
+   "da": 0.052
+  },
+  {
+   "tipo": "trilho",
+   "t": 47.846,
+   "d": 0.387,
+   "x": 1592,
+   "y": 3456,
+   "pts": [
+    [
+     1592,
+     3456
+    ],
+    [
+     1711,
+     3346
+    ],
+    [
+     1772,
+     3293
+    ],
+    [
+     1813,
+     3260
+    ],
+    [
+     1848,
+     3236
+    ],
+    [
+     1877,
+     3219
+    ],
+    [
+     1904,
+     3207
+    ],
+    [
+     1930,
+     3199
+    ],
+    [
+     1954,
+     3195
+    ],
+    [
+     1976,
+     3195
+    ],
+    [
+     2000,
+     3190
+    ],
+    [
+     2026,
+     3179
+    ],
+    [
+     2052,
+     3162
+    ],
+    [
+     2081,
+     3140
+    ],
+    [
+     2115,
+     3108
+    ],
+    [
+     2154,
+     3064
+    ],
+    [
+     2212,
+     2993
+    ],
+    [
+     2327,
+     2846
+    ]
+   ],
+   "L": 1007,
+   "lw": 3,
+   "fina": 1,
+   "acende": 61.887,
+   "da": 0.369
+  },
+  {
+   "tipo": "trilho",
+   "t": 48.283,
+   "d": 0.25,
+   "x": 2385,
+   "y": 2846,
+   "pts": [
+    [
+     2385,
+     2846
+    ],
+    [
+     2385,
+     2995
+    ]
+   ],
+   "L": 149,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.256,
+   "da": 0.055
+  },
+  {
+   "tipo": "trilho",
+   "t": 53.633,
+   "d": 0.3,
+   "x": 2298,
+   "y": 3329,
+   "pts": [
+    [
+     2298,
+     3329
+    ],
+    [
+     2240,
+     3855
+    ]
+   ],
+   "L": 529,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.311,
+   "da": 0.194
+  },
+  {
+   "tipo": "trilho",
+   "t": 53.983,
+   "d": 0.25,
+   "x": 2385,
+   "y": 3960,
+   "pts": [
+    [
+     2385,
+     3960
+    ],
+    [
+     2385,
+     4105
+    ]
+   ],
+   "L": 145,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.505,
+   "da": 0.053
+  },
+  {
+   "tipo": "trilho",
+   "t": 55.989,
+   "d": 0.3,
+   "x": 2368,
+   "y": 4489,
+   "pts": [
+    [
+     2368,
+     4489
+    ],
+    [
+     2355,
+     4599
+    ]
+   ],
+   "L": 111,
+   "lw": 3,
+   "fina": 1,
+   "acende": 62.558,
+   "da": 0.041
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "só *5%* é visível",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.3,
+   "x": 490,
+   "y": 902,
+   "src": "galaxia.jpg",
+   "w": 560,
+   "prop": 3.397,
+   "seed": 4,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 1.4,
+   "x": 880,
+   "y": 1222,
+   "txt": "95%",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 3.659,
+   "x": 390,
+   "y": 1372,
+   "txt": "INVISÍVEL",
+   "tam": 50,
+   "rot": -5
+  },
+  {
+   "tipo": "gif",
+   "t": 4.26,
+   "x": 890,
+   "y": 662,
+   "src": "018_reacao_mulher_surpresa",
+   "w": 300,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 3.559,
+   "x": 530,
+   "y": 1322,
+   "pts": [
+    [
+     530,
+     1322
+    ],
+    [
+     650,
+     1322
+    ],
+    [
+     740,
+     1292
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 4,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 5.4833,
+   "x": 1650,
+   "y": 432,
+   "txt": "só a *pontinha*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 5.7833,
+   "x": 1570,
+   "y": 902,
+   "src": "iceberg.jpg",
+   "w": 560,
+   "prop": 1.7778,
+   "seed": 10,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 6.585,
+   "x": 1920,
+   "y": 662,
+   "txt": "o que você *vê*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "texto",
+   "t": 7.623,
+   "x": 1880,
+   "y": 1282,
+   "txt": "o resto: *escondido*",
+   "centro": true,
+   "tam": 48,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 7.423,
+   "x": 1800,
+   "y": 712,
+   "pts": [
+    [
+     1800,
+     712
+    ],
+    [
+     1690,
+     762
+    ],
+    [
+     1590,
+     822
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 9.136,
+   "x": 1430,
+   "y": 1392,
+   "txt": "TUDO ISSO",
+   "tam": 46,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 10.950000000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "as *contas* do universo",
+   "centro": true,
+   "tam": 80,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 11.25,
+   "x": 2510,
+   "y": 802,
+   "src": "planck.jpg",
+   "w": 420,
+   "prop": 1.6141,
+   "seed": 16,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 12.098,
+   "x": 3010,
+   "y": 662,
+   "txt": "5%",
+   "centro": true,
+   "tam": 100,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.213,
+   "x": 3010,
+   "y": 842,
+   "txt": "matéria *normal*",
+   "centro": true,
+   "tam": 34
+  },
+  {
+   "tipo": "texto",
+   "t": 13.643,
+   "x": 2490,
+   "y": 1132,
+   "txt": "27%",
+   "centro": true,
+   "tam": 120,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 13.514,
+   "x": 2490,
+   "y": 1332,
+   "txt": "matéria *escura*",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 15.254,
+   "x": 2960,
+   "y": 1132,
+   "txt": "68%",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 16.19,
+   "x": 2960,
+   "y": 1332,
+   "txt": "energia *escura*",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "elipse",
+   "t": 15.554,
+   "x": 2960,
+   "y": 1142,
+   "rx": 200,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.169,
+   "x": 2710,
+   "y": 1552,
+   "txt": "satélite Planck · ESA · NASA",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 17.3167,
+   "x": 2710,
+   "y": 1577,
+   "txt": "rápidas *demais*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 17.6167,
+   "x": 2610,
+   "y": 1947,
+   "src": "coma.jpg",
+   "w": 520,
+   "prop": 1.4072,
+   "seed": 26,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 18.342,
+   "x": 2960,
+   "y": 2257,
+   "txt": "anos 1930",
+   "centro": true,
+   "tam": 84,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.337,
+   "x": 2480,
+   "y": 2397,
+   "txt": "ZWICKY",
+   "tam": 56,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 22.421,
+   "x": 2550,
+   "y": 2467,
+   "txt": "massa\n*escondida*?",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "linha",
+   "t": 20.092,
+   "x": 2840,
+   "y": 2227,
+   "pts": [
+    [
+     2840,
+     2227
+    ],
+    [
+     2750,
+     2127
+    ],
+    [
+     2690,
+     2087
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 19.8667,
+   "x": 3000,
+   "y": 1737,
+   "txt": "MASSA FALTANDO",
+   "tam": 34,
+   "rot": 6
+  },
+  {
+   "tipo": "carimbo",
+   "t": 20.8667,
+   "x": 2960,
+   "y": 2467,
+   "txt": "ALGO FALTA",
+   "tam": 34,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.437,
+   "x": 2710,
+   "y": 2697,
+   "txt": "aglomerado de Coma · Fritz Zwicky · NASA",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 23.2834,
+   "x": 1650,
+   "y": 1577,
+   "txt": "Vera *Rubin*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 23.5834,
+   "x": 1450,
+   "y": 2007,
+   "src": "rubin.jpg",
+   "w": 420,
+   "prop": 1.2589,
+   "seed": 35,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 25.682,
+   "x": 1900,
+   "y": 1837,
+   "txt": "borda gira igual\nao *centro*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "traco",
+   "t": 29.264,
+   "x": 1890,
+   "y": 2267,
+   "src": "multidao",
+   "w": 280,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 28.141,
+   "x": 1520,
+   "y": 2467,
+   "txt": "deviam ser *jogadas longe*",
+   "centro": true,
+   "tam": 48,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 28.32,
+   "x": 1710,
+   "y": 2327,
+   "pts": [
+    [
+     1710,
+     2327
+    ],
+    [
+     1790,
+     2367
+    ],
+    [
+     1850,
+     2417
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 24.8334,
+   "x": 1400,
+   "y": 2587,
+   "txt": "ANOS 1970",
+   "tam": 40,
+   "rot": -5
+  },
+  {
+   "tipo": "carimbo",
+   "t": 27.6334,
+   "x": 1900,
+   "y": 2587,
+   "txt": "SEM MASSA EXTRA",
+   "tam": 34,
+   "rot": 5
+  },
+  {
+   "tipo": "carimbo",
+   "t": 28.4334,
+   "x": 1400,
+   "y": 1807,
+   "txt": "MATÉRIA ESCURA",
+   "tam": 30,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.367,
+   "x": 1650,
+   "y": 2697,
+   "txt": "Vera Rubin · curvas de rotação · NASA · UFRJ",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 30.2167,
+   "x": 590,
+   "y": 1577,
+   "txt": "a luz *entorta*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 30.5167,
+   "x": 490,
+   "y": 2007,
+   "src": "lente.jpg",
+   "w": 560,
+   "prop": 0.9631,
+   "seed": 45,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 33.206,
+   "x": 870,
+   "y": 1807,
+   "txt": "LENTE",
+   "tam": 64,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 33.743,
+   "x": 840,
+   "y": 2287,
+   "txt": "arcos = galáxias\n*deformadas*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "elipse",
+   "t": 33.943,
+   "x": 490,
+   "y": 2007,
+   "rx": 250,
+   "ry": 200,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 32.301,
+   "x": 430,
+   "y": 2467,
+   "txt": "massa *invisível*",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 32.101,
+   "x": 470,
+   "y": 2417,
+   "pts": [
+    [
+     470,
+     2417
+    ],
+    [
+     480,
+     2317
+    ],
+    [
+     490,
+     2247
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.167,
+   "x": 590,
+   "y": 2697,
+   "txt": "lente gravitacional · Hubble · NASA/ESA",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 35.28339999999999,
+   "x": 590,
+   "y": 2722,
+   "txt": "Aglomerado da *Bala*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 35.5834,
+   "x": 490,
+   "y": 3152,
+   "src": "bala.jpg",
+   "w": 560,
+   "prop": 1.3846,
+   "seed": 53,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 38.849,
+   "x": 820,
+   "y": 3512,
+   "txt": "*gás* ficou no meio",
+   "centro": true,
+   "tam": 44,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 40.49,
+   "x": 430,
+   "y": 3622,
+   "txt": "massa escura\n*passou direto*",
+   "centro": true,
+   "tam": 46,
+   "cor": "azul"
+  },
+  {
+   "tipo": "gif",
+   "t": 41.285,
+   "x": 890,
+   "y": 2952,
+   "src": "147_susto_streamer_pulando_da_cadeira",
+   "w": 280,
+   "gw": 272,
+   "gh": 240,
+   "prop": 1.1333,
+   "n": 29,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "fantasma!",
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 37.4334,
+   "x": 340,
+   "y": 3752,
+   "txt": "2006",
+   "tam": 44,
+   "rot": -5
+  },
+  {
+   "tipo": "linha",
+   "t": 40.29,
+   "x": 390,
+   "y": 3562,
+   "pts": [
+    [
+     390,
+     3562
+    ],
+    [
+     470,
+     3482
+    ],
+    [
+     530,
+     3412
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.4,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 37.024,
+   "x": 590,
+   "y": 3842,
+   "txt": "Aglomerado da Bala · Chandra/Hubble · NASA",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 42.31669999999999,
+   "x": 1650,
+   "y": 2722,
+   "txt": "a *cola* do cosmos",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 42.616699999999994,
+   "x": 1430,
+   "y": 3162,
+   "src": "engrenagem",
+   "w": 280,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 43.182,
+   "x": 1900,
+   "y": 3032,
+   "txt": "segura as\n*galáxias*",
+   "centro": true,
+   "tam": 46
+  },
+  {
+   "tipo": "texto",
+   "t": 43.951,
+   "x": 1920,
+   "y": 3302,
+   "txt": "0",
+   "centro": true,
+   "tam": 190,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 44.748,
+   "x": 1900,
+   "y": 3582,
+   "txt": "partículas *vistas*",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "gif",
+   "t": 44.448,
+   "x": 1430,
+   "y": 3552,
+   "src": "022_reacao_piscando_sem_entender",
+   "w": 300,
+   "gw": 380,
+   "gh": 213,
+   "prop": 1.784,
+   "n": 27,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 46.808,
+   "x": 1670,
+   "y": 3722,
+   "txt": "detectores a\n*1 km* debaixo da terra",
+   "centro": true,
+   "tam": 40,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.506,
+   "x": 1650,
+   "y": 3842,
+   "txt": "LZ (Dakota do Sul) · XENONnT · sem detecção",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 48.18339999999999,
+   "x": 2710,
+   "y": 2722,
+   "txt": "energia *escura*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 48.483399999999996,
+   "x": 2510,
+   "y": 3162,
+   "src": "supernova.jpg",
+   "w": 400,
+   "prop": 1.2864,
+   "seed": 69,
+   "ret": true,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 51.668,
+   "x": 2950,
+   "y": 3032,
+   "txt": "universo cresce\ncada vez *mais rápido*",
+   "centro": true,
+   "tam": 44
+  },
+  {
+   "tipo": "traco",
+   "t": 50.779,
+   "x": 2970,
+   "y": 3372,
+   "src": "grafico",
+   "w": 240,
+   "lw": 3,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 52.934,
+   "x": 2510,
+   "y": 3512,
+   "txt": "2011",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 52.418,
+   "x": 2960,
+   "y": 3642,
+   "txt": "NOBEL",
+   "tam": 60,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 52.818,
+   "x": 2510,
+   "y": 3632,
+   "txt": "de *Física*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 48.342,
+   "x": 2710,
+   "y": 3842,
+   "txt": "Nobel de Física 2011 · supernovas · NASA",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 53.883399999999995,
+   "x": 2710,
+   "y": 3867,
+   "txt": "será que ela *enfraquece*?",
+   "centro": true,
+   "tam": 72,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 54.1834,
+   "x": 2560,
+   "y": 4297,
+   "src": "globo",
+   "w": 360,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 53.891,
+   "x": 2980,
+   "y": 4097,
+   "txt": "2025",
+   "centro": true,
+   "tam": 110,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 54.867,
+   "x": 2970,
+   "y": 4327,
+   "txt": "DESI",
+   "tam": 60,
+   "rot": 6
+  },
+  {
+   "tipo": "gif",
+   "t": 56.239,
+   "x": 2480,
+   "y": 4677,
+   "src": "167_inteligente_gorila_pensando",
+   "w": 240,
+   "gw": 380,
+   "gh": 209,
+   "prop": 1.8182,
+   "n": 19,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 57.651,
+   "x": 2860,
+   "y": 4827,
+   "txt": "SÓ INDÍCIO",
+   "tam": 56,
+   "rot": -5
+  },
+  {
+   "tipo": "xis",
+   "t": 58.308,
+   "x": 2960,
+   "y": 4577,
+   "w": 150,
+   "cor": "vermelho",
+   "lw": 7,
+   "d": 0.4
+  },
+  {
+   "tipo": "texto",
+   "t": 58.308,
+   "x": 2960,
+   "y": 4687,
+   "txt": "*não* confirmado",
+   "centro": true,
+   "tam": 40
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 54.967,
+   "x": 2710,
+   "y": 4987,
+   "txt": "DESI · Berkeley Lab · 2025 · menos de 5 sigma",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 59.199,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "e se quase tudo for *invisível*?",
+   "centro": true,
+   "tam": 120,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Tudo que você já viu no universo é só cinco por cento do que existe. O resto é invisível, e ninguém sabe o que é.",
+   "blocos": [],
+   "duracao": 5.4333
+  },
+  {
+   "fala": "Pensa num iceberg: só a pontinha aparece. Estrelas, planetas, você: tudo isso é a pontinha.",
+   "blocos": [],
+   "duracao": 5.4667
+  },
+  {
+   "fala": "As contas fecham assim: cinco por cento é matéria normal, vinte e sete é matéria escura, e sessenta e oito é energia escura.",
+   "blocos": [],
+   "duracao": 6.3667
+  },
+  {
+   "fala": "Como sabemos? Nos anos trinta, o astrônomo Zwicky viu galáxias girando rápido demais, como se tivessem massa escondida.",
+   "blocos": [],
+   "duracao": 5.9667
+  },
+  {
+   "fala": "Nos anos setenta, Vera Rubin viu: as estrelas da borda giram tão rápido quanto as do centro. Deviam ser jogadas longe, igual criança num carrossel.",
+   "blocos": [],
+   "duracao": 6.9333
+  },
+  {
+   "fala": "Segunda prova: a luz entorta. A massa invisível age como lente e deforma as galáxias de trás.",
+   "blocos": [],
+   "duracao": 5.0667
+  },
+  {
+   "fala": "A prova mais famosa é o Aglomerado da Bala. Dois aglomerados se chocaram, o gás ficou no meio, mas a massa escura passou direto, feito fantasma.",
+   "blocos": [],
+   "duracao": 7.0333
+  },
+  {
+   "fala": "É a cola que segura as galáxias. Mas ninguém viu uma partícula dela, nem com detectores a mais de um quilômetro debaixo da terra.",
+   "blocos": [],
+   "duracao": 5.8667
+  },
+  {
+   "fala": "E a energia escura? No fim dos anos noventa, viram que o universo cresce cada vez mais rápido. Deu Nobel em dois mil e onze.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "Em dois mil e vinte e cinco, o DESI sugeriu que ela pode estar enfraquecendo. É só indício, não confirmado.",
+   "blocos": [],
+   "duracao": 5.1667
+  },
+  {
+   "fala": "Fica a pergunta: se quase tudo é invisível, o que a gente realmente conhece? Me conta nos comentários.",
+   "blocos": [],
+   "duracao": 4.5
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.8667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.5,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.739,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.46,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 3.859,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 5.983,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 9.216,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 11.45,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 11.389,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 17.817,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 19.417,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 19.947,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 20.947,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 19.657,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 23.783,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 24.913,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 27.713,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 28.513,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 24.587,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 30.717,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 33.286,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 30.387,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 35.783,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 41.485,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 37.513,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 37.244,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 44.648,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 42.726,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 48.683,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 52.498,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 48.562,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 54.947,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 56.439,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 57.731,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 55.187,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 59.199,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 59.999,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 66.307,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.0,
+ "capa_ms": 62299
+}

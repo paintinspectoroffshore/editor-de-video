@@ -1,0 +1,10 @@
+Já pensou ter seu próprio Google Fotos, rodando no seu PC, sem pagar mensalidade? 📸
+
+O Immich faz backup automático do celular, reconhece rostos, busca por texto ("praia com cachorro") e mostra suas fotos no mapa. Tudo dentro de casa.
+
+Arrasta pra ver os números no GitHub, como funciona e como instalar em 4 passos.
+
+Você trocaria o Google Fotos por ele? Comenta 👇
+Salva pra instalar no fim de semana.
+
+#immich #selfhosted #googlefotos #codigoaberto #tecnologia

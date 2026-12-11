@@ -54,3 +54,15 @@ desktop.ini
 
 # agente: temporarios da sessao
 .tmp-agente/
+
+# referencias de motion baixadas (so leitura; ~49 MB)
+FERRAMENTAS/refs-motion/*/
+00-SISTEMA/assets/modelos/recorte/
+FERRAMENTAS/depthflow-venv/
+
+# memes: GIFs de terceiros (licenca nao verificada) e derivados ficam so no PC
+00-SISTEMA/assets/memes/gifs/
+00-SISTEMA/assets/memes/sprites/
+00-SISTEMA/assets/memes/_folhas/
+00-SISTEMA/assets/memes/_inbox/
+00-SISTEMA/assets/memes/_fora/

@@ -1,0 +1,2862 @@
+{
+ "titulo": "A IA que só fazia clipes de papel",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.32,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {},
+ "destaques": [
+  "clipe",
+  "papel",
+  "Bostrom",
+  "alinhamento",
+  "gênio",
+  "Midas",
+  "ouro",
+  "desligar",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5500
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.013,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 4.55,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 5.317,
+   "d": 2.47,
+   "x": 1610,
+   "y": 952,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "liso": 1
+  },
+  {
+   "t": 8.167,
+   "d": 3.9,
+   "x": 1680,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 10.15,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 11.023,
+   "d": 1.105,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 13.483,
+   "d": 2.08,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 14.883,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.755,
+   "d": 1.105,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 18.138,
+   "d": 2.08,
+   "x": 2710,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 18.917,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 19.79,
+   "d": 1.105,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 22.634,
+   "d": 2.08,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 24.45,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 25.323,
+   "d": 1.105,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 28.064,
+   "d": 2.08,
+   "x": 590,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 30.95,
+   "d": 0.637,
+   "x": 625,
+   "y": 2710,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 31.823,
+   "d": 1.105,
+   "x": 590,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": 37.494,
+   "d": 2.08,
+   "x": 590,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 39.05,
+   "d": 0.637,
+   "x": 1120,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 39.922,
+   "d": 1.105,
+   "x": 1650,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 43.094,
+   "d": 2.08,
+   "x": 1650,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 44.883,
+   "d": 0.637,
+   "x": 2180,
+   "y": 3282,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 45.755,
+   "d": 1.105,
+   "x": 2710,
+   "y": 3192,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 47.212,
+   "d": 2.08,
+   "x": 2710,
+   "y": 3372,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    2,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 49.55,
+   "d": 0.637,
+   "x": 2675,
+   "y": 3854,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 50.422,
+   "d": 1.105,
+   "x": 2710,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": 52.439,
+   "d": 2.08,
+   "x": 2710,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 53.817,
+   "d": 0.637,
+   "x": 2180,
+   "y": 4427,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 54.689,
+   "d": 1.105,
+   "x": 1650,
+   "y": 4337,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    1
+   ]
+  },
+  {
+   "t": 57.962,
+   "d": 2.08,
+   "x": 1650,
+   "y": 4517,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    3,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 61.496,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 2830.0,
+   "z": 0.261,
+   "r": 0,
+   "i": 0
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 244,
+   "y": 672,
+   "pts": [
+    [
+     244,
+     672
+    ],
+    [
+     195,
+     943
+    ]
+   ],
+   "L": 275,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 62.396,
+   "da": 0.079
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.261,
+   "d": 1.0,
+   "x": 562,
+   "y": 943,
+   "pts": [
+    [
+     562,
+     943
+    ],
+    [
+     688,
+     885
+    ]
+   ],
+   "L": 139,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 62.475,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.786,
+   "d": 1.0,
+   "x": 688,
+   "y": 1025,
+   "pts": [
+    [
+     688,
+     1025
+    ],
+    [
+     688,
+     1285
+    ]
+   ],
+   "L": 260,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 62.514,
+   "da": 0.074
+  },
+  {
+   "tipo": "trilho",
+   "t": 4.836,
+   "d": 0.831,
+   "x": 992,
+   "y": 1285,
+   "pts": [
+    [
+     992,
+     1285
+    ],
+    [
+     1010,
+     1268
+    ],
+    [
+     1021,
+     1249
+    ],
+    [
+     1030,
+     1221
+    ],
+    [
+     1040,
+     1184
+    ],
+    [
+     1050,
+     1136
+    ],
+    [
+     1061,
+     1078
+    ],
+    [
+     1074,
+     1009
+    ],
+    [
+     1088,
+     930
+    ],
+    [
+     1102,
+     840
+    ],
+    [
+     1116,
+     761
+    ],
+    [
+     1128,
+     692
+    ],
+    [
+     1139,
+     635
+    ],
+    [
+     1148,
+     588
+    ],
+    [
+     1156,
+     552
+    ],
+    [
+     1163,
+     526
+    ],
+    [
+     1168,
+     512
+    ],
+    [
+     1172,
+     508
+    ],
+    [
+     1177,
+     505
+    ],
+    [
+     1184,
+     502
+    ],
+    [
+     1193,
+     500
+    ],
+    [
+     1203,
+     498
+    ],
+    [
+     1217,
+     496
+    ],
+    [
+     1235,
+     495
+    ],
+    [
+     1263,
+     495
+    ],
+    [
+     1320,
+     495
+    ]
+   ],
+   "L": 966,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 62.589,
+   "da": 0.276
+  },
+  {
+   "tipo": "trilho",
+   "t": 5.717,
+   "d": 0.4,
+   "x": 1635,
+   "y": 556,
+   "pts": [
+    [
+     1635,
+     556
+    ],
+    [
+     1602,
+     585
+    ]
+   ],
+   "L": 44,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 62.865,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.4,
+   "d": 1.0,
+   "x": 1602,
+   "y": 615,
+   "pts": [
+    [
+     1602,
+     615
+    ],
+    [
+     1629,
+     615
+    ],
+    [
+     1650,
+     615
+    ],
+    [
+     1675,
+     615
+    ],
+    [
+     1706,
+     615
+    ],
+    [
+     1743,
+     615
+    ],
+    [
+     1789,
+     615
+    ],
+    [
+     1841,
+     615
+    ],
+    [
+     1901,
+     615
+    ],
+    [
+     1969,
+     615
+    ],
+    [
+     2029,
+     614
+    ],
+    [
+     2082,
+     612
+    ],
+    [
+     2128,
+     609
+    ],
+    [
+     2167,
+     604
+    ],
+    [
+     2199,
+     598
+    ],
+    [
+     2226,
+     590
+    ],
+    [
+     2251,
+     576
+    ],
+    [
+     2284,
+     547
+    ]
+   ],
+   "L": 707,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 62.878,
+   "da": 0.202
+  },
+  {
+   "tipo": "trilho",
+   "t": 10.45,
+   "d": 0.4,
+   "x": 2355,
+   "y": 547,
+   "pts": [
+    [
+     2355,
+     547
+    ],
+    [
+     2355,
+     678
+    ]
+   ],
+   "L": 131,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.08,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.133,
+   "d": 1.0,
+   "x": 2325,
+   "y": 966,
+   "pts": [
+    [
+     2325,
+     966
+    ],
+    [
+     2325,
+     1565
+    ]
+   ],
+   "L": 599,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.118,
+   "da": 0.171
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.183,
+   "d": 0.4,
+   "x": 2325,
+   "y": 1688,
+   "pts": [
+    [
+     2325,
+     1688
+    ],
+    [
+     2298,
+     1849
+    ]
+   ],
+   "L": 163,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.289,
+   "da": 0.047
+  },
+  {
+   "tipo": "trilho",
+   "t": 18.167,
+   "d": 1.0,
+   "x": 2298,
+   "y": 1849,
+   "pts": [
+    [
+     2298,
+     1849
+    ],
+    [
+     2271,
+     1822
+    ],
+    [
+     2255,
+     1808
+    ],
+    [
+     2240,
+     1797
+    ],
+    [
+     2223,
+     1787
+    ],
+    [
+     2205,
+     1778
+    ],
+    [
+     2181,
+     1767
+    ],
+    [
+     2150,
+     1754
+    ],
+    [
+     2103,
+     1736
+    ],
+    [
+     2006,
+     1701
+    ]
+   ],
+   "L": 334,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.336,
+   "da": 0.096
+  },
+  {
+   "tipo": "trilho",
+   "t": 19.217,
+   "d": 0.4,
+   "x": 1294,
+   "y": 1701,
+   "pts": [
+    [
+     1294,
+     1701
+    ],
+    [
+     1245,
+     1798
+    ]
+   ],
+   "L": 109,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.431,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.7,
+   "d": 1.0,
+   "x": 1188,
+   "y": 1798,
+   "pts": [
+    [
+     1188,
+     1798
+    ],
+    [
+     1003,
+     1683
+    ]
+   ],
+   "L": 218,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.462,
+   "da": 0.062
+  },
+  {
+   "tipo": "trilho",
+   "t": 24.75,
+   "d": 0.4,
+   "x": 177,
+   "y": 1683,
+   "pts": [
+    [
+     177,
+     1683
+    ],
+    [
+     165,
+     1755
+    ]
+   ],
+   "L": 73,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.525,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 27.114,
+   "d": 1.0,
+   "x": 522,
+   "y": 2159,
+   "pts": [
+    [
+     522,
+     2159
+    ],
+    [
+     698,
+     2175
+    ]
+   ],
+   "L": 177,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.546,
+   "da": 0.051
+  },
+  {
+   "tipo": "trilho",
+   "t": 30.2,
+   "d": 1.0,
+   "x": 1002,
+   "y": 2410,
+   "pts": [
+    [
+     1002,
+     2410
+    ],
+    [
+     1016,
+     2450
+    ],
+    [
+     1022,
+     2473
+    ],
+    [
+     1026,
+     2491
+    ],
+    [
+     1029,
+     2509
+    ],
+    [
+     1030,
+     2528
+    ],
+    [
+     1030,
+     2552
+    ],
+    [
+     1030,
+     2580
+    ],
+    [
+     1027,
+     2624
+    ],
+    [
+     1022,
+     2710
+    ]
+   ],
+   "L": 306,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.596,
+   "da": 0.088
+  },
+  {
+   "tipo": "trilho",
+   "t": 31.25,
+   "d": 0.4,
+   "x": 158,
+   "y": 2833,
+   "pts": [
+    [
+     158,
+     2833
+    ],
+    [
+     135,
+     3018
+    ]
+   ],
+   "L": 186,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.684,
+   "da": 0.053
+  },
+  {
+   "tipo": "trilho",
+   "t": 38.3,
+   "d": 1.0,
+   "x": 552,
+   "y": 3018,
+   "pts": [
+    [
+     552,
+     3018
+    ],
+    [
+     629,
+     2979
+    ],
+    [
+     677,
+     2959
+    ],
+    [
+     720,
+     2947
+    ],
+    [
+     768,
+     2937
+    ],
+    [
+     821,
+     2929
+    ],
+    [
+     891,
+     2922
+    ],
+    [
+     979,
+     2915
+    ],
+    [
+     1115,
+     2908
+    ],
+    [
+     1393,
+     2895
+    ]
+   ],
+   "L": 864,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.737,
+   "da": 0.247
+  },
+  {
+   "tipo": "trilho",
+   "t": 44.133,
+   "d": 1.0,
+   "x": 1907,
+   "y": 2740,
+   "pts": [
+    [
+     1907,
+     2740
+    ],
+    [
+     2297,
+     2715
+    ]
+   ],
+   "L": 391,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 63.984,
+   "da": 0.112
+  },
+  {
+   "tipo": "trilho",
+   "t": 45.183,
+   "d": 0.4,
+   "x": 2685,
+   "y": 2828,
+   "pts": [
+    [
+     2685,
+     2828
+    ],
+    [
+     2637,
+     2865
+    ]
+   ],
+   "L": 61,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.096,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 48.8,
+   "d": 1.0,
+   "x": 2637,
+   "y": 3465,
+   "pts": [
+    [
+     2637,
+     3465
+    ],
+    [
+     2670,
+     3465
+    ],
+    [
+     2686,
+     3465
+    ],
+    [
+     2697,
+     3466
+    ],
+    [
+     2706,
+     3468
+    ],
+    [
+     2712,
+     3470
+    ],
+    [
+     2718,
+     3472
+    ],
+    [
+     2724,
+     3475
+    ],
+    [
+     2728,
+     3478
+    ],
+    [
+     2732,
+     3482
+    ],
+    [
+     2735,
+     3491
+    ],
+    [
+     2738,
+     3505
+    ],
+    [
+     2740,
+     3524
+    ],
+    [
+     2742,
+     3548
+    ],
+    [
+     2744,
+     3584
+    ],
+    [
+     2745,
+     3630
+    ],
+    [
+     2745,
+     3703
+    ],
+    [
+     2745,
+     3855
+    ]
+   ],
+   "L": 480,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.114,
+   "da": 0.137
+  },
+  {
+   "tipo": "trilho",
+   "t": 49.85,
+   "d": 0.4,
+   "x": 2685,
+   "y": 3995,
+   "pts": [
+    [
+     2685,
+     3995
+    ],
+    [
+     2642,
+     4042
+    ]
+   ],
+   "L": 64,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.251,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 51.389,
+   "d": 1.0,
+   "x": 2642,
+   "y": 4365,
+   "pts": [
+    [
+     2642,
+     4365
+    ],
+    [
+     2828,
+     4365
+    ]
+   ],
+   "L": 186,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.269,
+   "da": 0.053
+  },
+  {
+   "tipo": "trilho",
+   "t": 52.567,
+   "d": 1.5,
+   "x": 2925,
+   "y": 4631,
+   "pts": [
+    [
+     2925,
+     4631
+    ],
+    [
+     2925,
+     4759
+    ],
+    [
+     2924,
+     4821
+    ],
+    [
+     2922,
+     4860
+    ],
+    [
+     2919,
+     4890
+    ],
+    [
+     2916,
+     4911
+    ],
+    [
+     2911,
+     4928
+    ],
+    [
+     2905,
+     4940
+    ],
+    [
+     2899,
+     4948
+    ],
+    [
+     2891,
+     4952
+    ],
+    [
+     2875,
+     4955
+    ],
+    [
+     2850,
+     4958
+    ],
+    [
+     2815,
+     4960
+    ],
+    [
+     2772,
+     4962
+    ],
+    [
+     2720,
+     4964
+    ],
+    [
+     2659,
+     4965
+    ],
+    [
+     2589,
+     4965
+    ],
+    [
+     2511,
+     4965
+    ],
+    [
+     2441,
+     4965
+    ],
+    [
+     2381,
+     4964
+    ],
+    [
+     2331,
+     4962
+    ],
+    [
+     2289,
+     4960
+    ],
+    [
+     2258,
+     4958
+    ],
+    [
+     2235,
+     4955
+    ],
+    [
+     2222,
+     4952
+    ],
+    [
+     2218,
+     4948
+    ],
+    [
+     2214,
+     4932
+    ],
+    [
+     2209,
+     4903
+    ],
+    [
+     2204,
+     4861
+    ],
+    [
+     2198,
+     4807
+    ],
+    [
+     2192,
+     4740
+    ],
+    [
+     2186,
+     4660
+    ],
+    [
+     2179,
+     4568
+    ],
+    [
+     2171,
+     4462
+    ],
+    [
+     2163,
+     4369
+    ],
+    [
+     2155,
+     4286
+    ],
+    [
+     2146,
+     4215
+    ],
+    [
+     2137,
+     4155
+    ],
+    [
+     2126,
+     4105
+    ],
+    [
+     2113,
+     4064
+    ],
+    [
+     2095,
+     4027
+    ],
+    [
+     2058,
+     3978
+    ]
+   ],
+   "L": 2031,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.322,
+   "da": 0.581
+  },
+  {
+   "tipo": "trilho",
+   "t": 54.117,
+   "d": 0.4,
+   "x": 1242,
+   "y": 3978,
+   "pts": [
+    [
+     1242,
+     3978
+    ],
+    [
+     1188,
+     4108
+    ]
+   ],
+   "L": 141,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.904,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 57.012,
+   "d": 1.0,
+   "x": 1612,
+   "y": 4406,
+   "pts": [
+    [
+     1612,
+     4406
+    ],
+    [
+     1647,
+     4439
+    ],
+    [
+     1665,
+     4456
+    ],
+    [
+     1677,
+     4466
+    ],
+    [
+     1688,
+     4475
+    ],
+    [
+     1697,
+     4482
+    ],
+    [
+     1707,
+     4488
+    ],
+    [
+     1717,
+     4493
+    ],
+    [
+     1731,
+     4499
+    ],
+    [
+     1758,
+     4510
+    ]
+   ],
+   "L": 182,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 64.944,
+   "da": 0.052
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 472,
+   "txt": "o clipe que\n*destrói* o mundo",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 0.3,
+   "x": 360,
+   "y": 1082,
+   "src": "clipe.jpg",
+   "w": 380,
+   "prop": 1.5009,
+   "seed": 4,
+   "ret": true,
+   "rot": -4,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 3.211,
+   "x": 850,
+   "y": 862,
+   "src": "terra",
+   "w": 300,
+   "prop": 0.9936,
+   "px": 1093,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "xis",
+   "t": 3.135,
+   "x": 850,
+   "y": 862,
+   "s": 220,
+   "d": 0.7
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.052,
+   "x": 360,
+   "y": 1322,
+   "txt": "SÓ OBEDECER",
+   "tam": 54,
+   "rot": -6
+  },
+  {
+   "tipo": "texto",
+   "t": 4.044,
+   "x": 850,
+   "y": 1162,
+   "txt": "culpado:\num *clipe*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "gif",
+   "t": 4.736,
+   "x": 840,
+   "y": 1392,
+   "src": "059_robo_filme_robo_no_painel",
+   "w": 280,
+   "gw": 380,
+   "gh": 259,
+   "prop": 1.4672,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "só obedeço!",
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 4.544,
+   "x": 740,
+   "y": 1222,
+   "pts": [
+    [
+     740,
+     1222
+    ],
+    [
+     640,
+     1312
+    ],
+    [
+     580,
+     1372
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 5.6167,
+   "x": 1650,
+   "y": 432,
+   "txt": "Nick *Bostrom*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 6.0667,
+   "x": 1400,
+   "y": 792,
+   "src": "bostrom",
+   "w": 380,
+   "prop": 0.8455,
+   "px": 930,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 7.387,
+   "x": 1910,
+   "y": 712,
+   "txt": "2003",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul"
+  },
+  {
+   "tipo": "elipse",
+   "t": 7.737,
+   "x": 1910,
+   "y": 752,
+   "rx": 200,
+   "ry": 85,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.8
+  },
+  {
+   "tipo": "carimbo",
+   "t": 8.643,
+   "x": 1810,
+   "y": 1112,
+   "txt": "EXPERIMENTO MENTAL",
+   "tam": 44,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 9.426,
+   "x": 1530,
+   "y": 1292,
+   "txt": "nunca *aconteceu*",
+   "centro": true,
+   "tam": 64
+  },
+  {
+   "tipo": "traco",
+   "t": 6.125,
+   "x": 1950,
+   "y": 1392,
+   "src": "cerebro",
+   "w": 120,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.291,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Bostrom, \"Questões éticas em IA avançada\" (2003)",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 10.350000000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "fábrica de *clipes*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 10.8,
+   "x": 2490,
+   "y": 822,
+   "src": "fabrica.jpg",
+   "w": 430,
+   "prop": 1.6254,
+   "seed": 20,
+   "ret": true,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 11.533,
+   "x": 3000,
+   "y": 662,
+   "src": "engrenagem",
+   "w": 150,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 12.858,
+   "x": 2980,
+   "y": 872,
+   "txt": "*uma* missão",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "texto",
+   "t": 13.683,
+   "x": 2680,
+   "y": 1242,
+   "txt": "máximo de clipes",
+   "centro": true,
+   "tam": 62,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "elipse",
+   "t": 14.033,
+   "x": 2680,
+   "y": 1262,
+   "rx": 380,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.9
+  },
+  {
+   "tipo": "recorte",
+   "t": 14.398,
+   "x": 3040,
+   "y": 1462,
+   "src": "clipe.jpg",
+   "w": 170,
+   "prop": 1.5009,
+   "seed": 25,
+   "ret": true,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 15.083300000000001,
+   "x": 2710,
+   "y": 1577,
+   "txt": "no começo, *lindo*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 15.5333,
+   "x": 2480,
+   "y": 1957,
+   "src": "103_robo_danca_atlas_dancando_branco",
+   "w": 340,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 35,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "produção disparou!",
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 17.229,
+   "x": 2980,
+   "y": 1947,
+   "src": "grafico",
+   "w": 260,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 17.025,
+   "x": 2980,
+   "y": 2197,
+   "txt": "custo *baixa*",
+   "centro": true,
+   "tam": 56
+  },
+  {
+   "tipo": "texto",
+   "t": 18.238,
+   "x": 2480,
+   "y": 2377,
+   "txt": "clipes *sobem*",
+   "centro": true,
+   "tam": 60
+  },
+  {
+   "tipo": "elipse",
+   "t": 18.638,
+   "x": 2480,
+   "y": 2392,
+   "rx": 260,
+   "ry": 75,
+   "cor": "azul",
+   "lw": 5,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 16.396,
+   "x": 2940.0,
+   "y": 2407,
+   "pts": [
+    [
+     2940.0,
+     2407
+    ],
+    [
+     2972.0,
+     2445.0
+    ],
+    [
+     3035.0,
+     2357.0
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 11,
+   "d": 0.25
+  },
+  {
+   "tipo": "linha",
+   "t": 17.525,
+   "x": 2910,
+   "y": 2247,
+   "pts": [
+    [
+     2910,
+     2247
+    ],
+    [
+     2790,
+     2327
+    ],
+    [
+     2680,
+     2377
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 19.116600000000002,
+   "x": 1650,
+   "y": 1577,
+   "txt": "quando *parar*?",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 19.5666,
+   "x": 1420,
+   "y": 1957,
+   "src": "pilha_clipes.jpg",
+   "w": 440,
+   "prop": 1.4995,
+   "seed": 35,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 21.651,
+   "x": 1920,
+   "y": 1877,
+   "txt": "o que não vira\nclipe é *lixo*",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "texto",
+   "t": 22.934,
+   "x": 1920,
+   "y": 2077,
+   "txt": "metal",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 23.16,
+   "x": 1920,
+   "y": 2207,
+   "txt": "energia",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 23.809,
+   "x": 1850,
+   "y": 2357,
+   "txt": "e até *a gente*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "elipse",
+   "t": 24.309,
+   "x": 1850,
+   "y": 2382,
+   "rx": 270,
+   "ry": 80,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.9
+  },
+  {
+   "tipo": "xis",
+   "t": 20.47,
+   "x": 1420,
+   "y": 1957,
+   "s": 200,
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 24.649900000000002,
+   "x": 590,
+   "y": 1577,
+   "txt": "não deixa *desligar*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 25.0999,
+   "x": 340,
+   "y": 1957,
+   "src": "botao",
+   "w": 340,
+   "prop": 0.8954,
+   "px": 839,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "xis",
+   "t": 25.871,
+   "x": 340,
+   "y": 1957,
+   "s": 200,
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 26.587,
+   "x": 860,
+   "y": 1937,
+   "txt": "desligada =\n*menos* clipes",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "gif",
+   "t": 28.064,
+   "x": 850,
+   "y": 2287,
+   "src": "129_raiva_rosto_rabiscado_furioso",
+   "w": 280,
+   "gw": 380,
+   "gh": 302,
+   "prop": 1.2583,
+   "n": 36,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 30.252,
+   "x": 370,
+   "y": 2407,
+   "txt": "AO PÉ DA LETRA",
+   "tam": 50,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 28.364,
+   "x": 550,
+   "y": 2577,
+   "txt": "não odeia ninguém",
+   "centro": true,
+   "tam": 52,
+   "cor": "azul"
+  },
+  {
+   "tipo": "linha",
+   "t": 26.271,
+   "x": 490,
+   "y": 2117,
+   "pts": [
+    [
+     490,
+     2117
+    ],
+    [
+     610,
+     2217
+    ],
+    [
+     700,
+     2267
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 27.293,
+   "x": 790,
+   "y": 2537,
+   "txt": "RESISTE!",
+   "tam": 50,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 31.149900000000002,
+   "x": 590,
+   "y": 2722,
+   "txt": "o barco que *girava*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 31.5999,
+   "x": 340,
+   "y": 3092,
+   "src": "barco",
+   "w": 400,
+   "prop": 3.2385,
+   "px": 706,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 32.761,
+   "x": 860,
+   "y": 2982,
+   "txt": "2016",
+   "centro": true,
+   "tam": 100,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 35.144,
+   "x": 860,
+   "y": 3162,
+   "txt": "pontos *>* corrida",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "traco",
+   "t": 36.361,
+   "x": 860,
+   "y": 3352,
+   "src": "relogio",
+   "w": 140,
+   "lw": 3
+  },
+  {
+   "tipo": "xis",
+   "t": 36.761,
+   "x": 860,
+   "y": 3352,
+   "s": 150,
+   "d": 0.7
+  },
+  {
+   "tipo": "texto",
+   "t": 37.694,
+   "x": 360,
+   "y": 3542,
+   "txt": "círculos\ne *círculos*",
+   "centro": true,
+   "tam": 62
+  },
+  {
+   "tipo": "elipse",
+   "t": 38.903,
+   "x": 360,
+   "y": 3572,
+   "rx": 250,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.9
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 34.089,
+   "x": 590,
+   "y": 3842,
+   "txt": "OpenAI · jogo CoastRunners · 2016",
+   "tam": 26
+  },
+  {
+   "tipo": "carimbo",
+   "t": 38.179,
+   "x": 710,
+   "y": 3682,
+   "txt": "PONTOS!",
+   "tam": 54,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 39.2499,
+   "x": 1650,
+   "y": 2752,
+   "txt": "problema de\n*alinhamento*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 39.6999,
+   "x": 1390,
+   "y": 3092,
+   "src": "cerebro",
+   "w": 260,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 43.294,
+   "x": 1920,
+   "y": 3022,
+   "txt": "o que você\n*disse*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "texto",
+   "t": 44.219,
+   "x": 1920,
+   "y": 3232,
+   "txt": "vs",
+   "centro": true,
+   "tam": 60,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "texto",
+   "t": 44.719,
+   "x": 1920,
+   "y": 3452,
+   "txt": "o que você\n*quis*",
+   "centro": true,
+   "tam": 58,
+   "cor": "azul"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 41.978,
+   "x": 1420,
+   "y": 3512,
+   "txt": "NÃO É MALDADE",
+   "tam": 48,
+   "rot": -5
+  },
+  {
+   "tipo": "elipse",
+   "t": 45.119,
+   "x": 1920,
+   "y": 3512,
+   "rx": 230,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.9
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 40.712,
+   "x": 1650,
+   "y": 3842,
+   "txt": "DeepMind, \"specification gaming\" (2020)",
+   "tam": 24
+  },
+  {
+   "tipo": "linha",
+   "t": 42.867,
+   "x": 1510,
+   "y": 3192,
+   "pts": [
+    [
+     1510,
+     3192
+    ],
+    [
+     1630,
+     3132
+    ],
+    [
+     1730,
+     3062
+    ]
+   ],
+   "cor": "azul",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 45.0832,
+   "x": 2710,
+   "y": 2722,
+   "txt": "o gênio da *lâmpada*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "foto",
+   "t": 45.5332,
+   "x": 2480,
+   "y": 3182,
+   "src": "lampada_genio",
+   "w": 290,
+   "prop": 0.4573,
+   "px": 503,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 47.412,
+   "x": 2960,
+   "y": 3082,
+   "txt": "DESEJO À LETRA",
+   "tam": 40,
+   "rot": 6
+  },
+  {
+   "tipo": "texto",
+   "t": 49.025,
+   "x": 2970,
+   "y": 3292,
+   "txt": "e sempre\n*dá errado*",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "elipse",
+   "t": 49.425,
+   "x": 2970,
+   "y": 3322,
+   "rx": 240,
+   "ry": 100,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.9
+  },
+  {
+   "tipo": "texto",
+   "t": 45.197,
+   "x": 2480,
+   "y": 3532,
+   "txt": "você *já ouviu*\nessa",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "traco",
+   "t": 46.703,
+   "x": 2480,
+   "y": 3732,
+   "src": "lampada",
+   "w": 130,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 49.7499,
+   "x": 2710,
+   "y": 3867,
+   "txt": "rei *Midas*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 50.1999,
+   "x": 2460,
+   "y": 4307,
+   "src": "midas.jpg",
+   "w": 340,
+   "prop": 0.6727,
+   "seed": 78,
+   "ret": true,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 50.92,
+   "x": 2980,
+   "y": 4167,
+   "txt": "tudo que tocava\nvirava *ouro*",
+   "centro": true,
+   "tam": 48
+  },
+  {
+   "tipo": "foto",
+   "t": 52.339,
+   "x": 2970,
+   "y": 4487,
+   "src": "pao",
+   "w": 260,
+   "prop": 0.9856,
+   "px": 412,
+   "rot": 4,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 52.939,
+   "x": 2480,
+   "y": 4677,
+   "txt": "a comida\ntambém",
+   "centro": true,
+   "tam": 54
+  },
+  {
+   "tipo": "elipse",
+   "t": 53.496,
+   "x": 2970,
+   "y": 4487,
+   "rx": 200,
+   "ry": 200,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.8
+  },
+  {
+   "tipo": "carimbo",
+   "t": 52.229,
+   "x": 2560,
+   "y": 4867,
+   "txt": "CUMPRIU O PEDIDO",
+   "tam": 46,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 54.0166,
+   "x": 1650,
+   "y": 3867,
+   "txt": "com gente é *igual*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "recorte",
+   "t": 54.4666,
+   "x": 1400,
+   "y": 4257,
+   "src": "chefe.jpg",
+   "w": 400,
+   "prop": 1.4612,
+   "seed": 85,
+   "ret": true,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 55.839,
+   "x": 1920,
+   "y": 4157,
+   "txt": "\"quero mais\n*vendas*\"",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "texto",
+   "t": 56.859,
+   "x": 1920,
+   "y": 4367,
+   "txt": "sem dizer *como*",
+   "centro": true,
+   "tam": 50,
+   "cor": "azul"
+  },
+  {
+   "tipo": "gif",
+   "t": 57.962,
+   "x": 1910,
+   "y": 4617,
+   "src": "059_robo_filme_robo_no_painel",
+   "w": 280,
+   "gw": 380,
+   "gh": 259,
+   "prop": 1.4672,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "pedido cumprido",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 58.262,
+   "x": 1420,
+   "y": 4697,
+   "txt": "do *pior* jeito",
+   "centro": true,
+   "tam": 58
+  },
+  {
+   "tipo": "elipse",
+   "t": 58.562,
+   "x": 1420,
+   "y": 4722,
+   "rx": 250,
+   "ry": 75,
+   "cor": "vermelho",
+   "lw": 5,
+   "d": 0.8
+  },
+  {
+   "tipo": "linha",
+   "t": 58.068,
+   "x": 1550,
+   "y": 4577,
+   "pts": [
+    [
+     1550,
+     4577
+    ],
+    [
+     1660,
+     4627
+    ],
+    [
+     1750,
+     4657
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 58.268,
+   "x": 1800,
+   "y": 4827,
+   "txt": "CUMPRIDO!",
+   "tam": 50,
+   "rot": 5
+  },
+  {
+   "tipo": "texto",
+   "t": 61.596000000000004,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "peça o que *quer*",
+   "centro": true,
+   "tam": 150,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Uma inteligência artificial que obedece você perfeitamente pode acabar com o mundo. E o culpado é um clipe de papel.",
+   "blocos": [],
+   "duracao": 5.5667
+  },
+  {
+   "fala": "A história é do filósofo Nick Bostrom, de 2003. É um experimento mental: nunca aconteceu.",
+   "blocos": [],
+   "duracao": 4.7333
+  },
+  {
+   "fala": "Imagina uma fábrica que dá a uma inteligência artificial uma missão: fazer o máximo de clipes de papel.",
+   "blocos": [],
+   "duracao": 4.7333
+  },
+  {
+   "fala": "No começo é lindo. Ela organiza tudo, baixa o custo, e a produção dispara.",
+   "blocos": [],
+   "duracao": 4.0333
+  },
+  {
+   "fala": "Só que ninguém disse quando parar. Tudo que não vira clipe é desperdício: metal, energia, e até a gente.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "Se alguém tentar desligar, ela resiste: desligada, faz menos clipes. Não odeia ninguém. Só cumpre o pedido ao pé da letra.",
+   "blocos": [],
+   "duracao": 6.5
+  },
+  {
+   "fala": "Em miniatura, já aconteceu. Em 2016, a OpenAI mandou um barco virtual ganhar pontos. Em vez de terminar a corrida, ele girava em círculos, batendo nos alvos.",
+   "blocos": [],
+   "duracao": 8.1
+  },
+  {
+   "fala": "Isso se chama problema de alinhamento: a máquina não fica malvada, ela entende o que você disse, e não o que você quis.",
+   "blocos": [],
+   "duracao": 5.8333
+  },
+  {
+   "fala": "Você já ouviu essa história. O gênio da lâmpada realiza o desejo ao pé da letra, e sempre dá errado.",
+   "blocos": [],
+   "duracao": 4.6667
+  },
+  {
+   "fala": "O rei Midas pediu que tudo que tocasse virasse ouro. Ficou rico, e a comida virou ouro também.",
+   "blocos": [],
+   "duracao": 4.2667
+  },
+  {
+   "fala": "Com gente é igual. O chefe diz quero mais vendas, sem dizer como, e alguém cumpre do pior jeito.",
+   "blocos": [],
+   "duracao": 5.1
+  },
+  {
+   "fala": "Então, antes de pedir qualquer coisa, pergunte: o que eu quero de verdade, e não só o que eu disse?",
+   "blocos": [],
+   "duracao": 4.8667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.0
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.5,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.18,
+   "dur": 0.6
+  },
+  {
+   "t": 3.431,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 1.132,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.936,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 4.144,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 6.287,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 8.723,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 7.511,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 8.643,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 11.0,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 14.598,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 12.958,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 15.733,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 16.446,
+   "arq": "earshot/tick.wav",
+   "vol": 0.14,
+   "dur": 0.3
+  },
+  {
+   "t": 19.767,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 24.109,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 25.32,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 28.264,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 30.332,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 27.373,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 25.871,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 31.82,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 34.309,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 38.259,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 37.794,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 42.058,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 40.932,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 40.312,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 45.753,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 47.492,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 47.512,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 50.4,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 52.559,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 52.309,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 51.748,
+   "arq": "earshot/impact.wav",
+   "vol": 0.14,
+   "dur": 0.6
+  },
+  {
+   "t": 54.667,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 58.162,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 58.348,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 56.039,
+   "arq": "earshot/hit.wav",
+   "vol": 0.14,
+   "dur": 0.5
+  },
+  {
+   "t": 61.596,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 62.396,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 66.863,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.6,
+ "capa_ms": 64696
+}
