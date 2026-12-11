@@ -1,0 +1,52 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "tailPaddingSeconds": 0.6,
+ "theme": "minimalist-diagram",
+ "cuts": [
+  {
+   "id": "a",
+   "type": "text_card",
+   "in_seconds": 0,
+   "out_seconds": 2.5,
+   "text": "Instalar em 1 comando"
+  },
+  {
+   "id": "b",
+   "type": "terminal_scene",
+   "in_seconds": 2.5,
+   "out_seconds": 8.5,
+   "terminalTitle": "PowerShell",
+   "steps": [
+    {
+     "kind": "cmd",
+     "text": "winget install ffmpeg"
+    },
+    {
+     "kind": "out",
+     "text": "Baixando... 100%"
+    },
+    {
+     "kind": "pill",
+     "text": "instalado ✓"
+    },
+    {
+     "kind": "cmd",
+     "text": "ffmpeg -version"
+    },
+    {
+     "kind": "out",
+     "text": "ffmpeg version 8.0"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "type": "progress_bar",
+   "in_seconds": 8.5,
+   "out_seconds": 12,
+   "progress": 100,
+   "progressLabel": "Pronto para usar"
+  }
+ ]
+}

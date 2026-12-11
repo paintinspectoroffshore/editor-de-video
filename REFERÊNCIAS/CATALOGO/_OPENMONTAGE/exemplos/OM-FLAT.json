@@ -1,0 +1,43 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "tailPaddingSeconds": 0.6,
+ "theme": "flat-motion-graphics",
+ "cuts": [
+  {
+   "id": "a",
+   "type": "hero_title",
+   "in_seconds": 0,
+   "out_seconds": 3,
+   "text": "Seu PC trabalha por você",
+   "subtitle": "enquanto você dorme"
+  },
+  {
+   "id": "b",
+   "type": "stat_card",
+   "in_seconds": 3,
+   "out_seconds": 6,
+   "stat": "24 h",
+   "subtitle": "um agente rodando sem parar"
+  },
+  {
+   "id": "c",
+   "type": "comparison",
+   "in_seconds": 6,
+   "out_seconds": 9.5,
+   "title": "Antes x depois",
+   "leftLabel": "Na mão",
+   "leftValue": "3 horas",
+   "rightLabel": "Com agente",
+   "rightValue": "5 minutos"
+  },
+  {
+   "id": "d",
+   "type": "hero_title",
+   "in_seconds": 9.5,
+   "out_seconds": 12,
+   "text": "Segue o Well",
+   "subtitle": "@well.free · todo dia algo novo"
+  }
+ ]
+}

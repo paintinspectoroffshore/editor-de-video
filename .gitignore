@@ -65,3 +65,6 @@ FERRAMENTAS/refs-motion/*/
 00-SISTEMA/assets/memes/_folhas/
 00-SISTEMA/assets/memes/_inbox/
 00-SISTEMA/assets/memes/_fora/
+
+# OpenMontage (AGPL-3.0, clonado; reinstalar pela skill openmontage)
+FERRAMENTAS/OpenMontage/

@@ -1,0 +1,51 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "tailPaddingSeconds": 0.6,
+ "theme": "clean-professional",
+ "cuts": [
+  {
+   "id": "a",
+   "type": "hero_title",
+   "in_seconds": 0,
+   "out_seconds": 3,
+   "text": "Onde vai o seu salário?",
+   "subtitle": "média do brasileiro"
+  },
+  {
+   "id": "b",
+   "type": "bar_chart",
+   "in_seconds": 3,
+   "out_seconds": 7.5,
+   "title": "Gasto mensal",
+   "chartData": [
+    {
+     "label": "Moradia",
+     "value": 35
+    },
+    {
+     "label": "Comida",
+     "value": 25
+    },
+    {
+     "label": "Transporte",
+     "value": 15
+    },
+    {
+     "label": "Lazer",
+     "value": 10
+    }
+   ],
+   "showValues": true
+  },
+  {
+   "id": "c",
+   "type": "callout",
+   "in_seconds": 7.5,
+   "out_seconds": 12,
+   "callout_type": "tip",
+   "title": "Dica",
+   "text": "Anote tudo por 30 dias antes de cortar qualquer gasto."
+  }
+ ]
+}
