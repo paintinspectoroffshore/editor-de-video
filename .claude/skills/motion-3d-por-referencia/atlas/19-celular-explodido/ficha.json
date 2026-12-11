@@ -1,0 +1,16 @@
+{
+  "numero": 19,
+  "nome": "Celular explodido em camadas",
+  "estilo": "Vista explodida em camadas, luz de neon",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-11",
+  "video": "celular-explodido.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Um celular de vidro e alumínio flutua sobre um palco escuro com anéis de luz ciano e magenta. Ele se abre em seis camadas empilhadas na vertical (vidro, tela OLED, placa com chip, bateria, módulo de câmeras e carcaça) enquanto tomba para a horizontal, ganha seis chamadas numeradas em PT-BR e se remonta fechando com uma frase.",
+  "mostrado_aqui": "O que tem dentro de um celular: vidro, tela OLED, placa e chip, bateria, câmeras e carcaça. Na tela: \"O QUE TEM DENTRO / DO SEU CELULAR\", seis chamadas numeradas e o fecho \"SEIS CAMADAS / UM APARELHO\". As especificações (4.800 mAh) são ilustrativas.",
+  "bom_para": "Mostrar de que é feito um produto, serviço ou método em camadas: \"as seis camadas de uma oferta\", \"o que tem dentro de um app\".",
+  "referencia_de_metodo": "Vista explodida de produto, como descrita em https://xo3d.co.uk/resources/3d-animation/product-animation/exploded-animations/ e nos exemplos reunidos em https://advids.co/blog/30-creative-3d-exploded-view-video-examples-to-showcase-technical-insights (só a estrutura do estilo; objeto, paleta, textos e código são nossos)."
+}

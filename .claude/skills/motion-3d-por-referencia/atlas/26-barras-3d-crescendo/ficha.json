@@ -1,0 +1,16 @@
+{
+  "numero": 26,
+  "nome": "Barras 3D crescendo",
+  "estilo": "Infográfico 3D claro e colorido",
+  "tipo": "Dado",
+  "aprovado_em": "2026-12-11",
+  "video": "barras-3d-crescendo.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1080×1920 (vertical 9:16), 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Seis barras arredondadas, de azul a rosa, crescem com leve estouro sobre uma plataforma branca, cada uma com etiqueta de valor que conta. Uma linha de tendência azul cresce acima das barras terminando numa seta, e moedas douradas giram ao fundo.",
+  "mostrado_aqui": "Vendas de janeiro a junho (valores ilustrativos). Na tela: \"VENDAS / MÊS A MÊS\", meses, valores e \"UM MÊS DE CADA VEZ / ATÉ DOBRAR O JOGO\".",
+  "bom_para": "Crescimento ao longo do tempo: faturamento, seguidores, vendas. Vertical, pronto para Reels.",
+  "referencia_de_metodo": "Dados traduzidos em objetos 3D como nos trabalhos de 3D da BUCK (https://buck.co/work/tag/3d). Só a ideia; estilo claro, barras e código são nossos."
+}

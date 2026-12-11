@@ -1,0 +1,16 @@
+{
+  "numero": 25,
+  "nome": "Cofre que abre",
+  "estilo": "Cofre de aço em luz dramática",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-11",
+  "video": "cofre-seguranca.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Um cofre de aço escovado com rebites, dobradiças e porta redonda com roda de seis raios. A roda gira, oito travas recuam, o led muda de vermelho para verde e a porta abre revelando um escudo verde holográfico cercado de cartões de dados, com luz dourada e poeira.",
+  "mostrado_aqui": "Como um dado é protegido. Na tela: \"SEUS DADOS TRANCADOS\", três passos e \"SEGURANÇA DE VERDADE / COMEÇA NA SENHA\".",
+  "bom_para": "Segurança, senhas, privacidade, backup, contratos: qualquer coisa trancada que abre com a chave certa.",
+  "referencia_de_metodo": "Materiais fotorrealistas e iluminação dramática em vídeos de tecnologia (https://advids.co/case-studies/honeywell-advids-premium-launch-video-for-high-impact-technology-demonstration). Só a estrutura; o cofre e o código são nossos."
+}

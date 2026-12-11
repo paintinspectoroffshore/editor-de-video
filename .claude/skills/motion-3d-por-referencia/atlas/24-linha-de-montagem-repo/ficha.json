@@ -1,0 +1,16 @@
+{
+  "numero": 24,
+  "nome": "Linha de montagem: do código ao instalador",
+  "estilo": "Esteira industrial de brinquedo",
+  "tipo": "Passo a passo",
+  "aprovado_em": "2026-12-11",
+  "video": "linha-de-montagem-repo.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 10,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Uma esteira de brinquedo em tons de pêssego carrega caixotes de código por duas máquinas, uma verde que compila e uma laranja que embrulha. Saem como caixas de instalador e a última sobe num pedestal com botão \"INSTALAR\" e confete.",
+  "mostrado_aqui": "O caminho de um projeto do GitHub até virar instalador. Na tela: \"DO CÓDIGO AO INSTALADOR\", quatro placas e \"PROJETO DO GITHUB / EM POUCOS CLIQUES\".",
+  "bom_para": "Qualquer processo em etapas: do pedido à entrega, da ideia ao produto, do lead à venda.",
+  "referencia_de_metodo": "Máquinas lúdicas da ManvsMachine (https://motionarray.com/learn/motion-design/studio-spotlight-manvsmachine/) e a linguagem de linha de produção em vídeos de produto (https://maverickframe.com/blog/product-animation-use-cases/). Só a estrutura; objetos, cores e código são nossos."
+}

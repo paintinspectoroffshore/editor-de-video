@@ -30,6 +30,7 @@ Chaves (ElevenLabs, Instagram, Telegram) são opcionais: sem elas a voz cai para
 - **`piloto`**: piloto automático de ponta a ponta (pesquisa → pauta → roteiro → produção → entrega ao Hermes → aprovação no app → publicação). Referência: `REFERÊNCIAS/AUTOMACAO.md`.
 - **`remotion-best-practices`**: skill oficial do Remotion (consulte ao criar componentes novos).
 - **`objeto-3d-realista`**: qualquer objeto 3D realista e detalhado (eletrônico, veículo, embalagem, móvel, comida, arquitetura…) no Motor3D: ficha → primária/secundária/micro → `MAT` → 4 vistas; serve ao vídeo, ao padrão 01 (`--alfa`) e ao HTML. Regras: `REFERÊNCIAS/MOTOR-3D.md`.
+- **`blender-cena-pintada`**: cena aérea de entardecer no Blender por código (prédio, campos, mata, céu HDRI, luz e sombra reais, acabamento de pintura) + `compor.py`/`medir.py` para comparar com referência; ~4 min/quadro, bom para fundos e planos 2,5D.
 - **`carrossel-animado`**: carrossel em vídeo 4:5 que monta um fluxo (padrão 01 + ref. 57); só json, layouts automáticos, sem ler código.
 - **`vox-director`** (MIT): papercraft/colagem estilo Vox (variante 01-D). Ritmo e continuidade (lições do onetake, licença não comercial, só ideias): `REFERÊNCIAS/RITMO.md`.
 - **`opuscar`**: Reel "no estilo X" a partir dos 99 estilos de filme do Lemo-Opuscar (tabela, viabilidade e top da X-GO em `REFERÊNCIAS/OPUSCAR.md`).

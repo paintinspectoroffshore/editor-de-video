@@ -1,0 +1,16 @@
+{
+  "numero": 21,
+  "nome": "Ilha do servidor e da nuvem",
+  "estilo": "Diorama flutuante em argila digital",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-11",
+  "video": "diorama-servidor-nuvem.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Uma ilha de grama flutuando num céu claro, com três servidores azuis de luzes piscando, uma nuvem de esferas brancas e um celular na frente. Cabos ligam tudo e pacotes coloridos viajam do servidor à nuvem e ao celular. Tudo nasce com salto elástico, como argila.",
+  "mostrado_aqui": "Onde mora um site: servidor guarda, nuvem entrega, celular recebe. Na tela: \"ONDE MORA O SEU SITE?\", três chamadas e \"TODO SITE COMEÇA / NUM COMPUTADOR / SEMPRE LIGADO\".",
+  "bom_para": "Explicar infraestrutura invisível: hospedagem, nuvem, backup, API.",
+  "referencia_de_metodo": "Mundos 3D coloridos e táteis da BUCK (https://buck.co/work/tag/3d), em que a máquina vira cenário. Só a estrutura; objetos, paleta e código são nossos."
+}

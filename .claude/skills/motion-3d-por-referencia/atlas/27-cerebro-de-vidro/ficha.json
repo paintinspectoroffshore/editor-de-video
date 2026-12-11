@@ -1,0 +1,16 @@
+{
+  "numero": 27,
+  "nome": "Cérebro de vidro com sinapses",
+  "estilo": "Vidro e luz sobre fundo escuro",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-11",
+  "video": "cerebro-de-vidro.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Um cérebro de vidro azulado, com dobras e borda iluminada em ciano e rosa, gira devagar. Dentro, quase duzentos neurônios acendem e se ligam por fios de luz com pulsos. Um contador sobe até 86 bilhões e a cena fecha dizendo que as IAs se inspiram nisso.",
+  "mostrado_aqui": "O cérebro como rede. Na tela: \"BILHÕES DE CONEXÕES\", o contador \"NEURÔNIOS NO CÉREBRO HUMANO · 86 bilhões\" com fonte (Herculano-Houzel, 2009) e \"AS IAS SE INSPIRAM NISSO / REDES DE NEURÔNIOS ARTIFICIAIS\".",
+  "bom_para": "Explicar IA, aprendizado, memória, rede de contatos: qualquer rede de nós que se ilumina.",
+  "referencia_de_metodo": "Vidro e luz tratados com cuidado como no filme \"Imagination Machine\" da Bombay Sapphire (https://www.creativebloq.com/3d/creating-imagination-machine-bombay-sapphire-21410688) e em casos de vidro fotorrealista (https://advids.co/case-studies/honeywell-advids-premium-launch-video-for-high-impact-technology-demonstration). Só a estrutura; cérebro, rede e código são nossos."
+}

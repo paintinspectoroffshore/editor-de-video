@@ -1,0 +1,16 @@
+{
+  "numero": 28,
+  "nome": "Chip e placa com fluxo de luz",
+  "estilo": "Placa de circuito em luz de néon",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-11",
+  "video": "chip-fluxo-de-luz.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Uma placa de circuito azul-petróleo com serigrafia, pinos dourados e capacitores, vista de câmera baixa que sobe. No centro, um processador metálico \"X-GO\" bate como um coração e dele saem dezenas de trilhas de cobre com pulsos de luz até pequenos componentes nas pontas.",
+  "mostrado_aqui": "Como um chip trabalha. Na tela: \"BILHÕES DE INTERRUPTORES\", \"TRANSISTORES EM UM CHIP ATUAL · dezenas de bilhões\" e \"TUDO QUE VOCÊ FAZ NA TELA / PASSA POR AQUI\".",
+  "bom_para": "Hardware, processamento, velocidade, IA, bateria: tecnologia por dentro.",
+  "referencia_de_metodo": "Animação de produto com luz e controles iluminados (https://maverickframe.com/blog/product-animation-use-cases/) e a linguagem de luz de vídeos de demonstração de tecnologia (https://advids.co/case-studies/honeywell-advids-premium-launch-video-for-high-impact-technology-demonstration). Só a estrutura; placa e código são nossos."
+}

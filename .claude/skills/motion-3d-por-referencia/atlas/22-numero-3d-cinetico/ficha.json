@@ -1,0 +1,16 @@
+{
+  "numero": 22,
+  "nome": "Número 3D que conta",
+  "estilo": "Tipografia 3D cromada com reflexo",
+  "tipo": "Dado",
+  "aprovado_em": "2026-12-11",
+  "video": "numero-3d-cinetico.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 9,
+  "formato": "1920×1080, 24 quadros por segundo, sem áudio",
+  "motor": "three.js (cena 100% em código; textos com a fonte Inter embarcada) + Chrome sem janela + ffmpeg",
+  "descricao": "Um número gigante em letras extrudadas de metal cromado, com \"+\" e \"%\" rosa-neon, entra girando, conta de 0 a 247 e estoura num pulso com anéis de energia e confete. Chão espelhado e luzes magenta e ciano.",
+  "mostrado_aqui": "Um crescimento de 247% em 12 meses. Na tela: \"SEU NEGÓCIO EM 12 MESES\", o número contando e \"DE CRESCIMENTO NAS VENDAS\" com \"exemplo ilustrativo\". O número é fictício.",
+  "bom_para": "Revelar um número que importa: crescimento, economia, seguidores, tempo ganho.",
+  "referencia_de_metodo": "Tipografia cinética e materiais de vidro e metal em estúdios como a ManvsMachine (https://motionarray.com/learn/motion-design/studio-spotlight-manvsmachine/) e vídeos técnicos com tipografia em movimento (https://advids.co/case-studies/honeywell-advids-premium-launch-video-for-high-impact-technology-demonstration). Só a técnica; texto, cor e código são nossos."
+}
