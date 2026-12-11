@@ -79,7 +79,7 @@
     const card = h('article', { class: 'cartao-estilo', tabindex: 0 },
       h('div', { class: 'cartao-midia' }, midia, acoes),
       h('div', { class: 'cartao-info' },
-        h('div', { class: 'cartao-linha' }, h('strong', null, it.nome), h('span', { class: 'selo ' + seloClasse(it.selo) }, it.selo || it.grupo || ''), h('span', { class: 'esp' }), h('span', { class: 'num' }, it.numero != null ? String(it.numero).padStart(2, '0') : '')),
+        h('div', { class: 'cartao-linha' }, h('strong', null, it.nome), h('span', { class: 'selo ' + seloClasse(it.selo) }, it.selo || it.grupo || ''), h('span', { class: 'esp' }), it.n_provas ? h('span', { class: 'selo-prova', title: 'Vídeos finais reais feitos neste estilo' }, '✓ ' + it.n_provas + (it.n_provas > 1 ? ' vídeos' : ' vídeo')) : null, h('span', { class: 'num' }, it.numero != null ? String(it.numero).padStart(2, '0') : '')),
         h('small', { title: it.bom_para || it.descricao || '' }, [it.familia, it.tipo || it.formato, it.duracao_s != null ? XG.dur(it.duracao_s) : ''].filter(Boolean).join(' · '))));
     if (video) {
       const tocar = () => { if (!video.src) video.src = XG.midia(it.video); video.play().catch(() => {}); };
@@ -129,7 +129,7 @@
       faixa.hidden = !(cfg.faixa3d && a.id === '3d');
       XG.limpar(grade); grade.appendChild(XG.vazio('Carregando estilos…'));
       try {
-        if (!cache[a.id]) cache[a.id] = (await XG.get('/api/estilos?grupo=' + a.grupo)).filter(a.filtro || (() => true));
+        if (!cache[a.id]) cache[a.id] = (await XG.get('/api/estilos?grupo=' + a.grupo + (XG.cfg && XG.cfg.so_validados === false ? '&todos=1' : ''))).filter(a.filtro || (() => true));
         contagens[a.id] = cache[a.id].length;
         pintarAbas();
         const fams = Array.from(new Set(cache[a.id].map((i) => i.familia).filter(Boolean))).sort();
@@ -212,8 +212,8 @@
       XG.estudioEstilos(host, {
         aba: 'motion', titulo1: 'Motion em', titulo2: 'infinitos estilos', selo: 'Biblioteca de motion',
         abas: [
+          { id: '3d', rotulo: '3D · Atlas', grupo: '3d', contagem: 'atlas' },
           { id: 'estilos', rotulo: 'Estilos', grupo: 'estilos', contagem: 'estilos' },
-          { id: '3d', rotulo: '3D', grupo: '3d', contagem: 'atlas' },
           { id: 'inspiracao', rotulo: 'Inspiração', grupo: 'inspiracao', contagem: 'inspiracao' },
           { id: 'meus', rotulo: 'Meus motions', grupo: 'meus' },
         ],

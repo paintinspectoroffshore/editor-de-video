@@ -4,14 +4,14 @@
   const { h } = XG;
 
   const ABAS = [
-    ['imagem', '01', 'Imagem'], ['video', '02', 'Vídeo'], ['website', '03', 'Website'], ['carrossel', '04', 'Carrossel'],
-    ['apresentacao', '05', 'Apresentação'], ['motion', '06', 'Motion'], ['edicao', '07', 'Edição de vídeo'], ['lut', '08', 'Lut'],
+    ['atlas', '01', 'Atlas 3D'], ['piloto', '02', 'Piloto'], ['video', '03', 'Vídeo'], ['motion', '04', 'Animação'], ['carrossel', '05', 'Carrossel'],
+    ['imagem', '06', 'Imagem'], ['website', '07', 'Site'], ['apresentacao', '08', 'Apresentação'], ['edicao', '09', 'Edição de vídeo'], ['lut', '10', 'Cor (LUT)'],
   ];
 
   // Abas sem galeria: caixa com modelo pronto + explicação da ferramenta que o Claude usa.
   const SIMPLES = {
     website: {
-      t1: 'Website', t2: 'em minutos', aba: 'website',
+      t1: 'Site', t2: 'em minutos', aba: 'website',
       expl: 'O Claude monta uma página HTML/landing da X-GO Store (arquivo único, sem build), no visual da marca, pronta para abrir no navegador.',
       modelo: 'Crie uma página HTML (landing page) da X-GO Store, em arquivo único e sem dependências.\n\nObjetivo da página: [O QUE ELA VENDE OU EXPLICA]\nProduto ou projeto: [NOME E LINK DO GITHUB]\nChamada para ação: [TEXTO DO BOTÃO]\nVisual: [ESCURO COM ROXO/ROSA OU OUTRO]\n\nTudo em português do Brasil.',
     },
@@ -56,13 +56,15 @@
 
   XG.telas.studio = {
     render(host, sub) {
-      let atual = ABAS.some((a) => a[0] === sub) ? sub : 'motion';
+      let atual = ABAS.some((a) => a[0] === sub) ? sub : 'atlas';
       const barra = h('nav', { class: 'studio-abas', 'aria-label': 'Abas do Studio' });
       const corpo = h('div', { class: 'studio-corpo' });
       ABAS.forEach(([id, n, rot]) => barra.appendChild(h('a', { href: '#studio/' + id, class: 'studio-aba' + (id === atual ? ' ativa' : ''), 'aria-current': id === atual ? 'page' : null },
         h('small', null, n), ' ' + rot)));
       host.appendChild(barra); host.appendChild(corpo);
-      if (atual === 'imagem') XG.telas.imagem.render(corpo);
+      if (atual === 'atlas') XG.telas.atlas.render(corpo);
+      else if (atual === 'piloto') XG.telas.piloto.render(corpo);
+      else if (atual === 'imagem') XG.telas.imagem.render(corpo);
       else if (atual === 'motion') XG.telas.motion.render(corpo);
       else if (ABAS_ESTILO[atual]) XG.estudioEstilos(corpo, ABAS_ESTILO[atual]);
       else abaSimples(corpo, SIMPLES[atual]);

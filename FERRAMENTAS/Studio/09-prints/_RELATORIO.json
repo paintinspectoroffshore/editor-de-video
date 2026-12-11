@@ -79,7 +79,7 @@
  {
   "tela": "12-skills",
   "rota": "#skills",
-  "titulo": "Skills",
+  "titulo": "Habilidades",
   "ok": true,
   "erros": []
  },
@@ -107,14 +107,14 @@
  {
   "tela": "16-chat",
   "rota": "#chat",
-  "titulo": "Chat",
+  "titulo": "Conversa",
   "ok": true,
   "erros": []
  },
  {
   "tela": "17-inbox",
   "rota": "#inbox",
-  "titulo": "Inbox",
+  "titulo": "Caixa de entrada",
   "ok": true,
   "erros": []
  },
@@ -122,6 +122,41 @@
   "tela": "18-agenda",
   "rota": "#agenda",
   "titulo": "Agenda",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "19-atlas",
+  "rota": "#studio/atlas",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "20-piloto",
+  "rota": "#studio/piloto",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "21-galeria-estilos",
+  "rota": "#studio/motion",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "22-visao-sistema",
+  "rota": "#home",
+  "titulo": "Visão geral",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "23-config-sistema",
+  "rota": "#config",
+  "titulo": "Configurações",
   "ok": true,
   "erros": []
  }

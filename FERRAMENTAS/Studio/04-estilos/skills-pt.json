@@ -1,0 +1,402 @@
+{
+  "ad-creative": {
+    "titulo": "Anúncios que vendem",
+    "descricao": "Escreve e avalia títulos e textos de anúncio para Google, Meta e TikTok.",
+    "categoria": "Instagram"
+  },
+  "carrossel-animado": {
+    "titulo": "Carrossel animado",
+    "descricao": "Faz o carrossel padrão: cada página é um vídeo 4:5 que monta um diagrama.",
+    "categoria": "Carrossel"
+  },
+  "catalogo": {
+    "titulo": "Catálogo de referências",
+    "descricao": "Estuda Reels de referência e guarda o estilo deles para recriar depois.",
+    "categoria": "Pesquisa"
+  },
+  "caveman": {
+    "titulo": "Modo resposta curta",
+    "descricao": "Faz o Claude responder curto e direto, gastando menos texto.",
+    "categoria": "Sistema"
+  },
+  "elevenlabs-tts": {
+    "titulo": "Voz com ElevenLabs",
+    "descricao": "Transforma texto em narração falada, em vários idiomas.",
+    "categoria": "Voz e áudio"
+  },
+  "fabrica": {
+    "titulo": "Fábrica de conteúdo",
+    "descricao": "Diz qual agente chamar e em que ordem para Reel, carrossel ou YouTube.",
+    "categoria": "Sistema"
+  },
+  "fluxo-trabalho": {
+    "titulo": "Fluxo de trabalho",
+    "descricao": "Regras de economia, limpeza e organização que valem em toda sessão.",
+    "categoria": "Sistema"
+  },
+  "humanizer": {
+    "titulo": "Texto mais humano",
+    "descricao": "Reescreve textos com cara de robô para soarem naturais.",
+    "categoria": "Instagram"
+  },
+  "ig-caption-writer": {
+    "titulo": "Legenda do Instagram",
+    "descricao": "Escreve legenda com gancho forte nas primeiras linhas e um pedido claro.",
+    "categoria": "Instagram"
+  },
+  "ig-carousel-planner": {
+    "titulo": "Planejar carrossel",
+    "descricao": "Planeja o carrossel slide a slide, com gancho, conteúdo e final.",
+    "categoria": "Carrossel"
+  },
+  "ig-hashtag-strategist": {
+    "titulo": "Hashtags certas",
+    "descricao": "Escolhe de 3 a 5 hashtags que ajudam o post a ser achado.",
+    "categoria": "Instagram"
+  },
+  "ig-hook-extractor": {
+    "titulo": "Dissecar gancho viral",
+    "descricao": "Mostra por que o começo de um post viral funcionou e cria um molde.",
+    "categoria": "Instagram"
+  },
+  "inkbeat-shorts": {
+    "titulo": "Vídeo 3D cartoon",
+    "descricao": "Cria vídeos curtos em 3D estilo desenho animado com Remotion.",
+    "categoria": "Vídeo"
+  },
+  "melhoria-continua": {
+    "titulo": "Auditoria e melhoria",
+    "descricao": "Mede onde a sessão gastou à toa e corrige o processo.",
+    "categoria": "Sistema"
+  },
+  "mint-threejs-skills": {
+    "titulo": "Apps 3D com Mint",
+    "descricao": "Cria e confere apps 3D no navegador usando o pipeline de ativos Mint.",
+    "categoria": "Código"
+  },
+  "motion-3d-por-referencia": {
+    "titulo": "Motion 3D por referência",
+    "descricao": "Recria em 3D, só com código, um vídeo ou imagem de referência.",
+    "categoria": "3D"
+  },
+  "objeto-3d-realista": {
+    "titulo": "Objeto 3D realista",
+    "descricao": "Cria qualquer objeto 3D bem detalhado, com materiais e vistas de conferência.",
+    "categoria": "3D"
+  },
+  "opuscar": {
+    "titulo": "Estilos Opuscar",
+    "descricao": "Faz um Reel no estilo de um dos 99 modelos de filme do Opuscar.",
+    "categoria": "Vídeo"
+  },
+  "piloto": {
+    "titulo": "Piloto automático",
+    "descricao": "Pesquisa, roteiriza, produz e entrega o post sozinho, até pedir seu ok.",
+    "categoria": "Vídeo"
+  },
+  "quadro": {
+    "titulo": "Quadro padrão 01",
+    "descricao": "Linha rápida do padrão 01: quadro branco filmado, fotos recortadas e balões.",
+    "categoria": "Vídeo"
+  },
+  "reel": {
+    "titulo": "Produzir Reel",
+    "descricao": "Faz um Reel vertical do zero: roteiro, voz, prévia, render e entrega.",
+    "categoria": "Vídeo"
+  },
+  "referencia": {
+    "titulo": "Atlas de referências",
+    "descricao": "Abre a galeria de motions 3D aprovados para você escolher um ponto de partida.",
+    "categoria": "3D"
+  },
+  "remotion-best-practices": {
+    "titulo": "Boas práticas Remotion",
+    "descricao": "Guia oficial para criar vídeos com código no Remotion.",
+    "categoria": "Vídeo"
+  },
+  "threejs-animation": {
+    "titulo": "Animação 3D",
+    "descricao": "Anima objetos 3D: quadros-chave, esqueleto e mistura de movimentos.",
+    "categoria": "3D"
+  },
+  "threejs-app-director": {
+    "titulo": "Apps 3D completos",
+    "descricao": "Guia a criação de apps 3D: visualizadores, simulações e experiências.",
+    "categoria": "Código"
+  },
+  "threejs-asset-pipeline": {
+    "titulo": "Reduzir modelos 3D",
+    "descricao": "Deixa os arquivos de modelos 3D menores e mais leves.",
+    "categoria": "Código"
+  },
+  "threejs-atmosphere-aerial-perspective": {
+    "titulo": "Céu e atmosfera 3D",
+    "descricao": "Cria céu realista e névoa de distância em cenas 3D.",
+    "categoria": "3D"
+  },
+  "threejs-bloom": {
+    "titulo": "Brilho (bloom) 3D",
+    "descricao": "Aplica brilho de luz forte nas cenas 3D sem estourar a imagem.",
+    "categoria": "3D"
+  },
+  "threejs-camera-direction": {
+    "titulo": "Câmera 3D",
+    "descricao": "Dirige a câmera da cena 3D: enquadramento, lente e movimento.",
+    "categoria": "3D"
+  },
+  "threejs-debug-profiler": {
+    "titulo": "Achar erros no 3D",
+    "descricao": "Descobre por que a cena 3D está lenta, preta ou bugada.",
+    "categoria": "Código"
+  },
+  "threejs-exposure-color-grading": {
+    "titulo": "Cor e exposição 3D",
+    "descricao": "Ajusta luz e cor final da cena 3D, como em foto profissional.",
+    "categoria": "3D"
+  },
+  "threejs-fundamentals": {
+    "titulo": "Base do 3D",
+    "descricao": "Monta uma cena 3D do zero: câmera, luz, objetos e animação.",
+    "categoria": "Código"
+  },
+  "threejs-game-director": {
+    "titulo": "Jogos 3D completos",
+    "descricao": "Coordena a criação de um jogo 3D no navegador, do início ao fim.",
+    "categoria": "Código"
+  },
+  "threejs-game-ui-designer": {
+    "titulo": "Menus de jogo 3D",
+    "descricao": "Desenha telas, menus e controles de toque legíveis para jogos 3D.",
+    "categoria": "Código"
+  },
+  "threejs-gameplay-systems": {
+    "titulo": "Mecânicas de jogo",
+    "descricao": "Cria as regras do jogo: controles, câmera, física e fases.",
+    "categoria": "Código"
+  },
+  "threejs-geometry": {
+    "titulo": "Formas 3D",
+    "descricao": "Cria e modifica formas 3D, textos 3D e muitos objetos de uma vez.",
+    "categoria": "3D"
+  },
+  "threejs-image-pipeline": {
+    "titulo": "Imagem final 3D",
+    "descricao": "Organiza os efeitos finais da imagem 3D na ordem certa.",
+    "categoria": "3D"
+  },
+  "threejs-interaction": {
+    "titulo": "Clique e controle 3D",
+    "descricao": "Faz objetos 3D reagirem a clique, toque e arraste.",
+    "categoria": "Código"
+  },
+  "threejs-interaction-systems": {
+    "titulo": "Interação em apps 3D",
+    "descricao": "Cria câmera, seleção, anotações e controles em apps 3D.",
+    "categoria": "Código"
+  },
+  "threejs-lighting": {
+    "titulo": "Luzes e sombras 3D",
+    "descricao": "Configura luzes, sombras e iluminação ambiente da cena 3D.",
+    "categoria": "3D"
+  },
+  "threejs-lighting-and-gi": {
+    "titulo": "Luz realista 3D",
+    "descricao": "Faz a luz da cena 3D parecer de verdade, com reflexos e rebatimento.",
+    "categoria": "3D"
+  },
+  "threejs-loaders": {
+    "titulo": "Carregar modelos 3D",
+    "descricao": "Carrega modelos, texturas e ambientes 3D de arquivos.",
+    "categoria": "Código"
+  },
+  "threejs-materials": {
+    "titulo": "Materiais 3D",
+    "descricao": "Escolhe e ajusta o material das peças: metal, plástico, vidro e mais.",
+    "categoria": "3D"
+  },
+  "threejs-parallax-occlusion-mapping": {
+    "titulo": "Relevo falso 3D",
+    "descricao": "Dá sensação de relevo em superfícies planas, como tijolo e pedra.",
+    "categoria": "3D"
+  },
+  "threejs-performance": {
+    "titulo": "Deixar o 3D rápido",
+    "descricao": "Faz a cena 3D rodar mais leve e sem travar.",
+    "categoria": "Código"
+  },
+  "threejs-postprocessing": {
+    "titulo": "Efeitos de imagem 3D",
+    "descricao": "Aplica efeitos depois de renderizar: desfoque, brilho, cor.",
+    "categoria": "3D"
+  },
+  "threejs-precipitation-surfaces": {
+    "titulo": "Chuva e superfícies",
+    "descricao": "Cria chuva, molhado e poças nas superfícies da cena 3D.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-animation": {
+    "titulo": "Movimento por código",
+    "descricao": "Cria movimentos automáticos por regras, sem animar quadro a quadro.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-architecture": {
+    "titulo": "Prédios por código",
+    "descricao": "Gera prédios e construções 3D automaticamente.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-fields": {
+    "titulo": "Campos e padrões",
+    "descricao": "Gera ruído, ondas e padrões que alimentam efeitos 3D.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-geometry": {
+    "titulo": "Formas por código",
+    "descricao": "Gera formas 3D complexas a partir de regras.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-materials": {
+    "titulo": "Materiais por código",
+    "descricao": "Gera texturas e materiais 3D sem precisar de imagem.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-planets": {
+    "titulo": "Planetas por código",
+    "descricao": "Cria planetas inteiros em 3D, com terreno e atmosfera.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-vegetation": {
+    "titulo": "Plantas por código",
+    "descricao": "Cria árvores, grama e plantas 3D automaticamente.",
+    "categoria": "3D"
+  },
+  "threejs-procedural-vfx": {
+    "titulo": "Efeitos visuais 3D",
+    "descricao": "Cria fogo, fumaça, faíscas e outros efeitos especiais.",
+    "categoria": "3D"
+  },
+  "threejs-qa-release": {
+    "titulo": "Conferir antes de entregar",
+    "descricao": "Testa o app 3D e confere tudo antes de publicar.",
+    "categoria": "Código"
+  },
+  "threejs-raymarched-space-effects": {
+    "titulo": "Efeitos de espaço",
+    "descricao": "Cria nebulosas, buracos negros e efeitos de espaço profundo.",
+    "categoria": "3D"
+  },
+  "threejs-react-three-fiber": {
+    "titulo": "3D com React",
+    "descricao": "Faz cenas 3D dentro de apps React.",
+    "categoria": "Código"
+  },
+  "threejs-reference-reading": {
+    "titulo": "Ler referência 3D",
+    "descricao": "Mede uma imagem ou vídeo de referência para recriar em 3D.",
+    "categoria": "3D"
+  },
+  "threejs-screen-space-ambient-occlusion": {
+    "titulo": "Sombra de contato",
+    "descricao": "Escurece cantos e encontros de peças para dar mais realismo.",
+    "categoria": "3D"
+  },
+  "threejs-shaders": {
+    "titulo": "Efeitos de GPU",
+    "descricao": "Cria efeitos visuais customizados que rodam na placa de vídeo.",
+    "categoria": "Código"
+  },
+  "threejs-shadow-systems": {
+    "titulo": "Sombras 3D",
+    "descricao": "Cria e corrige sombras da cena 3D, sem falhas e serrilhado.",
+    "categoria": "3D"
+  },
+  "threejs-skill-router": {
+    "titulo": "Qual skill 3D usar",
+    "descricao": "Indica qual skill de 3D serve melhor para cada tarefa.",
+    "categoria": "Sistema"
+  },
+  "threejs-spectral-ocean": {
+    "titulo": "Oceano realista",
+    "descricao": "Cria mar em 3D com ondas, espuma e cor realistas.",
+    "categoria": "3D"
+  },
+  "threejs-temporal-stability": {
+    "titulo": "Imagem sem tremer",
+    "descricao": "Tira tremidas e cintilação das imagens 3D em movimento.",
+    "categoria": "3D"
+  },
+  "threejs-temporal-surfaces": {
+    "titulo": "Superfícies que mudam",
+    "descricao": "Cria superfícies que se transformam ao longo do tempo, como neve e desgaste.",
+    "categoria": "3D"
+  },
+  "threejs-terrain-and-landscapes": {
+    "titulo": "Terrenos e paisagens",
+    "descricao": "Cria montanhas, vales e paisagens inteiras em 3D.",
+    "categoria": "3D"
+  },
+  "threejs-textures": {
+    "titulo": "Texturas 3D",
+    "descricao": "Aplica imagens e acabamentos na superfície das peças 3D.",
+    "categoria": "3D"
+  },
+  "threejs-visual-systems": {
+    "titulo": "Visual avançado 3D",
+    "descricao": "Monta o conjunto de efeitos visuais de cenas 3D de alto nível.",
+    "categoria": "3D"
+  },
+  "threejs-visual-validation": {
+    "titulo": "Conferir visual 3D",
+    "descricao": "Confere por imagens se a cena 3D ficou como o planejado.",
+    "categoria": "3D"
+  },
+  "threejs-volumetric-clouds": {
+    "titulo": "Nuvens volumétricas",
+    "descricao": "Cria nuvens em 3D com volume, luz e sombra.",
+    "categoria": "3D"
+  },
+  "threejs-water-optics": {
+    "titulo": "Água realista",
+    "descricao": "Cria água com transparência, reflexo e refração.",
+    "categoria": "3D"
+  },
+  "video-audio": {
+    "titulo": "Áudio e vídeo limpos",
+    "descricao": "Limpa pausas e ajusta o áudio dos vídeos.",
+    "categoria": "Voz e áudio"
+  },
+  "vox-director": {
+    "titulo": "Papel rasgado Vox",
+    "descricao": "Cria vídeos de colagem e papel recortado no estilo Vox.",
+    "categoria": "Vídeo"
+  },
+  "roteiro-storytelling": {
+    "titulo": "Roteiro com história",
+    "descricao": "Escolhe a estrutura narrativa (PAS, AIDA, jornada do herói) para Reels de 30 a 70 s.",
+    "categoria": "Roteiro"
+  },
+  "loops-retencao": {
+    "titulo": "Loops e retenção",
+    "descricao": "Abre e fecha loops, liga as falas com mas/portanto e entrega novidade a cada 5 a 8 s.",
+    "categoria": "Roteiro"
+  },
+  "documentario-curto": {
+    "titulo": "Documentário curto",
+    "descricao": "Explica o assunto em blocos: o quê, como, prova e consequência, com fonte na tela.",
+    "categoria": "Roteiro"
+  },
+  "gancho-3s": {
+    "titulo": "Gancho dos 3 segundos",
+    "descricao": "Cria 3 ganchos com motores diferentes, dá nota e recomenda o melhor, sem pedir nada.",
+    "categoria": "Roteiro"
+  },
+  "revisao-roteiro": {
+    "titulo": "Revisão de roteiro",
+    "descricao": "Dá nota de 0 a 10 por critério e lista as correções antes de mostrar o roteiro.",
+    "categoria": "Roteiro"
+  },
+  "analogias-didaticas": {
+    "titulo": "Analogias didáticas",
+    "descricao": "Explica conceito técnico para criança de 10 anos com analogia, exemplo e limite.",
+    "categoria": "Roteiro"
+  }
+}

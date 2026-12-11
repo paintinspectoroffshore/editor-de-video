@@ -21,17 +21,30 @@
   };
 
   function modelos(corpo) {
+    const caixaHost = h('div', { class: 'car-caixa' }); corpo.appendChild(caixaHost);
     const g = h('div', { class: 'grade-estilos' }); corpo.appendChild(g); g.appendChild(XG.vazio('Carregando modelos…'));
-    XG.get('/api/estilos?grupo=estilos').then((l) => {
+    XG.get('/api/estilos?grupo=estilos&todos=1').then((l) => {
       XG.limpar(g);
       const r = l.filter((i) => String(i.formato || '').includes('4:5'));
       if (!r.length) { g.appendChild(XG.vazio('Nenhum modelo de carrossel (4:5) encontrado.')); return; }
+      async function usarModelo(i) {
+        try {
+          const e = await XG.get('/api/estilo/' + encodeURIComponent(i.id));
+          XG.limpar(caixaHost);
+          const cx = XG.caixaPrompt({ aba: 'carrossel', duracao: false, texto: e.prompts.prompt, titulo: () => 'Carrossel · ' + i.nome });
+          caixaHost.append(h('p', { class: 'nota' }, h('b', null, i.nome), ' — troque o que está entre colchetes (Tab pula) e envie ao Claude.'), cx.el);
+          caixaHost.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } catch (err) { XG.toast(err.message, 'erro'); }
+      }
       r.forEach((i) => {
         const poster = i.poster || (i.video && /\/midia\/prontos\//.test(i.video) ? XG.miniatura(i.video) : null);
         g.appendChild(h('article', { class: 'cartao-estilo' },
           h('div', { class: 'cartao-midia' }, i.video ? h('video', { src: XG.midia(i.video), muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(poster) || null, onmouseenter: (e) => e.target.play().catch(() => {}), onmouseleave: (e) => e.target.pause() })
             : poster ? h('img', { src: XG.midia(poster), alt: i.nome, loading: 'lazy' }) : h('div', { class: 'ph' }, (i.nome || '?').slice(0, 2))),
-          h('div', { class: 'cartao-info' }, h('div', { class: 'cartao-linha' }, h('strong', null, i.nome), h('span', { class: 'selo selo-estudio' }, i.selo || 'Do estúdio')), h('small', null, [i.familia, i.bom_para].filter(Boolean).join(' · ')))));
+          h('div', { class: 'cartao-info' }, h('div', { class: 'cartao-linha' }, h('strong', null, i.nome), h('span', { class: 'selo selo-estudio' }, i.status === 'novo' ? 'Novo' : (i.selo || 'Do estúdio'))), h('small', null, [i.familia, i.bom_para].filter(Boolean).join(' · ')),
+            h('div', { class: 'btn-modelo-linha' },
+              h('button', { type: 'button', class: 'btn-roxo btn-modelo', onclick: () => usarModelo(i) }, 'Usar este modelo'),
+              XG.temPreviaCarrossel && XG.temPreviaCarrossel(i.id) ? h('button', { type: 'button', class: 'btn-fantasma btn-modelo', onclick: () => XG.previaCarrossel(i, () => usarModelo(i)) }, '👀 Prévia') : null))));
       });
     }).catch((e) => { XG.limpar(g); g.appendChild(XG.erro(e)); });
   }
@@ -55,7 +68,13 @@
 
     async function mostrar(p) {
       XG.limpar(dir);
-      dir.appendChild(h('h2', null, p.slug || p.pasta));
+      dir.appendChild(h('div', { class: 'car-cab' }, h('h2', null, p.slug || p.pasta), h('span', { class: 'esp' }),
+        h('button', { type: 'button', class: 'btn-mini', onclick: () => XG.post('/api/abrir', { caminho: p.pasta }).catch((e) => XG.toast(e.message, 'erro')) }, XG.ico('folder', 12), ' Abrir pasta'),
+        h('button', { type: 'button', class: 'btn-mini perigo', onclick: async () => {
+          if (!confirm('Excluir o carrossel "' + (p.slug || p.pasta) + '"? A pasta vai para a Lixeira do Windows (dá para restaurar).')) return;
+          try { await XG.post('/api/pasta/excluir', { nome: p.pasta, tipo: 'carrossel' }); XG.toast('Carrossel movido para a Lixeira.'); todos = todos.filter((x) => x.pasta !== p.pasta); selecionado = null; guardar(null); pintar(); XG.limpar(dir); dir.appendChild(XG.vazio('Escolha um carrossel na lista.')); }
+          catch (e) { XG.toast(e.message, 'erro', 7000); }
+        } }, XG.ico('trash', 12), ' Excluir')));
       const pag = h('div', { class: 'paginas-car' }); dir.appendChild(pag); pag.appendChild(XG.vazio('Carregando páginas…'));
       let d = p;
       try { d = Object.assign({}, p, await XG.get('/api/projeto/' + encodeURIComponent(p.pasta) + '?tipo=carrosseis')); } catch (e) { XG.limpar(pag); pag.appendChild(XG.erro(e)); }

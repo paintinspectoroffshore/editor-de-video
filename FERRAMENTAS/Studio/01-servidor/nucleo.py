@@ -42,6 +42,8 @@ MIDIA = {  # raiz pública /midia/<nome>/... -> pasta real (só leitura)
 }
 MARCA = {"nome": "X-GO Studio", "perfil": "@well.free", "dono": "Well Machado", "loja": "https://xgoos.com.br/"}
 PY = sys.executable or "python"
+if PY.lower().endswith("pythonw.exe"):  # rodando sem janela: filhos usam python.exe (com CREATE_NO_WINDOW)
+    PY = PY[:-len("pythonw.exe")] + "python.exe"
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
 
 
@@ -104,10 +106,26 @@ def slug_ok(s: str) -> str:
 _cache: dict = {}
 
 
+_renovando: set = set()
+
+
 def em_cache(chave: str, seg: float, fn):
+    """Cache com renovação em segundo plano: vencido, devolve o valor antigo na hora e recalcula numa thread."""
     agora = time.time()
     v = _cache.get(chave)
     if v and agora - v[0] < seg:
+        return v[1]
+    if v and chave not in _renovando:
+        _renovando.add(chave)
+
+        def renovar():
+            try:
+                _cache[chave] = (time.time(), fn())
+            finally:
+                _renovando.discard(chave)
+        threading.Thread(target=renovar, daemon=True).start()
+        return v[1]
+    if v:
         return v[1]
     dado = fn()
     _cache[chave] = (agora, dado)
@@ -115,8 +133,34 @@ def em_cache(chave: str, seg: float, fn):
 
 
 # ---------------------------------------------------------------- estilos
+# Prova de estilo: projeto com vídeo final pronto/publicado cujo montar.py/roteiro.json usa a marca do estilo.
+REGRAS_PROVA = [("103", ("isometrico",)), ("102", ("colagem",)), ("01-D", ("q.recorte", "papercraft", "papel rasgado")),
+                ("01-B", ("q.fala",)), ("01-C", ("pixel",)), ("01-R", ("repo_video",)), ("P", ("pincel",)),
+                ("HQ", ('"composicao": "hq"', "hq(")), ("01-M", ("mesa=1", '"mesa": 1')), ("01-3D", ("q.obj",)), ("01", ("quadro",))]
+
+
+def provas():
+    def calc():
+        prontos, out = _prontos_por_slug(), {}
+        for pasta in sorted(MIDIA["projetos"].iterdir(), reverse=True):
+            m = re.match(r"(?:\d{2}-\d{2}-\d{4}|\d{4}-\d{2}-\d{2})_(.+)$", pasta.name)
+            if not m or m.group(1) not in prontos:
+                continue
+            txt = ""
+            for arq in ("montar.py", "roteiro.json"):
+                f = pasta / arq
+                if f.exists():
+                    txt += f.read_text(encoding="utf-8", errors="ignore")[:20000].lower()
+            for eid, chaves in REGRAS_PROVA:
+                if any(c in txt for c in chaves):
+                    out.setdefault(eid, []).append({"video": prontos[m.group(1)], "titulo": m.group(1), "pasta": pasta.name})
+        return out
+    return em_cache("provas", 600, calc)
+
+
 def _producao():
     reg = ler_json(STUDIO / "04-estilos" / "estilos.json", {"estilos": []})["estilos"]
+    pv = provas()
     out = []
     for i, e in enumerate(reg, 1):
         out.append({
@@ -126,7 +170,10 @@ def _producao():
             "skill": e.get("skill"), "comando": " ".join(["python"] + e["comando_novo"]) if e.get("comando_novo") else None,
             "comando_novo": e.get("comando_novo"), "grupo": "estilos", "status": e.get("status", ""),
             "passos": e.get("passos", []), "_prompt": e.get("prompt", ""),
+            "provas": (pv.get(e.get("prova_de") or e["id"]) or [])[:8], "n_provas": len(pv.get(e.get("prova_de") or e["id"]) or []),
         })
+        if not out[-1]["video"] and out[-1]["provas"]:
+            out[-1]["video"] = out[-1]["provas"][0]["video"]
     return out
 
 
@@ -159,6 +206,20 @@ def _opuscar():
     return out
 
 
+ATLAS_PILOTO = ("/motion-3d-por-referencia atlas:{n:02d} ({nome}). Siga a skill pela porta do atlas: rode `{cmd}` "
+                "(pasta, MÉTODO e código prontos) e pule a perícia. Do exemplo ficam o estilo, a técnica e o ritmo; "
+                "o tema, os textos, a duração e o formato são meus. Mesma estrutura e mesmo acabamento do exemplo.\n\n"
+                "Meu tema: [DIGA O SEU TEMA EM 1 FRASE]\nFormato: [16:9 / 9:16 VERTICAL / 4:5]\nDuração: [8 s]\n\n")
+
+
+def _curto(txt: str, n: int) -> str:
+    """Legenda resumida: 1ª frase; se ainda passar de n, corta na palavra com reticências."""
+    t = re.split(r"(?<=[.!?:])\s", (txt or "").strip(), maxsplit=1)[0].rstrip(":")
+    if len(t) <= n:
+        return t
+    return t[:n].rsplit(" ", 1)[0].rstrip(",;") + "…"
+
+
 def _atlas():
     out = []
     for f in sorted(ATLAS.glob("*/ficha.json")):
@@ -173,6 +234,9 @@ def _atlas():
             "skill": "motion-3d-por-referencia", "comando": f"python .claude/skills/motion-3d-por-referencia/scripts/atlas.py {int(d.get('numero', 0))}",
             "comando_novo": None, "grupo": "3d", "status": "aprovado " + d.get("aprovado_em", ""), "pasta_atlas": pasta,
             "passos": [f"atlas.py {int(d.get('numero', 0))} (ficha, MÉTODO, código para copiar)", "scripts/novo-projeto.py", "trocar o conteúdo pelo tema", "render.mjs"],
+            "estilo": d.get("estilo", ""), "formato_txt": d.get("formato", ""), "aprovado_em": d.get("aprovado_em", ""),
+            "resumo": _curto(d.get("descricao", ""), 110), "bom_curto": _curto(d.get("bom_para", ""), 90),
+            "cola": f"/motion-3d-por-referencia atlas:{int(d.get('numero', 0)):02d} ({d.get('nome', pasta)}). Meu tema: ",
             "_prompt": prompt,
         })
     return out
@@ -229,7 +293,7 @@ def _meus():
 
 
 def todos_estilos():
-    return em_cache("estilos", 300, lambda: _producao() + _opuscar() + _atlas() + _inspiracao() + _meus())
+    return em_cache("estilos", 300, lambda: _atlas() + _producao() + _opuscar() + _inspiracao() + _meus())
 
 
 def _publico(e):
@@ -240,10 +304,12 @@ def _publico(e):
     return d
 
 
-def estilos(grupo: str | None = None, busca: str = ""):
+def estilos(grupo: str | None = None, busca: str = "", todos: bool = False):
     lst = todos_estilos()
     if grupo:
         lst = [e for e in lst if e["grupo"] == grupo]
+    if not todos:  # só o que tem vídeo real de prova (estilo sem vídeo não entra)
+        lst = [e for e in lst if e.get("video") and e.get("status") != "novo"]
     if busca:
         b = busca.lower()
         lst = [e for e in lst if b in (e["nome"] + " " + e["familia"] + " " + e["descricao"] + " " + e["id"]).lower()]
@@ -257,8 +323,7 @@ def estilo(eid: str):
     pub = _publico(e)
     base = e["_prompt"].strip()
     pub["prompts"] = {
-        "prompt": ("Quero este estilo com o meu tema, o mais perto possível do exemplo: a mesma estrutura, o mesmo estilo e o mesmo ritmo.\n\n" + base)
-        if e["grupo"] == "3d" else base,
+        "prompt": (ATLAS_PILOTO.format(n=e["numero"], nome=e["nome"], cmd=e["comando"]) + base) if e["grupo"] == "3d" else base,
         "perguntas": (f"Use \"{e['nome']}\" ({e['id']}, skill {e['skill']}) como referência.\n\nMeu tema: [DIGA O SEU TEMA EM 1 FRASE].\n\n"
                       f"Antes de produzir, me faça as perguntas essenciais que faltarem e preencha você as lacunas deste estilo."),
         "referencia": "",
@@ -412,11 +477,17 @@ def skills():
     for f in sorted((RAIZ / ".claude" / "skills").glob("*/SKILL.md")):
         fm = _frontmatter(f.read_text(encoding="utf-8", errors="ignore")[:4000])
         out.append({"nome": fm.get("name", f.parent.name), "descricao": fm.get("description", "")[:400], "pasta": f.parent.name})
+    pt = ler_json(STUDIO / "04-estilos" / "skills-pt.json", {}) or {}
+    for s in out:  # tradução PT-BR (título, descrição curta e categoria); o original fica em descricao_original
+        t = pt.get(s["nome"]) or pt.get(s["pasta"])
+        if t:
+            s.update(titulo=t.get("titulo"), categoria=t.get("categoria"), descricao_original=s["descricao"], descricao=t.get("descricao") or s["descricao"])
     return out
 
 
 def memoria(arquivo: str | None = None):
-    base = RAIZ / "_memoria-claude"
+    import extras as _X
+    base = (_X.mem_bases() or [RAIZ / "_memoria-claude"])[0]
     if arquivo:
         p = (base / arquivo).resolve()
         if p.parent != base.resolve() or p.suffix != ".md" or not p.exists():
@@ -426,7 +497,10 @@ def memoria(arquivo: str | None = None):
     for f in sorted(base.glob("*.md")):
         t = f.read_text(encoding="utf-8", errors="ignore")
         fm = _frontmatter(t)
-        out.append({"arquivo": f.name, "titulo": fm.get("name", f.stem), "descricao": fm.get("description", "")})
+        if f.name == "MEMORY.md":
+            continue
+        out.append({"arquivo": f.name, "titulo": fm.get("name", f.stem), "descricao": fm.get("description", ""),
+                    "tipo": (re.search(r"type:\s*(\w+)", t) or [None, ""])[1]})
     return out
 
 
@@ -456,10 +530,12 @@ def conexoes():
         return {"id": exe, "nome": nome, "tipo": "programa", "ok": bool(w), "detalhe": "encontrado" if w else "não encontrado", "acao": "" if w else acao}
     claude_v = em_cache("claude_v", 600, _versao_claude)
     lst = [
-        {"id": "claude", "nome": "Claude Code (CLI)", "tipo": "assistente", "ok": bool(claude_v), "detalhe": claude_v or "não encontrado",
-         "acao": "" if claude_v else "instale com: npm i -g @anthropic-ai/claude-code"},
+        {"id": "claude", "nome": "Claude Code (conta)", "tipo": "assistente",
+         "ok": bool(claude_v) and bool(em_cache("auth", 60, _auth_status).get("loggedIn")),
+         "detalhe": (claude_v or "não encontrado") + (" · conectado" if em_cache("auth", 60, _auth_status).get("loggedIn") else " · sem login"),
+         "acao": "" if em_cache("auth", 60, _auth_status).get("loggedIn") else "clique em Conectar com o Claude (no topo desta tela)"},
         {"id": "mcp", "nome": "Servidor MCP xgo-studio", "tipo": "ponte", "ok": mcp_registrado(),
-         "detalhe": "registrado em .mcp.json (aprove 1 vez no Claude Code)" if mcp_registrado() else "não registrado",
+         "detalhe": ("registrado em .mcp.json · " + ("liberado para o Claude Code" if "xgo-studio" in ((ler_json(RAIZ / ".claude" / "settings.local.json", {}) or {}).get("enabledMcpjsonServers") or []) else "o botão Conectar com o Claude libera")) if mcp_registrado() else "não registrado",
          "acao": "" if mcp_registrado() else "acrescente xgo-studio no .mcp.json da raiz"},
         prog("FFmpeg", "ffmpeg", "rode instalar.ps1"), prog("yt-dlp", "yt-dlp", "rode instalar.ps1"),
         prog("Node.js", "node", "rode instalar.ps1"), prog("Python", "python", "rode instalar.ps1"),
@@ -551,7 +627,7 @@ def instagram():
     if not (RAIZ / "00-SISTEMA" / "segredos" / "instagram.json").exists():
         raise RuntimeError("Instagram não vinculado: preencha 00-SISTEMA/segredos/instagram.json")
     rc, out = _rodar_py([str(BIN / "insta.py"), "conferir"], timeout=60)
-    m = re.search(r"seguidores\D{0,10}([\d.]+)", out, re.I)
+    m = re.search(r"([\d.]+)\s*seguidores", out, re.I) or re.search(r"seguidores\D{0,10}([\d.]+)", out, re.I)
     d = {"saida": out.strip()[-1500:], "seguidores": m.group(1) if m else None, "quando": datetime.now().isoformat(timespec="minutes"), "ok": rc == 0}
     gravar_json(CACHE / "instagram.json", d)
     return d
@@ -567,7 +643,7 @@ def estado():
     cont = {
         "projetos": len(projetos("reels")), "carrosseis": len(projetos("carrosseis")),
         "prontos": len(_prontos_mp4()),
-        "estilos": len([e for e in todos_estilos() if e["grupo"] == "estilos"]),
+        "estilos": len([e for e in todos_estilos() if e["grupo"] == "estilos" and e.get("video") and e.get("status") != "novo"]),
         "atlas": len([e for e in todos_estilos() if e["grupo"] == "3d"]),
         "inspiracao": len([e for e in todos_estilos() if e["grupo"] == "inspiracao"]),
         "meus": len([e for e in todos_estilos() if e["grupo"] == "meus"]),
@@ -586,13 +662,18 @@ def estado():
         "marca": MARCA, "contagens": cont,
         "uso": {"claude": _uso.get("claude"), "eleven": ler_json(CACHE / "eleven.json"), "codex": None},
         "audiencia": aud,
-        "assistente": {"claude_cli": bool(claude_v), "versao": claude_v, "mcp_registrado": mcp_registrado()},
+        "assistente": {"claude_cli": bool(claude_v), "logado": bool(em_cache("auth", 60, _auth_status).get("loggedIn")),
+                       "versao": claude_v, "mcp_registrado": mcp_registrado()},
         "pedidos_abertos": len([p for p in listar_pedidos() if p["status"] in ("na fila", "rodando")]),
     }
 
 
 # ---------------------------------------------------------------- config
-CONFIG_PADRAO = {"motor": "fundo", "modelo": "sonnet", "porta": 4340, "abrir_navegador": True}
+CONFIG_PADRAO = {"motor": "fundo", "modelo": "sonnet", "porta": 4340, "abrir_navegador": True,
+                 # personalização (aplicada no navegador)
+                 "cor": "roxo", "tema": "escuro", "densidade": "normal", "aba_inicial": "home", "autoplay": True,
+                 "som_fim": True, "aviso_fim": True, "confirmar_envio": False, "aprimorar_padrao": False,
+                 "duracao_padrao": 45, "formato_padrao": "9:16", "orbe_estilo": "orbe", "so_validados": True}
 
 
 def config(novo: dict | None = None):
@@ -635,7 +716,18 @@ REGRAS = ("\n\n---\nPedido {id} do X-GO Studio (aba {aba}{estilo_txt}).\n"
           "`studio_criar_projeto` (ou o comando do estilo). Pare na primeira aprovação do dono (roteiro/prévia) e "
           "registre o andamento com `studio_pedido_atualizar` (id {id}: status, pasta, resumo em PT-BR). "
           "Não gaste créditos da ElevenLabs, não renderize o final e não envie nada ao Hermes sem o OK do dono, "
-          "a menos que este pedido diga que o dono aprovou.")
+          "a menos que este pedido diga que o dono aprovou.\n"
+          "Você é o piloto; o projeto é o motor. Escolha sozinho a ferramenta certa: vídeo sem estilo → skill `quadro` "
+          "(padrão 01); motion 3D ou item do Atlas → `motion-3d-por-referencia` (atlas.py NN); objeto 3D → `objeto-3d-realista` "
+          "(Motor3D); vídeo/link para copiar estilo → skill `catalogo` (catalogar.py + dissecar.py, BIBLIOTECA); carrossel → "
+          "`carrossel-animado`; estilo com nome → `opuscar`; vídeo longo → cortes.py. Anexos estão em VIDEO BRUTO/_inbox.\n"
+          "O dono acompanha você AO VIVO na Conversa do painel e responde por lá (a sessão continua). Por isso: "
+          "1) comece com UMA linha em PT-BR: `Plano: skill <nome> · modelo <o seu> · <3 passos curtos>`; "
+          "2) campo entre colchetes que ficou sem preencher: escolha você a opção mais sensata e diga qual escolheu; "
+          "3) se o pedido já disser duração/formato, use; 4) ao parar para aprovação, termine com uma pergunta curta "
+          "que se responde com \"ok\" ou com a troca desejada; 5) aqui ninguém aprova comando: use comandos simples, "
+          "UM por chamada (sem `;`, sem variáveis `A=...`), caminhos absolutos entre aspas, e Read/Write/Edit/Glob para ler e "
+          "gravar arquivos; nunca grave dentro de `.claude/` (as skills são só leitura).")
 
 
 def _ped_arq(pid):
@@ -679,7 +771,7 @@ def listar_pedidos(status: str | None = None):
             continue
         if status and d.get("status") != status:
             continue
-        out.append({k: d.get(k) for k in ("id", "criado", "aba", "estilo_id", "titulo", "motor", "modelo", "status", "pasta", "resumo", "sessao")})
+        out.append({k: d.get(k) for k in ("id", "criado", "aba", "estilo_id", "titulo", "motor", "modelo", "status", "pasta", "resumo", "sessao", "skill")})
     return out
 
 
@@ -704,7 +796,12 @@ def _mcp_config_arq() -> Path:
 
 
 FERRAMENTAS_FUNDO = ["mcp__xgo-studio", "Read", "Glob", "Grep", "Edit", "Write", "Skill", "WebSearch", "WebFetch",
-                     "Bash(python:*)", "Bash(python -X utf8:*)", "Bash(node:*)", "Bash(npx:*)", "Bash(ffmpeg:*)", "Bash(ffprobe:*)", "Bash(yt-dlp:*)", "Bash(ls:*)"]
+                     "Bash(python:*)", "Bash(python -X utf8:*)", "Bash(node:*)", "Bash(npx:*)", "Bash(ffmpeg:*)", "Bash(ffprobe:*)", "Bash(yt-dlp:*)", "Bash(ls:*)",
+                     # utilitários de arquivo (o pedido roda sem ninguém para aprovar; nada de rm/apagar)
+                     "Bash(cd:*)", "Bash(mkdir:*)", "Bash(cp:*)", "Bash(cat:*)", "Bash(head:*)", "Bash(tail:*)", "Bash(wc:*)",
+                     "Bash(grep:*)", "Bash(sed -n:*)", "Bash(echo:*)", "Bash(test:*)", "Bash(du:*)", "Bash(find:*)",
+                     "PowerShell(New-Item:*)", "PowerShell(Copy-Item:*)", "PowerShell(Get-ChildItem:*)", "PowerShell(Test-Path:*)",
+                     "PowerShell(python:*)", "PowerShell(node:*)", "PowerShell(npx:*)", "PowerShell(ffmpeg:*)", "PowerShell(ffprobe:*)"]
 
 
 def _linha_evento(ev: dict) -> list[str]:
@@ -792,6 +889,7 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
     final = prompt + ("" if aba == "chat" else regras)
     d = {"id": pid, "criado": datetime.now().isoformat(timespec="seconds"), "aba": aba, "estilo_id": estilo_id,
          "titulo": (titulo or (e["nome"] if e else prompt.splitlines()[0]))[:120], "motor": motor, "modelo": modelo,
+         "skill": (e or {}).get("skill"), "texto": prompt[:600],
          "status": "na fila", "pasta": None, "resumo": "", "prompt": final, "sessao": sessao}
     gravar_json(_ped_arq(pid), d)
     (PEDIDOS / f"{pid}.prompt.txt").write_text(final, encoding="utf-8")
@@ -833,6 +931,24 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
     gravar_json(_ped_arq(pid), d)
     threading.Thread(target=_acompanhar, args=(pid, proc, time.time()), daemon=True).start()
     return d
+
+
+def abrir_terminal(pid: str):
+    """Abre uma janela do Claude Code (terminal) continuando a MESMA sessão do pedido: dá para ver tudo e conversar."""
+    d = ler_pedido(pid, com_log=False)
+    if not d:
+        raise ValueError("pedido não existe")
+    if not d.get("sessao"):
+        raise ValueError("a sessão ainda não começou; espere alguns segundos")
+    if d.get("status") == "rodando":
+        raise ValueError("o Claude ainda está trabalhando neste pedido; espere ele parar (ou clique em Parar) e abra de novo")
+    if not shutil.which("claude"):
+        raise ValueError("Claude Code (claude) não encontrado no PATH")
+    mcp = _mcp_config_arq()
+    ps = (f"Set-Location -LiteralPath '{RAIZ}'; $Host.UI.RawUI.WindowTitle = 'Claude Code · pedido {pid}'; "
+          f"claude --resume {d['sessao']} --mcp-config '{mcp}'" + (f" --model {d['modelo']}" if d.get("modelo") not in (None, "padrao") else ""))
+    subprocess.Popen(["powershell", "-NoExit", "-NoProfile", "-Command", ps], cwd=RAIZ, creationflags=0x00000010)
+    return {"ok": True, "sessao": d["sessao"]}
 
 
 def parar(pid: str):
@@ -920,3 +1036,158 @@ def aquecer():
             miniatura(v["url"])
     except Exception as ex:
         print("aquecer:", ex, file=sys.stderr)
+
+
+# ---------------------------------------------------------------- conexão com o Claude (botão "Conectar com o Claude")
+_login: dict = {"proc": None, "saida": "", "url": None, "inicio": 0.0}
+
+
+def _auth_status() -> dict:
+    exe = shutil.which("claude")
+    if not exe:
+        return {"loggedIn": False, "erro": "Claude Code (claude) não encontrado no PATH"}
+    try:
+        r = subprocess.run([exe, "auth", "status"], capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=30, creationflags=NO_WINDOW)
+        return json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception as ex:
+        return {"loggedIn": False, "erro": f"não li o status: {ex}"}
+
+
+def mcp_liberar() -> bool:
+    """Libera o servidor xgo-studio do .mcp.json para as sessões do Claude Code deste projeto (settings.local.json, fora do git)."""
+    arq = RAIZ / ".claude" / "settings.local.json"
+    d = ler_json(arq, {}) or {}
+    lst = d.get("enabledMcpjsonServers") or []
+    if "xgo-studio" in lst:
+        return False
+    d["enabledMcpjsonServers"] = lst + ["xgo-studio"]
+    gravar_json(arq, d)
+    return True
+
+
+def mcp_saude() -> dict:
+    """Aperto de mão MCP de verdade com o servidor xgo-studio (initialize + tools/list)."""
+    msgs = [{"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}}, {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}]
+    try:
+        r = subprocess.run([PY, str(STUDIO / "03-mcp" / "mcp_studio.py")], input="\n".join(json.dumps(m) for m in msgs) + "\n",
+                           capture_output=True, text=True, encoding="utf-8", timeout=30, creationflags=NO_WINDOW)
+        linhas = [json.loads(l) for l in r.stdout.splitlines() if l.strip()]
+        ferr = [t["name"] for t in linhas[-1]["result"]["tools"]]
+        return {"ok": True, "ferramentas": ferr}
+    except Exception as ex:
+        return {"ok": False, "erro": str(ex)}
+
+
+def claude_conexao() -> dict:
+    st = em_cache("auth", 60, _auth_status)
+    proc = _login.get("proc")
+    rodando = bool(proc and proc.poll() is None)
+    loc = ler_json(RAIZ / ".claude" / "settings.local.json", {}) or {}
+    saida = _login["saida"]
+    return {
+        "logado": bool(st.get("loggedIn")), "metodo": st.get("authMethod"), "plano": st.get("subscriptionType"),
+        "expira": st.get("loginExpiresAt"), "erro": st.get("erro"),
+        "login_em_andamento": rodando and not st.get("loggedIn"), "url": _login["url"],
+        "pede_codigo": rodando and "Paste code" in saida,
+        "ultima_msg": saida.strip().splitlines()[-1][:200] if saida.strip() else "",
+        "mcp": {"registrado": mcp_registrado(), "liberado": "xgo-studio" in (loc.get("enabledMcpjsonServers") or []) or bool(loc.get("enableAllProjectMcpServers"))},
+    }
+
+
+def _matar_logins_orfaos():
+    """Fecha "claude auth login" que ficaram parados (ex.: de antes de reiniciar o Studio). Só esse comando, nada mais."""
+    if os.name != "nt":
+        return
+    ps = ("Get-CimInstance Win32_Process | Where-Object { $_.Name -ne 'powershell.exe' -and $_.CommandLine -match 'auth login --claudeai' } | "
+          "ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }")
+    try:
+        subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-Command", ps], capture_output=True, timeout=30, creationflags=NO_WINDOW)
+    except Exception:
+        pass
+
+
+def claude_conectar() -> dict:
+    """Botão "Conectar com o Claude": libera o MCP e abre o login no navegador (o dono entra com a própria conta)."""
+    mcp_liberar()
+    _cache.pop("auth", None)
+    if _auth_status().get("loggedIn"):
+        return {**claude_conexao(), "mcp_teste": mcp_saude()}
+    proc = _login.get("proc")
+    if proc and proc.poll() is None and time.time() - (_login.get("inicio") or 0) > 900:  # login esquecido há 15 min: recomeça
+        proc.kill()
+        proc = None
+    if not (proc and proc.poll() is None):
+        _matar_logins_orfaos()
+        exe = shutil.which("claude")
+        if not exe:
+            raise RuntimeError("Claude Code (claude) não está instalado neste PC")
+        _login.update(saida="", url=None, inicio=time.time())
+        proc = subprocess.Popen([exe, "auth", "login", "--claudeai"], cwd=RAIZ, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace", creationflags=NO_WINDOW)
+        _login["proc"] = proc
+
+        def ler():
+            buf = ""
+            while True:
+                ch = proc.stdout.read(1)
+                if not ch:
+                    break
+                buf += ch
+                _login["saida"] = buf[-4000:]
+                m = re.search(r"https://\S+", buf)
+                if m and not _login["url"] and ch in " \n":
+                    _login["url"] = m.group(0)
+            _cache.pop("auth", None)
+        threading.Thread(target=ler, daemon=True).start()
+        for _ in range(30):  # espera a URL aparecer (o navegador já abre sozinho)
+            if _login["url"]:
+                break
+            time.sleep(0.2)
+    return claude_conexao()
+
+
+def claude_codigo(codigo: str) -> dict:
+    proc = _login.get("proc")
+    codigo = (codigo or "").strip()
+    if not (proc and proc.poll() is None):
+        raise RuntimeError("não há login em andamento: clique em Conectar com o Claude")
+    if not codigo or len(codigo) > 400:
+        raise ValueError("código inválido")
+    proc.stdin.write(codigo + "\n")
+    proc.stdin.flush()
+    for _ in range(40):
+        if proc.poll() is not None:
+            break
+        time.sleep(0.25)
+    _cache.pop("auth", None)
+    return claude_conexao()
+
+
+# ---------------------------------------------------------------- upload (anexos de verdade: o Claude recebe o caminho)
+INBOX = RAIZ / "VIDEO BRUTO" / "_inbox"
+EXT_UPLOAD = {".mp4", ".mov", ".webm", ".mkv", ".m4v", ".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp3", ".wav", ".m4a", ".pdf", ".txt", ".md", ".json", ".svg"}
+
+
+def receber_arquivo(nome: str, tamanho: int, fluxo) -> dict:
+    nome = Path(nome or "").name
+    ext = Path(nome).suffix.lower()
+    if not nome or ext not in EXT_UPLOAD:
+        raise ValueError("tipo de arquivo não aceito: " + (ext or "sem extensão"))
+    if tamanho <= 0 or tamanho > 2_000_000_000:
+        raise ValueError("tamanho inválido (máx. 2 GB)")
+    base = re.sub(r"[^\w.\- ]", "_", Path(nome).stem)[:60].strip() or "anexo"
+    INBOX.mkdir(parents=True, exist_ok=True)
+    destino = INBOX / f"{datetime.now():%d-%m-%Y_%H%M%S}_{base}{ext}"
+    falta = tamanho
+    with open(destino, "wb") as f:
+        while falta > 0:
+            bloco = fluxo.read(min(1 << 20, falta))
+            if not bloco:
+                break
+            f.write(bloco)
+            falta -= len(bloco)
+    if falta:
+        destino.unlink(missing_ok=True)
+        raise ValueError("envio interrompido")
+    return {"ok": True, "caminho": destino.relative_to(RAIZ).as_posix(), "bytes": tamanho}

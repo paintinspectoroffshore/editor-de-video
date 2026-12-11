@@ -10,10 +10,10 @@
   XG.caixaPrompt = function (op) {
     op = op || {};
     const c = XG.cfg || {};
-    const st = { ref: null, modoRef: false, anexos: [], duracao: 15, aprimorar: false, motor: c.motor || 'fundo', modelo: c.modelo || 'padrao' };
+    const st = { ref: null, modoRef: false, anexos: [], duracao: (XG.cfg && +XG.cfg.duracao_padrao) || 15, aprimorar: !!(XG.cfg && XG.cfg.aprimorar_padrao), motor: c.motor || 'fundo', modelo: c.modelo || 'padrao' };
 
     const fundo = h('div', { class: 'ed-fundo', 'aria-hidden': 'true' });
-    const ta = h('textarea', { class: 'ed-texto', rows: 3, spellcheck: 'false', 'aria-label': 'Prompt', placeholder: op.placeholder || PH });
+    const ta = h('textarea', { class: 'ed-texto', rows: 3, spellcheck: 'false', 'aria-label': 'Pedido', placeholder: op.placeholder || PH });
     const ed = h('div', { class: 'ed' }, fundo, ta);
     const chipHost = h('div', { class: 'chip-host' });
     const anexosHost = h('div', { class: 'anexos' });
@@ -82,14 +82,20 @@
           pintarAnexos(); pintar();
         } }, XG.ico('x', 10)))));
     }
-    function anexar(files) {
-      Array.from(files).forEach((f) => {
-        if (st.anexos.includes(f.name)) return;
-        st.anexos.push(f.name);
-        ta.value += (ta.value && !/\n$/.test(ta.value) ? '\n' : '') + 'Anexo: ' + f.name;
-      });
-      pintarAnexos(); pintar();
-      XG.toast('O navegador só informa o nome do arquivo. Se o Claude precisar dele, cole o caminho completo no texto.');
+    async function anexar(files) {
+      for (const f of Array.from(files)) {
+        if (st.anexos.includes(f.name)) continue;
+        st.anexos.push(f.name); pintarAnexos();
+        try {
+          const r = await XG.enviarArquivo(f);
+          ta.value += (ta.value && !/\n$/.test(ta.value) ? '\n' : '') + 'Anexo: ' + r.caminho;
+          XG.toast('Anexo salvo em ' + r.caminho);
+        } catch (e) {
+          st.anexos = st.anexos.filter((x) => x !== f.name); pintarAnexos();
+          XG.toast('Não salvei ' + f.name + ': ' + e.message, 'erro', 7000);
+        }
+        pintar();
+      }
     }
     arq.addEventListener('change', () => { anexar(arq.files); arq.value = ''; });
     ed.addEventListener('dragover', (e) => { e.preventDefault(); ed.classList.add('arrasto'); });
@@ -100,8 +106,8 @@
     });
 
     /* --- rodapé --- */
-    const dTxt = h('span', { class: 'dur-txt' }, '15s');
-    const dur = h('input', { type: 'range', min: 5, max: 90, value: 15, 'aria-label': 'Duração em segundos', oninput: () => { st.duracao = +dur.value; dTxt.textContent = dur.value + 's'; } });
+    const dTxt = h('span', { class: 'dur-txt' }, st.duracao + 's');
+    const dur = h('input', { type: 'range', min: 5, max: 90, value: st.duracao, 'aria-label': 'Duração em segundos', oninput: () => { st.duracao = +dur.value; dTxt.textContent = dur.value + 's'; } });
     const aprim = h('input', { type: 'checkbox', role: 'switch', 'aria-label': 'Aprimorar', onchange: () => { st.aprimorar = aprim.checked; } });
     const selMotor = h('select', { 'aria-label': 'Motor', onchange: () => { st.motor = selMotor.value; } },
       h('option', { value: 'fundo' }, 'Claude Code · em segundo plano'),
@@ -136,6 +142,7 @@
     async function enviar() {
       const texto = ta.value.trim();
       if (!texto) return;
+      if (XG.cfg && XG.cfg.confirmar_envio && !confirm('Enviar este pedido ao Claude Code?')) return;
       btnEnviar.disabled = true; btnEnviar.textContent = 'Enviando…';
       try {
         const corpo = {
@@ -145,6 +152,14 @@
         if (st.ref) corpo.estilo_id = st.ref.id;
         const r = await XG.post('/api/enviar', corpo);
         const id = XG.idPedido(r);
+        const pd = (r && r.pedido) || r || {};
+        if (id != null && st.motor === 'fundo' && XG.abrirConversa) {
+          XG.toast('Pedido enviado. Abrindo a Conversa para você acompanhar ao vivo.', 'ok', 4000);
+          if (op.aoEnviar) op.aoEnviar(r);
+          btnEnviar.textContent = 'Enviar ao estúdio'; btnEnviar.disabled = false;
+          XG.abrirConversa(id, { titulo: corpo.titulo, texto: texto, modelo: pd.modelo || st.modelo, skill: pd.skill || (st.ref && st.ref.skill) || 'o Claude escolhe', estilo: st.ref ? st.ref.id + ' · ' + st.ref.nome : null });
+          return;
+        }
         prog.hidden = false;
         if (id != null) XG.acompanhar(id, prog); else prog.textContent = 'Pedido enviado.';
         XG.toast('Pedido enviado ao estúdio.');

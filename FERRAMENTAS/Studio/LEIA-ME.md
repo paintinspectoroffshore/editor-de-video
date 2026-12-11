@@ -4,15 +4,35 @@ Painel local (só no seu PC) para escolher um estilo e mandar o Claude Code prod
 Ele foi copiado das funções do painel visto no vídeo de referência (minuto 8 a 9:50), com nome, marca e textos da X-GO.
 
 ## Abrir
-1. Dê dois cliques em `INICIAR.cmd` (nesta pasta). O navegador abre em **http://127.0.0.1:4340**.
-2. Para desligar, feche a janela preta.
-3. **Uma vez só**, para o botão "Enviar ao estúdio" funcionar em segundo plano: abra o PowerShell, rode `claude` e faça `/login`.
-4. **Uma vez só**, na próxima sessão do Claude Code neste projeto, aprove o servidor MCP `xgo-studio` quando ele perguntar.
+1. Dê dois cliques em `INICIAR.cmd` (nesta pasta). O navegador abre em **http://127.0.0.1:4340**, sem janela de console (roda em `pythonw`; log em `08-dados/logs/servidor.log`). Clicar de novo com ele ligado só reabre o navegador.
+2. Para desligar: dois cliques em `PARAR.cmd`.
+
+## Por onde começar
+- **Studio › 01 Atlas 3D** (referência nº 1): os 18 motions aprovados da skill `motion-3d-por-referencia`, com vídeo em laço, tema no topo, **Usar este estilo** (manda ao Claude), **Copiar** (o mesmo comando do Atlas: `/motion-3d-por-referencia atlas:NN (Nome). Meu tema: …`) e o ícone para personalizar o prompt completo.
+- **Studio › 02 Piloto**: pedido livre. O Claude escolhe a skill (padrão 01, Atlas, objeto 3D, copiar estilo de vídeo, carrossel, cortes, Opuscar). Arraste vídeo/imagem na caixa: vai para `VIDEO BRUTO/_inbox/` e o Claude recebe o caminho.
+3. **Uma vez só:** em **Conexões** (ou no cartão "CLAUDE CODE" do menu), clique em **Conectar com o Claude**. O navegador abre o login da sua conta; entre e autorize (se a página mostrar um código, cole no campo que aparece no painel). O mesmo clique libera o MCP `xgo-studio` para o Claude Code deste projeto e testa as 8 ferramentas.
+
+## Novidades (11/12/2026)
+- **Agenda = fila do Hermes visual**: capa, nome, status, horário e onde publica (Reel de teste, normal, só story, ambos). *Conferir* valida sem gravar; *Agendar/Mudar horário* é o seu ok (pede confirmação); *Desagendar*, *Legenda*, *Descartar*.
+- **Inbox**: apagar um pedido, *Limpar terminados* ou *Limpar tudo*.
+- **Carrosséis**: 8 modelos novos (C02–C09, um por estilo de vídeo) com *Usar este modelo*; *Excluir* manda a pasta para a Lixeira do Windows.
+- **Reels**: ao arrastar o vídeo ele aparece na caixa e já é salvo em `VIDEO BRUTO/_inbox/`.
+- **Chat** no jeito do Claude Code: ferramentas em linha, `/` lista as skills, Esc para, ↑ repete, anexos.
+- **Skills** em português, com filtro por categoria (`04-estilos/skills-pt.json`).
+- **Esferas** da Visão geral abrem o login/painel de cada serviço.
+- **YouTube, LinkedIn e TikTok** pelo Composio (login oficial OAuth): crie conta grátis em platform.composio.dev, cole a API key em `00-SISTEMA/segredos/composio.key` e clique em *Vincular perfil*. TikTok exige um app próprio em developers.tiktok.com.
+- **Conexões**: contas (Claude, ElevenLabs, Instagram, Hermes, Composio, Telegram, redes) são clicáveis — cole a chave nova no formulário (grava em `00-SISTEMA/segredos/`, o valor nunca volta à tela; a versão anterior fica em `.anterior`). Ferramentas fixas ficam separadas.
+- **Agenda**: modo Cards ou Lista.
+- **Temas**: Configurações › Tema: Escuro, Vidro líquido, Claro, Preto, Grafite.
+- **Projetos/Biblioteca**: passe o mouse para ver, clique para assistir; marque vários e exclua (vai para a Lixeira do Windows).
+- **Carrosséis › Modelos**: 37 modelos, cada um com Prévia de 5 slides.
+- **YouTube/LinkedIn/TikTok**: clique no card, cole a chave do Composio uma vez e o login da rede abre sozinho.
+- **Configurações**: cor de destaque, fundo, densidade, tela inicial, vídeos automáticos, formato/duração padrão, aprimorar e confirmar envio, som e notificação ao terminar, desligar o Studio.
 
 ## Como o painel fala com o Claude Code
 | Motor (seletor da caixa) | O que acontece | Quando usar |
 |---|---|---|
-| Claude Code · em segundo plano | o painel roda `claude -p` com o seu pedido e mostra o andamento ao vivo | padrão: escolher, enviar, acompanhar |
+| Claude Code · em segundo plano | o painel roda `claude -p` e **abre a Conversa** com um cartão (modelo, skill, estilo, pedido, sessão, pasta) e cada passo ao vivo; responda ali ("ok") que ele continua na mesma sessão; **Abrir no Claude Code (terminal)** retoma a sessão numa janela | padrão: escolher, enviar, acompanhar |
 | Claude Code · abrir janela | abre uma janela do Claude Code já com o pedido | quando você quer conversar durante a produção |
 | Fila do MCP | o pedido fica na fila; em qualquer sessão diga "pega os pedidos do Studio" | quando já tem uma sessão aberta no app |
 

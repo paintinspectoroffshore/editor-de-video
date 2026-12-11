@@ -16,8 +16,22 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
+# Nenhum processo filho abre janela (bash.exe do enviar.remoto, ssh, ffmpeg, git, claude...).
+# Exceção: o motor "janela", que pede CREATE_NEW_CONSOLE de propósito.
+if sys.platform == "win32":
+    import subprocess as _sp
+    _popen_init = _sp.Popen.__init__
+
+    def _popen_escondido(self, *a, **k):
+        fl = k.get("creationflags", 0) or 0
+        if not fl & 0x00000010:
+            k["creationflags"] = fl | 0x08000000
+        _popen_init(self, *a, **k)
+    _sp.Popen.__init__ = _popen_escondido
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import nucleo as N  # noqa: E402
+import nucleo as N
+import extras as X  # noqa: E402
 
 APP = N.STUDIO / "02-app"
 mimetypes.add_type("text/javascript", ".js")
@@ -47,6 +61,10 @@ class Studio(BaseHTTPRequestHandler):
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(corpo)))
         self.send_header("Cache-Control", "no-store")
+        if cod >= 400 and self.command == "POST":
+            self.close_connection = True
+        if self.close_connection:
+            self.send_header("Connection", "close")
         self.end_headers()
         self.wfile.write(corpo)
 
@@ -134,7 +152,7 @@ class Studio(BaseHTTPRequestHandler):
         if r == "estado":
             return N.estado()
         if r == "estilos":
-            return N.estilos(q.get("grupo"), q.get("busca", ""))
+            return N.estilos(q.get("grupo"), q.get("busca", ""), q.get("todos") == "1")
         if r.startswith("estilo/"):
             e = N.estilo(r[7:])
             if not e:
@@ -162,6 +180,16 @@ class Studio(BaseHTTPRequestHandler):
             return N.conexoes()
         if r == "config":
             return N.config()
+        if r == "claude/conexao":
+            return N.claude_conexao()
+        if r == "hermes/fila":
+            return X.hermes_fila(q.get("tudo") == "1", q.get("forcar") == "1")
+        if r == "redes":
+            return X.redes_estado()
+        if r == "contas":
+            return X.contas_estado()
+        if r == "sistema":
+            return X.sistema(q.get("forcar") == "1")
         if r == "pedidos":
             return N.listar_pedidos(q.get("status"))
         if r.startswith("pedidos/"):
@@ -179,15 +207,20 @@ class Studio(BaseHTTPRequestHandler):
             if self.headers.get("X-Studio") != "1" or (orig and orig not in (f"http://127.0.0.1:{porta}", f"http://localhost:{porta}")):
                 raise Erro("pedido recusado: só o próprio Studio pode enviar ações", 403)
             n = int(self.headers.get("Content-Length") or 0)
+            if urlparse(self.path).path == "/api/upload":  # arquivo cru (vídeo/imagem) → VIDEO BRUTO/_inbox
+                self._json(N.receber_arquivo(unquote(self.headers.get("X-Nome") or ""), n, self.rfile))
+                return
             if n > 30_000_000:
                 raise Erro("corpo grande demais", 413)
             corpo = json.loads(self.rfile.read(n) or b"{}") if n else {}
             self._json(self._post_api(unquote(urlparse(self.path).path)[5:], corpo))
         except Erro as e:
+            self.close_connection = True  # corpo pode não ter sido lido: não reaproveita a conexão
             self._json({"ok": False, "erro": str(e)}, e.cod)
         except (ValueError, RuntimeError) as e:
             self._json({"ok": False, "erro": str(e)}, 400)
         except Exception as e:
+            self.close_connection = True
             self._json({"ok": False, "erro": f"erro interno: {e}"}, 500)
 
     def _post_api(self, r, c):
@@ -196,7 +229,10 @@ class Studio(BaseHTTPRequestHandler):
                             c.get("modelo") or N.config()["modelo"], c.get("estilo_id"), c.get("titulo"))
         if r == "chat":
             return N.enviar("chat", c.get("mensagem", ""), "fundo", c.get("modelo") or N.config()["modelo"],
-                            titulo="Chat: " + (c.get("mensagem", "")[:60]), sessao=c.get("sessao"))
+                            titulo="Conversa: " + (c.get("mensagem", "")[:60]), sessao=c.get("sessao"))
+        m = re.fullmatch(r"pedidos/([\w-]+)/terminal", r)
+        if m:
+            return N.abrir_terminal(m.group(1))
         m = re.fullmatch(r"pedidos/([\w-]+)/parar", r)
         if m:
             return N.parar(m.group(1))
@@ -214,20 +250,74 @@ class Studio(BaseHTTPRequestHandler):
             return N.config(c)
         if r == "abrir":
             return N.abrir_pasta(c.get("caminho", ""))
+        m_c = re.fullmatch(r"contas/(\w+)/salvar", r)
+        if m_c:
+            return X.conta_salvar(m_c.group(1), c.get("valores") or {})
+        if r == "memoria/nova":
+            return X.mem_criar(c.get("titulo", ""), c.get("descricao", ""), c.get("tipo", ""), c.get("texto", ""))
+        if r.startswith("memoria/") and r.endswith("/salvar"):
+            return X.mem_salvar(unquote(r[8:-7]), c.get("texto", ""))
+        if r.startswith("memoria/") and r.endswith("/apagar"):
+            return X.mem_apagar(unquote(r[8:-7]))
+        if r == "sistema/ritmo":
+            return X.medir_ritmo()
+        if r == "pedidos/limpar":
+            return X.limpar_inbox(bool(c.get("so_finalizados")))
+        m = re.fullmatch(r"pedidos/([\w-]+)/apagar", r)
+        if m:
+            return X.apagar_pedido(m.group(1))
+        if r == "arquivo/excluir":
+            return X.excluir_arquivo(c.get("area", ""), c.get("nome", ""))
+        if r == "pasta/excluir":
+            return X.excluir_pasta(c.get("nome", ""), c.get("tipo", "carrossel"))
+        if r == "hermes/acao":
+            return X.hermes_acao(c.get("acao", ""), c.get("id"), c.get("quando", ""), c.get("modo", ""), c.get("story"), c.get("legenda", ""))
+        m = re.fullmatch(r"redes/(\w+)/(vincular|atualizar)", r)
+        if m:
+            return X.vincular(m.group(1)) if m.group(2) == "vincular" else X.atualizar_rede(m.group(1))
+        if r == "desligar":
+            threading.Timer(0.3, N._servidor.shutdown).start()
+            return {"ok": True}
+        if r == "claude/conectar":
+            return N.claude_conectar()
+        if r == "claude/codigo":
+            return N.claude_codigo(c.get("codigo", ""))
+        if r == "claude/mcp":
+            return N.mcp_saude()
         raise Erro("rota não existe", 404)
 
 
+def _ja_no_ar(url):
+    try:
+        import urllib.request
+        with urllib.request.urlopen(url + "api/config", timeout=1.5) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
+
 def main():
+    if sys.stdout is None or sys.stderr is None:  # pythonw (sem janela): log em arquivo
+        N.LOGS.mkdir(parents=True, exist_ok=True)
+        log = open(N.LOGS / "servidor.log", "a", encoding="utf-8", buffering=1)
+        sys.stdout = sys.stdout or log
+        sys.stderr = sys.stderr or log
     porta = N.config()["porta"]
     if "--porta" in sys.argv:
         porta = int(sys.argv[sys.argv.index("--porta") + 1])
-    srv = ThreadingHTTPServer(("127.0.0.1", porta), Studio)
-    srv.daemon_threads = True
     url = f"http://127.0.0.1:{porta}/"
+    if _ja_no_ar(url):  # já está rodando: só abre o navegador
+        if "--sem-abrir" not in sys.argv:
+            webbrowser.open(url)
+        return
+    srv = ThreadingHTTPServer(("127.0.0.1", porta), Studio)
+    N._servidor = srv
+    srv.daemon_threads = True
     (N.DADOS / "servidor.url").write_text(url, encoding="utf-8")
     print(f"X-GO Studio no ar: {url}  (Ctrl+C para parar)", flush=True)
     N.atualizar_uso()
     threading.Thread(target=N.aquecer, daemon=True).start()
+    threading.Thread(target=lambda: (N.provas(), X.sistema()), daemon=True).start()
     if "--sem-abrir" not in sys.argv and N.config().get("abrir_navegador", True):
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

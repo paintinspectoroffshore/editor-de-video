@@ -1,0 +1,61 @@
+/* Temas do X-GO Studio: escuro (padrão), preto, grafite, vidro líquido e claro.
+   As cores fixas do studio.css viraram variáveis; cada tema só troca as variáveis + alguns detalhes. */
+:root {
+  --campo: #0b0a11; --card3: #1d1830; --menu: rgba(10, 8, 15, .92); --topo: rgba(8, 7, 12, .85); --luz: 255, 255, 255;
+  --txt2: #aaa5bd;
+  --t-roxo: #c4b5fd; --t-claro: #d3cfe2; --t-ambar: #fbbf24; --t-verm: #fca5a5; --t-verde: #86efac; --t-azul: #7dd3fc; --t-rosa: #f9a8d4;
+}
+/* letras pequenas nítidas em todos os temas */
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+body { font-feature-settings: "cv11", "ss01"; letter-spacing: .005em; }
+small, .nota, .menu-tit, .badge-st, .chip-txt small { letter-spacing: .01em; }
+.menu-tit { font-weight: 700; }
+
+/* ---------------- CLARO (lavanda e coral) ---------------- */
+html[data-tema="claro"] {
+  --bg: #f3f1f8; --card: #ffffff; --card2: #f6f4fb; --card3: #ece8f6; --campo: #ffffff;
+  --borda2: rgba(40, 24, 90, .13); --txt: #17122b; --txt2: #4f4966;
+  --menu: rgba(255, 255, 255, .94); --topo: rgba(243, 241, 248, .88); --luz: 30, 20, 70;
+  --t-roxo: #5b21b6; --t-claro: #2d2645; --t-ambar: #92400e; --t-verm: #b91c1c; --t-verde: #15803d; --t-azul: #0369a1; --t-rosa: #be185d;
+  color-scheme: light;
+}
+html[data-tema="claro"] .cartao-flat, html[data-tema="claro"] .cartao-estilo, html[data-tema="claro"] .conx, html[data-tema="claro"] .hf-card,
+html[data-tema="claro"] .modal-caixa { box-shadow: 0 1px 2px rgba(30, 20, 70, .06), 0 6px 20px rgba(30, 20, 70, .06); }
+html[data-tema="claro"] .topo { background: var(--topo); }
+html[data-tema="claro"] .modal { background: rgba(30, 20, 60, .45); }
+html[data-tema="claro"] .hf-edit input[type=datetime-local], html[data-tema="claro"] .hf-edit select { color-scheme: light; }
+html[data-tema="claro"] ::placeholder { color: #8a84a0; }
+html[data-tema="claro"] .menu a:hover, html[data-tema="claro"] .menu button:hover { color: var(--txt); }
+
+/* ---------------- VIDRO LÍQUIDO ---------------- */
+html[data-tema="vidro"] {
+  --bg: #0a0820; --card: rgba(255, 255, 255, .07); --card2: rgba(255, 255, 255, .06); --card3: rgba(255, 255, 255, .1); --campo: rgba(10, 8, 30, .45);
+  --borda2: rgba(255, 255, 255, .16); --txt: #f6f4ff; --txt2: #c8c3dc;
+  --menu: rgba(18, 14, 48, .42); --topo: rgba(14, 10, 40, .35);
+}
+html[data-tema="vidro"] body {
+  background:
+    radial-gradient(40vw 40vw at 8% 12%, rgba(139, 92, 246, .55), transparent 70%),
+    radial-gradient(38vw 38vw at 92% 18%, rgba(236, 72, 153, .38), transparent 70%),
+    radial-gradient(45vw 45vw at 70% 95%, rgba(6, 182, 212, .32), transparent 70%),
+    radial-gradient(30vw 30vw at 25% 85%, rgba(59, 130, 246, .3), transparent 70%),
+    #0a0820;
+  background-attachment: fixed;
+}
+html[data-tema="vidro"] .cartao-flat, html[data-tema="vidro"] .cartao-estilo, html[data-tema="vidro"] .conx, html[data-tema="vidro"] .hf-card,
+html[data-tema="vidro"] .modal-caixa, html[data-tema="vidro"] .menu, html[data-tema="vidro"] .topo, html[data-tema="vidro"] .cx,
+html[data-tema="vidro"] .cartao, html[data-tema="vidro"] .card-proj, html[data-tema="vidro"] .sis-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .04));
+  -webkit-backdrop-filter: blur(22px) saturate(170%); backdrop-filter: blur(22px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, .18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 -1px 0 rgba(255, 255, 255, .05), 0 10px 30px rgba(5, 3, 20, .35);
+}
+html[data-tema="vidro"] input[type=text], html[data-tema="vidro"] input[type=search], html[data-tema="vidro"] input[type=password],
+html[data-tema="vidro"] select, html[data-tema="vidro"] textarea { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+html[data-tema="vidro"] .modal { background: rgba(5, 3, 20, .5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+html[data-tema="vidro"] .btn-roxo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 6px 18px rgba(139, 92, 246, .35); }
+html[data-tema="claro"] .menu-item.ativo { background: rgba(245, 158, 11, .16); border-color: rgba(217, 119, 6, .55); color: #3b2300; font-weight: 600; }
+html[data-tema="claro"] .hero-casa h1, html[data-tema="claro"] .hero-casa p { color: #fff; text-shadow: 0 1px 8px rgba(20, 10, 50, .35); }
+html[data-tema="claro"] .hero-casa small { color: #ede9fe; }
+html[data-tema="claro"] .hero-casa { background: radial-gradient(circle at 80% 20%, rgba(236, 72, 153, .45), transparent 40%), radial-gradient(circle at 55% 110%, rgba(139, 92, 246, .6), transparent 55%), linear-gradient(180deg, #3b2a7a, #4c1d95 70%, #6d28d9); }
+html[data-tema="claro"] .hero-casa .btn-fantasma, html[data-tema="claro"] .hero-casa .chip-txt { color: #fff; }

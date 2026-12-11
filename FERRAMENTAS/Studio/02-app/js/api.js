@@ -28,6 +28,13 @@
     return j;
   };
   XG.get = (u) => XG.api('GET', u);
+  /* Upload real: o arquivo vai para VIDEO BRUTO/_inbox e volta o caminho para o Claude usar */
+  XG.enviarArquivo = async function (f) {
+    const r = await fetch(XG.BASE + '/api/upload', { method: 'POST', body: f, headers: { 'X-Studio': '1', 'X-Nome': encodeURIComponent(f.name), 'Content-Type': 'application/octet-stream' } });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.ok === false) throw new Error(d.erro || 'falha no envio (' + r.status + ')');
+    return d;
+  };
   XG.post = (u, c) => XG.api('POST', u, c);
 
   XG.estado = async function (forcar) {
@@ -36,13 +43,81 @@
   };
   XG.carregarCfg = async function () {
     try { XG.cfg = (await XG.get('/api/config')) || {}; } catch (e) { XG.cfg = {}; }
+    XG.aplicarCfg(XG.cfg);
     return XG.cfg;
+  };
+  /* Personalização: cor de destaque, fundo, densidade (aplicadas no painel todo na hora) */
+  XG.CORES = { roxo: ['#8b5cf6', '139, 92, 246'], rosa: ['#ec4899', '236, 72, 153'], azul: ['#3b82f6', '59, 130, 246'], verde: ['#22c55e', '34, 197, 94'],
+    ambar: ['#f59e0b', '245, 158, 11'], ciano: ['#06b6d4', '6, 182, 212'], vermelho: ['#ef4444', '239, 68, 68'] };
+  XG.aplicarCfg = function (c) {
+    const r = document.documentElement.style, cor = XG.CORES[c.cor] || XG.CORES.roxo;
+    r.setProperty('--roxo', cor[0]); r.setProperty('--borda', 'rgba(' + cor[1] + ', .25)');
+    const fundos = { escuro: ['#08070c', '#0f0d16', '#14111e'], preto: ['#000000', '#09090b', '#111114'], grafite: ['#131318', '#1b1b22', '#23232c'] };
+    const tema = ['claro', 'vidro'].includes(c.tema) ? c.tema : (fundos[c.tema] ? c.tema : 'escuro');
+    document.documentElement.dataset.tema = tema;
+    if (fundos[tema]) { const f = fundos[tema]; r.setProperty('--bg', f[0]); r.setProperty('--card', f[1]); r.setProperty('--card2', f[2]); }
+    else ['--bg', '--card', '--card2'].forEach((v) => r.removeProperty(v));
+    document.documentElement.classList.toggle('compacto', c.densidade === 'compacta');
+  };
+  /* Aviso quando um pedido termina: som curto e notificação do sistema (se ligados) */
+  XG.avisarFim = function (p) {
+    const c = XG.cfg || {};
+    if (c.som_fim !== false) {
+      try { const ac = new (window.AudioContext || window.webkitAudioContext)(); [0, 0.12].forEach((t, i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = i ? 1046 : 784; g.gain.setValueAtTime(0.08, ac.currentTime + t); g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + t + 0.25); o.connect(g).connect(ac.destination); o.start(ac.currentTime + t); o.stop(ac.currentTime + t + 0.3); }); } catch (e) { /* sem som */ }
+    }
+    if (c.aviso_fim !== false && 'Notification' in window && Notification.permission === 'granted') {
+      try { new Notification('X-GO Studio · ' + (p.status || 'fim'), { body: (p.titulo || 'Pedido') + (p.resumo ? ' — ' + String(p.resumo).slice(0, 140) : '') }); } catch (e) { /* sem aviso */ }
+    }
   };
 
   XG.midia = (u) => (!u ? null : /^(https?:|data:|blob:)/.test(u) ? u : XG.BASE + u);
   XG.miniatura = (u) => (u ? XG.BASE + '/api/miniatura?u=' + encodeURIComponent(u) : null);
   XG.caminhoMidia = (raiz, pasta, arq) =>
     '/midia/' + raiz + '/' + [pasta].concat(String(arq).split(/[\\/]/)).map(encodeURIComponent).join('/');
+
+  /* Player em janela (vídeo ou imagem) */
+  XG.tocar = function (url, nome, imagem) {
+    const h = XG.h;
+    const fechar = () => { ov.remove(); document.removeEventListener('keydown', esc); };
+    const esc = (e) => { if (e.key === 'Escape') fechar(); };
+    const ov = h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true', 'aria-label': nome || 'Prévia', onclick: (e) => { if (e.target === ov) fechar(); } },
+      h('div', { class: 'modal-caixa' }, h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
+        imagem ? h('img', { src: XG.midia(url), alt: nome || '' }) : h('video', { src: XG.midia(url), controls: true, autoplay: true, playsinline: true }),
+        nome ? h('div', { class: 'modal-nome' }, nome) : null));
+    document.body.appendChild(ov); document.addEventListener('keydown', esc);
+    ov.querySelector('button').focus();
+  };
+  /* Prévia que toca ao passar o mouse (mudo) sobre a capa */
+  XG.previaHover = function (caixa, video) {
+    if (!video) return;
+    let v = null;
+    caixa.addEventListener('mouseenter', () => { if (v) return; v = XG.h('video', { src: XG.midia(video), muted: true, autoplay: true, loop: true, playsinline: true, class: 'previa-hover' }); v.muted = true; caixa.appendChild(v); });
+    caixa.addEventListener('mouseleave', () => { if (v) { v.pause(); v.remove(); v = null; } });
+  };
+  /* Barra de seleção múltipla: devolve { barra, alternar(id, on), limpar(), ids() } */
+  XG.selecao = function (rotulo, aoExcluir) {
+    const h = XG.h, sel = new Set();
+    const txt = h('strong', null, '');
+    const excluir = h('button', { class: 'btn-mini perigo', type: 'button', onclick: async () => {
+      if (!sel.size) return;
+      if (!confirm('Excluir ' + sel.size + ' ' + rotulo + '? Vai para a Lixeira do Windows (dá para restaurar de lá).')) return;
+      excluir.disabled = true; await aoExcluir([...sel]); excluir.disabled = false;
+    } }, XG.ico('trash', 12), ' Excluir selecionados');
+    const barra = h('div', { class: 'barra-selecao', hidden: true }, txt, excluir,
+      h('button', { class: 'btn-mini', type: 'button', onclick: () => api.limpar() }, 'Cancelar'));
+    const api = {
+      barra,
+      alternar(id, on) { if (on) sel.add(id); else sel.delete(id); pintar(); },
+      limpar() { sel.clear(); document.querySelectorAll('.sel-caixa input:checked').forEach((i) => { i.checked = false; i.closest('.sel-item') && i.closest('.sel-item').classList.remove('marcado'); }); pintar(); },
+      tem: (id) => sel.has(id),
+    };
+    function pintar() { barra.hidden = !sel.size; txt.textContent = sel.size + ' selecionado' + (sel.size > 1 ? 's' : ''); }
+    return api;
+  };
+  XG.caixaSel = function (sel, id, item) {
+    const i = XG.h('input', { type: 'checkbox', 'aria-label': 'Selecionar', onclick: (e) => e.stopPropagation(), onchange: () => { sel.alternar(id, i.checked); const c = item || i.closest('.sel-item'); if (c) c.classList.toggle('marcado', i.checked); } });
+    return XG.h('label', { class: 'sel-caixa', onclick: (e) => e.stopPropagation() }, i);
+  };
 
   /* ---------- DOM ---------- */
   const PROPS = ['value', 'checked', 'disabled', 'selected', 'muted', 'loop', 'hidden', 'textContent'];
@@ -148,6 +223,17 @@
   };
   XG.badge = (s) => XG.h('span', { class: 'badge-st ' + XG.statusClasse(s) }, s || '—');
   XG.logTexto = (l) => (Array.isArray(l) ? l.join('\n') : l || '');
+  // Mensagens que chegam em inglês (Claude Code, ElevenLabs...) viram PT-BR na tela.
+  const PT = [[/Not logged in\s*·?\s*Please run \/login/gi, 'Sem login no Claude Code: clique em Conectar com o Claude'], [/Not logged in/gi, 'Sem login'],
+    [/Please run \/login/gi, 'faça o login'], [/\bRunning\b/g, 'Rodando'], [/\bCompleted\b/g, 'Concluído'], [/\bcancell?ed\b/gi, 'cancelado'],
+    [/\bTimed? ?out\b/gi, 'tempo esgotado'], [/\bPermission denied\b/gi, 'permissão negada'], [/\bNo such file or directory\b/gi, 'arquivo não encontrado'],
+    [/\bWarning\b/g, 'Aviso'], [/\bsuccess\b/g, 'sucesso']];
+  XG.pt = (s) => PT.reduce((t, [re, v]) => t.replace(re, v), String(s == null ? '' : s));
+  const ABA_PT = { chat: 'conversa', reels: 'reels', motion: 'animação', video: 'vídeo', piloto: 'piloto', atlas: 'atlas 3D', carrossel: 'carrossel', imagem: 'imagem',
+    website: 'site', apresentacao: 'apresentação', edicao: 'edição', lut: 'cor', teste: 'teste', studio: 'studio' };
+  XG.abaPt = (a) => ABA_PT[a] || a;
+  const PLANOS = { free: 'Grátis', starter: 'Starter', creator: 'Creator', pro: 'Pro', scale: 'Scale', business: 'Business' };
+  XG.planoPt = (p) => (p ? PLANOS[String(p).toLowerCase()] || p : p);
   XG.idPedido = function (r) {
     if (!r) return null;
     const p = r.pedido != null ? r.pedido : r.id;
@@ -188,6 +274,7 @@
         }
         fim = FIM.test(p.status || '');
         parar.hidden = fim;
+        if (fim) XG.avisarFim(p);
         if (fim && aoFinalizar) aoFinalizar(p);
       } catch (e) {
         log.textContent = e.message;

@@ -4,13 +4,13 @@
   const { h } = XG;
 
   const ROTAS = {
-    home: ['visao', 'Visão geral'], chat: ['chat', 'Chat'], agenda: ['agenda', 'Agenda'], inbox: ['inbox', 'Inbox'], memoria: ['memoria', 'Memória'],
+    home: ['visao', 'Visão geral'], chat: ['chat', 'Conversa'], agenda: ['agenda', 'Agenda'], inbox: ['inbox', 'Caixa de entrada'], memoria: ['memoria', 'Memória'],
     studio: ['studio', 'Studio'], carrosseis: ['carrosseis', 'Carrosséis'], reels: ['reels', 'Reels'], projetos: ['projetos', 'Projetos'],
-    biblioteca: ['biblioteca', 'Biblioteca'], skills: ['skills', 'Skills'], conexoes: ['conexoes', 'Conexões'], config: ['config', 'Configurações'],
+    biblioteca: ['biblioteca', 'Biblioteca'], skills: ['skills', 'Habilidades'], conexoes: ['conexoes', 'Conexões'], config: ['config', 'Configurações'],
   };
   const SECOES = [
-    ['ESPAÇO DE TRABALHO', [['home', 'Visão geral', 'grid', '#8b5cf6'], ['chat', 'Chat', 'chat', '#22d3ee'], ['agenda', 'Agenda', 'calendar', '#34d399'], ['inbox', 'Inbox', 'inbox', '#34d399'], ['memoria', 'Memória', 'brain', '#a78bfa']]],
-    ['CRIAÇÃO', [['studio', 'Studio', 'palette', '#f59e0b'], ['carrosseis', 'Carrosséis', 'grid', '#fb923c'], ['reels', 'Reels', 'film', '#f43f5e'], ['projetos', 'Projetos', 'folder', '#ec4899'], ['biblioteca', 'Biblioteca', 'image', '#a855f7'], ['skills', 'Skills', 'sparkle', '#818cf8']]],
+    ['ESPAÇO DE TRABALHO', [['home', 'Visão geral', 'grid', '#8b5cf6'], ['chat', 'Conversa', 'chat', '#22d3ee'], ['agenda', 'Agenda', 'calendar', '#34d399'], ['inbox', 'Caixa de entrada', 'inbox', '#34d399'], ['memoria', 'Memória', 'brain', '#a78bfa']]],
+    ['CRIAÇÃO', [['studio', 'Studio', 'palette', '#f59e0b'], ['carrosseis', 'Carrosséis', 'grid', '#fb923c'], ['reels', 'Reels', 'film', '#f43f5e'], ['projetos', 'Projetos', 'folder', '#ec4899'], ['biblioteca', 'Biblioteca', 'image', '#a855f7'], ['skills', 'Habilidades', 'sparkle', '#818cf8']]],
     [null, [['conexoes', 'Conexões', 'plug', '#8d88a0'], ['config', 'Configurações', 'sliders', '#8d88a0']]],
   ];
 
@@ -28,13 +28,17 @@
       });
       menu.appendChild(grupo);
       if (si === 0) {
-        menu.appendChild(h('button', { class: 'assistente', type: 'button', onclick: () => { location.hash = '#chat'; } },
-          h('span', { class: 'ass-orbe' }), h('span', { class: 'ass-txt' }, h('strong', null, 'CLAUDE CODE'), status, h('small', null, 'Clique para conversar'))));
+        const dica = h('small', { id: 'ass-dica' }, 'Clique para conversar');
+        menu.appendChild(h('button', { class: 'assistente', type: 'button', onclick: () => {
+          if (XG._claudeLogado === false) XG.conectarClaude(); else location.hash = '#chat';
+        } }, h('span', { class: 'ass-orbe' }), h('span', { class: 'ass-txt' }, h('strong', null, 'CLAUDE CODE'), status, dica)));
       }
     });
     XG.estado().then((e) => {
-      const on = !!(e.assistente && e.assistente.claude_cli);
-      status.textContent = on ? '● conectado' : '● desligado'; status.className = 'ass-status ' + (on ? 'on' : 'off');
+      const on = !!(e.assistente && e.assistente.logado);
+      XG._claudeLogado = on;
+      status.textContent = on ? '● conectado' : '● desconectado'; status.className = 'ass-status ' + (on ? 'on' : 'off');
+      const d = document.getElementById('ass-dica'); if (d) d.textContent = on ? 'Clique para conversar' : 'Clique para conectar';
       const n = e.contagens && e.contagens.biblioteca;
       if (n != null) document.getElementById('cont-bib').textContent = n;
     }).catch(() => { status.textContent = '● sem servidor'; status.className = 'ass-status off'; });
@@ -42,7 +46,7 @@
 
   let versao = 0;
   function rotear() {
-    const [nome, sub] = (location.hash.replace(/^#/, '') || 'home').split('/');
+    const [nome, sub] = (location.hash.replace(/^#/, '') || (XG.cfg && XG.cfg.aba_inicial) || 'home').split('/');
     const chave = ROTAS[nome] ? nome : 'home';
     const [tela, titulo] = ROTAS[chave];
     const meu = ++versao;
