@@ -47,6 +47,9 @@
       const caixaHost = h('div', { class: 'atlas-caixa', hidden: true });
       host.appendChild(caixaHost);
       let caixa = null;
+      // Exemplos Opuscar (estilos de filme 9:16 com vídeo de demo): aparecem aqui sozinhos quando a demo fica pronta.
+      const opSec = h('section', { class: 'op-demos', hidden: true });
+      host.appendChild(opSec);
       const grade = h('div', { class: 'atlas-grade' }, XG.vazio('Carregando o Atlas…'));
       host.appendChild(grade);
 
@@ -98,6 +101,52 @@
         if (en.isIntersecting) { if (!v.src && v.dataset.src) v.src = v.dataset.src; if (!v.dataset.pausado && !(XG.cfg && XG.cfg.autoplay === false)) v.play().catch(() => {}); }
         else v.pause();
       }), { rootMargin: '120px' }) : null;
+
+      const opCard = (it) => {
+        const v = h('video', { muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(it.poster) || null, 'aria-label': 'Vídeo: ' + it.nome });
+        v.muted = true; v.dataset.src = XG.midia(it.video) || '';
+        v.addEventListener('click', () => XG.tocar(it.video, it.nome, false, true));
+        const usar = h('button', { type: 'button', class: 'btn-roxo', title: 'Manda o pedido de um Reel neste estilo ao Claude (use o campo Seu tema)' }, 'Usar este estilo');
+        usar.onclick = async () => {
+          const t = tema.value.trim();
+          if (!t) { tema.focus(); XG.toast('Escreva o seu tema no campo do topo e clique de novo.', 'erro', 5000); return; }
+          usar.disabled = true; usar.textContent = 'Enviando…';
+          try {
+            const e = await XG.get('/api/estilo/' + it.id);
+            const prompt = e.prompts.prompt.replace('[TEMA DO VÍDEO]', t);
+            const c = XG.cfg || {};
+            const titulo = it.id + ' · ' + it.nome + ' · ' + t.slice(0, 50);
+            const r = await XG.post('/api/enviar', { aba: 'reels', prompt, estilo_id: it.id, titulo, motor: 'fundo', modelo: c.modelo || 'sonnet' });
+            const id = XG.idPedido(r);
+            if (id != null && XG.abrirConversa) { XG.abrirConversa(id, { titulo, texto: 'Reel no estilo ' + it.nome + ': ' + t, modelo: c.modelo || 'sonnet', skill: 'opuscar', estilo: it.id + ' · ' + it.nome }); return; }
+            XG.toast('Pedido enviado ao Claude. Acompanhe na Caixa de entrada.', 'ok', 5000);
+          } catch (err) { XG.toast(err.message, 'erro', 8000); }
+          usar.disabled = false; usar.textContent = 'Usar este estilo';
+        };
+        if (obs) obs.observe(v);
+        return h('article', { class: 'op-card' },
+          h('div', { class: 'op-midia', title: 'Clique para ampliar' }, v, h('span', { class: 'atlas-num' }, it.id)),
+          h('div', { class: 'op-corpo' }, h('h3', null, it.nome), h('p', { class: 'atlas-meta' }, [it.familia, '10 s · 9:16'].join(' · ')),
+            h('p', { class: 'atlas-resumo', title: it.descricao }, it.bom_para || '')),
+          h('div', { class: 'atlas-acoes' }, usar));
+      };
+      const pintarOp = () => XG.get('/api/estilos?grupo=estilos').then((l) => {
+        const ops = l.filter((i) => i.selo === 'Opuscar' && i.video).sort((a, b) => a.numero - b.numero);
+        if (!opSec.isConnected) return;
+        XG.limpar(opSec); opSec.hidden = !ops.length;
+        if (!ops.length) return;
+        opSec.appendChild(h('h2', { class: 'op-tit' }, 'Estilos de filme Opuscar · ', h('span', { class: 'atlas-marca' }, ops.length + ' com vídeo de exemplo'),
+          h('small', null, ' Reels 9:16. Os 99 estão em Reels › Opuscar.')));
+        const g = h('div', { class: 'op-grade' }); ops.forEach((it) => g.appendChild(opCard(it))); opSec.appendChild(g);
+        return ops.length;
+      }).catch(() => {});
+      let nOp = 0;
+      pintarOp().then((n) => { nOp = n || 0; });
+      const tOp = setInterval(() => {
+        if (!opSec.isConnected) { clearInterval(tOp); return; }
+        if (document.hidden) return;
+        XG.get('/api/estilos?grupo=estilos').then((l) => { const n = l.filter((i) => i.selo === 'Opuscar' && i.video).length; if (n !== nOp) { nOp = n; pintarOp(); } }).catch(() => {});
+      }, 45000);
 
       XG.get('/api/estilos?grupo=3d').then((l) => {
         XG.limpar(grade);

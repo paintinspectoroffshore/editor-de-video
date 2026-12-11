@@ -68,3 +68,6 @@ FERRAMENTAS/refs-motion/*/
 
 # OpenMontage (AGPL-3.0, clonado; reinstalar pela skill openmontage)
 FERRAMENTAS/OpenMontage/
+
+# capas geradas pelo Studio a partir das demos Opuscar (derivado)
+REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/demos/*.jpg
