@@ -3,6 +3,8 @@ name: catalogo
 description: Estudar Reels de referência (links do Instagram/TikTok), extrair o DNA visual, ampliar o catálogo REFERÊNCIAS/CATALOGO, ou transformar um modelo do catálogo em estilo novo no Remotion.
 ---
 
+> **Copiar/recriar ou dissecar um vídeo específico?** Comece pela skill `copiar-referencia` (`referencia.py mapa/sobrepor/conferir`, rápido). Esta skill é para catalogar e criar estilo novo (BIBLIOTECA).
+
 # Catálogo de estilos e DNA visual
 
 ## Estrutura (lei)
