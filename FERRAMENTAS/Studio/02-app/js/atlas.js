@@ -12,6 +12,8 @@
     const video = h('video', { muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(it.poster) || null, 'aria-label': 'Vídeo: ' + it.nome });
     video.muted = true;
     video.dataset.src = XG.midia(it.video) || '';
+    // vídeo devolvido ao pôster (limite de 4 tocando): passar o mouse volta a tocar
+    video.addEventListener('mouseenter', () => { if (!video.getAttribute('src') && video.dataset.src && !video.dataset.pausado) { video.src = video.dataset.src; video.play().catch(() => {}); } });
     // clique no vídeo = abre ampliado (o laço do card continua)
     video.addEventListener('click', () => { if (it.video) XG.tocar(it.video, it.nome + (it.estilo ? ' · ' + it.estilo : ''), false, true); });
     const res = String(it.formato_txt || '').split(',')[0];
@@ -96,10 +98,20 @@
       };
 
       // Vídeos em laço só enquanto visíveis (leve: nada baixa antes de aparecer na tela).
+      const tocando = [];
+      const soltarVid = (v) => { v.pause(); if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); } };
       const obs = 'IntersectionObserver' in window ? new IntersectionObserver((ents) => ents.forEach((en) => {
         const v = en.target;
-        if (en.isIntersecting) { if (!v.src && v.dataset.src) v.src = v.dataset.src; if (!v.dataset.pausado && !(XG.cfg && XG.cfg.autoplay === false)) v.play().catch(() => {}); }
-        else v.pause();
+        if (en.isIntersecting) {
+          if (!v.getAttribute('src') && v.dataset.src) v.src = v.dataset.src;
+          if (!v.dataset.pausado && !(XG.cfg && XG.cfg.autoplay === false)) {
+            v.play().catch(() => {});
+            // no máximo 4 vídeos decodificando ao mesmo tempo: o mais antigo volta para o pôster
+            const i = tocando.indexOf(v); if (i >= 0) tocando.splice(i, 1);
+            tocando.push(v);
+            while (tocando.length > 4) soltarVid(tocando.shift());
+          }
+        } else { const i = tocando.indexOf(v); if (i >= 0) tocando.splice(i, 1); soltarVid(v); }
       }), { rootMargin: '120px' }) : null;
 
       // card Opuscar no MESMO formato do Atlas (cartao), com ações próprias (prompt do estilo de filme)

@@ -20,7 +20,7 @@
       }
       function item(area, nome, url, tipo, rotulo, sub, capa) {
         const id = chave(area, nome);
-        const media = h('div', { class: 'bib-media' + (tipo === 'imagem' ? ' quadro' : '') }, h('img', { src: capa, alt: '', loading: 'lazy' }),
+        const media = h('div', { class: 'bib-media' + (tipo === 'imagem' ? ' quadro' : '') }, h('img', { src: capa, alt: '', loading: 'lazy', decoding: 'async' }),
           tipo === 'imagem' ? null : h('span', { class: 'bib-play' }, XG.ico('play', 22)));
         if (tipo !== 'imagem') XG.previaHover(media, url);
         const el = h('article', { class: 'bib-item sel-item', tabindex: 0, onclick: () => XG.tocar(url, rotulo, tipo === 'imagem'), onkeydown: (e) => { if (e.key === 'Enter') XG.tocar(url, rotulo, tipo === 'imagem'); } },

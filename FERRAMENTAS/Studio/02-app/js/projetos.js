@@ -23,11 +23,12 @@
 
       const capa = XG.capaProjeto;
 
+      let lote = 0;
       function pintar() {
-        XG.limpar(grade);
+        XG.limpar(grade); const meuLote = ++lote;
         const l = dados.filter((p) => (filtro === 'todos' || p.tipo === filtro) && (!q || (p.slug + ' ' + p.pasta + ' ' + (p.estilo || '')).toLowerCase().includes(q)));
         if (!l.length) { grade.appendChild(XG.vazio('Nenhum projeto encontrado.')); return; }
-        l.forEach((p) => {
+        const fatia = (ini) => l.slice(ini, ini + 36).forEach((p) => {
           const media = h('div', { class: 'pj-media' }, capa(p), p.video ? h('span', { class: 'bib-play' }, XG.ico('play', 22)) : null);
           XG.previaHover(media, p.video);
           const item = h('article', { class: 'pj-card sel-item' + (selecao.tem(p.pasta) ? ' marcado' : '') },
@@ -45,6 +46,10 @@
           media.addEventListener('click', () => p.video ? XG.tocar(p.video, p.slug) : p.mosaico ? XG.tocar(p.mosaico, p.slug, true) : null);
           grade.appendChild(item);
         });
+        /* primeiros 36 na hora; o resto em lotes no tempo ocioso (troca de tela e filtro não travam) */
+        fatia(0);
+        const resto = (ini) => { if (ini >= l.length || meuLote !== lote || !grade.isConnected) return; fatia(ini); setTimeout(() => resto(ini + 36), 30); };
+        setTimeout(() => resto(36), 30);
       }
       function carregar() {
         XG.limpar(grade); grade.appendChild(XG.vazio('Carregando…'));

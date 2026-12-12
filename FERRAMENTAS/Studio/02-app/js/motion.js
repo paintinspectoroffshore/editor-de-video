@@ -56,7 +56,7 @@
       video = h('video', { muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(poster) || null });
       video.muted = true;
       midia = video;
-    } else if (poster) midia = h('img', { src: XG.midia(poster), alt: it.nome, loading: 'lazy' });
+    } else if (poster) midia = h('img', { src: XG.midia(poster), alt: it.nome, loading: 'lazy', decoding: 'async' });
     else midia = h('div', { class: 'ph' }, sigla);
 
     const btn = (rot, tip, modo) => h('button', { class: 'acao-hover', type: 'button', title: tip, 'data-tip': tip, onclick: (e) => { e.stopPropagation(); onAcao(modo, it); } }, rot);
@@ -96,11 +96,18 @@
     card.addEventListener('click', (e) => { if (!e.target.closest('button')) abrirExemplo(); });
     card.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target === card) abrirExemplo(); });
     if (video) {
-      const tocar = () => { if (!video.src) video.src = XG.midia(it.video); video.play().catch(() => {}); };
+      /* só 1 vídeo carregado por vez: ao sair, pausa e LIBERA o arquivo (src vazio) */
+      const tocar = () => {
+        if (XG._vidAtivo && XG._vidAtivo !== video) soltar(XG._vidAtivo);
+        XG._vidAtivo = video;
+        if (!video.getAttribute('src')) video.src = XG.midia(it.video);
+        video.play().catch(() => {});
+      };
+      const soltar = (v) => { v.pause(); if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); } if (XG._vidAtivo === v) XG._vidAtivo = null; };
       card.addEventListener('mouseenter', tocar);
-      card.addEventListener('mouseleave', () => video.pause());
+      card.addEventListener('mouseleave', () => soltar(video));
       card.addEventListener('focusin', tocar);
-      card.addEventListener('focusout', () => video.pause());
+      card.addEventListener('focusout', () => soltar(video));
     }
     return card;
   }

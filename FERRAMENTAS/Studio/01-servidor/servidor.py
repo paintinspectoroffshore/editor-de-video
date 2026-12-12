@@ -224,6 +224,11 @@ class Studio(BaseHTTPRequestHandler):
     # ------------------------------------------------ POST
     def do_POST(self):
         try:
+            caminho = urlparse(self.path).path
+            if caminho in ("/api/vida", "/api/vida/sai"):  # batida de vida: inofensiva, sendBeacon não manda header
+                _vida_marcar(caminho.endswith("/sai"))
+                self._json({"ok": True})
+                return
             orig = self.headers.get("Origin")
             porta = self.server.server_address[1]
             if self.headers.get("X-Studio") != "1" or (orig and orig not in (f"http://127.0.0.1:{porta}", f"http://localhost:{porta}")):
@@ -327,6 +332,40 @@ class Studio(BaseHTTPRequestHandler):
         raise Erro("rota não existe", 404)
 
 
+_vida = {"batida": 0.0, "sai": 0.0, "viu": False}
+VIDA_SEM_BATIDA = 150.0  # s sem batida (alto: Chrome segura timers de aba escondida até 1/min); o fechamento real vem pelo "sai"
+VIDA_APOS_SAI = 8.0      # s depois do "sai" sem nova batida (recarregar manda batida logo)
+
+
+def _vida_marcar(sai: bool):
+    import time
+    agora = time.time()
+    if sai:
+        _vida["sai"] = agora
+    else:
+        _vida["batida"] = agora
+        _vida["viu"] = True
+
+
+def _vida_vigia():
+    """Desliga tudo quando a janela do Studio fecha (só depois de ao menos 1 batida)."""
+    import os
+    import time
+    while True:
+        time.sleep(1)
+        if not _vida["viu"]:
+            continue
+        agora = time.time()
+        b, sai = _vida["batida"], _vida["sai"]
+        if agora - b > VIDA_SEM_BATIDA or (sai > b and agora - sai > VIDA_APOS_SAI):
+            try:
+                N.desligar_motores()
+                threading.Timer(0.3, N._servidor.shutdown).start()
+            finally:
+                time.sleep(1.5)
+                os._exit(0)
+
+
 class _Servidor(ThreadingHTTPServer):
     """Porta exclusiva: um segundo Studio não consegue abrir a mesma porta (no Windows o reuse deixaria)."""
     allow_reuse_address = False
@@ -360,6 +399,7 @@ def main():
     print(f"X-GO Studio no ar: {url}  (Ctrl+C para parar)", flush=True)
     N.atualizar_uso()
     N.iniciar_motores()  # deixa o Claude aquecido: pedido começa em segundos
+    threading.Thread(target=_vida_vigia, daemon=True).start()
     A.iniciar()  # agendador da agenda própria (Instagram direto)
     threading.Thread(target=N.aquecer, daemon=True).start()
     threading.Thread(target=lambda: (N.provas(), X.sistema()), daemon=True).start()

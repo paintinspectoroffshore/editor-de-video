@@ -33,14 +33,15 @@ html[data-tema="vidro"] {
   --borda2: rgba(255, 255, 255, .16); --txt: #f6f4ff; --txt2: #c8c3dc;
   --menu: rgba(18, 14, 48, .42); --topo: rgba(14, 10, 40, .35);
 }
-html[data-tema="vidro"] body {
+html[data-tema="vidro"] body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
     radial-gradient(40vw 40vw at 8% 12%, rgba(var(--roxo-rgb), .55), transparent 70%),
     radial-gradient(38vw 38vw at 92% 18%, rgba(var(--rosa-rgb), .38), transparent 70%),
     radial-gradient(45vw 45vw at 70% 95%, rgba(6, 182, 212, .32), transparent 70%),
     radial-gradient(30vw 30vw at 25% 85%, rgba(59, 130, 246, .3), transparent 70%),
     #0a0820;
-  background-attachment: fixed;
+  
 }
 html[data-tema="vidro"] .cartao-flat, html[data-tema="vidro"] .cartao-estilo, html[data-tema="vidro"] .conx, html[data-tema="vidro"] .hf-card,
 html[data-tema="vidro"] .modal-caixa, html[data-tema="vidro"] .menu, html[data-tema="vidro"] .topo, html[data-tema="vidro"] .cx,
@@ -71,14 +72,15 @@ html[data-tema="ios"] {
   --vidro: blur(28px) saturate(185%);
   color-scheme: light;
 }
-html[data-tema="ios"] body {
+html[data-tema="ios"] body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
     radial-gradient(42vw 42vw at 6% 8%, rgba(147, 197, 253, .55), transparent 70%),
     radial-gradient(36vw 36vw at 96% 10%, rgba(251, 207, 232, .6), transparent 70%),
     radial-gradient(48vw 40vw at 72% 100%, rgba(196, 181, 253, .45), transparent 70%),
     radial-gradient(30vw 30vw at 22% 92%, rgba(167, 243, 208, .45), transparent 70%),
     linear-gradient(180deg, #f6f8fc, #eceff6);
-  background-attachment: fixed;
+  
 }
 html[data-tema="ios"] .cartao-flat, html[data-tema="ios"] .cartao-estilo, html[data-tema="ios"] .conx, html[data-tema="ios"] .hf-card,
 html[data-tema="ios"] .modal-caixa, html[data-tema="ios"] .cx, html[data-tema="ios"] .cartao, html[data-tema="ios"] .card-proj,
@@ -118,3 +120,23 @@ html[data-tema="ios"] .cfg-cor.ativa { border-color: #fff; box-shadow: 0 0 0 2px
 html[data-tema="ios"] ::-webkit-scrollbar-thumb { background: rgba(60, 60, 67, .22); border-radius: 8px; }
 /* vidro é caro: sem blur dentro de cards pequenos repetidos (galeria fica leve) */
 html[data-tema="ios"] .est-card, html[data-tema="ios"] .pj-card, html[data-tema="ios"] .cartao-proj { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(255, 255, 255, .7); }
+
+/* ---------------- DESEMPENHO ---------------- */
+/* cards fora da tela não são pintados nem medidos (rolagem e troca de tela mais leves) */
+.cartao-estilo, .pj-card, .bib-item, .est-card, .cartao-proj { content-visibility: auto; contain-intrinsic-size: auto 340px; }
+.est-card { contain-intrinsic-size: auto 208px; } .cartao-proj { contain-intrinsic-size: auto 114px; } .pj-card { contain-intrinsic-size: auto 409px; } .bib-item { contain-intrinsic-size: auto 350px; }
+/* vidro/ios: blur só em menu, topo e modal; cards repetidos ficam sem blur (cada blur = 1 camada refeita a cada rolagem) */
+html[data-tema="vidro"] .cartao-estilo, html[data-tema="vidro"] .conx, html[data-tema="vidro"] .hf-card, html[data-tema="vidro"] .cx,
+html[data-tema="vidro"] .cartao, html[data-tema="vidro"] .card-proj, html[data-tema="vidro"] .sis-card, html[data-tema="vidro"] .cartao-flat,
+html[data-tema="ios"] .cartao-flat, html[data-tema="ios"] .cartao-estilo, html[data-tema="ios"] .conx, html[data-tema="ios"] .hf-card,
+html[data-tema="ios"] .cx, html[data-tema="ios"] .cartao, html[data-tema="ios"] .card-proj, html[data-tema="ios"] .sis-card,
+html[data-tema="ios"] .pilula, html[data-tema="ios"] .btn-mini, html[data-tema="ios"] .btn-fantasma, html[data-tema="ios"] .nr2-abas,
+html[data-tema="ios"] .nr2-ideias button, html[data-tema="vidro"] select, html[data-tema="vidro"] textarea, html[data-tema="vidro"] input,
+.acao-hover { -webkit-backdrop-filter: none; backdrop-filter: none; }
+html[data-tema="vidro"] .cartao-estilo, html[data-tema="vidro"] .conx, html[data-tema="vidro"] .hf-card, html[data-tema="vidro"] .cx,
+html[data-tema="vidro"] .cartao, html[data-tema="vidro"] .card-proj, html[data-tema="vidro"] .sis-card { background: rgba(40, 32, 90, .55); }
+html[data-tema="ios"] .cartao-flat, html[data-tema="ios"] .cartao-estilo, html[data-tema="ios"] .conx, html[data-tema="ios"] .hf-card,
+html[data-tema="ios"] .cx, html[data-tema="ios"] .cartao, html[data-tema="ios"] .card-proj, html[data-tema="ios"] .sis-card { background: rgba(255, 255, 255, .72); }
+html[data-tema="ios"] .pilula, html[data-tema="ios"] .btn-mini, html[data-tema="ios"] .btn-fantasma, html[data-tema="ios"] .nr2-abas, html[data-tema="ios"] .nr2-ideias button { background: rgba(255, 255, 255, .8); }
+.topo { backdrop-filter: none; -webkit-backdrop-filter: none; }
+/* (topo e modal de vidro/ios mantêm o blur do tema: são 1 elemento só) */

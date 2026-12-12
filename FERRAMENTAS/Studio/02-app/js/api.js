@@ -29,7 +29,7 @@
   };
   /* Listas pesadas (estilos ~480 KB, skills, biblioteca, memória) ficam 30 s na memória: trocar de tela não rebaixa nem reprocessa.
      Qualquer POST limpa tudo (a tela sempre vê o que acabou de mudar). */
-  const LEMBRA = /^\/api\/(estilos|skills|biblioteca|memoria)(\?|$)/, memo = new Map();
+  const LEMBRA = /^\/api\/(estilos|skills|biblioteca|memoria|projetos)(\?|$)/, memo = new Map();
   XG.get = (u) => {
     if (!LEMBRA.test(u)) return XG.api('GET', u);
     const m = memo.get(u);
@@ -108,9 +108,9 @@
   XG.capaProjeto = function (p) {
     const h = XG.h;
     if (p.video) return h('img', { src: XG.miniatura(p.video), alt: '', loading: 'lazy', decoding: 'async' });
-    if (p.slides && p.slides[0]) return h('img', { src: XG.midia(p.slides[0]), alt: '', loading: 'lazy' });
+    if (p.slides && p.slides[0]) return h('img', { src: XG.midia(p.slides[0]), alt: '', loading: 'lazy', decoding: 'async' });
     const img = p.mosaico || (p.final && /\.(jpe?g|png|webp)$/i.test(p.final) ? p.final : null);
-    if (img) return h('img', { src: XG.midia(img), alt: '', loading: 'lazy', class: 'inteira' });
+    if (img) return h('img', { src: XG.midia(img), alt: '', loading: 'lazy', decoding: 'async', class: 'inteira' });
     return XG.capaTema(p.slug || p.pasta, [p.tipo === 'carrosseis' ? 'Carrossel' : 'Reel', p.estilo && p.estilo !== '—' ? p.estilo : '', p.status].filter(Boolean).join(' · '));
   };
   XG.tocar = function (url, nome, imagem, largo) {
