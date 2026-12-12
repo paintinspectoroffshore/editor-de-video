@@ -1880,6 +1880,411 @@
       "entrega": "vivo",
       "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Modelo C45 \"Cinematográfico com personagens (A magia chegou)\": recrie IGUAL ao exemplo (capa `.claude/skills/criador-de-carrosseis/aula/capas/05-magia-chegou.jpg`), com o prompt-molde da aula em `.claude/skills/criador-de-carrosseis/aula/AULA-CARROSSEL-VIVO.md`, seção \"A magia chegou · uma referência de motion e personagens no Higgsfield\": mantenha estrutura, gramática visual, ritmo e régua de qualidade de lá; troque só marca, tema e textos pelos meus.\n\nTema e metáfora: [EX.: escola de magia = aprender IA]\nReferência de motion: [LINK, opcional]\nPersonagens: [DESCRIÇÃO VISUAL, sem nomes]\nCTA: comenta [PALAVRA]\n\nRegras: tudo em PT-BR na tela; pasta `CARROSSEIS/DD-MM-AAAA_slug` criada pelo `novo-projeto.py` com a MARCA-XGO; imagens pela rota da ADAPTACAO-XGO §2 (sem Higgsfield); legenda até 600 caracteres e 5 hashtags, sem fontes; CTA = \"comenta PALAVRA\" com entregável nomeado. Pare no BRIEF (estrutura + copy) para eu aprovar; depois folha de contato; no fim `python scripts/entregar.py`. Não publique sem o meu ok.",
       "motor": "criador-carrosseis"
+    },
+    {
+      "id": "MF-01",
+      "nome": "Massinha (stop motion de clay)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Mundinho de massinha em 3D: objetos com peso, sombra macia, animação em \"dois\" (12 desenhos/s). Assinatura: o objeto amassa, vira bola e salta como outro objeto.",
+      "bom_para": "Explicar como algo simples funciona, mascote, conteúdo leve e divertido.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/clay-look/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-01"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-01",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-01 MASSINHA (STOP MOTION DE CLAY) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/clay-look/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-01.mp4"
+    },
+    {
+      "id": "MF-02",
+      "nome": "Anime retrô (cel anos 80/90)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Momento comum encenado como abertura de anime: céu de pôr do sol, sombra em dois tons, linhas de velocidade e brilho de lente quando o título entra.",
+      "bom_para": "Gancho de impacto, revelação de produto, games, tecnologia com emoção.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/retro-anime-cel/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-02"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-02",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-02 ANIME RETRÔ (CEL ANOS 80/90) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/retro-anime-cel/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-02.mp4"
+    },
+    {
+      "id": "MF-03",
+      "nome": "Missão pixel (jogo 8-bit)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Progresso vira jogo: cenário 8-bit, caixa de diálogo que digita, barra de XP que enche e \"SUBIU DE NÍVEL\".",
+      "bom_para": "Passo a passo, trilha de aprendizado, instalação como missão, dev com humor.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/pixel-quest/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-03"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-03",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-03 MISSÃO PIXEL (JOGO 8-BIT) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/pixel-quest/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-03.mp4"
+    },
+    {
+      "id": "MF-04",
+      "nome": "Cromo Y2K (interface anos 2000)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Futuro dos anos 2000: título cromado 3D, céu azul brilhante, janelas de sistema arredondadas e faísca de brilho.",
+      "bom_para": "Tecnologia retrô, nostalgia, lançamento divertido, tendências.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/y2k-chrome/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-04"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-04",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-04 CROMO Y2K (INTERFACE ANOS 2000) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/y2k-chrome/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-04.mp4"
+    },
+    {
+      "id": "MF-05",
+      "nome": "Aquarela",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Pintura sendo feita no ritmo da história: manchas de aquarela que se espalham revelando a imagem, papel branco respirando.",
+      "bom_para": "Histórias, poesia, temas leves e humanos, conteúdo para famílias.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/watercolor-wash/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-05"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-05",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-05 AQUARELA (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/watercolor-wash/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-05.mp4"
+    },
+    {
+      "id": "MF-06",
+      "nome": "Recorte de papel em camadas",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Diorama de papel: cada camada desliza da borda, projeta sombra macia e assenta com um leve balanço.",
+      "bom_para": "Histórias de pessoas e lugares, processos para iniciantes, comunidade.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/paper-cutout/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-06"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-06",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-06 RECORTE DE PAPEL EM CAMADAS (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/paper-cutout/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-06.mp4"
+    },
+    {
+      "id": "MF-07",
+      "nome": "Desenho animado anos 30 (rubber hose)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Cartum de braços de mangueira: o objeto ganha braços e rosto e dança no ritmo, em sépia e preto.",
+      "bom_para": "Marca simpática, tutorial com humor, transformar algo chato (planilha, arquivo) em personagem.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/rubber-hose-toon/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-07"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-07",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-07 DESENHO ANIMADO ANOS 30 (RUBBER HOSE) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/rubber-hose-toon/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-07.mp4"
+    },
+    {
+      "id": "MF-08",
+      "nome": "Neon noir",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Cidade à noite iluminada só por letreiros: a palavra de neon pisca, zumbe e reflete na poça.",
+      "bom_para": "Teaser de mistério, música eletrônica, segurança digital, noite.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/neon-noir/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-08"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-08",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-08 NEON NOIR (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/neon-noir/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-08.mp4"
+    },
+    {
+      "id": "MF-09",
+      "nome": "Mural de investigação (true crime)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Parede do investigador: fotos presas, fichas datilografadas e o barbante vermelho ligando uma pista à outra com a câmera seguindo.",
+      "bom_para": "Golpes, fraudes, casos reais com fonte, \"como pegaram\", investigação.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/true-crime-board/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-09"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-09",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-09 MURAL DE INVESTIGAÇÃO (TRUE CRIME) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/true-crime-board/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-09.mp4"
+    },
+    {
+      "id": "MF-10",
+      "nome": "Carimbos de passaporte",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Viagem contada pelo passaporte enchendo: cada carimbo cai girado, a tela treme e a tinta fica irregular.",
+      "bom_para": "Roteiros, comparação entre países, \"um ano em X\", etapas de uma jornada.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/passport-stamps/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-10"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-10",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-10 CARIMBOS DE PASSAPORTE (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/passport-stamps/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-10.mp4"
+    },
+    {
+      "id": "MF-11",
+      "nome": "Pôster de show grunge",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Cartaz de lambe-lambe xerocado: letras pesadas, foto em alto contraste e o carimbo da data batendo com borrão de toner.",
+      "bom_para": "Anúncio, evento, lançamento com atitude, lista de datas.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/gig-poster-grunge/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-11"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-11",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-11 PÔSTER DE SHOW GRUNGE (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/gig-poster-grunge/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-11.mp4"
+    },
+    {
+      "id": "MF-12",
+      "nome": "Nanquim e hachura",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Ensaio ilustrado no papel: o desenho ganha sombra camada por camada de hachura enquanto a ideia se completa.",
+      "bom_para": "Ensaios, biografias, história da ciência, filosofia, resumo de livro.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/ink-crosshatch/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-12"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-12",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-12 NANQUIM E HACHURA (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/ink-crosshatch/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-12.mp4"
+    },
+    {
+      "id": "MF-13",
+      "nome": "Escala do cosmos (3D)",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Tamanho das coisas por comparação exata: câmera que se afasta 10× a cada 2,5 s, contador que rola e régua de escala que muda.",
+      "bom_para": "Astronomia, distâncias, \"do tamanho de\", ordens de grandeza com fonte.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/cosmos-scale/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-13"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-13",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-13 ESCALA DO COSMOS (3D) (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/cosmos-scale/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-13.mp4"
+    },
+    {
+      "id": "MF-14",
+      "nome": "Cinejornal de arquivo",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "O passado noticiado como urgente: cartela de título que bate, película granulada com tremido e corte com flicker.",
+      "bom_para": "Linhas do tempo, \"a primeira vez que…\", origem de algo, história.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/archival-newsreel/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-14"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-14",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-14 CINEJORNAL DE ARQUIVO (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/archival-newsreel/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-14.mp4"
+    },
+    {
+      "id": "MF-15",
+      "nome": "Cupom fiscal",
+      "familia": "MotionForge (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "A sinceridade de um cupom impresso: cada item linha por linha, o papel avança aos trancos e o TOTAL leva um carimbo azul.",
+      "bom_para": "\"Quanto custa de verdade\", assinaturas, comparação de preço, conta do mês.",
+      "referencia": "aykutucesai/motionforge (MIT) · FERRAMENTAS/MotionForge/estilos/receipt-roll/STYLE.md",
+      "skill": "motionforge",
+      "motor": "motionforge",
+      "comando_novo": [
+        "00-SISTEMA/bin/motionforge.py",
+        "novo",
+        "<slug>",
+        "MF-15"
+      ],
+      "passos": [
+        "motionforge.py novo <slug> MF-15",
+        "escrever ROTEIRO.md e editar cena/index.html (textos pt-BR, tempos)",
+        "padrao01.py voz <slug> (opcional, gasta ElevenLabs)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug> (envia ao Hermes)"
+      ],
+      "prompt": "Quero um Reel no estilo MF-15 CUPOM FISCAL (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/receipt-roll/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
+      "video": "catalogo/_MOTIONFORGE/demos/MF-15.mp4"
     }
   ]
 }

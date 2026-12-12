@@ -301,6 +301,26 @@
       ],
       "validar": "o do motor de origem",
       "formato": "9:16"
+    },
+    "motionforge": {
+      "nome": "MotionForge (MF-*)",
+      "tecnologia": "HTML + GSAP + three.js renderizado por seek quadro a quadro (FERRAMENTAS/MotionForge/render.mjs, Chrome headless + ffmpeg); estilos do aykutucesai/motionforge (MIT)",
+      "skill": "motionforge",
+      "serve_para": "15 estilos visuais bem diferentes do padrão 01 (massinha, anime, pixel, Y2K, aquarela, recorte, cartum anos 30, neon, true crime, passaporte, pôster grunge, nanquim, cosmos 3D, cinejornal, cupom fiscal).",
+      "referencia": [
+        "FERRAMENTAS/MotionForge/estilos/<slug>/STYLE.md",
+        "REFERÊNCIAS/CATALOGO/_MOTIONFORGE/demos/<id>.mp4",
+        "REFERÊNCIAS/CATALOGO/_MOTIONFORGE/LEIA.md"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/cena/index.html (cópia da cena do estilo)",
+      "comandos": [
+        "motionforge.py novo <slug> <id>",
+        "padrao01.py voz <slug> (opcional)",
+        "motionforge.py previa <slug>",
+        "motionforge.py entrega <slug>"
+      ],
+      "validar": "previa/_MOSAICO.jpg (motionforge.py previa) sem texto cortado nem em inglês + nenhum '[erro na página]' no render",
+      "formato": "9:16"
     }
   }
 }

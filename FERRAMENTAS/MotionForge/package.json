@@ -1,0 +1,11 @@
+{
+  "name": "motionforge-xgo",
+  "private": true,
+  "type": "module",
+  "description": "Motor MotionForge do X-GO Studio: 15 estilos HTML+GSAP (motionforge, MIT) renderizados por seek quadro a quadro.",
+  "dependencies": { "@fontsource/alfa-slab-one": "^5", "@fontsource/anton": "^5", "@fontsource/archivo-black": "^5", "@fontsource/archivo-narrow": "^5", "@fontsource/chakra-petch": "^5", "@fontsource/courier-prime": "^5", "@fontsource/fredoka": "^5", "@fontsource/ibm-plex-mono": "^5", "@fontsource/instrument-serif": "^5", "@fontsource/inter": "^5", "@fontsource/jetbrains-mono": "^5", "@fontsource/kalam": "^5", "@fontsource/lexend": "^5", "@fontsource/libre-caslon-display": "^5", "@fontsource/mulish": "^5", "@fontsource/saira-stencil-one": "^5", "@fontsource/sometype-mono": "^5", "@fontsource/space-grotesk": "^5", "@fontsource/space-mono": "^5", "@fontsource/special-elite": "^5", "@fontsource/tilt-neon": "^5", "@fontsource/unbounded": "^5", "@fontsource/vt323": "^5",
+    "gsap": "^3.13.0",
+    "three": "0.187.0",
+    "puppeteer-core": "^25.17.0"
+  }
+}

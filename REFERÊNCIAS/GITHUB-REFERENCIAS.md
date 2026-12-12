@@ -83,3 +83,14 @@ Regras de uso:
 | [romainsimon/uisfx](https://github.com/romainsimon/uisfx) | 979 | MIT + áudio CC0 | 936 sons de interface, sintetizados em Web Audio | ESTUDAR (é de app, não de vídeo) |
 | [kapishdima/soundcn](https://github.com/kapishdima/soundcn) | 975 | MIT; sons quase todos CC0 (Kenney), exceto 110 do WoW | 700+ sons de interface | NÃO (mistura de licença) |
 | [GFXER/sfx-library](https://github.com/GFXER/sfx-library) | 2 | sem licença; packs Envato e myinstants | skill do Claude Code com 1.666 sons para edição, regras de qual som em qual evento | NÃO (licença); as regras de uso foram resumidas no `LEIA.md` |
+
+## Estilos de vídeo, 2ª varredura (11/12/2026)
+
+| Repo | ★ | Licença | O que tem | Decisão |
+|---|---|---|---|---|
+| [aykutucesai/motionforge](https://github.com/aykutucesai/motionforge) | 299 | MIT | 100 estilos 9:16 no formato Opuscar: `STYLE.md` + `preview.gif` + cena HTML/GSAP/three.js rodável | ✅ **INSTALADO**: 15 estilos viraram cards MF-01–15 (`motionforge.py`, `FERRAMENTAS/MotionForge`) |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 2,5 mil | MIT | minecraft/voxel, kurzgesagt, low-poly, map-route (template.html + build.py) | BAIXADO para estudo (`refs-motion/claude-animation-skills`; sem prévia em vídeo) |
+| [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5 mil | Apache | 14 modelos HTML (glitch, light leak, gráfico NYT) com SKILL.md | PRÓXIMA LEVA |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99 mil | Apache | ~230 blocos de efeito com prévia mp4 | PRÓXIMA LEVA (mesmo contrato de cena do MotionForge) |
+| [gnipbao/moodreel](https://github.com/gnipbao/moodreel) | 330 | MIT | nanquim sumi-e, telemetria, ASCII glitch | PRÓXIMA LEVA |
+| fetw882/style-library · chenyuxiaojin/opus55-video-style-prompts · ali-abassi/remotion-templates | — | sem licença | manim 3b1b, synthwave VHS, 1.000 variações Remotion | SÓ ESTUDO (não copiar código) |
