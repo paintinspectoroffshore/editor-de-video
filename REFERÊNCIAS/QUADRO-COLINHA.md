@@ -10,6 +10,9 @@ Modelo vivo: **`00-SISTEMA/templates/padrao01_montar.py`** (copiado pelo `padrao
 | ✔ marcado | `q.ok(t, x, y, esc=1.0)` | ✔ vermelho à caneta + tique (checklist) |
 | cota | `q.add("cota", t, x, y, x2=, y2=, ext=30, cor="azul")` | seta dupla medindo + linhas de chamada |
 | elipse | `q.add("elipse", t, x, y, rx=, ry=, cor="vermelho", lw=7, d=.4)` | x,y = centro |
+| **círculo no número** (12/12, regra do dono) | `q.num("223 mi", t, x, y, tam=140, cor=R, circ=t_circ)` | mede a fonte e envolve o número centrado; **nunca** `elipse` à mão sobre número |
+| **traço fino padrão** (12/12, regra do dono) | `q.traco(nome, t, x, y, 300, lw=3)` sem `cor=` | 1+ por cena; jesus/fé: livro_aberto pergaminho pomba lamparina ovelha bacia_jarro mascara olho pao_peixe coracao_chip; novo desenho → `finos_N.ts` |
+| obj3d (12/12) | `q.obj(...)` | tela com folga 1,6× (não corta), sombra no quadro + `el` 32° = profundidade |
 | caixa | `q.add("caixa", t, x, y, w=, h=, lw=, cor=, hach=)` | x,y = canto de cima à esquerda |
 | xis | `q.add("xis", t, x, y, s=130)` | descartado |
 | cartão | `q.add("cartao", t, x, y, w=, pad=26, tam=34, titulo=, ct="vermelho", linhas=[...], rot=)` | 2 ímãs; ~200 px de altura com 2 linhas |

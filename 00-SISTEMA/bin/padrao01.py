@@ -84,6 +84,31 @@ def tempos(slug):
     print(f"total {t:.1f}s · {len(w) / t * 60:.0f} palavras/min")
 
 
+from contextlib import contextmanager
+
+
+@contextmanager
+def trava_render():
+    """Uma renderização Remotion por vez na máquina (motor.mjs e public/ são compartilhados).
+    12/12/2026: lote 5 roda em 2 sessões paralelas; a 2ª espera aqui em vez de corromper o render da 1ª.
+    Trava velha (> 25 min) é de processo morto e é retomada."""
+    import time
+    lk = AQUI.parent / "cache" / "render.lock"; lk.parent.mkdir(parents=True, exist_ok=True); avisou = False
+    while True:
+        try:
+            fd = os.open(str(lk), os.O_CREAT | os.O_EXCL | os.O_WRONLY); os.write(fd, f"{os.getpid()} {time.time():.0f}".encode()); os.close(fd); break
+        except FileExistsError:
+            try:
+                if time.time() - lk.stat().st_mtime > 1500: lk.unlink(); continue
+            except FileNotFoundError: continue
+            if not avisou: print("⏳ outro render em andamento (render.lock): esperando a vez…", flush=True); avisou = True
+            time.sleep(5)
+    try: yield
+    finally:
+        try: lk.unlink()
+        except FileNotFoundError: pass
+
+
 def previa(slug):
     d = p.achar_projeto(slug)
     r = subprocess.run([sys.executable, str(d / "montar.py")], capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
@@ -96,7 +121,8 @@ def previa(slug):
     t, ts = 0, [.1]
     for c in p.ler_roteiro(d)["cenas"]:
         ts += [t + c["duracao"] * .5, t + c["duracao"] - .15]; t += c["duracao"]
-    subprocess.run([sys.executable, str(AQUI / "previa_em.py"), slug, *[f"{x:.2f}" for x in ts]], check=True)
+    with trava_render():
+        subprocess.run([sys.executable, str(AQUI / "previa_em.py"), slug, *[f"{x:.2f}" for x in ts]], check=True)
 
 
 def entrega(slug):
@@ -114,7 +140,8 @@ def entrega(slug):
         import enviar
         enviar.legenda_de(d)
     if (d / "_orig/creditos.json").exists(): shutil.copy(d / "_orig/creditos.json", d / "creditos-fotos.json")
-    subprocess.run([sys.executable, str(AQUI / "produzir.py"), "entrega", slug, "--sem-voz"], check=True)
+    with trava_render():
+        subprocess.run([sys.executable, str(AQUI / "produzir.py"), "entrega", slug, "--sem-voz"], check=True)
     shutil.rmtree(d / "_orig", ignore_errors=True)
     # medidor de ritmo (REFERÊNCIAS/RITMO.md). Roda ANTES do envio: trecho morto = ajustar e renderizar de novo,
     # então não envia (vídeo 80, 05/12/2026: o envio automático mandou a versão com ⚠️ e o post teve de ser recusado).

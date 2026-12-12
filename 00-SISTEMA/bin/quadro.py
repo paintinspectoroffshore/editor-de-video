@@ -102,24 +102,32 @@ class Quadro:
         else: s.fios.append(dict(a=a, b=b, t=round(t, 3)))
     def som(s, t, arq, vol, dur=1.5): s.S.append(dict(t=round(t, 3), arq=arq, vol=vol, dur=dur))  # dur: corte em s (earshot/ tem sons de 2-7 s)
 
+    def _som_img(s, t, foto=False):
+        """Som de imagem entrando (pedido do dono 12/12/2026: trocar o click igual por algo diferente, simples e prático).
+        Foto real = obturador suave; print/papel = deslize de papel, alternando 2 timbres para não soar repetido."""
+        if foto: return s.som(t + .12, "earshot/shutter.wav", .09, dur=.36)
+        s._ni = getattr(s, "_ni", 0) + 1
+        if s._ni % 2: s.som(t + .04, "earshot/slide.wav", .13, dur=.32)
+        else: s.som(t + .02, "earshot/papel.wav", .11, dur=.55)
+
     def foto(s, src, t, x, y, w, **k):
         if not os.path.exists(os.path.join(s.F, src + ".png")) and os.path.exists(os.path.join(s.F, src + ".jpg")):
             return s.recorte(src + ".jpg", t, x, y, w, ret=True, **k)  # só .jpg (fundo confuso, sem recorte): vira foto retangular
         im = Image.open(os.path.join(s.F, src + ".png"))
         s.add("foto", t, x, y, src=src, w=w, prop=round(im.width / im.height, 4), px=im.width, **k)
-        if t > 0: s.som(t + .22, "click.wav", .1)
+        if t > 0: s._som_img(t, foto=True)
         if "bug" in k: s.som(k["bug"], "whoosh.wav", .12)
 
     def imp(s, src, t, x, y, w, **k):
         im = Image.open(os.path.join(s.F, src))
         s.add("impresso", t, x, y, src=src, w=w, prop=round(im.width / im.height, 4), **k)
-        s.som(t + .22, "click.wav", .1)
+        s._som_img(t)
 
     def recorte(s, src, t, x, y, w, **k):
         """papercraft (vox-director): foto/print num papel de borda rasgada, com fita (`fita=False` tira), `ret=True` retícula, `leg`, `papel` (cor)"""
         im = Image.open(os.path.join(s.F, src))
         s.add("recorte", t, x, y, src=src, w=w, prop=round(im.width / im.height, 4), seed=len(s.I) + 3, **k)
-        s.som(t + .2, "click.wav", .1)
+        s._som_img(t)
 
     def resgate(s, txt, t, x, y, **k):
         """manchete "carta de resgate": cada letra num retalho de papel, entrando em tapa (tam=110, passo=.05 s por letra)"""
@@ -151,7 +159,7 @@ class Quadro:
 
     def traco(s, nome, t, x, y, w=300, **k):
         """objeto à caneta fina (FERRAMENTAS/Remotion/src/quadro/tracos.ts): lampada servidor chip bandeira globo cerebro pessoa
-        multidao calendario grafico engrenagem brilho relogio dinheiro cifrao seta bloco caderno elos elo_quebrado digital cadeado. k: cor, lw (4; desenho técnico fino = 3), d (1.1 s), rot, dash."""
+        multidao calendario grafico engrenagem brilho relogio dinheiro cifrao seta bloco caderno elos elo_quebrado digital cadeado. DOODLES REFINADOS multicoloridos (11/12/2026, tinta à mão; NÃO passe `cor=`, use lw=3): robo notebook celular xicara maleta fabrica balanca_justica lupa_doc microfone foguete prancheta carro_autonomo casa ampulheta mao arvore cidade escada bussola fone funil envelope calculadora braco_robo bonde semaforo volante caixa_som orelha escudo wifi botao_mudo livro_aberto pergaminho pomba lamparina ovelha bacia_jarro mascara olho pao_peixe coracao_chip (código: FERRAMENTAS/Remotion/src/quadro/finos_*.ts; falta um? crie em finos_N.ts). k: cor, lw (4; desenho técnico fino = 3), d (1.1 s), rot, dash."""
         s.add("traco", t, x, y, src=nome, w=w, **k)
 
     def clipe(s, src, t, x, y, w, dur, ini=0, **k):
@@ -191,8 +199,10 @@ class Quadro:
         s.add("texto", t, x, y, txt=v, centro=k.pop("centro", True), **k)
 
     def num(s, v, t, x, y, **k):
+        """número na tela. circ=True (ou o tempo, ex. s.p(2,"palavra")) = círculo vermelho AO REDOR do número, medido
+        pela fonte real no render (12/12/2026: nunca use q.add("elipse") à mão sobre número; sai torto). circCor, circLw."""
         if not isinstance(v, (int, float)):  # "1 em 5", "8%", "+2,05 °C": o contador só anima número puro (vídeo 91 quebrou o render)
-            return s.txt(str(v), t, x, y, **{a: b for a, b in k.items() if a in ("tam", "cor", "rot", "fio", "tema")})
+            return s.txt(str(v), t, x, y, **{a: b for a, b in k.items() if a in ("tam", "cor", "rot", "fio", "tema", "circ", "circCor", "circLw")})
         return s.add("numero", t, x, y, valor=v, **k)
 
     def seta(s, t, pts, cor="vermelho", lw=7, d=.35, **k):
@@ -263,7 +273,7 @@ class Quadro:
     def revela(s, t, titulo, d=1.7, tam=250, z=None, placa=False):
         s.t_rev = t
         z = z or round(min(.284 * 5060 / H, 1060 / W), 3)  # quadro de 3 linhas (H 3950) cabe maior
-        s.C.append(dict(t=t, d=d, x=W / 2, y=H / 2 + 80, z=z, r=0, i=0))
+        s.C.append(dict(t=t, d=d, x=W / 2, y=H / 2 + 80, z=z, r=0, i=0)); s.z_rev = z
         if placa:  # mesa (ref. 70): placa de papel cai no espaço livre de cima, com anel e baque
             s.add("placa", t + .5, W / 2, 200, txt=titulo, tam=tam, fio=False); s.som(t + .75, "earshot/drop.wav", .14, dur=.8)
         else:
@@ -579,6 +589,24 @@ class Quadro:
         if not mov: print("  AVISO ritmo previsto: gancho sem câmera contínua (use q.deslize(0, 0, 0, 3.5))")
         if not mortos and gancho >= 3 and mov: print("  ritmo previsto: ok")
 
+    def _repetidos(s):
+        """Ordem do dono (12/12/2026): cada vídeo com desenhos e objetos 3D ORIGINAIS. Avisa traço fino ou 3D já usado
+        em QUALQUER projeto anterior (roteiro.json de PROJETOS/). Saída: crie desenho sob medida em finos_N.ts / receita nova."""
+        import glob, json
+        meus = {(i["tipo"], i.get("src")) for i in s.I if i["tipo"] in ("traco", "obj3d") and isinstance(i.get("src"), str)}
+        if not meus: return
+        raiz = os.path.dirname(os.path.abspath(s.proj)); vistos = {}
+        outros = sorted((d for d in glob.glob(os.path.join(raiz, "*", "roteiro.json")) if os.path.dirname(d) != os.path.abspath(s.proj)),
+                        key=os.path.getmtime)
+        for f in outros:
+            try: its = json.load(open(f, encoding="utf-8")).get("itens", [])
+            except Exception: continue
+            for i in its:
+                c = (i.get("tipo"), i.get("src"))
+                if c in meus: vistos.setdefault(c, os.path.basename(os.path.dirname(f)))
+        for (tp, src), proj in sorted(vistos.items()):
+            print(f"  AVISO repetido: {'traço' if tp == 'traco' else '3D'} '{src}' já saiu em {proj}; faça um desenho/objeto original para este vídeo (regra do dono 12/12/2026)")
+
     def salvar(s, **k):
         if s.faltam: raise SystemExit("âncoras que não estão na fala (corrija todas de uma vez):\n  " + "\n  ".join(dict.fromkeys(s.faltam)))
         s._confere()
@@ -587,10 +615,20 @@ class Quadro:
         if k.get("fundos"): s._leves(k["fundos"])
         ng = sum(i["tipo"] == "gif" for i in s.I)
         if not 2 <= ng <= 5: print(f"  humor: {ng} gif(s); o padrão é de 2 a 5 por vídeo (memes.py listar)")
+        nt, nc = sum(i["tipo"] == "traco" for i in s.I), len(s.ini) if hasattr(s, "ini") else 0
+        if nc and nt < max(4, nc - 2): print(f"  AVISO traço fino: {nt} q.traco para {nc - 2} cenas (sem revela e CTA); o padrão 01 pede 1 desenho fino colorido por cena (lw=3, sem cor=; lista em q.traco)")
+        s._repetidos()
         s._mixa()
         k["sfx"] = "assets/sfx.flac"
         if s.continuo: k.setdefault("lento", s.lento)  # entradas dos itens mais calmas (padrão 20%)
         if s.t_rev is not None: k.setdefault("capa_ms", int((s.t_rev + 3.2) * 1000))  # capa = quadro fechado (enviar.py)
+        if "capa_ms" in k:  # capa a >= 0,8 s do fim: sem CTA ela passava do vídeo e a Meta recusou a mídia (post 224, 12/12/2026)
+            k["capa_ms"] = min(k["capa_ms"], int((sum(c["duracao"] for c in s.r["cenas"]) - .8) * 1000))
+        if k.get("cta") is not None and s.t_rev is not None and getattr(s, "z_rev", None):
+            # 12/12/2026: CTA nunca parado (vídeos 165–168 mediram 2 s mortos no "Meu nome é"): aproximação lenta e
+            # contínua do quadro fechado do começo do CTA até o fim do vídeo
+            t0 = max(s.t_rev + 1.9, k["cta"] - .3)
+            s.C.append(dict(t=round(t0, 3), d=4.5, x=W / 2, y=H / 2 + 40, z=round(s.z_rev * 1.3, 3), r=0, i=0, e="lin"))
         s.C.sort(key=lambda c: c["t"])
         if s.ponte: s._pontes(); s.C.sort(key=lambda c: c["t"])
         s.r.update(camera=s.C, itens=s.I, sons=s.S, quadro=dict(w=W, h=H), **k)

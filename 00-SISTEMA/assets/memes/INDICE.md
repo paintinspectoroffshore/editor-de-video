@@ -1,6 +1,6 @@
 # Índice de memes
 
-247 GIFs. Gerado por `memes.py indexar` (não editar à mão; humor se muda no indice.json). Regras: [REGRAS.md](REGRAS.md).
+262 GIFs. Gerado por `memes.py indexar` (não editar à mão; humor se muda no indice.json). Regras: [REGRAS.md](REGRAS.md).
 
 Selo **EN** = texto em inglês na imagem. GIF com logo ou nome sobreposto não entra (ver `_fora/`).
 
@@ -358,7 +358,7 @@ Selo **EN** = texto em inglês na imagem. GIF com logo ou nome sobreposto não e
 | 233 | `233_trabalho_preciso_desse_emprego` | segunda-feira | EN | [ver](gifs/233_trabalho_preciso_desse_emprego.gif) |
 | 234 | `234_trabalho_fingindo_ocupado` | enrolando | EN | [ver](gifs/234_trabalho_fingindo_ocupado.gif) |
 
-## Outros (`outros`) — 13
+## Outros (`outros`) — 28
 
 | Nº | Nome (usar no vídeo) | Quando usar | Selo | GIF |
 |---|---|---|---|---|
@@ -375,3 +375,18 @@ Selo **EN** = texto em inglês na imagem. GIF com logo ou nome sobreposto não e
 | 245 | `245_emoji_derretendo` | calor, derretendo |  | [ver](gifs/245_emoji_derretendo.gif) |
 | 246 | `246_emoji_enjoado` | nojo, eca |  | [ver](gifs/246_emoji_enjoado.gif) |
 | 247 | `247_emoji_musculo` | força, treino |  | [ver](gifs/247_emoji_musculo.gif) |
+| 248 | `248_emoji_pensando` | duvida,conta |  | [ver](gifs/248_emoji_pensando.gif) |
+| 249 | `249_emoji_tartaruga` | lentidao,preguica |  | [ver](gifs/249_emoji_tartaruga.gif) |
+| 250 | `250_emoji_vulcao_cabeca` | erro,tontura |  | [ver](gifs/250_emoji_vulcao_cabeca.gif) |
+| 251 | `251_emoji_caca_niquel` | sorte,roleta |  | [ver](gifs/251_emoji_caca_niquel.gif) |
+| 252 | `252_emoji_grito` | susto,preco |  | [ver](gifs/252_emoji_grito.gif) |
+| 253 | `253_emoji_presente` | compra,oferta |  | [ver](gifs/253_emoji_presente.gif) |
+| 254 | `254_emoji_disfarce` | espiao |  | [ver](gifs/254_emoji_disfarce.gif) |
+| 255 | `255_emoji_abraco` | amizade_forcada |  | [ver](gifs/255_emoji_abraco.gif) |
+| 256 | `256_emoji_carente` | carente |  | [ver](gifs/256_emoji_carente.gif) |
+| 257 | `257_emoji_dinheiro_voando` | dinheiro_indo |  | [ver](gifs/257_emoji_dinheiro_voando.gif) |
+| 258 | `258_emoji_palhaco` | trabalho_de_graca |  | [ver](gifs/258_emoji_palhaco.gif) |
+| 259 | `259_emoji_medo` | medo |  | [ver](gifs/259_emoji_medo.gif) |
+| 260 | `260_emoji_fantasma` | susto |  | [ver](gifs/260_emoji_fantasma.gif) |
+| 261 | `261_emoji_suando` | nervoso,golpe |  | [ver](gifs/261_emoji_suando.gif) |
+| 262 | `262_emoji_exausto` | cansaco,trabalho |  | [ver](gifs/262_emoji_exausto.gif) |

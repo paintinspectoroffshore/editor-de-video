@@ -3,3 +3,6 @@
 2026-12-11 | [studio] claude -p levava ~50 s para começar | carregava 17 MCP globais + ganchos SessionStart a cada pedido | pedido em segundo plano: --strict-mcp-config só com o MCP necessário + processo aquecido (--input-format stream-json); ganchos caros com cache
 2026-12-11 | [windows] edição via python open('w') converteu arquivo LF↔CRLF e o diff virou o arquivo todo | modo texto no Windows troca \n | ler/gravar em bytes e manter o fim de linha original; conferir git diff --stat
 2026-12-11 | [agente] subagente apagou .tmp-agente/ inteira na limpeza e levou arquivos de outro agente | briefing dizia 'apague temporários' | no briefing: apagar só os arquivos que ELE criou, nunca a pasta .tmp-agente
+2026-12-12 | [quadro 3D] 1º q.obj sai com malha errada | 2 q.obj com a mesma forma e w diferente no mesmo vídeo | usar cada forma 3D uma vez por vídeo
+2026-12-12 | [quadro] carimbo/item solto em coordenada de quadro no CTA saiu cortado e só foi visto no MP4 enviado | revela usa zoom/câmera própria | movimento no CTA = q.C.append (câmera), nunca q.car; conferir o quadro final antes de enviar.py
+2026-12-12 | [memes] GIF da biblioteca com texto em inglês entrou na prévia | índice não diz o idioma | olhar 1 quadro de cada meme antes de usar

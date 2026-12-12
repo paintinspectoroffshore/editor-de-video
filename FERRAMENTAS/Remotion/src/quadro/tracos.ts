@@ -1,5 +1,6 @@
 // Traços finos do padrão 01 (item "traco"): objetos desenhados à caneta em volta da fala real (bloco "Fala real").
 // Cada desenho = lista de traços (polilinhas) numa caixa 400×400; o item escala por `w` e desenha um traço depois do outro.
+import { TRACOS_FINOS } from "./tracos_finos";
 type P = number[][];
 const arco = (cx: number, cy: number, rx: number, ry: number, a0 = 0, a1 = Math.PI * 2, n = 28): P =>
 	Array.from({ length: n + 1 }, (_, i) => { const a = a0 + ((a1 - a0) * i) / n; return [cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]; });
@@ -189,4 +190,5 @@ export const TRACOS: Record<string, P[]> = {
 		lin([160, 255], [170, 235], [190, 255], [200, 235], [220, 255]),
 	],
 };
+Object.assign(TRACOS, TRACOS_FINOS); // refinados (doodle de tinta, 11/12/2026): robo2 notebook2 xicara2 ...
 export const NOMES_TRACOS = Object.keys(TRACOS);

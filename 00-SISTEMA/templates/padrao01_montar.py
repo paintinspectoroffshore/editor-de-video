@@ -1,6 +1,8 @@
 # TÍTULO DO VÍDEO — PADRÃO 01 (quadro + fio que chega e vira seta + câmera contínua + objetos 3D).
 # Modelo oficial (copiado pelo `padrao01.py novo`). Origem: PROJETOS/10-12-2026_clever-hans/montar.py.
 # Troque textos, palavras-âncora de p(cena, "palavra"), fotos (assets/fotos), memes (memes.py) e receitas 3D (q.obj).
+# TRAÇO FINO PADRÃO (12/12/2026, dono): toda cena tem 1+ desenho q.traco(nome, t, x, y, w, lw=3) multicolorido (sem cor=)
+# que conta a história da fala; falta o objeto? crie em FERRAMENTAS/Remotion/src/quadro/finos_N.ts (helpers finos_base).
 # Até 40 s: 6 células (quadro.H = 3250) + revela. Mais longo: aumente células e quadro.H (skill quadro).
 import os, sys
 A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-SISTEMA", "bin"))
@@ -31,25 +33,28 @@ x, y = q.cel(0, 1); t = q.ini[1]
 q.txt("título da *cena*", t + .05, x, y - 560, tam=96, tema=True)
 q.imp("foto.jpg", t + .4, x - 230, y - 230, 420, rot=-2, tema=True)      # foto em assets/fotos
 q.tag("fonte · ano", t + 1.0, x - 230, y - 50, tam=24)
+q.traco("lupa_doc", t + .6, x + 250, y - 60, 300, lw=3)                # TRAÇO FINO colorido (1 por cena, sem cor=)
 q.num("13", p(1, "palavra", d=-.15), x - 230, y + 200, tam=150, cor=R)
 q.cam(t, 0, 1, 1.0, dy=-90); q.cam(p(1, "palavra", d=-.2), 0, 1, 1.0, dy=90, d=3.0, e="lin")
 
 # 2 como / prova (número na tela + fonte + elipse no dado-chave)
 x, y = q.cel(0, 2); t = q.ini[2]
 q.txt("a *prova*", t + .05, x, y - 560, tam=86, tema=True)
-q.num("89%", p(2, "palavra", d=-.15), x - 220, y + 170, tam=140, cor=B)
-q.add("elipse", p(2, "palavra", d=.25), x - 220, y + 230, rx=150, ry=95, cor=R, lw=5, d=.8)
+q.num("89%", p(2, "palavra", d=-.15), x - 220, y + 170, tam=140, cor=B, circ=p(2, "palavra", d=.25))  # círculo medido, ao redor
 q.tag("fonte do número", p(2, "palavra", d=.1), x, y + 560, tam=26)
+q.traco("ampulheta", t + .5, x + 260, y - 220, 300, lw=3)
 q.cam(t, 0, 2, 1.0, dy=-90); q.cam(p(2, "palavra", d=-.3), 0, 2, 1.0, dy=90, d=2.4, e="lin")
 
 # 3 consequência
 x, y = q.cel(1, 2); t = q.ini[3]
 q.txt("a *consequência*", t + .05, x, y - 560, tam=96, tema=True)
+q.traco("escada", t + .4, x - 230, y - 60, 340, lw=3, tema=True)
 q.cam(t, 1, 2, 1.0, dy=-90)
 
 # 4 virada / exemplo atual
 x, y = q.cel(1, 1); t = q.ini[4]
 q.txt("hoje", t + .05, x, y - 560, tam=96, tema=True)
+q.traco("celular", t + .4, x - 230, y - 60, 320, lw=3, tema=True)
 q.cam(t, 1, 1, 1.0, dy=-90)
 
 # 5 conclusão / pergunta (revela) + CTA

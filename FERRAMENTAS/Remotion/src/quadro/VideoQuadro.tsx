@@ -20,9 +20,9 @@ const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as con
 const MARCADOR = "'LXGW Marker Gothic', sans-serif";
 const INTER = "'Inter', sans-serif";
 const MONO = "'JetBrains Mono', monospace";
-const COR: Record<string, string> = { grafite: "#2c2d31", azul: "#1f4fc4", vermelho: "#d9321f", cinza: "#8f8d88" };
+const COR: Record<string, string> = { grafite: "#2c2d31", azul: "#1f4fc4", vermelho: "#d9321f", cinza: "#8f8d88", verde: "#1f8a4c", laranja: "#e0780f" };
 // fundo em vídeo (r.fundos): sem quadro branco, tinta clara com contorno escuro
-const CLARA: Record<string, string> = { grafite: "#ffffff", azul: "#62d8ff", vermelho: "#ffd23f", cinza: "#d9dde2" };
+const CLARA: Record<string, string> = { grafite: "#ffffff", azul: "#62d8ff", vermelho: "#ffd23f", cinza: "#d9dde2", verde: "#7dffb0", laranja: "#ffb454" };
 let ESC = false;
 // MESA (ref. opuscar 70 "desktop-flythrough" na íntegra, 06/12/2026): esteira de papel pontilhada, cartões com espessura e sombra longa,
 // anel de impacto no pouso, personagem pixel (voxel) que salta de parada em parada, pílulas de passo em pé, placa de título no fim.
@@ -195,6 +195,23 @@ const ItemV: React.FC<{ b: Item; T: number; base: string; id: string }> = ({ b, 
 	const solto = (rot: number): React.CSSProperties => ({ opacity: P.op * op, transform: `translate(-50%,-50%) translateY(${-P.h * 70}px) rotate(${rot + P.h * 7 + P.k * 0.9}deg) scale(${1 + P.h * 0.42})`, transformOrigin: "50% 50%" });
 	const u = prog(T, b.t, (b.d ?? 0.5) * LENTO);
 	const svg = (n: React.ReactNode) => <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible", ...fantasma }} width={1} height={1}>{n}</svg>;
+	// 12/12/2026 (dono): círculo AO REDOR do número, nunca por cima. Mede o texto na fonte real (canvas measureText):
+	// largura e altura visível dos algarismos → elipse centrada no número, com folga. Uso: q.num(..., circ=True).
+	const circulo = (txt: string, tam: number, lh: number, centro: boolean) => {
+		const ctx: CanvasRenderingContext2D = (globalThis as any).__mede ?? ((globalThis as any).__mede = document.createElement("canvas").getContext("2d"));
+		ctx.font = `${tam}px ${MARCADOR}`;
+		const linhas = txt.split("\n"), ms = linhas.map((l) => ctx.measureText(l)), m0 = ms[0];
+		const larg = Math.max(...ms.map((m) => m.width)) + tam * 0.03;
+		const fa = m0.fontBoundingBoxAscent || tam * 0.9, fd = m0.fontBoundingBoxDescent || tam * 0.25;
+		const asc = Math.max(...ms.map((m) => m.actualBoundingBoxAscent)), desc = Math.max(...ms.map((m) => m.actualBoundingBoxDescent));
+		const L = tam * lh, base0 = b.y + (L - (fa + fd)) / 2 + fa, nL = linhas.length;
+		const cy = (base0 - asc + base0 + (nL - 1) * L + desc) / 2, alt = asc + desc + (nL - 1) * L;
+		const cx = centro ? b.x : b.x + larg / 2;
+		const rx = Math.max(larg / 2 + tam * 0.34, (alt / 2 + tam * 0.3) * 1.3), ry = alt / 2 + tam * 0.3;
+		const t0 = typeof b.circ === "number" ? b.circ : b.t + (b.d ?? 0.8) * 0.6;
+		const pts = Array.from({ length: 34 }, (_, i) => { const a = -2.2 + (i / 33) * 6.75; const k = 1 + (i / 33 - 0.5) * 0.07; return [cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k]; });
+		return svg(<Linha id={id + "circ"} pts={pts} c={b.circCor ?? "vermelho"} w={b.circLw ?? 6} u={prog(T, t0, 0.8)} />);
+	};
 	// em pé, de frente para a lente (desfaz a rotação e a inclinação da câmera); pés no ponto (x, y)
 	const empe = (z: number, ch: React.ReactNode, k: React.CSSProperties = {}) => (
 		<div style={{ position: "absolute", left: 0, top: 0, transformStyle: "preserve-3d", transform: `translateZ(${z}px) rotateZ(${-ROTZ}deg) rotateX(${-INCL}deg)`, transformOrigin: "0 0", ...k }}>{ch}</div>
@@ -427,10 +444,12 @@ const ItemV: React.FC<{ b: Item; T: number; base: string; id: string }> = ({ b, 
 		}
 		case "obj3d": {
 			// objeto 3D de verdade no quadro (isometrico/Cena3D + receitas3d): contorno de caneta, monta peça a peça, sem tremer
-			const w = b.w, h = b.h ?? Math.round(b.w * 0.8);
+			// 12/12/2026 (dono): objeto não pode sair cortado. Tela 1,6x maior com zoom ÷1,6 = mesmo tamanho na tela, com folga
+			// para montagem, sombra e pontas; a sombra cai no quadro (fundo transparente) e dá profundidade.
+			const M = 1.6, w = Math.round(b.w * M), h = Math.round((b.h ?? Math.round(b.w * 0.8)) * M);
 			return (
-				<div style={{ position: "absolute", left: b.x, top: b.y, width: w, height: h, transform: `translate(-50%,-50%)${b.rot ? ` rotate(${b.rot}deg)` : ""}`, opacity: interpolate(T, [b.t, b.t + 0.2], [0, 1], cl) * op, ...(apag > 0 ? { filter: `blur(${apag * 5}px)` } : {}) }}>
-					<Cena3D glb={b.glb} preset={b.src} args={b.args ?? {}} receita={b.receita} modelo={b.modelo} base={base} w={w} h={h} a={T - b.t} de={(b.monta ?? 1.0) * LENTO} az={b.az} el={b.el} zoom={b.zoom ?? 1.35} contorno={b.contorno !== false} />
+				<div style={{ position: "absolute", left: b.x, top: b.y, width: w, height: h, transform: `translate(-50%,-50%)${b.rot ? ` rotate(${b.rot}deg)` : ""}`, opacity: interpolate(T, [b.t, b.t + 0.2], [0, 1], cl) * op, filter: `drop-shadow(0 ${b.w * 0.03}px ${b.w * 0.035}px #2a221a38)${apag > 0 ? ` blur(${apag * 5}px)` : ""}` }}>
+					<Cena3D glb={b.glb} preset={b.src} args={b.args ?? {}} receita={b.receita} modelo={b.modelo} base={base} w={w} h={h} a={T - b.t} de={(b.monta ?? 1.0) * LENTO} az={b.az} el={b.el ?? 32} zoom={(b.zoom ?? 1.35) / M} contorno={b.contorno !== false} />
 				</div>
 			);
 		}
@@ -439,7 +458,7 @@ const ItemV: React.FC<{ b: Item; T: number; base: string; id: string }> = ({ b, 
 			const tr = TRACOS[b.src];
 			if (!tr) return null;
 			const k = b.w / 400, d = b.d ?? 1.1;
-			return svg(<g transform={b.rot ? `rotate(${b.rot} ${b.x} ${b.y})` : undefined}>{tr.map((p, i) => <Linha key={i} id={`${id}t${i}`} pts={p.map(([x, y]) => [b.x + (x - 200) * k, b.y + (y - 200) * k])} c={b.cor ?? "grafite"} w={b.lw ?? 4} u={prog(T, b.t + (i / tr.length) * d * 0.7, d * 0.35)} dash={b.dash} />)}</g>);
+			return svg(<g transform={b.rot ? `rotate(${b.rot} ${b.x} ${b.y})` : undefined}>{tr.map((p, i) => <Linha key={i} id={`${id}t${i}`} pts={p.map(([x, y]) => [b.x + (x - 200) * k, b.y + (y - 200) * k])} c={(p as any).cor ?? b.cor ?? "grafite"} w={b.lw ?? 4} u={prog(T, b.t + (i / tr.length) * d * 0.7, d * 0.35)} dash={b.dash} />)}</g>);
 		}
 		case "fala": {
 			// bloco "Fala real": trecho real de entrevista/podcast tocando dentro do cartaz (som em VideoQuadro, trilha abaixa)
@@ -539,11 +558,11 @@ const ItemV: React.FC<{ b: Item; T: number; base: string; id: string }> = ({ b, 
 			);
 		}
 		case "texto":
-			return <div style={{ ...(ESC ? escuro : {}), position: "absolute", left: b.x, top: b.y, transform: b.rot ? `rotate(${b.rot}deg)` : undefined, ...fantasma }}><Escrita id={id} txt={b.txt} tam={b.tam ?? 90} c={b.cor} T={T} t={b.t} vel={b.vel} centro={b.centro} /></div>;
+			return <>{<div style={{ ...(ESC ? escuro : {}), position: "absolute", left: b.x, top: b.y, transform: b.rot ? `rotate(${b.rot}deg)` : undefined, ...fantasma }}><Escrita id={id} txt={b.txt} tam={b.tam ?? 90} c={b.cor} T={T} t={b.t} vel={b.vel} centro={b.centro} /></div>}{b.circ != null && circulo(String(b.txt).replace(/\*/g, ""), b.tam ?? 90, 1.12, b.centro !== false)}</>;
 		case "numero": {
 			const v = interpolate(T, [b.t, b.t + (b.d ?? 0.8)], [b.de ?? 0, b.valor], { ...cl, easing: Easing.out(Easing.cubic) });
 			const n = v.toLocaleString("pt-BR", { minimumFractionDigits: b.casas ?? 0, maximumFractionDigits: b.casas ?? 0, useGrouping: !b.semSep });
-			return <div style={{ ...(ESC ? escuro : {}), position: "absolute", left: b.x, top: b.y, transform: "translateX(-50%)", fontFamily: MARCADOR, fontSize: b.tam ?? 150, lineHeight: 1, color: cor(b.cor ?? "azul"), whiteSpace: "nowrap", WebkitTextStroke: `${(b.tam ?? 150) * 0.014}px currentColor`, opacity: prog(T, b.t, 0.1) * op }}>{`${b.pre ?? ""}${n}${b.suf ?? ""}`}</div>;
+			return <><div style={{ ...(ESC ? escuro : {}), position: "absolute", left: b.x, top: b.y, transform: "translateX(-50%)", fontFamily: MARCADOR, fontSize: b.tam ?? 150, lineHeight: 1, color: cor(b.cor ?? "azul"), whiteSpace: "nowrap", WebkitTextStroke: `${(b.tam ?? 150) * 0.014}px currentColor`, opacity: prog(T, b.t, 0.1) * op }}>{`${b.pre ?? ""}${n}${b.suf ?? ""}`}</div>{b.circ != null && circulo(`${b.pre ?? ""}${b.valor.toLocaleString("pt-BR", { minimumFractionDigits: b.casas ?? 0, maximumFractionDigits: b.casas ?? 0, useGrouping: !b.semSep })}${b.suf ?? ""}`, b.tam ?? 150, 1, true)}</>;
 		}
 		case "barras": {
 			// comparação de números à caneta (ideia do motion/BarrasCrescem): contorno, hachura e valor contando; cada barra cresce no seu t
