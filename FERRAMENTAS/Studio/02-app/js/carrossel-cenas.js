@@ -152,7 +152,7 @@
   let uid = 0;
   const svgDe = (miolo) => {
     const u = 'cs' + (++uid);  // ids únicos: vários SVG na mesma página
-    miolo = miolo.replace(/id="(\w+)"/g, 'id="$1' + u + '"').replace(/url\(#(\w+)\)/g, 'url(#$1' + u + ')');
+    miolo = miolo.replace(/id="(\w+)"/g, 'id="$1' + u + '"').replace(/url\(#(\w+)\)/g, 'url(#$1' + u + ')').replace(/href="#(\w+)"/g, 'href="#$1' + u + '"');
     const d = document.createElement('div'); d.className = 'cs-orn';
     d.innerHTML = '<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">' + miolo + '</svg>'; return d;
   };
@@ -161,7 +161,7 @@
   function slide(id, n) {
     const m = C[id]; if (!m) return null;
     const [tk, lista] = m; const t = T[tk]; const s = lista[n]; const total = lista.length;
-    const el = h('div', { class: 'cs k-' + tk + ' cs-' + (s.c ? 'capa' : s.f ? 'fim' : s.v ? 'compara' : s.g ? 'numero' : 'item') });
+    const el = h('div', { class: 'cs k-' + tk + (t.vivo ? ' cs-vivo' : '') + ' cs-' + (s.c ? 'capa' : s.f ? 'fim' : s.v ? 'compara' : s.g ? 'numero' : s.chat ? 'chat' : s.code ? 'codigo' : 'item') });
     el.style.setProperty('--bg', t.bg); el.style.setProperty('--fg', t.fg); el.style.setProperty('--ac', t.ac); el.style.setProperty('--ac2', t.ac2);
     el.style.setProperty('--ft', t.ft); el.style.setProperty('--fb', t.fb);
     el.appendChild(svgDe(t.orn(n, total, hash(id + n))));
@@ -176,6 +176,16 @@
     } else if (s.g) {
       box.append(h('span', { class: 'cp-k' }, s.t), h('strong', { class: 'cp-t cs-giga' }, s.g), h('span', { class: 'cp-b' }, s.b));
       if (s.ic) el.appendChild(icone(s.ic, 'cp-deco cs-mini'));
+    } else if (s.chat) {
+      box.classList.add('cs-chatbox');
+      s.chat.forEach(([lado, txt], k) => box.append(h('div', { class: 'cs-bolha ' + (lado === 'eu' ? 'eu' : 'ele'), style: '--d:' + (0.35 + k * 0.55) + 's' }, txt)));
+      box.append(h('div', { class: 'cs-bolha ele cs-digita', style: '--d:' + (0.35 + s.chat.length * 0.55) + 's' }, h('i'), h('i'), h('i')));
+    } else if (s.code) {
+      box.classList.add('cs-codebox');
+      if (s.t) box.append(h('span', { class: 'cp-k' }, s.t));
+      const pre = h('div', { class: 'cs-code' });
+      s.code.forEach((ln, k) => pre.append(h('div', { class: 'cs-ln', style: '--d:' + (0.3 + k * 0.35) + 's' }, h('em', {}, String(k + 1)), h('span', { html: ln }))));
+      box.append(pre);
     } else if (s.f) {
       box.append(h('strong', { class: 'cp-t' }, s.t), h('span', { class: 'cp-k cs-cta' }, s.cta), h('span', { class: 'cp-b cs-perfil' }, '@well.free · X-GO Store'));
       el.appendChild(icone('coracao', 'cp-deco cs-mini'));
@@ -189,6 +199,8 @@
   }
 
   XG.cenasCarrossel = {
+    registrar: (temas, modelos) => { Object.assign(T, temas || {}); Object.assign(C, modelos || {}); },
+    util: { ico, pontos, grade, fita, rasgo, seta, rnd },
     tem: (id) => !!C[id],
     total: (id) => (C[id] ? C[id][1].length : 0),
     slides: (id) => (C[id] ? C[id][1].map((_, n) => slide(id, n)) : []),

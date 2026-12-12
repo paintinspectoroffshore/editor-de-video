@@ -199,7 +199,7 @@
       "formato": "4:5"
     },
     "criador-carrosseis": {
-      "nome": "Carrossel de diretor de arte (C37–C45)",
+      "nome": "Carrossel de diretor de arte (C37–C45) e vivos do GitHub (C46–C67)",
       "tecnologia": "HTML + seek(t) + Playwright + ffmpeg (skill criador-de-carrosseis)",
       "skill": "criador-de-carrosseis",
       "serve_para": "Carrossel premium estático ou VIVO (cada slide um MP4 em loop).",

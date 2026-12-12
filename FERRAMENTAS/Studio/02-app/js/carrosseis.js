@@ -26,6 +26,8 @@
     XG.get('/api/estilos?grupo=estilos&todos=1').then((l) => {
       XG.limpar(g);
       const r = l.filter((i) => String(i.formato || '').includes('4:5'));
+      const peso = (i) => (i.id === 'C01' ? 0 : /GitHub/.test(i.familia || '') ? 1 : 2);  // movimento primeiro
+      r.sort((a, b) => peso(a) - peso(b));
       if (!r.length) { g.appendChild(XG.vazio('Nenhum modelo de carrossel (4:5) encontrado.')); return; }
       async function usarModelo(i) {
         try {

@@ -1882,6 +1882,622 @@
       "motor": "criador-carrosseis"
     },
     {
+      "id": "C46",
+      "nome": "Chat digitando",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: bolhas de conversa aparecendo e o \"digitando…\" pulsando.",
+      "bom_para": "Suporte, dúvidas reais, antes/depois contado como conversa.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/ghlsalesmastery-ctrl/animated-carousels",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"CHAT DIGITANDO\" (C46, cada slide um MP4 4:5 em loop; movimento-assinatura: bolhas de conversa aparecendo e o \"digitando…\" pulsando; inspiração aberta: https://github.com/ghlsalesmastery-ctrl/animated-carousels) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C46 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"chat\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C47",
+      "nome": "Janela de navegador",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: janela do navegador com página rolando e cursor clicando.",
+      "bom_para": "Listas de sites, ferramentas web, tutoriais de navegador.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/Open-reSource/slidev-theme-linkedin-carousel",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"JANELA DE NAVEGADOR\" (C47, cada slide um MP4 4:5 em loop; movimento-assinatura: janela do navegador com página rolando e cursor clicando; inspiração aberta: https://github.com/Open-reSource/slidev-theme-linkedin-carousel) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C47 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"navegador\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C48",
+      "nome": "Bloco de código vivo",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: editor escuro com o código sendo digitado linha a linha.",
+      "bom_para": "Scripts curtos, automações, comandos explicados.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/andriyshevchenko/carousel-magic-v2",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"BLOCO DE CÓDIGO VIVO\" (C48, cada slide um MP4 4:5 em loop; movimento-assinatura: editor escuro com o código sendo digitado linha a linha; inspiração aberta: https://github.com/andriyshevchenko/carousel-magic-v2) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C48 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"codigo\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C49",
+      "nome": "Card de repositório",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: card do GitHub com estrela pulsando e quadrinhos de contribuição acendendo.",
+      "bom_para": "Repositório da semana, apps abertos da X-GO.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/Open-reSource/slidev-theme-linkedin-carousel",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"CARD DE REPOSITÓRIO\" (C49, cada slide um MP4 4:5 em loop; movimento-assinatura: card do GitHub com estrela pulsando e quadrinhos de contribuição acendendo; inspiração aberta: https://github.com/Open-reSource/slidev-theme-linkedin-carousel) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C49 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"repo\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C50",
+      "nome": "Celular na mão",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: celular inclinado com o feed rolando na tela.",
+      "bom_para": "Dicas de celular, apps, funções escondidas.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/Open-reSource/slidev-theme-linkedin-carousel",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"CELULAR NA MÃO\" (C50, cada slide um MP4 4:5 em loop; movimento-assinatura: celular inclinado com o feed rolando na tela; inspiração aberta: https://github.com/Open-reSource/slidev-theme-linkedin-carousel) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C50 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"celular\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C51",
+      "nome": "Contador que sobe",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: número gigante que sobe e linha de gráfico se desenhando.",
+      "bom_para": "Estatísticas, \"em 1 minuto\", dados que impressionam.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/qwaverob/animated-carousel-skill",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"CONTADOR QUE SOBE\" (C51, cada slide um MP4 4:5 em loop; movimento-assinatura: número gigante que sobe e linha de gráfico se desenhando; inspiração aberta: https://github.com/qwaverob/animated-carousel-skill) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C51 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"contador\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C52",
+      "nome": "Texto cinético",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: frases em chicote e palavras gigantes correndo no fundo.",
+      "bom_para": "Alertas, opinião forte, \"pare de fazer X\".",
+      "entrega": "vivo",
+      "fonte": "https://github.com/qwaverob/animated-carousel-skill",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"TEXTO CINÉTICO\" (C52, cada slide um MP4 4:5 em loop; movimento-assinatura: frases em chicote e palavras gigantes correndo no fundo; inspiração aberta: https://github.com/qwaverob/animated-carousel-skill) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C52 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"cinetico\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C53",
+      "nome": "Máscara que revela",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: cortina de cor abrindo e o texto revelado por máscara.",
+      "bom_para": "Revelações, mitos desmascarados, \"o que ninguém conta\".",
+      "entrega": "vivo",
+      "fonte": "https://github.com/qwaverob/animated-carousel-skill",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"MÁSCARA QUE REVELA\" (C53, cada slide um MP4 4:5 em loop; movimento-assinatura: cortina de cor abrindo e o texto revelado por máscara; inspiração aberta: https://github.com/qwaverob/animated-carousel-skill) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C53 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"mascara\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C54",
+      "nome": "Linha que se desenha",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: traços finos que se desenham sozinhos, texto parado.",
+      "bom_para": "Processos e caminhos explicados com calma.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/kun1225/thisweb-motion-post",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"LINHA QUE SE DESENHA\" (C54, cada slide um MP4 4:5 em loop; movimento-assinatura: traços finos que se desenham sozinhos, texto parado; inspiração aberta: https://github.com/kun1225/thisweb-motion-post) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C54 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"traco\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C55",
+      "nome": "Grão de filme",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: película com grão vivo, perfurações e flicker.",
+      "bom_para": "Histórias e linhas do tempo da tecnologia em \"atos\".",
+      "entrega": "vivo",
+      "fonte": "https://github.com/venukumaraitech/slyd",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"GRÃO DE FILME\" (C55, cada slide um MP4 4:5 em loop; movimento-assinatura: película com grão vivo, perfurações e flicker; inspiração aberta: https://github.com/venukumaraitech/slyd) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C55 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"filme\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C56",
+      "nome": "Risografia deslocada",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: tintas risográficas tremendo fora de registro.",
+      "bom_para": "Zines, passo a passo criativo, iniciantes.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/venukumaraitech/slyd",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"RISOGRAFIA DESLOCADA\" (C56, cada slide um MP4 4:5 em loop; movimento-assinatura: tintas risográficas tremendo fora de registro; inspiração aberta: https://github.com/venukumaraitech/slyd) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C56 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"riso2\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C57",
+      "nome": "Gradiente líquido",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: bolhas de cor desfocadas girando atrás de um cartão de vidro.",
+      "bom_para": "IA, produtividade, listas de prompts.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/theshumba/framecoach-content-factory",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"GRADIENTE LÍQUIDO\" (C57, cada slide um MP4 4:5 em loop; movimento-assinatura: bolhas de cor desfocadas girando atrás de um cartão de vidro; inspiração aberta: https://github.com/theshumba/framecoach-content-factory) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C57 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"liquido\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C58",
+      "nome": "Terminal dourado",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: terminal preto e ouro com cursor piscando e comandos digitados.",
+      "bom_para": "Comandos, atalhos e truques \"premium\".",
+      "entrega": "vivo",
+      "fonte": "https://github.com/postready/carousel-pdf",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"TERMINAL DOURADO\" (C58, cada slide um MP4 4:5 em loop; movimento-assinatura: terminal preto e ouro com cursor piscando e comandos digitados; inspiração aberta: https://github.com/postready/carousel-pdf) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C58 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"ouro\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C59",
+      "nome": "Gráfico que cresce",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: barras que crescem em loop e o destaque em vermelho.",
+      "bom_para": "Rankings, participação de mercado, comparações.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/sausi-7/carousels",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"GRÁFICO QUE CRESCE\" (C59, cada slide um MP4 4:5 em loop; movimento-assinatura: barras que crescem em loop e o destaque em vermelho; inspiração aberta: https://github.com/sausi-7/carousels) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C59 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"barras\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C60",
+      "nome": "Faixa rolando",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: faixas diagonais com a marca correndo sem parar.",
+      "bom_para": "Vitrine da X-GO, promoções, chamada de marca.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/venukumaraitech/slyd",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"FAIXA ROLANDO\" (C60, cada slide um MP4 4:5 em loop; movimento-assinatura: faixas diagonais com a marca correndo sem parar; inspiração aberta: https://github.com/venukumaraitech/slyd) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C60 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"faixa\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C61",
+      "nome": "Constelação de pontos",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: estrelas piscando ligadas por linhas.",
+      "bom_para": "Como a IA funciona, redes, conceitos abstratos.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/venukumaraitech/slyd",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"CONSTELAÇÃO DE PONTOS\" (C61, cada slide um MP4 4:5 em loop; movimento-assinatura: estrelas piscando ligadas por linhas; inspiração aberta: https://github.com/venukumaraitech/slyd) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C61 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"constelacao\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C62",
+      "nome": "Cartas empilhadas",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: pilha de cartões flutuando com o check.",
+      "bom_para": "Checklists e tarefas para salvar.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/Hainrixz/open-carrusel",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"CARTAS EMPILHADAS\" (C62, cada slide um MP4 4:5 em loop; movimento-assinatura: pilha de cartões flutuando com o check; inspiração aberta: https://github.com/Hainrixz/open-carrusel) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C62 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"pilha\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C63",
+      "nome": "Notificações pipocando",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: notificações caindo na tela com o selo vermelho pulsando.",
+      "bom_para": "Golpes, alertas de segurança, hábitos digitais.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/Yupzao/instagram-carousel-skill",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"NOTIFICAÇÕES PIPOCANDO\" (C63, cada slide um MP4 4:5 em loop; movimento-assinatura: notificações caindo na tela com o selo vermelho pulsando; inspiração aberta: https://github.com/Yupzao/instagram-carousel-skill) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C63 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"notificacao\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C64",
+      "nome": "Rota no mapa",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: pino percorrendo a rota tracejada até o destino.",
+      "bom_para": "Trilhas de estudo, roteiros, jornadas por etapas.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/sausi-7/carousels",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"ROTA NO MAPA\" (C64, cada slide um MP4 4:5 em loop; movimento-assinatura: pino percorrendo a rota tracejada até o destino; inspiração aberta: https://github.com/sausi-7/carousels) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C64 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"rota\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C65",
+      "nome": "Glitch",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: faixas RGB tremendo e título com falha digital.",
+      "bom_para": "Erros, bugs, sustos do PC, tecnologia \"hacker\".",
+      "entrega": "vivo",
+      "fonte": "https://github.com/andriyshevchenko/carousel-magic-v2",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"GLITCH\" (C65, cada slide um MP4 4:5 em loop; movimento-assinatura: faixas RGB tremendo e título com falha digital; inspiração aberta: https://github.com/andriyshevchenko/carousel-magic-v2) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C65 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"glitch\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C66",
+      "nome": "Marca-texto passando",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: brutalista P&B com o marca-texto amarelo grifando o título.",
+      "bom_para": "Regras, truques e frases para grifar e salvar.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/alessio-create/carousel-kit",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"MARCA-TEXTO PASSANDO\" (C66, cada slide um MP4 4:5 em loop; movimento-assinatura: brutalista P&B com o marca-texto amarelo grifando o título; inspiração aberta: https://github.com/alessio-create/carousel-kit) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C66 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"marcatexto\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
+      "id": "C67",
+      "nome": "Panorâmico contínuo",
+      "familia": "Carrossel vivo (GitHub)",
+      "formato": "4:5",
+      "status": "novo",
+      "skill": "criador-de-carrosseis",
+      "comando_novo": [
+        ".claude/skills/criador-de-carrosseis/scripts/novo-projeto.py",
+        "CARROSSEIS/<data>_<slug>",
+        "--marca",
+        ".claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md"
+      ],
+      "passos": [
+        "novo-projeto.py (pasta + motor + MARCA-XGO)",
+        "BRIEF + copy → ok do dono",
+        "slides em HTML com o movimento → render.mjs → folha → ok",
+        "vivo.py → entregar.py → enviar.py carrossel <slug>"
+      ],
+      "video": null,
+      "poster": null,
+      "descricao": "Carrossel com movimento: uma linha só que atravessa todos os slides (arrastar sem emenda).",
+      "bom_para": "Evolução, linha do tempo, antes → depois em sequência.",
+      "entrega": "vivo",
+      "fonte": "https://github.com/DarkXAce01/unroll",
+      "prompt": "Skill `criador-de-carrosseis` (leia primeiro `.claude/skills/criador-de-carrosseis/ADAPTACAO-XGO.md`). Quero um CARROSSEL VIVO \"PANORÂMICO CONTÍNUO\" (C67, cada slide um MP4 4:5 em loop; movimento-assinatura: uma linha só que atravessa todos os slides (arrastar sem emenda); inspiração aberta: https://github.com/DarkXAce01/unroll) sobre: [TEMA].\n\n- Público e objetivo: [QUEM VAI LER] / [SALVAR, COMPARTILHAR OU SEGUIR].\n- Número de slides: [Nº DE SLIDES, ATÉ 10].\n- Pontos ou itens a cobrir: [LISTA DE ITENS, OU \"você escolhe\"].\n- Slide final (pedido de salvar/seguir e CTA): [TEXTO, ou \"padrão\"].\n\nVisual e movimento: igual à prévia do card C67 no Studio (FERRAMENTAS/Studio/02-app/js/carrossel-vivos.js, tema \"panorama\"): mesma paleta, mesmos desenhos e o movimento rodando em loop em todo slide.\n\nRegras: tudo em PT-BR; gancho do slide 1 forte e SEM pedir nada; pedido de salvar/seguir só no último slide, junto do CTA do Well Machado; máx. 25 palavras por slide; todo número com fonte citada no slide; legenda curta (máx. 600 caracteres, sem fontes) e até 5 hashtags.\n\nSiga o CLAUDE.md do projeto e pare na folha de prévia para eu aprovar antes de enviar.",
+      "motor": "criador-carrosseis"
+    },
+    {
       "id": "MF-01",
       "nome": "Massinha (stop motion de clay)",
       "familia": "MotionForge (GitHub)",
