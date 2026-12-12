@@ -44,21 +44,77 @@
     C36: ['deco', [['um número', '100 milhões', ''], ['capítulo 1', 'Usuários em 2 meses', ''], ['capítulo 2', 'O app mais rápido da história', 'até então'], ['escala', 'O Instagram levou 2,5 anos', ''], ['fim', 'Salva a curiosidade', '']]],
   };
 
+  // ---------- Prévia ANIMADA: os slides passam sozinhos como no Instagram, com som sintetizado (sem arquivo, sem render) ----------
+  const Som = (() => {
+    let ac = null;
+    const c = () => ac || (ac = new (window.AudioContext || window.webkitAudioContext)());
+    const tom = (f, d, tipo, v, f2) => {
+      const x = c(), o = x.createOscillator(), g = x.createGain(), t = x.currentTime;
+      o.type = tipo || 'sine'; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + d);
+      g.gain.setValueAtTime(v || .15, t); g.gain.exponentialRampToValueAtTime(.0008, t + d);
+      o.connect(g).connect(x.destination); o.start(t); o.stop(t + d + .02);
+    };
+    let ruido = null;
+    const whoosh = () => {
+      const x = c(), t = x.currentTime;
+      if (!ruido) { const n = x.sampleRate * .4; ruido = x.createBuffer(1, n, x.sampleRate); const d = ruido.getChannelData(0); let k = 7; for (let i = 0; i < n; i++) { k = (k * 16807) % 2147483647; d[i] = (k / 1073741823 - 1) * (1 - i / n); } }
+      const s = x.createBufferSource(), f = x.createBiquadFilter(), g = x.createGain();
+      s.buffer = ruido; f.type = 'bandpass'; f.Q.value = .9; f.frequency.setValueAtTime(350, t); f.frequency.exponentialRampToValueAtTime(2800, t + .32);
+      g.gain.setValueAtTime(.0008, t); g.gain.exponentialRampToValueAtTime(.3, t + .08); g.gain.exponentialRampToValueAtTime(.0008, t + .38);
+      s.connect(f).connect(g).connect(x.destination); s.start(t);
+    };
+    return {
+      whoosh, pop: () => tom(480, .13, 'triangle', .22, 960), tique: () => tom(1700, .035, 'square', .04),
+      ding: () => { tom(880, .55, 'sine', .14); setTimeout(() => tom(1318, .7, 'sine', .11), 110); },
+      bumbo: () => tom(130, .18, 'sine', .28, 42), chimbal: () => tom(7000, .03, 'square', .015),
+      fechar: () => { if (ac) { ac.close().catch(() => {}); ac = null; } },
+    };
+  })();
+
+  function tocador(slides) {
+    const palco = h('div', { class: 'cpa-palco' });
+    slides.forEach((el) => { el.classList.add('cpa-sl'); palco.appendChild(el); });
+    const pontos = h('div', { class: 'cpa-pontos' }, slides.map((_, k) => h('button', { type: 'button', 'aria-label': 'Ir ao slide ' + (k + 1), onclick: () => { ir(k); seguir(); } })));
+    let i = -1, som = true, pausado = false, t = null, batida = null, passo = 0;
+    const btnSom = h('button', { type: 'button', class: 'btn-fantasma cpa-btn' }, '🔊 Som ligado');
+    const btnPausa = h('button', { type: 'button', class: 'btn-fantasma cpa-btn' }, '⏸ Pausar');
+    btnSom.onclick = () => { som = !som; btnSom.textContent = som ? '🔊 Som ligado' : '🔇 Sem som'; };
+    btnPausa.onclick = () => { pausado = !pausado; btnPausa.textContent = pausado ? '▶ Tocar' : '⏸ Pausar'; palco.classList.toggle('pausado', pausado); };
+    const sons = (fim) => { if (!som) return; Som.whoosh(); setTimeout(Som.pop, 420); setTimeout(Som.tique, 700); setTimeout(Som.tique, 820); if (fim) setTimeout(Som.ding, 1000); };
+    function ir(n) {
+      i = (n + slides.length) % slides.length;
+      slides.forEach((el, k) => { el.classList.toggle('ativo', k === i); el.classList.toggle('antes', k < i); });
+      [...pontos.children].forEach((b, k) => b.classList.toggle('on', k === i));
+      sons(i === slides.length - 1);
+    }
+    function seguir() { clearTimeout(t); t = setTimeout(() => { if (!pausado) ir(i + 1); seguir(); }, i === slides.length - 1 ? 3400 : 2700); }
+    // batida leve de fundo (90 bpm) enquanto toca
+    batida = setInterval(() => { if (!som || pausado) return; passo++; if (passo % 2) Som.bumbo(); else Som.chimbal(); }, 333);
+    palco.addEventListener('click', () => { ir(i + 1); seguir(); });
+    requestAnimationFrame(() => { ir(0); seguir(); });
+    return {
+      el: h('div', { class: 'cpa' }, palco, pontos, h('div', { class: 'cpa-ctl' }, btnPausa, btnSom, h('small', null, 'Clique no slide para avançar'))),
+      parar: () => { clearTimeout(t); clearInterval(batida); Som.fechar(); },
+    };
+  }
+
   XG.temPreviaCarrossel = (x) => !!(P[x && x.id ? x.id : x] || (x && x.previa_imgs && x.previa_imgs.length));
   // Modelos da aula (C37–C45): mostra os slides REAIS do exemplo, não uma simulação.
   function previaReal(modelo, aoUsar) {
-    const fechar = () => { m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
+    const fechar = () => { tc.parar(); m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
     const esc = (e) => { if (e.key === 'Escape') fechar(); };
     const imgs = modelo.previa_imgs;
-    const fila = h('div', { class: 'cp-fila cp-real' }, imgs.map((u, n) => h('figure', { class: 'cp-img' },
-      h('img', { src: XG.midia(u), alt: 'Slide ' + (n + 1) + ' do exemplo', loading: 'lazy' }), h('figcaption', null, (n + 1) + '/' + imgs.length))));
+    const fig = (u, n) => h('figure', { class: 'cp-img' },
+      h('img', { src: XG.midia(u), alt: 'Slide ' + (n + 1) + ' do exemplo', loading: 'lazy' }), h('figcaption', null, (n + 1) + '/' + imgs.length));
+    const fila = h('div', { class: 'cp-fila cp-real' }, imgs.map(fig));
+    const tc = tocador(imgs.map(fig));
     const m = h('div', { class: 'modal', onclick: (e) => { if (e.target === m) fechar(); } },
       h('div', { class: 'modal-caixa cp-caixa', role: 'dialog', 'aria-label': 'Exemplo de ' + modelo.nome },
         h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
         h('h3', null, modelo.nome),
         h('p', { class: 'nota' }, (imgs.length > 1 ? 'Os ' + imgs.length + ' slides do carrossel de exemplo' : 'A capa do carrossel de exemplo') +
           ' (aula "Carrossel Viral Animado"). O seu sai com o seu tema, no mesmo visual' + (modelo.entrega ? ' · entrega: ' + modelo.entrega : '') + '.'),
-        fila,
+        tc.el, fila,
         h('div', { class: 'cfg-linha' }, h('button', { class: 'btn-roxo', type: 'button', onclick: () => { fechar(); aoUsar(); } }, 'Usar este modelo'), h('button', { class: 'btn-fantasma', type: 'button', onclick: fechar }, 'Fechar'))));
     document.body.appendChild(m); addEventListener('keydown', esc); addEventListener('hashchange', fechar);
   }
@@ -66,16 +122,21 @@
     if (!P[modelo.id] && modelo.previa_imgs && modelo.previa_imgs.length) return previaReal(modelo, aoUsar);
     const p = P[modelo.id]; if (!p) return;
     const [tema, slides] = p;
-    const fechar = () => { m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
+    const fechar = () => { tc.parar(); m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
     const esc = (e) => { if (e.key === 'Escape') fechar(); };
-    const fila = h('div', { class: 'cp-fila' }, slides.map(([k, t, b], n) => h('div', { class: 'cp-slide t-' + tema + (n === 0 ? ' capa' : '') },
-      h('span', { class: 'cp-k' }, k), h('strong', { class: 'cp-t' }, t), b ? h('span', { class: 'cp-b' }, b) : null, h('span', { class: 'cp-n' }, (n + 1) + '/5'), h('i', { class: 'cp-deco' }))));
-    if (modelo.poster) fila.firstChild.style.setProperty('--ref', 'url("' + XG.midia(modelo.poster) + '")');
+    const mk = () => slides.map(([k, t, b], n) => {
+      const el = h('div', { class: 'cp-slide t-' + tema + (n === 0 ? ' capa' : '') },
+        h('span', { class: 'cp-k' }, k), h('strong', { class: 'cp-t' }, t), b ? h('span', { class: 'cp-b' }, b) : null, h('span', { class: 'cp-n' }, (n + 1) + '/' + slides.length), h('i', { class: 'cp-deco' }));
+      if (n === 0 && modelo.poster) el.style.setProperty('--ref', 'url("' + XG.midia(modelo.poster) + '")');
+      return el;
+    });
+    const fila = h('div', { class: 'cp-fila' }, mk());
+    const tc = tocador(mk());
     const m = h('div', { class: 'modal', onclick: (e) => { if (e.target === m) fechar(); } },
       h('div', { class: 'modal-caixa cp-caixa', role: 'dialog', 'aria-label': 'Prévia de ' + modelo.nome },
         h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
-        h('h3', null, modelo.nome), h('p', { class: 'nota' }, 'Prévia com tema de exemplo ("IA grátis no dia a dia"). O seu carrossel usa o seu tema, até 10 slides, no mesmo visual.'),
-        fila,
+        h('h3', null, modelo.nome), h('p', { class: 'nota' }, 'Prévia animada com tema rápido de exemplo: "' + slides[0][1] + '". O seu carrossel usa o seu tema, até 10 slides, no mesmo visual.'),
+        tc.el, fila,
         h('div', { class: 'cfg-linha' }, h('button', { class: 'btn-roxo', type: 'button', onclick: () => { fechar(); aoUsar(); } }, 'Usar este modelo'), h('button', { class: 'btn-fantasma', type: 'button', onclick: fechar }, 'Fechar'))));
     document.body.appendChild(m); addEventListener('keydown', esc); addEventListener('hashchange', fechar);
   };

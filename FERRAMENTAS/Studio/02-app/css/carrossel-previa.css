@@ -76,3 +76,29 @@
 .cp-img { margin: 0; flex: 0 0 auto; width: 216px; scroll-snap-align: start; position: relative; }
 .cp-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
 .cp-img figcaption { position: absolute; top: 6px; right: 8px; font: 600 11px/1 var(--mono, monospace); color: #fff; background: rgba(0,0,0,.55); padding: 3px 6px; border-radius: 4px; }
+
+/* ---- prévia animada (tocador) ---- */
+.cpa { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 10px 0 4px; }
+.cpa-palco { position: relative; width: min(340px, 78vw); aspect-ratio: 4 / 5; overflow: hidden; border-radius: 16px; box-shadow: 0 18px 50px #0006; cursor: pointer; isolation: isolate; }
+.cpa-palco .cpa-sl { position: absolute; inset: 0; margin: 0; aspect-ratio: auto; border-radius: 0; transform: translateX(104%); transition: transform .6s cubic-bezier(.75, 0, .2, 1); padding: 24px 22px; }
+.cpa-palco .cpa-sl.antes { transform: translateX(-104%); }
+.cpa-palco .cpa-sl.ativo { transform: none; z-index: 1; }
+.cpa-palco .cp-k { font-size: 13px; } .cpa-palco .cp-t { font-size: 27px; } .cpa-palco .cp-slide.capa .cp-t { font-size: 32px; } .cpa-palco .cp-b { font-size: 16px; } .cpa-palco .cp-n { font-size: 12px; right: 14px; bottom: 12px; }
+.cpa-palco .cpa-sl .cp-k, .cpa-palco .cpa-sl .cp-t, .cpa-palco .cpa-sl .cp-b, .cpa-palco .cpa-sl .cp-deco { opacity: 0; }
+.cpa-palco .cpa-sl.ativo .cp-k { animation: cpaSobe .45s .45s both; }
+.cpa-palco .cpa-sl.ativo .cp-t { animation: cpaPop .55s .55s both; }
+.cpa-palco .cpa-sl.ativo .cp-b { animation: cpaSobe .5s .85s both; }
+.cpa-palco .cpa-sl.ativo .cp-deco { animation: cpaDeco .7s 1s both; }
+.cpa-palco .cpa-sl.ativo.cp-slide.capa::before { animation: cpaZoom 3.4s ease-out both; }
+.cpa-palco .cpa-sl.cp-img { display: block; width: auto; padding: 0; } .cpa-palco .cpa-sl.cp-img img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; object-fit: cover; display: block; }
+.cpa-palco .cpa-sl.cp-img figcaption { position: absolute; top: auto; right: 12px; bottom: 10px; font-size: 12px; color: #fff; background: #0007; padding: 1px 7px; border-radius: 9px; }
+.cpa-palco .cpa-sl.ativo.cp-img img { animation: cpaZoom 3.2s ease-out both; }
+.cpa-palco.pausado *, .cpa-palco.pausado *::before { animation-play-state: paused !important; }
+@keyframes cpaSobe { from { opacity: 0; transform: translateY(14px); } to { opacity: .9; transform: none; } }
+@keyframes cpaPop { 0% { opacity: 0; transform: translateY(18px) scale(.92); } 70% { opacity: 1; transform: translateY(-2px) scale(1.03); } 100% { opacity: 1; transform: none; } }
+@keyframes cpaDeco { from { opacity: 0; scale: .2; } to { opacity: 1; scale: 1; } }
+@keyframes cpaZoom { from { transform: scale(1.12); } to { transform: scale(1); } }
+.cpa-pontos { display: flex; gap: 6px; } .cpa-pontos button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: #ffffff40; cursor: pointer; transition: width .3s, background .3s; }
+.cpa-pontos button.on { width: 22px; border-radius: 5px; background: var(--roxo, #8b5cf6); }
+.cpa-ctl { display: flex; gap: 8px; align-items: center; } .cpa-ctl small { opacity: .6; font-size: 11.5px; } .cpa-btn { padding: 4px 10px !important; font-size: 12px !important; }
+.cp-caixa .cp-fila { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
