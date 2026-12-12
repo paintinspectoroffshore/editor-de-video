@@ -29,3 +29,6 @@
 - [Setas e fluxo da ref. 87](setas-fluxo-ref87.md) — 06/12: toda cena com seta de fluxo, cota, ímã, carimbo, elipse; modelo muse-criador
 - [Seta fina + câmera ponte](seta-fina-camera-ponte.md) — 09/12: padrão 01 liga temas com seta fina e a câmera abre entre cenas; modelo blockchain-caderno; ≤40 s = 6 células + revela
 - [Saldo ElevenLabs sempre atual](saldo-eleven-sempre-atual.md) — 11/12: eleven.py espelha saldo no cache do Studio; Visão geral relê se >10 min
+- [Desenho original sempre](desenho-original-sempre.md) — 12/12: nunca repetir traço fino nem 3D; montar.py avisa AVISO repetido
+- [Vídeo único com identidade](video-unico-identidade.md) — 12/12: imagens, desenho sob medida, estudo e raciocínio próprios em cada vídeo
+- [Grade de horários no Hermes](grade-horarios-hermes.md) — 12/12: sugestão por grade semanal teste/normal em fila.py (VPS)
