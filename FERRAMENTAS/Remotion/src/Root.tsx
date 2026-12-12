@@ -13,6 +13,7 @@ import { AssemblyLine, DURACAO_ASSEMBLY } from "./opuscar/AssemblyLine";
 import { HologramHud, DURACAO_HOLOGRAM } from "./opuscar/HologramHud";
 import { Spreadsheet, DURACAO_SPREADSHEET } from "./opuscar/Spreadsheet";
 import { CircuitBoard, DURACAO_CIRCUIT } from "./opuscar/CircuitBoard";
+import { Oscilloscope, DURACAO_OSCILLOSCOPE } from "./opuscar/Oscilloscope";
 import { DarkKeynoteNegocio, calcularMetadadosDKN, PADRAO_DKN } from "./opuscar/DarkKeynoteNegocio"; // 32- ANUNCIOS FACE
 import { Vitrine, DURACAO_VITRINE } from "./componentes/motion/Vitrine";
 import { PincelAssar, calcularMetadadosAssar } from "./pincel/PincelAssar";
@@ -65,6 +66,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OpuscarHologramHud" component={HologramHud} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_HOLOGRAM} defaultProps={{}} />
     <Composition id="OpuscarSpreadsheet" component={Spreadsheet} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_SPREADSHEET} defaultProps={{}} />
     <Composition id="OpuscarCircuitBoard" component={CircuitBoard} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_CIRCUIT} defaultProps={{}} />
+    <Composition id="OpuscarOscilloscope" component={Oscilloscope} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_OSCILLOSCOPE} defaultProps={{}} />
     <Composition id="OpuscarDarkKeynoteNegocio" component={DarkKeynoteNegocio} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={288} defaultProps={PADRAO_DKN} calculateMetadata={calcularMetadadosDKN} />
     {/* Vitrine das técnicas de motion (REFERÊNCIAS/TECNICAS-MOTION.md) */}
     <Composition id="Vitrine" component={Vitrine} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_VITRINE} defaultProps={{}} />
