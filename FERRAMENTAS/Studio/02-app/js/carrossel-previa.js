@@ -66,7 +66,6 @@
     return {
       whoosh, pop: () => tom(480, .13, 'triangle', .22, 960), tique: () => tom(1700, .035, 'square', .04),
       ding: () => { tom(880, .55, 'sine', .14); setTimeout(() => tom(1318, .7, 'sine', .11), 110); },
-      bumbo: () => tom(130, .18, 'sine', .28, 42), chimbal: () => tom(7000, .03, 'square', .015),
       fechar: () => { if (ac) { ac.close().catch(() => {}); ac = null; } },
     };
   })();
@@ -75,11 +74,14 @@
     const palco = h('div', { class: 'cpa-palco' });
     slides.forEach((el) => { el.classList.add('cpa-sl'); palco.appendChild(el); });
     const pontos = h('div', { class: 'cpa-pontos' }, slides.map((_, k) => h('button', { type: 'button', 'aria-label': 'Ir ao slide ' + (k + 1), onclick: () => { ir(k); seguir(); } })));
-    let i = -1, som = true, pausado = false, t = null, batida = null, passo = 0;
+    let i = -1, som = true, pausado = false, t = null;
     const btnSom = h('button', { type: 'button', class: 'btn-fantasma cpa-btn' }, '🔊 Som ligado');
     const btnPausa = h('button', { type: 'button', class: 'btn-fantasma cpa-btn' }, '⏸ Pausar');
     btnSom.onclick = () => { som = !som; btnSom.textContent = som ? '🔊 Som ligado' : '🔇 Sem som'; };
-    btnPausa.onclick = () => { pausado = !pausado; btnPausa.textContent = pausado ? '▶ Tocar' : '⏸ Pausar'; palco.classList.toggle('pausado', pausado); };
+    btnPausa.onclick = () => {
+      if (pausado && i === slides.length - 1) { pausado = false; palco.classList.remove('pausado'); btnPausa.textContent = '⏸ Pausar'; ir(0); seguir(); return; }
+      pausado = !pausado; btnPausa.textContent = pausado ? '▶ Tocar' : '⏸ Pausar'; palco.classList.toggle('pausado', pausado);
+    };
     const sons = (fim) => { if (!som) return; Som.whoosh(); setTimeout(Som.pop, 420); setTimeout(Som.tique, 700); setTimeout(Som.tique, 820); if (fim) setTimeout(Som.ding, 1000); };
     function ir(n) {
       i = (n + slides.length) % slides.length;
@@ -87,14 +89,20 @@
       [...pontos.children].forEach((b, k) => b.classList.toggle('on', k === i));
       sons(i === slides.length - 1);
     }
-    function seguir() { clearTimeout(t); t = setTimeout(() => { if (!pausado) ir(i + 1); seguir(); }, i === slides.length - 1 ? 3400 : 2700); }
-    // batida leve de fundo (90 bpm) enquanto toca
-    batida = setInterval(() => { if (!som || pausado) return; passo++; if (passo % 2) Som.bumbo(); else Som.chimbal(); }, 333);
-    palco.addEventListener('click', () => { ir(i + 1); seguir(); });
+    // toca UMA volta e para no último slide (sem laço infinito de som); ▶ Tocar ou clique recomeça
+    function seguir() {
+      clearTimeout(t);
+      t = setTimeout(() => {
+        if (pausado) return seguir();
+        if (i === slides.length - 1) { pausado = true; btnPausa.textContent = '▶ Tocar de novo'; palco.classList.add('pausado'); return; }
+        ir(i + 1); seguir();
+      }, 2700);
+    }
+    palco.addEventListener('click', () => { pausado = false; palco.classList.remove('pausado'); btnPausa.textContent = '⏸ Pausar'; ir(i + 1); seguir(); });
     requestAnimationFrame(() => { ir(0); seguir(); });
     return {
       el: h('div', { class: 'cpa' }, palco, pontos, h('div', { class: 'cpa-ctl' }, btnPausa, btnSom, h('small', null, 'Clique no slide para avançar'))),
-      parar: () => { clearTimeout(t); clearInterval(batida); Som.fechar(); },
+      parar: () => { clearTimeout(t); Som.fechar(); },
     };
   }
 
