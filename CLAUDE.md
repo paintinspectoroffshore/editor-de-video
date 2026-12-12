@@ -18,7 +18,7 @@ Chaves (ElevenLabs, Instagram, Telegram) são opcionais: sem elas a voz cai para
 4. **Voz Well natural** (sem tag, stability 0.5, `tempo` 1.28–1.36) e **CTA final mais acelerado** (`tempoFinal: 1.15`, já padrão no `padrao01.py`).
 5. **Sempre fecha com conclusão, desfecho ou pergunta** do tema (fala antes do CTA + título da `revela`).
 **Terminou o vídeo → envie ao Hermes na hora** (`enviar.py reel`, já dentro do `padrao01.py entrega`), sem perguntar.
-**Outros estilos** (só com gatilho no pedido; tabela com comando, modelo e BIBLIOTECA de cada um em `REFERÊNCIAS/ESTILOS.md`): 01-B fala real · 01-C pixel misto · 01-D papel rasgado (Vox) · 01-R repositório GitHub · 102 Colagem vintage · 103 Isométrico editorial · 104 Pôster suíço (`poster104.py`) · Opuscar · Pincel · HQ. Os demais são LEGADO. **Carrossel sem estilo dito = C01 animado em fluxo** (skill `carrossel-animado`).
+**Outros estilos** (só com gatilho no pedido; tabela com comando, modelo e BIBLIOTECA de cada um em `REFERÊNCIAS/ESTILOS.md`): 01-B fala real · 01-C pixel misto · 01-D papel rasgado (Vox) · 01-R repositório GitHub · 102 Colagem vintage · 103 Isométrico editorial · 104 Pôster suíço (`poster104.py`) · JOÃO vlog de treino 16:9 com clipes reais (`joao.py`, skill `joao`) · Opuscar · Pincel · HQ. Os demais são LEGADO. **Carrossel sem estilo dito = C01 animado em fluxo** (skill `carrossel-animado`).
 **3D:** objeto no quadro → `q.obj` (three.js no Remotion + forma do Blender em cache); cena 3D de alto padrão → three.js puro (skill `motion-3d-por-referencia`, `FERRAMENTAS/Motor3D/`) e entra no 01 como `q.clipe`. Árvore de decisão: `ESTILOS.md §3`.
 
 ## Skills (carregue só quando for usar, para economizar tokens)
