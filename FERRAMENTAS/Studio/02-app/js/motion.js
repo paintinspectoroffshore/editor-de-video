@@ -85,6 +85,16 @@
         h('div', { class: 'cartao-linha' }, h('strong', null, it.nome), h('span', { class: 'selo ' + seloClasse(it.selo) }, it.selo || it.grupo || ''), h('span', { class: 'esp' }), it.n_provas ? h('span', { class: 'selo-prova', title: 'Vídeos finais reais feitos neste estilo' }, '✓ ' + it.n_provas + (it.n_provas > 1 ? ' vídeos' : ' vídeo')) : null, h('span', { class: 'num' }, it.numero != null ? String(it.numero).padStart(2, '0') : '')),
         h('small', { title: it.bom_para || it.descricao || '' }, [it.familia, it.tipo || it.formato, it.duracao_s != null ? XG.dur(it.duracao_s) : ''].filter(Boolean).join(' · ')),
         it.motor_nome ? h('small', { class: 'cartao-motor', title: 'Motor que gera este estilo (ficha em 04-estilos/motores.json)' }, '⚙ ' + it.motor_nome) : null));
+    // card inteiro clicável: abre o exemplo (slides do carrossel, vídeo ou imagem) em tela grande
+    const abrirExemplo = () => {
+      if (it.previa_imgs && it.previa_imgs.length && XG.previaCarrossel) XG.previaCarrossel(it, () => onAcao('prompt', it));
+      else if (it.video) XG.tocar(XG.midia(it.video), it.nome);
+      else if (poster) XG.tocar(XG.midia(poster), it.nome, true);
+      else onAcao('perguntas', it);
+    };
+    card.classList.add('clicavel');
+    card.addEventListener('click', (e) => { if (!e.target.closest('button')) abrirExemplo(); });
+    card.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target === card) abrirExemplo(); });
     if (video) {
       const tocar = () => { if (!video.src) video.src = XG.midia(it.video); video.play().catch(() => {}); };
       card.addEventListener('mouseenter', tocar);

@@ -35,8 +35,8 @@ html[data-tema="vidro"] {
 }
 html[data-tema="vidro"] body {
   background:
-    radial-gradient(40vw 40vw at 8% 12%, rgba(139, 92, 246, .55), transparent 70%),
-    radial-gradient(38vw 38vw at 92% 18%, rgba(236, 72, 153, .38), transparent 70%),
+    radial-gradient(40vw 40vw at 8% 12%, rgba(var(--roxo-rgb), .55), transparent 70%),
+    radial-gradient(38vw 38vw at 92% 18%, rgba(var(--rosa-rgb), .38), transparent 70%),
     radial-gradient(45vw 45vw at 70% 95%, rgba(6, 182, 212, .32), transparent 70%),
     radial-gradient(30vw 30vw at 25% 85%, rgba(59, 130, 246, .3), transparent 70%),
     #0a0820;
@@ -53,11 +53,11 @@ html[data-tema="vidro"] .cartao, html[data-tema="vidro"] .card-proj, html[data-t
 html[data-tema="vidro"] input[type=text], html[data-tema="vidro"] input[type=search], html[data-tema="vidro"] input[type=password],
 html[data-tema="vidro"] select, html[data-tema="vidro"] textarea { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 html[data-tema="vidro"] .modal { background: rgba(5, 3, 20, .5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-html[data-tema="vidro"] .btn-roxo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 6px 18px rgba(139, 92, 246, .35); }
+html[data-tema="vidro"] .btn-roxo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 6px 18px rgba(var(--roxo-rgb), .35); }
 html[data-tema="claro"] .menu-item.ativo { background: rgba(245, 158, 11, .16); border-color: rgba(217, 119, 6, .55); color: #3b2300; font-weight: 600; }
 html[data-tema="claro"] .hero-casa h1, html[data-tema="claro"] .hero-casa p { color: #fff; text-shadow: 0 1px 8px rgba(20, 10, 50, .35); }
 html[data-tema="claro"] .hero-casa small { color: #ede9fe; }
-html[data-tema="claro"] .hero-casa { background: radial-gradient(circle at 80% 20%, rgba(236, 72, 153, .45), transparent 40%), radial-gradient(circle at 55% 110%, rgba(139, 92, 246, .6), transparent 55%), linear-gradient(180deg, #3b2a7a, #4c1d95 70%, #6d28d9); }
+html[data-tema="claro"] .hero-casa { background: linear-gradient(135deg, var(--banner1, #0e3a4a), var(--banner2, #102a5c)); }
 html[data-tema="claro"] .hero-casa .btn-fantasma, html[data-tema="claro"] .hero-casa .chip-txt { color: #fff; }
 
 /* ---------------- LIQUID GLASS CLARO (iOS) ----------------
@@ -107,7 +107,7 @@ html[data-tema="ios"] .pilula, html[data-tema="ios"] .btn-mini, html[data-tema="
   background: rgba(255, 255, 255, .62); border: 1px solid rgba(255, 255, 255, .9); color: var(--txt);
   -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%); box-shadow: inset 0 1px 0 #fff, 0 2px 8px rgba(15, 23, 42, .06);
 }
-html[data-tema="ios"] .btn-roxo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 6px 18px rgba(var(--roxo-rgb, 139, 92, 246), .3); }
+html[data-tema="ios"] .btn-roxo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 6px 18px rgba(var(--roxo-rgb), .3); }
 html[data-tema="ios"] .modal { background: rgba(240, 242, 248, .45); -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%); }
 html[data-tema="ios"] ::placeholder { color: #8e8e93; }
 html[data-tema="ios"] .hero-casa { background: linear-gradient(135deg, rgba(255, 255, 255, .7), rgba(255, 255, 255, .35)), radial-gradient(circle at 85% 15%, rgba(147, 197, 253, .7), transparent 50%), radial-gradient(circle at 10% 110%, rgba(251, 207, 232, .8), transparent 55%);

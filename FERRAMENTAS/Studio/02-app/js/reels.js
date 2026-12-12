@@ -122,14 +122,21 @@
     } }, XG.ico('trash', 13), ' Limpar');
     const anexar = h('button', { class: 'btn-fantasma nr2-anexar', type: 'button', title: 'Anexar vídeo ou imagem (ou arraste para cá)', onclick: () => arq.click() }, XG.ico('clip', 14), ' Anexar');
 
-    const cartao = h('section', { class: 'cartao-flat nr2' },
+    // Simples: escreve o tema → Criar. Estilo já vem no Padrão 01 (troca só se quiser); o resto fica em "Mais opções".
+    const estChip = h('span', { class: 'nr3-est-nome' }, 'Padrão 01');
+    const trocaEst = h('details', { class: 'nr3-troca' }, h('summary', null, 'Trocar estilo'), estilos);
+    tema.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || !e.shiftKey) && tema.value.trim()) { e.preventDefault(); criar.click(); } });
+    tema.setAttribute('placeholder', 'Sobre o que é o reel? Escreva e aperte Enter.  Ex.: o app grátis que transforma foto em desenho');
+    const cartao = h('section', { class: 'cartao-flat nr2 nr3' },
       h('h2', null, 'Novo reel'),
-      tema, ideias,
-      h('div', { class: 'nr2-rot' }, h('strong', null, 'Estilo'), h('small', null, 'toque para escolher · ', XG.ico('expand', 11), ' amplia o exemplo')),
-      estilos,
-      h('div', { class: 'nr2-barra' }, gDur, gObj, anexar, anexoChip, arq, h('span', { class: 'nr2-esp' }), criar),
+      h('div', { class: 'nr3-linha' }, tema, criar),
+      ideias,
+      h('div', { class: 'nr3-opcoes' },
+        h('span', { class: 'nr3-est' }, h('small', null, 'Estilo:'), estChip), trocaEst,
+        h('span', { class: 'nr2-esp' }), gDur, anexar, anexoChip, arq),
       h('details', { class: 'nr2-mais' }, h('summary', null, 'Mais opções'),
         h('div', { class: 'nr2-mais-c' },
+          h('label', null, h('span', null, 'Objetivo do post'), gObj),
           h('label', null, h('span', null, 'Até onde o Claude vai sozinho'), gAte),
           h('label', null, h('span', null, 'Vídeo já no PC'), caminho),
           h('div', null, h('span', { class: 'nr2-lbl' }, 'Pedido que vai para o Claude'), previaPedido),
@@ -153,7 +160,8 @@
     const marcar = (i, b) => {
       estiloSel = i;
       estilos.querySelectorAll('.est-card').forEach((x) => x.setAttribute('aria-checked', 'false'));
-      if (b) b.setAttribute('aria-checked', 'true'); atualizar();
+      if (b) b.setAttribute('aria-checked', 'true');
+      estChip.textContent = i.id === '01' ? 'Padrão 01' : i.nome; trocaEst.open = false; atualizar();
     };
     function pintarAbas() {
       XG.limpar(abasEst);
@@ -188,6 +196,7 @@
       todosEst = l.filter((i) => String(i.formato || '').includes('9:16') && !/legado/i.test(i.status || ''));
       if (!todosEst.length) { estilos.appendChild(XG.vazio('Nenhum estilo 9:16 encontrado.')); return; }
       estiloSel = todosEst.find((i) => i.id === '01') || todosEst[0];
+      estChip.textContent = estiloSel.id === '01' ? 'Padrão 01' : estiloSel.nome;
       pintarAbas(); pintarEst(); atualizar();
       vigiarDemos();
     }).catch((e) => estilos.appendChild(XG.erro(e)));
@@ -227,8 +236,12 @@
   }
 
   function cartaoProjeto(p, aoAbrir) {
-    return h('article', { class: 'cartao-proj com-capa' },
-      h('div', { class: 'cp-capa', onclick: aoAbrir }, XG.capaProjeto(p)),
+    const midia = p.video || p.final_url || null;
+    const ver = (e) => { e.stopPropagation(); if (midia) XG.tocar(XG.midia(midia), p.slug); else if (p.mosaico) XG.tocar(XG.midia(p.mosaico), p.slug, true); };
+    return h('article', { class: 'cartao-proj com-capa clicavel', tabindex: 0, title: 'Abrir ' + (p.slug || ''), onclick: (e) => { if (!e.target.closest('button')) aoAbrir(); },
+      onkeydown: (e) => { if (e.key === 'Enter' && e.target === e.currentTarget) aoAbrir(); } },
+      h('div', { class: 'cp-capa' }, XG.capaProjeto(p),
+        (midia || p.mosaico) ? h('button', { class: 'cp-play', type: 'button', 'aria-label': midia ? 'Assistir' : 'Ver prévia', title: midia ? 'Assistir' : 'Ver prévia', onclick: ver }, XG.ico('play', 14)) : null),
       h('div', { class: 'cp-txt' }, h('strong', null, p.slug || p.pasta), h('small', null, [(p.estilo || '').toUpperCase(), p.etapa_n != null ? 'ETAPA ' + p.etapa_n : ''].filter(Boolean).join(' · ')), XG.statusSelo(p.status)),
       h('button', { class: 'btn-roxo pequeno', type: 'button', onclick: aoAbrir }, p.final ? 'Abrir' : 'Continuar'));
   }

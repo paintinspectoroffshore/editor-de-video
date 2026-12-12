@@ -105,7 +105,7 @@
       /* --- camadas --- */
       function nova(c) { c.id = seq++; c.visivel = true; c.travado = false; camadas.push(c); sel = c.id; pintarPaineis(); desenhar(true); confirmar(); }
       function addTexto() { nova({ tipo: 'texto', nome: 'Texto', txt: 'Seu texto aqui', x: W * 0.1, y: H * 0.4, tam: Math.round(W / 10), cor: '#ffffff', peso: 800, w: 100, h: 100 }); }
-      function addLinha() { nova({ tipo: 'linha', nome: 'Linha', x: W * 0.1, y: H * 0.5, w: W * 0.8, h: 8, cor: '#8b5cf6' }); }
+      function addLinha() { nova({ tipo: 'linha', nome: 'Linha', x: W * 0.1, y: H * 0.5, w: W * 0.8, h: 8, cor: getComputedStyle(document.documentElement).getPropertyValue('--roxo').trim() || '#06b6d4' }); }
       const arqImg = h('input', { type: 'file', accept: 'image/*', hidden: true });
       arqImg.addEventListener('change', () => {
         const f = arqImg.files[0]; arqImg.value = '';
@@ -185,6 +185,74 @@
         } catch (e) { XG.toast(e.message, 'erro', 8000); }
       }
 
+      /* --- Criar com IA: pedido ao Claude Code ou Codex, com referências; resultado cai na biblioteca --- */
+      function addImgUrl(url, nome) {
+        const im = new Image();
+        im.onload = () => {
+          const key = 'i' + Date.now() + seq; imgs[key] = im;
+          const esc = Math.min(1, W / im.width, H / im.height);
+          nova({ tipo: 'imagem', nome, imgKey: key, img: im, x: (W - im.width * esc) / 2, y: (H - im.height * esc) / 2, w: im.width * esc, h: im.height * esc });
+        };
+        im.onerror = () => XG.toast('Não consegui abrir essa imagem.', 'erro');
+        im.src = url;
+      }
+      const TIPOS = { capa: 'capa de Reel (9:16) com título grande', thumb: 'thumbnail de YouTube (16:9) chamativa', slide: 'slide de carrossel (4:5)',
+        obj3d: 'objeto 3D realista renderizado no Motor3D (skill objeto-3d-realista, PNG com fundo transparente)', recorte: 'foto real recortada com sombra (fotos.py + recortar.py)', livre: 'imagem livre' };
+      const iaTipo = h('select', { 'aria-label': 'Tipo de imagem' }, h('option', { value: 'capa' }, 'Capa de Reel'), h('option', { value: 'thumb' }, 'Thumbnail YouTube'),
+        h('option', { value: 'slide' }, 'Slide de carrossel'), h('option', { value: 'obj3d' }, 'Objeto 3D'), h('option', { value: 'recorte' }, 'Foto recortada'), h('option', { value: 'livre' }, 'Livre'));
+      const iaTxt = h('textarea', { rows: 3, placeholder: 'Descreva a imagem. Ex.: capa "O app grátis que ninguém te contou", celular na mão, fundo amarelo', 'aria-label': 'Descrição da imagem' });
+      const iaMotor = h('select', { 'aria-label': 'Quem cria' }, h('option', { value: 'fundo' }, 'Claude Code'), h('option', { value: 'janela' }, 'Claude Code (janela)'), h('option', { value: 'codex' }, 'Codex'));
+      const iaTela = h('input', { type: 'checkbox' });
+      const refs = []; // {nome, caminho}
+      const refsBox = h('div', { class: 'ia-refs' });
+      const pintarRefs = () => { XG.limpar(refsBox); refs.forEach((r, i) => refsBox.appendChild(h('span', { class: 'chip-anexo' }, r.nome, h('button', { type: 'button', 'aria-label': 'Tirar ' + r.nome, onclick: () => { refs.splice(i, 1); pintarRefs(); } }, '×')))); };
+      const arqRef = h('input', { type: 'file', accept: 'image/*,video/*', multiple: true, hidden: true });
+      arqRef.addEventListener('change', async () => {
+        for (const f of Array.from(arqRef.files)) { try { const r = await XG.enviarArquivo(f); refs.push({ nome: f.name, caminho: r.caminho }); } catch (e) { XG.toast(e.message, 'erro'); } }
+        arqRef.value = ''; pintarRefs();
+      });
+      const iaSaida = h('div', { class: 'progresso', hidden: true });
+      async function gerarIA() {
+        const desc = iaTxt.value.trim();
+        if (!desc) { XG.toast('Descreva a imagem primeiro.', 'erro'); iaTxt.focus(); return; }
+        const nome = nomeArq() + '-ia-' + Date.now().toString(36);
+        let refTela = '';
+        if (iaTela.checked && camadas.length) {
+          try { const r = await XG.post('/api/imagem', { nome: nomeArq() + '-ref', png: png() }); refTela = (r && r.caminho) || ('FERRAMENTAS/Studio/08-dados/biblioteca/' + ((r && r.nome) || nomeArq() + '-ref.png')); } catch (e) { /* segue sem */ }
+        }
+        const lr = refs.map((r) => '- ' + r.caminho).concat(refTela ? ['- ' + refTela + ' (rascunho atual do editor: siga a composição)'] : []);
+        const prompt = 'Crie uma imagem: ' + TIPOS[iaTipo.value] + '.\n\nDescrição: ' + desc + '\n\nTamanho: ' + W + '×' + H + ' px.' +
+          (lr.length ? '\nReferências (olhe antes de começar):\n' + lr.join('\n') : '') +
+          '\n\nUse as ferramentas do projeto (HTML + captura, Remotion still, Motor3D, fotos.py/recortar.py, memes.py); textos na tela em PT-BR; nada de IA paga sem meu OK.' +
+          '\nSalve o resultado final em PNG em FERRAMENTAS/Studio/08-dados/biblioteca/' + nome + '.png (ele aparece no Studio em "Suas imagens").';
+        try {
+          const id = await XG.enviarPedido('imagem', prompt, { motor: iaMotor.value, titulo: 'Imagem: ' + desc.slice(0, 50) });
+          iaSaida.hidden = false; XG.limpar(iaSaida);
+          if (iaMotor.value === 'codex' || iaMotor.value === 'janela') iaSaida.appendChild(h('p', { class: 'nota' }, 'Aberto numa janela. Quando terminar, clique em Atualizar em "Suas imagens".'));
+          else if (id != null) XG.acompanhar(id, iaSaida);
+          XG.toast('Pedido de imagem enviado.', 'ok');
+        } catch (e) { XG.toast(e.message, 'erro', 8000); }
+      }
+      const galeria = h('div', { class: 'ia-galeria' });
+      async function carregarGaleria() {
+        XG.limpar(galeria); galeria.appendChild(h('small', { class: 'nota' }, 'Carregando…'));
+        try {
+          const b = await XG.get('/api/biblioteca'); XG.limpar(galeria);
+          if (!b.imagens || !b.imagens.length) { galeria.appendChild(h('small', { class: 'nota' }, 'Nenhuma imagem ainda.')); return; }
+          b.imagens.slice(0, 24).forEach((im) => galeria.appendChild(h('div', { class: 'ia-mini' },
+            h('img', { src: XG.midia(im.url), alt: im.nome, loading: 'lazy', title: 'Usar na tela', onclick: () => addImgUrl(XG.midia(im.url), im.nome) }),
+            h('button', { type: 'button', class: 'ia-ref-btn', title: 'Usar como referência', 'aria-label': 'Usar ' + im.nome + ' como referência',
+              onclick: () => { refs.push({ nome: im.nome, caminho: 'FERRAMENTAS/Studio/08-dados/biblioteca/' + im.nome }); pintarRefs(); XG.toast('Referência adicionada.'); } }, '＋ref'))));
+        } catch (e) { XG.limpar(galeria); galeria.appendChild(XG.erro(e)); }
+      }
+      carregarGaleria();
+      const blocoIA = h('div', { class: 'ia-bloco' },
+        h('h3', null, '✨ CRIAR COM IA'), iaTipo, iaTxt,
+        h('div', { class: 'duas' }, h('button', { class: 'btn-fantasma pequeno', type: 'button', onclick: () => arqRef.click() }, XG.ico('image', 14), ' Referência'), iaMotor),
+        h('label', { class: 'ia-tela' }, iaTela, ' Usar o que está na tela como rascunho'), refsBox, arqRef,
+        h('button', { class: 'btn-roxo', type: 'button', onclick: gerarIA }, 'Gerar imagem'), iaSaida,
+        h('div', { class: 'ia-gal-topo' }, h('h3', null, 'SUAS IMAGENS'), h('button', { class: 'btn-mini', type: 'button', onclick: carregarGaleria }, 'Atualizar')), galeria);
+
       const barra = h('div', { class: 'img-barra' },
         h('a', { class: 'btn-fantasma pequeno', href: '#studio/motion' }, XG.ico('back', 14), ' Imagem'),
         tituloIn, salvoEl, h('span', { class: 'esp' }),
@@ -193,7 +261,7 @@
         h('button', { class: 'btn-fantasma', type: 'button', onclick: baixar }, XG.ico('download', 14), ' Baixar PNG'),
         h('button', { class: 'btn-roxo', type: 'button', onclick: salvarBib }, 'Salvar na biblioteca'));
 
-      const painel = h('aside', { class: 'img-painel' },
+      const painel = h('aside', { class: 'img-painel' }, blocoIA,
         h('h3', null, 'CAMADAS'),
         h('div', { class: 'add-camadas' },
           h('button', { class: 'btn-fantasma pequeno', type: 'button', onclick: addTexto }, XG.ico('text', 14), ' Texto'),

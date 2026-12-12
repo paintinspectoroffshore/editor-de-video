@@ -70,7 +70,16 @@ class Studio(BaseHTTPRequestHandler):
         self.wfile.write(corpo)
 
     def _arquivo(self, p: Path, cache="no-store"):
-        tam = p.stat().st_size
+        st = p.stat()
+        tam = st.st_size
+        etag = '"%x-%x"' % (int(st.st_mtime_ns), tam)
+        if cache != "no-store" and self.headers.get("If-None-Match") == etag:  # nada mudou: 304 sem corpo
+            self.send_response(304)
+            self.send_header("ETag", etag)
+            self.send_header("Cache-Control", cache)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
         tipo = mimetypes.guess_type(p.name)[0] or "application/octet-stream"
         if tipo.startswith("text/") or tipo in ("text/javascript", "application/json", "image/svg+xml"):
             tipo += "; charset=utf-8"
@@ -99,6 +108,8 @@ class Studio(BaseHTTPRequestHandler):
         self.send_header("Accept-Ranges", "bytes")
         self.send_header("Content-Length", str(n))
         self.send_header("Cache-Control", cache)
+        if cache != "no-store":
+            self.send_header("ETag", etag)
         self.end_headers()
         if self.command == "HEAD":
             return
@@ -141,7 +152,7 @@ class Studio(BaseHTTPRequestHandler):
             p.relative_to(APP.resolve())
             if not p.is_file():
                 raise Erro("página não encontrada", 404)
-            return self._arquivo(p)
+            return self._arquivo(p, "no-cache")  # revalida por ETag: troca de tela/recarga sem rebaixar JS/CSS
         except Erro as e:
             self._json({"ok": False, "erro": str(e)}, e.cod)
         except ValueError:

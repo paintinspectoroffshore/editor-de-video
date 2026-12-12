@@ -110,6 +110,25 @@ _cache: dict = {}
 _renovando: set = set()
 
 
+def em_cache_fundo(chave: str, seg: float, fn, padrao):
+    """Nunca bloqueia: 1ª chamada devolve a última leitura salva em disco (ou `padrao`) e calcula numa thread.
+    Usado no que roda `claude` (Node leva de 2 s a 100 s na partida e travava a Visão geral)."""
+    if chave not in _cache:
+        arq = CACHE / f"_{chave}.json"
+        semente = ler_json(arq)
+        _cache[chave] = (0.0, padrao if semente is None else semente)
+
+        def gravar(fn=fn):
+            v = fn()
+            try:
+                gravar_json(arq, v)
+            except Exception:
+                pass
+            return v
+        _cache[chave + ":fn"] = gravar
+    return em_cache(chave, seg, _cache[chave + ":fn"])
+
+
 def em_cache(chave: str, seg: float, fn):
     """Cache com renovação em segundo plano: vencido, devolve o valor antigo na hora e recalcula numa thread."""
     agora = time.time()
@@ -697,12 +716,12 @@ def conexoes():
     def prog(nome, exe, acao):
         w = shutil.which(exe)
         return {"id": exe, "nome": nome, "tipo": "programa", "ok": bool(w), "detalhe": "encontrado" if w else "não encontrado", "acao": "" if w else acao}
-    claude_v = em_cache("claude_v", 600, _versao_claude)
+    claude_v = em_cache_fundo("claude_v", 600, _versao_claude, None)
     lst = [
         {"id": "claude", "nome": "Claude Code (conta)", "tipo": "assistente",
-         "ok": bool(claude_v) and bool(em_cache("auth", 60, _auth_status).get("loggedIn")),
-         "detalhe": (claude_v or "não encontrado") + (" · conectado" if em_cache("auth", 60, _auth_status).get("loggedIn") else " · sem login"),
-         "acao": "" if em_cache("auth", 60, _auth_status).get("loggedIn") else "clique em Conectar com o Claude (no topo desta tela)"},
+         "ok": bool(claude_v) and bool(em_cache_fundo("auth", 60, _auth_status, {}).get("loggedIn")),
+         "detalhe": (claude_v or "não encontrado") + (" · conectado" if em_cache_fundo("auth", 60, _auth_status, {}).get("loggedIn") else " · sem login"),
+         "acao": "" if em_cache_fundo("auth", 60, _auth_status, {}).get("loggedIn") else "clique em Conectar com o Claude (no topo desta tela)"},
         {"id": "mcp", "nome": "Servidor MCP xgo-studio", "tipo": "ponte", "ok": mcp_registrado(),
          "detalhe": ("registrado em .mcp.json · " + ("liberado para o Claude Code" if "xgo-studio" in ((ler_json(RAIZ / ".claude" / "settings.local.json", {}) or {}).get("enabledMcpjsonServers") or []) else "o botão Conectar com o Claude libera")) if mcp_registrado() else "não registrado",
          "acao": "" if mcp_registrado() else "acrescente xgo-studio no .mcp.json da raiz"},
@@ -826,12 +845,12 @@ def estado():
         {"rede": "tiktok", "nome": "TikTok", "vinculado": False, "dados": None, "acao": "Vincular perfil"},
         {"rede": "linkedin", "nome": "LinkedIn", "vinculado": False, "dados": None, "acao": "Vincular perfil"},
     ]
-    claude_v = em_cache("claude_v", 600, _versao_claude)
+    claude_v = em_cache_fundo("claude_v", 600, _versao_claude, None)
     return {
         "marca": MARCA, "contagens": cont,
         "uso": {"claude": _uso.get("claude"), "eleven": ler_json(CACHE / "eleven.json"), "codex": None},
         "audiencia": aud,
-        "assistente": {"claude_cli": bool(claude_v), "logado": bool(em_cache("auth", 60, _auth_status).get("loggedIn")),
+        "assistente": {"claude_cli": bool(claude_v), "logado": bool(em_cache_fundo("auth", 60, _auth_status, {}).get("loggedIn")),
                        "versao": claude_v, "mcp_registrado": mcp_registrado()},
         "pedidos_abertos": len([p for p in listar_pedidos() if p["status"] in ("na fila", "rodando")]),
     }
@@ -840,9 +859,12 @@ def estado():
 # ---------------------------------------------------------------- config
 CONFIG_PADRAO = {"motor": "fundo", "modelo": "sonnet", "porta": 4340, "abrir_navegador": True,
                  # personalização (aplicada no navegador)
-                 "cor": "roxo", "tema": "escuro", "densidade": "normal", "aba_inicial": "home", "autoplay": True,
+                 "cor": "ciano", "cor2": "azul", "cor_cc": "ambar", "banner1": "#0e3a4a", "banner2": "#102a5c",
+                 "tema": "escuro", "densidade": "normal", "aba_inicial": "home", "autoplay": True,
                  "som_fim": True, "aviso_fim": True, "confirmar_envio": False, "aprimorar_padrao": False,
                  "duracao_padrao": 45, "formato_padrao": "9:16", "orbe_estilo": "orbe", "so_validados": True,
+                 # deixa 1 processo `claude` sempre ligado (pedido começa ~5 s antes, mas gasta RAM/CPU o tempo todo)
+                 "aquecer_claude": False,
                  # onde a Agenda publica: hermes (app do Hermes), instagram (API oficial direto, agenda do Studio) ou ambos
                  "publicador": "ambos"}
 
@@ -852,7 +874,11 @@ def config(novo: dict | None = None):
     if novo:
         for k in CONFIG_PADRAO:
             if k in novo:
-                c[k] = novo[k]
+                v = novo[k]
+                # cores: nome da paleta ou #rrggbb (nada de CSS livre)
+                if k in ("cor", "cor2", "cor_cc", "banner1", "banner2") and not (isinstance(v, str) and re.fullmatch(r"#[0-9a-fA-F]{6}|[a-z]{3,10}", v)):
+                    continue
+                c[k] = v
         gravar_json(DADOS / "config.json", c)
     return c
 
@@ -1171,7 +1197,8 @@ def _aquecer(modelo: str):
 
 def iniciar_motores():
     """Chamado na partida do servidor: aquece o modelo padrão e liga o zelador."""
-    threading.Thread(target=_aquecer, args=(config().get("modelo") or "sonnet",), daemon=True).start()
+    if config().get("aquecer_claude"):
+        threading.Thread(target=_aquecer, args=(config().get("modelo") or "sonnet",), daemon=True).start()
 
     def zelador():
         while True:
@@ -1189,7 +1216,8 @@ def iniciar_motores():
                 m.fechar()
             for k, m in frios:
                 m.fechar()
-                _aquecer(k)
+                if config().get("aquecer_claude"):
+                    _aquecer(k)
     threading.Thread(target=zelador, daemon=True).start()
 
 
@@ -1220,9 +1248,10 @@ def _pegar_motor(modelo: str, sessao: str | None):
             m = _quentes.get(modelo)
             if m and m.vivo() and m.pid is None:
                 _quentes.pop(modelo, None)
-                threading.Thread(target=_aquecer, args=(modelo,), daemon=True).start()
+                if config().get("aquecer_claude"):
+                    threading.Thread(target=_aquecer, args=(modelo,), daemon=True).start()
                 return m, "aquecido"
-    if not sessao:
+    if not sessao and config().get("aquecer_claude"):
         threading.Thread(target=_aquecer, args=(modelo,), daemon=True).start()
     return _Motor(modelo, sessao), "partida a frio"
 
@@ -1252,8 +1281,8 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
     prompt = (prompt or "").strip()
     if not prompt:
         raise ValueError("prompt vazio")
-    if motor not in ("fundo", "janela", "fila"):
-        raise ValueError("motor deve ser fundo, janela ou fila")
+    if motor not in ("fundo", "janela", "fila", "codex"):
+        raise ValueError("motor deve ser fundo, janela, fila ou codex")
     e = estilo(estilo_id) if estilo_id else None
     pid = datetime.now().strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:4]
     regras = REGRAS.format(id=pid, aba=aba, estilo_txt=f", estilo {e['id']} {e['nome']}" if e else "",
@@ -1265,6 +1294,18 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
          "status": "na fila", "pasta": None, "resumo": "", "prompt": final, "sessao": sessao}
     gravar_json(_ped_arq(pid), d)
     (PEDIDOS / f"{pid}.prompt.txt").write_text(final, encoding="utf-8")
+    if motor == "codex":  # Codex CLI (OpenAI) numa janela, mesma pasta e mesmo pedido
+        cx = shutil.which("codex")
+        if not cx:
+            atualizar_pedido(pid, status="erro", resumo="Codex CLI não encontrado no PATH (instale com: npm i -g @openai/codex)")
+            return ler_pedido(pid)
+        ps = (f"Set-Location -LiteralPath '{RAIZ}'; $p = Get-Content -Raw -Encoding UTF8 -LiteralPath '{PEDIDOS / (pid + '.prompt.txt')}'; codex $p")
+        cmd = ["powershell", "-NoExit", "-NoProfile", "-Command", ps]
+        d.update(status="aberto na janela", comando="codex (janela)")
+        gravar_json(_ped_arq(pid), d)
+        if not simular:
+            subprocess.Popen(cmd, cwd=RAIZ, creationflags=0x00000010)
+        return d
     exe = shutil.which("claude")
     if motor == "fila":
         return d
@@ -1368,7 +1409,8 @@ def miniatura(url: str) -> Path | None:
         return _gerar_mini(src, out)
 
 
-_sem_ff = threading.Semaphore(3)
+_sem_ff = threading.Semaphore(1)
+BAIXA = 0x00004000 if os.name == "nt" else 0  # BELOW_NORMAL_PRIORITY_CLASS
 
 
 def _gerar_mini(src: Path, out: Path):
@@ -1380,7 +1422,7 @@ def _gerar_mini(src: Path, out: Path):
         return None
     for t in ("1.5", "0"):
         subprocess.run([ff, "-v", "error", "-y", "-ss", t, "-i", str(src), "-frames:v", "1", "-vf", "scale=480:-2", "-q:v", "4", str(out)],
-                       capture_output=True, timeout=60, creationflags=NO_WINDOW)
+                       capture_output=True, timeout=60, creationflags=NO_WINDOW | BAIXA)
         if out.exists():
             return out
     return None

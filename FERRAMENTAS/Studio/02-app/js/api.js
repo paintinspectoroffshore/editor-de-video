@@ -27,7 +27,19 @@
     }
     return j;
   };
-  XG.get = (u) => XG.api('GET', u);
+  /* Listas pesadas (estilos ~480 KB, skills, biblioteca, memória) ficam 30 s na memória: trocar de tela não rebaixa nem reprocessa.
+     Qualquer POST limpa tudo (a tela sempre vê o que acabou de mudar). */
+  const LEMBRA = /^\/api\/(estilos|skills|biblioteca|memoria)(\?|$)/, memo = new Map();
+  XG.get = (u) => {
+    if (!LEMBRA.test(u)) return XG.api('GET', u);
+    const m = memo.get(u);
+    if (m && Date.now() - m.t < 30000) return m.p;
+    const p = XG.api('GET', u); memo.set(u, { t: Date.now(), p });
+    p.catch(() => memo.delete(u));
+    return p;
+  };
+  const _api = XG.api;
+  XG.api = (metodo, url, corpo) => { if (metodo !== 'GET') memo.clear(); return _api(metodo, url, corpo); };
   /* Upload real: o arquivo vai para VIDEO BRUTO/_inbox e volta o caminho para o Claude usar */
   XG.enviarArquivo = async function (f) {
     const r = await fetch(XG.BASE + '/api/upload', { method: 'POST', body: f, headers: { 'X-Studio': '1', 'X-Nome': encodeURIComponent(f.name), 'Content-Type': 'application/octet-stream' } });
@@ -48,10 +60,16 @@
   };
   /* Personalização: cor de destaque, fundo, densidade (aplicadas no painel todo na hora) */
   XG.CORES = { roxo: ['#8b5cf6', '139, 92, 246'], rosa: ['#ec4899', '236, 72, 153'], azul: ['#3b82f6', '59, 130, 246'], verde: ['#22c55e', '34, 197, 94'],
-    ambar: ['#f59e0b', '245, 158, 11'], ciano: ['#06b6d4', '6, 182, 212'], vermelho: ['#ef4444', '239, 68, 68'] };
+    ambar: ['#f59e0b', '245, 158, 11'], ciano: ['#06b6d4', '6, 182, 212'], vermelho: ['#ef4444', '239, 68, 68'], laranja: ['#f97316', '249, 115, 22'], grafite: ['#64748b', '100, 116, 139'] };
   XG.aplicarCfg = function (c) {
-    const r = document.documentElement.style, cor = XG.CORES[c.cor] || XG.CORES.roxo;
+    const r = document.documentElement.style;
+    const pega = (v, pad) => { if (XG.CORES[v]) return XG.CORES[v]; const m = /^#?([0-9a-f]{6})$/i.exec(v || ''); if (m) { const n = parseInt(m[1], 16); return ['#' + m[1], [(n >> 16) & 255, (n >> 8) & 255, n & 255].join(', ')]; } return XG.CORES[pad]; };
+    const cor = pega(c.cor, 'ciano'), cor2 = pega(c.cor2, 'azul'), cc = pega(c.cor_cc, 'ambar');
     r.setProperty('--roxo', cor[0]); r.setProperty('--roxo-rgb', cor[1]); r.setProperty('--borda', 'rgba(' + cor[1] + ', .25)');
+    r.setProperty('--rosa', cor2[0]); r.setProperty('--rosa-rgb', cor2[1]);
+    r.setProperty('--cc-cor', cc[0]); r.setProperty('--cc-rgb', cc[1]);
+    r.setProperty('--banner1', c.banner1 ? pega(c.banner1, 'ciano')[0] : '#0e3a4a');
+    r.setProperty('--banner2', c.banner2 ? pega(c.banner2, 'azul')[0] : '#102a5c');
     const fundos = { escuro: ['#08070c', '#0f0d16', '#14111e'], preto: ['#000000', '#09090b', '#111114'], grafite: ['#131318', '#1b1b22', '#23232c'] };
     const tema = ['claro', 'vidro', 'ios'].includes(c.tema) ? c.tema : (fundos[c.tema] ? c.tema : 'escuro');
     document.documentElement.dataset.tema = tema; try { localStorage.setItem('xgo.tema', tema); } catch (e) { /* sem storage */ }
