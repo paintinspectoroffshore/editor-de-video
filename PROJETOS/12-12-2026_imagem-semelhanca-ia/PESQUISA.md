@@ -1,0 +1,20 @@
+## Fatos (1 por linha)
+1. Gênesis 1:27 (ARA): "Criou Deus, pois, o homem à sua imagem, à imagem de Deus o criou; homem e mulher os criou." | https://bible.com/bible/1608/GEN.1.27 | variante Almeida (AA, mesmo sentido): https://www.biblestudytools.com/aa/genesis/1-27.html | atemporal | ⚠️ 1 fonte confirma ser ARA (a 2ª é outra edição Almeida). Falar só "à sua imagem" evita risco.
+2. Llama 3 (Meta, abr/2024): pré-treinado com mais de 15 trilhões de tokens, ~750 bilhões de palavras, de fontes públicas (web), 7x o Llama 2 | Olhar Digital https://olhardigital.com.br/2024/04/18/reviews/meta-lanca-llama-3-mais-nova-ia-de-codigo-aberto/ | Meta Brasil https://about.fb.com/br/news/2024/04/apresentando-meta-llama-3-o-grande-modelo-de-linguagem-de-codigo-aberto-mais-capaz-ate-hoje/ (e TechCrunch https://techcrunch.com/2024/04/18/meta-releases-llama-3-claims-its-among-the-best-open-models-available) | 18/04/2024 | ✅ 2 fontes (a 1ª BR; dado da própria Meta)
+3. Amazon: ferramenta secreta de recrutamento com IA (equipe desde 2014), nota de 1 a 5 estrelas; treinada com ~10 anos de currículos, a maioria de homens; rebaixava currículos com a palavra "mulheres" (ex.: "capitã do clube de xadrez feminino") e formadas em 2 faculdades só de mulheres; achado em 2015; equipe desfeita no início de 2017; Amazon não comentou | Forbes Brasil https://forbes.com.br/negocios/2018/10/amazon-desiste-de-ferramenta-secreta-de-recrutamento/ | Reuters/Fortune https://fortune.com/2018/10/10/amazon-ai-recruitment-bias-women-sexist/ | 10/10/2018 | ✅ 2 fontes. Print PT-BR: Forbes Brasil (Oficina da Net também: https://www.oficinadanet.com.br/amazon/23940-amazon-recolhe-ferramenta-secreta-de-recrutamento-de-ia-com-preconceito-contra-as-mulheres)
+4. Tay (Microsoft): lançada 23/03/2016 no Twitter; em menos de 24 h passou a postar ofensas racistas e foi tirada do ar (TechRadar: "16 horas"). Microsoft culpou "ataque coordenado" de usuários que exploraram uma falha | TecMundo (título "em menos de 24 horas") https://www.tecmundo.com.br/inteligencia-artificial/102782-tay-twitter-conseguiu-corrom | TechRadar https://techradar.com/news/internet/microsoft-s-chat-bot-is-yanked-offline-after-twitter-users-warp-it-with-racism-1317723 ; Microsoft https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/ | 23-25/03/2016 | ✅ 2 fontes para "menos de 24 h" (usar "em menos de um dia"; não cravar 16 h). Matéria BR: TecMundo, Tecnoblog (403 p/ robô) https://tecnoblog.net/193318/tay-robo-racista-microsoft/
+5. UNESCO (7/03/2024; GPT-2, GPT-3.5, Llama 2): Llama 2 colocou mulheres como "trabalhadoras domésticas" até 4x mais que homens; homens ligados a engenheiro/professor/médico; nomes femininos ligados a casa, família, filhos | MobileTime https://www.mobiletime.com.br/noticias/07/03/2024/llms-abertos-tem-problemas-de-vieses-com-mulheres-revela-unesco/ | RTP (casa/família/filhos) https://www.rtp.pt/noticias/mundo/unesco-alerta-para-preconceitos-sexistas-na-inteligencia-artificial-generativa_n1555818 ; UNESCO UK https://unesco.org.uk/resources/challenging-systematic-prejudices-an-investigation-into-bias-against-women-and-girls-in-large-language-models | 07/03/2024 | ✅ 2 fontes para "4x doméstica" (Llama 2, sem ajuste fino). ⚠️ NÃO usar "casa/família 4x": o 4x é só "trabalhadora doméstica".
+
+## Ganchos possíveis
+- Criou à sua imagem... e agora nós criamos algo à nossa: a IA aprendeu com ~750 bilhões de palavras nossas.
+- Aprendeu com 10 anos de currículos e concluiu que "mulheres" era defeito.
+- Em menos de 1 dia a internet ensinou o racismo a um robô.
+
+## Piadas / atualidades
+- Amazon: "a IA mais fiel aos RH de 2014". Tay: o robô durou menos que uma série de TV de 1 ep.
+- Pais da IA somos nós; criança copia o pior exemplo da mesa de jantar (a internet).
+
+## Não confirmado
+- ARA de Gn 1:27 só em 1 site (bible.com). Hora exata da saída do ar da Tay (16 h x 24 h variam por fonte).
+- "Casa/família 4x mais" (pedido): não existe assim; o 4x é "trabalhadoras domésticas" (Llama 2).
+- Link Tecnoblog/TecMundo: página não lida pelo robô (403/vazia); título do TecMundo visto só na busca.

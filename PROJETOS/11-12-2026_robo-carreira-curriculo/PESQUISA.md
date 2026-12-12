@@ -1,0 +1,31 @@
+## Fatos (1 por linha)
+1. 7 em 10 empresas BR usam IA em alguma etapa da contratação (Pandapé/Adecco, 460 profissionais de RH; não é só triagem) | Robert Half BR https://www.roberthalf.com/br/pt/insights/impacto-ia-recrutamento (conferir se traz o mesmo dado) | Super Rádio Tupi https://www.tupi.fm/?p=2185697 (cita 87% "já usaram IA", mundo/BR? sem metodologia) | ⚠️ 1 fonte (resumo curto, data não confirmada)
+2. 82% das empresas dos EUA usam IA para revisar currículos; 83% planejavam em 2025 (948 líderes, out/2024; autodeclarado) | ResumeBuilder https://www.resumebuilder.com/ai-in-hiring-survey/ | Resume.org ago/2025: 79% de quem usa IA a aplica em currículos; 57% das empresas usam IA no RH https://finance.yahoo.com/news/1-3-companies-ai-run-104700313.html | ✅ 2 fontes (ambas de sites de currículo, com interesse comercial; 2 pesquisas diferentes dão 82% x 57%, citar com cuidado)
+3. 97,8% da Fortune 500 tem ATS detectável (2025; 98,4% em 2024) | Jobscan https://www.jobscan.co/blog/Fortune-500-use-applicant-tracking-systems/ | só Jobscan (vende scanner) | ⚠️ 1 fonte
+4. 76,3% dos recrutadores usam ATS ao menos às vezes | Jobseeker https://www.jobseeker.com/pt/curriculo/artigos/tendencias-rh | sem 2ª | ⚠️ 1 fonte
+5. Funil: ATS antigo = filtro de palavra-chave exata; atual = PLN, ordena por relevância/semântica | Gupy https://www.gupy.io/blog/automacao-triagem-curriculos | Carta Capital https://www.cartacapital.com.br/?p=609678 | ✅ (Canaltech https://canaltech.com.br/inteligencia-artificial/o-que-e-ats-analise-curriculo diz que não há regra única que descarte quem não tem a palavra)
+6. Recrutador olha o currículo ~7,4 s na 1ª triagem (2018; era 6 s em 2012). Layout cheio, várias colunas, parágrafos longos foram mal | Ladders eye-tracking https://www.hrdive.com/news/eye-tracking-study-shows-recruiters-look-at-resumes-for-74-seconds/541582/ | Gupy (~6 s) https://www.gupy.io/blog/automacao-triagem-curriculos | ✅ mas ERE https://www.ere.net/articles/is-the-6-second-resume-scan-a-myth critica a metodologia (nº de recrutadores não informado); dizer "estudo de 2018"
+7. Amazon: ferramenta (desde 2014) treinada com 10 anos de currículos penalizava a palavra "women's" e egressas de 2 faculdades femininas; projeto encerrado (2017 segundo relatos; Reuters publicou 10/10/2018). Amazon disse à Reuters que nunca foi usada pelos recrutadores para avaliar candidatos | Forbes Brasil https://forbes.com.br/negocios/2018/10/amazon-desiste-de-ferramenta-secreta-de-recrutamento/ | CNBC/Reuters https://www.cnbc.com/2018/10/10/amazon-scraps-a-secret-ai-recruiting-tool-that-showed-bias-against-women.html | ✅ 2 fontes
+8. Mobley v. Workday: 16/05/2025 juíza Rita Lin certificou preliminarmente coletivo (ADEA) de candidatos 40+ desde 24/09/2020; alega que o sistema de IA "pontua, ordena e filtra" candidatos. Julho/2025 incluiu HiredScore. Plano de notificação aprovado 02/12/2025 (só Clearinghouse). Caso em andamento; Workday diz ser decisão processual, sem provas | Holland & Knight https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged | Proskauer https://www.proskauer.com/blog/ai-bias-lawsuit-against-workday-reaches-next-stage-as-court-grants-conditional-certification-of-adea-claim ; Bloomberg Law news.bloomberglaw.com | ✅ (sem fonte BR achada; cartão nosso). NÃO é condenação.
+9. LGPD art. 20: titular pode pedir revisão de decisão tomada só por tratamento automatizado que afete seus interesses, inclusive perfil profissional; pode pedir critérios e procedimentos. Só vale se não houver humano decidindo de fato | Conjur https://www.conjur.com.br/2025-ago-01/ia-nos-processos-seletivos-e-os-limites-impostos-pelo-principio-da-isonomia/ | Âmbito Jurídico https://ambitojuridico.com.br/curriculo-rejeitado-por-algoritmo-existe-direito-a-explicacao/ ; Migalhas https://www.migalhas.com.br/depeso/356587/lgpd-e-novos-direitos-do-empregado-na-decisao-automatizada | ✅ (texto legal: planalto.gov.br Lei 13.709 art. 20 não aberto por mim; ver)
+10. Guias de ATS: usar palavras da vaga (com sigla e termo por extenso, sem encher); sem tabelas/colunas/imagens/caixas de texto; títulos padrão (Experiência, Formação, Habilidades); arquivo: PDF texto ou Word, seguir o que a vaga pedir | Alura https://www.alura.com.br/artigos/como-passar-pela-ia-no-processo-seletivo ; NaPrática https://napratica.org.br/noticias/ats-como-adaptar-seu-curriculo-para-triagem-por-ia | Adobe https://www.adobe.com/express/discover/tips/resume/ats ; Univ. Buffalo https://management.buffalo.edu/career-resource-center/students/preparation/tools/correspondence/resume/electronic.html | ✅ (PDF x DOCX: fontes divergem; não afirmar um só)
+
+## Ganchos possíveis (dados que surpreendem)
+- Workday alega-se que "1,1 bilhão de candidaturas foram rejeitadas" com suas ferramentas (dito pela empresa em juízo, via resumo de imprensa jurídica; só 1 fonte, ⚠️).
+- Amazon: o robô aprendeu a odiar a palavra "mulheres" só olhando currículos antigos de contratados.
+- 7,4 s: tempo de um humano; a máquina leu antes.
+- 71,4% dos profissionais BR temem ser eliminados injustamente por algoritmo (Heach RH; ⚠️ 1 fonte, via resumo).
+- 74% das empresas BR dizem que IA nos currículos alongou processos em +2 semanas e 66% dos gestores veem mais currículos exagerados (Robert Half; via DGABC https://www.dgabc.com.br/Noticia/4364657; ⚠️).
+
+## Piadas / atualidades
+- Corrida armada: candidato usa IA para escrever, empresa usa IA para ler; robô lê robô (base: itens acima da Robert Half).
+- Truque "texto branco com palavras-chave" não foi confirmado como eficaz; não usar como dica.
+- Memes não pesquisados a fundo (tempo curto).
+
+## Não confirmado
+- % exato de empresas BR que usam IA/ATS só na TRIAGEM de currículos: não achei pesquisa BR direta (70% é uso geral na contratação).
+- "75% dos currículos são rejeitados por ATS": mito de marketing, sem fonte independente; Canaltech nega descarte automático único.
+- Gupy/Vagas: não abri páginas para confirmar como filtram; só o resumo da busca.
+- Lei de IA (PL 2338/2023 Brasil, AI Act UE): NÃO pesquisado.
+- Mobley: situação após abr/2026 não verificada; sem notícia em PT-BR.
+- Amazon: data de fim (2017 x 2018) varia entre fontes.

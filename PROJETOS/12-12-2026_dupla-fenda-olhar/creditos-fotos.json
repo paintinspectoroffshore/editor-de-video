@@ -1,0 +1,32 @@
+{
+ "fenda": {
+  "titulo": "Young's slits.jpg",
+  "autor": "Graham Beards",
+  "licenca": "CC BY-SA 4.0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Young%27s_slits.jpg"
+ },
+ "olho": {
+  "titulo": "Eye closeup greebrown.jpg",
+  "autor": "Stefan Schroeder",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Eye_closeup_greebrown.jpg"
+ },
+ "lamparina": {
+  "titulo": "Oil Lamp (4752005479).jpg",
+  "autor": "carrotmadman6 from Mauritius",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg"
+ },
+ "rolando": {
+  "titulo": "Person looking at smartphone in the dark",
+  "autor": "Japanexperterna.se",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://www.flickr.com/photos/68532869@N08/17468693762"
+ },
+ "young": {
+  "titulo": "Thomas Young (scientist).jpg",
+  "autor": "After Thomas Lawrence",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Young_(scientist).jpg"
+ }
+}

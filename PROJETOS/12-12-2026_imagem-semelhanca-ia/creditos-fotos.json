@@ -1,0 +1,32 @@
+{
+ "adao.jpg": {
+  "fonte": "Wikimedia Commons: Michelangelo - Creation of Adam (cropped).jpg",
+  "licenca": "Dominio publico",
+  "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+ },
+ "espelho.jpg": {
+  "fonte": "Unsplash via Wikimedia Commons: Looking at her reflection, Tiko Giorgadze domenika",
+  "licenca": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Looking_at_her_reflection_(Unsplash).jpg"
+ },
+ "p_llama.jpg": {
+  "fonte": "Print Olhar Digital 18/04/2024",
+  "url": "https://olhardigital.com.br/2024/04/18/reviews/meta-lanca-llama-3-mais-nova-ia-de-codigo-aberto/",
+  "licenca": "print de noticia (citacao)"
+ },
+ "p_amazon.jpg": {
+  "fonte": "Print Oficina da Net 10/10/2018",
+  "url": "https://www.oficinadanet.com.br/amazon/23940-amazon-recolhe-ferramenta-secreta-de-recrutamento-de-ia-com-preconceito-contra-as-mulheres",
+  "licenca": "print de noticia (citacao)"
+ },
+ "p_tay.jpg": {
+  "fonte": "Print Olhar Digital 25/03/2016",
+  "url": "https://olhardigital.com.br/2016/03/25/noticias/microsoft-pede-desculpas-por-ofensas-racistas-de-bot-da-empresa-no-twitter/",
+  "licenca": "print de noticia (citacao)"
+ },
+ "p_unesco.jpg": {
+  "fonte": "Print MobileTime 07/03/2024",
+  "url": "https://www.mobiletime.com.br/noticias/07/03/2024/llms-abertos-tem-problemas-de-vieses-com-mulheres-revela-unesco/",
+  "licenca": "print de noticia (citacao)"
+ }
+}

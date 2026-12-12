@@ -1,0 +1,6 @@
+## Fatos (nº. fato | BR | 2ª fonte | data | status)
+1. Mateus 13:3-8: semeador; semente no caminho (aves comem), nas pedras (sem raiz, seca), nos espinhos (sufocada), na boa terra (dá fruto) | https://www.bibliaonline.com.br/nvi/mt/13 | https://bible.com/bible/129/mat.13.3-8.NVI | Bíblia | ✅ 2 fontes
+2. Mateus 13:22: espinhos = preocupações da vida e engano das riquezas sufocam a palavra | https://www.bibliaonline.com.br/nvi/mt/13 | https://bible.com/bible/129/mat.13.22.NVI | Bíblia | ✅ 2 fontes
+3. Ebbinghaus, 1885: cerca de 56% perdido em 1 hora (economia de reaprendizagem 44,2%) | https://www.ufrgs.br/sextante/?p=7274 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928/ | 1885 | ✅ 2 fontes
+4. RESSALVA obrigatória: material eram SÍLABAS SEM SENTIDO e o único participante era ele mesmo; não vale igual para aula ou sermão | https://querobolsa.com.br/revista/curva-do-esquecimento-de-ebbinghaus | https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928/ | 1885 | ✅ 2 fontes
+5. Murre e Dros (PLOS ONE) replicaram com 1 participante, 70 h de teste: curva parecida; em 1 h economia 37,3% (~63% perdido) | cartão nosso | https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928/ e https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644 | 2015 | ✅ 2 fontes

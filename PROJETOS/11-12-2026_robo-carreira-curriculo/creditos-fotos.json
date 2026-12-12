@@ -1,0 +1,42 @@
+{
+ "recrutador": {
+  "titulo": "Young Man on a Job Interview",
+  "autor": "amtec_photos",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://www.flickr.com/photos/141761303@N08/24835247668"
+ },
+ "pilha_curriculos": {
+  "titulo": "Marking Pile 1/X",
+  "autor": "Sam Hames",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://www.flickr.com/photos/7612504@N07/5033243104"
+ },
+ "laptop_curriculo": {
+  "titulo": "Woman sitting in her workspace and typing on laptop.jpg",
+  "autor": "Shixart1985",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Woman_sitting_in_her_workspace_and_typing_on_laptop.jpg"
+ },
+ "amazon_armazem": {
+  "titulo": "Amazon Logistics Interiors.jpg",
+  "autor": "Yourusernamewillbepublic2",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Logistics_Interiors.jpg"
+ },
+ "tribunal": {
+  "titulo": "Omagh Courthouse (01), January 2010.JPG",
+  "autor": "Ardfern",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Omagh_Courthouse_(01),_January_2010.JPG"
+ },
+ "p_conjur": {
+  "titulo": "Conjur - IA nos processos seletivos (print)",
+  "licenca": "print de notícia",
+  "pagina": "https://www.conjur.com.br/2025-ago-01/ia-nos-processos-seletivos-e-os-limites-impostos-pelo-principio-da-isonomia/"
+ },
+ "p_gupy": {
+  "titulo": "Gupy Blog - automacao de triagem (print)",
+  "licenca": "print de notícia",
+  "pagina": "https://www.gupy.io/blog/automacao-triagem-curriculos"
+ }
+}

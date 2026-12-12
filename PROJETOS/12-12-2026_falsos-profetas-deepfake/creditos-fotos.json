@@ -1,0 +1,38 @@
+{
+ "sermao": {
+  "titulo": "Bloch-SermonOnTheMount.jpg",
+  "autor": "Carl Bloch",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bloch-SermonOnTheMount.jpg"
+ },
+ "lobo": {
+  "titulo": "Disguise",
+  "autor": "Woodlouse",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://www.flickr.com/photos/8830859@N04/6105297555"
+ },
+ "chamada": {
+  "titulo": "518432882",
+  "autor": "cambodia4kidsorg",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/58428285@N00/36455181693"
+ },
+ "frutos": {
+  "titulo": "grape",
+  "autor": "（Ashley Field）",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.flickr.com/photos/138570099@N03/23755694315"
+ },
+ "p_arup": {
+  "titulo": "Deepfake | Empresa perde R$ 127 milhões em golpe de chamada falsa (print)",
+  "autor": "Canaltech, 05/02/2024",
+  "licenca": "print de notícia",
+  "pagina": "https://canaltech.com.br/internet/deepfake-empresa-perde-r-127-milhoes-em-golpe-de-chamada-falsa-278129/"
+ },
+ "p_voz": {
+  "titulo": "Microsoft cria IA capaz de imitar vozes a partir de amostras de 3 segundos (print)",
+  "autor": "Canaltech, 09/01/2023",
+  "licenca": "print de notícia",
+  "pagina": "https://canaltech.com.br/inteligencia-artificial/microsoft-cria-ia-capaz-de-imitar-vozes-a-partir-de-amostras-de-3-segundos-235410/"
+ }
+}

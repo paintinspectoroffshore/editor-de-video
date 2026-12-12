@@ -1,0 +1,32 @@
+{
+ "google_sede": {
+  "titulo": "Googleplex HQ.jpg",
+  "autor": "The Pancake of Heaven!",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ.jpg"
+ },
+ "bbc": {
+  "titulo": "BBC Broadcasting House (geograph 4148807).jpg",
+  "autor": "Paul Gillett",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_(geograph_4148807).jpg"
+ },
+ "castelo_areia": {
+  "titulo": "Bermuda (UK) photos number 65 sandcastle clouds beach Atlantic Ocean.jpg",
+  "autor": "Tomwsulcer",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bermuda_(UK)_photos_number_65_sandcastle_clouds_beach_Atlantic_Ocean.jpg"
+ },
+ "casa_rocha": {
+  "titulo": "Tillamook Rock Lighthouse, January 2021.jpg",
+  "autor": "Richardmouser",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tillamook_Rock_Lighthouse,_January_2021.jpg"
+ },
+ "rocha": {
+  "titulo": "Cadillac Mountain Granite (Devonian; Otter Cliff, Mt. Desert Island, Acadia Nati",
+  "autor": "James St. John",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cadillac_Mountain_Granite_(Devonian;_Otter_Cliff,_Mt._Desert_Island,_Acadia_National_Park,_southern_coastal_Maine,_USA).jpg"
+ }
+}

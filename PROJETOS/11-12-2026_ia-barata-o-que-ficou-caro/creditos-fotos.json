@@ -1,0 +1,38 @@
+{
+ "winston": {
+  "titulo": "Patrick Winston 2018.jpg",
+  "autor": "MIT OpenCourseWare",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Patrick_Winston_2018.jpg"
+ },
+ "mit": {
+  "titulo": "2017 Maclaurin Buildings (MIT Building 10) and Great Dome.jpg",
+  "autor": "Beyond My Ken",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2017_Maclaurin_Buildings_(MIT_Building_10)_and_Great_Dome.jpg"
+ },
+ "mecanico": {
+  "titulo": "DSC 6745 A mechanic sitting on a small wooden stool working on the front suspens",
+  "autor": "PattayaPatrol",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:DSC_6745_A_mechanic_sitting_on_a_small_wooden_stool_working_on_the_front_suspension_of_a_raised_pickup_truck_in_a_garage.jpg"
+ },
+ "oficina": {
+  "titulo": "DFC 3998 A rugged motorcycle parked in front of a small well-used workshop fille",
+  "autor": "PattayaPatrol",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:DFC_3998_A_rugged_motorcycle_parked_in_front_of_a_small_well-used_workshop_filled_with_tools_and_spare_parts.jpg"
+ },
+ "escritorio": {
+  "titulo": "Disappointed Woman Working on Laptop",
+  "autor": "userpilot1",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/198537127@N06/52968949251"
+ },
+ "diretor": {
+  "titulo": "Michael Bay at filming of Transformers at Edwards AFB 2006-09-08 1.jpg",
+  "autor": "Capt. Corinna Jones, USAF",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Michael_Bay_at_filming_of_Transformers_at_Edwards_AFB_2006-09-08_1.jpg"
+ }
+}

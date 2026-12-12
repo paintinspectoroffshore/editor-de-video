@@ -1,0 +1,1535 @@
+{
+ "titulo": "O samaritano e o algoritmo",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 40.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.32,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.2
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3250
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.013,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 4.55,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 2.283,
+   "d": 0.637,
+   "x": 1120,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 3.155,
+   "d": 1.105,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": 4.994,
+   "d": 7.8,
+   "x": 1650,
+   "y": 1112,
+   "z": 1.08,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 10.85,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 11.597,
+   "d": 5.2,
+   "x": 2710,
+   "y": 1092,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 11.723,
+   "d": 1.105,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 14.983,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.855,
+   "d": 1.105,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 16.378,
+   "d": 6.5,
+   "x": 2710,
+   "y": 2247,
+   "z": 1.07,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 21.517,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 22.39,
+   "d": 3.12,
+   "x": 1650,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 23.883,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 24.756,
+   "d": 3.9,
+   "x": 590,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 26.467,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 1705.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 28.367,
+   "d": 4.5,
+   "x": 1650.0,
+   "y": 1665.0,
+   "z": 0.417,
+   "r": 0,
+   "i": 0,
+   "e": "lin"
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.65,
+   "x": 525,
+   "y": 644,
+   "pts": [
+    [
+     525,
+     644
+    ],
+    [
+     525,
+     695
+    ],
+    [
+     525,
+     720
+    ],
+    [
+     526,
+     736
+    ],
+    [
+     528,
+     749
+    ],
+    [
+     530,
+     758
+    ],
+    [
+     532,
+     766
+    ],
+    [
+     535,
+     773
+    ],
+    [
+     538,
+     778
+    ],
+    [
+     542,
+     782
+    ],
+    [
+     548,
+     786
+    ],
+    [
+     556,
+     789
+    ],
+    [
+     567,
+     793
+    ],
+    [
+     580,
+     797
+    ],
+    [
+     598,
+     801
+    ],
+    [
+     621,
+     806
+    ],
+    [
+     658,
+     812
+    ],
+    [
+     733,
+     825
+    ]
+   ],
+   "L": 344,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.367,
+   "da": 0.188
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.8,
+   "d": 0.45,
+   "x": 733,
+   "y": 1079,
+   "pts": [
+    [
+     733,
+     1079
+    ],
+    [
+     675,
+     1202
+    ]
+   ],
+   "L": 136,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.555,
+   "da": 0.074
+  },
+  {
+   "tipo": "trilho",
+   "t": 1.429,
+   "d": 1.104,
+   "x": 792,
+   "y": 1202,
+   "pts": [
+    [
+     792,
+     1202
+    ],
+    [
+     882,
+     1170
+    ],
+    [
+     928,
+     1148
+    ],
+    [
+     962,
+     1127
+    ],
+    [
+     991,
+     1103
+    ],
+    [
+     1018,
+     1076
+    ],
+    [
+     1044,
+     1044
+    ],
+    [
+     1071,
+     1008
+    ],
+    [
+     1097,
+     968
+    ],
+    [
+     1123,
+     922
+    ],
+    [
+     1146,
+     880
+    ],
+    [
+     1166,
+     841
+    ],
+    [
+     1182,
+     804
+    ],
+    [
+     1195,
+     771
+    ],
+    [
+     1205,
+     740
+    ],
+    [
+     1212,
+     712
+    ],
+    [
+     1215,
+     686
+    ],
+    [
+     1215,
+     664
+    ],
+    [
+     1215,
+     644
+    ],
+    [
+     1216,
+     626
+    ],
+    [
+     1218,
+     610
+    ],
+    [
+     1220,
+     597
+    ],
+    [
+     1222,
+     586
+    ],
+    [
+     1225,
+     578
+    ],
+    [
+     1228,
+     572
+    ],
+    [
+     1232,
+     568
+    ],
+    [
+     1237,
+     565
+    ],
+    [
+     1244,
+     562
+    ],
+    [
+     1252,
+     560
+    ],
+    [
+     1262,
+     558
+    ],
+    [
+     1276,
+     556
+    ],
+    [
+     1293,
+     555
+    ],
+    [
+     1319,
+     555
+    ],
+    [
+     1373,
+     555
+    ]
+   ],
+   "L": 994,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.63,
+   "da": 0.544
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.583,
+   "d": 0.25,
+   "x": 1425,
+   "y": 556,
+   "pts": [
+    [
+     1425,
+     556
+    ],
+    [
+     1425,
+     598
+    ]
+   ],
+   "L": 42,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.173,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.862,
+   "d": 1.238,
+   "x": 1704,
+   "y": 1035,
+   "pts": [
+    [
+     1704,
+     1035
+    ],
+    [
+     1903,
+     1035
+    ],
+    [
+     1999,
+     1033
+    ],
+    [
+     2060,
+     1029
+    ],
+    [
+     2107,
+     1024
+    ],
+    [
+     2140,
+     1016
+    ],
+    [
+     2167,
+     1007
+    ],
+    [
+     2187,
+     996
+    ],
+    [
+     2201,
+     982
+    ],
+    [
+     2209,
+     968
+    ],
+    [
+     2215,
+     948
+    ],
+    [
+     2221,
+     925
+    ],
+    [
+     2226,
+     897
+    ],
+    [
+     2229,
+     865
+    ],
+    [
+     2232,
+     829
+    ],
+    [
+     2234,
+     789
+    ],
+    [
+     2235,
+     744
+    ],
+    [
+     2235,
+     696
+    ],
+    [
+     2235,
+     652
+    ],
+    [
+     2236,
+     615
+    ],
+    [
+     2238,
+     583
+    ],
+    [
+     2240,
+     557
+    ],
+    [
+     2242,
+     536
+    ],
+    [
+     2245,
+     521
+    ],
+    [
+     2248,
+     512
+    ],
+    [
+     2252,
+     508
+    ],
+    [
+     2256,
+     505
+    ],
+    [
+     2262,
+     502
+    ],
+    [
+     2268,
+     500
+    ],
+    [
+     2274,
+     498
+    ],
+    [
+     2283,
+     496
+    ],
+    [
+     2293,
+     495
+    ],
+    [
+     2310,
+     495
+    ],
+    [
+     2342,
+     495
+    ]
+   ],
+   "L": 1115,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.196,
+   "da": 0.61
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.15,
+   "d": 0.25,
+   "x": 3015,
+   "y": 552,
+   "pts": [
+    [
+     3015,
+     552
+    ],
+    [
+     2981,
+     585
+    ]
+   ],
+   "L": 47,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.806,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.116,
+   "d": 1.118,
+   "x": 2295,
+   "y": 780,
+   "pts": [
+    [
+     2295,
+     780
+    ],
+    [
+     2282,
+     1128
+    ],
+    [
+     2277,
+     1296
+    ],
+    [
+     2274,
+     1400
+    ],
+    [
+     2272,
+     1479
+    ],
+    [
+     2272,
+     1532
+    ],
+    [
+     2273,
+     1573
+    ],
+    [
+     2275,
+     1602
+    ],
+    [
+     2278,
+     1618
+    ],
+    [
+     2282,
+     1622
+    ],
+    [
+     2287,
+     1625
+    ],
+    [
+     2294,
+     1628
+    ],
+    [
+     2303,
+     1630
+    ],
+    [
+     2314,
+     1632
+    ],
+    [
+     2328,
+     1634
+    ],
+    [
+     2346,
+     1635
+    ],
+    [
+     2375,
+     1635
+    ],
+    [
+     2433,
+     1635
+    ]
+   ],
+   "L": 1006,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.832,
+   "da": 0.55
+  },
+  {
+   "tipo": "trilho",
+   "t": 15.283,
+   "d": 0.25,
+   "x": 2505,
+   "y": 1701,
+   "pts": [
+    [
+     2505,
+     1701
+    ],
+    [
+     2542,
+     1725
+    ]
+   ],
+   "L": 44,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.382,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 20.767,
+   "d": 1.0,
+   "x": 2542,
+   "y": 1785,
+   "pts": [
+    [
+     2542,
+     1785
+    ],
+    [
+     2044,
+     1697
+    ]
+   ],
+   "L": 506,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.406,
+   "da": 0.277
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.817,
+   "d": 0.25,
+   "x": 1695,
+   "y": 1697,
+   "pts": [
+    [
+     1695,
+     1697
+    ],
+    [
+     1657,
+     1762
+    ]
+   ],
+   "L": 75,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.683,
+   "da": 0.041
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.133,
+   "d": 1.0,
+   "x": 1283,
+   "y": 1762,
+   "pts": [
+    [
+     1283,
+     1762
+    ],
+    [
+     920,
+     1701
+    ]
+   ],
+   "L": 368,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.724,
+   "da": 0.201
+  },
+  {
+   "tipo": "trilho",
+   "t": 24.183,
+   "d": 0.25,
+   "x": 585,
+   "y": 1701,
+   "pts": [
+    [
+     585,
+     1701
+    ],
+    [
+     542,
+     1765
+    ]
+   ],
+   "L": 77,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.925,
+   "da": 0.042
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "o feed\n*esconderia*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "obj3d",
+   "t": 0.1,
+   "x": 370,
+   "y": 932,
+   "src": "celular",
+   "w": 260,
+   "h": 208,
+   "glb": "330fa02c44c97b.glb"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.5,
+   "x": 830,
+   "y": 692,
+   "txt": "FORA DO FEED",
+   "tam": 50,
+   "rot": -8
+  },
+  {
+   "tipo": "traco",
+   "t": 0.7,
+   "x": 860,
+   "y": 952,
+   "src": "mao",
+   "w": 230,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 1.2,
+   "x": 630,
+   "y": 1322,
+   "src": "207_confuso_chefe_encarando",
+   "w": 300,
+   "gw": 240,
+   "gh": 172,
+   "prop": 1.3953,
+   "n": 15,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "quem é esse?",
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 1.5,
+   "x": 370,
+   "y": 1112,
+   "pts": [
+    [
+     370,
+     1112
+    ],
+    [
+     440,
+     1252
+    ],
+    [
+     470,
+     1292
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 2.4833,
+   "x": 1650,
+   "y": 432,
+   "txt": "quem *parou*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 2.7833,
+   "x": 1480,
+   "y": 902,
+   "src": "samaritano.jpg",
+   "w": 400,
+   "prop": 0.71,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.994,
+   "x": 1950,
+   "y": 652,
+   "txt": "sacerdote",
+   "tam": 44,
+   "risca": 6.072
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 6.45,
+   "x": 1950,
+   "y": 772,
+   "txt": "levita",
+   "tam": 44,
+   "risca": 7.05
+  },
+  {
+   "tipo": "carimbo",
+   "t": 8.314,
+   "x": 1880,
+   "y": 932,
+   "txt": "O SAMARITANO ✓",
+   "tam": 46,
+   "rot": -6
+  },
+  {
+   "tipo": "traco",
+   "t": 3.454,
+   "x": 1980,
+   "y": 1192,
+   "src": "pessoa",
+   "w": 200,
+   "lw": 3
+  },
+  {
+   "tipo": "gif",
+   "t": 5.672,
+   "x": 1380,
+   "y": 1382,
+   "src": "216_vergonha_boneco_ninja_azul",
+   "w": 240,
+   "gw": 361,
+   "gh": 380,
+   "prop": 0.95,
+   "n": 13,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "passa reto"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 9.882,
+   "x": 1860,
+   "y": 1432,
+   "txt": "o estranho desprezado",
+   "tam": 36
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.482,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Lucas 10:30-37 · Bíblia (Almeida)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 11.05,
+   "x": 2710,
+   "y": 432,
+   "txt": "o feed *de hoje*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 11.35,
+   "x": 2630,
+   "y": 662,
+   "src": "p_bolha.jpg",
+   "w": 640,
+   "prop": 3.3333,
+   "rot": 1,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 11.968,
+   "x": 2470,
+   "y": 1132,
+   "txt": "50%",
+   "centro": true,
+   "tam": 140,
+   "cor": "vermelho",
+   "circ": 14.544
+  },
+  {
+   "tipo": "traco",
+   "t": 14.122,
+   "x": 2990,
+   "y": 1132,
+   "src": "multidao",
+   "w": 260,
+   "lw": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.544,
+   "x": 2910,
+   "y": 1352,
+   "txt": "PENSA IGUAL",
+   "tam": 50,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 14.844,
+   "x": 2710,
+   "y": 1552,
+   "txt": "Meta + revista Nature, jul/2023 (usuários dos EUA)",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 15.183300000000001,
+   "x": 2710,
+   "y": 1577,
+   "txt": "com *pressa*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 15.4833,
+   "x": 2830,
+   "y": 1887,
+   "src": "pressa.jpg",
+   "w": 520,
+   "prop": 1.5089,
+   "rot": -1,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 15.275,
+   "x": 2410,
+   "y": 1837,
+   "w": 380,
+   "titulo": "Princeton, 1973",
+   "linhas": [
+    "estudantes de teologia",
+    "homem caído no caminho"
+   ],
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 17.822,
+   "x": 2480,
+   "y": 2287,
+   "txt": "10%",
+   "centro": true,
+   "tam": 140,
+   "cor": "vermelho",
+   "circ": 18.558
+  },
+  {
+   "tipo": "texto",
+   "t": 20.678,
+   "x": 2940,
+   "y": 2287,
+   "txt": "63%",
+   "centro": true,
+   "tam": 110,
+   "cor": "azul"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.922,
+   "x": 2480,
+   "y": 2497,
+   "txt": "com pressa",
+   "tam": 38
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 20.778,
+   "x": 2940,
+   "y": 2437,
+   "txt": "sem pressa",
+   "tam": 38
+  },
+  {
+   "tipo": "traco",
+   "t": 17.075,
+   "x": 3110,
+   "y": 1717,
+   "src": "relogio",
+   "w": 150,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 21.342,
+   "x": 2710,
+   "y": 2697,
+   "txt": "Darley e Batson, Universidade de Princeton, 1973",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 21.7166,
+   "x": 1650,
+   "y": 1577,
+   "txt": "pressa *perfeita*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 21.9666,
+   "x": 1470,
+   "y": 2057,
+   "src": "rolagem.jpg",
+   "w": 330,
+   "prop": 0.6045,
+   "rot": 2,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 21.719,
+   "x": 1970,
+   "y": 1937,
+   "src": "celular",
+   "w": 200,
+   "lw": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 22.052,
+   "x": 1810,
+   "y": 2417,
+   "txt": "ROLA, ROLA, ROLA",
+   "tam": 46,
+   "rot": -5
+  },
+  {
+   "tipo": "texto",
+   "t": 24.083299999999998,
+   "x": 590,
+   "y": 1577,
+   "txt": "fora *do feed*",
+   "centro": true,
+   "tam": 100,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 24.333299999999998,
+   "x": 370,
+   "y": 1937,
+   "src": "ovelha",
+   "w": 320,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.348,
+   "x": 830,
+   "y": 1857,
+   "txt": "seu feed",
+   "tam": 44,
+   "risca": 25.838
+  },
+  {
+   "tipo": "carimbo",
+   "t": 24.075,
+   "x": 810,
+   "y": 2077,
+   "txt": "SEU PRÓXIMO",
+   "tam": 54,
+   "rot": -6
+  },
+  {
+   "tipo": "traco",
+   "t": 25.838,
+   "x": 850,
+   "y": 2397,
+   "src": "coracao_chip",
+   "w": 220,
+   "lw": 3
+  },
+  {
+   "tipo": "texto",
+   "t": 26.567,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "quando você *parou*?",
+   "centro": true,
+   "tam": 130,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "O algoritmo jamais te mostraria o bom samaritano.",
+   "blocos": [],
+   "duracao": 2.4333
+  },
+  {
+   "fala": "Na parábola, um homem é assaltado e largado na estrada. O sacerdote passa reto. O levita passa reto. Quem para é o samaritano, o estranho que todo mundo desprezava.",
+   "blocos": [],
+   "duracao": 8.5667
+  },
+  {
+   "fala": "Num estudo da Meta, metade do que as pessoas viam no Facebook vinha de quem já pensa igual.",
+   "blocos": [],
+   "duracao": 4.1333
+  },
+  {
+   "fala": "E em Princeton, estudantes de teologia com pressa: só dez por cento pararam para ajudar um homem caído. Sem pressa, sessenta e três.",
+   "blocos": [],
+   "duracao": 6.5333
+  },
+  {
+   "fala": "A rolagem infinita é a pressa perfeita.",
+   "blocos": [],
+   "duracao": 2.3667
+  },
+  {
+   "fala": "Seu próximo não está no seu feed. Está fora dele.",
+   "blocos": [],
+   "duracao": 2.6333
+  },
+  {
+   "fala": "Quando foi a última vez que você parou?",
+   "blocos": [],
+   "duracao": 1.8667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.6667
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.25,
+   "arq": "pop.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0.58,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 1.4,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.16,
+   "dur": 0.6
+  },
+  {
+   "t": 0.5,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 3.003,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 5.214,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 6.67,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 8.394,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 5.872,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 10.102,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 10.702,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 8.414,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 11.57,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 14.624,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 15.064,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 15.703,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 18.142,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.998,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 21.562,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 17.922,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 22.187,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 22.132,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 23.355,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 25.568,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 24.155,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 25.938,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 26.567,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 27.367,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 28.61,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.6,
+ "capa_ms": 29666
+}

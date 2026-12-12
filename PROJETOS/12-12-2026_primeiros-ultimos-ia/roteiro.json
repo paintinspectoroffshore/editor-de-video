@@ -1,0 +1,1648 @@
+{
+ "titulo": "Os primeiros serão os últimos",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 40.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.32,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.2
+ },
+ "pronuncia": {},
+ "destaques": [
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3250
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.013,
+   "x": 500,
+   "y": 852,
+   "z": 1.06,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 4.55,
+   "x": 700,
+   "y": 1052,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 3.45,
+   "d": 0.637,
+   "x": 1120,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 4.322,
+   "d": 1.105,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": 6.345,
+   "d": 2.86,
+   "x": 1650,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 8.583,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 9.456,
+   "d": 1.105,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 11.299,
+   "d": 2.86,
+   "x": 2710,
+   "y": 1082,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 12.217,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 13.09,
+   "d": 1.105,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 14.531,
+   "d": 5.46,
+   "x": 2710,
+   "y": 2247,
+   "z": 1.08,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 19.45,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 20.323,
+   "d": 1.105,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 21.98,
+   "d": 3.12,
+   "x": 1650,
+   "y": 2227,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 26.283,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 27.155,
+   "d": 3.12,
+   "x": 590,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 30.791,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 1705.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 33.044,
+   "d": 4.5,
+   "x": 1650.0,
+   "y": 1665.0,
+   "z": 0.417,
+   "r": 0,
+   "i": 0,
+   "e": "lin"
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 177,
+   "y": 617,
+   "pts": [
+    [
+     177,
+     617
+    ],
+    [
+     168,
+     772
+    ]
+   ],
+   "L": 155,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 31.691,
+   "da": 0.071
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.25,
+   "d": 1.0,
+   "x": 612,
+   "y": 1132,
+   "pts": [
+    [
+     612,
+     1132
+    ],
+    [
+     675,
+     1228
+    ]
+   ],
+   "L": 115,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 31.762,
+   "da": 0.053
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.2,
+   "d": 1.5,
+   "x": 977,
+   "y": 1395,
+   "pts": [
+    [
+     977,
+     1395
+    ],
+    [
+     1457,
+     1395
+    ],
+    [
+     1689,
+     1394
+    ],
+    [
+     1832,
+     1392
+    ],
+    [
+     1940,
+     1389
+    ],
+    [
+     2013,
+     1386
+    ],
+    [
+     2069,
+     1381
+    ],
+    [
+     2107,
+     1375
+    ],
+    [
+     2128,
+     1369
+    ],
+    [
+     2132,
+     1361
+    ],
+    [
+     2137,
+     1342
+    ],
+    [
+     2142,
+     1312
+    ],
+    [
+     2149,
+     1271
+    ],
+    [
+     2156,
+     1219
+    ],
+    [
+     2165,
+     1155
+    ],
+    [
+     2174,
+     1080
+    ],
+    [
+     2184,
+     994
+    ],
+    [
+     2196,
+     896
+    ],
+    [
+     2205,
+     810
+    ],
+    [
+     2214,
+     736
+    ],
+    [
+     2221,
+     674
+    ],
+    [
+     2227,
+     623
+    ],
+    [
+     2231,
+     585
+    ],
+    [
+     2234,
+     557
+    ],
+    [
+     2235,
+     542
+    ],
+    [
+     2235,
+     538
+    ],
+    [
+     2235,
+     534
+    ],
+    [
+     2234,
+     531
+    ],
+    [
+     2232,
+     527
+    ],
+    [
+     2230,
+     523
+    ],
+    [
+     2228,
+     519
+    ],
+    [
+     2225,
+     516
+    ],
+    [
+     2222,
+     512
+    ],
+    [
+     2218,
+     508
+    ],
+    [
+     2214,
+     505
+    ],
+    [
+     2209,
+     502
+    ],
+    [
+     2203,
+     500
+    ],
+    [
+     2196,
+     498
+    ],
+    [
+     2188,
+     496
+    ],
+    [
+     2178,
+     495
+    ],
+    [
+     2162,
+     495
+    ],
+    [
+     2131,
+     495
+    ]
+   ],
+   "L": 2137,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 31.815,
+   "da": 0.981
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.75,
+   "d": 0.25,
+   "x": 1169,
+   "y": 520,
+   "pts": [
+    [
+     1169,
+     520
+    ],
+    [
+     1150,
+     599
+    ]
+   ],
+   "L": 81,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 32.796,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 7.333,
+   "d": 1.5,
+   "x": 1150,
+   "y": 599,
+   "pts": [
+    [
+     1150,
+     599
+    ],
+    [
+     1127,
+     580
+    ],
+    [
+     1116,
+     571
+    ],
+    [
+     1109,
+     563
+    ],
+    [
+     1104,
+     556
+    ],
+    [
+     1100,
+     550
+    ],
+    [
+     1098,
+     543
+    ],
+    [
+     1096,
+     536
+    ],
+    [
+     1095,
+     529
+    ],
+    [
+     1095,
+     521
+    ],
+    [
+     1095,
+     513
+    ],
+    [
+     1096,
+     505
+    ],
+    [
+     1098,
+     496
+    ],
+    [
+     1100,
+     487
+    ],
+    [
+     1102,
+     477
+    ],
+    [
+     1105,
+     466
+    ],
+    [
+     1108,
+     456
+    ],
+    [
+     1112,
+     444
+    ],
+    [
+     1116,
+     434
+    ],
+    [
+     1119,
+     425
+    ],
+    [
+     1123,
+     416
+    ],
+    [
+     1127,
+     409
+    ],
+    [
+     1131,
+     402
+    ],
+    [
+     1134,
+     397
+    ],
+    [
+     1138,
+     392
+    ],
+    [
+     1142,
+     388
+    ],
+    [
+     1163,
+     385
+    ],
+    [
+     1203,
+     382
+    ],
+    [
+     1260,
+     380
+    ],
+    [
+     1335,
+     378
+    ],
+    [
+     1428,
+     376
+    ],
+    [
+     1538,
+     375
+    ],
+    [
+     1667,
+     375
+    ],
+    [
+     1813,
+     375
+    ],
+    [
+     1942,
+     376
+    ],
+    [
+     2054,
+     377
+    ],
+    [
+     2149,
+     379
+    ],
+    [
+     2226,
+     382
+    ],
+    [
+     2287,
+     386
+    ],
+    [
+     2332,
+     392
+    ],
+    [
+     2364,
+     401
+    ],
+    [
+     2393,
+     420
+    ]
+   ],
+   "L": 1519,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 32.833,
+   "da": 0.697
+  },
+  {
+   "tipo": "trilho",
+   "t": 8.883,
+   "d": 0.25,
+   "x": 2715,
+   "y": 552,
+   "pts": [
+    [
+     2715,
+     552
+    ],
+    [
+     2692,
+     630
+    ]
+   ],
+   "L": 81,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 33.531,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.467,
+   "d": 1.0,
+   "x": 2288,
+   "y": 914,
+   "pts": [
+    [
+     2288,
+     914
+    ],
+    [
+     2265,
+     1565
+    ]
+   ],
+   "L": 651,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 33.568,
+   "da": 0.299
+  },
+  {
+   "tipo": "trilho",
+   "t": 18.7,
+   "d": 1.0,
+   "x": 2240,
+   "y": 1575,
+   "pts": [
+    [
+     2240,
+     1575
+    ],
+    [
+     2213,
+     1575
+    ],
+    [
+     2198,
+     1575
+    ],
+    [
+     2186,
+     1575
+    ],
+    [
+     2175,
+     1575
+    ],
+    [
+     2165,
+     1575
+    ],
+    [
+     2152,
+     1575
+    ],
+    [
+     2136,
+     1575
+    ],
+    [
+     2114,
+     1575
+    ],
+    [
+     2069,
+     1575
+    ]
+   ],
+   "L": 171,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 33.867,
+   "da": 0.079
+  },
+  {
+   "tipo": "trilho",
+   "t": 19.75,
+   "d": 0.25,
+   "x": 1845,
+   "y": 1697,
+   "pts": [
+    [
+     1845,
+     1697
+    ],
+    [
+     1819,
+     1725
+    ]
+   ],
+   "L": 38,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 33.945,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 21.13,
+   "d": 1.0,
+   "x": 1635,
+   "y": 2070,
+   "pts": [
+    [
+     1635,
+     2070
+    ],
+    [
+     1607,
+     2115
+    ]
+   ],
+   "L": 53,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 33.963,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 25.533,
+   "d": 1.0,
+   "x": 1233,
+   "y": 2115,
+   "pts": [
+    [
+     1233,
+     2115
+    ],
+    [
+     1213,
+     2115
+    ],
+    [
+     1203,
+     2115
+    ],
+    [
+     1196,
+     2114
+    ],
+    [
+     1190,
+     2112
+    ],
+    [
+     1185,
+     2110
+    ],
+    [
+     1180,
+     2108
+    ],
+    [
+     1176,
+     2105
+    ],
+    [
+     1172,
+     2102
+    ],
+    [
+     1168,
+     2098
+    ],
+    [
+     1163,
+     2088
+    ],
+    [
+     1157,
+     2072
+    ],
+    [
+     1150,
+     2049
+    ],
+    [
+     1141,
+     2020
+    ],
+    [
+     1130,
+     1979
+    ],
+    [
+     1115,
+     1924
+    ],
+    [
+     1093,
+     1836
+    ],
+    [
+     1048,
+     1654
+    ]
+   ],
+   "L": 535,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 33.987,
+   "da": 0.246
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.583,
+   "d": 0.25,
+   "x": 165,
+   "y": 1654,
+   "pts": [
+    [
+     165,
+     1654
+    ],
+    [
+     168,
+     1781
+    ]
+   ],
+   "L": 127,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 34.233,
+   "da": 0.058
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 417,
+   "txt": "a IA cumpriu\n*uma frase de Jesus*",
+   "centro": true,
+   "tam": 84,
+   "tema": true
+  },
+  {
+   "tipo": "obj3d",
+   "t": 0.1,
+   "x": 390,
+   "y": 952,
+   "src": "robo",
+   "w": 420,
+   "h": 336,
+   "tema": true,
+   "glb": "5c31639ae832d0.glb"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.5,
+   "x": 840,
+   "y": 712,
+   "txt": "INESPERADO",
+   "tam": 52,
+   "rot": -8
+  },
+  {
+   "tipo": "traco",
+   "t": 0.8,
+   "x": 890,
+   "y": 1002,
+   "src": "pergaminho",
+   "w": 230,
+   "lw": 3
+  },
+  {
+   "tipo": "gif",
+   "t": 1.2,
+   "x": 820,
+   "y": 1322,
+   "src": "018_reacao_mulher_surpresa",
+   "w": 290,
+   "gw": 380,
+   "gh": 214,
+   "prop": 1.7757,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "Jesus e IA?",
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 1.6,
+   "x": 550,
+   "y": 1192,
+   "pts": [
+    [
+     550,
+     1192
+    ],
+    [
+     620,
+     1282
+    ],
+    [
+     670,
+     1312
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 3.65,
+   "x": 1650,
+   "y": 432,
+   "txt": "os primeiros *serão últimos*",
+   "centro": true,
+   "tam": 68,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 3.95,
+   "x": 1480,
+   "y": 842,
+   "src": "vinha.jpg",
+   "w": 600,
+   "prop": 1.3564,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 4.167,
+   "x": 1950,
+   "y": 592,
+   "txt": "MATEUS 20:16",
+   "tam": 42,
+   "rot": 8
+  },
+  {
+   "tipo": "traco",
+   "t": 5.048,
+   "x": 1970,
+   "y": 1222,
+   "src": "cacho_uva",
+   "w": 230,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 5.573,
+   "x": 1460,
+   "y": 1292,
+   "txt": "último → 1º a receber",
+   "tam": 38
+  },
+  {
+   "tipo": "linha",
+   "t": 6.545,
+   "x": 1590,
+   "y": 1352,
+   "pts": [
+    [
+     1590,
+     1352
+    ],
+    [
+     1730,
+     1412
+    ],
+    [
+     1850,
+     1422
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 7.991,
+   "x": 1650,
+   "y": 1552,
+   "txt": "Mateus 20:1-16 · Bíblia (Almeida Revista e Atualizada)",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 8.7833,
+   "x": 2710,
+   "y": 432,
+   "txt": "a fila *virou*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 9.0833,
+   "x": 2490,
+   "y": 772,
+   "src": "065_robo_filme_robos_marchando",
+   "w": 380,
+   "gw": 380,
+   "gh": 260,
+   "prop": 1.4615,
+   "n": 23,
+   "cols": 4,
+   "fps": 12,
+   "alfa": false,
+   "base": "vem pelo braçal?",
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.775,
+   "x": 2930,
+   "y": 732,
+   "txt": "1º: trabalho braçal",
+   "tam": 40,
+   "risca": 12.114
+  },
+  {
+   "tipo": "traco",
+   "t": 9.542,
+   "x": 2970,
+   "y": 972,
+   "src": "escada",
+   "w": 260,
+   "lw": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 11.914,
+   "x": 2650,
+   "y": 1252,
+   "txt": "A FILA VIROU",
+   "tam": 66,
+   "rot": -5
+  },
+  {
+   "tipo": "linha",
+   "t": 12.214,
+   "x": 2970,
+   "y": 1122,
+   "pts": [
+    [
+     2970,
+     1122
+    ],
+    [
+     2890,
+     1192
+    ],
+    [
+     2830,
+     1212
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 12.4166,
+   "x": 2710,
+   "y": 1577,
+   "txt": "salário alto = *mais exposto*",
+   "centro": true,
+   "tam": 64,
+   "tema": true
+  },
+  {
+   "tipo": "cartao",
+   "t": 12.7166,
+   "x": 2670,
+   "y": 1837,
+   "w": 620,
+   "titulo": "estudo da OpenAI",
+   "linhas": [
+    "com a Univ. da Pensilvânia",
+    "março de 2023",
+    "maior salário → mais exposição"
+   ],
+   "tam": 30,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 15.54,
+   "x": 2750,
+   "y": 2117,
+   "txt": "SALÁRIO ↑  RISCO ↑",
+   "tam": 46,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 17.15,
+   "x": 2460,
+   "y": 2257,
+   "txt": "matemático",
+   "tam": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 17.35,
+   "x": 2460,
+   "y": 2327,
+   "txt": "100%",
+   "centro": true,
+   "tam": 130,
+   "cor": "vermelho",
+   "circ": 18.1
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 18.431,
+   "x": 2960,
+   "y": 2257,
+   "txt": "encanador",
+   "tam": 40
+  },
+  {
+   "tipo": "texto",
+   "t": 18.987,
+   "x": 2960,
+   "y": 2327,
+   "txt": "0%",
+   "centro": true,
+   "tam": 130,
+   "cor": "azul",
+   "circ": 19.337
+  },
+  {
+   "tipo": "traco",
+   "t": 14.531,
+   "x": 3110,
+   "y": 1917,
+   "src": "calculadora",
+   "w": 170,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.387,
+   "x": 2710,
+   "y": 2697,
+   "txt": "\"GPTs are GPTs\" · OpenAI e Univ. da Pensilvânia, 2023",
+   "tam": 24
+  },
+  {
+   "tipo": "texto",
+   "t": 19.6499,
+   "x": 1650,
+   "y": 1577,
+   "txt": "no Brasil *também*",
+   "centro": true,
+   "tam": 96,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 19.9499,
+   "x": 1510,
+   "y": 1867,
+   "src": "p_espm.jpg",
+   "w": 560,
+   "prop": 1.5484,
+   "rot": -1,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 22.08,
+   "x": 1420,
+   "y": 2297,
+   "src": "hinton.jpg",
+   "w": 330,
+   "prop": 0.9963,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.38,
+   "x": 1420,
+   "y": 2517,
+   "txt": "Geoffrey Hinton",
+   "tam": 32
+  },
+  {
+   "tipo": "impresso",
+   "t": 25.026,
+   "x": 1890,
+   "y": 2247,
+   "src": "encanador.jpg",
+   "w": 290,
+   "prop": 0.75,
+   "rot": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 25.792,
+   "x": 1880,
+   "y": 2527,
+   "txt": "VIRE ENCANADOR",
+   "tam": 44,
+   "rot": -6
+  },
+  {
+   "tipo": "traco",
+   "t": 22.898,
+   "x": 2050,
+   "y": 2017,
+   "src": "fone",
+   "w": 170,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.992,
+   "x": 1650,
+   "y": 2697,
+   "txt": "ESPM/PRISMA com PNAD 2025 · Hinton, Diary of a CEO, jun/2025",
+   "tam": 22
+  },
+  {
+   "tipo": "texto",
+   "t": 26.4832,
+   "x": 590,
+   "y": 1577,
+   "txt": "quem se achava *insubstituível*",
+   "centro": true,
+   "tam": 58,
+   "tema": true
+  },
+  {
+   "tipo": "obj3d",
+   "t": 26.7832,
+   "x": 360,
+   "y": 1937,
+   "src": "maleta",
+   "w": 360,
+   "h": 288,
+   "tema": true,
+   "glb": "21f23ae33aed41.glb"
+  },
+  {
+   "tipo": "traco",
+   "t": 28.172,
+   "x": 850,
+   "y": 1877,
+   "src": "mao",
+   "w": 230,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 30.03,
+   "x": 370,
+   "y": 2257,
+   "txt": "insubstituível",
+   "tam": 56,
+   "risca": 30.48
+  },
+  {
+   "tipo": "gif",
+   "t": 27.091,
+   "x": 830,
+   "y": 2337,
+   "src": "201_confuso_homem_esfregando_o_rosto",
+   "w": 300,
+   "gw": 220,
+   "gh": 220,
+   "prop": 1.0,
+   "n": 35,
+   "cols": 6,
+   "fps": 12,
+   "alfa": false,
+   "base": "eu e meu MBA"
+  },
+  {
+   "tipo": "texto",
+   "t": 30.891000000000002,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "começo ou *fim da fila*?",
+   "centro": true,
+   "tam": 140,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "A inteligência artificial está cumprindo uma frase de Jesus que ninguém esperava.",
+   "blocos": [],
+   "duracao": 3.6
+  },
+  {
+   "fala": "Na parábola da vinha, quem chegou por último recebeu primeiro. E ele fecha: os primeiros serão últimos.",
+   "blocos": [],
+   "duracao": 5.1333
+  },
+  {
+   "fala": "Sempre se achou que a máquina ia tirar primeiro o trabalho braçal. Só que a fila virou.",
+   "blocos": [],
+   "duracao": 3.6333
+  },
+  {
+   "fala": "Um estudo da OpenAI mostrou: quanto maior o salário, maior a exposição à inteligência artificial. Matemático, cem por cento. Encanador, zero.",
+   "blocos": [],
+   "duracao": 7.2333
+  },
+  {
+   "fala": "No Brasil, a ESPM viu o mesmo. E Geoffrey Hinton, um dos pais da inteligência artificial, resumiu: a boa aposta é ser encanador.",
+   "blocos": [],
+   "duracao": 6.8333
+  },
+  {
+   "fala": "A máquina não vira a mesa de quem trabalha com as mãos. Vira a de quem se achava insubstituível.",
+   "blocos": [],
+   "duracao": 4.5667
+  },
+  {
+   "fala": "E você, tá no começo ou no fim dessa fila?",
+   "blocos": [],
+   "duracao": 2.2667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.6333
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.25,
+   "arq": "pop.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 0.58,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 1.4,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.16,
+   "dur": 0.6
+  },
+  {
+   "t": 0.5,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 4.17,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 4.247,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 5.793,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 8.211,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 9.283,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 10.995,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.994,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 11.914,
+   "arq": "earshot/impact.wav",
+   "vol": 0.13,
+   "dur": 0.5
+  },
+  {
+   "t": 15.62,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 15.59,
+   "arq": "earshot/impact.wav",
+   "vol": 0.11,
+   "dur": 0.5
+  },
+  {
+   "t": 17.37,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 18.651,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.607,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 20.17,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 22.3,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 22.6,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 25.246,
+   "arq": "click.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 25.872,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 26.212,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 25.792,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 26.933,
+   "arq": "pop.wav",
+   "vol": 0.1,
+   "dur": 1.5
+  },
+  {
+   "t": 30.25,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 27.291,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 30.43,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12,
+   "dur": 0.5
+  },
+  {
+   "t": 30.891,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 31.691,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 33.344,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.6,
+ "capa_ms": 33991
+}

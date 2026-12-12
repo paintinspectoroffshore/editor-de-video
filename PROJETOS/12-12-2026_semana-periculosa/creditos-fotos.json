@@ -1,0 +1,44 @@
+{
+ "cao_volante": {
+  "titulo": "Merry Christmas!",
+  "autor": "Dusty J",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/55608722@N06/15986992295"
+ },
+ "cao_volante2": {
+  "titulo": "Doggle wearing white boxer.",
+  "autor": "MythicSeabass",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/36875575@N00/6022963919"
+ },
+ "coruja": {
+  "titulo": "°v°",
+  "autor": "Hamed Saber",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/44124425616@N01/638364413"
+ },
+ "energetico": {
+  "titulo": "HELL energy drinks.jpg",
+  "autor": "Oto Zapletal",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:HELL_energy_drinks.jpg"
+ },
+ "foguete2": {
+  "titulo": "Apollo 11 Launch2.jpg",
+  "autor": "NASA; restored by Michel Vuijlsteke",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch2.jpg"
+ },
+ "patrao": {
+  "titulo": "Dog wearing suit.jpg",
+  "autor": "Tom jay ere at English Wikipedia",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dog_wearing_suit.jpg"
+ },
+ "foguete": {
+  "titulo": "Kepler mission Delta II liftoff.jpg",
+  "autor": "NASA/Regina Mitchell-Ryall, Tom Farrar",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kepler_mission_Delta_II_liftoff.jpg"
+ }
+}

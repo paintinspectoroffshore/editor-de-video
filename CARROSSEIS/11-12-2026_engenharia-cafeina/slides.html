@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;margin:0 0 20px;
+ background:#f6f0e1;background-image:radial-gradient(#d9cfb5 2px,transparent 2.5px);background-size:44px 44px;
+ font-family:'Patrick Hand','Caveat',cursive;color:#161616}
+svg.rough{filter:url(#rough)}
+.abs{position:absolute}
+.mk{background:linear-gradient(transparent 55%,#ffe14d 55%,#ffe14d 92%,transparent 92%);padding:0 6px}
+.mkr{background:linear-gradient(transparent 55%,#ff9aa2 55%,#ff9aa2 92%,transparent 92%);padding:0 6px}
+.top{position:absolute;top:44px;left:56px;right:56px;display:flex;justify-content:space-between;font-family:'Caveat';font-size:38px;font-weight:700}
+.foot{position:absolute;bottom:40px;left:56px;right:56px;display:flex;justify-content:space-between;font-size:28px;color:#555}
+.h1{font-family:'Caveat';font-weight:700;line-height:1.02;text-align:center}
+.leaf{position:absolute;width:420px;text-align:left;font-size:42px;line-height:1.1}
+.leaf b{font-family:'Caveat';font-size:50px;display:block;line-height:1}
+.leaf small{font-size:30px;color:#444;display:block;margin-top:6px}
+.node{position:absolute;border:7px solid #161616;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-family:'Caveat';font-weight:700}
+.ico{position:absolute;width:90px;height:90px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+<symbol id="cup" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 38h54v22a20 20 0 0 1-20 20H38a20 20 0 0 1-20-20z"/><path d="M72 46h8a9 9 0 0 1 0 18h-10"/><path d="M34 12c-5 6 5 9 0 16M50 12c-5 6 5 9 0 16"/></g></symbol>
+<symbol id="brain" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 20c-6-10-24-6-24 8-10 2-12 16-4 22-4 12 8 22 18 18 2 6 10 8 10 2z"/><path d="M50 20c6-10 24-6 24 8 10 2 12 16 4 22 4 12-8 22-18 18-2 6-10 8-10 2z"/><path d="M50 22v56"/></g></symbol>
+<symbol id="clock" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round"><circle cx="50" cy="52" r="34"/><path d="M50 52V30M50 52l16 10M40 12h20"/></g></symbol>
+<symbol id="moon" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M66 16a36 36 0 1 0 22 52A32 32 0 0 1 66 16z"/><path d="M22 20l0 12M16 26h12"/></g></symbol>
+<symbol id="lock" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 20h56l-4 14H26z"/><path d="M34 34l-4 46h40l-4-46"/><path d="M42 50v18M58 50v18"/></g></symbol>
+<symbol id="flask" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 12h20M44 12v24L22 76a8 8 0 0 0 7 12h42a8 8 0 0 0 7-12L56 36V12"/><path d="M32 62h36"/></g></symbol>
+<symbol id="hourg" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M26 12h48M26 88h48M30 12c0 24 40 24 40 38S30 64 30 88M70 12c0 24-40 24-40 38"/></g></symbol>
+<symbol id="plug" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 14v22M30 36h40v20a20 20 0 0 1-40 0zM38 14v14M62 14v14M50 76v12"/></g></symbol>
+<symbol id="heart" viewBox="0 0 100 100"><g fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 84C14 58 18 26 38 26c8 0 12 5 12 10 0-5 4-10 12-10 20 0 24 32-12 58z"/></g></symbol>
+</defs></svg>
+
+<!-- ============ SLIDE 1: GANCHO ============ -->
+<section class="slide" id="s1">
+ <div class="top"><span>@well.free</span><span>1/5</span></div>
+ <svg class="rough abs" width="1080" height="1350" style="left:0;top:0" fill="none" stroke="#161616" stroke-width="6" stroke-linecap="round">
+  <path d="M540 640 C 400 560 300 520 190 470"/><path d="M540 640 C 680 560 780 520 890 470"/><path d="M540 770 C 450 880 330 930 200 980"/><path d="M540 770 C 640 880 760 930 880 980"/>
+  <path d="M170 1150h740" stroke-width="5" stroke-dasharray="2 18"/>
+ </svg>
+ <div class="h1 abs" style="top:120px;left:60px;right:60px;font-size:104px">A cafeína não dá <span class="mk">energia.</span></div>
+ <div class="h1 abs" style="top:330px;left:60px;right:60px;font-size:84px;color:#c0272d">Ela esconde o seu sono.</div>
+ <div class="node" style="left:360px;top:600px;width:360px;height:250px;font-size:58px"><svg style="width:110px;height:110px"><use href="#cup"/></svg>CAFEÍNA</div>
+ <div class="abs" style="left:70px;top:420px;font-size:44px;width:240px;text-align:center"><svg class="ico" style="position:static"><use href="#brain"/></svg><br>cérebro</div>
+ <div class="abs" style="left:780px;top:420px;font-size:44px;width:240px;text-align:center"><svg class="ico" style="position:static"><use href="#clock"/></svg><br>tempo</div>
+ <div class="abs" style="left:70px;top:940px;font-size:44px;width:260px;text-align:center"><svg class="ico" style="position:static"><use href="#flask"/></svg><br>dose</div>
+ <div class="abs" style="left:760px;top:940px;font-size:44px;width:260px;text-align:center"><svg class="ico" style="position:static"><use href="#moon"/></svg><br>sono</div>
+ <div class="h1 abs" style="top:1180px;left:60px;right:60px;font-size:74px">tudo o que importa em <span class="mkr">1 mapa</span></div>
+ <div class="foot"><span></span><span>ARRASTA →</span></div>
+</section>
+
+<!-- ============ SLIDE 2: GALHO CÉREBRO ============ -->
+<section class="slide" id="s2">
+ <div class="top"><span>@well.free</span><span>2/5</span></div>
+ <svg class="rough abs" width="1080" height="1350" style="left:0;top:0" fill="none" stroke="#161616" stroke-width="6" stroke-linecap="round">
+  <path d="M540 330 C 540 380 330 400 300 480"/><path d="M540 330 C 540 440 540 520 540 620"/><path d="M540 330 C 540 380 780 400 800 480"/>
+ </svg>
+ <div class="node" style="left:350px;top:150px;width:380px;height:200px;font-size:58px"><svg style="width:90px;height:90px"><use href="#brain"/></svg>CÉREBRO</div>
+ <div class="leaf" style="left:70px;top:480px;width:430px"><svg class="ico"><use href="#moon"/></svg><div style="margin-left:105px"><b class="mk">Adenosina</b><small>a molécula do cansaço: sobe o dia todo</small></div></div>
+ <div class="leaf" style="left:330px;top:760px;width:560px"><svg class="ico"><use href="#plug"/></svg><div style="margin-left:105px"><b class="mk">Encaixe falso</b><small>a cafeína tem formato parecido e ocupa o lugar dela</small></div></div>
+ <div class="leaf" style="left:570px;top:480px;width:450px"><svg class="ico"><use href="#lock"/></svg><div style="margin-left:105px"><b class="mkr">Sono escondido</b><small>não some: só deixa de ser sentido</small></div></div>
+ <div class="h1 abs" style="top:1090px;left:70px;right:70px;font-size:62px">Cansaço bloqueado <span class="mkr">não é</span> cansaço resolvido.</div>
+ <div class="foot"><span></span><span>ARRASTA →</span></div>
+</section>
+
+<!-- ============ SLIDE 3: GALHO TEMPO E DOSE ============ -->
+<section class="slide" id="s3">
+ <div class="top"><span>@well.free</span><span>3/5</span></div>
+ <svg class="rough abs" width="1080" height="1350" style="left:0;top:0" fill="none" stroke="#161616" stroke-width="6" stroke-linecap="round">
+  <path d="M540 330 C 540 380 330 400 300 480"/><path d="M540 330 C 540 440 540 520 540 620"/><path d="M540 330 C 540 380 780 400 800 480"/>
+ </svg>
+ <div class="node" style="left:310px;top:150px;width:460px;height:200px;font-size:52px"><svg style="width:80px;height:80px"><use href="#hourg"/></svg>TEMPO &amp; DOSE</div>
+ <div class="leaf" style="left:70px;top:480px;width:430px"><svg class="ico"><use href="#flask"/></svg><div style="margin-left:105px"><b class="mk">400 mg por dia</b><small>teto para adulto saudável, cerca de 4 xícaras de café</small></div></div>
+ <div class="leaf" style="left:570px;top:480px;width:450px"><svg class="ico"><use href="#clock"/></svg><div style="margin-left:105px"><b class="mk">Fica horas</b><small>metade ainda circula no corpo bem depois do café</small></div></div>
+ <div class="leaf" style="left:330px;top:760px;width:600px"><svg class="ico"><use href="#moon"/></svg><div style="margin-left:105px"><b class="mkr">6 h antes de dormir</b><small>já bastou para tirar mais de 1 h de sono</small></div></div>
+ <div class="foot" style="bottom:110px;font-size:26px;justify-content:flex-start;gap:10px;left:70px"><span>Fontes: FDA (400 mg) · Drake et al., J Clin Sleep Med, 2013 (6 h)</span></div>
+ <div class="foot"><span></span><span>ARRASTA →</span></div>
+</section>
+
+<!-- ============ SLIDE 4: MAPA INTEIRO ============ -->
+<section class="slide" id="s4">
+ <div class="top"><span>@well.free</span><span>4/5</span></div>
+ <svg class="rough abs" width="1080" height="1350" style="left:0;top:0" fill="none" stroke="#161616" stroke-width="6" stroke-linecap="round">
+  <path d="M540 675 C 440 560 340 460 270 330"/><path d="M540 675 C 440 800 340 900 270 1020"/>
+  <path d="M270 330 C 200 280 150 250 110 230"/><path d="M270 330 C 300 270 340 220 400 190"/><path d="M270 330 C 190 360 150 380 100 400"/>
+  <path d="M270 1020 C 200 1070 150 1090 110 1110"/><path d="M270 1020 C 300 1080 340 1120 400 1150"/><path d="M270 1020 C 190 1000 150 990 100 980"/>
+ </svg>
+ <div class="node" style="left:430px;top:545px;width:300px;height:260px;font-size:60px"><svg style="width:100px;height:100px"><use href="#cup"/></svg>CAFEÍNA</div>
+ <div class="node" style="left:130px;top:250px;width:290px;height:170px;font-size:54px;border-radius:40px"><svg style="width:70px;height:70px"><use href="#brain"/></svg>CÉREBRO</div>
+ <div class="node" style="left:110px;top:940px;width:330px;height:170px;font-size:48px;border-radius:40px"><svg style="width:64px;height:64px"><use href="#hourg"/></svg>TEMPO &amp; DOSE</div>
+ <div class="abs" style="left:20px;top:150px;font-size:42px;width:230px;line-height:1">adenosina</div>
+ <div class="abs" style="left:420px;top:150px;font-size:42px;width:300px;line-height:1">encaixe falso</div>
+ <div class="abs" style="left:20px;top:420px;font-size:42px;width:230px;line-height:1"><span class="mkr">sono escondido</span></div>
+ <div class="abs" style="left:20px;top:870px;font-size:42px;width:230px;line-height:1"><span class="mk">400 mg/dia</span></div>
+ <div class="abs" style="left:420px;top:1160px;font-size:42px;width:300px;line-height:1">fica horas</div>
+ <div class="abs" style="left:20px;top:1130px;font-size:42px;width:230px;line-height:1"><span class="mkr">6 h antes de dormir</span></div>
+ <div class="h1 abs" style="top:610px;left:740px;width:300px;font-size:60px;transform:rotate(-4deg)">o mapa <span class="mk">inteiro</span></div>
+ <div class="abs" style="left:700px;top:1000px;width:340px;font-size:40px;line-height:1.1;transform:rotate(3deg)">Café não cria energia. Ele <span class="mkr">empresta</span> da noite.</div>
+ <div class="foot"><span>Fontes: FDA · Drake et al., 2013</span><span>ARRASTA →</span></div>
+</section>
+
+<!-- ============ SLIDE 5: SALVAR + CTA ============ -->
+<section class="slide" id="s5">
+ <div class="top"><span>@well.free</span><span>5/5</span></div>
+ <div class="h1 abs" style="top:170px;left:60px;right:60px;font-size:112px"><span class="mk">Salva</span> esse mapa</div>
+ <div class="h1 abs" style="top:400px;left:80px;right:80px;font-size:60px;color:#444">pra lembrar dele na hora do próximo café.</div>
+ <svg class="rough abs" width="1080" height="1350" style="left:0;top:0" fill="none" stroke="#161616" stroke-width="6" stroke-linecap="round"><path d="M200 620h680" stroke-dasharray="2 18"/></svg>
+ <div class="abs" style="left:90px;top:680px;width:900px;font-size:58px;line-height:1.2;text-align:center">Meu nome é <span class="mkr">Well Machado</span> e, se você gosta de evoluir e aprender, <span class="mk">me segue</span> porque todo dia tem algo novo por aqui.</div>
+ <div class="node" style="left:320px;top:1060px;width:440px;height:130px;border-radius:70px;font-size:64px">@well.free</div>
+</section>
+</body></html>

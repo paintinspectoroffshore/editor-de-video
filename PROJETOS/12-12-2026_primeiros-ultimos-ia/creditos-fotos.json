@@ -1,0 +1,32 @@
+{
+ "vinha": {
+  "titulo": "Rembrandt - Parable of the Laborers in the Vineyard.jpg",
+  "autor": "Rembrandt",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Parable_of_the_Laborers_in_the_Vineyard.jpg"
+ },
+ "hinton": {
+  "titulo": "Geoffrey E. Hinton, 2024 Nobel Prize Laureate in Physics (cropped1).jpg",
+  "autor": "Arthur Petron",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Geoffrey_E._Hinton,_2024_Nobel_Prize_Laureate_in_Physics_(cropped1).jpg"
+ },
+ "encanador": {
+  "titulo": "Sink unclogging repair.jpg",
+  "autor": "Plumberondemand",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sink_unclogging_repair.jpg"
+ },
+ "escritorio": {
+  "titulo": "Businessman - Credit to https://www.semtrio.com/",
+  "autor": "Semtrio",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/163837264@N07/44882380641"
+ },
+ "p_espm": {
+  "titulo": "Ocupações com maior renda e escolaridade sofrem mais com IA, diz pesquisa (print)",
+  "autor": "Broadcast / Viva",
+  "licenca": "print de notícia",
+  "pagina": "https://viva.com.br/carreira-e-educacao/ocupacoes-com-maior-renda-e-escolaridade-sofrem-mais-com-ia-diz-pesquisa.html"
+ }
+}
