@@ -36,6 +36,7 @@
     "pictogram-motion": "OpuscarPictogram",
     "assembly-line-diagram": "OpuscarAssemblyLine",
     "hologram-hud": "OpuscarHologramHud",
-    "spreadsheet": "OpuscarSpreadsheet"
+    "spreadsheet": "OpuscarSpreadsheet",
+    "circuit-board": "OpuscarCircuitBoard"
   }
 }
