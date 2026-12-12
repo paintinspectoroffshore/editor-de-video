@@ -106,7 +106,6 @@
       const opPrompt = async (it) => (await XG.get('/api/estilo/' + it.id)).prompts.prompt.replace('[TEMA]', '[TEMA DO VÍDEO]');
       const ehMF = (it) => String(it.id).startsWith('MF-');  // MotionForge (GitHub): mesma grade, logo depois dos Opuscar
       const ehDemo = (i) => (i.selo === 'Opuscar' || ehMF(i)) && i.video;
-      const ehCar = (it) => /^C\d/.test(String(it.id)) && /GitHub/.test(it.familia || '');  // carrosséis vivos C46–C67
       const opCtx = {
         async copiar(it) {
           let t = await opPrompt(it); if (tema.value.trim()) t = t.replace('[TEMA DO VÍDEO]', tema.value.trim());
@@ -120,9 +119,9 @@
             const prompt = (await opPrompt(it)).replace('[TEMA DO VÍDEO]', t);
             const c = XG.cfg || {};
             const titulo = it.id + ' · ' + it.nome + ' · ' + t.slice(0, 50);
-            const r = await XG.post('/api/enviar', { aba: ehCar(it) ? 'carrossel' : 'reels', prompt, estilo_id: it.id, titulo, motor: 'fundo', modelo: c.modelo || 'sonnet' });
+            const r = await XG.post('/api/enviar', { aba: 'reels', prompt, estilo_id: it.id, titulo, motor: 'fundo', modelo: c.modelo || 'sonnet' });
             const id = XG.idPedido(r);
-            if (id != null && XG.abrirConversa) { XG.abrirConversa(id, { titulo, texto: (ehCar(it) ? 'Carrossel vivo ' : 'Reel no estilo ') + it.nome + ': ' + t, modelo: c.modelo || 'sonnet', skill: ehCar(it) ? 'criador-de-carrosseis' : ehMF(it) ? 'motionforge' : 'opuscar', estilo: it.id + ' · ' + it.nome }); return; }
+            if (id != null && XG.abrirConversa) { XG.abrirConversa(id, { titulo, texto: 'Reel no estilo ' + it.nome + ': ' + t, modelo: c.modelo || 'sonnet', skill: ehMF(it) ? 'motionforge' : 'opuscar', estilo: it.id + ' · ' + it.nome }); return; }
             XG.toast('Pedido enviado ao Claude. Acompanhe na Caixa de entrada.', 'ok', 5000);
           } catch (err) { XG.toast(err.message, 'erro', 8000); }
           btn.disabled = false; btn.textContent = 'Usar este estilo';
@@ -131,7 +130,7 @@
           try {
             let txt = await opPrompt(it); if (tema.value.trim()) txt = txt.replace('[TEMA DO VÍDEO]', tema.value.trim());
             XG.limpar(caixaHost); caixaHost.hidden = false;
-            caixa = XG.caixaPrompt({ aba: ehCar(it) ? 'carrossel' : 'reels', texto: txt, duracao: false, titulo: () => it.id + ' · ' + it.nome });
+            caixa = XG.caixaPrompt({ aba: 'reels', texto: txt, duracao: false, titulo: () => it.id + ' · ' + it.nome });
             caixaHost.appendChild(h('div', { class: 'atlas-caixa-tit' }, h('b', null, it.id + ' · ' + it.nome), ' — troque o que está entre colchetes (Tab pula) e envie.'));
             caixaHost.appendChild(caixa.el);
             caixaHost.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -148,29 +147,12 @@
         if (obs) obs.observe(video);
         return card;
       };
-      // carrossel vivo no MESMO cartão: a mídia é a cena animada do modelo (4:5); clique abre a prévia com som
-      const carCard = (it) => {
-        const { card } = cartao({ id: it.id, numero: it.id, nome: it.nome, estilo: 'Carrossel vivo (GitHub) · ' + it.id, tipo: 'Carrossel', duracao_s: null,
-          formato_txt: '1080×1350 · 6 slides', resumo: it.descricao, descricao: it.descricao, bom_curto: it.bom_para, bom_para: it.bom_para }, opCtx);
-        card.classList.add('op-vert', 'car-vivo');
-        const m = card.querySelector('.atlas-midia');
-        m.querySelector('video').replaceWith(XG.cenasCarrossel.capa(it.id));
-        m.title = 'Clique para ver a prévia animada';
-        m.onclick = () => XG.previaCarrossel && XG.previaCarrossel(it, () => opCtx.personalizar(it));
-        return card;
-      };
-      const pintarCar = () => XG.get('/api/estilos?grupo=estilos&todos=1').then((l) => {
-        if (!grade.isConnected || !XG.cenasCarrossel) return;
-        grade.querySelectorAll('.car-vivo').forEach((c) => c.remove());
-        l.filter((it) => ehCar(it) && XG.cenasCarrossel.tem(it.id)).sort((a, b) => String(a.id).localeCompare(String(b.id))).forEach((it) => grade.appendChild(carCard(it)));
-      }).catch(() => {});
       // Opuscar com vídeo entram na MESMA grade, logo depois do último motion do Atlas (sem coluna vazia).
       const pintarOp = () => XG.get('/api/estilos?grupo=estilos').then((l) => {
         if (!grade.isConnected) return 0;
         const ops = l.filter(ehDemo).sort((a, b) => (ehMF(a) - ehMF(b)) || (ehMF(a) ? String(a.id).localeCompare(String(b.id)) : a.numero - b.numero));
         grade.querySelectorAll('.op-vert').forEach((c) => c.remove());
         ops.forEach((it) => grade.appendChild(opCard(it)));
-        pintarCar();
         return ops.length;
       }).catch(() => 0);
       let nOp = 0;
