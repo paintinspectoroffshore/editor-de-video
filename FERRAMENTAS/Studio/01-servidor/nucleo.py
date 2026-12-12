@@ -219,7 +219,9 @@ def _capa_demo(base: str):
 def _assin_demos() -> str:
     """Muda quando entra/sai/regrava um vídeo de demo: o card mostra o vídeo novo na hora, sem reiniciar."""
     try:
-        return str(sum(int(f.stat().st_mtime) + f.stat().st_size for f in OPUS_DEMOS.glob("*.mp4")))
+        hf = STUDIO / "04-estilos" / "hyperframes.json"
+        return str(sum(int(f.stat().st_mtime) + f.stat().st_size for f in OPUS_DEMOS.glob("*.mp4"))
+                   + (int(hf.stat().st_mtime) if hf.exists() else 0))
     except OSError:
         return "0"
 VIAB = {"🟢": "pronto (SVG/CSS no Remotion)", "🟡": "pronto (precisa de textura/arte)", "🔴": "pronto via estilo reserva"}
@@ -397,9 +399,40 @@ def _meus():
     return out
 
 
+HF_INDICE = STUDIO / "04-estilos" / "hyperframes.json"
+def _hyperframes():
+    """Blocos/exemplos do HyperFrames (heygen-com/hyperframes, Apache-2.0) com prévia oficial baixada (github_motion.py)."""
+    d = ler_json(HF_INDICE, {"itens": []}) or {"itens": []}
+    out = []
+    tipos = {"block": "bloco", "component": "componente", "example": "exemplo"}
+    for i, it in enumerate(d.get("itens", []), 1):
+        video = _rel_ou_none("", f"catalogo/_HYPERFRAMES/previas/{it['nome']}.mp4")
+        if not video:
+            continue
+        w, hh = it.get("w") or 1920, it.get("h") or 1080
+        fmt = "9:16" if hh > w else ("1:1" if hh == w else "16:9")
+        nome = it.get("titulo_pt") or it.get("titulo") or it["nome"]
+        desc = it.get("descricao_pt") or it.get("descricao", "")
+        tags = ", ".join(it.get("tags", [])[:6])
+        tipo = tipos.get(it.get("tipo"), it.get("tipo"))
+        out.append({
+            "id": f"HF-{it['nome']}", "numero": i, "nome": nome, "familia": f"HyperFrames (GitHub) · {tipo}", "selo": "HyperFrames",
+            "formato": fmt, "duracao_s": it.get("duracao"), "descricao": desc + " Prévia original (texto em inglês; traduzir ao usar).",
+            "bom_para": tags, "video": video, "poster": None, "skill": "hyperframes-registry", "motor": "hyperframes",
+            "comando": f"python 00-SISTEMA/bin/github_motion.py hf-novo <slug> {it['nome']}",
+            "comando_novo": ["00-SISTEMA/bin/github_motion.py", "hf-novo", "<slug>", it["nome"]], "grupo": "estilos",
+            "status": "SOB PEDIDO", "passos": [f"github_motion.py hf-novo <slug> {it['nome']}", "textos e variáveis em PT-BR (skill hyperframes-registry)",
+                                               "npx hyperframes lint + preview (skill hyperframes-cli)", "npx hyperframes render", "enviar.py reel"],
+            "_prompt": (f"Quero um vídeo com o bloco HyperFrames \"{nome}\" (`{it['nome']}`, card HF-{it['nome']}), skills hyperframes + hyperframes-registry, sobre: [TEMA].\n\n"
+                        f"- Formato: {fmt} ({w}x{hh}), {it.get('duracao')} s na prévia.\n- Comece com: python 00-SISTEMA/bin/github_motion.py hf-novo <slug> {it['nome']}\n"
+                        f"- Textos na tela: [FRASES EM PT-BR] (traduza tudo que vier em inglês).\n- Cores/marca: [X-GO ou outra].\n\nPare na prévia para eu aprovar."),
+        })
+    return out
+
+
 def todos_estilos():
     def calc():
-        lst = _atlas() + _producao() + _opuscar() + _inspiracao() + _meus()
+        lst = _atlas() + _producao() + _opuscar() + _hyperframes() + _inspiracao() + _meus()
         por_grupo = {"3d": "motor3d", "inspiracao": "catalogo", "meus": "meu-video"}
         mm = motores()
         for e in lst:  # todo card tem motor (ficha no pedido + PROJETO.json)

@@ -321,6 +321,85 @@
       ],
       "validar": "previa/_MOSAICO.jpg (motionforge.py previa) sem texto cortado nem em inglês + nenhum '[erro na página]' no render",
       "formato": "9:16"
+    },
+    "hyperframes": {
+      "nome": "HyperFrames (HF-*)",
+      "tecnologia": "HTML + GSAP renderizado para vídeo pela CLI oficial (npx hyperframes render); 450 blocos/componentes do registry heygen-com/hyperframes (Apache-2.0)",
+      "skill": "hyperframes",
+      "serve_para": "Blocos prontos: transições, cartões de UI (chat, notificação, Spotify, Instagram), gráficos, títulos cinéticos, carrosséis 3D, mapas, HUD. Base rápida para cena de produto ou explicação.",
+      "referencia": [
+        "FERRAMENTAS/Studio/04-estilos/hyperframes.json",
+        "REFERÊNCIAS/CATALOGO/_HYPERFRAMES/previas/<nome>.mp4",
+        "FERRAMENTAS/refs-motion/gh-hyperframes/registry/<tipo>s/<nome>/",
+        "REFERÊNCIAS/CATALOGO/_HYPERFRAMES/LEIA.md"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/cena/ (cópia do bloco)",
+      "comandos": [
+        "github_motion.py hf-novo <slug> <bloco>",
+        "traduzir textos/variáveis para PT-BR",
+        "cd cena && npx hyperframes lint && npx hyperframes render --output ../previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "npx hyperframes lint sem erro + mosaico (previa_em.py) sem texto em inglês nem cortado",
+      "formato": "16:9, 9:16 ou 1:1 (do bloco)"
+    },
+    "animate": {
+      "nome": "Animate (AN-*)",
+      "tecnologia": "um <canvas> desenhado em código + trilha sintetizada, quadro a quadro no Chromium headless (Playwright via FERRAMENTAS/Animate/pw-shim) + ffmpeg; skill do cth9191/animate (MIT)",
+      "skill": "animate",
+      "serve_para": "Explicador ou historinha animada à mão em 7 looks: papel recortado, nanquim hachurado, risografia, caderno de esboço, matemática estilo manim, pixel art, isométrico.",
+      "referencia": [
+        ".claude/skills/animate/styles/<estilo>/STYLE.md",
+        "FERRAMENTAS/Animate/demos/<estilo>/ (demo em PT-BR)",
+        "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/AN-NN.mp4"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/peca/ (piece.json + src/)",
+      "comandos": [
+        "github_motion.py an-novo <slug> AN-NN",
+        "editar peca/src/scenes.js (skill animate: história → look → storyboard)",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "node tools/review.mjs <peca> (skill animate) + mosaico sem texto em inglês",
+      "formato": "9:16 (também 1:1, 4:5, 16:9 com --formats)"
+    },
+    "claude-motion": {
+      "nome": "Claude Motion (CM-*)",
+      "tecnologia": "Remotion (React) com regras de gosto + motor de som em Python puro (−14 LUFS) + web sims em HTML/three.js capturados a 60 fps (sims/capture.mjs); toolkit whaleyxbt/claude-motion (MIT) em FERRAMENTAS/ClaudeMotion",
+      "skill": "cm-motion-design",
+      "serve_para": "Motion graphic premium com texto cinético e números rolando (Remotion) ou simulação 3D/partículas (enxame de agentes, motor explodido) com câmera voando.",
+      "referencia": [
+        "FERRAMENTAS/ClaudeMotion/AGENTS.md",
+        "FERRAMENTAS/ClaudeMotion/sims/README.md",
+        "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/CM-NN.mp4"
+      ],
+      "modelo_projeto": "FERRAMENTAS/ClaudeMotion/src/ (composição nova) ou sims/<nome>/ (sim nova)",
+      "comandos": [
+        "skills cm-motion-design + cm-review-loop + cm-sound-design (Remotion) ou cm-web-sims (sim)",
+        "cd FERRAMENTAS/ClaudeMotion && npm run build (Remotion) | node sims/build.mjs && node sims/capture.mjs <nome> --size 1080x1920",
+        "copiar o mp4 para PROJETOS/<data>_<slug>/previa/ e enviar.py reel"
+      ],
+      "validar": "cm-review-loop (folha de contato por batida) sem colisão/corte + texto PT-BR",
+      "formato": "1:1 (Remotion de exemplo) · 4:5/9:16 (sims, --size)"
+    },
+    "lottie": {
+      "nome": "Lottie (biblioteca)",
+      "tecnologia": "lottie-web (airbnb, MIT): toca animação Lottie JSON (After Effects/LottieFiles) em SVG/canvas; @remotion/lottie põe no Remotion; regras de movimento na skill lottie-motion-design (LottieFiles, MIT)",
+      "skill": "lottie-motion-design",
+      "serve_para": "Ícones e micro-animações prontas (LottieFiles) dentro de qualquer vídeo; princípios de tempo, easing e coreografia.",
+      "referencia": [
+        "FERRAMENTAS/refs-motion/gh-lottie-web/ (README, docs)",
+        ".claude/skills/lottie-motion-design/SKILL.md",
+        "REFERÊNCIAS/GITHUB-REFERENCIAS.md"
+      ],
+      "modelo_projeto": "o do motor que recebe a animação (Remotion: @remotion/lottie; HTML: lottie-web)",
+      "comandos": [
+        "baixar o .json Lottie (licença livre)",
+        "Remotion: <Lottie animationData={...}/> (@remotion/lottie, skill remotion-best-practices)",
+        "HTML/MotionForge: lottie.loadAnimation + goToAndStop(t) no seek"
+      ],
+      "validar": "o do motor de destino",
+      "formato": "qualquer"
     }
   }
 }

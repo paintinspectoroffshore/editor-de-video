@@ -43,8 +43,10 @@
     video: {
       aba: 'video', titulo1: 'Vídeo vertical', titulo2: 'Reels 9:16', selo: 'Estilos de Reel do estúdio', mostrarModelar: false,
       placeholder: 'Diga o tema do reel. Arraste um logo, uma imagem, um vídeo ou um link.',
-      abas: [{ id: 'reels', rotulo: 'Estilos de Reel', grupo: 'estilos', filtro: (i) => String(i.formato || '').includes('9:16') }],
-      explicacao: { reels: 'Estilos de Reel 9:16 do projeto. Escolha um como referência e diga o seu tema.' },
+      abas: [{ id: 'reels', rotulo: 'Estilos de Reel', grupo: 'estilos', filtro: (i) => String(i.formato || '').includes('9:16') },
+        { id: 'github', rotulo: 'GitHub (blocos e estilos)', grupo: 'estilos', filtro: (i) => /^(HF|AN|CM|MF)-/.test(String(i.id)) }],
+      explicacao: { reels: 'Estilos de Reel 9:16 do projeto. Escolha um como referência e diga o seu tema.',
+        github: 'Vindos do GitHub: HyperFrames (147 blocos prontos, prévia original em inglês), Animate (7 looks desenhados em código), Claude Motion (Remotion e simulações) e MotionForge. Filtre pela família.' },
     },
     carrossel: {
       aba: 'carrossel', titulo1: 'Carrossel', titulo2: 'animado 4:5', selo: 'Estilos de carrossel do estúdio', mostrarModelar: false, duracao: false,

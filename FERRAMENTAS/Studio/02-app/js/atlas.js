@@ -104,7 +104,10 @@
 
       // card Opuscar no MESMO formato do Atlas (cartao), com ações próprias (prompt do estilo de filme)
       const opPrompt = async (it) => (await XG.get('/api/estilo/' + it.id)).prompts.prompt.replace('[TEMA]', '[TEMA DO VÍDEO]');
-      const ehMF = (it) => String(it.id).startsWith('MF-');  // MotionForge (GitHub): mesma grade, logo depois dos Opuscar
+      const ehMF = (it) => /^(MF|AN|CM)-/.test(String(it.id));  // GitHub (MotionForge, Animate, Claude Motion): mesma grade, logo depois dos Opuscar
+      const SKILL_GH = { MF: 'motionforge', AN: 'animate', CM: 'cm-motion-design' };
+      const NOME_GH = { MF: 'MotionForge', AN: 'Animate', CM: 'Claude Motion' };
+      const pref = (it) => String(it.id).slice(0, 2);
       const ehDemo = (i) => (i.selo === 'Opuscar' || ehMF(i)) && i.video;
       const opCtx = {
         async copiar(it) {
@@ -121,7 +124,7 @@
             const titulo = it.id + ' · ' + it.nome + ' · ' + t.slice(0, 50);
             const r = await XG.post('/api/enviar', { aba: 'reels', prompt, estilo_id: it.id, titulo, motor: 'fundo', modelo: c.modelo || 'sonnet' });
             const id = XG.idPedido(r);
-            if (id != null && XG.abrirConversa) { XG.abrirConversa(id, { titulo, texto: 'Reel no estilo ' + it.nome + ': ' + t, modelo: c.modelo || 'sonnet', skill: ehMF(it) ? 'motionforge' : 'opuscar', estilo: it.id + ' · ' + it.nome }); return; }
+            if (id != null && XG.abrirConversa) { XG.abrirConversa(id, { titulo, texto: 'Reel no estilo ' + it.nome + ': ' + t, modelo: c.modelo || 'sonnet', skill: ehMF(it) ? (it.skill || SKILL_GH[pref(it)]) : 'opuscar', estilo: it.id + ' · ' + it.nome }); return; }
             XG.toast('Pedido enviado ao Claude. Acompanhe na Caixa de entrada.', 'ok', 5000);
           } catch (err) { XG.toast(err.message, 'erro', 8000); }
           btn.disabled = false; btn.textContent = 'Usar este estilo';
@@ -139,8 +142,8 @@
       };
       const opCard = (it) => {
         const mf = ehMF(it);
-        const { card, video } = cartao({ id: it.id, numero: it.id, nome: it.nome, estilo: mf ? 'Estilo MotionForge (GitHub) · ' + it.id : 'Estilo de filme Opuscar · ' + it.familia, tipo: 'Reel',
-          duracao_s: mf ? 4.5 : 10, formato_txt: '1080×1920', resumo: mf ? it.descricao : 'Estilo de filme Opuscar `' + it.slug_opuscar + '`. Vídeo de exemplo feito no Remotion.',
+        const { card, video } = cartao({ id: it.id, numero: it.id, nome: it.nome, estilo: mf ? 'Estilo ' + NOME_GH[pref(it)] + ' (GitHub) · ' + it.id : 'Estilo de filme Opuscar · ' + it.familia, tipo: 'Reel',
+          duracao_s: mf ? (it.duracao_s || 6) : 10, formato_txt: it.formato === '4:5' ? '1080×1350' : it.formato === '16:9' ? '1920×1080' : it.formato === '1:1' ? '1080×1080' : '1080×1920', resumo: mf ? it.descricao : 'Estilo de filme Opuscar `' + it.slug_opuscar + '`. Vídeo de exemplo feito no Remotion.',
           descricao: it.descricao, bom_curto: it.bom_para, bom_para: it.bom_para, video: it.video, poster: it.poster }, opCtx);
         card.classList.add('op-vert');
         video.style.objectPosition = '50% ' + (FOCO_OP[it.slug_opuscar] || '50%');

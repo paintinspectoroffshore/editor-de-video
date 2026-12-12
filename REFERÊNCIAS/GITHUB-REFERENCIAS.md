@@ -91,6 +91,20 @@ Regras de uso:
 | [aykutucesai/motionforge](https://github.com/aykutucesai/motionforge) | 299 | MIT | 100 estilos 9:16 no formato Opuscar: `STYLE.md` + `preview.gif` + cena HTML/GSAP/three.js rodável | ✅ **INSTALADO**: 15 estilos viraram cards MF-01–15 (`motionforge.py`, `FERRAMENTAS/MotionForge`) |
 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 2,5 mil | MIT | minecraft/voxel, kurzgesagt, low-poly, map-route (template.html + build.py) | BAIXADO para estudo (`refs-motion/claude-animation-skills`; sem prévia em vídeo) |
 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5 mil | Apache | 14 modelos HTML (glitch, light leak, gráfico NYT) com SKILL.md | PRÓXIMA LEVA |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99 mil | Apache | ~230 blocos de efeito com prévia mp4 | PRÓXIMA LEVA (mesmo contrato de cena do MotionForge) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99 mil | Apache | ~230 blocos de efeito com prévia mp4 | ✅ **INSTALADO 11/12** (ver leva abaixo) |
 | [gnipbao/moodreel](https://github.com/gnipbao/moodreel) | 330 | MIT | nanquim sumi-e, telemetria, ASCII glitch | PRÓXIMA LEVA |
 | fetw882/style-library · chenyuxiaojin/opus55-video-style-prompts · ali-abassi/remotion-templates | — | sem licença | manim 3b1b, synthwave VHS, 1.000 variações Remotion | SÓ ESTUDO (não copiar código) |
+
+## Leva de motion do GitHub (11/12/2026, pedido do dono)
+
+| Repo | Licença | O que veio | Onde ficou |
+|---|---|---|---|
+| [cth9191/animate](https://github.com/cth9191/animate) | MIT | skill `animate` (7 looks em canvas, gramática de história, trilha sintetizada, revisão medida) | `.claude/skills/animate` · demos PT-BR `FERRAMENTAS/Animate/demos` · cards AN-01–07 |
+| [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion) | MIT | skills `cm-motion-design`, `cm-review-loop`, `cm-sound-design`, `cm-web-sims`; toolkit Remotion + sims | `FERRAMENTAS/ClaudeMotion` · cards CM-01–03 (sim "dossier" de fora: monta ficha de pessoa a partir de usuário) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | skills `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `remotion-to-hyperframes`, `reverse-any-video`, `style-sampling`, `slideshow`, `figma`, `motion-doctrine`, `cut-the-curve`, `seam-craft`, `captions-overlay`; 147 prévias oficiais | cards HF-* (`github_motion.py indice/previas/hf-novo`) |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | licença Remotion (grátis p/ pessoa e empresa pequena) | skills oficiais 4.0.549 (nova: `remotion-elements`) | `.claude/skills/remotion-best-practices` atualizada; pacotes úteis p/ estudar: `light-leaks`, `motion-blur`, `noise`, `starburst`, `rough-notation`, `svg-3d-engine`, `lottie` |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | skill de direção de movimento (Disney, easing, coreografia) | `.claude/skills/lottie-motion-design` |
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | MIT | player de Lottie JSON (sem skill nem vídeo) | motor `lottie` no Studio (usar via `@remotion/lottie` ou `lottie.loadAnimation` + `goToAndStop`) |
+| [ant-design/ant-motion](https://github.com/ant-design/ant-motion) | MIT | site/biblioteca React de animação de interface (rc-tween-one, queue-anim, texty); sem skill nem vídeo pronto | só estudo (`refs-motion/gh-ant-motion`): ideias de entrada em fila e texto por letra |
+
+Clones rasos (só leitura, fora do git) em `FERRAMENTAS/refs-motion/gh-*/`.

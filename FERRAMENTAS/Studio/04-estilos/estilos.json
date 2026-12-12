@@ -2901,6 +2901,277 @@
       ],
       "prompt": "Quero um Reel no estilo MF-15 CUPOM FISCAL (skill motionforge; guia FERRAMENTAS/MotionForge/estilos/receipt-roll/STYLE.md) sobre: [TEMA].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números que precisam aparecer: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia para eu aprovar.",
       "video": "catalogo/_MOTIONFORGE/demos/MF-15.mp4"
+    },
+    {
+      "id": "AN-01",
+      "nome": "Papel recortado com personagens",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Papel rasgado com sombra, giz de cera, padrões e personagens com carinha; o mundo fecha num objeto e ele vira o próximo (morph de forma).",
+      "bom_para": "Historinha, origem de uma ideia, explicação leve com personagem.",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/cut-paper/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-01"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-01",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-01 PAPEL RECORTADO COM PERSONAGENS (skill animate, estilo `cut-paper`; guia .claude/skills/animate/styles/cut-paper/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-01\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-01.jpg"
+    },
+    {
+      "id": "AN-02",
+      "nome": "Nanquim hachurado que ferve",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Traço de nanquim que \"ferve\" de 2 em 2 quadros, sombra em hachura e lápis; papel quente por fora, azul-marinho \"dentro da máquina\".",
+      "bom_para": "Por dentro de um computador/IA, bastidores, tom de caderno de inventor.",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/crosshatch/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-02"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-02",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-02 NANQUIM HACHURADO QUE FERVE (skill animate, estilo `crosshatch`; guia .claude/skills/animate/styles/crosshatch/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-02\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-02.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-02.jpg"
+    },
+    {
+      "id": "AN-03",
+      "nome": "Risografia em 3 tintas",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Impressão riso de três tintas: retícula em ângulos próprios, sobreposição e registro levemente fora.",
+      "bom_para": "Linha do tempo, comparação de eras, visual de pôster artesanal.",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/riso/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-03"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-03",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-03 RISOGRAFIA EM 3 TINTAS (skill animate, estilo `riso`; guia .claude/skills/animate/styles/riso/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-03\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-03.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-03.jpg"
+    },
+    {
+      "id": "AN-04",
+      "nome": "Caderno de esboço",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Grafite e uma cor de destaque numa página de sketchbook, letra à mão.",
+      "bom_para": "Explicação passo a passo íntima, \"deixa eu te desenhar\".",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/sketchbook/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-04"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-04",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-04 CADERNO DE ESBOÇO (skill animate, estilo `sketchbook`; guia .claude/skills/animate/styles/sketchbook/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-04\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-04.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-04.jpg"
+    },
+    {
+      "id": "AN-05",
+      "nome": "Matemática estilo manim",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Palco preto, eixos e gráficos, variáveis com cor própria e easing suave (no estilo dos vídeos de matemática).",
+      "bom_para": "Números, juros, probabilidade, algoritmo, gráfico que conta história.",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/math/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-05"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-05",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-05 MATEMÁTICA ESTILO MANIM (skill animate, estilo `math`; guia .claude/skills/animate/styles/math/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-05\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-05.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-05.jpg"
+    },
+    {
+      "id": "AN-06",
+      "nome": "Pixel art de época",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Desenhado na resolução real e ampliado sem borrar, com fonte bitmap; troca de eras de console.",
+      "bom_para": "Games, nostalgia, evolução da tecnologia.",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/pixel/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-06"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-06",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-06 PIXEL ART DE ÉPOCA (skill animate, estilo `pixel`; guia .claude/skills/animate/styles/pixel/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-06\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-06.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-06.jpg"
+    },
+    {
+      "id": "AN-07",
+      "nome": "Isométrico de traço fino",
+      "familia": "Animate (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Linha isométrica precisa de espessura constante, faces brancas que escondem o que está atrás, um acento escuro; fundo claro ou escuro.",
+      "bom_para": "Arquitetura de sistema, fluxo de dados, como um produto funciona.",
+      "referencia": "cth9191/animate (MIT) · .claude/skills/animate/styles/isometric/STYLE.md",
+      "skill": "animate",
+      "motor": "animate",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "an-novo",
+        "<slug>",
+        "AN-07"
+      ],
+      "passos": [
+        "github_motion.py an-novo <slug> AN-07",
+        "skill animate: história (tabela de batidas) → look → storyboard (aprovação)",
+        "editar peca/src/scenes.js com textos PT-BR",
+        "github_motion.py an-render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um Reel 9:16 no estilo AN-07 ISOMÉTRICO DE TRAÇO FINO (skill animate, estilo `isometric`; guia .claude/skills/animate/styles/isometric/STYLE.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py an-novo <slug> AN-07\n- Gancho: [FRASE OU \"proponha 3\"].\n- Fatos ou números: [LISTA, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga as 3 aprovações da skill (história, look, storyboard) e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AN-07.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AN-07.jpg"
+    },
+    {
+      "id": "CM-01",
+      "nome": "Motion premium com texto cinético (Remotion)",
+      "familia": "Claude Motion (GitHub)",
+      "formato": "1:1",
+      "status": "SOB PEDIDO",
+      "descricao": "Peça de 22 s feita com o toolkit: texto revelado por máscara, números rolando, grão de filme, linha à mão que ferve e fundo com grade e brilho; som 100% sintetizado.",
+      "bom_para": "Abertura de produto, dado impactante, vídeo de lançamento.",
+      "referencia": "whaleyxbt/claude-motion (MIT) · FERRAMENTAS/ClaudeMotion",
+      "skill": "cm-motion-design",
+      "motor": "claude-motion",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py"
+      ],
+      "passos": [
+        "ler FERRAMENTAS/ClaudeMotion/AGENTS.md + skill cm-motion-design",
+        "roteiro e timeline.json (batidas)",
+        "npm run build (FERRAMENTAS/ClaudeMotion) (em FERRAMENTAS/ClaudeMotion)",
+        "cm-review-loop: folha de contato por batida",
+        "copiar mp4 para PROJETOS/<data>_<slug>/previa/ e enviar.py reel"
+      ],
+      "prompt": "Quero um vídeo no estilo CM-01 MOTION PREMIUM COM TEXTO CINÉTICO (REMOTION) (motor Claude Motion em FERRAMENTAS/ClaudeMotion; skills cm-motion-design, cm-review-loop e cm-sound-design) sobre: [TEMA].\n\n- Formato: [9:16 / 4:5 / 16:9].\n- Textos na tela: [FRASES EM PT-BR].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, revise com a folha de contato antes de me mostrar e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CM-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CM-01.jpg"
+    },
+    {
+      "id": "CM-02",
+      "nome": "Enxame de agentes (simulação)",
+      "familia": "Claude Motion (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Simulação: 1 agente vira 256 dobrando na batida, rastejando por uma parede de sites, com contadores de agentes, páginas e palavras lidas (páginas de fundo em inglês, do original).",
+      "bom_para": "IA agêntica, escala, crawler, \"o que acontece quando…\".",
+      "referencia": "whaleyxbt/claude-motion (MIT) · FERRAMENTAS/ClaudeMotion",
+      "skill": "cm-web-sims",
+      "motor": "claude-motion",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py"
+      ],
+      "passos": [
+        "ler FERRAMENTAS/ClaudeMotion/AGENTS.md + skill cm-web-sims",
+        "roteiro e timeline.json (batidas)",
+        "node sims/capture.mjs crawlers (em FERRAMENTAS/ClaudeMotion)",
+        "cm-review-loop: folha de contato por batida",
+        "copiar mp4 para PROJETOS/<data>_<slug>/previa/ e enviar.py reel"
+      ],
+      "prompt": "Quero um vídeo no estilo CM-02 ENXAME DE AGENTES (SIMULAÇÃO) (motor Claude Motion em FERRAMENTAS/ClaudeMotion; skills cm-web-sims, cm-review-loop e cm-sound-design) sobre: [TEMA].\n\n- Formato: [9:16 / 4:5 / 16:9].\n- Textos na tela: [FRASES EM PT-BR].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, revise com a folha de contato antes de me mostrar e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CM-02.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CM-02.jpg"
+    },
+    {
+      "id": "CM-03",
+      "nome": "Motor de foguete em raio-X (3D)",
+      "familia": "Claude Motion (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Simulação 3D: câmera voa por dentro de um motor a metano, etiquetas das peças, vista explodida e legenda passo a passo (entrada, giro, queima, jato).",
+      "bom_para": "Como uma máquina funciona por dentro, engenharia, produto explodido.",
+      "referencia": "whaleyxbt/claude-motion (MIT) · FERRAMENTAS/ClaudeMotion",
+      "skill": "cm-web-sims",
+      "motor": "claude-motion",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py"
+      ],
+      "passos": [
+        "ler FERRAMENTAS/ClaudeMotion/AGENTS.md + skill cm-web-sims",
+        "roteiro e timeline.json (batidas)",
+        "node sims/capture.mjs engine (em FERRAMENTAS/ClaudeMotion)",
+        "cm-review-loop: folha de contato por batida",
+        "copiar mp4 para PROJETOS/<data>_<slug>/previa/ e enviar.py reel"
+      ],
+      "prompt": "Quero um vídeo no estilo CM-03 MOTOR DE FOGUETE EM RAIO-X (3D) (motor Claude Motion em FERRAMENTAS/ClaudeMotion; skills cm-web-sims, cm-review-loop e cm-sound-design) sobre: [TEMA].\n\n- Formato: [9:16 / 4:5 / 16:9].\n- Textos na tela: [FRASES EM PT-BR].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, revise com a folha de contato antes de me mostrar e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CM-03.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CM-03.jpg"
     }
   ]
 }

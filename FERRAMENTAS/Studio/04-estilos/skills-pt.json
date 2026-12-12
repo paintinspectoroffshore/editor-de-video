@@ -408,5 +408,100 @@
     "titulo": "OpenMontage",
     "descricao": "4 estilos por json (flat, gráficos, terminal, fotos com partículas) e 13 linhas de produção do OpenMontage.",
     "categoria": "Vídeo"
+  },
+  "animate": {
+    "titulo": "Animação em código (7 looks)",
+    "descricao": "Vídeo animado à mão em canvas: papel recortado, nanquim, riso, caderno, matemática, pixel, isométrico.",
+    "categoria": "Vídeo"
+  },
+  "cm-motion-design": {
+    "titulo": "Gosto de motion (Remotion)",
+    "descricao": "Regras com números de easing, molas, tipografia, cor e continuidade para motion premium.",
+    "categoria": "Vídeo"
+  },
+  "cm-review-loop": {
+    "titulo": "Autorrevisão por quadros",
+    "descricao": "Renderiza rascunho, monta folha de contato por batida e corrige antes de entregar.",
+    "categoria": "Vídeo"
+  },
+  "cm-sound-design": {
+    "titulo": "Som sintetizado (−14 LUFS)",
+    "descricao": "Efeitos e trilha gerados em Python puro, sincronizados com a timeline do vídeo.",
+    "categoria": "Voz e áudio"
+  },
+  "cm-web-sims": {
+    "titulo": "Simulação em vídeo 60 fps",
+    "descricao": "Enxames, partículas e máquinas 3D numa página HTML, capturadas quadro a quadro.",
+    "categoria": "3D"
+  },
+  "lottie-motion-design": {
+    "titulo": "Direção de movimento (Lottie)",
+    "descricao": "Princípios de tempo, easing, coreografia e emoção para qualquer animação.",
+    "categoria": "Vídeo"
+  },
+  "hyperframes": {
+    "titulo": "HyperFrames (HTML em vídeo)",
+    "descricao": "Faz, edita e renderiza vídeo em HTML: explicador, vertical, títulos, gráficos e legendas.",
+    "categoria": "Vídeo"
+  },
+  "hyperframes-cli": {
+    "titulo": "HyperFrames: linha de comando",
+    "descricao": "Cria, confere, pré-visualiza e renderiza projetos HyperFrames.",
+    "categoria": "Código"
+  },
+  "hyperframes-registry": {
+    "titulo": "HyperFrames: 450 blocos prontos",
+    "descricao": "Transições, cartões de UI, títulos, gráficos, mapas e 3D instalados como código editável.",
+    "categoria": "Vídeo"
+  },
+  "media-use": {
+    "titulo": "Mídia para HyperFrames",
+    "descricao": "Música, efeitos, imagens, voz, recortes e correção de cor para o vídeo.",
+    "categoria": "Voz e áudio"
+  },
+  "remotion-to-hyperframes": {
+    "titulo": "Converter para HyperFrames",
+    "descricao": "Traz Remotion, Lottie, three.js ou canvas para o HyperFrames e compara quadro a quadro.",
+    "categoria": "Código"
+  },
+  "reverse-any-video": {
+    "titulo": "Recriar qualquer vídeo",
+    "descricao": "Reconstrói um vídeo como projeto editável e confere contra o original.",
+    "categoria": "Vídeo"
+  },
+  "style-sampling": {
+    "titulo": "Episódio num estilo comprovado",
+    "descricao": "Colagem, finanças, ciência animada, marca 3D e true crime 3D no seu tema.",
+    "categoria": "Vídeo"
+  },
+  "slideshow": {
+    "titulo": "Apresentação ao vivo",
+    "descricao": "Slides com revelações, atalhos e modo apresentador servidos pelo HyperFrames.",
+    "categoria": "Código"
+  },
+  "figma": {
+    "titulo": "Figma no vídeo",
+    "descricao": "Usa telas, marca e componentes do Figma como movimento no HyperFrames.",
+    "categoria": "Código"
+  },
+  "motion-doctrine": {
+    "titulo": "Lei do movimento contínuo",
+    "descricao": "Faz o vídeo parecer um só movimento de câmera, não slides soltos.",
+    "categoria": "Vídeo"
+  },
+  "cut-the-curve": {
+    "titulo": "Catálogo de transições",
+    "descricao": "Zoom através, corte na curva, cascata e desfoque com velocidade casada.",
+    "categoria": "Vídeo"
+  },
+  "seam-craft": {
+    "titulo": "Emendas sem flash",
+    "descricao": "Garante que as transições entre cenas componham certo na timeline.",
+    "categoria": "Vídeo"
+  },
+  "captions-overlay": {
+    "titulo": "Legenda por cima do filme",
+    "descricao": "Modelo de legenda (solta, trilho, embutida) sem reservar faixa na tela.",
+    "categoria": "Vídeo"
   }
 }
