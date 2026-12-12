@@ -101,6 +101,30 @@
       "motor": "quadro"
     },
     {
+      "id": "01B-MEMES",
+      "nome": "01B memes (áudio original)",
+      "familia": "Quadro branco",
+      "formato": "9:16",
+      "status": "ATIVO",
+      "skill": "memes01b",
+      "comando_novo": [
+        "00-SISTEMA/bin/memes01b.py",
+        "novo",
+        "<slug>",
+        "<url>"
+      ],
+      "passos": [
+        "memes01b.py novo (baixa e transcreve)",
+        "preencher cenas.json",
+        "memes01b.py previa/entrega"
+      ],
+      "video": "prontos/190-turbo-24h.mp4",
+      "descricao": "O áudio original de um vídeo de humor vira um quadro cheio de memes, fotos engraçadas, desenhos e texto, frase por frase. Sem CTA.",
+      "bom_para": "Áudios e falas engraçadas que já bombam no Instagram.",
+      "prompt": "Quero um Reel no ESTILO 01B MEMES com o áudio original deste vídeo: [LINK]\n\nLeia só 00-SISTEMA/skills-pendentes/memes01b/SKILL.md (ou a skill memes01b). Muito humor, sem CTA. Não envie ao Hermes sem o meu OK.",
+      "motor": "memes01b"
+    },
+    {
       "id": "01-C",
       "nome": "Quadro pixel misto",
       "familia": "Quadro branco",

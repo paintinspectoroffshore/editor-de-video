@@ -400,6 +400,23 @@
       ],
       "validar": "o do motor de destino",
       "formato": "qualquer"
+    },
+    "memes01b": {
+      "nome": "01B memes (áudio original)",
+      "tecnologia": "Remotion · Quadro, montado só por cenas.json",
+      "skill": "00-SISTEMA/skills-pendentes/memes01b/SKILL.md",
+      "serve_para": "Ilustrar o áudio original de um vídeo de humor com memes, fotos, desenhos e texto, sem CTA.",
+      "referencia": [
+        "VIDEOS PRONTOS/190-turbo-24h.mp4"
+      ],
+      "modelo_projeto": "memes01b.py novo <slug> <url>",
+      "comandos": [
+        "memes01b.py novo <slug> <url>",
+        "memes01b.py previa <slug>",
+        "memes01b.py entrega <slug>"
+      ],
+      "validar": "mosaico + _FINAL.jpg",
+      "formato": "9:16"
     }
   }
 }
