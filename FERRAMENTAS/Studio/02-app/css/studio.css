@@ -699,3 +699,7 @@ input[type=color] { width: 44px; height: 30px; padding: 0; border: 1px solid var
 
 /* Exemplos Opuscar no topo do Atlas: mesmo card do Atlas; vídeo 9:16 inteiro dentro da moldura 16:9 */
 .atlas-card.op-vert .atlas-midia video { object-fit: cover; }
+/* carrossel vivo no Atlas: cena 4:5 animada no lugar do vídeo */
+.atlas-card.car-vivo .atlas-midia .cs-capa-card { position: absolute; inset: 0; }
+.atlas-card.car-vivo:hover .cs-tira { transform: translateX(-38%); }
+.atlas-card.car-vivo:hover .cs-capa-card .cs-orn * { animation-play-state: running !important; }
