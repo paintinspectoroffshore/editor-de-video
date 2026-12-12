@@ -106,7 +106,8 @@
     };
   }
 
-  XG.temPreviaCarrossel = (x) => !!(P[x && x.id ? x.id : x] || (x && x.previa_imgs && x.previa_imgs.length));
+  const CEN = () => XG.cenasCarrossel || { tem: () => false };
+  XG.temPreviaCarrossel = (x) => !!(CEN().tem(x && x.id ? x.id : x) || P[x && x.id ? x.id : x] || (x && x.previa_imgs && x.previa_imgs.length));
   // Modelos da aula (C37–C45): mostra os slides REAIS do exemplo, não uma simulação.
   function previaReal(modelo, aoUsar) {
     const fechar = () => { tc.parar(); m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
@@ -127,9 +128,10 @@
     document.body.appendChild(m); addEventListener('keydown', esc); addEventListener('hashchange', fechar);
   }
   XG.previaCarrossel = function (modelo, aoUsar) {
-    if (!P[modelo.id] && modelo.previa_imgs && modelo.previa_imgs.length) return previaReal(modelo, aoUsar);
-    const p = P[modelo.id]; if (!p) return;
-    const [tema, slides] = p;
+    const cen = CEN().tem(modelo.id);
+    if (!cen && !P[modelo.id] && modelo.previa_imgs && modelo.previa_imgs.length) return previaReal(modelo, aoUsar);
+    const p = P[modelo.id]; if (!p && !cen) return;
+    const [tema, slides] = p || ['', []];
     const fechar = () => { tc.parar(); m.remove(); removeEventListener('keydown', esc); removeEventListener('hashchange', fechar); };
     const esc = (e) => { if (e.key === 'Escape') fechar(); };
     const mk = () => slides.map(([k, t, b], n) => {
@@ -138,12 +140,15 @@
       if (n === 0 && modelo.poster) el.style.setProperty('--ref', 'url("' + XG.midia(modelo.poster) + '")');
       return el;
     });
-    const fila = h('div', { class: 'cp-fila' }, mk());
-    const tc = tocador(mk());
+    const gera = cen ? () => XG.cenasCarrossel.slides(modelo.id) : mk;
+    const fila = h('div', { class: 'cp-fila' }, gera());
+    const tc = tocador(gera());
+    const temaTxt = cen ? XG.cenasCarrossel.tema(modelo.id) : slides[0][1];
+    const nSl = cen ? XG.cenasCarrossel.total(modelo.id) : slides.length;
     const m = h('div', { class: 'modal', onclick: (e) => { if (e.target === m) fechar(); } },
       h('div', { class: 'modal-caixa cp-caixa', role: 'dialog', 'aria-label': 'Prévia de ' + modelo.nome },
         h('button', { class: 'chip-x modal-x', type: 'button', 'aria-label': 'Fechar', onclick: fechar }, XG.ico('x', 16)),
-        h('h3', null, modelo.nome), h('p', { class: 'nota' }, 'Prévia animada com tema rápido de exemplo: "' + slides[0][1] + '". O seu carrossel usa o seu tema, até 10 slides, no mesmo visual.'),
+        h('h3', null, modelo.nome), h('p', { class: 'nota' }, 'Prévia animada · tema rápido de exemplo: "' + temaTxt + '" (' + nSl + ' slides). O seu sai com o seu tema, até 10 slides, neste visual.'),
         tc.el, fila,
         h('div', { class: 'cfg-linha' }, h('button', { class: 'btn-roxo', type: 'button', onclick: () => { fechar(); aoUsar(); } }, 'Usar este modelo'), h('button', { class: 'btn-fantasma', type: 'button', onclick: fechar }, 'Fechar'))));
     document.body.appendChild(m); addEventListener('keydown', esc); addEventListener('hashchange', fechar);
