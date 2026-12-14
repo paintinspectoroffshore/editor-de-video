@@ -1,6 +1,7 @@
 // Motor rápido: empacota o projeto UMA vez (cache por hash do src/) e reaproveita o mesmo navegador.
 //   node motor.mjs previa <props.json> <Composicao> <pastaSaida> <f1,f2,...>
 //   node motor.mjs render <props.json> <Composicao> <saida.mp4>
+//   node motor.mjs aquecer                       (só empacota; usado por padrao01.py aquecer)
 import {bundle} from '@remotion/bundler';
 import {openBrowser, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import {createHash} from 'node:crypto';
@@ -25,6 +26,7 @@ function hashSrc() {
 	};
 	anda(path.join(AQUI, 'src'));
 	h.update(fs.readFileSync(path.join(AQUI, 'package.json')));
+	h.update(process.env.MOTOR_WEBPACK ? 'webpack' : 'rspack'); // trocar de empacotador refaz o bundle
 	return h.digest('hex').slice(0, 12);
 }
 
@@ -44,8 +46,10 @@ async function pacote() {
 	if (!fs.existsSync(path.join(dir, 'index.html'))) {
 		const t = Date.now();
 		fs.rmSync(CACHE, {recursive: true, force: true});
-		// enableCaching:false -> sem o cache do webpack em node_modules/.cache (~260 MB); o bundle já é cacheado aqui
-		await bundle({entryPoint: path.join(AQUI, 'src/index.ts'), outDir: dir, publicDir: path.join(AQUI, 'public'), enableCaching: false});
+		// 14/12/2026: empacotador rspack (Rust) + cache persistente. Todo vídeo cria um finos_N.ts e muda o hash, então todo vídeo
+		// reempacotava: webpack sem cache 215 s -> webpack com cache 86 s -> rspack 14 s (frio) / 5,5 s (cache), mesma carga de CPU.
+		// Quadros idênticos ao webpack (0 pixels diferentes em 4 quadros do vídeo paradoxo). MOTOR_WEBPACK=1 volta ao webpack.
+		await bundle({entryPoint: path.join(AQUI, 'src/index.ts'), outDir: dir, publicDir: path.join(AQUI, 'public'), enableCaching: !process.env.MOTOR_SEM_CACHE, rspack: !process.env.MOTOR_WEBPACK});
 		console.log(`  bundle novo (${((Date.now() - t) / 1000).toFixed(1)}s)`);
 	} else {
 		// espelha a pasta public (só a mídia do projeto atual) — sem reempacotar e sem acumular projetos antigos
@@ -57,6 +61,8 @@ async function pacote() {
 }
 
 const [modo, propsArq, comp, saida, lista] = process.argv.slice(2);
+// aquecer: só empacota (em segundo plano, logo depois da voz), para a prévia já achar o bundle pronto
+if (modo === 'aquecer') { const t = Date.now(); await pacote(); console.log(`  aquecido em ${((Date.now() - t) / 1000).toFixed(1)}s`); process.exit(0); }
 const inputProps = JSON.parse(fs.readFileSync(propsArq, 'utf8'));
 const t0 = Date.now();
 const ENV = {REMOTION_DECOD: process.env.MOTOR_DECOD || 'media'};

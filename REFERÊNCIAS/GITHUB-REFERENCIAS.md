@@ -33,6 +33,18 @@ Regras de uso:
 | [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | 3,3 mil | ? | 15 skills de edição de vídeo gravado (Reels, Shorts) | DEPOIS (só quando o usuário gravar talking head) |
 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 84 mil | AGPL | 12 linhas de produção (explicação, documentário com stock grátis, fábrica de cortes) | ESTUDAR a "Documentary Montage" (Pexels, Archive.org, NASA, Wikimedia) |
 
+| [Felpborges/claude-video](https://github.com/Felpborges/claude-video) | — | MIT | 21 peças de estúdio em HTML+GSAP (HyperFrames) com perícia da referência em números | ✅ INSTALADA 13/12 (skill `claude-video`, 15 cards CV-*; 6 repetidos fora) |
+| [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | — | MIT | 39 looks desenhados em código (Remotion), 1 história em 6 batidas | ✅ INSTALADA 13/12 (skill `animation-styles`, 26 cards AS-*; 13 repetidos fora) |
+| [ArtimindStudio/claude-style-motion-skill](https://github.com/ArtimindStudio/claude-style-motion-skill) | — | MIT | Aprende estilo de imagens/vídeo, camadas no fal.ai, anima em Remotion | ✅ INSTALADA 13/12 (skill `style-motion`, card SM-01; fal.ai pago) |
+
+| [DiegoLopez0208/mechanism](https://github.com/DiegoLopez0208/mechanism) | 11 | MIT | Desmontagem/vista explodida com fonte em cada número e portão de contas (three.js) | ✅ INSTALADA 14/12 (skill `mechanism`, MC-01–13) |
+| [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill) | 876 | MIT | Máquina 3D fotorrealista com física, corte, raio-x; filme 20–30 s | ✅ INSTALADA 14/12 (skill `machine`, MS-01–04; prévia = pôster) |
+| [EH-bitcoin/true-story-video](https://github.com/EH-bitcoin/true-story-video) | 179 | MIT | Mini-documentário de fonte primária com revisor ffmpeg | ✅ INSTALADA 14/12 (skill `true-story-video`, TS-01–05; demos em inglês/mandarim) |
+| [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) | 1,9 mil | MIT | Filme narrado em código, câmera contínua sobre documentos e mapas | ✅ INSTALADA 14/12 (skill `cinematic-film`, CF-01–03) |
+| [99phx/documentary-collage-motion](https://github.com/99phx/documentary-collage-motion) | 74 | MIT | Colagem de documentário 9:16 em HyperFrames, película 35 mm, QA em 3 portões | ✅ INSTALADA 14/12 (skill, DC-01 sem demo) |
+| [Primitivelabai/decoder](https://github.com/Primitivelabai/decoder) | 17 | Apache | Vista explodida declarativa em JSON | ✅ card DE-01 (motor3d) |
+| [hariFED/howitworks](https://github.com/hariFED/howitworks) · [orionsheep/inkwork-mechanical-drawing](https://github.com/orionsheep/inkwork-mechanical-drawing) · [BuruCebe/auto-explode](https://github.com/BuruCebe/auto-explode) · [adithya-s-k/manim_skill](https://github.com/adithya-s-k/manim_skill) · [VideoZero/skills](https://github.com/VideoZero/skills) · [working-codes-demo/parallax-anything](https://github.com/working-codes-demo/parallax-anything) | 3–1,4 mil | MIT/Apache | cutaway técnico, traço mecânico, ordem de desmontagem no Blender, Manim, Motion Canvas, paralaxe 3D de foto | PRÓXIMA LEVA (varredura 14/12; parallax pede GPU CUDA) |
+
 ## 3. Roteiro e gancho
 
 | Repo | ★ | Licença | O que tem | Veredito |

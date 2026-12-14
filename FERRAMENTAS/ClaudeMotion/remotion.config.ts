@@ -14,3 +14,4 @@ if (fs.existsSync(browser)) {
   Config.setBrowserExecutable(browser);
   Config.setChromeMode('chrome-for-testing');
 }
+Config.setRspack(true); // 14/12/2026: empacotador em Rust (bundle 215 s -> 14 s medido no motor.mjs)

@@ -3,6 +3,8 @@
   padrao01.py voz <slug>       ROTEIRO.md (falas numeradas) -> roteiro.json -> voz -> legendas -> ouvir -> imprime o tempo de cada palavra
   padrao01.py previa <slug>    montar.py + tsc + mosaico (2 quadros por cena: meio e fim)
   padrao01.py entrega <slug>   render -> MP4 -> checagem -> limpeza -> ritmo + envio ao Hermes (rode em segundo plano; --sem-enviar)
+  padrao01.py aquecer          empacota o Remotion + tsc em segundo plano (a voz já chama sozinha; prévia acha tudo pronto)
+Cada etapa grava o tempo em 00-SISTEMA/cache/tempos.csv (velocidade.py resume).
 ROTEIRO.md: cabeçalho `chave: valor` (titulo, trilha, tempo, duracaoMax, destaques=a b c, pronuncia=A=b; C=d) e falas `N. texto`.
   `N. [FALA 6.5]` = buraco de 6,5 s sem voz onde toca a fala real de um clipe (q.fala; bloco "Fala real", skill quadro)."""
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
@@ -75,6 +77,7 @@ def voz(slug):
              quadro=dict(w=3300, h=5060), camera=[], itens=[], cenas=[_cena(f, dur) for f in falas])
     p.salvar_roteiro(d, r)
     p.voz(d); p.legendas(d); p.ouvir(d); tempos(slug)
+    aquecer_fundo()  # bundle + tsc enquanto a sessão escreve o montar.py (14/12/2026)
 
 
 def tempos(slug):
@@ -109,6 +112,32 @@ def trava_render():
         except FileNotFoundError: pass
 
 
+TSC = ["node", "node_modules/typescript/bin/tsc", "--noEmit", "--incremental", "--tsBuildInfoFile", "node_modules/.cache/tsc.tsbuildinfo"]
+
+
+def _tsc(**kw):
+    """tsc incremental direto pelo node (sem npx): 26 s frio -> poucos s quando só 1 arquivo mudou (14/12/2026)."""
+    return subprocess.Popen(TSC, cwd=p.REMOTION, **kw)
+
+
+def aquecer_fundo():
+    """Dispara `padrao01.py aquecer` desanexado (não espera)."""
+    flags = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+    subprocess.Popen([sys.executable, str(AQUI / "padrao01.py"), "aquecer", "-"], creationflags=flags,
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL, close_fds=True)
+    print("  🔥 aquecendo o Remotion em segundo plano (bundle + tsc)")
+
+
+def aquecer(_slug="-"):
+    """Bundle + tsc agora. Se outro render estiver rodando, não espera (sai): o bundle velho dele não pode sumir."""
+    lk = AQUI.parent / "cache" / "render.lock"
+    if lk.exists(): print("render em andamento: aquecimento pulado"); return
+    with trava_render():
+        tp = _tsc(stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        subprocess.run(["node", "motor.mjs", "aquecer"], cwd=p.REMOTION)
+        tp.wait()
+
+
 def previa(slug):
     d = p.achar_projeto(slug)
     r = subprocess.run([sys.executable, str(d / "montar.py")], capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
@@ -117,12 +146,15 @@ def previa(slug):
     avisos = [l for l in r.stdout.splitlines() if l.startswith("  texto largo") or (l.startswith("  cobre texto") and (int(re.findall(r"[(](\d+)%", l)[-1]) >= 12 or ": impresso" in l))]   # barra antes de gastar ~1 min de render e a imagem do mosaico
     avisos += [l for l in r.stdout.splitlines() if l.startswith("  sai da célula") and any(abs(int(n)) > 550 for n in re.findall(r"\((-?\d+) a (-?\d+);", l)[0])]
     if avisos and "--mesmo-assim" not in sys.argv: sys.exit(f"✗ {len(avisos)} aviso(s) de layout: corrija o montar.py antes (ou --mesmo-assim se for proposital).")
-    if subprocess.run("npx tsc --noEmit", cwd=p.REMOTION, shell=True).returncode: sys.exit("tsc com erro")
+    tp = _tsc(stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")  # em paralelo com a prévia
     t, ts = 0, [.1]
     for c in p.ler_roteiro(d)["cenas"]:
         ts += [t + c["duracao"] * .5, t + c["duracao"] - .15]; t += c["duracao"]
     with trava_render():
-        subprocess.run([sys.executable, str(AQUI / "previa_em.py"), slug, *[f"{x:.2f}" for x in ts]], check=True)
+        pv = subprocess.run([sys.executable, str(AQUI / "previa_em.py"), slug, *[f"{x:.2f}" for x in ts]])
+    saida, _ = tp.communicate()
+    if tp.returncode: print(saida[-3000:]); sys.exit("tsc com erro (a prévia acima pode estar errada)")
+    if pv.returncode: sys.exit(pv.returncode)
 
 
 def entrega(slug):
@@ -162,4 +194,7 @@ def entrega(slug):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if len(sys.argv) < 3: sys.exit(__doc__)
-    p.achar_ffmpeg(); {"novo": novo, "voz": voz, "tempos": tempos, "previa": previa, "entrega": entrega}[sys.argv[1]](sys.argv[2])
+    p.achar_ffmpeg()
+    import time; _t = time.time()
+    {"novo": novo, "voz": voz, "tempos": tempos, "previa": previa, "entrega": entrega, "aquecer": aquecer}[sys.argv[1]](sys.argv[2])
+    import velocidade; velocidade.registrar("padrao01", sys.argv[1], sys.argv[2], time.time() - _t)

@@ -417,6 +417,143 @@
       ],
       "validar": "mosaico + _FINAL.jpg",
       "formato": "9:16"
+    },
+    "claude-video": {
+      "nome": "Claude Video (CV-*)",
+      "tecnologia": "HTML + GSAP renderizado pela CLI do HyperFrames (npx hyperframes@0.8.181 render); skill e 21 peças do Felpborges/claude-video (MIT)",
+      "skill": "claude-video",
+      "serve_para": "Motion de estúdio com perícia de referência medida em números (paleta, curvas, metas de movimento): apps com cursor de IA, papel recortado, lápis, giz de cera, shader de cidade, 3D em código.",
+      "referencia": [
+        "FERRAMENTAS/ClaudeVideo/estilos/<pasta>/ESTILO.md",
+        "FERRAMENTAS/ClaudeVideo/referencias/ (5 hábitos, perícia, movimento, loops)",
+        "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/<id>.mp4",
+        ".claude/skills/claude-video/ADAPTACAO-XGO.md"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/cena/ (cópia de estilos/<pasta>/projeto + ESTILO.md)",
+      "comandos": [
+        "github_motion.py cv-novo <slug> CV-NN",
+        "5 perguntas + cards parados (skill claude-video)",
+        "github_motion.py cv-render <slug> [high]",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "scripts/portoes.py e ritmo.py da skill + mosaico (previa_em.py) sem texto em inglês; movimento comparado com a demo (pericia-movimento.py)",
+      "formato": "16:9 nas demos; muda no hyperframes.json da cena (9:16, 1:1)"
+    },
+    "animation-styles": {
+      "nome": "Animation Styles (AS-*)",
+      "tecnologia": "Remotion 4 (SVG com filtros ou <canvas> por quadro), sem IA de imagem; 39 estilos do deenukhan/animation-styles (MIT)",
+      "skill": "animation-styles",
+      "serve_para": "Mesma história curta (6 batidas) redesenhada em 26 looks de técnica: giz, xilogravura, vitral, ukiyo-e, art déco, teatro de sombras, lidar, HUD, circuito, low-poly, blocos.",
+      "referencia": [
+        "FERRAMENTAS/AnimationStyles/src/catalog.ts (estilo → arquivo)",
+        "FERRAMENTAS/AnimationStyles/src/story.ts (batidas)",
+        "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/AS-NN.mp4",
+        ".claude/skills/animation-styles/SKILL.md"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/filme/ (cópia do projeto; node_modules em junção para FERRAMENTAS/AnimationStyles)",
+      "comandos": [
+        "github_motion.py as-novo <slug> AS-NN",
+        "src/films/<slug>.tsx (copiar o componente, trocar formas)",
+        "github_motion.py as-render <slug> [--final]",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "npm run render -- <id> --frames e olhar os quadros 50/75/149 (história legível, nada cortado) + tsc --noEmit",
+      "formato": "4:5 (1080×1350; --final 2160×2700)"
+    },
+    "style-motion": {
+      "nome": "Style Motion (SM-*)",
+      "tecnologia": "fal.ai gera cada cena em camadas transparentes; Remotion (StyleMotion.tsx) empilha e anima; ArtimindStudio/claude-style-motion-skill (MIT)",
+      "skill": "style-motion",
+      "serve_para": "Copiar qualquer estilo ilustrado a partir de imagens/vídeo de referência com arte consistente; layouts orbit, fullbleed, stack, split.",
+      "referencia": [
+        "FERRAMENTAS/StyleMotion/style-motion/SKILL.md",
+        "FERRAMENTAS/StyleMotion/style-motion/references/style-authoring.md",
+        "FERRAMENTAS/StyleMotion/examples/tulip-mania/style_motion.json",
+        "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/SM-01.mp4"
+      ],
+      "modelo_projeto": "STYLE_MOTION_PROJECTS=PROJETOS → PROJETOS/<slug>/04_data/style_motion.json",
+      "comandos": [
+        "style_motion.py doctor",
+        "style_motion.py learn|new",
+        "style_motion.py cost (OK do dono)",
+        "style_motion.py assets",
+        "style_motion.py render"
+      ],
+      "validar": "render --still por cena antes do MP4; custo registrado em 04_data; nada gerado sem OK de custo",
+      "formato": "9x16, 4x5, 1x1, 16x9"
+    },
+    "mechanism": {
+      "nome": "Mechanism (MC-*)",
+      "tecnologia": "three.js + ffmpeg; spec com fonte e portão de contas; DiegoLopez0208/mechanism (MIT)",
+      "skill": "mechanism",
+      "serve_para": "Desmontagem, vista explodida, corte e comparativo de produto/máquina/software real, cada número com fonte.",
+      "referencia": [
+        "FERRAMENTAS/refs-motion/gh-mechanism/SKILL.md",
+        "FERRAMENTAS/refs-motion/gh-mechanism/examples/<ex>",
+        "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/MC-NN.mp4"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/peca/ (cópia do exemplo)",
+      "comandos": [
+        "github_motion.py gh-novo <slug> MC-NN",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "portão do spec (números somam) + mosaico sem inglês",
+      "formato": "4:5, 9:16, 16:9"
+    },
+    "machine": {
+      "nome": "Machine (MS-*)",
+      "tecnologia": "three.js fotorrealista + solver de física, HTML único; filme por Playwright + ffmpeg; AirsupHQ/machine-skill (MIT)",
+      "skill": "machine",
+      "serve_para": "Máquina funcionando em 3D com números reais: explodir, cortar, mostrar fluxo.",
+      "referencia": [
+        "FERRAMENTAS/refs-motion/gh-machine-skill/SKILL.md",
+        "FERRAMENTAS/refs-motion/gh-machine-skill/examples/<ex>.html"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/peca/<maquina>.html",
+      "comandos": [
+        "github_motion.py gh-novo <slug> MS-NN",
+        "node scripts/record.mjs <html> previa/final.mp4 --w 1080 --h 1920",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "1 quadro de amostra antes (GTX 750) + pinkscan.mjs do repo",
+      "formato": "16:9, 9:16, 4:5"
+    },
+    "true-story-video": {
+      "nome": "True Story Video (TS-*)",
+      "tecnologia": "three + ffmpeg, revisor local; EH-bitcoin/true-story-video (MIT)",
+      "skill": "true-story-video",
+      "serve_para": "Mini-documentário de fonte primária com zoom no detalhe e revisão automática.",
+      "referencia": [
+        "FERRAMENTAS/refs-motion/gh-true-story-video/skills/true-story-video/SKILL.md",
+        "FERRAMENTAS/refs-motion/gh-true-story-video/examples/<ex>"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/peca/",
+      "comandos": [
+        "github_motion.py gh-novo <slug> TS-NN",
+        "tools/ do repo (render + revisor)",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "revisor ffmpeg do repo + fonte na tela",
+      "formato": "9:16"
+    },
+    "cinematic-film": {
+      "nome": "Cinematic Film (CF-*)",
+      "tecnologia": "Remotion 4 (câmera contínua sobre mundo de documentos), render.py; Moh4696/cinematic-skill (MIT)",
+      "skill": "cinematic-film",
+      "serve_para": "Filme narrado com câmera contínua, documentos, mapas e números caindo na palavra.",
+      "referencia": [
+        "FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film/SKILL.md",
+        "FERRAMENTAS/refs-motion/gh-cinematic-skill/examples/"
+      ],
+      "modelo_projeto": "PROJETOS/<data>_<slug>/peca/",
+      "comandos": [
+        "github_motion.py gh-novo <slug> CF-NN",
+        "python render.py --project <peca> --size 1080x1920",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "rascunho 1280×720 antes do final; voz Well no lugar de TTS pago",
+      "formato": "16:9, 9:16"
     }
   }
 }

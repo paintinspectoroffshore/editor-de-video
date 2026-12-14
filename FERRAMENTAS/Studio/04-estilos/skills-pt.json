@@ -503,5 +503,45 @@
     "titulo": "Legenda por cima do filme",
     "descricao": "Modelo de legenda (solta, trilho, embutida) sem reservar faixa na tela.",
     "categoria": "Vídeo"
+  },
+  "claude-video": {
+    "titulo": "Claude Video (estúdio de motion)",
+    "descricao": "Motion de estúdio em HTML + GSAP com perícia da referência medida em números; 15 estilos CV-* no Studio.",
+    "categoria": "Vídeo"
+  },
+  "animation-styles": {
+    "titulo": "Animation Styles (39 looks em código)",
+    "descricao": "Uma história curta redesenhada em looks de técnica (giz, xilogravura, vitral, lidar, HUD) no Remotion; cards AS-*.",
+    "categoria": "Vídeo"
+  },
+  "style-motion": {
+    "titulo": "Style Motion (qualquer estilo por referência)",
+    "descricao": "Aprende um estilo de imagens/vídeo, gera camadas no fal.ai (pago) e anima em Remotion; card SM-01.",
+    "categoria": "Vídeo"
+  },
+  "mechanism": {
+    "titulo": "Mechanism (desmontagem com fonte)",
+    "descricao": "Vista explodida, corte e comparativo de objeto real em three.js; todo número com fonte e portão de contas; cards MC-*.",
+    "categoria": "Vídeo"
+  },
+  "machine": {
+    "titulo": "Machine (máquina 3D em corte)",
+    "descricao": "Máquina 3D fotorrealista com física num HTML: explode, corta, mostra fluxo; filme de 20–30 s; cards MS-*.",
+    "categoria": "Vídeo"
+  },
+  "true-story-video": {
+    "titulo": "True Story (mini-documentário)",
+    "descricao": "Fato documentado vira mini-documentário com zoom no detalhe e revisor local; cards TS-*.",
+    "categoria": "Vídeo"
+  },
+  "cinematic-film": {
+    "titulo": "Cinematic Film (filme narrado)",
+    "descricao": "Filme narrado em código: câmera contínua sobre fotos, documentos, mapas e números; cards CF-*.",
+    "categoria": "Vídeo"
+  },
+  "documentary-collage-motion": {
+    "titulo": "Colagem de documentário",
+    "descricao": "Colagem de documentário 9:16 em HyperFrames + GSAP com película 35 mm e QA visual; card DC-01.",
+    "categoria": "Vídeo"
   }
 }

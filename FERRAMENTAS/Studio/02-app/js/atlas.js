@@ -116,9 +116,9 @@
 
       // card Opuscar no MESMO formato do Atlas (cartao), com ações próprias (prompt do estilo de filme)
       const opPrompt = async (it) => (await XG.get('/api/estilo/' + it.id)).prompts.prompt.replace('[TEMA]', '[TEMA DO VÍDEO]');
-      const ehMF = (it) => /^(MF|AN|CM)-/.test(String(it.id));  // GitHub (MotionForge, Animate, Claude Motion): mesma grade, logo depois dos Opuscar
-      const SKILL_GH = { MF: 'motionforge', AN: 'animate', CM: 'cm-motion-design' };
-      const NOME_GH = { MF: 'MotionForge', AN: 'Animate', CM: 'Claude Motion' };
+      const ehMF = (it) => /^(MF|AN|CM|CV|AS|SM|MC|TS|MS|CF|DC|DE)-/.test(String(it.id));  // GitHub (MotionForge, Animate, Claude Motion, Claude Video, Animation Styles, Style Motion): mesma grade, logo depois dos Opuscar
+      const SKILL_GH = { MF: 'motionforge', AN: 'animate', CM: 'cm-motion-design', CV: 'claude-video', AS: 'animation-styles', SM: 'style-motion', MC: 'mechanism', TS: 'true-story-video', MS: 'machine', CF: 'cinematic-film', DC: 'documentary-collage-motion', DE: 'objeto-3d-realista' };
+      const NOME_GH = { MF: 'MotionForge', AN: 'Animate', CM: 'Claude Motion', CV: 'Claude Video', AS: 'Animation Styles', SM: 'Style Motion', MC: 'Mechanism', TS: 'True Story', MS: 'Machine', CF: 'Cinematic Film', DC: 'Documentary Collage', DE: 'Decoder' };
       const pref = (it) => String(it.id).slice(0, 2);
       const ehDemo = (i) => (i.selo === 'Opuscar' || ehMF(i)) && i.video;
       const opCtx = {

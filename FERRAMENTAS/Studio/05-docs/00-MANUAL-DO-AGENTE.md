@@ -40,6 +40,9 @@ Regra-mãe: **cada card tem um motor, e cada motor tem a sua referência, o seu 
 | carrossel de formato (mito×verdade, ranking…) | `carrossel` (C02–C36) | ig-carousel-planner |
 | carrossel premium/vivo | `criador-carrosseis` (C37–C45) | criador-de-carrosseis |
 | vídeo longo para cortes | `cortes.py analisar/cortar` | video-audio |
+| motion de estúdio (app com cursor de IA, papel recortado, lápis, giz, shader de cidade), CV-* | `claude-video` | claude-video |
+| look de técnica (xilogravura, vitral, ukiyo-e, teatro de sombras, lidar, HUD, circuito, low-poly), AS-* | `animation-styles` | animation-styles |
+| "copia esse estilo ilustrado" com imagens de referência (fal.ai pago), SM-01 | `style-motion` | style-motion |
 
 ## 3. Motores (ficha completa: `04-estilos/motores.json`)
 Cada motor lista: **tecnologia** (onde roda) · **serve para** · **referência** (ler antes) · **modelo de projeto** (copiar, não começar do zero) · **comandos** · **validar**.
@@ -88,6 +91,7 @@ HTML + `seek(t)` + Playwright + ffmpeg. Leia primeiro `.claude/skills/criador-de
 | `eleven.py` | saldo e testes de pronúncia (créditos) |
 | `enviar.py` | entregar ao Hermes (app do dono) e ajustar legenda/respostas |
 | `cortes.py` | vídeo longo → cortes 9:16 |
+| `github_motion.py` | motores do GitHub: hf-novo, an-novo/an-render, cv-novo/cv-render, as-novo/as-render |
 | `auditar.py` · `limpeza.py` | auditoria e faxina no fim |
 
 ## 5. Pasta de projeto (padrão)

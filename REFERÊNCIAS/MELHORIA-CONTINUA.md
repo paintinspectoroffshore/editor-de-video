@@ -264,3 +264,14 @@ Custo: ~US$ 7,25, 70 min, 2 renders, 6 prévias, voz com 11 falas a mais. Causas
 - ✅ **Fotógrafo 20+ min:** `fotos.py baixar` em paralelo (4 fios), timeout 15 s (era 40), cai na miniatura se o original travar, JPG ≤ 1100 px (era 1600), grava `creditos.json` a cada foto. 2 fotos: 1,6 s. `.claude/agents/fotografo.md`: prazo duro 5 min, só `fotos.py` + `recortar.py` (PNG ≤ 1100 px), troca de fonte na hora, proibido curl/PNG cru.
 - ✅ **`limpeza.py` 48 s → 5,4 s** (roda em todo fim de sessão e no `entrega`): `os.scandir` com uma única varredura de PROJETOS/CARROSSEIS em vez de `rglob`+`stat` repetidos (151 mil stats). Saída conferida igual à antiga.
 - 🟡 Não mexido: `ritmo.py` (3,5 s) e `verificar.py --hook` (0,3 s) já são rápidos; `dissecar` ainda custa ~35–70 s por vídeo de 30 s na 1ª vez (fluxo óptico).
+
+## 14/12/2026 · "renderização lenta": empacotador e tsc (antes × depois, mesma carga de CPU)
+- ✅ **Causa:** todo vídeo do 01 cria um `finos_N.ts` → muda o hash do `src/` → o `motor.mjs` reempacotava o Remotion do zero (webpack sem cache) na 1ª prévia de cada vídeo.
+- ✅ **Bundle: 215 s → 14 s (frio) → 5,5 s (cache)** trocando webpack por **rspack** + cache persistente (`motor.mjs`; webpack com cache ficou em 86 s). Prova: 4 quadros do vídeo paradoxo com 0 pixel diferente; 20 de 21 composições renderizam igual nos dois (a 21ª falha nos dois por falta de mídia no teste). Volta: `MOTOR_WEBPACK=1`.
+- ✅ **Prévia do mesmo vídeo: 41 s → 25 s.** `Config.setRspack(true)` também no Remotion, ClaudeMotion e AnimationStyles (quadro de teste 130 s → 33 s).
+- ✅ **tsc: 37,6 s → 8 s** (`--incremental` direto pelo node, sem npx) e agora roda **em paralelo** com a prévia (sai do caminho).
+- ✅ **`padrao01.py aquecer`**: a voz dispara bundle + tsc em segundo plano; a prévia já acha tudo pronto. Não espera se houver render na fila.
+- ✅ **`velocidade.py`**: toda etapa do `padrao01.py` e todo render do `github_motion.py` gravam o tempo em `00-SISTEMA/cache/tempos.csv`; o resumo mostra média, melhor e pior por etapa. Regra: "está lento" = rodar `velocidade.py` antes de mexer.
+- ✅ AnimationStyles: `node_modules` compartilhado por junção em cada vídeo (sem `npm install` por projeto); `render.mjs` com aspas no binário (pasta com espaço quebrava no Windows).
+- 🟡 Não medido limpo: a máquina estava a 98% de CPU por outras sessões (render de outro projeto + tsc de outro projeto). Números acima são comparações na mesma carga; em máquina livre tudo cai mais.
+- 🔸 Próximo: render do vídeo em si (captura de quadros) continua ~4 min/60 s; o ganho grande ali é não renderizar 2× (render antecipado já é regra).

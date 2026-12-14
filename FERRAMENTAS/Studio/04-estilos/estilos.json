@@ -3196,6 +3196,1947 @@
       "prompt": "Quero um vídeo no estilo CM-03 MOTOR DE FOGUETE EM RAIO-X (3D) (motor Claude Motion em FERRAMENTAS/ClaudeMotion; skills cm-web-sims, cm-review-loop e cm-sound-design) sobre: [TEMA].\n\n- Formato: [9:16 / 4:5 / 16:9].\n- Textos na tela: [FRASES EM PT-BR].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, revise com a folha de contato antes de me mostrar e pare na prévia.",
       "video": "catalogo/_GITHUB-MOTION/demos/CM-03.mp4",
       "poster": "catalogo/_GITHUB-MOTION/demos/CM-03.jpg"
+    },
+    {
+      "id": "CV-01",
+      "nome": "App de design com cursor de IA",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "App claro desenhado em código: um cursor de IA monta uma thumbnail de verdade (fundo, recorte, título, seta, selo, variações) e a câmera voa entre painel e canvas.",
+      "bom_para": "Mostrar uma ferramenta trabalhando sozinha, antes/depois de thumbnail, demo de produto.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/app-de-design/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-01"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-01",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-01 APP DE DESIGN COM CURSOR DE IA (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/app-de-design/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-01\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-01.jpg"
+    },
+    {
+      "id": "CV-02",
+      "nome": "App de motion com cursor de IA",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "App escuro de animação: o cursor digita o título, cria keyframes, puxa a curva e prende uma legenda numa pessoa; um relógio só move tudo junto.",
+      "bom_para": "Explicar automação, bastidor de edição, ferramenta de IA em ação.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/app-de-motion/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-02"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-02",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-02 APP DE MOTION COM CURSOR DE IA (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/app-de-motion/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-02\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-02.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-02.jpg"
+    },
+    {
+      "id": "CV-03",
+      "nome": "Avião 3D em código (hangar)",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Avião feito só com three.js num hangar com painel: o cursor mexe em hélice e flaps, troca a pintura e um controle passa o 3D para ilustração chapada antes da decolagem.",
+      "bom_para": "Produto 3D configurável, \"feito só com código\", vitrine técnica.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/aviao-em-codigo/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-03"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-03",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-03 AVIÃO 3D EM CÓDIGO (HANGAR) (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/aviao-em-codigo/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-03\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-03.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-03.jpg"
+    },
+    {
+      "id": "CV-04",
+      "nome": "Papel recortado em loop do dia",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Montanha de papel com borda cortada à mão e terraços que descem como ondas, atravessando manhã, pôr do sol, noite e madrugada em loop.",
+      "bom_para": "Abertura calma, fundo em loop, passagem de tempo.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/barco-e-montanha/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-04"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-04",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-04 PAPEL RECORTADO EM LOOP DO DIA (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/barco-e-montanha/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-04\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-04.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-04.jpg"
+    },
+    {
+      "id": "CV-05",
+      "nome": "Diagrama de fluxo azul-marinho",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Grade de pontos em azul-marinho: cinco nós (Pedido → Plano → Código → Teste → No ar) nascem um a um enquanto um pulso percorre o fio e a câmera anda um passo por vez.",
+      "bom_para": "Processo em etapas, pipeline, \"como funciona\" em 12 s.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/diagrama-azul-marinho/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-05"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-05",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-05 DIAGRAMA DE FLUXO AZUL-MARINHO (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/diagrama-azul-marinho/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-05\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-05.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-05.jpg"
+    },
+    {
+      "id": "CV-06",
+      "nome": "Mundo desenhado a lápis",
+      "familia": "Claude Video (GitHub)",
+      "formato": "1:1",
+      "status": "SOB PEDIDO",
+      "descricao": "Um lápis desenha em traço preto sobre papel claro a chegada de um dirigível numa ilha flutuante; a câmera segue o lápis colada no detalhe e abre para o desenho inteiro.",
+      "bom_para": "Historinha de origem, mascote, mundo que se constrói.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/dirigivel-a-lapis/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-06"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-06",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-06 MUNDO DESENHADO A LÁPIS (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/dirigivel-a-lapis/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-06\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 1:1).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-06.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-06.jpg"
+    },
+    {
+      "id": "CV-07",
+      "nome": "Documento vira portal",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Um documento desenhado à mão vira portal: a câmera mergulha no ponto final, atravessa um mundo noturno (cosmos, prisma, fitas de filme) e volta com o documento virado vídeo.",
+      "bom_para": "\"De texto a vídeo\", transformação, lançamento de ferramenta.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/documento-vira-video/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-07"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-07",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-07 DOCUMENTO VIRA PORTAL (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/documento-vira-video/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-07\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-07.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-07.jpg"
+    },
+    {
+      "id": "CV-08",
+      "nome": "Editor de vídeo com cursor de IA",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Interface de editor desenhada em código: o cursor marca silêncios, corta, arrasta cenas, ajusta cor e exporta; no fim o programa se desmonta e sobra o vídeo pronto.",
+      "bom_para": "Bastidor de edição, ferramenta de IA para vídeo, tutorial rápido.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/editor-ia/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-08"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-08",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-08 EDITOR DE VÍDEO COM CURSOR DE IA (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/editor-ia/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-08\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-08.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-08.jpg"
+    },
+    {
+      "id": "CV-09",
+      "nome": "Nanquim que vira fotografia",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Pincel seco de nanquim desenha a serra, a tinta enche as montanhas, chegam névoa e lua; aos 16 s o desenho vira fotografia e a noite cai. Usa 3 imagens geradas (troque por foto livre se não houver chave).",
+      "bom_para": "Virada de impacto, antes/depois, abertura cinematográfica.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/festival-da-lua/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-09"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-09",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-09 NANQUIM QUE VIRA FOTOGRAFIA (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/festival-da-lua/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-09\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-09.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-09.jpg"
+    },
+    {
+      "id": "CV-10",
+      "nome": "Giz de cera em loop (5 s)",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Giz de cera e canetinha em papel-cartão azul-noite: a palavra se escreve, ganha sublinhado, laço, seta, brilhos e coração, e a borracha apaga tudo para o loop recomeçar.",
+      "bom_para": "Vinheta, palavra-chave do vídeo, loop de tela.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/giz-de-cera/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-10"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-10",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-10 GIZ DE CERA EM LOOP (5 S) (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/giz-de-cera/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-10\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-10.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-10.jpg"
+    },
+    {
+      "id": "CV-11",
+      "nome": "Interface escura em 3D",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "App escuro grande sangrando do quadro visto por câmera 3D que desliza (inclinada, plana, virada) até a manchete final; cursor verde faz a ação.",
+      "bom_para": "Lançamento de app/SaaS, recurso novo, painel de produto.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/interface-escura-3d/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-11"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-11",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-11 INTERFACE ESCURA EM 3D (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/interface-escura-3d/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-11\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-11.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-11.jpg"
+    },
+    {
+      "id": "CV-12",
+      "nome": "Livro pop-up de papel (16:9)",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Folhas de papel recortado pousam uma a uma numa página creme (colinas, sol, ondas) e as letras do título caem com a própria sombra.",
+      "bom_para": "Abertura de série, \"passo a passo\", tema leve.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/livro-pop-up/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-12"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-12",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-12 LIVRO POP-UP DE PAPEL (16:9) (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/livro-pop-up/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-12\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-12.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-12.jpg"
+    },
+    {
+      "id": "CV-13",
+      "nome": "Cidade em shader do pôr do sol à noite",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Porto desenhado em shader, sem texto: do barco, a câmera vê o pôr do sol, gira pela água até a estátua na frente dos prédios, a lua nasce e as luzes acendem de baixo para cima.",
+      "bom_para": "Fundo cinematográfico, abertura sem texto, passagem de tempo.",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/porto-de-nova-york/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-13"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-13",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-13 CIDADE EM SHADER DO PÔR DO SOL À NOITE (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/porto-de-nova-york/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-13\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-13.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-13.jpg"
+    },
+    {
+      "id": "CV-14",
+      "nome": "Sessão na mesa (aquarela com agente)",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Desenho animado em aquarela de uma sessão real pessoa × agente: cada recado chega num objeto de papel (avião = pedido, folha = resposta, martelo = correção, borboleta = elogio).",
+      "bom_para": "Explicar como se trabalha com agente de IA, bastidor, narrativa longa (até 60 s).",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/sessao-na-mesa/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-14"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-14",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-14 SESSÃO NA MESA (AQUARELA COM AGENTE) (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/sessao-na-mesa/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-14\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-14.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-14.jpg"
+    },
+    {
+      "id": "CV-15",
+      "nome": "Showreel em fundo claro (120 BPM)",
+      "familia": "Claude Video (GitHub)",
+      "formato": "16:9",
+      "status": "SOB PEDIDO",
+      "descricao": "Sete capítulos numerados numa moldura de estúdio (cantoneiras, timecode, BPM), anotações à mão em caneta vermelha e um pôster suíço que dança; tudo bate a cada 0,5 s.",
+      "bom_para": "Portfólio, retrospectiva, \"o que eu fiz este ano\".",
+      "referencia": "Felpborges/claude-video (MIT) · FERRAMENTAS/ClaudeVideo/estilos/showreel/ESTILO.md",
+      "skill": "claude-video",
+      "motor": "claude-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "cv-novo",
+        "<slug>",
+        "CV-15"
+      ],
+      "passos": [
+        "github_motion.py cv-novo <slug> CV-15",
+        "ler cena/ESTILO.md (lei da peça) + 5 perguntas da skill claude-video",
+        "cards parados para aprovação → reescrever cena/index.html com o tema (PT-BR)",
+        "github_motion.py cv-render <slug> (rascunho) → mosaico → cv-render <slug> high",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo CV-15 SHOWREEL EM FUNDO CLARO (120 BPM) (skill claude-video; ficha FERRAMENTAS/ClaudeVideo/estilos/showreel/ESTILO.md) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py cv-novo <slug> CV-15\n- Formato: [9:16 / 16:9 / 1:1] (a demo é 16:9).\n- Textos na tela: [FRASES EM PT-BR, ou \"proponha\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR. Siga a perícia da ficha (paleta, curvas, metas de movimento), mostre os cards parados e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/CV-15.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CV-15.jpg"
+    },
+    {
+      "id": "AS-02",
+      "nome": "Quadro de giz",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Giz colorido empoeirado em quadro verde-escuro com moldura de madeira. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Aula rápida, conceito de escola, nostalgia.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (02-chalkboard)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-02"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-02",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-02 QUADRO DE GIZ (skill animation-styles, estilo 02-chalkboard; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-02\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-02.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-02.jpg"
+    },
+    {
+      "id": "AS-09",
+      "nome": "Croqui urbano",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Nanquim solto com aguadas de aquarela e uma rua ao fundo. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Cidade, viagem, história com cenário.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (09-urban-sketch)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-09"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-09",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-09 CROQUI URBANO (skill animation-styles, estilo 09-urban-sketch; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-09\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-09.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-09.jpg"
+    },
+    {
+      "id": "AS-10",
+      "nome": "Livro de colorir com giz de cera",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Riscos de giz de cera como livro infantil, com sol e lápis em volta. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Explicar para criança, tema leve.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (10-crayon-book)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-10"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-10",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-10 LIVRO DE COLORIR COM GIZ DE CERA (skill animation-styles, estilo 10-crayon-book; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-10\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-10.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-10.jpg"
+    },
+    {
+      "id": "AS-13",
+      "nome": "Traço único contínuo",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Uma única linha branca, sem tirar a caneta, desenha tudo sobre cor chapada forte. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Ideia simples, minimalismo, transição elegante.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (13-one-line)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-13"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-13",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-13 TRAÇO ÚNICO CONTÍNUO (skill animation-styles, estilo 13-one-line; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-13\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-13.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-13.jpg"
+    },
+    {
+      "id": "AS-16",
+      "nome": "Cel com linha fervendo",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Desenho animado quadro a quadro: contorno de nanquim que treme (ferve) a cada poucos quadros. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Cartum clássico, personagem, humor.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (16-cel-line-boil)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-16"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-16",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-16 CEL COM LINHA FERVENDO (skill animation-styles, estilo 16-cel-line-boil; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-16\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-16.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-16.jpg"
+    },
+    {
+      "id": "AS-22",
+      "nome": "Bonequinho de palito",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Bonequinho branco de cabeça redonda sob uma luminária pendurada. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Situação do dia a dia, humor seco, tutorial.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (22-stick-figure)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-22"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-22",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-22 BONEQUINHO DE PALITO (skill animation-styles, estilo 22-stick-figure; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-22\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-22.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-22.jpg"
+    },
+    {
+      "id": "AS-24",
+      "nome": "Papel recortado vermelho",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Papel vermelho rendado com flores e padrões sobre fundo quente. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Data comemorativa, tradição, tema festivo.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (24-red-papercut)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-24"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-24",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-24 PAPEL RECORTADO VERMELHO (skill animation-styles, estilo 24-red-papercut; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-24\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-24.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-24.jpg"
+    },
+    {
+      "id": "AS-25",
+      "nome": "Livro pop-up (4:5)",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Página de livro pop-up: cartões em camadas que se levantam com dobras e sombras. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Passo a passo, história em camadas.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (25-paper-pop-up)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-25"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-25",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-25 LIVRO POP-UP (4:5) (skill animation-styles, estilo 25-paper-pop-up; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-25\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-25.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-25.jpg"
+    },
+    {
+      "id": "AS-27",
+      "nome": "Teatro de sombras",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Bonecos pretos vazados em varetas, iluminados por trás numa tela que brilha. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Lenda, origem, mistério.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (27-shadow-puppet)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-27"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-27",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-27 TEATRO DE SOMBRAS (skill animation-styles, estilo 27-shadow-puppet; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-27\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-27.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-27.jpg"
+    },
+    {
+      "id": "AS-28",
+      "nome": "Xilogravura",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Gravura em preto e branco com sulcos de goiva e bordas ásperas. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Cordel, história antiga, tom solene.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (28-woodcut)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-28"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-28",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-28 XILOGRAVURA (skill animation-styles, estilo 28-woodcut; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-28\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-28.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-28.jpg"
+    },
+    {
+      "id": "AS-31",
+      "nome": "Serigrafia (pôster em camadas)",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Camadas de tinta chapada, raios de sol e leve desencaixe de impressão. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Anúncio, evento, chamada forte.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (31-silkscreen-poster)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-31"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-31",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-31 SERIGRAFIA (PÔSTER EM CAMADAS) (skill animation-styles, estilo 31-silkscreen-poster; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-31\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-31.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-31.jpg"
+    },
+    {
+      "id": "AS-33",
+      "nome": "Ukiyo-e (gravura japonesa)",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Cor chapada e contorno de nanquim como xilogravura japonesa, com nuvens e flores. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Tema japonês, calma, estética.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (33-ukiyo-e)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-33"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-33",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-33 UKIYO-E (GRAVURA JAPONESA) (skill animation-styles, estilo 33-ukiyo-e; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-33\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-33.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-33.jpg"
+    },
+    {
+      "id": "AS-34",
+      "nome": "Art déco",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Linhas douradas, molduras em degrau e raios de sol sobre verde-petróleo, cartaz anos 20. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Luxo, número de impacto, prêmio.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (34-art-deco)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-34"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-34",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-34 ART DÉCO (skill animation-styles, estilo 34-art-deco; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-34\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-34.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-34.jpg"
+    },
+    {
+      "id": "AS-35",
+      "nome": "Vitral",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Vidros coloridos e chumbo preto numa janela em arco, a luz atravessa. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Tom épico, revelação.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (35-stained-glass)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-35"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-35",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-35 VITRAL (skill animation-styles, estilo 35-stained-glass; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-35\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-35.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-35.jpg"
+    },
+    {
+      "id": "AS-39",
+      "nome": "Diorama Memphis (anos 80)",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Design Memphis: padrões berrantes, rabiscos e piso xadrez num quartinho. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Pop, divertido, produto jovem.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (39-memphis-diorama)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-39"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-39",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-39 DIORAMA MEMPHIS (ANOS 80) (skill animation-styles, estilo 39-memphis-diorama; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-39\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-39.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-39.jpg"
+    },
+    {
+      "id": "AS-51",
+      "nome": "Explicador de adesivos",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Adesivos recortados com borda branca que pipocam, com palavras-adesivo. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Lista rápida, dicas, explicador alegre.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (51-sticker-explainer)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-51"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-51",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-51 EXPLICADOR DE ADESIVOS (skill animation-styles, estilo 51-sticker-explainer; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-51\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-51.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-51.jpg"
+    },
+    {
+      "id": "AS-57",
+      "nome": "Ilha low-poly 3D",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "3D facetado: o objeto numa ilhazinha com coqueiros num mar de polígonos. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Mundo em miniatura, jogo, leveza.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (57-low-poly-island)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-57"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-57",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-57 ILHA LOW-POLY 3D (skill animation-styles, estilo 57-low-poly-island; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-57\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-57.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-57.jpg"
+    },
+    {
+      "id": "AS-58",
+      "nome": "Brinquedo de blocos",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Tudo montado com blocos de brinquedo e pinos sobre base verde (genérico, sem marca). Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Montar algo peça por peça, engenharia para leigos.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (58-brick-toy)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-58"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-58",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-58 BRINQUEDO DE BLOCOS (skill animation-styles, estilo 58-brick-toy; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-58\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-58.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-58.jpg"
+    },
+    {
+      "id": "AS-59",
+      "nome": "Produto de vidro (3D)",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Objeto de vidro transparente iluminado como foto de produto, com refração e brilho. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Produto premium, tecnologia limpa.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (59-glass-product)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-59"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-59",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-59 PRODUTO DE VIDRO (3D) (skill animation-styles, estilo 59-glass-product; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-59\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-59.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-59.jpg"
+    },
+    {
+      "id": "AS-70",
+      "nome": "Cinema mudo",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Filme P&B anos 20: grão, cintilação, riscos, cortina de palco e intertítulos. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Humor retrô, \"antigamente\", história.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (70-silent-film)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-70"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-70",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-70 CINEMA MUDO (skill animation-styles, estilo 70-silent-film; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-70\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-70.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-70.jpg"
+    },
+    {
+      "id": "AS-80",
+      "nome": "Escaneamento lidar",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Nuvem de pontos 3D brilhante, como escaneamento a laser, em azul e dourado. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Tecnologia, mapeamento, IA \"enxergando\".",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (80-lidar-survey)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-80"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-80",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-80 ESCANEAMENTO LIDAR (skill animation-styles, estilo 80-lidar-survey; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-80\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-80.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-80.jpg"
+    },
+    {
+      "id": "AS-81",
+      "nome": "Microscópio",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Visão por lente redonda de microscópio: bolhas e partículas. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Ciência, \"por dentro\", detalhe invisível.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (81-microscope)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-81"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-81",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-81 MICROSCÓPIO (skill animation-styles, estilo 81-microscope; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-81\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-81.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-81.jpg"
+    },
+    {
+      "id": "AS-84",
+      "nome": "HUD holográfico",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Holograma ciano de ficção científica com aramado, leituras e medidor. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Futuro, dados ao vivo, IA.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (84-hologram-hud)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-84"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-84",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-84 HUD HOLOGRÁFICO (skill animation-styles, estilo 84-hologram-hud; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-84\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-84.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-84.jpg"
+    },
+    {
+      "id": "AS-85",
+      "nome": "Placa de circuito",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Placa verde onde o fluxo corre pelas trilhas de cobre que acendem. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Hardware, como o computador pensa, energia.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (85-circuit-board)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-85"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-85",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-85 PLACA DE CIRCUITO (skill animation-styles, estilo 85-circuit-board; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-85\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-85.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-85.jpg"
+    },
+    {
+      "id": "AS-87",
+      "nome": "Movimento líquido",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Formas lisas, brilhantes e elásticas que esticam e assentam como líquido. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Abertura de marca, transição, produto.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (87-liquid-motion)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-87"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-87",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-87 MOVIMENTO LÍQUIDO (skill animation-styles, estilo 87-liquid-motion; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-87\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-87.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-87.jpg"
+    },
+    {
+      "id": "AS-89",
+      "nome": "Abstrato generativo",
+      "familia": "Animation Styles (GitHub)",
+      "formato": "4:5",
+      "status": "SOB PEDIDO",
+      "descricao": "Milhares de traços num campo de fluxo que formam os objetos da história. Desenhado 100% em código (Remotion), sem IA de imagem; história em 6 batidas.",
+      "bom_para": "Arte, IA generativa, vinheta.",
+      "referencia": "deenukhan/animation-styles (MIT) · FERRAMENTAS/AnimationStyles/src/catalog.ts (89-generative-abstract)",
+      "skill": "animation-styles",
+      "motor": "animation-styles",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "as-novo",
+        "<slug>",
+        "AS-89"
+      ],
+      "passos": [
+        "github_motion.py as-novo <slug> AS-89",
+        "tabela das 6 batidas (ator, ação, resultado, depois) com o tema",
+        "copiar o componente do estilo para filme/src/films/<slug>.tsx e trocar as formas (skill animation-styles)",
+        "github_motion.py as-render <slug> (prévia 720×900) → quadros → as-render <slug> --final",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo AS-89 ABSTRATO GENERATIVO (skill animation-styles, estilo 89-generative-abstract; código em FERRAMENTAS/AnimationStyles) sobre: [TEMA].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py as-novo <slug> AS-89\n- A história nas 6 batidas: [QUEM ENTRA, O QUE FAZ, O QUE ENCHE/CRESCE, O QUE SOBE NO FIM] ou \"proponha\".\n- Formato: [4:5 / 9:16].\n- Duração: [5 s / mais longa].\n\nTexto na tela só em PT-BR. Mostre a tabela das batidas e pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/AS-89.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/AS-89.jpg"
+    },
+    {
+      "id": "SM-01",
+      "nome": "Qualquer estilo por referência (camadas de IA + Remotion)",
+      "familia": "Style Motion (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO · fal.ai pago (só com OK de custo)",
+      "descricao": "Aprende um estilo a partir de 3–4 imagens ou um vídeo, gera cada cena em camadas transparentes (fundo, herói, objetos) no fal.ai e anima as camadas em código; layouts orbit, fullbleed, stack e split.",
+      "bom_para": "Estilo ilustrado que o código puro não alcança (pintura, colagem, ilustração), com arte consistente cena a cena.",
+      "referencia": "ArtimindStudio/claude-style-motion-skill (MIT) · FERRAMENTAS/StyleMotion/style-motion/SKILL.md",
+      "skill": "style-motion",
+      "motor": "style-motion",
+      "comando_novo": [
+        "FERRAMENTAS/StyleMotion/style-motion/scripts/style_motion.py",
+        "doctor"
+      ],
+      "passos": [
+        "style_motion.py doctor (precisa FAL_KEY em 00-SISTEMA/segredos/)",
+        "style_motion.py learn <nome> <refs> (estilo novo) ou styles",
+        "style_motion.py new <slug> --style S --format 9x16 --scenes N",
+        "style_motion.py cost → OK do dono → assets <slug>",
+        "style_motion.py render <slug> --still → render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo SM-01 (skill style-motion: camadas geradas no fal.ai + animação em Remotion) sobre: [TEMA].\n\n- Estilo: [UM SALVO, ou IMAGENS/VÍDEO DE REFERÊNCIA para aprender].\n- Formato: [9x16 / 4x5 / 1x1 / 16x9].\n- Cenas: [N].\n\nANTES de gerar qualquer camada, me mostre o custo (style_motion.py cost) e espere meu OK. Tudo em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/SM-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/SM-01.jpg"
+    },
+    {
+      "id": "MC-01",
+      "nome": "Motor 4 tempos desmontado",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Motor de carro explodido peça a peça, com cotas e fonte em cada número. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/k20a",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-01"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-01 MOTOR 4 TEMPOS DESMONTADO (skill mechanism, exemplo examples/k20a) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-01\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-01.jpg"
+    },
+    {
+      "id": "MC-02",
+      "nome": "Tecla de teclado mecânico por dentro",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Haste, mola e contatos de uma tecla mecânica separados e medidos. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/switch",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-02"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-02 TECLA DE TECLADO MECÂNICO POR DENTRO (skill mechanism, exemplo examples/switch) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-02\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-02.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-02.jpg"
+    },
+    {
+      "id": "MC-03",
+      "nome": "Fechadura de pinos em corte",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Cilindro, pinos e molas em corte: por que só a chave certa gira. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/lock",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-03"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-03 FECHADURA DE PINOS EM CORTE (skill mechanism, exemplo examples/lock) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-03\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-03.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-03.jpg"
+    },
+    {
+      "id": "MC-04",
+      "nome": "Cubo de bicicleta de 3 marchas",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Trem de engrenagens planetárias aberto, marcha por marcha. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/hub",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-04"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-04 CUBO DE BICICLETA DE 3 MARCHAS (skill mechanism, exemplo examples/hub) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-04\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-04.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-04.jpg"
+    },
+    {
+      "id": "MC-05",
+      "nome": "Máquina de cifra (rotores)",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Rotores, refletor e fiação de uma máquina de cifra, com o caminho da letra. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/enigma",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-05"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-05 MÁQUINA DE CIFRA (ROTORES) (skill mechanism, exemplo examples/enigma) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-05\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-05.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-05.jpg"
+    },
+    {
+      "id": "MC-06",
+      "nome": "Processador por dentro",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Chip clássico aberto: blocos internos e o caminho de uma instrução. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/mos6502",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-06"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-06 PROCESSADOR POR DENTRO (skill mechanism, exemplo examples/mos6502) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-06\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-06.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-06.jpg"
+    },
+    {
+      "id": "MC-07",
+      "nome": "Placa de vídeo desmontada",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Cooler, placa, VRAM e GPU separados em camadas com medidas. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/rtx4090",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-07"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-07 PLACA DE VÍDEO DESMONTADA (skill mechanism, exemplo examples/rtx4090) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-07\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-07.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-07.jpg"
+    },
+    {
+      "id": "MC-08",
+      "nome": "Cubo mágico por dentro",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Núcleo, eixos e peças de um cubo mágico desmontados. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/rubik",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-08"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-08 CUBO MÁGICO POR DENTRO (skill mechanism, exemplo examples/rubik) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-08\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-08.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-08.jpg"
+    },
+    {
+      "id": "MC-09",
+      "nome": "Comparativo de 2 celulares",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Dois celulares lado a lado, peça contra peça, com números da ficha técnica. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/phones",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-09"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-09 COMPARATIVO DE 2 CELULARES (skill mechanism, exemplo examples/phones) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-09\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-09.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-09.jpg"
+    },
+    {
+      "id": "MC-10",
+      "nome": "Antes × depois de geração",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Duas gerações do mesmo produto comparadas com cotas. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/s25-vs-s26",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-10"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-10 ANTES × DEPOIS DE GERAÇÃO (skill mechanism, exemplo examples/s25-vs-s26) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-10\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-10.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-10.jpg"
+    },
+    {
+      "id": "MC-11",
+      "nome": "Software por dentro (algoritmo)",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Um algoritmo de software mostrado como máquina: dados entrando e saindo, passo a passo. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/react",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-11"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-11 SOFTWARE POR DENTRO (ALGORITMO) (skill mechanism, exemplo examples/react) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-11\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-11.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-11.jpg"
+    },
+    {
+      "id": "MC-12",
+      "nome": "Compressão de arquivo por dentro",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Texto vira bytes comprimidos e volta: cada etapa explicada e conferida. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/winrar",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-12"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-12 COMPRESSÃO DE ARQUIVO POR DENTRO (skill mechanism, exemplo examples/winrar) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-12\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-12.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-12.jpg"
+    },
+    {
+      "id": "MC-13",
+      "nome": "Formato de arquivo byte a byte",
+      "familia": "Mechanism (GitHub)",
+      "formato": "4:5 (sai 9:16 / 16:9)",
+      "status": "SOB PEDIDO",
+      "descricao": "Os bytes de um arquivo compactado explicados um a um. Vista explodida em three.js; número sem fonte trava o render.",
+      "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/rar5",
+      "skill": "mechanism",
+      "motor": "mechanism",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MC-13"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> <id> (copia o exemplo para PROJETOS/<data>_<slug>/peca/)",
+        "skill mechanism: pesquisa com fonte → spec (SPEC/MEASURED/DERIVED/ESTIMATED) → portão de contas",
+        "textos da tela em PT-BR",
+        "node scripts/render.mjs <peca>/index.html --aspect 9:16 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MC-13 FORMATO DE ARQUIVO BYTE A BYTE (skill mechanism, exemplo examples/rar5) sobre: [OBJETO/PRODUTO].\n\n- Comece com: python 00-SISTEMA/bin/github_motion.py gh-novo <slug> MC-13\n- Fontes: [LINKS, ou \"pesquise ficha técnica + teardown\"].\n- Formato: [9:16 / 16:9].\n- Duração: até [SEGUNDOS] s.\n\nTodo número com fonte e etiqueta (SPEC/MEDIDO/DERIVADO/ESTIMADO), tela em PT-BR, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/MC-13.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MC-13.jpg"
+    },
+    {
+      "id": "TS-01",
+      "nome": "Documento histórico com zoom no detalhe",
+      "familia": "True Story Video (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em inglês.",
+      "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/logbook",
+      "skill": "true-story-video",
+      "motor": "true-story-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "TS-01"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> TS-01",
+        "skill true-story-video: fato documentado → pergunta → corte",
+        "voz Well (padrao01.py voz) + textos PT-BR",
+        "render pelos tools/ do repo → previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um mini-documentário no estilo TS-01 DOCUMENTO HISTÓRICO COM ZOOM NO DETALHE (skill true-story-video) sobre: [FATO REAL].\n\n- Fonte primária: [LINK/DOCUMENTO, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, fonte na tela, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/TS-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/TS-01.jpg"
+    },
+    {
+      "id": "TS-02",
+      "nome": "Última foto antes do impacto (espaço)",
+      "familia": "True Story Video (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
+      "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/dart",
+      "skill": "true-story-video",
+      "motor": "true-story-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "TS-02"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> TS-02",
+        "skill true-story-video: fato documentado → pergunta → corte",
+        "voz Well (padrao01.py voz) + textos PT-BR",
+        "render pelos tools/ do repo → previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um mini-documentário no estilo TS-02 ÚLTIMA FOTO ANTES DO IMPACTO (ESPAÇO) (skill true-story-video) sobre: [FATO REAL].\n\n- Fonte primária: [LINK/DOCUMENTO, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, fonte na tela, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/TS-02.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/TS-02.jpg"
+    },
+    {
+      "id": "TS-03",
+      "nome": "Mistério explicado com foto de arquivo",
+      "familia": "True Story Video (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
+      "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/death-valley",
+      "skill": "true-story-video",
+      "motor": "true-story-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "TS-03"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> TS-03",
+        "skill true-story-video: fato documentado → pergunta → corte",
+        "voz Well (padrao01.py voz) + textos PT-BR",
+        "render pelos tools/ do repo → previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um mini-documentário no estilo TS-03 MISTÉRIO EXPLICADO COM FOTO DE ARQUIVO (skill true-story-video) sobre: [FATO REAL].\n\n- Fonte primária: [LINK/DOCUMENTO, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, fonte na tela, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/TS-03.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/TS-03.jpg"
+    },
+    {
+      "id": "TS-04",
+      "nome": "Sinal estranho no observatório",
+      "familia": "True Story Video (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
+      "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/parkes",
+      "skill": "true-story-video",
+      "motor": "true-story-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "TS-04"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> TS-04",
+        "skill true-story-video: fato documentado → pergunta → corte",
+        "voz Well (padrao01.py voz) + textos PT-BR",
+        "render pelos tools/ do repo → previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um mini-documentário no estilo TS-04 SINAL ESTRANHO NO OBSERVATÓRIO (skill true-story-video) sobre: [FATO REAL].\n\n- Fonte primária: [LINK/DOCUMENTO, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, fonte na tela, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/TS-04.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/TS-04.jpg"
+    },
+    {
+      "id": "TS-05",
+      "nome": "Datação de um fato histórico",
+      "familia": "True Story Video (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
+      "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/viking-1021",
+      "skill": "true-story-video",
+      "motor": "true-story-video",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "TS-05"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> TS-05",
+        "skill true-story-video: fato documentado → pergunta → corte",
+        "voz Well (padrao01.py voz) + textos PT-BR",
+        "render pelos tools/ do repo → previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um mini-documentário no estilo TS-05 DATAÇÃO DE UM FATO HISTÓRICO (skill true-story-video) sobre: [FATO REAL].\n\n- Fonte primária: [LINK/DOCUMENTO, ou \"pesquise 2 fontes\"].\n- Com voz do Well? [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, fonte na tela, pare na prévia.",
+      "video": "catalogo/_GITHUB-MOTION/demos/TS-05.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/TS-05.jpg"
+    },
+    {
+      "id": "MS-01",
+      "nome": "Turbina de avião em corte",
+      "familia": "Machine (GitHub)",
+      "formato": "16:9 (sai 9:16 / 4:5)",
+      "status": "SOB PEDIDO",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/turbofan.html",
+      "skill": "machine",
+      "motor": "machine",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MS-01"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> MS-01",
+        "skill machine: HTML da máquina (proporções reais, materiais PBR)",
+        "rótulos PT-BR",
+        "node scripts/record.mjs <peca>.html previa/final.mp4 --w 1080 --h 1920",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MS-01 TURBINA DE AVIÃO EM CORTE (skill machine, exemplo examples/turbofan.html) sobre: [MÁQUINA].\n\n- Mostrar: [EXPLODIR / CORTE / FLUXO / NÚMEROS].\n- Formato: [9:16 / 16:9].\n- Duração: 20–30 s.\n\nRótulos em PT-BR. Mostre 1 quadro de amostra antes do filme (GTX 750).",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MS-01.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/MS-01.jpg"
+      ]
+    },
+    {
+      "id": "MS-02",
+      "nome": "Motor de foguete funcionando",
+      "familia": "Machine (GitHub)",
+      "formato": "16:9 (sai 9:16 / 4:5)",
+      "status": "SOB PEDIDO",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/rocket-engine.html",
+      "skill": "machine",
+      "motor": "machine",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MS-02"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> MS-02",
+        "skill machine: HTML da máquina (proporções reais, materiais PBR)",
+        "rótulos PT-BR",
+        "node scripts/record.mjs <peca>.html previa/final.mp4 --w 1080 --h 1920",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MS-02 MOTOR DE FOGUETE FUNCIONANDO (skill machine, exemplo examples/rocket-engine.html) sobre: [MÁQUINA].\n\n- Mostrar: [EXPLODIR / CORTE / FLUXO / NÚMEROS].\n- Formato: [9:16 / 16:9].\n- Duração: 20–30 s.\n\nRótulos em PT-BR. Mostre 1 quadro de amostra antes do filme (GTX 750).",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MS-02.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/MS-02.jpg"
+      ]
+    },
+    {
+      "id": "MS-03",
+      "nome": "Bomba industrial por dentro",
+      "familia": "Machine (GitHub)",
+      "formato": "16:9 (sai 9:16 / 4:5)",
+      "status": "SOB PEDIDO",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/refinery-pump.html",
+      "skill": "machine",
+      "motor": "machine",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MS-03"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> MS-03",
+        "skill machine: HTML da máquina (proporções reais, materiais PBR)",
+        "rótulos PT-BR",
+        "node scripts/record.mjs <peca>.html previa/final.mp4 --w 1080 --h 1920",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MS-03 BOMBA INDUSTRIAL POR DENTRO (skill machine, exemplo examples/refinery-pump.html) sobre: [MÁQUINA].\n\n- Mostrar: [EXPLODIR / CORTE / FLUXO / NÚMEROS].\n- Formato: [9:16 / 16:9].\n- Duração: 20–30 s.\n\nRótulos em PT-BR. Mostre 1 quadro de amostra antes do filme (GTX 750).",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MS-03.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/MS-03.jpg"
+      ]
+    },
+    {
+      "id": "MS-04",
+      "nome": "Compressor em corte",
+      "familia": "Machine (GitHub)",
+      "formato": "16:9 (sai 9:16 / 4:5)",
+      "status": "SOB PEDIDO",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/compressor.html",
+      "skill": "machine",
+      "motor": "machine",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "MS-04"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> MS-04",
+        "skill machine: HTML da máquina (proporções reais, materiais PBR)",
+        "rótulos PT-BR",
+        "node scripts/record.mjs <peca>.html previa/final.mp4 --w 1080 --h 1920",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um vídeo no estilo MS-04 COMPRESSOR EM CORTE (skill machine, exemplo examples/compressor.html) sobre: [MÁQUINA].\n\n- Mostrar: [EXPLODIR / CORTE / FLUXO / NÚMEROS].\n- Formato: [9:16 / 16:9].\n- Duração: 20–30 s.\n\nRótulos em PT-BR. Mostre 1 quadro de amostra antes do filme (GTX 750).",
+      "poster": "catalogo/_GITHUB-MOTION/demos/MS-04.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/MS-04.jpg"
+      ]
+    },
+    {
+      "id": "CF-01",
+      "nome": "Abertura de filme (cold open)",
+      "familia": "Cinematic Film (GitHub)",
+      "formato": "16:9 (sai 9:16)",
+      "status": "SOB PEDIDO",
+      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Documentário, história, biografia, lançamento de produto, true crime.",
+      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film",
+      "skill": "cinematic-film",
+      "motor": "cinematic-film",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "CF-01"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> CF-01",
+        "skill cinematic-film: roteiro → mundo → câmera",
+        "voz Well (padrao01.py voz), legendas PT-BR",
+        "python render.py --project <peca> --size 1080x1920 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um filme no estilo CF-01 ABERTURA DE FILME (COLD OPEN) (skill cinematic-film) sobre: [TEMA].\n\n- Fotos/documentos: [LISTA, ou \"busque livres\"].\n- Voz do Well: [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia.",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CF-01.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/CF-01.jpg"
+      ]
+    },
+    {
+      "id": "CF-02",
+      "nome": "Explicador cinematográfico",
+      "familia": "Cinematic Film (GitHub)",
+      "formato": "16:9 (sai 9:16)",
+      "status": "SOB PEDIDO",
+      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Documentário, história, biografia, lançamento de produto, true crime.",
+      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film",
+      "skill": "cinematic-film",
+      "motor": "cinematic-film",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "CF-02"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> CF-02",
+        "skill cinematic-film: roteiro → mundo → câmera",
+        "voz Well (padrao01.py voz), legendas PT-BR",
+        "python render.py --project <peca> --size 1080x1920 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um filme no estilo CF-02 EXPLICADOR CINEMATOGRÁFICO (skill cinematic-film) sobre: [TEMA].\n\n- Fotos/documentos: [LISTA, ou \"busque livres\"].\n- Voz do Well: [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia.",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CF-02.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/CF-02.jpg"
+      ]
+    },
+    {
+      "id": "CF-03",
+      "nome": "Mural de documentos (história)",
+      "familia": "Cinematic Film (GitHub)",
+      "formato": "16:9 (sai 9:16)",
+      "status": "SOB PEDIDO",
+      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "bom_para": "Documentário, história, biografia, lançamento de produto, true crime.",
+      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film",
+      "skill": "cinematic-film",
+      "motor": "cinematic-film",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "CF-03"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> CF-03",
+        "skill cinematic-film: roteiro → mundo → câmera",
+        "voz Well (padrao01.py voz), legendas PT-BR",
+        "python render.py --project <peca> --size 1080x1920 --out previa/final.mp4",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um filme no estilo CF-03 MURAL DE DOCUMENTOS (HISTÓRIA) (skill cinematic-film) sobre: [TEMA].\n\n- Fotos/documentos: [LISTA, ou \"busque livres\"].\n- Voz do Well: [SIM/NÃO].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia.",
+      "poster": "catalogo/_GITHUB-MOTION/demos/CF-03.jpg",
+      "previa_imgs": [
+        "catalogo/_GITHUB-MOTION/demos/CF-03.jpg"
+      ]
+    },
+    {
+      "id": "DC-01",
+      "nome": "Colagem de documentário 9:16",
+      "familia": "Documentary Collage (GitHub)",
+      "formato": "9:16",
+      "status": "SOB PEDIDO",
+      "descricao": "Colagem de documentário em HyperFrames + GSAP: rotoscopia de película 35 mm, recortes, props 3D do Blender e 3 portões de QA visual.",
+      "bom_para": "Documentário em recorte, história com fotos de arquivo, tema histórico.",
+      "referencia": "99phx/documentary-collage-motion (MIT) · FERRAMENTAS/refs-motion/gh-documentary-collage-motion",
+      "skill": "documentary-collage-motion",
+      "motor": "hyperframes",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "DC-01"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> DC-01",
+        "skill documentary-collage-motion (regras + agentes do plugin)",
+        "npx hyperframes render",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero um documentário em colagem no estilo DC-01 (skill documentary-collage-motion, HyperFrames) sobre: [TEMA].\n\n- Fotos de arquivo: [LISTA, ou \"busque livres\"].\n- Duração: até [SEGUNDOS] s.\n\nTudo em PT-BR, pare na prévia."
+    },
+    {
+      "id": "DE-01",
+      "nome": "Vista explodida por dados (JSON)",
+      "familia": "Decoder (GitHub)",
+      "formato": "16:10",
+      "status": "SOB PEDIDO",
+      "descricao": "Exposição 3D declarativa: um JSON diz quais peças separar, girar e qual fluxo traçar; gera placa técnica e página offline. Serve de base para o Motor3D sem escrever código de peça.",
+      "bom_para": "Desmontagem rápida, fluxo dentro de máquina, prancha técnica.",
+      "referencia": "Primitivelabai/decoder (Apache-2.0) · FERRAMENTAS/refs-motion/gh-decoder",
+      "skill": "objeto-3d-realista",
+      "motor": "motor3d",
+      "comando_novo": [
+        "00-SISTEMA/bin/github_motion.py",
+        "gh-novo",
+        "<slug>",
+        "DE-01"
+      ],
+      "passos": [
+        "github_motion.py gh-novo <slug> DE-01",
+        "descrever peças e fluxo no JSON do decoder",
+        "gravar pelo Motor3D (render.mjs video)",
+        "enviar.py reel <slug>"
+      ],
+      "prompt": "Quero uma vista explodida no estilo DE-01 (decoder + Motor3D) de: [OBJETO].\n\n- Peças e fluxo: [LISTA].\n- Formato: [9:16 / 16:9].\n\nRótulos em PT-BR, 1 quadro de amostra antes do vídeo.",
+      "video": "catalogo/_GITHUB-MOTION/demos/DE-01.mp4",
+      "poster": "catalogo/_GITHUB-MOTION/demos/DE-01.jpg"
     }
   ]
 }

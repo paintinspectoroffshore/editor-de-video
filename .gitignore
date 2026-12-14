@@ -71,3 +71,7 @@ FERRAMENTAS/OpenMontage/
 
 # capas geradas pelo Studio a partir das demos Opuscar (derivado)
 REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/demos/*.jpg
+
+# claude-video (Felpborges): mídia pesada das peças de exemplo (~25 MB); rebaixar do repo original se precisar
+FERRAMENTAS/ClaudeVideo/estilos/festival-da-lua/projeto/midia/
+FERRAMENTAS/ClaudeVideo/estilos/*/projeto/assets/*.wav
