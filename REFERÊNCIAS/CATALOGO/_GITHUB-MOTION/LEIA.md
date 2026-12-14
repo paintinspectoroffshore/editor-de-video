@@ -29,7 +29,7 @@ Leva de 11/12/2026. Demos em `demos/<ID>.mp4` + pôster `<ID>.jpg` (mp4 fora do 
 - `FERRAMENTAS/StyleMotion/style-motion/` (script `style_motion.py`, template Remotion). Precisa `FAL_KEY` (pago) e OK de custo. Estilos do repo = colagem vintage (já temos 102). Demo SM-01 = exemplo tulip-mania.
 
 ## Leva 3 (14/12/2026): explicação técnica, desmontagem, documentário, filme
-- Clones (fora do git) em `FERRAMENTAS/refs-motion/gh-mechanism|gh-machine-skill|gh-true-story-video|gh-cinematic-skill|gh-documentary-collage-motion|gh-decoder`; skills `mechanism`, `machine`, `true-story-video`, `cinematic-film`, `documentary-collage-motion` (adaptação X-GO no topo).
+- Código no git do projeto em `FERRAMENTAS/Mechanism|Machine|TrueStoryVideo|CinematicFilm|DocumentaryCollage|Decoder` (sem `.git`, sem `.mp4`/`.gif` do repo original); folha de 6 frames de cada modelo em `frames/<ID>.jpg` (MS e CF: zoom no pôster, o repo não traz vídeo); skills `mechanism`, `machine`, `true-story-video`, `cinematic-film`, `documentary-collage-motion` (adaptação X-GO no topo).
 - MC-01–13 = gifs `docs/media/*.gif` do mechanism (k20a, switch, lock, hub, enigma, mos6502, rtx4090, rubik, phones, s25-vs-s26, react, winrar, rar5) em mp4. TS-01–05 = `examples/*/film.mp4` (logbook em inglês; dart, death-valley, parkes, viking-1021 em mandarim). DE-01 = `engine-explode.gif`.
 - MS-01–04 e CF-01–03 só têm pôster no repo (prévia parada, `previa_imgs`); o filme sai na hora. DC-01 não tem mídia (aparece só com "todos").
 - Novo vídeo: `python 00-SISTEMA/bin/github_motion.py gh-novo <slug> <ID>` (copia o exemplo do card para `peca/`).

@@ -4,7 +4,7 @@ description: Build an inspectable model of a real object from the evidence (spec
 ---
 
 > **Adaptação X-GO (14/12/2026) — vale acima do texto original.**
-> - Pasta da skill (onde estão scripts, references, kit, examples) = `FERRAMENTAS/refs-motion/gh-mechanism` (clone de DiegoLopez0208/mechanism, MIT/Apache; fora do git). Sumiu? `git clone --depth 1 https://github.com/DiegoLopez0208/mechanism FERRAMENTAS/refs-motion/gh-mechanism`. Raiz do repo: `FERRAMENTAS/refs-motion/gh-mechanism`.
+> - Pasta da skill (onde estão scripts, references, kit, examples) = `FERRAMENTAS/Mechanism` (cópia de DiegoLopez0208/mechanism, MIT; **no git do projeto**, frames em `REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/frames/`). Origem: https://github.com/DiegoLopez0208/mechanism. Raiz do repo: `FERRAMENTAS/Mechanism`.
 > - Cards no Studio: **MC-01 a MC-13** (demos em `REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/`). Começar: `python 00-SISTEMA/bin/github_motion.py gh-novo <slug> <ID>` (copia o exemplo para `PROJETOS/<data>_<slug>/peca/`).
 > - Tudo na tela em **PT-BR**; voz do Well (`padrao01.py voz`) no lugar de TTS pago; nada de API paga (Gemini, ElevenLabs direto, fal) sem OK de custo do dono; chaves só em `00-SISTEMA/segredos/`.
 > - GTX 750 4 GB: mostre 1 quadro de amostra antes do filme inteiro. Entrega: `enviar.py reel <slug>`. Tempo de cada etapa: `velocidade.py`.

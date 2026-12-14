@@ -14,6 +14,7 @@ Uso:
   python 00-SISTEMA/bin/github_motion.py gh-novo <slug> <ID>      # MC/TS/MS/CF/DC/DE (leva 14/12): copia o exemplo do card para peca/ + PROJETO.json
 
 Repos originais (só leitura, fora do git): FERRAMENTAS/refs-motion/gh-*/ (clone raso; reclonar se sumir).
+Leva 3 (MC/MS/TS/CF/DC/DE) já vive no git: FERRAMENTAS/Mechanism|Machine|TrueStoryVideo|CinematicFilm|DocumentaryCollage|Decoder.
 """
 from __future__ import annotations
 
@@ -228,7 +229,7 @@ def gh_novo(slug: str, card: str):
         sys.exit(f"card {card} não existe em estilos.json")
     origem = RAIZ / c["referencia"].split("· ", 1)[1].strip()
     if not origem.exists():
-        sys.exit(f"falta o clone: {origem.relative_to(RAIZ)} (git clone --depth 1 do repo citado no card em FERRAMENTAS/refs-motion/)")
+        sys.exit(f"falta a pasta: {origem.relative_to(RAIZ)} (o caminho vem do campo referencia do card; confira a pasta em FERRAMENTAS/)")
     pasta = _pasta_nova(slug)
     peca = pasta / "peca"
     if origem.is_dir():

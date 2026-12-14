@@ -236,11 +236,12 @@ def _capa_demo(base: str):
 
 
 def _assin_demos() -> str:
-    """Muda quando entra/sai/regrava um vídeo de demo: o card mostra o vídeo novo na hora, sem reiniciar."""
+    """Muda quando entra/sai/regrava um vídeo de demo ou o estilos.json: o card mostra o vídeo novo na hora, sem reiniciar."""
     try:
         hf = STUDIO / "04-estilos" / "hyperframes.json"
         return str(sum(int(f.stat().st_mtime) + f.stat().st_size for f in OPUS_DEMOS.glob("*.mp4"))
-                   + (int(hf.stat().st_mtime) if hf.exists() else 0))
+                   + (int(hf.stat().st_mtime) if hf.exists() else 0)
+                   + int((STUDIO / "04-estilos" / "estilos.json").stat().st_mtime))
     except OSError:
         return "0"
 VIAB = {"🟢": "pronto (SVG/CSS no Remotion)", "🟡": "pronto (precisa de textura/arte)", "🔴": "pronto via estilo reserva"}

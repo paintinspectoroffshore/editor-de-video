@@ -4380,7 +4380,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Motor de carro explodido peça a peça, com cotas e fonte em cada número. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/k20a",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/k20a",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4408,7 +4408,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Haste, mola e contatos de uma tecla mecânica separados e medidos. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/switch",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/switch",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4436,7 +4436,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Cilindro, pinos e molas em corte: por que só a chave certa gira. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/lock",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/lock",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4464,7 +4464,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Trem de engrenagens planetárias aberto, marcha por marcha. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/hub",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/hub",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4492,7 +4492,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Rotores, refletor e fiação de uma máquina de cifra, com o caminho da letra. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/enigma",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/enigma",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4520,7 +4520,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Chip clássico aberto: blocos internos e o caminho de uma instrução. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/mos6502",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/mos6502",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4548,7 +4548,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Cooler, placa, VRAM e GPU separados em camadas com medidas. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/rtx4090",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/rtx4090",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4576,7 +4576,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Núcleo, eixos e peças de um cubo mágico desmontados. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/rubik",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/rubik",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4604,7 +4604,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Dois celulares lado a lado, peça contra peça, com números da ficha técnica. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/phones",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/phones",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4632,7 +4632,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Duas gerações do mesmo produto comparadas com cotas. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/s25-vs-s26",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/s25-vs-s26",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4660,7 +4660,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Um algoritmo de software mostrado como máquina: dados entrando e saindo, passo a passo. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/react",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/react",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4688,7 +4688,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Texto vira bytes comprimidos e volta: cada etapa explicada e conferida. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/winrar",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/winrar",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4716,7 +4716,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Os bytes de um arquivo compactado explicados um a um. Vista explodida em three.js; número sem fonte trava o render.",
       "bom_para": "Explicação técnica, desmontagem, partes internas, comparativo de produto.",
-      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/refs-motion/gh-mechanism/examples/rar5",
+      "referencia": "DiegoLopez0208/mechanism (MIT) · FERRAMENTAS/Mechanism/examples/rar5",
       "skill": "mechanism",
       "motor": "mechanism",
       "comando_novo": [
@@ -4744,7 +4744,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em inglês.",
       "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
-      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/logbook",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/TrueStoryVideo/examples/logbook",
       "skill": "true-story-video",
       "motor": "true-story-video",
       "comando_novo": [
@@ -4772,7 +4772,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
       "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
-      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/dart",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/TrueStoryVideo/examples/dart",
       "skill": "true-story-video",
       "motor": "true-story-video",
       "comando_novo": [
@@ -4800,7 +4800,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
       "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
-      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/death-valley",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/TrueStoryVideo/examples/death-valley",
       "skill": "true-story-video",
       "motor": "true-story-video",
       "comando_novo": [
@@ -4828,7 +4828,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
       "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
-      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/parkes",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/TrueStoryVideo/examples/parkes",
       "skill": "true-story-video",
       "motor": "true-story-video",
       "comando_novo": [
@@ -4856,7 +4856,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Mini-documentário de fonte primária: abre com pergunta, câmera inspeciona o detalhe do documento/foto, revisor local em ffmpeg confere o filme. Demo original em mandarim.",
       "bom_para": "Documentário curto, história real, \"o que aconteceu de verdade\".",
-      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/refs-motion/gh-true-story-video/examples/viking-1021",
+      "referencia": "EH-bitcoin/true-story-video (MIT) · FERRAMENTAS/TrueStoryVideo/examples/viking-1021",
       "skill": "true-story-video",
       "motor": "true-story-video",
       "comando_novo": [
@@ -4882,9 +4882,9 @@
       "familia": "Machine (GitHub)",
       "formato": "16:9 (sai 9:16 / 4:5)",
       "status": "SOB PEDIDO",
-      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
-      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/turbofan.html",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/Machine/examples/turbofan.html",
       "skill": "machine",
       "motor": "machine",
       "comando_novo": [
@@ -4904,7 +4904,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/MS-01.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/MS-01.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/MS-01.mp4"
     },
     {
       "id": "MS-02",
@@ -4912,9 +4913,9 @@
       "familia": "Machine (GitHub)",
       "formato": "16:9 (sai 9:16 / 4:5)",
       "status": "SOB PEDIDO",
-      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
-      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/rocket-engine.html",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/Machine/examples/rocket-engine.html",
       "skill": "machine",
       "motor": "machine",
       "comando_novo": [
@@ -4934,7 +4935,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/MS-02.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/MS-02.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/MS-02.mp4"
     },
     {
       "id": "MS-03",
@@ -4942,9 +4944,9 @@
       "familia": "Machine (GitHub)",
       "formato": "16:9 (sai 9:16 / 4:5)",
       "status": "SOB PEDIDO",
-      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
-      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/refinery-pump.html",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/Machine/examples/refinery-pump.html",
       "skill": "machine",
       "motor": "machine",
       "comando_novo": [
@@ -4964,7 +4966,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/MS-03.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/MS-03.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/MS-03.mp4"
     },
     {
       "id": "MS-04",
@@ -4972,9 +4975,9 @@
       "familia": "Machine (GitHub)",
       "formato": "16:9 (sai 9:16 / 4:5)",
       "status": "SOB PEDIDO",
-      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Máquina em 3D fotorrealista com física (rpm, torque, vazão calculados), num HTML único: explode, corta ao meio e mostra o fluxo; filme de 20–30 s gravado pelo navegador. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Partes internas funcionando, protótipo, engenharia, \"como funciona\".",
-      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/refs-motion/gh-machine-skill/examples/compressor.html",
+      "referencia": "AirsupHQ/machine-skill (MIT) · FERRAMENTAS/Machine/examples/compressor.html",
       "skill": "machine",
       "motor": "machine",
       "comando_novo": [
@@ -4994,7 +4997,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/MS-04.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/MS-04.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/MS-04.mp4"
     },
     {
       "id": "CF-01",
@@ -5002,9 +5006,9 @@
       "familia": "Cinematic Film (GitHub)",
       "formato": "16:9 (sai 9:16)",
       "status": "SOB PEDIDO",
-      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Documentário, história, biografia, lançamento de produto, true crime.",
-      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film",
+      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/CinematicFilm/skills/cinematic-film",
       "skill": "cinematic-film",
       "motor": "cinematic-film",
       "comando_novo": [
@@ -5024,7 +5028,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/CF-01.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/CF-01.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/CF-01.mp4"
     },
     {
       "id": "CF-02",
@@ -5032,9 +5037,9 @@
       "familia": "Cinematic Film (GitHub)",
       "formato": "16:9 (sai 9:16)",
       "status": "SOB PEDIDO",
-      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Documentário, história, biografia, lançamento de produto, true crime.",
-      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film",
+      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/CinematicFilm/skills/cinematic-film",
       "skill": "cinematic-film",
       "motor": "cinematic-film",
       "comando_novo": [
@@ -5054,7 +5059,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/CF-02.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/CF-02.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/CF-02.mp4"
     },
     {
       "id": "CF-03",
@@ -5062,9 +5068,9 @@
       "familia": "Cinematic Film (GitHub)",
       "formato": "16:9 (sai 9:16)",
       "status": "SOB PEDIDO",
-      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: pôster original do repositório; o filme é gerado na hora.)",
+      "descricao": "Filme narrado só em código: câmera contínua sobre um mundo de fotos, documentos, mapas com rota e números grandes; carimbo, marca-texto e número caem na palavra do narrador; SFX, trilha e legenda. (Prévia: zoom lento no pôster original do repositório; o filme de verdade é gerado na hora.)",
       "bom_para": "Documentário, história, biografia, lançamento de produto, true crime.",
-      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film",
+      "referencia": "Moh4696/cinematic-skill (MIT) · FERRAMENTAS/CinematicFilm/skills/cinematic-film",
       "skill": "cinematic-film",
       "motor": "cinematic-film",
       "comando_novo": [
@@ -5084,7 +5090,8 @@
       "poster": "catalogo/_GITHUB-MOTION/demos/CF-03.jpg",
       "previa_imgs": [
         "catalogo/_GITHUB-MOTION/demos/CF-03.jpg"
-      ]
+      ],
+      "video": "catalogo/_GITHUB-MOTION/demos/CF-03.mp4"
     },
     {
       "id": "DC-01",
@@ -5094,7 +5101,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Colagem de documentário em HyperFrames + GSAP: rotoscopia de película 35 mm, recortes, props 3D do Blender e 3 portões de QA visual.",
       "bom_para": "Documentário em recorte, história com fotos de arquivo, tema histórico.",
-      "referencia": "99phx/documentary-collage-motion (MIT) · FERRAMENTAS/refs-motion/gh-documentary-collage-motion",
+      "referencia": "99phx/documentary-collage-motion (MIT) · FERRAMENTAS/DocumentaryCollage",
       "skill": "documentary-collage-motion",
       "motor": "hyperframes",
       "comando_novo": [
@@ -5119,7 +5126,7 @@
       "status": "SOB PEDIDO",
       "descricao": "Exposição 3D declarativa: um JSON diz quais peças separar, girar e qual fluxo traçar; gera placa técnica e página offline. Serve de base para o Motor3D sem escrever código de peça.",
       "bom_para": "Desmontagem rápida, fluxo dentro de máquina, prancha técnica.",
-      "referencia": "Primitivelabai/decoder (Apache-2.0) · FERRAMENTAS/refs-motion/gh-decoder",
+      "referencia": "Primitivelabai/decoder (Apache-2.0) · FERRAMENTAS/Decoder",
       "skill": "objeto-3d-realista",
       "motor": "motor3d",
       "comando_novo": [

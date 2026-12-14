@@ -488,8 +488,8 @@
       "skill": "mechanism",
       "serve_para": "Desmontagem, vista explodida, corte e comparativo de produto/máquina/software real, cada número com fonte.",
       "referencia": [
-        "FERRAMENTAS/refs-motion/gh-mechanism/SKILL.md",
-        "FERRAMENTAS/refs-motion/gh-mechanism/examples/<ex>",
+        "FERRAMENTAS/Mechanism/SKILL.md",
+        "FERRAMENTAS/Mechanism/examples/<ex>",
         "REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/MC-NN.mp4"
       ],
       "modelo_projeto": "PROJETOS/<data>_<slug>/peca/ (cópia do exemplo)",
@@ -507,8 +507,8 @@
       "skill": "machine",
       "serve_para": "Máquina funcionando em 3D com números reais: explodir, cortar, mostrar fluxo.",
       "referencia": [
-        "FERRAMENTAS/refs-motion/gh-machine-skill/SKILL.md",
-        "FERRAMENTAS/refs-motion/gh-machine-skill/examples/<ex>.html"
+        "FERRAMENTAS/Machine/SKILL.md",
+        "FERRAMENTAS/Machine/examples/<ex>.html"
       ],
       "modelo_projeto": "PROJETOS/<data>_<slug>/peca/<maquina>.html",
       "comandos": [
@@ -525,8 +525,8 @@
       "skill": "true-story-video",
       "serve_para": "Mini-documentário de fonte primária com zoom no detalhe e revisão automática.",
       "referencia": [
-        "FERRAMENTAS/refs-motion/gh-true-story-video/skills/true-story-video/SKILL.md",
-        "FERRAMENTAS/refs-motion/gh-true-story-video/examples/<ex>"
+        "FERRAMENTAS/TrueStoryVideo/skills/true-story-video/SKILL.md",
+        "FERRAMENTAS/TrueStoryVideo/examples/<ex>"
       ],
       "modelo_projeto": "PROJETOS/<data>_<slug>/peca/",
       "comandos": [
@@ -543,8 +543,8 @@
       "skill": "cinematic-film",
       "serve_para": "Filme narrado com câmera contínua, documentos, mapas e números caindo na palavra.",
       "referencia": [
-        "FERRAMENTAS/refs-motion/gh-cinematic-skill/skills/cinematic-film/SKILL.md",
-        "FERRAMENTAS/refs-motion/gh-cinematic-skill/examples/"
+        "FERRAMENTAS/CinematicFilm/skills/cinematic-film/SKILL.md",
+        "FERRAMENTAS/CinematicFilm/examples/"
       ],
       "modelo_projeto": "PROJETOS/<data>_<slug>/peca/",
       "comandos": [
