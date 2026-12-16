@@ -13,4 +13,4 @@ Tudo numerado em ordem (regra 0 de `01-Docs/03-Processo-e-Operacao/ORGANIZACAO.m
 
 **Tipos (catálogo e frames):** 01-3D · 02-Documentario · 03-Quadro-Branco · 04-Motion-Graphics · 05-Papel-Colagem · 06-Dark-Neon-Tech · 07-Ilustrado-Cartum · 08-Carrossel · 09-Poster-Editorial · 10-Pixel-Retro · 11-Tutorial-Print-UI · 12-Talking-Head · 13-Gameplay · 14-Outros.
 
-Achar um estilo pelo número: `ls 02-Catalogo/*/<NN>_*`. De-para da reorganização de 16/12/2026: `.tmp-agente/de-para-02.txt` (apagável depois do commit).
+Achar um estilo pelo número: `ls 02-Catalogo/*/<NN>_*`. De-para da reorganização de 16/12/2026: `01-Docs/03-Processo-e-Operacao/DE-PARA-PASTAS-16-12-2026.md`.
