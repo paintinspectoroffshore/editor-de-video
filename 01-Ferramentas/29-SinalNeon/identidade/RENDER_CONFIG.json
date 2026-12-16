@@ -1,0 +1,6 @@
+{
+ "final": {"w": 1080, "h": 1920, "fps": 60, "msaa": 4, "bloom": {"forca": 0.26, "raio": 0.45, "limiar": 0.86, "escala": 0.5}, "sombra": 2048, "jpeg": 0.96, "crf": 17, "preset": "medium"},
+ "rascunho": {"w": 540, "h": 960, "fps": 30, "msaa": 2, "bloom": {"forca": 0.26, "raio": 0.45, "limiar": 0.86, "escala": 0.5}, "sombra": 1024, "jpeg": 0.9, "crf": 23, "preset": "veryfast"},
+ "tom": "Neutral", "exposicao": 1.15, "grao": 0.012,
+ "cor": "bt709 faixa de vídeo", "gpu": ["--force_high_performance_gpu", "--ignore-gpu-blocklist", "--enable-gpu"]
+}

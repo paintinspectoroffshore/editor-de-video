@@ -1,0 +1,78 @@
+{
+  "titulo": "Como um cadeado sabe qual é a sua chave",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 40.0,
+  "respiroFinal": 1.2,
+  "trilha": "unica",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.15,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.0
+  },
+  "pronuncia": {},
+  "destaques": [
+    "chave",
+    "cinco",
+    "dois",
+    "nada",
+    "linha",
+    "abre",
+    "dentes",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Como um cadeado sabe qual é a sua chave?",
+      "blocos": [],
+      "duracao": 2.5
+    },
+    {
+      "fala": "Por dentro, ele guarda cinco pinos, empurrados por molas.",
+      "blocos": [],
+      "duracao": 3.5
+    },
+    {
+      "fala": "Cada pino é partido em dois. Juntos, eles travam o miolo.",
+      "blocos": [],
+      "duracao": 3.9333
+    },
+    {
+      "fala": "Com a chave errada, os cortes ficam desalinhados. Nada gira.",
+      "blocos": [],
+      "duracao": 4.0
+    },
+    {
+      "fala": "Com a chave certa, todos os cortes formam uma linha só.",
+      "blocos": [],
+      "duracao": 3.3333
+    },
+    {
+      "fala": "Aí o miolo gira, e o cadeado abre. O segredo estava nos dentes da chave.",
+      "blocos": [],
+      "duracao": 5.7667
+    }
+  ]
+}

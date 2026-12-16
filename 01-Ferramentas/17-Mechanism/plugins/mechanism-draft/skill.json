@@ -1,0 +1,38 @@
+{
+  "name": "mechanism-draft",
+  "version": "0.4.0",
+  "runtime": {
+    "scripts": [
+      "scripts/render.mjs",
+      "scripts/check-spec.mjs",
+      "scripts/export-svg.mjs",
+      "scripts/preflight.mjs",
+      "scripts/new.mjs",
+      "scripts/skill-doctor.mjs",
+      "scripts/lib/browser.mjs",
+      "scripts/lib/encoding.mjs"
+    ],
+    "examples": [
+      "lock",
+      "demo-plate",
+      "demo-flange",
+      "demo-section",
+      "rpi4-board"
+    ],
+    "files": [
+      "LICENSE",
+      "THIRD_PARTY.md"
+    ]
+  },
+  "handwritten": [
+    "SKILL.md",
+    "README.md",
+    "skill.json",
+    "references/scenes.md",
+    "references/checks.md",
+    ".claude-plugin/plugin.json"
+  ],
+  "optional": {
+    "mesh": "Paper's projection of the model meshes (orthographic sheets of any spec without a vector paperScene): three.js and the figure, parts and mesh-adapter modules. Build it in with: node scripts/build-skill.mjs draft --out <dir> --with mesh (from the full Mechanism repository)."
+  }
+}

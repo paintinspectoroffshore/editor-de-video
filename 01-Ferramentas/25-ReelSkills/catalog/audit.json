@@ -1,0 +1,266 @@
+{
+ "ps1-lowpoly": {
+  "was": "Flat grey boxes under heavy fog and dither; an untextured character; no launch site. Read as a broken modern scene.",
+  "now": "Rebuilt from zero: custom vertex-lit shader, 22 code-painted textures, a full launch site, six staged scenes."
+ },
+ "line-graph": {
+  "was": "One static chart poster, rocket pasted beside the line.",
+  "now": "The flight is told by three lines on one persistent chart; the rocket is the head of the line."
+ },
+ "bar-race": {
+  "was": "Static bars with a ghost number, no race and no link to the rocket.",
+  "now": "A real race of five mission values driven by the shared ascent profile, with a live picture strip above it."
+ },
+ "kinetic-black": {
+  "was": "One centred word over a small rocket.",
+  "now": "No illustration at all: the stacked letters R-O-C-K-E-T are the rocket, and they launch, lean and split."
+ },
+ "versus": {
+  "was": "Two halves with two rockets and no argument.",
+  "now": "Six different comparisons, one per beat, each with a winner."
+ },
+ "timeline-rail": {
+  "was": "A list of dots with text.",
+  "now": "A scrolling mission log in which the current stop opens into a picture card."
+ },
+ "data-3d": {
+  "was": "Six untextured bars and a detached rocket.",
+  "now": "A walkable chart: the rocket rides the bars, a weight block falls off at staging, speed bars grow out of the Earth."
+ },
+ "map-route": {
+  "was": "A city-style route with no relation to space.",
+  "now": "An eastward ground track from the launch pad, a staging waypoint and a zoom out to the globe."
+ },
+ "math-manim": {
+  "was": "A lone equation over a curve.",
+  "now": "A six-step proof: question, mass ratio, force pair, velocity components, mass step, circular motion."
+ },
+ "probability-physics": {
+  "was": "Random noise with no reading.",
+  "now": "One set of 2600 particles builds the rocket; exhaust, lean angles and orbits are real fixed-step simulations ending in a histogram."
+ },
+ "stat-reveal": {
+  "was": "A number above a row of grey icons.",
+  "now": "One number per beat with a crowd of identical rockets that acts it out."
+ },
+ "cut-paper": {
+  "was": "One finished poster of a paper rocket on green hills. Nothing happened in it and the paper was a drop shadow on vector shapes.",
+  "now": "Six tabletop scenes cut from sheets with uneven scissor edges, fibre grain and one shadow direction; a stitched thread draws the flight."
+ },
+ "ink-zine": {
+  "was": "Halftone rocket centred on blue. Registration marks and printing order were missing, so it read as a filter.",
+  "now": "Printed like a real three-drum riso: each page lays down yellow, pink, then blue, with overlaps making the other colours."
+ },
+ "boil-line": {
+  "was": "A single tinted rocket with thin wobbling lines and no setting.",
+  "now": "A lined notebook where the author keeps redrawing the same cartoon; sun and Earth have moods, handwritten notes ask and answer."
+ },
+ "chalkboard": {
+  "was": "A clean white vector rocket over a green board, with F = m a floating in no relation to it.",
+  "now": "A lesson drawn live: every stroke is three dusty passes, and the notes are the physics of that moment."
+ },
+ "single-line-art": {
+  "was": "Two closed outlines and a loose ellipse. It was not one line.",
+  "now": "Every scene really is one path: it enters at the left edge, becomes the scene, and leaves at the right edge into the next one."
+ },
+ "paper-relief-map": {
+  "was": "A contour blob with a small rocket sticker on top. The relief did not explain anything.",
+  "now": "A map seen from directly above, where height is told by how far a shadow has moved away from its object."
+ },
+ "retro-collage": {
+  "was": "One newspaper scrap with a halftone rocket and a red circle.",
+  "now": "Six front pages of an invented paper, each with its own section title; cut-outs, strips and stamps slap on with hard cuts."
+ },
+ "blueprint": {
+  "was": "A correct single drawing, but a dead one: one sheet, no argument.",
+  "now": "A drawing set of six sheets with one part number; each sheet answers one question with dimensions, hatching and force arrows."
+ },
+ "collage-annotated": {
+  "was": "A paper rocket with red boxes whose labels were typed by hand and never matched the picture.",
+  "now": "Engraved cut-outs on an old star chart; every red box and black chip reads its live animation value from the code."
+ },
+ "vox-editorial": {
+  "was": "A dark poster with one rocket and two headlines, already based on the right reference but with few pieces and no build-up.",
+  "now": "Eight to eleven separate cut-outs per beat on one bold colour, each with its own entrance, plus a prop that physically connects two pieces."
+ },
+ "flat-vector": {
+  "was": "The default rocket-on-night-sky illustration seen in every stock library.",
+  "now": "Six colours, one large geometric idea per beat; the number of ideas on screen never exceeds three."
+ },
+ "sticker-explainer": {
+  "was": "A tilted rocket with three unrelated stickers.",
+  "now": "One long desk pad with six sticker groups; the camera travels from group to group and notes are written as it arrives."
+ },
+ "cartoon-explainer": {
+  "was": "A rocket with two dot eyes and a countdown bubble over chained-circle clouds.",
+  "now": "The round window is the rocket's one big eye, so it can act: worried, full, screaming, thrilled, proud."
+ },
+ "isometric-2-5d": {
+  "was": "A pleasant slab with a rocket, frozen, projection slightly wrong on the tower.",
+  "now": "One projection function for everything, so 30 degrees is exact; the slab changes its top from meadow to warehouse, sea and space."
+ },
+ "shape-morph": {
+  "was": "Four blurred blobs next to a finished rocket. No shape actually turned into another.",
+  "now": "One outline of 160 points becomes dot, rocket, tank, rocket, arrow, two pieces and planet, without a cut."
+ },
+ "bauhaus-beat": {
+  "was": "A tilted yellow rocket on a blue disc: a poster, but not tied to any beat.",
+  "now": "Everything sits on a 60 px grid, moves only on the beats of 120 bpm and turns in steps of 15 degrees."
+ },
+ "variety-captions": {
+  "was": "A photo frame and one LIFT OFF!! graphic.",
+  "now": "Speech drives the picture: one phrase at a time in layered lettering, with sound words, bursts and reactions around it."
+ },
+ "stickman": {
+  "was": "Flat side view with a bubble: the 2D cliche the pack itself warns about.",
+  "now": "A real 3D field with painted flats in depth, two ink characters as billboards redrawn at 10 fps, and a camera that moves."
+ },
+ "pixel-16bit": {
+  "was": "A smooth vector rocket reduced to pixels: jagged edges, stray colours, countdown overlapping the HUD.",
+  "now": "Sprites and tiles drawn for 144 x 256, five parallax layers, a working HUD and stage screens of a game that never existed."
+ },
+ "lego-brick": {
+  "was": "A small squat tower on a green plate. It did not look like a rocket.",
+  "now": "A 20-layer rocket built from real brick sizes; every part of the story happens as building or taking apart."
+ },
+ "claymation": {
+  "was": "Smooth grey cylinders with blobs. The fins looked like ears and the clouds like stones.",
+  "now": "A tabletop stop-motion set at ten pictures per second: thumb prints, crooked shapes, a clay pilot whose mouth is swapped, visible rig wires."
+ },
+ "crt-matrix": {
+  "was": "A dim rocket silhouette of random letters, hard to read against the rain.",
+  "now": "A 72 x 86 character screen. The story is a mask that makes the rain bright where the picture is."
+ },
+ "low-poly-city": {
+  "was": "Dark boxes in front of a pale gradient, rocket pasted between them.",
+  "now": "A launch at the end of an avenue at sunset; two towers are the fuel gauges, the whole city lights up at ignition."
+ },
+ "pixel-diorama": {
+  "was": "A dark block with a tower of noise. The rocket was not recognisable.",
+  "now": "Every object is made of the same 10 x 10 block with three face tones; the slab is rebuilt in a wave for each beat."
+ },
+ "ps2-y2k": {
+  "was": "A green rocket with grey stripes and a Windows 98 box.",
+  "now": "A chrome hero with a moving reflection, a white perspective floor, and system windows that are actually used to fly the rocket."
+ },
+ "roblox-blocky": {
+  "was": "Two block figures with a neon arch, stiff and badly lit.",
+  "now": "Two original blocky characters act in every shot of a glossy toy city; shots are cut like a short-form game episode."
+ },
+ "synthwave-vhs": {
+  "was": "A dark rocket in front of a sun; scanlines were the only movement.",
+  "now": "A music-video world: silhouette with pink and cyan rims, scrolling grid, chrome titles and a tape that misbehaves."
+ },
+ "game-story-shorts": {
+  "was": "A lump of blocks in front of a flat sky. The first-person rules of the pack were ignored.",
+  "now": "A block-building episode played live: hand, hotbar, hearts, XP bar, toasts; all textures are 16 x 16 and painted in code."
+ },
+ "cutaway-xray": {
+  "was": "Coloured drums in a ghost hull, tiny labels, no process visible.",
+  "now": "The front wall was never built: you watch oxygen and fuel run down pipes, meet in the chamber and push. Even the Earth is cut open at the end."
+ },
+ "hero-object-doc": {
+  "was": "Grey rocket, hard shadow, four labels at random places.",
+  "now": "A porcelain model in a museum: brass rods carry it, acrylic is the flame, and small-caps callouts arrive one at a time."
+ },
+ "product-spin": {
+  "was": "Grey rocket on a grey floor with almost no reflection.",
+  "now": "A studio product film: brushed steel, black lacquer and brass lit only by long strip lights that slide over the hull."
+ },
+ "glossy-space": {
+  "was": "Small rocket beside a pink ball, flat plastic, empty frame.",
+  "now": "A candy solar system: the pad is a pink planet with lollipop trees, fuel is gumballs, smoke is soap bubbles."
+ },
+ "case-file-moody": {
+  "was": "Nearly black picture with two notes; the subject could not be seen.",
+  "now": "One large evidence wall with six corners. The camera follows a red string from photo to photo until the case is solved."
+ },
+ "city-night-glow": {
+  "was": "White noise windows over the whole frame, rocket hidden behind a tower.",
+  "now": "A night harbour in long exposure: the city is the audience, a tower facade explains the tanks, the flight is one line of light."
+ },
+ "cartoon-3d": {
+  "was": "Primitive shapes with flat colours and no outline.",
+  "now": "Four-band cel shading with ink outlines, and two characters: Captain flies, Bolt the robot stays behind."
+ },
+ "liminal-horror": {
+  "was": "Empty corridor without rocket or story.",
+  "now": "An endless yellow office with a rocket standing in it. Only the exit sign speaks; the last shot repeats for ever."
+ },
+ "billboard-2-5d": {
+  "was": "Two flat trees in fog, rocket clipped at the top.",
+  "now": "A school-play landscape on a real lawn: more than twenty painted boards cast real shadows while the camera trucks right."
+ },
+ "terrain-flyover": {
+  "was": "A pretty sunset with the rocket as a speck and no use of the terrain.",
+  "now": "One glide from dawn to night in which the landscape is the diagram: fog floods the mountain to 90%, and the ridges bend into a planet."
+ },
+ "landing-replay": {
+  "was": "Four small rockets on a dotted line with invented telemetry.",
+  "now": "An analyst's reconstruction: ghosts every 0.4 s make speed visible, and it says on screen that it is not real footage."
+ },
+ "miniature-room": {
+  "was": "A green field with a blurred rocket; no trace of scale.",
+  "now": "A model launch site on a desk: pencils, ruler and coffee mug give the scale, the empty stage ends up in the coffee."
+ },
+ "process-3d-host": {
+  "was": "A snow globe with a tiny dark rocket and no host.",
+  "now": "The entire process happens inside one glass ball while a small host at a desk explains it; in the last step the rocket leaves the glass."
+ },
+ "ui-launch": {
+  "was": "A generic dashboard with made-up metrics and a rocket emoji in the corner.",
+  "now": "A fictional app called Liftoff that really flies the rocket: one cursor operates six screens, every control causes something."
+ },
+ "aurora-glass": {
+  "was": "A pink rocket behind three cards with invented mission text.",
+  "now": "The rocket lives in one frosted capsule that leans, divides and finally circles a glass Earth."
+ },
+ "audio-viz": {
+  "was": "Random bars around a tiny rocket; they had nothing to do with any sound.",
+  "now": "72 bars driven by the spectrum of this video's own soundtrack; the ring doubles as fuel gauge, engine, compass and orbit."
+ },
+ "cyber-hud": {
+  "was": "A thin turquoise outline with unreadable labels and random numbers.",
+  "now": "A targeting computer with four instruments at most: one wireframe body, one lock, one readout, one radar."
+ },
+ "glitch-cut": {
+  "was": "A permanently broken picture. With noise on every frame the effect meant nothing.",
+  "now": "Clean poster frames with no camera movement; the picture tears for nine frames at each cut and is perfect in between."
+ },
+ "glow-particles": {
+  "was": "A sparse cloud in rocket shape with an unrelated spiral.",
+  "now": "9 000 persistent points: nine in ten are fuel, one in ten is the structure, so the 90% is visible as an amount."
+ },
+ "kinetic-quote": {
+  "was": "An invented quotation by an invented flight director.",
+  "now": "The narrator's own six sentences, set so that each key word does what it says. The lower third names the script as its source."
+ },
+ "liquid-motion": {
+  "was": "Grey-pink tubes that did not touch each other.",
+  "now": "A ray-marched liquid: drops melt into a rocket, swell it with fuel, stretch to a neck and pinch off."
+ },
+ "logo-reveal": {
+  "was": "A stock logo animation for an invented brand.",
+  "now": "Six marks of one family, each a pictogram of its sentence, all revealed with the same five moves."
+ },
+ "ascii-art": {
+  "was": "A grey silhouette of one repeated letter.",
+  "now": "A lit 3D film converted cell by cell with a 70-step ramp, tinted from the source, with a short terminal log on top."
+ },
+ "code-live-split": {
+  "was": "An editor with nonsense code that had nothing to do with the picture above it.",
+  "now": "The typed lines are compiled and run in every frame; what the upper half shows is exactly what the program has asked for so far."
+ },
+ "dot-matrix-art": {
+  "was": "A dotted vector rocket with random star dots.",
+  "now": "A moving painting on an LED wall: the sky flows in brush strokes that bend round the rocket and change palette with the mood."
+ },
+ "pixel-science-3d": {
+  "was": "A dark pixelated model over a HUD with invented numbers.",
+  "now": "A real 3D model on a turntable at 180 x 320 in 16 colours, one instrument per step, a subtitle that types itself."
+ },
+ "tool-reel-host": {
+  "was": "A rocket on a plain background with a caption and nothing to tell the six ideas apart.",
+  "now": "Six numbered tool cards on six colour fields with a progress bar on top, karaoke captions and a robot host who hops and reacts at every card."
+ }
+}

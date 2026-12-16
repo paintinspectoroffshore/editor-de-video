@@ -1,0 +1,16 @@
+{
+ "MC-10": "MC-09",
+ "HF-flowchart-vertical": "HF-flowchart",
+ "HF-code-highlight": "HF-code-diff",
+ "HF-code-morph": "HF-code-diff",
+ "HF-tiktok-follow": "HF-instagram-follow",
+ "HF-caption-particle-burst": "HF-caption-clip-wipe",
+ "HF-transitions-blur": "HF-transitions-3d",
+ "HF-transitions-distortion": "HF-transitions-3d",
+ "HF-transitions-other": "HF-transitions-3d",
+ "HF-transitions-dissolve": "HF-transitions-3d",
+ "HF-transitions-mechanical": "HF-transitions-3d",
+ "HF-transitions-push": "HF-transitions-3d",
+ "HF-transitions-radial": "HF-transitions-3d",
+ "HF-transitions-scale": "HF-transitions-3d"
+}

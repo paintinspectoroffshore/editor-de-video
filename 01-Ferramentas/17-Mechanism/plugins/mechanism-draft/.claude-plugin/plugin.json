@@ -1,0 +1,13 @@
+{
+  "name": "mechanism-draft",
+  "version": "0.4.0",
+  "description": "Dimensioned engineering drawings (SVG, true scale 1:1 or A4) of flat mechanical parts from declared 2D geometry, every dimension tagged by where it comes from and checked by an evidence gate; also section sheets and technical-drawing films (MP4/PNG). Reference drawings, not manufacturing drawings. Standalone part of Mechanism, without the 3D Studio film or the Workflow engine.",
+  "author": {
+    "name": "DiegoLopez0208",
+    "url": "https://github.com/DiegoLopez0208"
+  },
+  "homepage": "https://github.com/DiegoLopez0208/mechanism",
+  "repository": "https://github.com/DiegoLopez0208/mechanism",
+  "license": "MIT",
+  "keywords": ["technical-drawing", "engineering-drawing", "svg", "dimensions", "cad-2d", "section-view", "evidence", "video"]
+}

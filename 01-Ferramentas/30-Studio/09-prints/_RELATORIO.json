@@ -1,0 +1,163 @@
+[
+ {
+  "tela": "01-visao-geral",
+  "rota": "#home",
+  "titulo": "Visão geral",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "02-studio-motion",
+  "rota": "#studio/motion",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "03-studio-3d",
+  "rota": "#studio/motion",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "04-studio-video",
+  "rota": "#studio/video",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "05-studio-imagem",
+  "rota": "#studio/imagem",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "06-studio-carrossel",
+  "rota": "#studio/carrossel",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "07-studio-edicao",
+  "rota": "#studio/edicao",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "08-reels",
+  "rota": "#reels",
+  "titulo": "Reels",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "09-carrosseis",
+  "rota": "#carrosseis",
+  "titulo": "Carrosséis",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "10-projetos",
+  "rota": "#projetos",
+  "titulo": "Projetos",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "11-biblioteca",
+  "rota": "#biblioteca",
+  "titulo": "Biblioteca",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "12-skills",
+  "rota": "#skills",
+  "titulo": "Habilidades",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "13-memoria",
+  "rota": "#memoria",
+  "titulo": "Memória",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "14-conexoes",
+  "rota": "#conexoes",
+  "titulo": "Conexões",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "15-config",
+  "rota": "#config",
+  "titulo": "Configurações",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "16-chat",
+  "rota": "#chat",
+  "titulo": "Conversa",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "17-inbox",
+  "rota": "#inbox",
+  "titulo": "Caixa de entrada",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "18-agenda",
+  "rota": "#agenda",
+  "titulo": "Agenda",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "19-atlas",
+  "rota": "#studio/atlas",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "20-piloto",
+  "rota": "#studio/piloto",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "21-galeria-estilos",
+  "rota": "#studio/motion",
+  "titulo": "Studio",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "22-visao-sistema",
+  "rota": "#home",
+  "titulo": "Visão geral",
+  "ok": true,
+  "erros": []
+ },
+ {
+  "tela": "23-config-sistema",
+  "rota": "#config",
+  "titulo": "Configurações",
+  "ok": true,
+  "erros": []
+ }
+]

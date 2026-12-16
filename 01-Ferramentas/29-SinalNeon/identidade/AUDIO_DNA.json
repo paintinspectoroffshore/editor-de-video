@@ -1,0 +1,41 @@
+{
+ "_": "Medido: a referência tem SÓ VOZ. Sem trilha, sem efeitos, mono.",
+ "medido": {
+  "canais": "mono (lateral -58 dB)",
+  "lufs": -14.2,
+  "lra": 2.6,
+  "picoVerdadeiro": 0.1,
+  "musica": false,
+  "efeitos": false,
+  "silencioNasPausas": "digital (abaixo de -110 dBFS)",
+  "quadrosSilenciosos": 0.147,
+  "corteAgudo": 15500
+ },
+ "voz": {
+  "tom": "locutor próximo, seco, sem sala, neutro e confiante",
+  "palavrasPorMinuto": 190,
+  "pausaEntreFrases": [
+   0.2,
+   0.55
+  ],
+  "primeiraPalavra": 0.15
+ },
+ "modos": {
+  "fiel": {
+   "trilha": null,
+   "efeitos": false,
+   "uso": "único modo da engine: igual à referência"
+  }
+ },
+ "sincronia": {
+  "palavraNaTela": "no ataque da palavra (±1 quadro a 30 q/s)",
+  "eventoVisual": "na palavra-chave, 0 a 0,12 s depois do ataque",
+  "sinal": "pulso visual constante de 0,375 s, independente da voz"
+ },
+ "entrega": {
+  "lufs": -14,
+  "picoVerdadeiro": -1,
+  "taxa": 48000,
+  "nota": "nível de plataforma; o timbre seco continua"
+ }
+}

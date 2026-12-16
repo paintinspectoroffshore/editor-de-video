@@ -18,16 +18,17 @@ Nada de `npm install`: os comandos já usam o Chrome, o Blender e os módulos in
 ## O que editar em cada motor
 | Sigla | Pasta em `01-Ferramentas/` | Edite | Leia antes |
 |---|---|---|---|
-| RS | `ReelSkills` | `peca/brief.js` (frases e segundos por cena; mantenha `ROCKET_STORY`) e `peca/story.js` (cenas: 1 função por fala; troque o foguete pela peça do tema). Só tempo `k.t/k.u/k.p`, nunca `Math.random` | `template/README.md`, `docs/reference.md`, `README.md` do estilo |
-| RV | `ReverseEngineerVideo` | `peca/src/video.html` (+ `scenes.js`, `hud.js`); `renderFrame(t)` desenha o instante. `render` pede `--fim` | `SKILL.md`, `stages/3-build.md` |
-| IM | `IdeaToMotion` | `peca/compositions/sN.html`, `facts.md`, `storyboard.md` | `skills/idea-to-motion/SKILL.md`, `references/craft.md` |
-| PR | `PaperReel` | `peca/src/scenes.js`, `bridges.js`, `score.js`, `voice/script.json` | `SKILL.md`, `references/style.md` |
-| PD | `PaperDocVideo` | `peca/story.py` (uma função por batida, `v.at("palavra")`), `words.json` com os tempos da NOSSA voz e `voice.mp3`. PD-01 × PD-02 são variações do mesmo motor | `SKILL.md` |
-| PX | `ParallaxDoc` | `peca/shots.json`, `peca/film/`; fotos em camadas com `plugin/skills/parallax-doc/scripts/cut_layers.py` | `plugin/skills/parallax-doc/SKILL.md` |
-| BF | `BlenderFilmMaking` | `peca/film.py`, `assets.py`, `sound.py` | `.claude/skills/blender-film-making/SKILL.md` |
-| BP | `BlenderProcedural` | exemplo de leitura: atuação, mãos, fala | `skills/procedural-blender-animation/SKILL.md` |
+| RS | `25-ReelSkills` | `peca/brief.js` (frases e segundos por cena; mantenha `ROCKET_STORY`) e `peca/story.js` (cenas: 1 função por fala; troque o foguete pela peça do tema). Só tempo `k.t/k.u/k.p`, nunca `Math.random` | `template/README.md`, `docs/reference.md`, `README.md` do estilo |
+| RV | `28-ReverseEngineerVideo` | `peca/src/video.html` (+ `scenes.js`, `hud.js`); `renderFrame(t)` desenha o instante. `render` pede `--fim` | `SKILL.md`, `stages/3-build.md` |
+| IM | `15-IdeaToMotion` | `peca/compositions/sN.html`, `facts.md`, `storyboard.md` | `skills/idea-to-motion/SKILL.md`, `references/craft.md` |
+| PR | `22-PaperReel` | `peca/src/scenes.js`, `bridges.js`, `score.js`, `voice/script.json` | `SKILL.md`, `references/style.md` |
+| PD | `21-PaperDocVideo` | `peca/story.py` (uma função por batida, `v.at("palavra")`), `words.json` com os tempos da NOSSA voz e `voice.mp3`. PD-01 × PD-02 são variações do mesmo motor | `SKILL.md` |
+| PX | `23-ParallaxDoc` | `peca/shots.json`, `peca/film/`; fotos em camadas com `plugin/skills/parallax-doc/scripts/cut_layers.py` | `plugin/skills/parallax-doc/SKILL.md` |
+| BF | `04-BlenderFilmMaking` | `peca/film.py`, `assets.py`, `sound.py` | `.claude/skills/blender-film-making/SKILL.md` |
+| BP | `05-BlenderProcedural` | exemplo de leitura: atuação, mãos, fala | `skills/procedural-blender-animation/SKILL.md` |
 
 ## Avisos
+- **BF e BP precisam do Blender, que não está instalado neste PC (16/12/2026).** Só instale com OK do dono.
 - **BF e BP no Blender (Cycles) são lentos na GTX 750.** Sempre `quadros` primeiro, meça 1 quadro e peça OK do tempo total antes do final. Feitos para Blender 5.3; aqui é o 4.5.
 - **BP-01:** o personagem Octet é do autor (só o código é MIT). Crie um mascote novo; o vídeo de exemplo não entra no pacote vendido.
 - **BF:** os vídeos de exemplo são CC BY 4.0 (crédito: github.com/manfye/blender-film-making).

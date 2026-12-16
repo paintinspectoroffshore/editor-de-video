@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Compare the styles</title>
+<!-- Plays the same second of the rocket story in several styles at once. Works from disk and from `npm run play`. Data: styles.js (generated). -->
+<style>
+  :root { --bg: #f3f1ec; --card: #fff; --ink: #1b1c20; --mute: #6b6d75; --line: #d9d5cb; --hit: #d8402f; font: 15px/1.45 "Segoe UI", system-ui, sans-serif; color-scheme: light dark }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141518; --card: #1e2024; --ink: #eceae4; --mute: #9a9ca5; --line: #33353b; --hit: #ff6b55 } }
+  * { box-sizing: border-box } body { margin: 0; background: var(--bg); color: var(--ink) } a { color: inherit }
+  header { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); padding: 12px 20px 10px }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap } h1 { font-size: 17px; margin: 0 auto 0 0 }
+  button, select { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer } button:hover, select:hover { border-color: var(--mute) } button:focus-visible, select:focus-visible, .beats button:focus-visible { outline: 2px solid var(--hit); outline-offset: 1px }
+  #play { min-width: 76px; background: var(--ink); color: var(--bg); border-color: var(--ink) }
+  .beats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin-top: 10px; position: relative } .beats button { text-align: left; padding: 6px 10px; border-radius: 4px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; position: relative }
+  .beats button i { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--hit); width: 0 } .beats button[aria-current=true] { border-color: var(--hit) } #line { margin: 8px 0 0; color: var(--mute); min-height: 1.45em }
+  main { padding: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 44vw), 1fr)); gap: 18px } figure { margin: 0; min-width: 0 } video { width: 100%; aspect-ratio: 9/16; display: block; background: #000; border-radius: 6px; cursor: pointer }
+  figcaption { padding: 8px 0 0 } figcaption .row { gap: 8px; flex-wrap: nowrap } figcaption select { flex: 1; min-width: 0; padding: 5px 6px } figcaption p { margin: 6px 0; color: var(--mute); font-size: 13px } .x { padding: 5px 10px }
+  .sw { display: flex; height: 8px; border-radius: 3px; overflow: hidden } .sw span { flex: 1 } small a { color: var(--mute) } video.loud { outline: 3px solid var(--hit) }
+  @media (max-width: 700px) { .beats { grid-template-columns: repeat(3, 1fr) } }
+</style></head><body>
+<header>
+  <div class="row"><h1>One story, 66 styles</h1>
+    <label>Show <select id="set"></select></label> <button id="add">Add a style</button> <button id="play">Play</button></div>
+  <div class="beats" id="beats"></div><p id="line"></p>
+</header>
+<main id="grid"></main>
+<script src="styles.js"></script>
+<script>
+  const D = window.STYLES, $ = (id) => document.getElementById(id), byId = Object.fromEntries(D.packs.map((p) => [p.id, p])), START = ['cut-paper', 'ps1-lowpoly', 'stickman', 'blueprint', 'claymation', 'kinetic-black'];
+  let shown = (location.hash.slice(1).split(',').filter((i) => byId[i])), t = 2.6, playing = false, last = 0, loud = null; if (!shown.length) shown = [...START];
+  const videos = () => [...document.querySelectorAll('video')], el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const options = (sel) => Object.entries(D.families).map(([f, title]) => { const g = el('optgroup', { label: title }); D.packs.filter((p) => p.family === f).forEach((p) => g.append(el('option', { value: p.id, textContent: p.title, selected: p.id === sel }))); return g; });
+
+  $('set').append(el('option', { value: '', textContent: 'my selection' }), ...Object.entries(D.families).map(([k, v]) => el('option', { value: k, textContent: v })), el('option', { value: '*', textContent: 'all 65' }));
+  D.beats.forEach((b, i) => $('beats').append(el('button', { title: b.line, onclick: () => seek(i * D.beat + (playing ? 0 : 2.8)) }, b.name, el('i'))));
+
+  function card(id, n) {
+    const p = byId[id], v = el('video', { src: `rocket/${id}.mp4`, poster: `../styles/${p.family}/${id}/thumb.jpg`, muted: true, playsInline: true, preload: shown.length > 12 ? 'none' : 'auto', title: 'Click to hear this one' });
+    v.onclick = () => { loud = loud === id ? null : id; videos().forEach((x) => { x.muted = x.dataset.id !== loud; x.classList.toggle('loud', x.dataset.id === loud); }); }; v.dataset.id = id; v.addEventListener('loadedmetadata', () => { v.currentTime = t; });
+    const pick = el('select', { ariaLabel: 'Style', onchange: () => { shown[n] = pick.value; $('set').value = ''; draw(); } }, ...options(id));
+    return el('figure', {}, v, el('figcaption', {}, el('div', { className: 'row' }, pick, el('button', { className: 'x', textContent: '×', ariaLabel: `Remove ${p.title}`, onclick: () => { shown.splice(n, 1); $('set').value = ''; draw(); } })),
+      el('p', { textContent: p.concept }), el('div', { className: 'sw' }, ...p.palette.map((c) => { const s = el('span', { title: c }); s.style.background = c; return s; })), el('small', {}, el('a', { href: `../styles/${p.family}/${id}/README.md`, textContent: 'art direction' }), ' · ', el('a', { href: `player.html?pack=${p.family}/${id}&play`, textContent: 'live' }))));
+  }
+  function draw() { $('grid').replaceChildren(...shown.map(card)); history.replaceState(null, '', '#' + shown.join(',')); if (playing) videos().forEach((v) => v.play().catch(() => {})); paint(); }
+  function paint() { const i = Math.min(D.beats.length - 1, Math.floor(t / D.beat)); $('line').textContent = D.beats[i].line; [...$('beats').children].forEach((b, n) => { b.ariaCurrent = String(n === i); b.lastChild.style.width = `${Math.max(0, Math.min(1, t / D.beat - n)) * 100}%`; }); }
+  function seek(x) { t = Math.max(0, Math.min(D.duration - 0.05, x)); videos().forEach((v) => { if (v.readyState) v.currentTime = t; else if (v.preload === 'none') v.load(); }); paint(); }
+  function toggle() { playing = !playing; $('play').textContent = playing ? 'Pause' : 'Play'; last = performance.now(); videos().forEach((v) => (playing ? v.play().catch(() => {}) : v.pause())); if (playing) requestAnimationFrame(tick); else seek(t); }
+  // one clock for all: a video that has drifted more than 0.15 s is pulled back
+  function tick(now) { if (!playing) return; t += (now - last) / 1000; last = now; if (t >= D.duration) { t = 0; videos().forEach((v) => { v.currentTime = 0; v.play().catch(() => {}); }); } videos().forEach((v) => { if (v.readyState > 1 && !v.seeking && Math.abs(v.currentTime - t) > 0.15) v.currentTime = t; }); paint(); requestAnimationFrame(tick); }
+  $('play').onclick = toggle; $('add').onclick = () => { shown.push((D.packs.find((p) => !shown.includes(p.id)) || D.packs[0]).id); $('set').value = ''; draw(); };
+  $('set').onchange = (e) => { const f = e.target.value; if (f) { shown = D.packs.filter((p) => f === '*' || p.family === f).map((p) => p.id); draw(); } };
+  addEventListener('keydown', (e) => { if (/SELECT|INPUT/.test(e.target.tagName)) return; if (e.key === ' ') { if (e.target.tagName === 'BUTTON') return; e.preventDefault(); toggle(); } if (e.key === 'ArrowRight') seek(t + 1); if (e.key === 'ArrowLeft') seek(t - 1); });
+  draw();
+</script></body></html>

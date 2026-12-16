@@ -9,6 +9,7 @@ IdeaToMotion (IM), PaperReel (PR), PaperDocVideo (PD), ParallaxDoc (PX). Skill: 
 """
 from __future__ import annotations
 
+import re
 import json
 import os
 import shutil
@@ -20,6 +21,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 RAIZ = Path(__file__).resolve().parents[2]
 F = RAIZ / "01-Ferramentas"
+
+
+def _motor(nome):
+    """Pasta NN-Nome do motor: acha pelo nome, sem depender do número."""
+    return next(iter(sorted(F.glob("[0-9][0-9]-" + nome))), None) or sys.exit(f"✗ motor {nome} não está em 01-Ferramentas/")
+
+
 CHROME = next((c for c in ("C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
                            "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe") if Path(c).exists()), "")
 MODULOS = {"RV": ["29-SinalNeon", "07-Cartum3D"], "PR": ["06-CarrosselVivo", "09-ClaudeMotion"]}   # node_modules que já existem: nada de npm install
@@ -54,9 +62,9 @@ def novo(slug, card):
     G.gh_novo(slug, card)
     pasta, peca, _, s = _projeto(slug)
     if s == "RS":   # o estilo só desenha com o kit: monta a página que o render abre
-        kit = os.path.relpath(F / "ReelSkills" / "kit", peca).replace("\\", "/") + "/"
+        kit = os.path.relpath(_motor("ReelSkills") / "kit", peca).replace("\\", "/") + "/"
         shutil.copy2(peca / "story.js", peca / "estilo-do-exemplo.js")
-        shutil.copy2(F / "ReelSkills" / "story" / "rocket.js", peca / "brief.js")
+        shutil.copy2(_motor("ReelSkills") / "story" / "rocket.js", peca / "brief.js")
         # o exemplo fala por globalThis.ROCKET_STORY; troque as frases em brief.js (sem mudar o nome)
         (peca / "index.html").write_text(f"""<!doctype html><meta charset="utf-8"><title>{slug}</title>
 <style>html,body{{margin:0;background:#000;overflow:hidden}}canvas{{display:block}}</style>
@@ -95,12 +103,12 @@ def quadros(slug, tempos):
     shutil.rmtree(q, ignore_errors=True)
     q.mkdir(parents=True)
     if s == "RS":
-        _rodar(["node", F / "ReelSkills/scripts/render-video.mjs", peca / "index.html", "--stills", tempos, "--stills-dir", q])
+        _rodar(["node", _motor("ReelSkills") / "scripts/render-video.mjs", peca / "index.html", "--stills", tempos, "--stills-dir", q, "--gpu"])
     elif s == "RV":
-        _rodar(["node", F / "ReverseEngineerVideo/scripts/render.cjs", peca / "src", q, "--frames", tempos, "--gpu"], NODE_PATH=_node_path(s), CHROME=CHROME)
+        _rodar(["node", _motor("ReverseEngineerVideo") / "scripts/render.cjs", peca / "src", q, "--frames", tempos, "--gpu"], NODE_PATH=_node_path(s), CHROME=CHROME)
     elif s == "PR":
         _pr_build(peca)
-        _rodar(["node", F / "PaperReel/tools/still.mjs", peca, tempos, q / "todos.png", "--scale", "0.5"], NODE_PATH=_node_path(s), CHROME=CHROME)
+        _rodar(["node", _motor("PaperReel") / "tools/still.mjs", peca, tempos, q / "todos.png", "--scale", "0.5"], NODE_PATH=_node_path(s), CHROME=CHROME)
     elif s == "PD":
         _pd(peca, pasta / "previa" / "_pd.mp4", PD_QUADROS=tempos, PD_SAIDA=q)
     elif s == "IM":
@@ -111,13 +119,13 @@ def quadros(slug, tempos):
     elif s == "PX":
         shutil.rmtree(_hf(peca, s) / ".hyperframes" / "artifacts", ignore_errors=True)
         _rodar(["cmd", "/c", "npx", "--yes", "hyperframes", "snapshot", "--at", tempos, "--describe", "false"], cwd=_hf(peca, s))
-        for a in sorted((_hf(peca, s) / ".hyperframes").rglob("snapshots/*/frame-*.png")):
+        for a in sorted((_hf(peca, s) / ".hyperframes/artifacts/snapshots").glob("*/frame-*.png")):
             shutil.copy2(a, q / a.name)
     elif s == "BF":
         _rodar([_blender(), "-b", "--factory-startup", "-P", peca / "film.py", "--", "--stills", "--draft", "--out", q], cwd=peca, PYTHONPATH=_bf_path(), LL_LIGHT="1")
     else:
         sys.exit("✗ BP-01 é exemplo de leitura (personagem do autor): siga a skill estilos-github-4 §BP e renderize pelo Blender")
-    arqs = sorted([*q.rglob("*.png"), *q.rglob("*.jpg")], key=lambda a: a.name)
+    arqs = sorted([*q.rglob("*.png"), *q.rglob("*.jpg")], key=lambda a: [float(n.replace("_", ".")) for n in re.findall(r"\d+(?:[._]\d+)?", a.stem)] or [0])
     if not arqs:
         sys.exit("✗ nenhum quadro saiu")
     _folha(arqs, pasta / "previa" / "_QUADROS.jpg")
@@ -130,7 +138,7 @@ def _hf(peca, s):
 
 def _motion(cmd, peca, *a):
     """CLI do IdeaToMotion com as peças (hyperframes, gsap, three…) guardadas dentro do projeto, fora do git."""
-    casa, cli = F / "IdeaToMotion/.toolchain", F / "IdeaToMotion/skills/idea-to-motion/scripts/motion.mjs"
+    casa, cli = _motor("IdeaToMotion") / ".toolchain", _motor("IdeaToMotion") / "skills/idea-to-motion/scripts/motion.mjs"
     env = {"MOTION_HOME": casa, "HYPERFRAMES_BROWSER_PATH": CHROME}
     if not (casa / "node_modules").exists():
         _rodar(["node", cli, "setup"], **env)
@@ -138,20 +146,20 @@ def _motion(cmd, peca, *a):
 
 
 def _bf_path():
-    k = F / "BlenderFilmMaking/.claude/skills"
+    k = _motor("BlenderFilmMaking") / ".claude/skills"
     return os.pathsep.join(str(k / d / "scripts") for d in ("blender-film", "blender-film-making"))
 
 
 def _pd(peca, saida, voz=None, **env):
     if voz:
         shutil.copy2(voz, peca / "voice.mp3")
-    _rodar([sys.executable, peca / "story.py", saida], cwd=peca, PYTHONPATH=F / "PaperDocVideo", **env)
+    _rodar([sys.executable, peca / "story.py", saida], cwd=peca, PYTHONPATH=_motor("PaperDocVideo"), **env)
     for lixo in saida.parent.glob("*_trabalho"):
         shutil.rmtree(lixo, ignore_errors=True)
 
 
 def _pr_build(peca):
-    _rodar(["node", F / "PaperReel/tools/build.mjs", peca], NODE_PATH=_node_path("PR"))
+    _rodar(["node", _motor("PaperReel") / "tools/build.mjs", peca], NODE_PATH=_node_path("PR"))
 
 
 def render(slug, *a):
@@ -161,15 +169,15 @@ def render(slug, *a):
     sai, voz = pasta / "previa" / "final.mp4", op.get("--voz")
     sai.parent.mkdir(exist_ok=True)
     if s == "RS":
-        _rodar(["node", F / "ReelSkills/scripts/render-video.mjs", peca / "index.html", "--out", sai, "--size", "1080x1920", "--query", "scale=1.5", *(["--audio", voz] if voz else [])])
+        _rodar(["node", _motor("ReelSkills") / "scripts/render-video.mjs", peca / "index.html", "--out", sai, "--size", "1080x1920", "--query", "scale=1.5", "--gpu", *(["--audio", voz] if voz else [])])
     elif s == "RV":
         if "--fim" not in op:
             sys.exit("diga a duração: --fim SEGUNDOS")
-        _rodar(["node", F / "ReverseEngineerVideo/scripts/render.cjs", peca / "src", sai, "--end", op["--fim"], "--workers", "2", "--gpu", *(["--audio", voz] if voz else [])],
+        _rodar(["node", _motor("ReverseEngineerVideo") / "scripts/render.cjs", peca / "src", sai, "--end", op["--fim"], "--workers", "2", "--gpu", *(["--audio", voz] if voz else [])],
                NODE_PATH=_node_path(s), CHROME=CHROME)
     elif s == "PR":
         _pr_build(peca)
-        _rodar(["node", F / "PaperReel/tools/export.mjs", peca, "--workers", "3", "--gpu", "--no-captions"], NODE_PATH=_node_path(s), CHROME=CHROME)
+        _rodar(["node", _motor("PaperReel") / "tools/export.mjs", peca, "--workers", "3", "--gpu", "--no-captions"], NODE_PATH=_node_path(s), CHROME=CHROME)
         shutil.copy2(peca / "renders" / "final.mp4", sai)
     elif s == "PD":
         _pd(peca, sai, voz)

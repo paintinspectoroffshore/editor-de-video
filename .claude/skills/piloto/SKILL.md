@@ -27,7 +27,7 @@ python 00-Sistema/01-Bin/enviar.py status   # fila do Hermes: aguardando, agenda
 - Nunca invente métrica, link ou data. Use 2 fontes para cada fato que for ao ar.
 
 ## 2. Pauta
-- Escolha **1** tema e registre-o em `04-Projetos/_pesquisa/PAUTAS.md` com data, formato e motivo (o post da pesquisa que provou interesse).
+- Escolha **1** tema e registre-o em `04-Projetos/_pesquisa/PAUTAS.md` (crie se não existir) com data, formato e motivo (o post da pesquisa que provou interesse).
 - O tema precisa ter as três coisas:
   - prova de interesse (pesquisa ou desempenho);
   - aderência ao `00-Sistema/nicho.json`;

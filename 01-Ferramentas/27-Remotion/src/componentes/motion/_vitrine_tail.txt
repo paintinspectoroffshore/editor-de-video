@@ -1,0 +1,15 @@
+export const VITRINE_ITENS = ITENS.length;
+export const DURACAO_VITRINE = ITENS.length * DUR_CENA;
+/** Frames (globais) sugeridos para as fotos, 1 por técnica. */
+export const VITRINE_FOTOS = ITENS.map((it, i) => i * DUR_CENA + it.foto);
+export const VITRINE_NOMES = ITENS.map((it) => it.nome);
+
+export const Vitrine: React.FC = () => (
+  <AbsoluteFill>
+    {ITENS.map((it, i) => (
+      <Sequence key={i} from={i * DUR_CENA} durationInFrames={DUR_CENA} layout="none">
+        <AbsoluteFill>{it.render(i + 1)}</AbsoluteFill>
+      </Sequence>
+    ))}
+  </AbsoluteFill>
+);

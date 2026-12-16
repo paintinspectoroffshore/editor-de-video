@@ -427,8 +427,8 @@ def _inspiracao():
             "selo": "Inspiração", "formato": "9:16", "duracao_s": None, "descricao": pegar, "bom_para": pegar,
             "video": video, "poster": poster, "skill": "catalogo", "comando": "python 00-Sistema/01-Bin/padrao01.py novo <slug>",
             "comando_novo": ["00-Sistema/01-Bin/padrao01.py", "novo", "<slug>"], "grupo": "inspiracao", "status": tipo,
-            "passos": [f"ler 02-Referencias/02-Catalogo/{d.name}/ (REF.md, DNA.md, BIBLIOTECA se houver)", "produzir no padrão 01 com a gramática da referência"],
-            "_prompt": (f"Quero um Reel inspirado na referência {num} \"{nome}\" do catálogo (02-Referencias/02-Catalogo/{d.name}/: leia REF.md e DNA.md; "
+            "passos": [f"ler 02-Referencias/02-Catalogo/{d.parent.name}/{d.name}/ (REF.md, DNA.md, BIBLIOTECA se houver)", "produzir no padrão 01 com a gramática da referência"],
+            "_prompt": (f"Quero um Reel inspirado na referência {num} \"{nome}\" do catálogo (02-Referencias/02-Catalogo/{d.parent.name}/{d.name}/: leia REF.md e DNA.md; "
                         f"estudo, não cópia) sobre: [TEMA DO VÍDEO].\n\n- O que pegar da referência: [{pegar or 'RITMO, CORES, TRANSIÇÕES'}].\n"
                         f"- Gancho: [FRASE OU \"proponha 3\"].\n- Duração: até [SEGUNDOS] s."),
         })
@@ -511,10 +511,48 @@ def _publico(e):
 REPETIDOS = set(ler_json(STUDIO / "04-estilos" / "repetidos.json", {}) or {})
 
 
+def _tem_blender() -> bool:
+    return bool(shutil.which("blender") or list(Path("C:/Program Files/Blender Foundation").glob("*/blender.exe")))
+
+
+def _remotion_tem(nome: str) -> bool:
+    def calc():
+        src = next(RAIZ.glob("01-[Ff]*/27-Remotion")) / "src"
+        return "\n".join(p.read_text(encoding="utf-8", errors="ignore") for p in src.rglob("*.tsx"))
+    return nome in em_cache("remotion-src", 3600, calc)
+
+
+def falta_no_card(e: dict) -> list[str]:
+    """Regra do dono (16/12/2026): só aparece para escolher o modelo COMPLETO, que dá para produzir neste PC. Lista vazia = completo.
+    O card incompleto continua valendo pelo id e nas pastas, como referência."""
+    m, cmd, f = motores().get(e.get("motor") or "") or {}, str(e.get("comando") or ""), []
+    if not e.get("video"): f.append("vídeo de exemplo")
+    if not (e.get("skill") and (RAIZ / ".claude/skills" / e["skill"] / "SKILL.md").exists()): f.append("skill")
+    if not (m.get("tecnologia") and m.get("comandos")): f.append("motor")
+    if not e.get("descricao"): f.append("descrição da arte")
+    if not e.get("passos"): f.append("passo a passo")
+    s = re.search(r"00-Sistema/01-Bin/\w+\.py", cmd)
+    if not cmd or (s and not (RAIZ / s[0]).exists()): f.append("comando")
+    if "gh-novo" in cmd and "· " in str(e.get("referencia") or ""):
+        if not (RAIZ / e["referencia"].split("· ", 1)[1].strip()).exists(): f.append("código do exemplo")
+    if e.get("selo") == "Opuscar":
+        c = re.findall(r"composição (Opuscar\w+)", " ".join(e.get("passos") or []))
+        if not c or not _remotion_tem(c[0]): f.append("código do exemplo")
+    if str(e.get("motor") or "").startswith("blender") and not _tem_blender(): f.append("Blender instalado")
+    if e.get("motor") in ("vox-collage-broll", "style-motion"): f.append("serviço pago de imagem")
+    return f
+
+
+def _enquadre() -> dict:
+    """enquadrar.py: onde está a ação em cada vídeo vertical, para a tela de exibição mostrar na horizontal."""
+    return em_cache("enquadre", 60, lambda: ler_json(STUDIO / "04-estilos" / "enquadre.json", {}) or {})
+
+
 def estilos(grupo: str | None = None, busca: str = "", todos: bool = False):
     lst = todos_estilos()
     if grupo:
         lst = [e for e in lst if e["grupo"] == grupo]
+    lst = [e for e in lst if e["grupo"] != "estilos" or (todos and e.get("selo") != "Opuscar") or not falta_no_card(e)]
     if not todos:  # só o que tem vídeo real de prova (estilo sem vídeo não entra); Opuscar entra pelo pôster + validação
         val = validar_estilos()
         lst = [e for e in lst if ((e.get("video") or e.get("previa_imgs")) and e.get("status") != "novo")
@@ -535,6 +573,11 @@ def estilos(grupo: str | None = None, busca: str = "", todos: bool = False):
     out = []
     for e in lst:
         d = _publico(e)
+        if e["id"].startswith("HF-"):
+            d["peca"] = True  # bloco para usar dentro de um vídeo, não é um modelo de vídeo
+        q = _enquadre().get(e.get("video") or "")
+        if q and "c" in q:
+            d["enquadre"] = {k: q[k] for k in ("p", "c", "k")}
         if e["id"] in val:
             d["validado"] = val[e["id"]]["ok"]
         out.append(d)
@@ -590,6 +633,8 @@ def estilo(eid: str):
                       + mu.lei(e["id"]) + "\n" + mu.passos_txt(ps)),
         "referencia": "",
     }
+    mt = motores().get(e.get("motor") or "") or {}
+    pub["ficha_motor"] = {"nome": mt.get("nome") or e.get("motor"), "tecnologia": mt.get("tecnologia"), "comandos": mt.get("comandos") or [], "passos": e.get("passos") or []}
     pub["mundo"] = {"proibido": mu.proibidas(e["id"]), "tecnica": mu.tecnica(e["id"]), "passos": ps}
     return pub
 
@@ -1297,9 +1342,12 @@ class _Motor:
         gravar_json(_ped_arq(pid), d)
 
 
+SEM_LOGIN = "O Claude Code deste PC está sem login: clique em \"Claude Code · conectar\" no topo da tela, entre na sua conta e envie de novo."
+
+
 def _sem_login(txt: str) -> bool:
     t = (txt or "").lower()
-    return "not logged in" in t or "/login" in t
+    return any(x in t for x in ("not logged in", "/login", "failed to authenticate", "oauth session expired", "authentication_error"))
 
 
 def _aquecer(modelo: str):
@@ -1395,7 +1443,7 @@ def _finalizar(pid: str, rc: int, resultado: str, inicio: float):
     d.update(status=final, pasta=pasta, resultado=resultado[-4000:], fim=datetime.now().isoformat(timespec="seconds"), codigo_saida=rc)
     if _sem_login(resultado):
         d["status"] = "erro"
-        d["resumo"] = "O Claude Code deste PC não está logado: abra o PowerShell, rode `claude` e faça /login (uma vez). Depois reenvie."
+        d["resumo"] = SEM_LOGIN
     if not d.get("resumo") and resultado:
         d["resumo"] = resultado.strip()[:300]
     gravar_json(_ped_arq(pid), d)
@@ -1464,6 +1512,10 @@ def enviar(aba: str, prompt: str, motor: str = "fundo", modelo: str = "sonnet", 
         if not simular:
             subprocess.Popen(cmd, cwd=RAIZ, creationflags=0x00000010)  # CREATE_NEW_CONSOLE
         return d
+    # sem login o pedido não anda: avisa na hora, em vez de abrir um Claude que só vai falhar
+    if not simular and not em_cache_fundo("auth", 60, _auth_status, {}).get("loggedIn") and not fixar("auth", _auth_status()).get("loggedIn"):
+        atualizar_pedido(pid, status="erro", resumo=SEM_LOGIN)
+        return ler_pedido(pid)
     # fundo: motor aquecido (ou conversa viva), eventos em fluxo e log legível ao vivo
     d.update(status="rodando", comando="claude -p (stream-json, só MCP xgo-studio)")
     gravar_json(_ped_arq(pid), d)

@@ -84,7 +84,7 @@ Ponha `"voz"` no roteiro só para mudar algum campo; o que vier lá vence. Hist�
 ## Material visual
 - **Cortes de vídeo do YouTube (modo cortes):** `cortes.py analisar <url>` → roteirista lê `cache/youtube/<id>/TRANSCRICAO.md` + `_CENAS.jpg`, reescreve (referência, nunca cópia) e grava `cortes.json` → `cortes.py cortar <slug>` põe `ytNN.mp4` (1080×1920) em `assets/stock/`, usável em `fundo.videos`. Modos `foco`/`geral`/`track`, rubrica de momento e direitos: `02-Referencias/01-Docs/02-Roteiro-e-Conteudo/CORTES.md`.
 - **Vídeos de gente real (B-roll) grátis, com licença comercial:** `python 00-Sistema/01-Bin/stock.py buscar gym fitness` gera `00-Sistema/07-Cache/10-Stock/_STOCK.jpg`, um mosaico numerado por ID. Depois, `stock.py pegar <slug> <id> <id>...` baixa em 1080p para `assets/stock/`. Tudo fica em cache.
-- **Telas reais de app:** se o projeto tem demo web, capture em pt-BR e em tamanho de celular (modelo: `00-Sistema/04-Captura/opengym_demo.mjs`, que troca o idioma no localStorage e clica nas abas pelo texto). A versão `_longa.png` (página inteira) é a que o bloco `celular` rola.
+- **Telas reais de app:** se o projeto tem demo web, capture em pt-BR e em tamanho de celular (use `00-Sistema/04-Captura/gravar_app.mjs`: o campo `preparar` do plano troca o idioma e os passos clicam pelo texto). A versão `_longa.png` (página inteira) é a que o bloco `celular` rola.
 - **Vídeo real do app (gravação de uso):** `node 00-Sistema/04-Captura/gravar_app.mjs <plano.json> <pasta>` grava clipes mp4 do demo web (rolar, clicar por texto). O modelo de plano fica em `04-Projetos/11-11-2026_sobrecarga-opengym/gravacao.json`.
 - **Perfil do usuário no CTA:** @well.free (Well Machado). O avatar fica em `04-Projetos/11-11-2026_opengym-app/assets/app/avatar.png`.
 

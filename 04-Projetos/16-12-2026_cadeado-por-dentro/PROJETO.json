@@ -1,0 +1,14 @@
+{
+ "motor": "reel-skills",
+ "card": "RS-01",
+ "skill": "estilos-github-4",
+ "origem": "01-Ferramentas\\25-ReelSkills\\styles\\3d-and-cinematic\\hero-object-doc",
+ "etapas": [
+  "leva4.py novo <slug> RS-01",
+  "skill estilos-github-4: ler a seção RS e trocar todo o mundo do exemplo",
+  "leva4.py quadros <slug> 1,4,8 (conferir parado)",
+  "voz Well (padrao01.py voz)",
+  "leva4.py render <slug>",
+  "enviar.py reel <slug>"
+ ]
+}

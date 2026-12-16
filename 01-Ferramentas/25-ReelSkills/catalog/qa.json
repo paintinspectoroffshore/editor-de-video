@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-12",
+ "videos": {
+  "ascii-art": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.9,
+   "lufs": -14.5,
+   "peak": -2.2
+  },
+  "audio-viz": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.3,
+   "lufs": -15.3,
+   "peak": -2.4
+  },
+  "aurora-glass": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.7,
+   "lufs": -14,
+   "peak": -2.9
+  },
+  "bar-race": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.5,
+   "lufs": -14.4,
+   "peak": -2.7
+  },
+  "bauhaus-beat": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.2,
+   "lufs": -14.1,
+   "peak": -1.7
+  },
+  "billboard-2-5d": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14.3,
+   "peak": -2.4
+  },
+  "blueprint": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14.3,
+   "peak": -2.6
+  },
+  "boil-line": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2,
+   "lufs": -14.3,
+   "peak": -2.3
+  },
+  "cartoon-3d": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.3,
+   "lufs": -14.3,
+   "peak": -2.5
+  },
+  "cartoon-explainer": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.5,
+   "lufs": -14.3,
+   "peak": -2.8
+  },
+  "case-file-moody": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.3,
+   "lufs": -14.1,
+   "peak": -2
+  },
+  "chalkboard": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.2,
+   "lufs": -14.4,
+   "peak": -1.7
+  },
+  "city-night-glow": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.9,
+   "lufs": -15.2,
+   "peak": -1.8
+  },
+  "claymation": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2,
+   "lufs": -14.5,
+   "peak": -2.8
+  },
+  "code-live-split": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.2,
+   "lufs": -14.8,
+   "peak": -1.1
+  },
+  "collage-annotated": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.2,
+   "lufs": -14.5,
+   "peak": -1.3
+  },
+  "crt-matrix": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 3,
+   "lufs": -14.6,
+   "peak": -2
+  },
+  "cut-paper": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.3,
+   "lufs": -14.4,
+   "peak": -1.4
+  },
+  "cutaway-xray": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.9,
+   "lufs": -15,
+   "peak": -2.1
+  },
+  "cyber-hud": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -15.3,
+   "peak": -2.9
+  },
+  "data-3d": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.2,
+   "lufs": -14.4,
+   "peak": -1.7
+  },
+  "dot-matrix-art": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 3,
+   "lufs": -14.1,
+   "peak": -2.8
+  },
+  "flat-vector": {
+   "verdict": "pass, remark: frozen picture: 1 still moment(s) over 1.5 s (longest 1.5 s). Intentional?",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.2,
+   "lufs": -14.5,
+   "peak": -2.5
+  },
+  "game-story-shorts": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.7,
+   "lufs": -14.1,
+   "peak": -2.2
+  },
+  "glitch-cut": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.9,
+   "lufs": -15.9,
+   "peak": -1.9
+  },
+  "glossy-space": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.7,
+   "lufs": -14.2,
+   "peak": -1.6
+  },
+  "glow-particles": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.9,
+   "lufs": -14.9,
+   "peak": -2.7
+  },
+  "hero-object-doc": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.4,
+   "lufs": -14.3,
+   "peak": -2.6
+  },
+  "ink-zine": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.7,
+   "lufs": -15.1,
+   "peak": -1.5
+  },
+  "isometric-2-5d": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.3,
+   "lufs": -14.5,
+   "peak": -2.1
+  },
+  "kinetic-black": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.1,
+   "lufs": -14.3,
+   "peak": -2
+  },
+  "kinetic-quote": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.6,
+   "lufs": -14.6,
+   "peak": -1.6
+  },
+  "landing-replay": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.6,
+   "lufs": -15.5,
+   "peak": -1.7
+  },
+  "lego-brick": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.4,
+   "lufs": -16.4,
+   "peak": -1.5
+  },
+  "liminal-horror": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14,
+   "peak": -2.5
+  },
+  "line-graph": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.1,
+   "lufs": -14.5,
+   "peak": -1.9
+  },
+  "liquid-motion": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2,
+   "lufs": -15,
+   "peak": -2.4
+  },
+  "logo-reveal": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.8,
+   "lufs": -13.9,
+   "peak": -2.7
+  },
+  "low-poly-city": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2,
+   "lufs": -14.3,
+   "peak": -2.8
+  },
+  "map-route": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.5,
+   "lufs": -14.5,
+   "peak": -2.2
+  },
+  "math-manim": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.1,
+   "lufs": -14.4,
+   "peak": -2
+  },
+  "miniature-room": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14.6,
+   "peak": -2.7
+  },
+  "paper-relief-map": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14.4,
+   "peak": -2
+  },
+  "pixel-16bit": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.1,
+   "lufs": -14.3,
+   "peak": -1.8
+  },
+  "pixel-diorama": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.1,
+   "lufs": -14.5,
+   "peak": -1.9
+  },
+  "pixel-science-3d": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.5,
+   "lufs": -15.7,
+   "peak": -1.8
+  },
+  "probability-physics": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.2,
+   "lufs": -14.2,
+   "peak": -2.5
+  },
+  "process-3d-host": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.5,
+   "lufs": -14.3,
+   "peak": -2.8
+  },
+  "product-spin": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.7,
+   "lufs": -14.9,
+   "peak": -2.3
+  },
+  "ps1-lowpoly": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.3,
+   "lufs": -14.6,
+   "peak": -2.8
+  },
+  "ps2-y2k": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.3,
+   "lufs": -14.4,
+   "peak": -1.1
+  },
+  "retro-collage": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14.3,
+   "peak": -1.4
+  },
+  "roblox-blocky": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.5,
+   "lufs": -14.4,
+   "peak": -2.6
+  },
+  "shape-morph": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.4,
+   "lufs": -14.3,
+   "peak": -2.1
+  },
+  "single-line-art": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1,
+   "lufs": -14.3,
+   "peak": -2
+  },
+  "stat-reveal": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.8,
+   "lufs": -14.5,
+   "peak": -1.4
+  },
+  "sticker-explainer": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.9,
+   "lufs": -14.2,
+   "peak": -2.2
+  },
+  "stickman": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.2,
+   "lufs": -14.2,
+   "peak": -2.6
+  },
+  "synthwave-vhs": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.6,
+   "lufs": -14.2,
+   "peak": -2.7
+  },
+  "terrain-flyover": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.7,
+   "lufs": -13.9,
+   "peak": -2.2
+  },
+  "timeline-rail": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.1,
+   "lufs": -14.6,
+   "peak": -2.9
+  },
+  "tool-reel-host": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.8,
+   "lufs": -14.4,
+   "peak": -2.8
+  },
+  "ui-launch": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.7,
+   "lufs": -14.4,
+   "peak": -2
+  },
+  "variety-captions": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 3,
+   "lufs": -14.1,
+   "peak": -2.9
+  },
+  "versus": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 1.4,
+   "lufs": -14.3,
+   "peak": -3
+  },
+  "vox-editorial": {
+   "verdict": "pass",
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "seconds": 24,
+   "megabytes": 2.8,
+   "lufs": -14,
+   "peak": -2
+  }
+ }
+}
