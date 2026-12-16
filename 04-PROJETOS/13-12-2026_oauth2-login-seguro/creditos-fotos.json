@@ -1,0 +1,32 @@
+{
+ "chavecarro": {
+  "titulo": "Someone handing a key over.jpg",
+  "autor": "@kaboompics",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Someone_handing_a_key_over.jpg"
+ },
+ "seguranca": {
+  "titulo": "Ozel-guvenlik.webp",
+  "autor": "Çetin Hakan",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ozel-guvenlik.webp"
+ },
+ "mascara": {
+  "titulo": "Balaclava 3 hole black.jpg",
+  "autor": "Tobias \"ToMar\" Maier",
+  "licenca": "BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Balaclava_3_hole_black.jpg"
+ },
+ "portamalas": {
+  "titulo": "Car parked with a open trunk; Mena, Ukraine.jpg",
+  "autor": "VKras",
+  "licenca": "BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Car_parked_with_a_open_trunk;_Mena,_Ukraine.jpg"
+ },
+ "cofre": {
+  "titulo": "DSC01405 - Bank of Canada Vault (43803118605).jpg",
+  "autor": "Dennis G. Jarvis",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:DSC01405_-_Bank_of_Canada_Vault_(43803118605).jpg"
+ }
+}

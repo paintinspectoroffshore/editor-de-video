@@ -1,0 +1,13 @@
+{
+ "motor": "claude-video",
+ "estilo": "sessao-na-mesa",
+ "card": "CV-14",
+ "etapas": [
+  "5 perguntas",
+  "cards parados (aprovação)",
+  "cena/index.html com o tema em PT-BR",
+  "cv-render rascunho + mosaico",
+  "cv-render high",
+  "enviar.py reel"
+ ]
+}

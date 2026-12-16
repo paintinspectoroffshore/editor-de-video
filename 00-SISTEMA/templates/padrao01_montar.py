@@ -1,8 +1,8 @@
 # TÍTULO DO VÍDEO — PADRÃO 01 (quadro + fio que chega e vira seta + câmera contínua + objetos 3D).
-# Modelo oficial (copiado pelo `padrao01.py novo`). Origem: PROJETOS/10-12-2026_clever-hans/montar.py.
+# Modelo oficial (copiado pelo `padrao01.py novo`). Origem: 04-PROJETOS/10-12-2026_clever-hans/montar.py.
 # Troque textos, palavras-âncora de p(cena, "palavra"), fotos (assets/fotos), memes (memes.py) e receitas 3D (q.obj).
 # TRAÇO FINO PADRÃO (12/12/2026, dono): toda cena tem 1+ desenho q.traco(nome, t, x, y, w, lw=3) multicolorido (sem cor=)
-# que conta a história da fala; falta o objeto? crie em FERRAMENTAS/Remotion/src/quadro/finos_N.ts (helpers finos_base).
+# que conta a história da fala; falta o objeto? crie em 01-FERRAMENTAS/Remotion/src/quadro/finos_N.ts (helpers finos_base).
 # Até 40 s: 6 células (quadro.H = 3250) + revela. Mais longo: aumente células e quadro.H (skill quadro).
 import os, sys
 A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-SISTEMA", "bin"))

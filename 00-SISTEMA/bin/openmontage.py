@@ -1,14 +1,14 @@
-"""OpenMontage no projeto X-GO (FERRAMENTAS/OpenMontage, AGPL-3.0, uso local).
+"""OpenMontage no projeto X-GO (01-FERRAMENTAS/OpenMontage, AGPL-3.0, uso local).
 
 Uso:
   python 00-SISTEMA/bin/openmontage.py temas
-  python 00-SISTEMA/bin/openmontage.py novo <slug> [tema]        # PROJETOS/<data>_<slug>/openmontage.json (modelo 9:16)
+  python 00-SISTEMA/bin/openmontage.py novo <slug> [tema]        # 04-PROJETOS/<data>_<slug>/openmontage.json (modelo 9:16)
   python 00-SISTEMA/bin/openmontage.py render <slug|arquivo.json> [saida.mp4]
-  python 00-SISTEMA/bin/openmontage.py entrega <slug>            # render + −14 LUFS -> VIDEOS PRONTOS/NN-<slug>.mp4 + envia ao Hermes
+  python 00-SISTEMA/bin/openmontage.py entrega <slug>            # render + −14 LUFS -> 06-VIDEOS-PRONTOS/NN-<slug>.mp4 + envia ao Hermes
   python 00-SISTEMA/bin/openmontage.py exemplos                  # renderiza os 4 exemplos do Studio (cards OM-*)
 
 O json é o "props" da composição Explainer do OpenMontage: {theme, width, height, cuts:[{type, in_seconds, out_seconds, ...}]}.
-Tipos de cena: FERRAMENTAS/OpenMontage/remotion-composer/SCENE_TYPES.md. Imagens: caminho relativo ao projeto (copiado para public/xgo/).
+Tipos de cena: 01-FERRAMENTAS/OpenMontage/remotion-composer/SCENE_TYPES.md. Imagens: caminho relativo ao projeto (copiado para public/xgo/).
 """
 from __future__ import annotations
 
@@ -22,10 +22,10 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BIN = Path(__file__).resolve().parent
 RAIZ = BIN.parents[1]
-OM = RAIZ / "FERRAMENTAS" / "OpenMontage"
+OM = RAIZ / "01-FERRAMENTAS" / "OpenMontage"
 COMP = OM / "remotion-composer"
-EXEMPLOS = RAIZ / "REFERÊNCIAS" / "CATALOGO" / "_OPENMONTAGE" / "exemplos"
-DEMOS = RAIZ / "REFERÊNCIAS" / "CATALOGO" / "_OPENMONTAGE" / "demos"
+EXEMPLOS = RAIZ / "02-REFERENCIAS" / "CATALOGO" / "_OPENMONTAGE" / "exemplos"
+DEMOS = RAIZ / "02-REFERENCIAS" / "CATALOGO" / "_OPENMONTAGE" / "demos"
 TEMAS = {
     "flat-motion-graphics": "Flat motion: roxo/rosa no escuro, rápido, números grandes (Reels/TikTok).",
     "clean-professional": "Limpo profissional: azul no claro, gráficos e caixas de dica (finanças, educação).",
@@ -46,12 +46,12 @@ def _npx() -> str:
 def _pasta(slug: str) -> Path:
     try:
         from pastas import achar  # type: ignore
-        p = achar("PROJETOS", slug)
+        p = achar("04-PROJETOS", slug)
         if p:
             return Path(p)
     except Exception:
         pass
-    achadas = sorted((RAIZ / "PROJETOS").glob(f"*_{slug}"))
+    achadas = sorted((RAIZ / "04-PROJETOS").glob(f"*_{slug}"))
     if not achadas:
         sys.exit(f"✗ projeto {slug} não existe (rode: openmontage.py novo {slug})")
     return achadas[-1]
@@ -114,22 +114,26 @@ def main(a: list[str]) -> None:
     elif cmd == "novo":
         slug, tema = a[1], (a[2] if len(a) > 2 else "flat-motion-graphics")
         from datetime import date
-        d = RAIZ / "PROJETOS" / f"{date.today():%d-%m-%Y}_{slug}"
+        d = RAIZ / "04-PROJETOS" / f"{date.today():%d-%m-%Y}_{slug}"
         d.mkdir(parents=True, exist_ok=True)
         modelo = {"flat-motion-graphics": "OM-FLAT", "clean-professional": "OM-CLEAN", "minimalist-diagram": "OM-DIAGRAMA", "anime-ghibli": "OM-ANIME"}.get(tema, "OM-FLAT")
         j = json.loads((EXEMPLOS / f"{modelo}.json").read_text(encoding="utf-8"))
         j["theme"] = tema
         (d / "openmontage.json").write_text(json.dumps(j, ensure_ascii=False, indent=1), encoding="utf-8")
+        __import__("mundos").gravar(d, modelo)   # lei do mundo novo + passo a passo
         print(f"✓ {d}\\openmontage.json (modelo {modelo}; troque os textos e tempos pela fala)")
     elif cmd == "render":
         alvo = Path(a[1])
         j = alvo if alvo.suffix == ".json" else _pasta(a[1]) / "openmontage.json"
+        if alvo.suffix != ".json":
+            __import__("design_check").exigir(j.parent)   # skill direcao-de-arte
         out = Path(a[2]) if len(a) > 2 else j.parent / "previa" / "openmontage.mp4"
         render(j, out)
     elif cmd == "entrega":
         pasta = _pasta(a[1])
+        __import__("design_check").exigir(pasta, final=True)   # skill direcao-de-arte
         bruto = render(pasta / "openmontage.json", pasta / "previa" / "openmontage.mp4")
-        prontos = RAIZ / "VIDEOS PRONTOS"
+        prontos = RAIZ / "06-VIDEOS-PRONTOS"
         nums = [int(m.group(1)) for f in list(prontos.glob("*.mp4")) + list((prontos / "_publicados").glob("*.mp4"))
                 if (m := re.match(r"(\d+)-", f.name))]
         final = prontos / f"{max(nums, default=0) + 1}-{a[1]}.mp4"

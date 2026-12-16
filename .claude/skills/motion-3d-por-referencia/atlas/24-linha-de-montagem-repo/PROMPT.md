@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: caixote de código, instalador, caixa de instalador e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: esteira de brinquedo em que a entrada passa por máquinas e sai transformada num resultado.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-24`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "Esteira industrial de brinquedo", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma esteira de brinquedo em tons de pêssego carrega caixotes de código por duas máquinas, uma verde que compila e uma laranja que embrulha. Saem como caixas de instalador e a última sobe num pedestal com botão "INSTALAR" e confete.
 
 ## Meu tema

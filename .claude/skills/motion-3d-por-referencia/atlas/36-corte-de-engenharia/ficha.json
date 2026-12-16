@@ -1,0 +1,17 @@
+{
+  "numero": 36,
+  "nome": "Corte de engenharia",
+  "estilo": "Desenho técnico 3D em corte (estilo 02)",
+  "tipo": "Explicação",
+  "aprovado_em": "2026-12-16",
+  "video": "corte-de-engenharia.mp4",
+  "poster": "poster.jpg",
+  "duracao_s": 39.3,
+  "formato": "1080×1920, 30 quadros por segundo, com voz, trilha e efeitos",
+  "proporcao": "9:16",
+  "motor": "three.js (cena 100% em código) + canvas 2D + Chrome sem janela + ffmpeg",
+  "descricao": "Desenho técnico 3D feito em código: máquina aberta em corte, vista explodida, engrenagens, placas e motores funcionando, traço fino com hachura, linhas de chamada, cotas e margem de prancha. A câmera mergulha de uma peça para a de dentro dela.",
+  "mostrado_aqui": "Um data center aberto do prédio ao transistor: galpões, armário de 72 chips, chip em camadas, água na bomba e na torre, aluguel de IA e energia.",
+  "bom_para": "Como algo funciona por dentro: tecnologia, infraestrutura, aparelho, motor, chip, obra, energia.",
+  "referencia_de_metodo": "Criação própria. Skill corte-engenharia."
+}

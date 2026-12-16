@@ -3,11 +3,16 @@ name: fabrica
 description: Linha de produção do @well.free com o modelo certo em cada função (haiku/sonnet/opus) e revisão final do Opus. Use ao começar qualquer criação — Reel vertical, carrossel, vídeo horizontal do YouTube, pesquisa, estudo de DNA, trilha — para saber qual agente chamar, em que ordem e onde estão os portões de aprovação.
 ---
 
+> **Pediu para COPIAR ou deixar igual à referência?** Comece pela skill `refinar-copia` (`Modo: fidelidade`: aqui o mundo da referência É o pedido).
+
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Fábrica — quem faz o quê
 
 A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, confere e fala com o usuário (caveman, português simples). Tarefa de 1–3 comandos: faça direto, sem agente.
 
-**Estilo padrão = PADRÃO 01 (Quadro de briefing).** Usuário não disse o estilo → use ele, sem perguntar e sem mostrar catálogo. Só muda se ele pedir outro pelo nome ou número. Nele, siga a skill `quadro` (sem linha de agentes). Qual estilo/comando/modelo para cada pedido: `REFERÊNCIAS/ESTILOS.md` (índice único).
+**Estilo padrão = PADRÃO 01 (Quadro de briefing).** Usuário não disse o estilo → use ele, sem perguntar e sem mostrar catálogo. Só muda se ele pedir outro pelo nome ou número. Nele, siga a skill `quadro` (sem linha de agentes). Qual estilo/comando/modelo para cada pedido: `02-REFERENCIAS/ESTILOS.md` (índice único).
 
 ## Roteamento (função → agente → modelo)
 | Função | Agente | Modelo | Por quê |
@@ -37,9 +42,9 @@ A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, c
 
 **Estudo de referências** — `analista` (skill `catalogo`) → `roteirista` atualiza `GANCHOS.md` se surgir motor novo → `zelador` limpa `_lote`.
 
-**Objeto/cena 3D realista** — skill `objeto-3d-realista` (ficha → primária/secundária/micro → `MAT` → 4 vistas `render.mjs peca`) → 🟢 usuário vê as 4 vistas → vídeo (`motion-3d-por-referencia`, `render.mjs video`/`--alfa` para entrar no padrão 01/Remotion) ou página (`visualizador.html?peca=`). Motor: `FERRAMENTAS/Motor3D/`; regras: `REFERÊNCIAS/MOTOR-3D.md`.
+**Objeto/cena 3D realista** — skill `objeto-3d-realista` (ficha → primária/secundária/micro → `MAT` → 4 vistas `render.mjs peca`) → 🟢 usuário vê as 4 vistas → vídeo (`motion-3d-por-referencia`, `render.mjs video`/`--alfa` para entrar no padrão 01/Remotion) ou página (`visualizador.html?peca=`). Motor: `01-FERRAMENTAS/Motor3D/`; regras: `02-REFERENCIAS/MOTOR-3D.md`.
 
-Pedido "no estilo X" (Dark Keynote, Blueprint, ASCII...): skill `opuscar` (99 estilos, `REFERÊNCIAS/OPUSCAR.md`); roteirista -> designer (Opus, um por vez) -> produtor.
+Pedido "no estilo X" (Dark Keynote, Blueprint, ASCII...): skill `opuscar` (99 estilos, `02-REFERENCIAS/OPUSCAR.md`); roteirista -> designer (Opus, um por vez) -> produtor.
 
 ## Portões (nunca pular)
 - Três aprovações do usuário: **roteiro, prévia, final**. O `revisor` aprova antes de cada uma; o usuário decide.

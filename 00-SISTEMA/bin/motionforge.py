@@ -2,16 +2,16 @@
 
 Uso:
   python 00-SISTEMA/bin/motionforge.py estilos                      # lista os 15 (id do card, slug, nome)
-  python 00-SISTEMA/bin/motionforge.py novo <slug> <estilo>         # PROJETOS/<data>_<slug>/cena/ (cópia da cena modelo do estilo)
+  python 00-SISTEMA/bin/motionforge.py novo <slug> <estilo>         # 04-PROJETOS/<data>_<slug>/cena/ (cópia da cena modelo do estilo)
   python 00-SISTEMA/bin/motionforge.py previa <slug> [t1,t2,...]    # quadros + previa/_MOSAICO.jpg (sem render inteiro)
   python 00-SISTEMA/bin/motionforge.py render <slug>                # previa/motionforge.mp4 (com audio/narracao.wav se existir)
-  python 00-SISTEMA/bin/motionforge.py entrega <slug> [--sem-enviar] # render + trilha + −14 LUFS -> VIDEOS PRONTOS/NN-<slug>.mp4 + Hermes
-  python 00-SISTEMA/bin/motionforge.py demos [--todos] [MF-01 ...]  # renderiza as demos dos cards (REFERÊNCIAS/CATALOGO/_MOTIONFORGE/demos)
+  python 00-SISTEMA/bin/motionforge.py entrega <slug> [--sem-enviar] # render + trilha + −14 LUFS -> 06-VIDEOS-PRONTOS/NN-<slug>.mp4 + Hermes
+  python 00-SISTEMA/bin/motionforge.py demos [--todos] [MF-01 ...]  # renderiza as demos dos cards (02-REFERENCIAS/CATALOGO/_MOTIONFORGE/demos)
 
 Estilo = <estilo> pode ser o slug (clay-look) ou o id do card (MF-01).
-A cena é FERRAMENTAS/MotionForge/estilos/<slug>/index.html: timeline GSAP pausada, tudo em função do tempo.
+A cena é 01-FERRAMENTAS/MotionForge/estilos/<slug>/index.html: timeline GSAP pausada, tudo em função do tempo.
 Contrato da cena, guia de cada estilo e como sincronizar com a voz: skill `motionforge` e
-REFERÊNCIAS/CATALOGO/_MOTIONFORGE/LEIA.md. Motor: FERRAMENTAS/MotionForge/render.mjs (Chrome headless + ffmpeg).
+02-REFERENCIAS/CATALOGO/_MOTIONFORGE/LEIA.md. Motor: 01-FERRAMENTAS/MotionForge/render.mjs (Chrome headless + ffmpeg).
 """
 from __future__ import annotations
 
@@ -25,8 +25,8 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BIN = Path(__file__).resolve().parent
 RAIZ = BIN.parents[1]
-MF = RAIZ / "FERRAMENTAS" / "MotionForge"
-DEMOS = RAIZ / "REFERÊNCIAS" / "CATALOGO" / "_MOTIONFORGE" / "demos"
+MF = RAIZ / "01-FERRAMENTAS" / "MotionForge"
+DEMOS = RAIZ / "02-REFERENCIAS" / "CATALOGO" / "_MOTIONFORGE" / "demos"
 MUSICA = RAIZ / "00-SISTEMA" / "assets" / "musica"
 ESTILOS = {  # id do card: (slug motionforge, nome pt-BR)
     "MF-01": ("clay-look", "Massinha (stop motion de clay)"),
@@ -69,12 +69,12 @@ def _node() -> str:
 def _pasta(slug: str) -> Path:
     try:
         from pastas import achar  # type: ignore
-        p = achar(RAIZ / "PROJETOS", slug)
+        p = achar(RAIZ / "04-PROJETOS", slug)
         if p:
             return Path(p)
     except Exception:
         pass
-    achadas = sorted((RAIZ / "PROJETOS").glob(f"*_{slug}"))
+    achadas = sorted((RAIZ / "04-PROJETOS").glob(f"*_{slug}"))
     if not achadas:
         sys.exit(f"✗ projeto {slug} não existe (rode: motionforge.py novo {slug} <estilo>)")
     return achadas[-1]
@@ -108,7 +108,7 @@ def main(a: list[str]) -> None:
         if len(a) < 3:
             sys.exit("uso: motionforge.py novo <slug> <estilo>")
         slug, est = a[1], _slug_estilo(a[2])
-        d = RAIZ / "PROJETOS" / f"{date.today():%d-%m-%Y}_{slug}"
+        d = RAIZ / "04-PROJETOS" / f"{date.today():%d-%m-%Y}_{slug}"
         cena = d / "cena"
         if cena.exists():
             sys.exit(f"✗ {cena} já existe")
@@ -116,10 +116,12 @@ def main(a: list[str]) -> None:
         (d / "PROJETO.json").write_text(
             '{\n "motor": "motionforge",\n "estilo": "%s",\n "etapas": ["roteiro", "voz (opcional: padrao01.py voz)", "cena/index.html", "previa", "entrega"]\n}\n' % est,
             encoding="utf-8")
-        print(f"✓ {cena}\\index.html (estilo {est}). Guia: FERRAMENTAS/MotionForge/estilos/{est}/STYLE.md")
+        __import__("mundos").gravar(d, next((k for k, v in ESTILOS.items() if v[0] == est), a[2]))   # lei do mundo novo + passo a passo
+        print(f"✓ {cena}\\index.html (estilo {est}). Guia: 01-FERRAMENTAS/MotionForge/estilos/{est}/STYLE.md")
         print("  Edite textos e cenas mantendo a timeline pausada; ajuste data-duration ao tamanho da fala.")
     elif cmd == "previa":
         d = _pasta(a[1])
+        __import__("design_check").exigir(d)   # skill direcao-de-arte
         tempos = a[2] if len(a) > 2 else None
         if not tempos:
             m = re.search(r'data-duration="([\d.]+)"', (d / "cena" / "index.html").read_text(encoding="utf-8"))
@@ -132,15 +134,17 @@ def main(a: list[str]) -> None:
         print(f"✓ {d / 'previa' / '_MOSAICO.jpg'}")
     elif cmd == "render":
         d = _pasta(a[1])
+        __import__("design_check").exigir(d)   # skill direcao-de-arte
         print(f"✓ {_render(d / 'cena', d / 'previa' / 'motionforge.mp4', d / 'audio' / 'narracao.wav')}")
     elif cmd == "entrega":
         d = _pasta(a[1])
+        __import__("design_check").exigir(d, final=True)   # skill direcao-de-arte
         bruto = _render(d / "cena", d / "previa" / "motionforge.mp4", d / "audio" / "narracao.wav")
-        prontos = RAIZ / "VIDEOS PRONTOS"
+        prontos = RAIZ / "06-VIDEOS-PRONTOS"
         nums = [int(m.group(1)) for f in list(prontos.glob("*.mp4")) + list((prontos / "_publicados").glob("*.mp4"))
                 if (m := re.match(r"(\d+)-", f.name))]
         final = prontos / f"{max(nums, default=0) + 1}-{a[1]}.mp4"
-        trilha = MUSICA / "synthwave_sun-in-your-eyes.mp3"
+        import sons; trilha = sons.trilha_do_projeto(d)
         tem_voz = (d / "audio" / "narracao.wav").exists()
         if tem_voz:  # voz já está no bruto: trilha baixa por baixo
             fc = "[1:a]volume=0.06[m];[0:a][m]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.7,loudnorm=I=-14:TP=-1.5:LRA=11[a]"

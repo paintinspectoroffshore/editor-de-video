@@ -3,6 +3,9 @@ name: inkbeat-shorts
 description: Toon-shaded 3D cartoon videos in Remotion + React Three Fiber, for vertical Shorts and calm 16:9 films. Covers beat-driven camera work, post-process ink lines, color grading, flicker hunting, deterministic multi-tab rendering, motion blur, captions, sound and QA, with a ready starter project. Use it to start or fix a 3D cartoon video in Remotion, or when a render flickers, shimmers, shows broken outlines or changes between runs.
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # inkbeat-shorts: toon-shaded 3D Shorts and long-form videos in Remotion
 
 A field guide distilled from building 3D cartoon Shorts and long-form films in Remotion + three.js / React Three Fiber

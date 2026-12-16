@@ -47,7 +47,7 @@ def gerar(lote, slug):
     S["ano"] = api["created_at"][:4]; (d / "spec.json").write_text(json.dumps(S, ensure_ascii=False, indent=1), encoding="utf-8")
     falas = S["falas"] + [CTA]
     (d / "ROTEIRO.md").write_text(
-        f"titulo: {S['titulo']}\ntrilha: {S.get('trilha', 'synthwave_sun-in-your-eyes.mp3')}\ntempo: 1.3\ntempoFinal: 1.15\nduracaoMax: 60\n"
+        f"titulo: {S['titulo']}\ntrilha: {S.get('trilha', 'unica')}\ntempo: 1.3\ntempoFinal: 1.15\nduracaoMax: 60\n"
         f"destaques: {S.get('destaques', '')}\npronuncia: {S.get('pronuncia', '')}\n\n" + "\n".join(f"{i + 1}. {f}" for i, f in enumerate(falas)) +
         f"\n\n## Fontes\n- Estrelas, forks, licença e data: API do GitHub, {S['repo']}, 09/12/2026 ({est:,} estrelas).\n- Site oficial: {S['site']}\n".replace(",", "."), encoding="utf-8")
     (d / "LEGENDA.md").write_text(S["legenda"], encoding="utf-8"); (d / "link.txt").write_text(S["link"], encoding="utf-8")

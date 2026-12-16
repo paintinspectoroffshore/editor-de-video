@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const CHROME = resolve(
   AQUI,
-  "../../FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe",
+  "../../01-FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe",
 );
 
 const [, , planoArq, saida] = process.argv;

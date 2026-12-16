@@ -1,0 +1,118 @@
+[
+ {
+  "rodada": 1,
+  "mudou": "motor novo Cartum3D, 3 lotes",
+  "media": 61.8,
+  "notas": {
+   "Escada de placas": 70,
+   "Motor e engrenagem": 60,
+   "Pessoas na treliça": 69,
+   "Rodas verdes nos trilhos": 65,
+   "Degraus nivelados": 63,
+   "Senhora e faixa amarela": 53,
+   "Corrimão e vidro": 61,
+   "Freio do motor": 72,
+   "Escova e sapato": 43
+  },
+  "completa": true,
+  "fonte": "quadros",
+  "piorou": []
+ },
+ {
+  "rodada": 2,
+  "mudou": "ponto de vista do motor, senhora e escova",
+  "media": 61.1,
+  "notas": {
+   "Escada de placas": 70,
+   "Motor e engrenagem": 60,
+   "Pessoas na treliça": 69,
+   "Rodas verdes nos trilhos": 65,
+   "Degraus nivelados": 63,
+   "Senhora e faixa amarela": 55,
+   "Corrimão e vidro": 61,
+   "Freio do motor": 72,
+   "Escova e sapato": 35
+  },
+  "completa": false,
+  "fonte": "quadros",
+  "piorou": [
+   "9. Escova e sapato (43 → 35)"
+  ]
+ },
+ {
+  "rodada": 3,
+  "mudou": "câmera calculada por pontos",
+  "media": 62.4,
+  "notas": {
+   "Escada de placas": 70,
+   "Motor e engrenagem": 60,
+   "Pessoas na treliça": 69,
+   "Rodas verdes nos trilhos": 65,
+   "Degraus nivelados": 63,
+   "Senhora e faixa amarela": 53,
+   "Corrimão e vidro": 61,
+   "Freio do motor": 72,
+   "Escova e sapato": 49
+  },
+  "completa": false,
+  "fonte": "quadros",
+  "piorou": []
+ },
+ {
+  "rodada": 4,
+  "mudou": "peças e enquadramento finais",
+  "media": 63.2,
+  "notas": {
+   "Escada de placas": 70,
+   "Motor e engrenagem": 64,
+   "Pessoas na treliça": 69,
+   "Rodas verdes nos trilhos": 65,
+   "Degraus nivelados": 63,
+   "Senhora e faixa amarela": 56,
+   "Corrimão e vidro": 61,
+   "Freio do motor": 72,
+   "Escova e sapato": 49
+  },
+  "completa": true,
+  "fonte": "quadros",
+  "piorou": []
+ },
+ {
+  "rodada": 5,
+  "mudou": "piso contínuo nos closes",
+  "media": 63.1,
+  "notas": {
+   "Escada de placas": 70,
+   "Motor e engrenagem": 64,
+   "Pessoas na treliça": 69,
+   "Rodas verdes nos trilhos": 63,
+   "Degraus nivelados": 64,
+   "Senhora e faixa amarela": 56,
+   "Corrimão e vidro": 61,
+   "Freio do motor": 72,
+   "Escova e sapato": 49
+  },
+  "completa": false,
+  "fonte": "quadros",
+  "piorou": []
+ },
+ {
+  "rodada": 6,
+  "mudou": "luz, sombra de contato, traço variável e peças",
+  "media": 64.4,
+  "notas": {
+   "Escada de placas": 71,
+   "Motor e engrenagem": 67,
+   "Pessoas na treliça": 70,
+   "Rodas verdes nos trilhos": 65,
+   "Degraus nivelados": 65,
+   "Senhora e faixa amarela": 57,
+   "Corrimão e vidro": 63,
+   "Freio do motor": 71,
+   "Escova e sapato": 51
+  },
+  "completa": true,
+  "fonte": "quadros",
+  "piorou": []
+ }
+]

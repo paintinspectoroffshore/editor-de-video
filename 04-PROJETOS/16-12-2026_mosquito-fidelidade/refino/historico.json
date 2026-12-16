@@ -1,0 +1,111 @@
+[
+ {
+  "rodada": 1,
+  "mudou": "versao final 213",
+  "media": 77.0,
+  "notas": {
+   "Abertura: o sinal pulsa": 73,
+   "Nuvem de pontos": 70,
+   "Número gigante": 89,
+   "Objeto aberto: o fundo da peça": 77,
+   "Objeto aberto: por dentro": 74,
+   "Onda que conta a história": 75,
+   "Pulso em volta do objeto": 83,
+   "Máquina de metal": 71,
+   "Objeto real com textura": 81
+  },
+  "completa": true,
+  "piorou": []
+ },
+ {
+  "rodada": 2,
+  "mudou": "peça e aro no lugar medido",
+  "media": 77.8,
+  "notas": {
+   "Abertura: o sinal pulsa": 74,
+   "Nuvem de pontos": 71,
+   "Número gigante": 89,
+   "Objeto aberto: o fundo da peça": 78,
+   "Objeto aberto: por dentro": 77,
+   "Onda que conta a história": 75,
+   "Pulso em volta do objeto": 83,
+   "Máquina de metal": 73,
+   "Objeto real com textura": 80
+  },
+  "completa": true,
+  "piorou": []
+ },
+ {
+  "rodada": 3,
+  "mudou": "drone, refletor e placa no lugar; aro plano",
+  "media": 77.7,
+  "notas": {
+   "Abertura: o sinal pulsa": 75,
+   "Nuvem de pontos": 70,
+   "Número gigante": 89,
+   "Objeto aberto: o fundo da peça": 78,
+   "Objeto aberto: por dentro": 77,
+   "Onda que conta a história": 75,
+   "Pulso em volta do objeto": 83,
+   "Máquina de metal": 72,
+   "Objeto real com textura": 80
+  },
+  "completa": true,
+  "piorou": []
+ },
+ {
+  "rodada": 4,
+  "mudou": "rotor maior e mais fundo",
+  "media": 77.9,
+  "notas": {
+   "Abertura: o sinal pulsa": 75,
+   "Nuvem de pontos": 70,
+   "Número gigante": 89,
+   "Objeto aberto: o fundo da peça": 78,
+   "Objeto aberto: por dentro": 77,
+   "Onda que conta a história": 75,
+   "Pulso em volta do objeto": 83,
+   "Máquina de metal": 74,
+   "Objeto real com textura": 80
+  },
+  "completa": true,
+  "piorou": []
+ },
+ {
+  "rodada": 5,
+  "mudou": "braços atrás do motor, fase das pás",
+  "media": 77.9,
+  "notas": {
+   "Abertura: o sinal pulsa": 75,
+   "Nuvem de pontos": 70,
+   "Número gigante": 89,
+   "Objeto aberto: o fundo da peça": 78,
+   "Objeto aberto: por dentro": 77,
+   "Onda que conta a história": 75,
+   "Pulso em volta do objeto": 83,
+   "Máquina de metal": 74,
+   "Objeto real com textura": 80
+  },
+  "completa": true,
+  "piorou": []
+ },
+ {
+  "rodada": 6,
+  "mudou": "MP4 final",
+  "media": 77.9,
+  "notas": {
+   "Abertura: o sinal pulsa": 75,
+   "Nuvem de pontos": 69,
+   "Número gigante": 89,
+   "Objeto aberto: o fundo da peça": 78,
+   "Objeto aberto: por dentro": 77,
+   "Onda que conta a história": 75,
+   "Pulso em volta do objeto": 83,
+   "Máquina de metal": 74,
+   "Objeto real com textura": 81
+  },
+  "completa": true,
+  "fonte": "213-mosquito-fidelidade.mp4",
+  "piorou": []
+ }
+]

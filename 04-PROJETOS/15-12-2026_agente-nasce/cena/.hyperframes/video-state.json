@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "historyId": "a2296e63-de61-4720-afeb-12fc5bf4f4fe",
+  "currentRevision": "bc9d6ab6-95c0-4725-9bfe-e9319cd15e28",
+  "pendingChanges": false,
+  "files": {
+    "ESTILO.md": {
+      "hash": "e501e133f07a3364694e223303580832a19ab339318a4ddc4af2cbaee62cb689",
+      "content": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\e5\\e501e133f07a3364694e223303580832a19ab339318a4ddc4af2cbaee62cb689"
+    },
+    "LEIA-ME.md": {
+      "hash": "fc4c9e818fa1e839f8e32046f3a97c3132a4149098e83fb055569c6b070ca445",
+      "content": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\fc\\fc4c9e818fa1e839f8e32046f3a97c3132a4149098e83fb055569c6b070ca445"
+    },
+    "cena.js": {
+      "hash": "417796e70720bb4c756e1857bfc7ce0489dcf0adc21fe6cc6fa2c3e2be1dd26d",
+      "content": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\41\\417796e70720bb4c756e1857bfc7ce0489dcf0adc21fe6cc6fa2c3e2be1dd26d"
+    },
+    "hyperframes.json": {
+      "hash": "ebf2c02401c997e946e0ad8d118426da7086cb9a7b7d9a374774d727ad46f838",
+      "content": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\eb\\ebf2c02401c997e946e0ad8d118426da7086cb9a7b7d9a374774d727ad46f838"
+    },
+    "index.html": {
+      "hash": "ae6495672abff66e5707c19e4505cbd7fb085b5a04d6e1775b2910a070d45dba",
+      "content": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\ae\\ae6495672abff66e5707c19e4505cbd7fb085b5a04d6e1775b2910a070d45dba"
+    },
+    "tempos.js": {
+      "hash": "89f01679ff3516917b715b3cf1f24f25b60a849dea76b7c9bb732d3ef95b5aaa",
+      "content": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\89\\89f01679ff3516917b715b3cf1f24f25b60a849dea76b7c9bb732d3ef95b5aaa"
+    }
+  },
+  "revisions": {
+    "bc9d6ab6-95c0-4725-9bfe-e9319cd15e28": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797388369755,
+      "endedAt": 1797388369757,
+      "files": {
+        "cena.js": {
+          "before": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\9c\\9c74f2566e41a171e375e9b25dab627650f348c9ad959ed82b7faf19249c2a8c",
+          "after": "C:\\Users\\Patrick\\.cache\\hyperframes\\history\\a2296e63-de61-4720-afeb-12fc5bf4f4fe\\blobs\\41\\417796e70720bb4c756e1857bfc7ce0489dcf0adc21fe6cc6fa2c3e2be1dd26d"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "4b61b746-3387-443c-b848-68a1cb44c99e",
+      "completedAt": 1797388889734,
+      "output": "D:\\PROJETOS\\1- Projetos\\1- Hub Loja\\22- VIDEOS\\04-PROJETOS\\15-12-2026_agente-nasce\\previa\\final.mp4",
+      "status": "completed",
+      "revision": "bc9d6ab6-95c0-4725-9bfe-e9319cd15e28"
+    },
+    "retainedRevisions": [
+      "bc9d6ab6-95c0-4725-9bfe-e9319cd15e28"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

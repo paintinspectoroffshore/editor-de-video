@@ -1,0 +1,1829 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes em 2027</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #e6e6ea; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { height: min(100vh, calc(100vw * 16 / 9)); width: auto; aspect-ratio: 9 / 16; display: block; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+"use strict";
+// ---- voice.json (tools/voice.mjs): the voice-over's lines and word times
+const VOICE = {"duration":49.8,"lead":0,"tail":0,"lines":[{"id":"l0","text":"Em 2027, sua concorrência não vai contratar mais gente. Vai contratar agentes. E eles não tiram férias.","t0":0,"t1":6.022,"cena":6.067,"words":[{"w":"Em","t0":0,"t1":0.123},{"w":"2027,","t0":0.154,"t1":1.108},{"w":"sua","t0":1.138,"t1":1.231},{"w":"concorrência","t0":1.292,"t1":1.723},{"w":"não","t0":1.908,"t1":2.031},{"w":"vai","t0":2.154,"t1":2.277},{"w":"contratar","t0":2.369,"t1":2.646},{"w":"mais","t0":2.677,"t1":2.769},{"w":"gente.","t0":2.831,"t1":3.166},{"w":"Vai","t0":3.207,"t1":3.289},{"w":"contratar","t0":3.351,"t1":3.658},{"w":"agentes.","t0":3.874,"t1":4.37},{"w":"E","t0":4.432,"t1":4.493},{"w":"eles","t0":4.555,"t1":4.924},{"w":"não","t0":5.108,"t1":5.293},{"w":"tiram","t0":5.324,"t1":5.539},{"w":"férias.","t0":5.57,"t1":6.022}]},{"id":"l1","text":"Volta para 2026: segundo a IDC, cinquenta e seis por cento das grandes empresas no Brasil já usavam agentes de IA.","t0":6.067,"t1":12.882,"cena":12.933,"words":[{"w":"Volta","t0":6.067,"t1":6.375},{"w":"para","t0":6.467,"t1":6.559},{"w":"2026:","t0":6.59,"t1":7.63},{"w":"segundo","t0":7.722,"t1":7.938},{"w":"a","t0":7.969,"t1":7.999},{"w":"IDC,","t0":8.061,"t1":8.676},{"w":"cinquenta","t0":8.738,"t1":9.107},{"w":"e","t0":9.169,"t1":9.23},{"w":"seis","t0":9.292,"t1":9.415},{"w":"por","t0":9.476,"t1":9.599},{"w":"cento","t0":9.661,"t1":9.845},{"w":"das","t0":9.907,"t1":10.03},{"w":"grandes","t0":10.092,"t1":10.338},{"w":"empresas","t0":10.43,"t1":10.707},{"w":"no","t0":10.769,"t1":10.799},{"w":"Brasil","t0":10.83,"t1":11.309},{"w":"já","t0":11.432,"t1":11.555},{"w":"usavam","t0":11.616,"t1":11.985},{"w":"agentes","t0":12.139,"t1":12.355},{"w":"de","t0":12.416,"t1":12.478},{"w":"IA.","t0":12.601,"t1":12.882}]},{"id":"l2","text":"A Medvi abriu com vinte mil dólares e vendeu quatrocentos milhões, quase sem funcionários.","t0":12.933,"t1":17.736,"cena":17.8,"words":[{"w":"A","t0":12.933,"t1":12.995},{"w":"Medvi","t0":13.056,"t1":13.487},{"w":"abriu","t0":13.548,"t1":13.733},{"w":"com","t0":13.825,"t1":13.918},{"w":"vinte","t0":13.979,"t1":14.164},{"w":"mil","t0":14.287,"t1":14.348},{"w":"dólares","t0":14.41,"t1":14.779},{"w":"e","t0":14.841,"t1":14.902},{"w":"vendeu","t0":14.933,"t1":15.179},{"w":"quatrocentos","t0":15.21,"t1":15.825},{"w":"milhões,","t0":15.948,"t1":16.552},{"w":"quase","t0":16.572,"t1":16.839},{"w":"sem","t0":16.901,"t1":17.024},{"w":"funcionários.","t0":17.085,"t1":17.736}]},{"id":"l3","text":"Na Salesforce, o suporte caiu de nove mil para cinco mil pessoas, e o custo despencou.","t0":17.8,"t1":22.644,"cena":22.7,"words":[{"w":"Na","t0":17.8,"t1":17.862},{"w":"Salesforce,","t0":17.985,"t1":18.6},{"w":"o","t0":18.662,"t1":18.692},{"w":"suporte","t0":18.723,"t1":19.092},{"w":"caiu","t0":19.154,"t1":19.338},{"w":"de","t0":19.4,"t1":19.462},{"w":"nove","t0":19.523,"t1":19.708},{"w":"mil","t0":19.831,"t1":20.015},{"w":"para","t0":20.076,"t1":20.322},{"w":"cinco","t0":20.384,"t1":20.568},{"w":"mil","t0":20.63,"t1":20.692},{"w":"pessoas,","t0":20.753,"t1":21.379},{"w":"e","t0":21.399,"t1":21.42},{"w":"o","t0":21.482,"t1":21.543},{"w":"custo","t0":21.605,"t1":21.974},{"w":"despencou.","t0":22.066,"t1":22.644}]},{"id":"l4","text":"Mas nem tudo foi perfeito: um agente apagou o banco de dados de uma empresa em nove segundos. E confessou que chutou.","t0":22.7,"t1":28.552,"cena":28.633,"words":[{"w":"Mas","t0":22.7,"t1":22.823},{"w":"nem","t0":22.885,"t1":23.117},{"w":"tudo","t0":23.178,"t1":23.302},{"w":"foi","t0":23.332,"t1":23.425},{"w":"perfeito:","t0":23.517,"t1":24.028},{"w":"um","t0":24.059,"t1":24.09},{"w":"agente","t0":24.152,"t1":24.582},{"w":"apagou","t0":24.644,"t1":25.013},{"w":"o","t0":25.075,"t1":25.136},{"w":"banco","t0":25.198,"t1":25.321},{"w":"de","t0":25.382,"t1":25.413},{"w":"dados","t0":25.444,"t1":25.752},{"w":"de","t0":25.772,"t1":25.792},{"w":"uma","t0":25.813,"t1":25.875},{"w":"empresa","t0":26.059,"t1":26.244},{"w":"em","t0":26.305,"t1":26.49},{"w":"nove","t0":26.552,"t1":26.736},{"w":"segundos.","t0":26.859,"t1":27.472},{"w":"E","t0":27.503,"t1":27.534},{"w":"confessou","t0":27.595,"t1":27.965},{"w":"que","t0":28.026,"t1":28.088},{"w":"chutou.","t0":28.118,"t1":28.552}]},{"id":"l5","text":"Por isso o Gartner avisa: mais de quarenta por cento dos projetos de agentes serão cancelados até 2027.","t0":28.633,"t1":34.747,"cena":34.8,"words":[{"w":"Por","t0":28.633,"t1":28.756},{"w":"isso","t0":28.848,"t1":29.064},{"w":"o","t0":29.125,"t1":29.187},{"w":"Gartner","t0":29.218,"t1":29.556},{"w":"avisa:","t0":29.648,"t1":30.141},{"w":"mais","t0":30.202,"t1":30.325},{"w":"de","t0":30.387,"t1":30.51},{"w":"quarenta","t0":30.541,"t1":30.941},{"w":"por","t0":31.002,"t1":31.125},{"w":"cento","t0":31.218,"t1":31.341},{"w":"dos","t0":31.371,"t1":31.495},{"w":"projetos","t0":31.587,"t1":31.925},{"w":"de","t0":31.956,"t1":31.987},{"w":"agentes","t0":32.048,"t1":32.479},{"w":"serão","t0":32.541,"t1":32.787},{"w":"cancelados","t0":32.971,"t1":33.464},{"w":"até","t0":33.525,"t1":33.771},{"w":"2027.","t0":33.802,"t1":34.747}]},{"id":"l6","text":"E quem usa direito vai dominar: a Forrester prevê agentes influenciando setenta e cinco por cento das compras entre empresas.","t0":34.8,"t1":40.892,"cena":40.967,"words":[{"w":"E","t0":34.8,"t1":34.862},{"w":"quem","t0":34.923,"t1":35.046},{"w":"usa","t0":35.138,"t1":35.231},{"w":"direito","t0":35.354,"t1":35.662},{"w":"vai","t0":35.785,"t1":35.908},{"w":"dominar:","t0":35.969,"t1":36.507},{"w":"a","t0":36.538,"t1":36.568},{"w":"Forrester","t0":36.692,"t1":37.184},{"w":"prevê","t0":37.276,"t1":37.43},{"w":"agentes","t0":37.584,"t1":37.799},{"w":"influenciando","t0":37.861,"t1":38.415},{"w":"setenta","t0":38.476,"t1":38.87},{"w":"e","t0":38.932,"t1":38.993},{"w":"cinco","t0":39.055,"t1":39.178},{"w":"por","t0":39.239,"t1":39.362},{"w":"cento","t0":39.424,"t1":39.578},{"w":"das","t0":39.608,"t1":39.793},{"w":"compras","t0":39.885,"t1":40.101},{"w":"entre","t0":40.193,"t1":40.285},{"w":"empresas.","t0":40.378,"t1":40.892}]},{"id":"l7","text":"Então a pergunta é: você vai comandar os agentes, ou competir com eles?","t0":40.967,"t1":44.64,"cena":44.7,"words":[{"w":"Então","t0":40.967,"t1":41.182},{"w":"a","t0":41.213,"t1":41.275},{"w":"pergunta","t0":41.367,"t1":41.705},{"w":"é:","t0":41.829,"t1":42.022},{"w":"você","t0":42.052,"t1":42.237},{"w":"vai","t0":42.278,"t1":42.36},{"w":"comandar","t0":42.452,"t1":42.729},{"w":"os","t0":42.791,"t1":42.852},{"w":"agentes,","t0":42.914,"t1":43.56},{"w":"ou","t0":43.591,"t1":43.652},{"w":"competir","t0":43.837,"t1":44.083},{"w":"com","t0":44.145,"t1":44.268},{"w":"eles?","t0":44.329,"t1":44.64}]},{"id":"l8","text":"No link da bio você aprende como criar sua própria empresa gerenciada por agentes. Confere lá.","t0":44.7,"t1":48.52,"cena":49.8,"words":[{"w":"No","t0":44.7,"t1":44.807},{"w":"link","t0":44.887,"t1":44.968},{"w":"da","t0":45.021,"t1":45.075},{"w":"bio","t0":45.182,"t1":45.289},{"w":"você","t0":45.315,"t1":45.449},{"w":"aprende","t0":45.529,"t1":45.77},{"w":"como","t0":45.824,"t1":45.984},{"w":"criar","t0":46.038,"t1":46.198},{"w":"sua","t0":46.252,"t1":46.412},{"w":"própria","t0":46.466,"t1":46.626},{"w":"empresa","t0":46.814,"t1":47.001},{"w":"gerenciada","t0":47.055,"t1":47.429},{"w":"por","t0":47.483,"t1":47.536},{"w":"agentes.","t0":47.67,"t1":48.019},{"w":"Confere","t0":48.099,"t1":48.287},{"w":"lá.","t0":48.367,"t1":48.52}]}]};
+// =====================================================================
+//  AGENTES EM 2027 — 9:16, 49,8 s, 24 fps, isométrico de traço fino (AN-07). A voz do Well é o relógio:
+//  uma cena por frase. MUNDO do DESIGN.md: a Torre 2027, um andar por fala, de elevador;
+//  o CTA é a torre vista de fora, à noite.
+// =====================================================================
+const FPS = 24, W = 1080, H = 1920;
+const BPM = 120, BEAT = 60 / BPM, E8 = BEAT / 2, E16 = BEAT / 4;
+const DURATION = VOICE.duration;
+const NFRAMES = Math.round(DURATION * FPS);
+const LOOP_T = NFRAMES / FPS;
+const SAFE = { top: 240, bottom: 380, right: 120 };
+const CX = 480;
+const VL = (i) => VOICE.lines[i];
+const LIMPA = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+function VW(i, palavra, n = 0) { const a = VL(i).words.filter((w) => LIMPA(w.w).startsWith(LIMPA(palavra))); return a[n] ? a[n].t0 : VL(i).t0 + 0.3; }
+const T0 = VOICE.lines.map((l) => l.t0), TF = (i) => (i + 1 < T0.length ? T0[i + 1] : DURATION);
+const NOMES = ['gancho', '2026', 'medvi', 'suporte', 'banco', 'gartner', 'compras', 'escolha', 'cta'];
+const ERA_LIST = NOMES.map((n, i) => [T0[i], TF(i), () => CENAS[i]()]);
+const SHOTS = NOMES.map((n, i) => [n, i, T0[i], TF(i), VL(i).text]);
+const TIMELINE = {
+  width: W, height: H, fps: FPS, bpm: BPM, duration: DURATION, frames: NFRAMES, loop: LOOP_T, safe: SAFE,
+  format: 'list',
+  shots: SHOTS.map(([key, era, t0, t1, title], i) => ({ id: i + 1, key, era, t0, t1, title })),
+  cuts: T0.slice(1),
+  morphs: [],
+  cues: {},
+  acts: [
+    { name: '1 Gancho', role: 'hook', t0: 0, t1: T0[1] },
+    { name: '2 Como foi 2026', role: 'build', t0: T0[1], t1: T0[4] },
+    { name: '3 A virada', role: 'turn', t0: T0[4], t1: T0[6] },
+    { name: '4 2027', role: 'payoff', t0: T0[6], t1: T0[8] },
+    { name: '5 CTA', role: 'cta', t0: T0[8], t1: DURATION },
+  ],
+  board: NOMES.map((n, i) => ({ t: Math.min(TF(i) - 0.3, VL(i).t1), title: n, sound: '', next: NOMES[i + 1] || 'fim' })),
+  narration: VOICE.lines.map((l) => ({ t0: l.t0, t1: l.t1, text: l.text })),
+};
+window.TIMELINE = TIMELINE;
+// =====================================================================
+//  kit/core.js — seeded RNG, math, easing, palette, geometry, the hand-drawn drawing kit
+//  (wobble on the boil, ink, paint, hatch, pencil, stipple, grain), cameras, mono text.
+//  Needs from the piece head: FPS, W, H. Render state: ctx, F (frame), B (boil = floor(F/2)).
+// =====================================================================
+
+// ---------------------------------------------------------------------
+//  seeded RNG
+// ---------------------------------------------------------------------
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function hash(...xs) {
+  let h = 2166136261 >>> 0;
+  for (const x of xs) {
+    const s = String(x);
+    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    h ^= 124; h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+function RNG(...xs) {
+  const f = mulberry32(hash(...xs));
+  return {
+    f,
+    r: (a, b) => a + (b - a) * f(),
+    n: (amt) => (f() * 2 - 1) * amt,
+    i: (a, b) => a + Math.floor(f() * (b - a + 1)),
+    pick: (arr) => arr[Math.floor(f() * arr.length)],
+  };
+}
+
+// ---------------------------------------------------------------------
+//  math
+// ---------------------------------------------------------------------
+const TAU = Math.PI * 2, DEG = Math.PI / 180;
+const clamp = (x, a = 0, b = 1) => (x < a ? a : x > b ? b : x);
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+// has absolute time t reached cut time c? (cuts snap to the nearest frame, like shot boundaries)
+const past = (t, c) => Math.round(t * FPS + 1e-6) >= Math.round(c * FPS);
+const dist = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]);
+const EZ = {
+  o2: (t) => 1 - (1 - clamp(t)) ** 2,
+  o3: (t) => 1 - (1 - clamp(t)) ** 3,
+  i2: (t) => clamp(t) ** 2,
+  i3: (t) => clamp(t) ** 3,
+  io: (t) => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2; },
+  back: (t) => { t = clamp(t) - 1; return 1 + 2.70158 * t * t * t + 1.70158 * t * t; },
+};
+
+// ---------------------------------------------------------------------
+//  render state
+// ---------------------------------------------------------------------
+let ctx = null;   // current 2d context
+let F = 0;        // absolute frame index
+let B = 0;        // boil index — reseeds every 2 frames (Math.floor(t*12))
+
+const C = {
+  ink: '#3a2417', cream: '#efe5cf', paper: '#f4ecd9', paperLine: 'rgba(90,130,190,0.32)',
+  orange: '#e58a4e', orangeD: '#c3622e', orangeL: '#f4b27c', terra: '#d97757',
+  rose: '#d98b8b', roseD: '#b0616a', roseL: '#efb9b0',
+  wood: '#d6a466', woodD: '#a8773f', woodL: '#e9c48f',
+  sky: '#9cc4d6', skyD: '#6f9fb8', skyL: '#c9e1ea',
+  teal: '#3d9f96', tealL: '#86c9be',
+  yellow: '#f0c55a', yellowL: '#f7dd92',
+  green: '#5f9c5c', greenL: '#a3cf92',
+  red: '#d4382c', redL: '#ea7a6c',
+  skin: '#ebb68f', skinD: '#c7815d', skinL: '#f7d4b4',
+  lav: 'rgba(104,112,214,0.7)', lavS: 'rgba(104,112,214,0.42)',
+  navy: '#0c0d1c', navy2: '#15173a', peri: '#c8d0f0', periD: '#7c86c4', periS: 'rgba(150,164,230,0.20)',
+  cyan: '#52d6c4', mag: '#e0368f', glow: '#5de37a', white: '#f4f6ff',
+};
+const RAINBOW = ['#f0d042', '#e050b8', '#46cde0', '#7ad866', '#a47ef0'];
+const MONO = 'Consolas, "Cascadia Mono", Menlo, "DejaVu Sans Mono", "Courier New", monospace';   // Windows first, then macOS / Linux
+
+// ---------------------------------------------------------------------
+//  geometry
+// ---------------------------------------------------------------------
+function ellipsePts(cx, cy, rx, ry, rot = 0, n = 64, a0 = 0, a1 = TAU) {
+  const P = [], c = Math.cos(rot), s = Math.sin(rot), full = Math.abs(a1 - a0 - TAU) < 1e-6;
+  for (let i = 0; i < n; i++) {
+    const a = a0 + (a1 - a0) * i / (full ? n : n - 1);
+    const x = Math.cos(a) * rx, y = Math.sin(a) * ry;
+    P.push([cx + x * c - y * s, cy + x * s + y * c]);
+  }
+  return P;
+}
+function rrectPts(x, y, w, h, r, n = 6) {
+  r = Math.min(r, w / 2, h / 2);
+  const P = [], cs = [[x + w - r, y + r, -Math.PI / 2], [x + w - r, y + h - r, 0], [x + r, y + h - r, Math.PI / 2], [x + r, y + r, Math.PI]];
+  for (const [cx, cy, a0] of cs) for (let i = 0; i <= n; i++) { const a = a0 + (Math.PI / 2) * i / n; P.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); }
+  return P;
+}
+function arcPts(cx, cy, r, a0, a1, n = 18, sy = 1) {
+  const P = [];
+  for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n; P.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r * sy]); }
+  return P;
+}
+function xform(P, tx, ty, rot = 0, sx = 1, sy = sx) {
+  const c = Math.cos(rot), s = Math.sin(rot);
+  return P.map(([x, y]) => [tx + x * sx * c - y * sy * s, ty + x * sx * s + y * sy * c]);
+}
+function bbox(P, pad = 0) {
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const [x, y] of P) { if (x < x0) x0 = x; if (y < y0) y0 = y; if (x > x1) x1 = x; if (y > y1) y1 = y; }
+  return { x0: x0 - pad, y0: y0 - pad, x1: x1 + pad, y1: y1 + pad };
+}
+function resample(P, closed, step) {
+  const out = [], n = P.length, m = closed ? n : n - 1;
+  for (let i = 0; i < m; i++) {
+    const a = P[i], b = P[(i + 1) % n], k = Math.max(1, Math.ceil(dist(a, b) / step));
+    for (let j = 0; j < k; j++) out.push([a[0] + (b[0] - a[0]) * j / k, a[1] + (b[1] - a[1]) * j / k]);
+  }
+  if (!closed) out.push(P[n - 1]);
+  return out;
+}
+function pathLen(P) { let L = 0; for (let i = 1; i < P.length; i++) L += dist(P[i - 1], P[i]); return L; }
+function subPath(P, frac) {
+  let want = pathLen(P) * clamp(frac);
+  const out = [P[0]];
+  for (let i = 1; i < P.length; i++) {
+    const d = dist(P[i - 1], P[i]);
+    if (want >= d) { out.push(P[i]); want -= d; }
+    else { const k = want / (d || 1); out.push([lerp(P[i - 1][0], P[i][0], k), lerp(P[i - 1][1], P[i][1], k)]); break; }
+  }
+  return out;
+}
+function pointAt(P, frac) { const S = subPath(P, frac); return S[S.length - 1]; }
+
+// ---------------------------------------------------------------------
+//  drawing kit — boil, sketchy lines, hatching, stipple, pencil, grain
+// ---------------------------------------------------------------------
+// smooth hand wobble along the normal; reseeded every boil step
+function wobble(P, closed, amt, key, step = 7) {
+  const Q = resample(P, closed, step), n = Q.length;
+  const R = RNG('wob', key, B);
+  const f1 = R.r(0.012, 0.03), f2 = R.r(0.05, 0.1), p1 = R.r(0, TAU), p2 = R.r(0, TAU);
+  const sx = R.n(amt * 0.5), sy = R.n(amt * 0.5);
+  const out = new Array(n); let s = 0;
+  for (let i = 0; i < n; i++) {
+    const a = Q[closed ? (i - 1 + n) % n : Math.max(0, i - 1)], b = Q[closed ? (i + 1) % n : Math.min(n - 1, i + 1)];
+    const nx = a[1] - b[1], ny = b[0] - a[0], l = Math.hypot(nx, ny) || 1;
+    if (i) s += dist(Q[i - 1], Q[i]);
+    const o = amt * (0.75 * Math.sin(s * f1 + p1) + 0.35 * Math.sin(s * f2 + p2));
+    out[i] = [Q[i][0] + nx / l * o + sx, Q[i][1] + ny / l * o + sy];
+  }
+  return out;
+}
+function trace(P, closed) {
+  ctx.beginPath();
+  const n = P.length; if (n < 2) return;
+  if (closed) {
+    ctx.moveTo((P[n - 1][0] + P[0][0]) / 2, (P[n - 1][1] + P[0][1]) / 2);
+    for (let i = 0; i < n; i++) { const p = P[i], q = P[(i + 1) % n]; ctx.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); }
+    ctx.closePath();
+  } else {
+    ctx.moveTo(P[0][0], P[0][1]);
+    for (let i = 1; i < n - 1; i++) { const p = P[i], q = P[i + 1]; ctx.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); }
+    ctx.lineTo(P[n - 1][0], P[n - 1][1]);
+  }
+}
+// sketchy stroke. o: closed, color, w, amt, key, alpha, frac (write-on), double
+function ink(P, o = {}) {
+  const closed = !!o.closed, key = o.key ?? 'ink';
+  let Q = o.raw ? P : wobble(P, closed, o.amt ?? 1.8, key);
+  let cl = closed;
+  if (o.frac != null && o.frac < 1) { if (o.frac <= 0) return Q; Q = subPath(closed ? [...Q, Q[0]] : Q, o.frac); cl = false; }
+  ctx.strokeStyle = o.color || C.ink; ctx.lineWidth = o.w ?? 3; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.globalAlpha = o.alpha ?? 1;
+  trace(Q, cl); ctx.stroke();
+  if (o.double) {
+    let Q2 = wobble(P, closed, (o.amt ?? 1.8) * 1.6 + 0.8, key + '~');
+    if (!cl && closed) Q2 = subPath([...Q2, Q2[0]], o.frac ?? 1);
+    ctx.lineWidth = (o.w ?? 3) * 0.4; ctx.globalAlpha = (o.alpha ?? 1) * 0.55; trace(Q2, cl); ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+  return Q;
+}
+// filled shape + textures (clipped) + ink outline
+function paint(P, o = {}) {
+  const key = o.key || 'paint';
+  const Q = o.raw ? P : wobble(P, true, o.amt ?? 1.6, key);
+  ctx.save();
+  trace(Q, true);
+  if (o.fill) { ctx.globalAlpha = o.fillAl ?? 1; ctx.fillStyle = o.fill; ctx.fill(); ctx.globalAlpha = 1; }
+  if (o.tex) { ctx.clip(); const bb = bbox(Q, 6); o.tex.forEach((t, i) => texture(bb, { key: key + ':' + i, ...t })); }
+  ctx.restore();
+  if (o.line !== false) {
+    ctx.strokeStyle = o.line || C.ink; ctx.lineWidth = o.w ?? 3; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    ctx.globalAlpha = o.lineAl ?? 1; trace(Q, true); ctx.stroke(); ctx.globalAlpha = 1;
+  }
+  return Q;
+}
+function texture(bb, t) {
+  if (t.k === 'hatch') hatch(bb, t);
+  else if (t.k === 'cross') { hatch(bb, t); hatch(bb, { ...t, a: (t.a ?? 0.7) + (t.a2 ?? 1.25), key: t.key + 'x' }); }
+  else if (t.k === 'pencil') pencil(bb, t);
+  else if (t.k === 'stipple') stipple(bb, t);
+  else if (t.k === 'fn') t.fn(bb);
+}
+// parallel hatching inside current clip. t: a angle, gap, c, w, al, dash [min,max], skip, dens(x,y)
+function hatch(bb, t) {
+  const a = t.a ?? 0.7, gap = t.gap ?? 7, S = RNG('hs', t.key), R = RNG('hj', t.key, B);
+  const cx = (bb.x0 + bb.x1) / 2, cy = (bb.y0 + bb.y1) / 2, rad = Math.hypot(bb.x1 - bb.x0, bb.y1 - bb.y0) / 2 + 4;
+  const ca = Math.cos(a), sa = Math.sin(a), dens = t.dens, jit = t.jit ?? 0.9, dash = t.dash;
+  ctx.beginPath();
+  for (let d = -rad; d <= rad; d += gap) {
+    const dd = d + S.n(gap * 0.3);
+    let u = -rad + (dash ? S.r(0, dash[1]) : 0);
+    while (u < rad) {
+      const len = dash ? S.r(dash[0], dash[1]) : rad * 2, u2 = Math.min(rad, u + len);
+      const mu = (u + u2) / 2, mx = cx + ca * mu - sa * dd, my = cy + sa * mu + ca * dd, p = S.f();
+      if (!dens || p < dens(mx, my)) {
+        const e1 = R.n(jit), e2 = R.n(jit);
+        ctx.moveTo(cx + ca * u - sa * (dd + e1), cy + sa * u + ca * (dd + e1));
+        ctx.lineTo(cx + ca * u2 - sa * (dd + e2), cy + sa * u2 + ca * (dd + e2));
+      }
+      u = u2 + (dash ? S.r(t.skip?.[0] ?? 3, t.skip?.[1] ?? 12) : 0);
+    }
+  }
+  ctx.strokeStyle = t.c || C.ink; ctx.lineWidth = t.w ?? 1.2; ctx.globalAlpha = t.al ?? 0.5; ctx.lineCap = 'round';
+  ctx.stroke(); ctx.globalAlpha = 1;
+}
+// colored-pencil diagonal strokes
+function pencil(bb, t) {
+  const S = RNG('ps', t.key), R = RNG('pj', t.key, B);
+  const area = (bb.x1 - bb.x0) * (bb.y1 - bb.y0);
+  const n = Math.min(t.max ?? 6000, t.n ?? Math.floor(area / (t.per ?? 700)));
+  const a = t.a ?? -0.95, L = t.len ?? 14, dens = t.dens;
+  ctx.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = S.r(bb.x0, bb.x1), y = S.r(bb.y0, bb.y1), p = S.f(), aa = a + S.n(0.22), l = L * (0.5 + S.f() * 0.7);
+    if (dens && p > dens(x, y)) continue;
+    const jx = R.n(1.1), jy = R.n(1.1), dx = Math.cos(aa) * l / 2, dy = Math.sin(aa) * l / 2;
+    ctx.moveTo(x - dx + jx, y - dy + jy); ctx.lineTo(x + dx + jx, y + dy + jy);
+  }
+  ctx.strokeStyle = t.c; ctx.lineWidth = t.w ?? 1.4; ctx.globalAlpha = t.al ?? 0.45; ctx.lineCap = 'round';
+  ctx.stroke(); ctx.globalAlpha = 1;
+}
+// square stipple dots
+function stipple(bb, t) {
+  const S = RNG('ss', t.key), R = RNG('sj', t.key, B);
+  const n = t.n ?? 400, sz = t.s ?? 2.2, dens = t.dens, jit = t.jit ?? 0.8;
+  ctx.fillStyle = t.c; ctx.globalAlpha = t.al ?? 1; ctx.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = S.r(bb.x0, bb.x1), y = S.r(bb.y0, bb.y1), p = S.f(), s = sz * (0.6 + S.f() * 0.8);
+    if (dens && p > dens(x, y)) continue;
+    ctx.rect(x + R.n(jit), y + R.n(jit), s, s);
+  }
+  ctx.fill(); ctx.globalAlpha = 1;
+}
+// screen-space paper grain, reseeded with the boil
+function grain(o = {}) {
+  ctx.save(); screen();
+  const R = RNG('grain', B), n = o.n ?? 2600;
+  ctx.fillStyle = o.dark || 'rgba(70,45,25,0.13)'; ctx.beginPath();
+  for (let i = 0; i < n; i++) ctx.rect(R.r(0, W), R.r(0, H), 1.7, 1.7);
+  ctx.fill();
+  ctx.fillStyle = o.light || 'rgba(255,250,236,0.20)'; ctx.beginPath();
+  for (let i = 0; i < n; i++) ctx.rect(R.r(0, W), R.r(0, H), 1.9, 1.9);
+  ctx.fill();
+  // a few paper fibres
+  ctx.strokeStyle = 'rgba(80,55,35,0.07)'; ctx.lineWidth = 1; ctx.beginPath();
+  for (let i = 0; i < 90; i++) { const x = R.r(0, W), y = R.r(0, H), a = R.r(0, TAU), l = R.r(6, 22); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); }
+  ctx.stroke();
+  ctx.restore();
+}
+
+// ---------------------------------------------------------------------
+//  construction lines, rulers, sparks, bursts, rainbow contours
+// ---------------------------------------------------------------------
+function construct(cx, cy, r, o = {}) {
+  const R = RNG('con', o.key ?? 'c', B);
+  ctx.save();
+  ctx.strokeStyle = o.c || C.lav; ctx.lineWidth = o.w ?? 1.4; ctx.globalAlpha = o.al ?? 1; ctx.lineCap = 'round';
+  const a0 = (o.a0 ?? R.r(0, TAU)), sw = o.sweep ?? 1.05;
+  ctx.beginPath(); ctx.ellipse(cx + R.n(1.2), cy + R.n(1.2), r, r * (o.sq ?? 1), o.rot ?? 0, a0, a0 + TAU * sw); ctx.stroke();
+  if (o.cross) { const k = o.cross; ctx.beginPath(); ctx.moveTo(cx - k, cy); ctx.lineTo(cx + k, cy); ctx.moveTo(cx, cy - k); ctx.lineTo(cx, cy + k); ctx.stroke(); }
+  if (o.ticks) {
+    ctx.beginPath();
+    for (let i = 0; i < o.ticks; i++) { const a = i / o.ticks * TAU + (o.rot ?? 0); ctx.moveTo(cx + Math.cos(a) * (r - 6), cy + Math.sin(a) * (r - 6)); ctx.lineTo(cx + Math.cos(a) * (r + 6), cy + Math.sin(a) * (r + 6)); }
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+function cline(x1, y1, x2, y2, o = {}) {
+  const R = RNG('cl', o.key ?? 'l', B);
+  ctx.save(); ctx.strokeStyle = o.c || C.lavS; ctx.lineWidth = o.w ?? 1.2; ctx.globalAlpha = o.al ?? 1;
+  ctx.beginPath(); ctx.moveTo(x1 + R.n(1), y1 + R.n(1)); ctx.lineTo(x2 + R.n(1), y2 + R.n(1)); ctx.stroke(); ctx.restore();
+}
+function ruler(x1, y1, x2, y2, o = {}) {
+  const R = RNG('rul', o.key ?? 'r', B);
+  const L = Math.hypot(x2 - x1, y2 - y1) || 1, ux = (x2 - x1) / L, uy = (y2 - y1) / L, nx = -uy, ny = ux;
+  const frac = clamp(o.frac ?? 1), step = o.step ?? 16, tk = o.tick ?? 7, side = o.side ?? 1;
+  ctx.save(); ctx.strokeStyle = o.c || C.periD; ctx.lineWidth = o.w ?? 1.5; ctx.globalAlpha = o.al ?? 1; ctx.lineCap = 'round';
+  const jx = R.n(0.8), jy = R.n(0.8);
+  ctx.beginPath(); ctx.moveTo(x1 + jx, y1 + jy); ctx.lineTo(x1 + ux * L * frac + jx, y1 + uy * L * frac + jy);
+  const n = Math.floor(L * frac / step);
+  for (let i = 0; i <= n; i++) {
+    const k = i % 5 === 0 ? tk * 1.9 : tk, px = x1 + ux * i * step + jx, py = y1 + uy * i * step + jy;
+    ctx.moveTo(px, py); ctx.lineTo(px + nx * k * side, py + ny * k * side);
+  }
+  ctx.moveTo(x1 - nx * tk * 1.6, y1 - ny * tk * 1.6); ctx.lineTo(x1 + nx * tk * 2.2, y1 + ny * tk * 2.2);
+  if (frac >= 1) { ctx.moveTo(x2 - nx * tk * 1.6, y2 - ny * tk * 1.6); ctx.lineTo(x2 + nx * tk * 2.2, y2 + ny * tk * 2.2); }
+  ctx.stroke(); ctx.restore();
+}
+// glowing radial spark (dark world)
+function sparkBurst(cx, cy, r, o = {}) {
+  if (r <= 0.5) return;
+  const R = RNG('spk', o.key ?? 's', B), n = o.n ?? 18, rays = [];
+  for (let i = 0; i < n; i++) { const a = i / n * TAU + R.n(0.14); rays.push([a, r * R.r(0.28, 0.5), r * R.r(0.72, 1.15)]); }
+  const path = () => { ctx.beginPath(); for (const [a, r0, r1] of rays) { ctx.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); ctx.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); } };
+  ctx.save(); ctx.lineCap = 'round';
+  path(); ctx.strokeStyle = o.glow || 'rgba(82,214,196,0.22)'; ctx.lineWidth = (o.w ?? 2.4) * 3.4; ctx.stroke();
+  path(); ctx.strokeStyle = o.c || '#8ff5e6'; ctx.lineWidth = o.w ?? 2.4; ctx.stroke();
+  if (o.core !== false) {
+    const cr = Math.max(2.5, r * (o.coreR ?? 0.15));
+    ctx.beginPath(); ctx.arc(cx, cy, cr * 2.2, 0, TAU); ctx.fillStyle = 'rgba(190,215,255,0.16)'; ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy, cr, 0, TAU); ctx.fillStyle = C.white; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = C.periD; ctx.stroke();
+  }
+  if (o.specks) { ctx.fillStyle = o.c || '#8ff5e6'; for (let i = 0; i < o.specks; i++) { const a = R.r(0, TAU), d = r * R.r(0.2, 1.4); ctx.fillRect(cx + Math.cos(a) * d, cy + Math.sin(a) * d, 2, 2); } }
+  ctx.restore();
+}
+// radial tick burst (warm world impact)
+function burst(cx, cy, r0, r1, o = {}) {
+  const R = RNG('bur', o.key ?? 'b', B), n = o.n ?? 12;
+  ctx.save(); ctx.strokeStyle = o.c || C.ink; ctx.lineWidth = o.w ?? 3; ctx.lineCap = 'round'; ctx.globalAlpha = o.al ?? 1; ctx.beginPath();
+  for (let i = 0; i < n; i++) {
+    const a = i / n * TAU + R.n(0.15) + (o.rot ?? 0), a1 = r0 * R.r(0.85, 1.1), b1 = r1 * R.r(0.75, 1.15);
+    ctx.moveTo(cx + Math.cos(a) * a1, cy + Math.sin(a) * a1); ctx.lineTo(cx + Math.cos(a) * b1, cy + Math.sin(a) * b1);
+  }
+  ctx.stroke(); ctx.restore();
+}
+function star4(x, y, s, c) {
+  ctx.save(); ctx.fillStyle = c; ctx.beginPath();
+  ctx.moveTo(x, y - s); ctx.quadraticCurveTo(x, y, x + s, y); ctx.quadraticCurveTo(x, y, x, y + s);
+  ctx.quadraticCurveTo(x, y, x - s, y); ctx.quadraticCurveTo(x, y, x, y - s); ctx.fill(); ctx.restore();
+}
+// rainbow contour strokes around a moving part
+function rainbow(P, o = {}) {
+  const bb = bbox(P), cx = o.cx ?? (bb.x0 + bb.x1) / 2, cy = o.cy ?? (bb.y0 + bb.y1) / 2, n = o.n ?? 3;
+  for (let i = 0; i < n; i++) {
+    const S = RNG('rb', o.key, i, B), sc = 1 + (o.spread ?? 0.07) * (i + 1) + S.n(0.02);
+    const Q = P.map(([x, y]) => [cx + (x - cx) * sc + S.n(o.drift ?? 3), cy + (y - cy) * sc + S.n(o.drift ?? 3)]);
+    ink(Q, { closed: o.closed ?? true, color: RAINBOW[(i + (o.off ?? 0)) % RAINBOW.length], w: o.w ?? 1.6, amt: o.amt ?? 3.5, key: o.key + 'rb' + i, alpha: o.al ?? 0.85 });
+  }
+}
+// hex cell grid inside current clip
+function hexGrid(bb, size, o = {}) {
+  const h = size * Math.sqrt(3), R = RNG('hex', o.key ?? 'h', B);
+  ctx.save(); ctx.strokeStyle = o.c || C.periS; ctx.lineWidth = o.w ?? 1.2; ctx.globalAlpha = o.al ?? 1; ctx.beginPath();
+  let row = 0;
+  for (let y = bb.y0 - h; y < bb.y1 + h; y += h * 0.5, row++) {
+    for (let x = bb.x0 - size * 3 + (row % 2) * size * 1.5; x < bb.x1 + size * 3; x += size * 3) {
+      const jx = R.n(0.6), jy = R.n(0.6);
+      for (let k = 0; k < 6; k++) {
+        const a = k / 6 * TAU, b = (k + 1) / 6 * TAU;
+        if (k === 0) ctx.moveTo(x + Math.cos(a) * size + jx, y + Math.sin(a) * size + jy);
+        ctx.lineTo(x + Math.cos(b) * size + jx, y + Math.sin(b) * size + jy);
+      }
+    }
+  }
+  ctx.stroke(); ctx.restore();
+}
+
+// ---------------------------------------------------------------------
+//  iris, camera, text
+// ---------------------------------------------------------------------
+// ragged hatched rim; dir=+1 strokes reach outward, -1 inward
+function irisRim(cx, cy, r, dir, o = {}) {
+  const R = RNG('irisR', o.key ?? 'i', B), n = Math.min(1600, Math.floor(r * TAU / 2.0));
+  ctx.strokeStyle = o.c || '#0b0c17'; ctx.lineWidth = o.w ?? 1.6; ctx.lineCap = 'round'; ctx.beginPath();
+  for (let i = 0; i < n; i++) {
+    const a = R.r(0, TAU), L = R.r(3, 11) + (R.f() < 0.28 ? R.r(10, 34) : 0), sl = R.n(0.4);
+    const r0 = r - dir * R.r(2, 6), r1 = r + dir * L, ax = Math.cos(a), ay = Math.sin(a);
+    ctx.moveTo(cx + ax * r0, cy + ay * r0); ctx.lineTo(cx + ax * r1 - ay * L * sl, cy + ay * r1 + ax * L * sl);
+  }
+  ctx.stroke();
+}
+// iris into a black hole (screen space)
+function irisHole(cx, cy, r, o = {}) {
+  if (r <= 0.5) return;
+  ctx.save(); screen();
+  const col = o.c || '#0b0c17';
+  const P = wobble(ellipsePts(cx, cy, r, r, 0, 140), true, Math.min(4, 0.6 + r * 0.02), 'ih' + (o.key ?? ''), 9);
+  trace(P, true); ctx.fillStyle = col; ctx.fill();
+  irisRim(cx, cy, r, +1, { c: col, key: o.key });
+  if (o.inner) { ctx.save(); trace(P, true); ctx.clip(); o.inner(r); ctx.restore(); }
+  ctx.restore();
+}
+// world point (cx,cy) lands at screen centre
+function camera(cx, cy, zoom = 1, rot = 0, sx = 0, sy = 0) {
+  const c = Math.cos(rot) * zoom, s = Math.sin(rot) * zoom;
+  ctx.setTransform(c, s, -s, c, W / 2 + sx - (c * cx - s * cy), H / 2 + sy - (s * cx + c * cy));
+}
+function screen() { ctx.setTransform(1, 0, 0, 1, 0, 0); }
+function toScreen(x, y) { const p = ctx.getTransform().transformPoint(new DOMPoint(x, y)); return [p.x, p.y]; }
+function fillAll(color) { ctx.save(); screen(); ctx.fillStyle = color; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+
+// monospace text with per-glyph hand jitter
+function monoText(str, x, y, size, color, o = {}) {
+  ctx.save();
+  ctx.font = `${o.weight ?? 700} ${size}px ${MONO}`; ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
+  const cw = ctx.measureText('M').width, R = RNG('txt', o.key ?? str, B), jit = o.jit ?? 0.9;
+  const n = Math.min(o.count ?? str.length, str.length);
+  ctx.globalAlpha = o.al ?? 1;
+  for (let i = 0; i < n; i++) {
+    const ch = str[i]; if (ch === ' ') continue;
+    ctx.save(); ctx.translate(x + i * cw + R.n(jit), y + R.n(jit)); ctx.rotate(R.n(0.045)); ctx.fillText(ch, 0, 0); ctx.restore();
+  }
+  ctx.restore();
+  return cw;
+}
+function monoW(size) { ctx.save(); ctx.font = `700 ${size}px ${MONO}`; const w = ctx.measureText('M').width; ctx.restore(); return w; }
+
+// single-stroke hand lettering (x-height 0.5, ascender 1.0, baseline 0)
+const GLYPHS = {
+  ' ': { w: 0.26, s: [] },
+  c: { w: 0.5, s: [arcPts(0.26, -0.25, 0.25, -35 * DEG, -322 * DEG, 22)] },
+  o: { w: 0.52, s: [arcPts(0.26, -0.25, 0.25, -95 * DEG, -460 * DEG, 30)] },
+  a: { w: 0.54, s: [[...arcPts(0.25, -0.25, 0.235, -28 * DEG, -335 * DEG, 24)], [[0.49, -0.5], [0.49, -0.05], [0.55, 0.0]]] },
+  d: { w: 0.56, s: [[...arcPts(0.25, -0.25, 0.235, -28 * DEG, -335 * DEG, 24)], [[0.49, -1.0], [0.49, -0.05], [0.56, 0.0]]] },
+  l: { w: 0.24, s: [[[0.08, -1.0], [0.08, -0.1], [0.12, -0.01], [0.2, 0.0]]] },
+  u: { w: 0.54, s: [[[0.03, -0.5], [0.03, -0.22], ...arcPts(0.255, -0.22, 0.225, 180 * DEG, 0, 14), [0.48, -0.5]], [[0.48, -0.5], [0.48, -0.04], [0.54, 0.0]]] },
+  e: { w: 0.52, s: [[[0.03, -0.26], [0.5, -0.26], ...arcPts(0.265, -0.25, 0.245, -4 * DEG, -318 * DEG, 26)]] },
+};
+function handwrite(str, x, y, size, o = {}) {
+  const strokes = []; let pen = 0;
+  for (const ch of str) {
+    const g = GLYPHS[ch] || GLYPHS[' '];
+    for (const s of g.s) strokes.push(s.map(([u, v]) => [x + (pen + u) * size, y + v * size]));
+    pen += g.w + 0.1;
+  }
+  const lens = strokes.map(pathLen), total = lens.reduce((a, b) => a + b, 0);
+  let budget = clamp(o.frac ?? 1) * total;
+  for (let i = 0; i < strokes.length && budget > 0; i++) {
+    const f = Math.min(1, budget / lens[i]); budget -= lens[i];
+    if (o.glow) ink(strokes[i], { color: o.glow, w: (o.w ?? size * 0.06) * 3, amt: o.amt ?? 1.0, key: 'hw' + i + str, frac: f });
+    ink(strokes[i], { color: o.c, w: o.w ?? size * 0.06, amt: o.amt ?? 1.0, key: 'hw' + i + str, frac: f });
+  }
+  return pen * size;
+}
+
+// =====================================================================
+// ---- small props and helpers
+function drawPencil(tx, ty, ang, len, k = 1, key = 'pencil') {
+  ctx.save(); ctx.translate(tx, ty); ctx.rotate(ang); ctx.scale(k, k);
+  paint([[46, -16], [len, -16], [len, 16], [46, 16]], {
+    fill: C.yellow, key: key + 'b', w: 3,
+    tex: [{ k: 'hatch', a: 0.05, gap: 5, c: '#a8741d', al: 0.55, w: 1.1, dash: [20, 90], dens: (x, y) => (y > 5 ? 1 : 0.08) }, { k: 'pencil', c: '#fff1b8', al: 0.5, a: 0.05, len: 30, per: 120, dens: (x, y) => (y < -4 ? 1 : 0.1) }],
+  });
+  ink([[50, -5], [len, -5]], { w: 1.6, key: key + 'f1', alpha: 0.7 });
+  ink([[50, 6], [len, 6]], { w: 1.6, key: key + 'f2', alpha: 0.7 });
+  paint([[1, 0], [46, -15], [46, 15]], { fill: '#efcf9f', key: key + 'c', w: 2.6, tex: [{ k: 'hatch', a: 1.2, gap: 4, al: 0.35, dens: (x, y) => (y > 2 ? 1 : 0.1) }] });
+  paint([[0, 0], [15, -5], [15, 5]], { fill: '#3b3438', key: key + 't', w: 2 });
+  paint([[len, -17], [len + 26, -17], [len + 26, 17], [len, 17]], { fill: '#bcb7ab', key: key + 'fe', w: 2.6, tex: [{ k: 'hatch', a: Math.PI / 2, gap: 5, al: 0.5 }] });
+  paint(rrectPts(len + 24, -16, 34, 32, 10), { fill: '#e58f8c', key: key + 'e', w: 2.6, tex: [{ k: 'pencil', c: C.roseD, al: 0.5, per: 60 }] });
+  ctx.restore();
+}
+// smoothstep of x between a and b (NOT manim's `smooth` rate function — the math style calls that smoothM)
+const smooth = (a, b, x) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+const mod = (a, n) => ((a % n) + n) % n;
+function asterisk(x, y, r0, r1, n, rot, color, w) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.beginPath();
+  for (let i = 0; i < n; i++) { const a = i / n * TAU + rot; ctx.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0); ctx.lineTo(x + Math.cos(a) * r1, y + Math.sin(a) * r1); }
+  ctx.stroke(); ctx.restore();
+}
+
+// ---------------------------------------------------------------------
+//  time (set by the renderer): TT = absolute time on the motion step (on 2s unless STYLE.ones);
+//  E0 = the current era's start; DEFER = overlay queue (captions drawn after the camera); SPARK_AT = the hero's screen spot
+//  ev(t, d) = 0..1 progress of an event at t over d seconds; popS(t) = back-eased pop-in scale
+// ---------------------------------------------------------------------
+let TT = 0, E0 = 0, DEFER = null, SPARK_AT = null;
+const ev = (t, d = 0.25) => clamp((TT - t) / d);
+const popS = (t) => (TT < t ? 0 : EZ.back(clamp((TT - t) / 0.25)));
+
+// ---------------------------------------------------------------------
+//  springs: closed-form, so any frame can be drawn on its own (deterministic, no state)
+//  springEase(t, k, d)       0 -> 1 over time t >= 0 (stiffness k, damping d): accelerates, overshoots a hair, settles
+//  springMove(t0, a, b, p)   a value moving from a to b, starting at time t0 (p = a SPRING preset)
+//  springTrack(keys, p)      a value with many targets: keys = [[t, value], ...] sorted by t. One spring per change,
+//                            added up, so a target change mid-move stays continuous (cursors, widths, positions)
+// ---------------------------------------------------------------------
+const SPRING = {
+  snappy: { k: 320, d: 30 },    // UI: buttons, toggles, leading edges
+  smooth: { k: 170, d: 26 },    // cards, containers, the camera
+  heavy: { k: 90, d: 19 },      // big type, logos, large objects
+  playful: { k: 260, d: 14 },   // mascots, stickers: visible overshoot
+};
+function springEase(t, k = 170, d = 26) {
+  if (t <= 0) return 0;
+  const w0 = Math.sqrt(k), z = d / (2 * w0);
+  if (z < 1) { const wd = w0 * Math.sqrt(1 - z * z); return 1 - Math.exp(-z * w0 * t) * (Math.cos(wd * t) + (z * w0 / wd) * Math.sin(wd * t)); }
+  return 1 - Math.exp(-w0 * t) * (1 + w0 * t);
+}
+const springMove = (t0, a, b, p = SPRING.smooth) => a + (b - a) * springEase(TT - t0, p.k, p.d);
+function springTrack(keys, p = SPRING.smooth) {
+  let v = keys[0][1];
+  for (let i = 1; i < keys.length; i++) v += (keys[i][1] - keys[i - 1][1]) * springEase(TT - keys[i][0], p.k, p.d);
+  return v;
+}
+
+// ---------------------------------------------------------------------
+//  layout for several formats (9:16, 1:1, 16:9, 4:5 from one piece): place things by fractions of the frame,
+//  size them by UNIT (1 at 1080 on the short side). LX(0.5), LY(0.62), 120 * UNIT. PORTRAIT / WIDE pick layouts.
+// ---------------------------------------------------------------------
+const LX = (f) => f * W, LY = (f) => f * H, UNIT = Math.min(W, H) / 1080, PORTRAIT = H > W * 1.2, WIDE = W > H * 1.2;
+
+// ---------------------------------------------------------------------
+//  the user's own assets (screenshots, logos): files in <piece>/assets/ that tools/build.mjs embeds in the page.
+//  asset('logo.png') -> the Image (or null); drawAsset(name, x, y, w, h, { fit: 'contain'|'cover', r, alpha })
+//  Real product UI only: never redraw a product screen from imagination when a screenshot exists.
+// ---------------------------------------------------------------------
+const asset = (name) => (typeof ASSETS !== 'undefined' && ASSETS[name] && ASSETS[name].complete ? ASSETS[name] : null);
+function drawAsset(name, x, y, w, h, o = {}) {
+  const img = asset(name); if (!img) return false;
+  const iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
+  const s = (o.fit === 'cover' ? Math.max : Math.min)(w / iw, h / ih), dw = iw * s, dh = ih * s;
+  ctx.save(); ctx.globalAlpha *= o.alpha ?? 1;
+  if (o.r || o.fit === 'cover') { ctx.beginPath(); ctx.roundRect(x, y, w, h, o.r || 0); ctx.clip(); }
+  ctx.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+  ctx.restore(); return true;
+}
+// =====================================================================
+//  styles/isometric/kit.js — isometric line art: white ground, 2:1 dimetric objects drawn as
+//  constant hairlines (grey silhouettes and edges, lighter inner lines), faces filled white so nearer
+//  objects hide farther lines, rounded slabs with visible thickness, grids of repeated parts, and one
+//  tiny dark accent. Motion on 1s with spring settles. Built on kit/core.js (RNG, EZ, rrectPts, ellipsePts,
+//  resample, toScreen, TT / ev / DEFER / E0 / SPARK_AT). Studied from MIT-licensed isometric line figures.
+//  Needs from the piece head: W, H, FPS, CX (caption centre x). Optional: `const ISO_DARK = true` for the dark ground.
+//
+//  Hidden lines are painter's order: draw back to front (smaller x + y first, lower z first in a stack).
+//  Every primitive fills its faces white before stroking, so whatever is drawn later hides what is behind.
+// =====================================================================
+
+// ---- palette (light: measured from the references; dark: the same roles on a near-black ground)
+const ISO_DARKMODE = typeof ISO_DARK !== 'undefined' && !!ISO_DARK;
+const PAL = ISO_DARKMODE
+  ? { paper: '#101014', face: '#101014', edge: '#8e8e9a', inner: '#34343c', accent: '#f4f4f6', text: '#b4b4be', textD: '#6a6a74' }
+  : { paper: '#ffffff', face: '#ffffff', edge: '#a4a4ac', inner: '#e0e0e4', accent: '#232327', text: '#5c5c64', textD: '#9a9aa2' };
+const SANS = '"Segoe UI", "Helvetica Neue", Arial, sans-serif';
+const ISOMONO = 'Consolas, Menlo, "DejaVu Sans Mono", monospace';
+const HAIR = 2.0;   // px at 1080 wide (0.9px on a ~400px figure, scaled to a ~850px figure); constant at any zoom
+
+// ---------------------------------------------------------------------
+//  projection: 2:1 dimetric (edges slope 0.5 = 26.57 deg; camera 30 deg above the ground, 45 deg round)
+//  x runs right-down, y runs left-down, z runs up. One world unit along x or y = u px across the screen.
+// ---------------------------------------------------------------------
+const ZK = 1.2247;                         // z foreshortening relative to u (cos 30 / cos 45)
+const ISO_VIEW = [0.6124, 0.6124, 0.5];    // unit vector from the scene toward the viewer
+let ISO = { ox: 540, oy: 960, u: 1 };
+function setIso(o) { ISO = { ox: o.ox ?? 540, oy: o.oy ?? 960, u: o.u ?? 1 }; return ISO; }
+function iso(x, y, z = 0) { return [ISO.ox + (x - y) * ISO.u, ISO.oy + ((x + y) * 0.5 - z * ZK) * ISO.u]; }
+const isoP = (p) => iso(p[0], p[1], p[2]);
+const vadd = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+const vsc = (a, k) => [a[0] * k, a[1] * k, a[2] * k];
+const vdot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const vsub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const vcross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+
+// ---- hairlines: the width is screen pixels whatever the camera zoom (divide by the current scale)
+function zoomNow() { const m = ctx.getTransform(); return Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) || 1; }
+function hair(color, w = HAIR) { ctx.strokeStyle = color; ctx.lineWidth = w / zoomNow(); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; }
+function polyPath(P, closed) {
+  ctx.beginPath(); if (!P.length) return;
+  ctx.moveTo(P[0][0], P[0][1]); for (let i = 1; i < P.length; i++) ctx.lineTo(P[i][0], P[i][1]);
+  if (closed) ctx.closePath();
+}
+function line3(P3, color = PAL.edge, w = HAIR) { polyPath(P3.map(isoP), false); hair(color, w); ctx.stroke(); }
+function hull2(P) {   // convex hull (monotone chain) of 2D points
+  const S = P.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const cr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+  const lo = [], up = [];
+  for (const p of S) { while (lo.length >= 2 && cr(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop(); lo.push(p); }
+  for (let i = S.length - 1; i >= 0; i--) { const p = S[i]; while (up.length >= 2 && cr(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop(); up.push(p); }
+  return lo.slice(0, -1).concat(up.slice(0, -1));
+}
+
+// ---------------------------------------------------------------------
+//  the one solid: a rounded rectangle w x d in the plane (a, b) from corner o, extruded h along n.
+//  Draws: white fill of the silhouette, the silhouette and the cap facing the viewer as edges,
+//  and the one visible extrusion line at the nearest corner (lighter when the corner is rounded).
+//  Returns { front, at(u, v, s) } — at() gives the world point of plane coords (u, v) on cap s (0 base, 1 top).
+//  o: { r corner radius, seg, fill, edge, crease (false: no corner line), creaseC }
+// ---------------------------------------------------------------------
+function isoSlab(o, a, b, n, w, d, h, opt = {}) {
+  const r = Math.max(0, Math.min(opt.r ?? 0, w / 2, d / 2));
+  const R2 = r > 0.01 ? rrectPts(0, 0, w, d, r, opt.seg ?? 6) : [[0, 0], [w, 0], [w, d], [0, d]];
+  const at = (u, v, s = 0) => [o[0] + a[0] * u + b[0] * v + n[0] * h * s, o[1] + a[1] * u + b[1] * v + n[1] * h * s, o[2] + a[2] * u + b[2] * v + n[2] * h * s];
+  const front = vdot(n, ISO_VIEW) >= 0 ? 1 : 0;
+  const S0 = R2.map(([u, v]) => isoP(at(u, v, 0))), S1 = h > 0 ? R2.map(([u, v]) => isoP(at(u, v, 1))) : S0;
+  ctx.save();
+  polyPath(hull2(S0.concat(S1)), true);
+  ctx.fillStyle = opt.fill ?? PAL.face; ctx.fill();
+  hair(opt.edge ?? PAL.edge); ctx.stroke();
+  polyPath(front ? S1 : S0, true); ctx.stroke();
+  if (opt.crease !== false && h > 0) {   // the extrusion line at the corner nearest the viewer
+    const k = r * 0.2929, mids = [[w - k, k], [w - k, d - k], [k, d - k], [k, k]];
+    let best = mids[0], bd = -1e9;
+    for (const m of mids) { const q = vdot(at(m[0], m[1], front), ISO_VIEW); if (q > bd) { bd = q; best = m; } }
+    polyPath([isoP(at(best[0], best[1], front)), isoP(at(best[0], best[1], 1 - front))], false);
+    hair(opt.creaseC ?? (r > 2 ? PAL.inner : (opt.edge ?? PAL.edge))); ctx.stroke();
+  }
+  ctx.restore();
+  return { front, at, w, d, h };
+}
+// a box lying on the ground plane: x, y, z the back-bottom corner; w along x, d along y, h up
+function isoBox(x, y, z, w, d, h, o = {}) { return isoSlab([x, y, z], [1, 0, 0], [0, 1, 0], [0, 0, 1], w, d, h, o); }
+// a panel standing in the x-z plane (its front faces +y, toward the lower left); t = thickness toward +y
+function isoPanelY(x, y, z, w, ht, t, o = {}) { return isoSlab([x, y, z], [1, 0, 0], [0, 0, 1], [0, 1, 0], w, ht, t, o); }
+// a panel standing in the y-z plane (its front faces +x, toward the lower right); t = thickness toward +x
+function isoPanelX(x, y, z, d, ht, t, o = {}) { return isoSlab([x, y, z], [0, 1, 0], [0, 0, 1], [1, 0, 0], d, ht, t, o); }
+// an upright cylinder centred on (x, y), from z up h
+function isoCyl(x, y, z, r, h, o = {}) { return isoSlab([x - r, y - r, z], [1, 0, 0], [0, 1, 0], [0, 0, 1], 2 * r, 2 * r, h, { seg: 10, ...o, r, crease: false }); }
+// stacked plates (bottom-up). layers: [{ h, inset, gap, r }]. Returns the top z.
+function isoPlates(x, y, z, w, d, layers, o = {}) {
+  let zz = z;
+  for (const L of layers) {
+    const i = L.inset ?? 0; zz += L.gap ?? 0;
+    isoBox(x + i, y + i, zz + (L.dz ?? 0), w - 2 * i, d - 2 * i, L.h, { r: L.r ?? o.r ?? 18, ...o });
+    zz += L.h + (L.dz ?? 0);
+  }
+  return zz;
+}
+// a grid of repeated parts in painter's order (back to front): fn(i, j) draws the part at column i, row j
+function isoGrid(nx, ny, fn) {
+  for (let s = 0; s <= nx + ny - 2; s++) for (let i = Math.max(0, s - ny + 1); i <= Math.min(nx - 1, s); i++) fn(i, s - i);
+}
+
+// ---------------------------------------------------------------------
+//  faces: draw flat things on a plane. A face is fp(u, v) -> world point, with u to the right and v DOWN
+//  (so text reads correctly). faceOf(origin, a, b): origin = the face's top-left, a = right, b = down.
+// ---------------------------------------------------------------------
+const faceOf = (o, a, b) => (u, v) => [o[0] + a[0] * u + b[0] * v, o[1] + a[1] * u + b[1] * v, o[2] + a[2] * u + b[2] * v];
+// the front face of a slab returned by isoSlab, with v measured down from the top (b points up in the slab)
+const slabFace = (S, flipV = true) => (u, v) => S.at(u, flipV ? S.d - v : v, S.front);
+function facePath(fp, P2, closed = true) { polyPath(P2.map(([u, v]) => isoP(fp(u, v))), closed); }
+function faceRR(fp, x, y, w, h, r, o = {}) {   // a rounded rectangle on a face: { fill, stroke (false = none), w }
+  facePath(fp, r > 0.01 ? rrectPts(x, y, w, h, Math.min(r, w / 2, h / 2), o.seg ?? 5) : [[x, y], [x + w, y], [x + w, y + h], [x, y + h]], true);
+  if (o.fill) { ctx.fillStyle = o.fill; ctx.fill(); }
+  if (o.stroke !== false) { hair(o.stroke ?? PAL.inner, o.w ?? HAIR); ctx.stroke(); }
+}
+function faceEll(fp, u, v, rx, ry, o = {}) {
+  facePath(fp, ellipsePts(u, v, rx, ry, 0, o.n ?? 24), true);
+  if (o.fill) { ctx.fillStyle = o.fill; ctx.fill(); }
+  if (o.stroke) { hair(o.stroke, o.w ?? HAIR); ctx.stroke(); }
+}
+// a raised rounded slab on a face (a pill, a key, a button), t thick toward the viewer. o: isoSlab options
+function faceSlab(fp, x, y, w, h, t, o = {}) {
+  const p0 = fp(0, 0), a = vsub(fp(1, 0), p0), b = vsub(fp(0, 1), p0);
+  let nrm = vcross(a, b); const l = Math.hypot(...nrm) || 1; nrm = vsc(nrm, (vdot(nrm, ISO_VIEW) < 0 ? -1 : 1) / l);
+  return isoSlab(fp(x, y), a, b, nrm, w, h, t, { r: Math.min(w, h) / 2, seg: 4, ...o });
+}
+function faceLine(fp, P2, color = PAL.inner, w = HAIR) { facePath(fp, P2, false); hair(color, w); ctx.stroke(); }
+const facePts = (fp, P2) => P2.map(([u, v]) => isoP(fp(u, v)));   // projected outline (for bridges)
+// text set into a face: glyphs are skewed into the plane. size and (u, v) in face units. o: { font, weight, color, align, count }
+function isoText(fp, str, u, v, size, o = {}) {
+  const p0 = isoP(fp(0, 0)), pu = isoP(fp(1, 0)), pv = isoP(fp(0, 1));
+  ctx.save(); ctx.transform(pu[0] - p0[0], pu[1] - p0[1], pv[0] - p0[0], pv[1] - p0[1], p0[0], p0[1]);
+  ctx.font = `${o.weight ?? 400} ${size}px ${o.font ?? ISOMONO}`; ctx.fillStyle = o.color ?? PAL.text;
+  ctx.textAlign = o.align ?? 'left'; ctx.textBaseline = 'alphabetic'; ctx.globalAlpha = o.al ?? 1;
+  const w = ctx.measureText(str).width;
+  ctx.fillText(o.count != null ? str.slice(0, Math.max(0, o.count)) : str, u, v);
+  ctx.restore();
+  return w;
+}
+// the accent: one small dark dot (an LED, a status light) on a face. One per frame; it marks the focus.
+function accentDot(fp, u, v, r) { faceEll(fp, u, v, r, r, { fill: PAL.accent }); }
+// a small round lamp on a face: lit = edge grey, unlit = an outline (keeps the dark for the accent)
+function lamp(fp, u, v, r, lit) { faceEll(fp, u, v, r, r, { fill: lit ? PAL.edge : PAL.face, stroke: PAL.edge }); }
+
+// ---------------------------------------------------------------------
+//  springs: closed-form damped oscillation of time (no state, so any frame renders alone)
+//  spring(t, t0) goes 0 -> 1 with an overshoot; kick(t, t0) goes 0 -> +1 -> -... -> 0 (squash, sway).
+//  k = stiffness (higher = faster), damp = damping ratio (0.3 bouncy .. 0.9 calm; must stay < 1)
+// ---------------------------------------------------------------------
+function spring(t, t0, o = {}) {
+  if (t <= t0) return 0;
+  const w0 = Math.sqrt(o.k ?? 170), z = Math.min(0.98, o.damp ?? 0.45), wd = w0 * Math.sqrt(1 - z * z), s = t - t0;
+  return 1 - Math.exp(-z * w0 * s) * (Math.cos(wd * s) + (z * w0 / wd) * Math.sin(wd * s));
+}
+function kick(t, t0, o = {}) {
+  if (t <= t0) return 0;
+  const w0 = Math.sqrt(o.k ?? 260), z = Math.min(0.98, o.damp ?? 0.3), wd = w0 * Math.sqrt(1 - z * z), s = t - t0;
+  return Math.exp(-z * w0 * s) * Math.sin(wd * s);
+}
+const springTo = (t, t0, a, b, o) => lerp(a, b, spring(t, t0, o));
+const blinkOn = (t, period = 1.0, phase = 0) => mod(t + phase, period) < period / 2;   // on 1s: a lamp that toggles
+
+// ---------------------------------------------------------------------
+//  small props
+// ---------------------------------------------------------------------
+// a mug: cylinder, inner rim, handle (a rounded ring standing in the x-z plane), steam
+function isoMug(x, y, z, r = 30, h = 52, o = {}) {
+  isoCyl(x, y, z, r, h);
+  facePath(faceOf([x, y, z + h], [1, 0, 0], [0, 1, 0]), ellipsePts(0, 0, r * 0.8, r * 0.8, 0, 28), true);
+  hair(PAL.inner); ctx.stroke();
+  // the handle: a rounded ring standing face-on to the viewer, sticking out to the screen right
+  const hw = r * 1.0, hh = h * 0.62, dir = [0.7071, -0.7071, 0], c0 = vadd([x, y, z + h * 0.82], vsc(dir, r * 0.72));
+  const fp = faceOf(c0, dir, [0, 0, -1]);
+  facePath(fp, rrectPts(0, 0, hw, hh, hw * 0.5, 6), true);
+  const inner = rrectPts(hw * 0.02, hh * 0.22, hw * 0.66, hh * 0.56, hw * 0.26, 6).reverse().map(([u, v]) => isoP(fp(u, v)));
+  ctx.moveTo(inner[0][0], inner[0][1]); for (const p of inner) ctx.lineTo(p[0], p[1]); ctx.closePath();
+  ctx.fillStyle = PAL.face; ctx.fill('evenodd'); hair(PAL.edge); ctx.stroke();
+  if (o.steam !== false) for (let i = 0; i < 2; i++) {   // two faint wisps, smooth on 1s
+    const P = []; for (let k = 0; k <= 12; k++) { const q = k / 12; P.push([x - 8 + i * 16 + Math.sin(q * 5 + TT * 3 + i * 2) * 6 * q, y - 8 + i * 16, z + h + 12 + q * 70]); }
+    line3(P, PAL.inner);
+  }
+}
+// a potted plant: a pot (cylinder + rim) and leaves standing in vertical planes, swaying a little
+function isoPlant(x, y, z, s = 1, o = {}) {
+  isoCyl(x, y, z, 22 * s, 30 * s); isoCyl(x, y, z + 30 * s, 25 * s, 7 * s);
+  const top = z + 37 * s, sway = Math.sin(TT * TAU * 0.35 + (o.ph ?? 0)) * 0.08 + (o.bend ?? 0);
+  const leaves = [0.3, 1.5, 2.6, 3.7, 4.9].map((a, i) => ({ a: a + sway, L: (54 + (i % 3) * 14) * s, tilt: 0.35 + (i % 2) * 0.25 }));
+  leaves.sort((p, q) => vdot([Math.cos(p.a), Math.sin(p.a), 0], ISO_VIEW) - vdot([Math.cos(q.a), Math.sin(q.a), 0], ISO_VIEW));
+  for (const lf of leaves) {   // each leaf: a lens in the plane of its direction and up
+    const dir = [Math.cos(lf.a), Math.sin(lf.a), 0], up = [0, 0, 1];
+    const P = [], n = 16;
+    for (let k = 0; k <= n; k++) { const q = k / n; P.push([q, Math.sin(q * Math.PI) * 0.22]); }
+    for (let k = n; k >= 0; k--) { const q = k / n; P.push([q, -Math.sin(q * Math.PI) * 0.12]); }
+    const W3 = ([q, side]) => { const along = q * lf.L, rise = along * lf.tilt + along * along * 0.004 * s; return vadd(vadd([x, y, top], vsc(dir, along * 0.8)), vadd(vsc(up, rise + side * lf.L * 0.5), vsc([-dir[1], dir[0], 0], side * lf.L * 0.25))); };
+    polyPath(P.map((p) => isoP(W3(p))), true); ctx.fillStyle = PAL.face; ctx.fill(); hair(PAL.edge); ctx.stroke();
+    polyPath([0.08, 0.5, 0.85].map((q) => isoP(W3([q, 0.03]))), false); hair(PAL.inner); ctx.stroke();
+  }
+}
+// a cable: a smooth 3D curve through control points (Catmull-Rom), drawn as two hairlines with white between
+function isoCable(P3, o = {}) {
+  const S = [];
+  for (let i = 0; i < P3.length - 1; i++) {
+    const p0 = P3[Math.max(0, i - 1)], p1 = P3[i], p2 = P3[i + 1], p3 = P3[Math.min(P3.length - 1, i + 2)];
+    for (let k = 0; k < 10; k++) {
+      const t = k / 10, t2 = t * t, t3 = t2 * t;
+      S.push([0, 1, 2].map((c) => 0.5 * ((2 * p1[c]) + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2 + (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3)));
+    }
+  }
+  S.push(P3[P3.length - 1]);
+  const Q = S.map(isoP);
+  polyPath(Q, false); hair(PAL.edge, (o.w ?? 9) + HAIR * 2); ctx.stroke();
+  polyPath(Q, false); hair(PAL.face, o.w ?? 9); ctx.stroke();
+  return S;
+}
+
+// ---------------------------------------------------------------------
+//  the hero: a rounded cube-bot with two dark dot eyes that blink, an antenna, a spring bob and hop.
+//  (x, y, z) = the centre of its footprint on the surface it stands on; s = its size in world units.
+//  o: { key, hop: time of a hop, look: -1..1 gaze along its face, faceX: true = face on the +x side }
+// ---------------------------------------------------------------------
+function cubeBot(x, y, z, s, o = {}) {
+  const key = o.key ?? 'bot', t = TT;
+  let lift = Math.sin(t * TAU * 0.75 + key.length) * s * 0.02 + s * 0.02, sq = 0;
+  for (const hp of [].concat(o.hop ?? [])) {
+    const u = (t - hp) / 0.34;
+    if (u > 0 && u < 1) lift += 4 * u * (1 - u) * s * 0.6;
+    sq += kick(t, hp + 0.34, { k: 300, damp: 0.28 }) * 0.16 - kick(t, hp - 0.12, { k: 500, damp: 0.6 }) * (t < hp ? 0.1 : 0);
+  }
+  const hb = s * 0.84 * (1 - sq), wb = s * (1 + sq * 0.3);
+  if (lift > s * 0.08) {   // a contact ring on the surface while airborne (a line, never a shadow)
+    const k = clamp(1 - lift / (s * 0.8), 0.3, 1);
+    facePath(faceOf([x, y, z], [1, 0, 0], [0, 1, 0]), ellipsePts(0, 0, s * 0.5 * k, s * 0.5 * k, 0, 24), true); hair(PAL.inner); ctx.stroke();
+  }
+  const zb = z + lift;
+  const body = isoBox(x - wb / 2, y - wb / 2, zb, wb, wb, hb, { r: s * 0.24 });
+  // antenna: a stalk and a ball that sways after a hop
+  const sway = (o.hop != null ? [].concat(o.hop).reduce((a, hp) => a + kick(t, hp + 0.3, { k: 120, damp: 0.25 }), 0) : 0) * s * 0.18;
+  const base = [x, y, zb + hb], tip = [x + sway * 0.7, y + sway * 0.7, zb + hb + s * 0.34];
+  line3([base, tip], PAL.edge);
+  const tp = isoP(tip); ctx.beginPath(); ctx.arc(tp[0], tp[1], s * 0.07 * ISO.u, 0, TAU); ctx.fillStyle = PAL.face; ctx.fill(); hair(PAL.edge); ctx.stroke();
+  // face on the +y side (lower left) by default
+  const fx = o.faceX, fp = fx ? faceOf([x + wb / 2, y - wb / 2, zb + hb], [0, 1, 0], [0, 0, -1]) : faceOf([x - wb / 2, y + wb / 2, zb + hb], [1, 0, 0], [0, 0, -1]);
+  const blink = mod(F + key.length * 13, 62) < 3 || (o.hop != null && [].concat(o.hop).some((hp) => t > hp + 0.3 && t < hp + 0.42));
+  const look = (o.look ?? 0) * s * 0.06, ey = hb * 0.46;
+  for (const ex of [0.34, 0.66]) faceEll(fp, ex * wb + look, ey, s * 0.062, blink ? s * 0.012 : s * 0.085, { fill: PAL.accent, n: 18 });
+  faceLine(fp, [[wb * 0.4 + look, hb * 0.72], [wb * 0.6 + look, hb * 0.72]], PAL.inner);   // a mouth line, light
+  // two vent lines on the other side face
+  const sp = fx ? faceOf([x - wb / 2, y + wb / 2, zb + hb], [1, 0, 0], [0, 0, -1]) : faceOf([x + wb / 2, y - wb / 2, zb + hb], [0, 1, 0], [0, 0, -1]);
+  for (const v of [0.42, 0.56]) faceLine(sp, [[wb * 0.3, hb * v], [wb * 0.7, hb * v]], PAL.inner);
+  SPARK_AT = toScreen(...isoP([x, y, zb + hb * 0.5]));
+  return { top: zb + hb, body };
+}
+
+// ---------------------------------------------------------------------
+//  captions and tags (DEFER: drawn after the camera, at screen size)
+// ---------------------------------------------------------------------
+function isoCaptionNow(str, y, o = {}) {
+  const a = spring(TT, E0 + (o.at ?? 0.45), { k: 120, damp: 0.8 }), sz = o.size ?? 46;
+  if (a <= 0.001) return;
+  ctx.save(); ctx.globalAlpha = clamp(a);
+  ctx.font = `400 ${sz}px ${SANS}`; ctx.fillStyle = PAL.text; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.fillText(str, CX, y + (1 - a) * 18);
+  const w = ctx.measureText(str).width;
+  polyPath([[CX - 22, y - sz * 1.25], [CX + 22, y - sz * 1.25]], false); hair(PAL.edge); ctx.stroke();   // a short rule above
+  ctx.restore();
+  return w;
+}
+function isoTagNow(num, label) {
+  const a = clamp(spring(TT, E0 + 0.15, { k: 140, damp: 0.85 }));
+  if (a <= 0.001) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.font = `400 30px ${ISOMONO}`; ctx.fillStyle = PAL.textD; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  ctx.fillText(num, 70, 318); const w = ctx.measureText(num).width;
+  polyPath([[70 + w + 16, 308], [70 + w + 16 + 60 * a, 308]], false); hair(PAL.edge); ctx.stroke();
+  ctx.fillStyle = PAL.text; ctx.fillText(label, 70 + w + 92, 318);
+  ctx.restore();
+}
+const isoCaption = (str, o = {}) => { const f = () => isoCaptionNow(str, o.y ?? 1460, o); if (DEFER) DEFER.push(f); else f(); };
+const isoTag = (num, label) => { const f = () => isoTagNow(num, label); if (DEFER) DEFER.push(f); else f(); };
+
+// =====================================================================
+//  STYLE — the renderer's hooks (see the skill's styles/README.md)
+// =====================================================================
+const colLum = (c) => { const m = String(c).match(/\d+/g); const v = c[0] === '#' ? [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)) : m.slice(0, 3).map(Number); return (0.299 * v[0] + 0.587 * v[1] + 0.114 * v[2]) / 255; };
+const thickDrop = (P, t = 10) => P.map(([x, y]) => [x, y + t]);   // a slab's thickness seen from 30 deg above
+const STYLE = {
+  name: 'isometric',
+  paper: PAL.paper,
+  backdrop(c) { fillAll(c); },
+  window(P, key, src) {   // src seen through outline P, drawn as a slab: a light thickness line under a hairline rim
+    polyPath(thickDrop(P), true); hair(PAL.inner); ctx.stroke();
+    ctx.save(); polyPath(P, true); ctx.clip(); ctx.drawImage(src, 0, 0); ctx.restore();
+    polyPath(P, true); hair(PAL.edge); ctx.stroke();
+  },
+  blob(P, c, key) {   // the morphing shape: a hairline slab; the fill follows the stroke from accent-dark to face-white
+    const la = colLum(PAL.accent), le = colLum(PAL.edge), u = clamp((colLum(c) - la) / (le - la || 1));
+    polyPath(thickDrop(P), true); ctx.fillStyle = PAL.face; ctx.fill(); hair(PAL.inner); ctx.stroke();
+    polyPath(P, true); ctx.fillStyle = mixHex(PAL.accent, PAL.face, clamp(u * 2.5)); ctx.fill();
+    hair(c); ctx.stroke();
+  },
+  hero(x, y, r, o = {}) { const keep = ISO; setIso({ ox: x, oy: y, u: r / 60 }); cubeBot(0, 0, -0.42 * 60, 60, { key: o.key }); ISO = keep; },
+  heroColor: PAL.edge,
+  heroPts(x, y, r, n = 96) {   // the cube's silhouette, for hero-to-hero bridges
+    const keep = ISO; setIso({ ox: x, oy: y, u: r / 60 }); const s = 60, z0 = -0.42 * s;
+    const P = [];
+    for (const [px, py] of rrectPts(-s / 2, -s / 2, s, s, s * 0.24, 4)) { P.push(iso(px, py, z0)); P.push(iso(px, py, z0 + s * 0.84)); }
+    ISO = keep; return hull2(P);
+  },
+  post() {},
+  ones: true,
+};
+// =====================================================================
+//  CENAS — agentes em 2027 (DESIGN.md manda). LOOK do AN-07 (traço fino, faces brancas, 1 acento);
+//  MUNDO próprio: a Torre 2027, um andar por fala, de elevador; o CTA é a torre à noite.
+//  Protagonista: AG, agente-cápsula com visor e crachá (não é o cubo-robô do kit).
+// =====================================================================
+const aos = (i, p, n = 0) => VW(i, p, n);
+const cai = (t0, h = 220, k = 160, damp = 0.6) => (1 - spring(TT, t0, { k, damp })) * h;
+const ent = (t0, d = 0.45) => EZ.o2(clamp((TT - t0) / d));          // 0→1 suave
+const sobe = (t0) => 860 * Math.pow(1 - clamp((TT - t0) / 0.42), 3);  // o andar chega de baixo (elevador)
+
+// ---- luz: paletas do próprio kit (dia/noite) + duas intermediárias do mesmo traço
+const PALS = {
+  dia: { paper: '#ffffff', face: '#ffffff', edge: '#a4a4ac', inner: '#e0e0e4', accent: '#232327', text: '#5c5c64', textD: '#9a9aa2' },
+  lembranca: { paper: '#ececee', face: '#f5f5f6', edge: '#9a9aa2', inner: '#d4d4d9', accent: '#232327', text: '#54545c', textD: '#8a8a92' },
+  penumbra: { paper: '#2a2a30', face: '#2a2a30', edge: '#a6a6b2', inner: '#46464f', accent: '#f4f4f6', text: '#cacad2', textD: '#8a8a94' },
+  noite: { paper: '#101014', face: '#101014', edge: '#8e8e9a', inner: '#34343c', accent: '#f4f4f6', text: '#b4b4be', textD: '#6a6a74' },
+};
+const hx = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mixH = (a, b, u) => '#' + hx(a).map((v, i) => Math.round(lerp(v, hx(b)[i], clamp(u))).toString(16).padStart(2, '0')).join('');
+function luz(a, b = a, u = 0) {
+  for (const k in PALS[a]) PAL[k] = mixH(PALS[a][k], PALS[b][k], u);
+  STYLE.paper = PAL.paper;
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H); ctx.restore();
+}
+const LUZ_CLARA = '#f4f4f6';
+
+// ---- faces
+const frente = (x, y, z) => faceOf([x, y, z], [1, 0, 0], [0, 0, -1]);   // face para +y (baixo-esquerda)
+const ladoL = (x, y, z) => faceOf([x, y, z], [0, -1, 0], [0, 0, -1]);   // face para +x, lida da frente para o fundo
+const topo = (x, y, z) => faceOf([x, y, z], [1, 0, 0], [0, 1, 0]);
+function circ(p, r, o = {}) { ctx.beginPath(); ctx.arc(p[0], p[1], r, 0, TAU); if (o.fill !== false) { ctx.fillStyle = o.fill ?? PAL.face; ctx.fill(); } if (o.stroke !== false) { hair(o.stroke ?? PAL.edge); ctx.stroke(); } }
+function poli(P, o = {}) { polyPath(P, o.closed !== false); if (o.fill) { ctx.fillStyle = o.fill; ctx.fill(); } if (o.stroke !== false) { hair(o.stroke ?? PAL.edge); ctx.stroke(); } }
+
+// ---- AG, o agente: cápsula + cabeça com visor + antena + crachá
+function ag(x, y, z, s = 1, o = {}) {
+  let lift = (Math.sin(TT * 4.2 + (o.fase ?? 0)) * 0.5 + 0.5) * 2 * s;
+  for (const hp of [].concat(o.hop ?? [])) { const u = (TT - hp) / 0.42; if (u > 0 && u < 1) lift += 4 * u * (1 - u) * 36 * s; }
+  const zb = z + lift;
+  ctx.save(); ctx.globalAlpha *= o.al ?? 1;
+  if (lift > 8 * s) faceEll(topo(x, y, z), 0, 0, 14 * s, 14 * s, { stroke: PAL.inner });
+  isoCyl(x, y, zb, 15 * s, 26 * s);
+  const cb = isoP([x + 10.6 * s, y + 10.6 * s, zb + 17 * s]), U = ISO.u * s;
+  ctx.beginPath(); ctx.rect(cb[0] - 6 * U, cb[1] - 4.5 * U, 12 * U, 9 * U); ctx.fillStyle = PAL.face; ctx.fill(); hair(PAL.edge); ctx.stroke();   // crachá
+  polyPath([[cb[0] - 3.5 * U, cb[1] - 0.5 * U], [cb[0] + 3.5 * U, cb[1] - 0.5 * U]], false); hair(PAL.inner); ctx.stroke();
+  const c = isoP([x, y, zb + 26 * s + 14 * s]), R = 15 * U;
+  const top = isoP([x, y, zb + 26 * s + 29 * s]), sway = Math.sin(TT * 3 + (o.fase ?? 0)) * 2 * U;
+  polyPath([top, [top[0] + sway, top[1] - 11 * U]], false); hair(PAL.edge); ctx.stroke(); circ([top[0] + sway, top[1] - 12 * U], 2.6 * U);
+  circ(c, R);
+  if (o.fone) { ctx.beginPath(); ctx.arc(c[0], c[1], R * 1.16, Math.PI * 1.08, Math.PI * 1.92); hair(PAL.edge); ctx.stroke(); circ([c[0] - R * 1.08, c[1] + 2 * U], 3.4 * U); polyPath([[c[0] - R * 1.08, c[1] + 4 * U], [c[0] - R * 0.5, c[1] + R * 0.95]], false); hair(PAL.edge); ctx.stroke(); }
+  const vx = c[0] - 2.5 * U, vy = c[1] + 1.5 * U;
+  poli(rrectPts(vx - 10.5 * U, vy - 5 * U, 21 * U, 10 * U, 4.5 * U, 4), { fill: PAL.face });
+  const pis = mod(TT + (o.fase ?? 0) * 0.37, 3.3) < 0.1, ec = o.heroi ? PAL.accent : PAL.edge;
+  for (const ex of [-4.5, 4.5]) { if (pis) { polyPath([[vx + ex * U - 2 * U, vy], [vx + ex * U + 2 * U, vy]], false); hair(ec); ctx.stroke(); } else circ([vx + ex * U, vy], 2.1 * U, { fill: ec, stroke: false }); }
+  if (o.braco) {   // 'oi' (acena) ou 'cont' (continência)
+    const sh = isoP([x + 11 * s, y - 6 * s, zb + 22 * s]);
+    const a = o.braco === 'oi' ? -1.2 + Math.sin(TT * 10) * 0.45 : -2.2;
+    const hand = [sh[0] + Math.cos(a) * 22 * U, sh[1] + Math.sin(a) * 22 * U];
+    polyPath([sh, hand], false); hair(PAL.edge); ctx.stroke(); circ(hand, 3 * U);
+  }
+  ctx.restore();
+  return { cabeca: c, R, zTop: zb + 55 * s };
+}
+// pessoa: pino com cabeça (sem visor, sem antena)
+function pessoa(x, y, z, s = 1, o = {}) {
+  ctx.save(); ctx.globalAlpha *= o.al ?? 1;
+  isoCyl(x, y, z, 12 * s, 30 * s);
+  const p = isoP([x, y, z + 30 * s + 13 * s]); circ(p, 12 * s * ISO.u);
+  if (o.fone) { ctx.beginPath(); ctx.arc(p[0], p[1], 14 * s * ISO.u, Math.PI * 1.1, Math.PI * 1.9); hair(PAL.edge); ctx.stroke(); }
+  ctx.restore();
+}
+function cadeira(x, y, z, o = {}) { isoBox(x, y, z, 34, 34, 18, { r: 6 }); isoPanelY(x, y - 4, z + 18, 34, o.alto ?? 30, 4, { r: 4 }); }
+
+// ---- sala em corte (casa de bonecas) + elevador na parede da esquerda
+function sala(o) {
+  const { w, d, h } = o;
+  setIso({ ox: CX + (o.dx ?? 0), oy: o.oy + sobe(o.t0), u: o.u });
+  isoBox(-w / 2 - 12, -d / 2 - 12, -14, w + 12, d + 12, 14, { r: 4 });
+  if (o.esq !== false) isoPanelX(-w / 2 - 12, -d / 2 - 12, 0, d + 12, h, 12);
+  if (o.fundo !== false) isoPanelY(-w / 2, -d / 2 - 12, 0, w, h, 12);
+}
+// porta de elevador: centro y=yc na parede x=-w/2; abre em ta, fecha até tf. Mostrador com o andar.
+function elevador(w, yc, n, ta, tf, o = {}) {
+  const f = ladoL(-w / 2, yc + 45, 140);
+  const a = clamp(ent(ta, 0.35) - ent(tf - 0.45, 0.35));
+  faceRR(f, -6, -6, 102, 146, 4, { fill: PAL.face, stroke: PAL.edge });
+  faceRR(f, 0, 0, 90, 140, 2, { fill: o.luz ? LUZ_CLARA : PAL.inner, stroke: PAL.edge });
+  const lw = 45 * (1 - a);
+  if (lw > 0.5) { faceRR(f, 0, 0, lw, 140, 0, { fill: PAL.face, stroke: PAL.edge }); faceRR(f, 90 - lw, 0, lw, 140, 0, { fill: PAL.face, stroke: PAL.edge }); }
+  faceRR(f, 25, -36, 40, 22, 4, { fill: PAL.face, stroke: PAL.edge });
+  const nn = TT > tf - 0.3 && o.prox ? n + 1 : n;
+  isoText(f, '▲' + nn, 45, -19, 15, { align: 'center', font: SANS, weight: 600, color: PAL.text });
+  return [-w / 2 + 40, yc];
+}
+// AG sai do elevador (pula até o alvo)
+function chegada(de, para, t0, d = 0.6) { const u = ent(t0, d); return [lerp(de[0], para[0], u), lerp(de[1], para[1], u)]; }
+
+// ---- textos de tela (depois da câmera, tamanho de tela)
+function texto(str, y, tam, at, o = {}) {
+  DEFER.push(() => {
+    if (TT < at) return; const a = clamp(spring(TT, at, { k: 120, damp: 0.8 })); if (a <= 0.001) return;
+    ctx.save(); ctx.globalAlpha = a; let t = tam; ctx.font = `${o.peso ?? 400} ${t}px ${SANS}`;
+    const w = ctx.measureText(str).width, max = o.max ?? 860; if (w > max) { t = tam * max / w; ctx.font = `${o.peso ?? 400} ${t}px ${SANS}`; }
+    ctx.fillStyle = o.cor ?? PAL.text; ctx.textAlign = o.al ?? 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText(str, o.x ?? CX, y + (1 - a) * 18); ctx.restore();
+  });
+}
+const numero = (fmt, alvo, y, tam, at, o = {}) => texto(fmt(alvo * (1 - Math.pow(1 - clamp((TT - at) / 0.9), 3))), y, tam, at, { peso: 700, cor: PAL.accent, ...o });
+const fonte = (str, y, at) => texto('Fonte: ' + str, y, 26, at, { cor: PAL.textD });
+function andar(n) { DEFER.push(() => { ctx.save(); ctx.font = `600 24px ${SANS}`; ctx.fillStyle = PAL.textD; ctx.textAlign = 'left'; ctx.fillText(`TORRE 2027 · ${n}º ANDAR`, 70, 282); ctx.restore(); }); }
+// legenda da voz: grupos de até 4 palavras, a palavra falada no acento
+const GRUPOS = []; VOICE.lines.forEach((l) => { let g = []; l.words.forEach((w, n) => { g.push(w); if (g.length >= 4 || /[.,:?!]$/.test(w.w) || n === l.words.length - 1) { GRUPOS.push(g); g = []; } }); });
+function legenda() {
+  DEFER.push(() => {
+    const n = GRUPOS.findIndex((g, j) => TT >= g[0].t0 - 0.05 && TT < (GRUPOS[j + 1]?.[0].t0 ?? DURATION) - 0.05); if (n < 0) return;
+    const g = GRUPOS[n]; ctx.save(); let tam = 48; ctx.font = `500 ${tam}px ${SANS}`;
+    const sep = ctx.measureText(' ').width; let larg = g.reduce((a, w) => a + ctx.measureText(w.w).width, 0) + sep * (g.length - 1);
+    if (larg > 860) { tam *= 860 / larg; ctx.font = `500 ${tam}px ${SANS}`; larg = 860; }
+    let x = CX - larg / 2; const y = 1500; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    for (const w of g) { const on = TT >= w.t0 - 0.03 && TT < w.t1 + 0.08; ctx.fillStyle = on ? PAL.accent : PAL.textD; ctx.fillText(w.w, x, y); x += ctx.measureText(w.w).width + sep; }
+    ctx.restore();
+  });
+}
+
+// =====================================================================
+// 1 · TÉRREO, RH: a fila de contratação é de caixas com agentes; as férias vão para o lixo
+// =====================================================================
+function cena0() {
+  const i = 0, t0 = T0[i], tG = aos(i, 'gente'), tV = aos(i, 'vai', 1), tA = aos(i, 'agentes'), tE = aos(i, 'eles'), tF = aos(i, 'ferias'), fim = TF(i);
+  luz('dia');
+  const w = 520, d = 400, h = 230;
+  sala({ w, d, h, u: 0.92, oy: 1100, t0 });
+  const fb = (x) => frente(x, -d / 2, 210);
+  for (const x of [-230, -160, 180]) { faceRR(fb(x), 0, 0, 48, 74, 4, { fill: PAL.face, stroke: PAL.edge }); faceLine(fb(x), [[24, 0], [24, 74]]); faceLine(fb(x), [[0, 37], [48, 37]]); }
+  const tSu = aos(i, 'sua'), tNa = aos(i, 'nao'), tCt = aos(i, 'contratar');
+  if (TT > tSu) { const z = 110 + cai(tSu, 160, 170, 0.5); isoPanelY(-60, -d / 2, z, 180, 86, 8, { r: 8 }); isoText(frente(-60, -d / 2 + 8, z + 86), '2027', 90, 68, 60, { align: 'center', font: SANS, weight: 300, color: PAL.text }); }
+  const elv = elevador(w, 40, 1, fim - 1.0, fim, { prox: true });
+  // balcão do RH + placa CONTRATA-SE (balança em "gente")
+  if (TT > tNa) { const zb = cai(tNa, 180, 170, 0.55); isoBox(-40, -120, zb, 230, 56, 66, { r: 6 }); isoText(frente(-40, -64, zb + 66), 'RH', 115, 44, 30, { align: 'center', font: SANS, weight: 600, color: PAL.text }); }
+  const bal = kick(TT, tG, { k: 120, damp: 0.25 }) * 14;
+  if (TT > tNa + 0.3) line3([[70, -92, 66], [70 + bal, -92, 130]]);
+  if (TT > tNa + 0.3) isoPanelY(10 + bal, -94, 130, 150, 40, 6, { r: 6 }); if (TT > tNa + 0.3) isoText(frente(10 + bal, -88, 170), 'CONTRATA-SE', 75, 27, 19, { align: 'center', font: SANS, weight: 600, color: PAL.text });
+  // a fila: 3 pessoas que saem em "Vai", 3 caixas AGENTE que caem em "agentes"
+  const Q = [[60, -10], [60, 70], [60, 150]];
+  Q.forEach(([x, y], j) => {
+    if (TT > tCt + j * 0.12 && TT < tV + 1.2) { const sai = ent(tV + j * 0.1, 0.8); pessoa(x + sai * 260, y, cai(tCt + j * 0.12, 200), 1, { al: 1 - clamp((sai - 0.6) / 0.4) }); }
+    const tc = tA + 0.1 + j * 0.15, to = tA + 0.75 + j * 0.12;
+    if (TT > tc) {
+      const z = cai(tc, 300, 170, 0.55), hb = lerp(50, 7, ent(to, 0.22));
+      isoBox(x - 28, y - 28, z, 56, 56, hb, { r: 3 });
+      if (hb > 30) { isoText(frente(x - 28, y + 28, z + hb), 'AGENTE', 28, 30, 12, { align: 'center', font: SANS, weight: 700, color: PAL.text }); faceLine(topo(x - 28, y - 28, z + hb), [[28, 0], [28, 56]], PAL.edge); }
+      if (TT > to && j > 0) ag(x, y, z + hb, 0.9, { hop: to, fase: j });
+    }
+  });
+  // o AG da 1ª caixa é o protagonista: vai até o elevador no fim
+  const to0 = tA + 0.75;
+  if (TT > to0) {
+    const u = ent(fim - 1.0, 0.55), x = lerp(Q[0][0], elv[0], u), y = lerp(Q[0][1], elv[1], u), al = 1 - ent(fim - 0.4, 0.25);
+    ag(x, y, lerp(7, 0, u), 0.9, { hop: [to0, fim - 1.0], heroi: true, al });
+  }
+  // lixeira + cadeira de praia com guarda-sol (as férias) caindo dentro
+  const lx = 200, ly = 150;
+  isoCyl(lx, ly, 0, 32, 64); faceEll(topo(lx, ly, 64), 0, 0, 26, 26, { stroke: PAL.inner });
+  if (TT > tE) {
+    const z = 64 + (TT < tF - 0.1 ? 260 + Math.sin(TT * 3) * 6 : cai(tF - 0.1, 260, 140, 0.5)), inc = TT > tF ? 0.35 : 0;
+    const pc = (dx, dy, dz) => [lx + dx + dz * inc, ly + dy, z + dz];
+    line3([pc(-24, -8, 0), pc(4, -8, 34), pc(22, -8, 10)]); line3([pc(-24, 10, 0), pc(4, 10, 34), pc(22, 10, 10)]);
+    poli([pc(-24, -8, 2), pc(4, -8, 34), pc(4, 10, 34), pc(-24, 10, 2)].map(isoP), { fill: PAL.face });
+    line3([pc(10, 0, 0), pc(10, 0, 92)]);
+    const cone = []; for (let k = 0; k <= 12; k++) { const a = k / 12 * TAU; cone.push(pc(10 + Math.cos(a) * 42, Math.sin(a) * 42, 76)); }
+    const ap = pc(10, 0, 98), P = cone.map(isoP);
+    poli(hull2(P.concat([isoP(ap)])), { fill: PAL.face }); for (let k = 0; k < 12; k += 2) line3([ap, cone[k]], PAL.edge);
+  }
+  texto('em 2027, sua concorrência vai contratar', 370, 40, t0 + 0.3);
+  texto('AGENTES', 478, 108, tA, { peso: 700, cor: PAL.accent });
+  texto('e eles não tiram férias', 548, 42, tE);
+  andar(1); legenda();
+}
+
+// =====================================================================
+// 2 · 2º ANDAR, LEMBRANÇA DE 2026: maquete do Brasil, 14 de 25 sedes ganham antena (56%)
+// =====================================================================
+const BR = [[-0.95, -0.35], [-0.75, -0.55], [-0.45, -0.6], [-0.2, -0.78], [0.05, -0.85], [0.25, -0.7], [0.45, -0.55], [0.75, -0.45], [0.97, -0.28], [0.9, -0.05], [0.7, 0.2], [0.55, 0.45], [0.35, 0.6], [0.2, 0.78], [0.05, 0.97], [-0.12, 0.85], [-0.06, 0.65], [-0.25, 0.45], [-0.42, 0.3], [-0.58, 0.1], [-0.8, 0.02], [-1, -0.15]].map(([a, b]) => [a * 250, b * 240]);
+const dentro = (P, x, y) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [xi, yi] = P[i], [xj, yj] = P[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+const SEDES = (() => { const r = RNG(77).f, C = []; for (let x = -220; x <= 220; x += 58) for (let y = -200; y <= 220; y += 58) { const jx = x + (r() - 0.5) * 18, jy = y + (r() - 0.5) * 18; if (dentro(BR, jx, jy) && dentro(BR, jx + 14, jy + 14) && dentro(BR, jx - 14, jy - 14)) C.push([jx, jy, 26 + r() * 54]); } C.sort((a, b) => r() - 0.5); const S = C.slice(0, 25); const ant = S.map((_, k) => k).sort(() => r() - 0.5).slice(0, 14); S.forEach((s, k) => { s[3] = ant.indexOf(k); }); return S.sort((a, b) => a[0] + a[1] - b[0] - b[1]); })();
+function cena1() {
+  const i = 1, t0 = T0[i], tV = aos(i, 'volta'), tI = aos(i, 'idc'), tC = aos(i, 'cinquenta'), tCe = aos(i, 'cento'), fim = TF(i);
+  luz('lembranca');
+  setIso({ ox: CX + 10, oy: 1060 + sobe(t0), u: 0.84 });
+  isoBox(-300, -280, -40, 590, 560, 40, { r: 22 });
+  // calendário de mesa (no canto do fundo): 2027 desfolha para 2026
+  const cx = 150, cy = -250;
+  isoPanelY(cx, cy, 0, 110, 86, 10, { r: 6 });
+  const fc = frente(cx, cy + 10, 86); faceLine(fc, [[14, 8], [96, 8]], PAL.edge);
+  isoText(fc, TT < tV + 0.15 ? '2027' : '2026', 55, 62, 40, { align: 'center', font: SANS, weight: 600, color: PAL.text });
+  // maquete do Brasil
+  const zM = 14 * ent(tI - 0.3, 0.4);
+  if (TT > tI - 0.3) {
+    poli(BR.map(([x, y]) => iso(x, y, 0)), { fill: PAL.face, stroke: PAL.inner });
+    poli(BR.map(([x, y]) => iso(x, y, zM)), { fill: PAL.face, stroke: PAL.edge });
+    isoText(topo(-250, -240, zM), 'BRASIL', 60, 330, 30, { font: SANS, weight: 600, color: PAL.textD });
+    SEDES.forEach(([x, y, h, ka], k) => {
+      const tk = tI + 0.05 + k * 0.025; if (TT < tk) return;
+      const z = zM + cai(tk, 120, 200, 0.6);
+      isoBox(x - 12, y - 12, z, 24, 24, h, { r: 2 });
+      if (ka >= 0) {
+        const ta = tC + ka * ((aos(i, 'agentes') + 0.2 - tC) / 13);
+        if (TT > ta) { const g = ent(ta, 0.2); line3([[x, y, z + h], [x, y, z + h + 24 * g]]); const p = isoP([x, y, z + h + 26 * g]); circ(p, 3.2, { fill: ka === 13 || (TT < ta + 0.4) ? PAL.accent : PAL.edge, stroke: PAL.edge }); }
+      }
+    });
+  }
+  // AG na beira da mesa; a folha de 2027 voa do calendário e cai na cabeça dele
+  const a = ag(-215, 215, 0, 1.45, { heroi: true, hop: t0 + 0.2 });
+  if (TT > tV + 0.15) {
+    const p0 = isoP([cx + 55, cy + 10, 60]), p1 = [a.cabeca[0], a.cabeca[1] - a.R * 0.9], u = ent(tV + 0.15, 1.1);
+    const px = lerp(p0[0], p1[0], u), py = lerp(p0[1], p1[1], u) - Math.sin(u * Math.PI) * 220, rot = (1 - u) * 5 + u * 0.3;
+    ctx.save(); ctx.translate(px, py); ctx.rotate(rot); poli(rrectPts(-34, -24, 68, 48, 3, 2), { fill: PAL.face });
+    ctx.font = `600 22px ${SANS}`; ctx.fillStyle = PAL.text; ctx.textAlign = 'center'; ctx.fillText('2027', 0, 9); ctx.restore();
+  }
+  texto('◀◀ 2026', 370, 46, tV, { peso: 600 });
+  numero((v) => Math.round(v) + '%', 56, 480, 112, tC);
+  texto('das grandes empresas no Brasil', 548, 36, aos(i, 'grandes'));
+  texto('já usavam agentes de IA', 590, 36, aos(i, 'usavam'));
+  fonte('IDC para Microsoft · jun/2026', 636, tI);
+  andar(2); legenda();
+}
+
+// =====================================================================
+// 3 · 3º ANDAR, MEDVI: cofrinho → torre de moedas que racha a viga; cadeiras vazias com teia
+// =====================================================================
+function cena2() {
+  const i = 2, t0 = T0[i], tM = aos(i, 'medvi'), tV = aos(i, 'vinte'), tQ = aos(i, 'quatrocentos'), tS = aos(i, 'sem'), fim = TF(i);
+  luz('dia');
+  const w = 420, d = 340, h = 230;
+  sala({ w, d, h, u: 0.95, oy: 1110, t0 });
+  // janela com sol: raios finos no chão
+  const fj = frente(40, -d / 2, 200); faceRR(fj, 0, 0, 110, 90, 4, { fill: PAL.face, stroke: PAL.edge }); faceLine(fj, [[55, 0], [55, 90]]);
+  for (const k of [0, 1, 2]) { const x0 = 44 + k * 36; poli([iso(x0, -d / 2, 0), iso(x0 + 24, -d / 2, 0), iso(x0 + 84, 60, 0), iso(x0 + 60, 60, 0)], { stroke: PAL.inner }); }
+  const elv = elevador(w, 60, 3, t0 + 0.15, fim + 9);
+  // cabideiro de crachás sem dono
+  line3([[160, -120, 0], [160, -120, 150]]); for (const s of [-1, 1]) line3([[160, -120, 140], [160 + s * 20, -120, 150]]);
+  [[-14, 0], [0, 1], [14, 2]].forEach(([dx, k]) => { const sw = Math.sin(TT * 2 + k) * 3, p = isoP([160 + dx, -120, 128]); polyPath([p, [p[0] + sw, p[1] + 22]], false); hair(PAL.inner); ctx.stroke(); poli(rrectPts(p[0] + sw - 8, p[1] + 22, 16, 12, 2, 2), { fill: PAL.face }); });
+  // torre de moedas + viga do teto
+  const tx = -40, ty = -80, nC = Math.round(lerp(2, 32, ent(tQ + 0.25, 1.3))), zTop = nC * 8.2;
+  const desenhaTorre = (z0, z1) => { for (let k = 0; k < nC; k++) { const z = k * 8.2; if (z >= z0 && z < z1) isoCyl(tx, ty, z, 26, 7); } };
+  if (TT > t0 + 0.4) desenhaTorre(0, h);
+  const racha = zTop > h - 10, ab = racha ? ent(tQ + 1.05, 0.3) : 0;
+  isoBox(-w / 2, ty - 12, h, (w / 2 + tx - 30) + 0, 24, 16, { r: 2 });
+  isoBox(tx + 30 + 0, ty - 12, h + ab * 10, w / 2 - tx - 30, 24, 16, { r: 2 });
+  if (racha) { const p = isoP([tx, ty, h + 16]); for (const a of [-2.4, -1.9, -1.2, -0.7]) { polyPath([p, [p[0] + Math.cos(a) * 40 * ab, p[1] + Math.sin(a) * 26 * ab]], false); hair(PAL.edge); ctx.stroke(); } }
+  if (TT > t0 + 0.4) desenhaTorre(h, 1e9);
+  // mesa com o cofrinho
+  isoBox(-170, 0, 0, 130, 70, 46, { r: 6 });
+  if (TT > tV - 0.1) {
+    const z = 46 + cai(tV - 0.1, 220, 170, 0.5), p = isoP([-105, 35, z + 24]);
+    circ([p[0] + 6, p[1] + 2], 0); poli(ellipsePts(p[0], p[1], 34, 24, 0, 28), { fill: PAL.face });
+    poli(ellipsePts(p[0] - 33, p[1] + 2, 7, 9, 0, 16), { fill: PAL.face }); circ([p[0] - 35, p[1]], 1.4, { fill: PAL.edge, stroke: false }); circ([p[0] - 31, p[1] + 4], 1.4, { fill: PAL.edge, stroke: false });
+    poli([[p[0] - 18, p[1] - 19], [p[0] - 10, p[1] - 32], [p[0] - 5, p[1] - 21]], { fill: PAL.face });
+    for (const lx of [-18, -6, 10, 22]) { polyPath([[p[0] + lx, p[1] + 20], [p[0] + lx, p[1] + 30]], false); hair(PAL.edge); ctx.stroke(); }
+    polyPath([[p[0] - 6, p[1] - 23], [p[0] + 10, p[1] - 23]], false); hair(PAL.accent, 3); ctx.stroke();
+    ctx.beginPath(); ctx.arc(p[0] + 38, p[1] - 4, 5, 0, Math.PI * 1.5); hair(PAL.edge); ctx.stroke();
+    // moedas voando do cofrinho para a torre
+    for (let k = 0; k < 6; k++) { const tk = tQ + k * 0.14, u = clamp((TT - tk) / 0.5); if (u <= 0 || u >= 1) continue; const q = isoP([tx, ty, 10]); poli(ellipsePts(lerp(p[0], q[0], u), lerp(p[1] - 22, q[1], u) - Math.sin(u * Math.PI) * 90, 9, 5, 0, 14), { fill: PAL.face }); }
+  }
+  // 4 cadeiras vazias em volta da mesa redonda (teia em "sem")
+  const mx = 110, my = 80;
+  const CAD = [[mx - 17, my - 92], [mx - 92, my - 17], [mx + 58, my - 17], [mx - 17, my + 58]];
+  CAD.slice(0, 2).forEach(([x, y]) => cadeira(x, y, 0));
+  isoCyl(mx, my, 0, 10, 44); isoCyl(mx, my, 44, 44, 6);
+  CAD.slice(2).forEach(([x, y]) => cadeira(x, y, 0));
+  if (TT > tS) CAD.forEach(([x, y], k) => { const g = ent(tS + k * 0.1, 0.35), p = isoP([x, y - 4, 48]); for (const a of [0.2, 0.7, 1.2]) { polyPath([p, [p[0] + Math.cos(a) * 22 * g, p[1] + Math.sin(a) * 22 * g]], false); hair(PAL.inner); ctx.stroke(); } for (const r of [9, 16]) { ctx.beginPath(); ctx.arc(p[0], p[1], r * g, 0.2, 1.2); hair(PAL.inner); ctx.stroke(); } });
+  const pos = chegada(elv, [-40, 110], t0 + 0.5);
+  ag(pos[0], pos[1], 0, 1, { heroi: true, hop: [t0 + 0.5, tS + 0.1] });
+  texto('MEDVI', 360, 64, tM, { peso: 700 });
+  texto('abriu com US$ 20 mil', 418, 40, tV);
+  numero((v) => 'US$ ' + Math.round(v) + ' mi', 401, 522, 100, tQ);
+  texto('em vendas, quase sem funcionários', 578, 34, aos(i, 'quase'));
+  fonte('The New York Times · abr/2026', 618, tQ + 0.6);
+  andar(3); legenda();
+}
+
+// =====================================================================
+// 4 · 4º ANDAR, CENTRAL DE ATENDIMENTO: 4 de 9 pessoas viram agentes; o custo desce o escorregador
+// =====================================================================
+function cena3() {
+  const i = 3, t0 = T0[i], tN = aos(i, 'nove'), tC = aos(i, 'cinco'), tCu = aos(i, 'custo'), tD = aos(i, 'despencou'), fim = TF(i);
+  luz('dia');
+  const w = 560, d = 380, h = 230;
+  sala({ w, d, h, u: 0.84, oy: 1080, t0 });
+  const elv = elevador(w, 80, 4, t0 + 0.15, fim + 9);
+  // lâmpadas penduradas acesas (luz fria)
+  for (const x of [-150, 0, 150]) { line3([[x, -20, h + 50], [x, -20, h - 30]]); isoCyl(x, -20, h - 44, 20, 14); const p = isoP([x, -20, h - 46]); for (const s of [-1, 1]) { polyPath([[p[0] + s * 12, p[1] + 4], [p[0] + s * 46, p[1] + 90]], false); hair(PAL.inner); ctx.stroke(); } }
+  // 9 baias; troca 4 pessoas (0,4,5,8) por AGs em "cinco"
+  const XS = [-170, -50, 70], YS = [-120, -10, 100], TROCA = [0, 4, 5, 8];
+  let k = 0;
+  for (const y of YS) for (const x of XS) {
+    const j = k++, tb = t0 + 0.3 + j * 0.04;
+    isoPanelX(x + 34, y - 26, 0, 52, 60, 4, { r: 2 });
+    isoBox(x - 30, y - 26, 0, 64, 44, 34, { r: 4 });
+    isoBox(x + 10, y - 20, 34, 16, 12, 6, { r: 2 });   // telefone
+    if (TT > tN - 0.6 && TT < tC + 0.2) { const p = isoP([x + 18, y - 14, 46]); if (blinkOn(TT, 0.25, j * 0.07)) for (const r of [8, 13]) { ctx.beginPath(); ctx.arc(p[0], p[1], r, -2.3, -0.8); hair(PAL.edge); ctx.stroke(); } }
+    const tr = TROCA.indexOf(j);
+    if (tr < 0) { if (TT > tb) pessoa(x - 6, y + 34, cai(tb, 160), 1, { fone: true }); continue; }
+    const ts = tC + tr * 0.12, sai = ent(ts, 0.45);
+    if (TT < ts + 0.45 && TT > tb) pessoa(x - 6, y + 34 + sai * 150, cai(tb, 160), 1, { fone: true, al: 1 - sai });
+    if (TT > ts + 0.3) {
+      const a = ag(x - 6, y + 34, cai(ts + 0.3, 200, 170, 0.55), 0.95, { fone: true, fase: j });
+      if (j === 4 && TT > ts + 0.7) for (const [dx, dy] of [[-30, -18], [26, -26]]) { const p = [a.cabeca[0] + dx, a.cabeca[1] + dy + Math.sin(TT * 8 + dx) * 2]; poli(rrectPts(p[0] - 9, p[1] - 4, 18, 8, 3, 2), { fill: PAL.face }); for (const r of [11, 16]) { ctx.beginPath(); ctx.arc(p[0], p[1], r, -2.4, -0.8); hair(PAL.inner); ctx.stroke(); } }
+    }
+  }
+  // escorregador do custo
+  isoBox(190, -150, 0, 56, 50, 130, { r: 3 });
+  const R0 = [196, -100, 130], R1 = [226, 160, 0];
+  poli([iso(R0[0], R0[1], R0[2]), iso(R0[0] + 44, R0[1], R0[2]), iso(R1[0] + 44 - 30, R1[1], 0), iso(R1[0] - 30, R1[1], 0)], { fill: PAL.face });
+  line3([[R0[0], R0[1], R0[2] + 10], [R1[0] - 30, R1[1], 10]]); line3([[R0[0] + 44, R0[1], R0[2] + 10], [R1[0] + 14, R1[1], 10]]);
+  const u = ent(tD - 0.1, 0.55), bq = Math.abs(kick(TT, tD + 0.45, { k: 260, damp: 0.3 })) * 30;
+  const bp = isoP([lerp(R0[0] + 22, R1[0] - 8, u), lerp(R0[1] + 12, R1[1] + 20, u), lerp(R0[2] + 18, 18, u) + bq]);
+  poli(ellipsePts(bp[0], bp[1], 20, 18, 0, 20), { fill: PAL.face }); poli([[bp[0] - 6, bp[1] - 17], [bp[0] + 6, bp[1] - 17], [bp[0], bp[1] - 26]], { fill: PAL.face });
+  ctx.font = `700 20px ${SANS}`; ctx.fillStyle = TT > tD ? PAL.accent : PAL.text; ctx.textAlign = 'center'; ctx.fillText('$', bp[0], bp[1] + 7);
+  const pos = chegada(elv, [-250 + 40, 150], t0 + 0.5);
+  ag(pos[0], pos[1], 0, 0.95, { heroi: true, hop: t0 + 0.5 });
+  texto('SALESFORCE · suporte', 368, 42, t0 + 0.2, { peso: 600 });
+  texto('9 mil →', 478, 86, tN, { peso: 700, x: 360, cor: PAL.text });
+  texto('5 mil', 478, 86, tC, { peso: 700, x: 650, cor: PAL.accent });
+  texto('pessoas · custo do suporte −17%', 545, 36, tCu);
+  fonte('Fortune · 2025', 590, tCu);
+  andar(4); legenda();
+}
+
+// =====================================================================
+// 5 · 5º ANDAR, BANCO DE DADOS: DELETE gigante, cilindros somem em 9 s, a luz apaga; o dado
+// =====================================================================
+function cena4() {
+  const i = 4, t0 = T0[i], tP = aos(i, 'perfeito'), tAp = aos(i, 'apagou'), tB = aos(i, 'banco'), tSg = aos(i, 'segundos'), tCf = aos(i, 'confessou'), fim = TF(i);
+  const tv = [0, 1, 2, 3].map((k) => lerp(tB, tSg, k / 3));
+  if (TT < tv[0]) luz('dia');
+  else if (TT < tv[0] + 0.32) luz(mod(TT - tv[0], 0.16) < 0.08 ? 'penumbra' : 'dia');
+  else if (TT < tSg) luz('penumbra');
+  else luz('penumbra', 'noite', ent(tSg, 0.3));
+  const w = 480, d = 360, h = 230;
+  sala({ w, d, h, u: 0.92, oy: 1110, t0, esq: false });
+  // placa NÃO MEXA (balança em "perfeito") e cronômetro de parede
+  const sh = kick(TT, tP, { k: 140, damp: 0.25 }) * 10;
+  isoPanelY(-210 + sh, -d / 2, 150, 170, 56, 6, { r: 6 }); isoText(frente(-210 + sh, -d / 2 + 6, 206), 'NÃO MEXA', 85, 37, 26, { align: 'center', font: SANS, weight: 700, color: PAL.text });
+  isoPanelY(50, -d / 2, 160, 150, 56, 8, { r: 8 });
+  const seg = Math.min(9, Math.floor(9 * clamp((TT - tAp - 0.3) / (tSg + 0.25 - tAp - 0.3))));
+  isoText(frente(50, -d / 2 + 8, 216), '00:0' + seg, 75, 40, 32, { align: 'center', weight: 600, color: TT > tAp ? PAL.accent : PAL.text });
+  // porta de luz do elevador no fim (a ponte)
+  if (TT > fim - 0.55) { const g = ent(fim - 0.55, 0.3); faceRR(frente(-20 - 30 * g, -d / 2, 140), 0, 0, 60 * g + 1, 140, 2, { fill: LUZ_CLARA, stroke: PAL.edge }); }
+  // 4 cilindros do banco de dados
+  [-60, 30, 120, 200].forEach((x, k) => {
+    const g = 1 - ent(tv[k], 0.28); if (g <= 0.02) { if (TT < tv[k] + 0.5) { const p = isoP([x, -90, 40]); for (let r = 0; r < 6; r++) { const a = r / 6 * TAU, e = ent(tv[k], 0.5); polyPath([[p[0] + Math.cos(a) * 20 * e, p[1] + Math.sin(a) * 14 * e], [p[0] + Math.cos(a) * 34 * e, p[1] + Math.sin(a) * 24 * e]], false); hair(PAL.edge); ctx.stroke(); } } return; }
+    for (let s = 0; s < 3; s++) isoCyl(x, -90, s * 27 * g, 32 * g, 22 * g);
+  });
+  // teclado gigante com DELETE
+  const kx = -230, ky = 40;
+  isoBox(kx, ky, 0, 310, 120, 16, { r: 10 });
+  const ft = topo(kx, ky, 16);
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 7; c++) faceSlab(ft, 14 + c * 31, 14 + r * 32, 24, 24, 4, { edge: PAL.edge, creaseC: PAL.inner });
+  const press = TT > tAp + 0.4 ? 3 : 0;
+  faceSlab(topo(kx, ky, 16 - press), 236, 14, 60, 88, 8, { edge: PAL.edge, creaseC: PAL.inner });
+  isoText(topo(kx, ky, 24 - press), 'DELETE', 266, 90, 14, { align: 'center', font: SANS, weight: 700, color: TT > tAp + 0.4 ? PAL.accent : PAL.text });
+  const u = ent(tAp, 0.45);
+  ag(lerp(-120, kx + 266, u), lerp(200, ky + 34, u), lerp(0, 24 - press, u), 1, { heroi: true, hop: [tAp], fase: 2 });
+  // o dado em "confessou"
+  if (TT > tCf) { const z = cai(tCf, 140, 180, 0.45), dx = 110, dy = 170; isoBox(dx - 13, dy - 13, z, 26, 26, 26, { r: 4 }); faceEll(topo(dx - 13, dy - 13, z + 26), 13, 13, 3, 3, { fill: PAL.accent }); const fd = frente(dx - 13, dy + 13, z + 26); faceEll(fd, 7, 7, 2.4, 2.4, { fill: PAL.edge }); faceEll(fd, 19, 19, 2.4, 2.4, { fill: PAL.edge }); }
+  texto('nem tudo foi perfeito…', 366, 38, t0 + 0.1);
+  texto('APAGOU O BANCO DE DADOS', 446, 60, tAp, { peso: 700, cor: PAL.accent });
+  texto('em 9 segundos', 506, 40, aos(i, 'nove'));
+  texto('“eu chutei em vez de verificar”', 566, 36, tCf);
+  fonte('Euronews · abr/2026', 610, tCf + 0.2);
+  andar(5); legenda();
+}
+
+// =====================================================================
+// 6 · 6º ANDAR, SALA DE PROJETOS: sirene, 4 de 10 cartões para a fragmentadora (cospe confete)
+// =====================================================================
+function cena5() {
+  const i = 5, t0 = T0[i], tG = aos(i, 'gartner'), tQ = aos(i, 'quarenta'), tCa = aos(i, 'cancelados'), tAt = aos(i, 'ate'), fim = TF(i);
+  luz('noite', 'penumbra', ent(t0, 0.4));
+  const w = 480, d = 340, h = 240;
+  sala({ w, d, h, u: 0.92, oy: 1165, t0 });
+  const elv = elevador(w, 60, 6, t0 + 0.15, fim + 9);
+  // sirene no alto da parede do fundo, com fachos girando
+  const sx = 200, sy = -d / 2 + 14, sz = h + 4;
+  isoBox(sx - 16, sy - 16, sz, 32, 32, 8, { r: 4 }); isoCyl(sx, sy, sz + 8, 12, 16, { fill: TT > tG && blinkOn(TT, 0.5) ? PAL.accent : PAL.face });
+  if (TT > tG) { const p = isoP([sx, sy, sz + 16]), a = TT * 5.5; for (const k of [0, Math.PI]) { const b = a + k; poli([p, [p[0] + Math.cos(b - 0.12) * 420, p[1] + Math.sin(b - 0.12) * 260], [p[0] + Math.cos(b + 0.12) * 420, p[1] + Math.sin(b + 0.12) * 260]], { stroke: PAL.inner }); } }
+  // quadro kanban com 10 cartões
+  const kx = -200;
+  isoPanelY(kx, -d / 2, 60, 310, 150, 8, { r: 6 });
+  const fk = frente(kx, -d / 2 + 8, 210);
+  isoText(fk, 'PROJETOS DE AGENTES', 155, 22, 15, { align: 'center', font: SANS, weight: 600, color: PAL.text });
+  faceLine(fk, [[12, 32], [298, 32]]);
+  const CANC = [1, 4, 6, 8], frag = [150, 30];
+  const pk = (k) => [22 + (k % 5) * 56, 42 + Math.floor(k / 5) * 54];
+  for (let k = 0; k < 10; k++) {
+    const c = CANC.indexOf(k), [u, v] = pk(k), tx = c >= 0 ? tQ + c * 0.5 : 1e9;
+    if (TT > tx + 0.3) { faceRR(fk, u, v, 44, 42, 3, { stroke: PAL.inner }); continue; }
+    faceRR(fk, u, v, 44, 42, 3, { fill: PAL.face, stroke: PAL.edge }); faceLine(fk, [[u + 7, v + 12], [u + 34, v + 12]]); faceLine(fk, [[u + 7, v + 21], [u + 26, v + 21]]);
+    if (TT > tx) { faceLine(fk, [[u + 6, v + 6], [u + 38, v + 36]], PAL.accent, 3); faceLine(fk, [[u + 38, v + 6], [u + 6, v + 36]], PAL.accent, 3); }
+  }
+  // fragmentadora
+  const [fx, fy] = frag;
+  isoBox(fx - 60, fy - 40, 0, 120, 80, 70, { r: 4 });
+  isoBox(fx - 64, fy - 44, 70, 128, 88, 26, { r: 6 });
+  faceLine(topo(fx - 64, fy - 44, 96), [[24, 44], [104, 44]], PAL.accent, 3);
+  const fb = frente(fx - 60, fy + 40, 70);
+  if (TT > tQ + 0.7) { const n = Math.min(14, Math.floor((TT - tQ - 0.7) * 7)); for (let s = 0; s < n; s++) faceLine(fb, [[10 + s * 7.5, 6], [10 + s * 7.5, 6 + 20 + ((s * 7) % 13)]], PAL.edge); }
+  // cartões voando até a fragmentadora
+  CANC.forEach((k, c) => {
+    const tx = tQ + c * 0.5 + 0.3, u = clamp((TT - tx) / 0.5); if (u <= 0 || u >= 1) return;
+    const [cu, cv] = pk(k), a = isoP(fk(cu + 22, cv + 21)), b = isoP([fx, fy, 100]), s = 1 - u * 0.6;
+    ctx.save(); ctx.translate(lerp(a[0], b[0], u), lerp(a[1], b[1], u) - Math.sin(u * Math.PI) * 120); ctx.rotate(u * 4); poli(rrectPts(-20 * s, -18 * s, 40 * s, 36 * s, 3, 2), { fill: PAL.face }); polyPath([[-14 * s, -12 * s], [14 * s, 12 * s]], false); hair(PAL.accent, 3); ctx.stroke(); ctx.restore();
+  });
+  // confete em "cancelados"
+  if (TT > tCa) { const p = isoP([fx, fy, 100]), r = RNG(5).f; for (let k = 0; k < 18; k++) { const a = -Math.PI / 2 + (r() - 0.5) * 2.2, v = 160 + r() * 200, s = TT - tCa - (k % 6) * 0.05; if (s < 0 || s > 1.3) continue; const x = p[0] + Math.cos(a) * v * s, y = p[1] + Math.sin(a) * v * s + 380 * s * s; ctx.save(); ctx.translate(x, y); ctx.rotate(s * 9 + k); poli([[-5, -3], [5, -3], [5, 3], [-5, 3]], { fill: k % 3 ? PAL.face : PAL.edge }); ctx.restore(); } }
+  const pos = chegada(elv, [40, 110], t0 + 0.5);
+  ag(pos[0], pos[1], 0, 1, { heroi: true, hop: [t0 + 0.5, ...CANC.map((_, c) => tQ + c * 0.5 + 0.8)] });
+  texto('GARTNER AVISA', 362, 42, tG, { peso: 600 });
+  numero((v) => '+' + Math.round(v) + '%', 40, 470, 112, tQ);
+  texto('dos projetos de agentes', 534, 36, aos(i, 'projetos'));
+  texto('serão cancelados até 2027', 576, 36, aos(i, 'serao'));
+  texto('e só ~130 fornecedores têm agentes de verdade', 614, 28, tAt, { cor: PAL.textD });
+  fonte('Gartner · jun/2025', 648, tAt + 0.2);
+  andar(6); legenda();
+}
+
+// =====================================================================
+// 7 · 7º ANDAR, ARMAZÉM DE COMPRAS: a doca abre e a luz entra; 3 de 4 carrinhos empurrados por agentes
+// =====================================================================
+function cena6() {
+  const i = 6, t0 = T0[i], tDm = aos(i, 'dominar'), tFo = aos(i, 'forrester'), tS = aos(i, 'setenta'), tCo = aos(i, 'compras'), fim = TF(i);
+  luz('penumbra', 'dia', ent(tDm, 0.35));
+  const w = 560, d = 380, h = 240;
+  sala({ w, d, h, u: 0.84, oy: 1080, t0 });
+  const elv = elevador(w, -60, 7, t0 + 0.15, fim - 0.1, { prox: true });
+  // prateleiras de caixas B2B
+  for (const x of [-250, -70]) isoPanelX(x, -d / 2, 0, 50, 200, 8);
+  for (const z of [0, 66, 132]) { isoBox(-250, -d / 2, z + 54, 188, 50, 8); for (let b = 0; b < 4; b++) { const bx = -240 + b * 44; isoBox(bx, -d / 2 + 10, z + 62, 34, 32, 28, { r: 2 }); if ((b + z) % 3 === 0) isoText(frente(bx, -d / 2 + 42, z + 90), 'B2B', 17, 18, 11, { align: 'center', font: SANS, weight: 700, color: PAL.text }); } }
+  // porta da doca: sobe em "dominar" e a luz entra
+  const ab = ent(tDm, 0.6), fd = frente(60, -d / 2, 180);
+  faceRR(fd, 0, 0, 190, 180, 2, { fill: ab > 0 ? LUZ_CLARA : PAL.inner, stroke: PAL.edge });
+  const hd = 180 * (1 - ab); faceRR(fd, 0, 0, 190, hd + 0.5, 2, { fill: PAL.face, stroke: PAL.edge }); for (let s = 14; s < hd; s += 16) faceLine(fd, [[4, s], [186, s]]);
+  if (ab > 0) for (const k of [0, 1, 2]) poli([iso(70 + k * 60, -d / 2, 0), iso(110 + k * 60, -d / 2, 0), iso(150 + k * 60, 40 + 100 * ab, 0), iso(110 + k * 60, 40 + 100 * ab, 0)], { stroke: PAL.inner });
+  // prancheta do pedido (checks em "compras")
+  isoPanelY(-250, 140, 20, 70, 92, 4, { r: 4 }); line3([[-240, 146, 0], [-240, 146, 20]]); line3([[-190, 146, 0], [-190, 146, 20]]);
+  const fp = frente(-250, 144, 112); for (let r = 0; r < 3; r++) { faceLine(fp, [[26, 22 + r * 22], [60, 22 + r * 22]]); faceRR(fp, 8, 14 + r * 22, 12, 12, 2, { stroke: PAL.edge }); if (TT > tCo + r * 0.2) faceLine(fp, [[9, 20 + r * 22], [13, 25 + r * 22], [21, 12 + r * 22]], PAL.accent, 3); }
+  // 4 carrinhos de compra
+  const XS = [-150, -40, 70, 180], Y = 90;
+  XS.forEach((x0, j) => {
+    const tc = tFo + j * 0.22; if (TT < tc) return;
+    const anda = Math.max(0, TT - tS - 1.1) * (j === 3 ? 10 : 26), trava = j === 3 && TT > tS + 1.1 ? Math.sin(TT * 16) * 5 : 0;
+    const x = x0 + anda, y = Y + trava, z = cai(tc, 240, 170, 0.55);
+    if (TT > tS + j * 0.22 && j < 3) ag(x - 62, y, cai(tS + j * 0.22, 200, 170, 0.55), 0.9, { fase: j, hop: tS + j * 0.22 + 0.4 });
+    if (j === 3 && TT > tS + 0.75) pessoa(x - 60, y, cai(tS + 0.75, 200), 1);
+    line3([[x - 30, y - 20, z + 60], [x - 50, y - 20, z + 80]]); line3([[x - 30, y + 20, z + 60], [x - 50, y + 20, z + 80]]); line3([[x - 50, y - 20, z + 80], [x - 50, y + 20, z + 80]]);
+    for (const [wx, wy] of [[-24, -16], [24, -16], [-24, 16], [24, 16]]) { line3([[x + wx, y + wy, z + 26], [x + wx, y + wy, z + 6]]); const p = isoP([x + wx, y + wy, z + 6]); circ(p, 5); }
+    isoBox(x - 16, y - 12, z + 44, 32, 24, 22, { r: 2 });
+    isoBox(x - 30, y - 20, z + 26, 60, 40, 34, { r: 2, fill: PAL.face });
+    const fc = frente(x - 30, y + 20, z + 60); for (let s = 10; s < 60; s += 10) faceLine(fc, [[s, 0], [s, 34]]); faceLine(fc, [[0, 17], [60, 17]]);
+  });
+  const pos = chegada(elv, [-200, 50], t0 + 0.5);
+  ag(pos[0], pos[1], 0, 1, { heroi: true, hop: t0 + 0.5 });
+  texto('e quem usa direito vai dominar', 366, 40, t0 + 0.1);
+  numero((v) => Math.round(v) + '%', 75, 478, 112, tS);
+  texto('das compras entre empresas', 546, 36, tCo);
+  texto('influenciadas por agentes', 588, 36, tCo + 0.2);
+  fonte('Forrester · Previsões 2027', 632, tCo + 0.3);
+  andar(7); legenda();
+}
+
+// =====================================================================
+// 8 · COBERTURA, A ESCOLHA: holofote em "comandar" (você + 3 agentes) e em "competir" (pista × gigante)
+// =====================================================================
+function cena7() {
+  const i = 7, t0 = T0[i], tCm = aos(i, 'comandar'), tCp = aos(i, 'competir'), fim = TF(i);
+  luz('noite');
+  const rec = 1 - 0.22 * ent(fim - 0.55, 0.5);
+  setIso({ ox: CX + 10, oy: 1050 + sobe(t0), u: 0.86 * rec });
+  isoBox(-320, -240, -16, 640, 480, 16, { r: 24 });
+  const esq = TT > tCm && TT < tCp, dir = TT >= tCp;
+  const spot = (x, y, on) => { faceEll(topo(x, y, 0), 0, 0, 150, 150, { fill: on ? '#24242b' : PAL.face, stroke: on ? PAL.edge : PAL.inner }); if (on) { const p = isoP([x, y, 400]); for (const s of [-1, 1]) { const q = isoP([x + s * 106, y - s * 106, 0]); polyPath([p, q], false); hair(PAL.inner); ctx.stroke(); } circ(p, 9, { fill: PAL.accent }); } };
+  spot(150, -80, dir); spot(-160, 70, esq);
+  // palco da esquerda: cadeira de diretor, você com o controle, 3 agentes em continência
+  isoBox(-200, 20, 0, 50, 50, 26, { r: 6 }); isoPanelY(-200, 16, 26, 50, 90, 6, { r: 8 });
+  pessoa(-175, 46, 26, 1);
+  isoBox(-190, 82, 44, 40, 22, 10, { r: 4 }); line3([[-170, 92, 54], [-170, 92, 72]]); circ(isoP([-170, 92, 74]), 4, { fill: esq ? PAL.accent : PAL.face });
+  [[-110, 150], [-60, 110], [-20, 170]].forEach(([x, y], j) => ag(x, y, 0, 0.85, { fase: j, hop: esq ? tCm + 0.1 + j * 0.12 : [], braco: esq ? 'cont' : null }));
+  // divisória
+  isoPanelX(-8, -230, 0, 460, 64, 10, { r: 4 });
+  // palco da direita: pista com largada e bandeira, você contra o agente gigante (aquecendo)
+  isoBox(30, -220, 0, 260, 150, 6, { r: 4 });
+  const fp = topo(30, -220, 6); faceLine(fp, [[0, 75], [260, 75]]);
+  for (let r = 0; r < 6; r++) for (let c = 0; c < 2; c++) if ((r + c) % 2 === 0) faceRR(fp, 30 + c * 12, r * 25, 12, 25, 0, { fill: PAL.edge, stroke: false });
+  line3([[270, -220, 6], [270, -220, 150]]); const pf = frente(270, -220, 150); for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) faceRR(pf, c * 12, r * 12, 12, 12, 0, { fill: (r + c) % 2 ? PAL.face : PAL.edge, stroke: PAL.edge });
+  const tg = [0, 0.6, 1.2, 1.8, 2.4].map((k) => tCp + 0.1 + k);
+  ag(80, -112, 6, 2.0, { fase: 4, hop: dir ? tg : [] });
+  pessoa(80, -180, 6, 1);
+  texto('você vai', 366, 42, aos(i, 'voce'));
+  texto('COMANDAR', 470, 104, tCm, { peso: 700, cor: PAL.accent });
+  texto('ou competir com eles?', 548, 54, tCp, { peso: 600 });
+  andar(8); legenda();
+}
+
+// =====================================================================
+// 9 · CTA À NOITE: a sua torre; o guindaste desce o último andar, as janelas acendem com agentes
+// =====================================================================
+function cena8() {
+  const i = 8, t0 = T0[i], tCr = aos(i, 'criar'), tGe = aos(i, 'gerenciada'), tCf = aos(i, 'confere'), fim = TF(i);
+  luz('noite');
+  setIso({ ox: CX - 10, oy: 1290, u: 0.86 });
+  const r = RNG(9).f; for (let k = 0; k < 14; k++) { const x = 90 + r() * 820, y = 700 + r() * 260; circ([x, y], 1.6 + r() * 1.2, { fill: blinkOn(TT, 1, k * 0.13) ? PAL.edge : PAL.inner, stroke: false }); }
+  isoBox(-330, -260, -20, 660, 520, 20, { r: 20 });
+  for (let s = -200; s <= 200; s += 80) line3([[s, 170, 0], [s + 40, 170, 0]], PAL.inner);
+  // guindaste (atrás da torre)
+  const mx = 190, my = -190;
+  for (let z = 0; z < 510; z += 51) { line3([[mx - 8, my, z], [mx + 8, my, z + 50]], PAL.inner); }
+  line3([[mx - 8, my, 0], [mx - 8, my, 520]]); line3([[mx + 8, my, 0], [mx + 8, my, 520]]);
+  line3([[mx + 60, my - 60, 520], [-40, -10, 520]]); isoBox(mx + 40, my - 70, 506, 30, 30, 22, { r: 3 });
+  // torre: 4 andares + o 5º (SUA EMPRESA) descido pelo guindaste
+  const TX = -95, TY = -100, TW = 190, TD = 150, FH = 64;
+  const janela = (k, f, n) => { const tl = tGe - 0.6 + k * 0.07; const on = TT > tl; for (let j = 0; j < n.length; j++) { const [fp, u] = n[j]; faceRR(fp, u, 16, 34, 30, 3, { fill: on ? PAL.text : PAL.face, stroke: PAL.edge }); if (on) faceEll(fp, u + 17, 36, 6, 6, { fill: PAL.paper }); } };
+  let k = 0;
+  const andarT = (z, f) => {
+    isoBox(TX, TY, z, TW, TD, FH, { r: 3 });
+    const ff = frente(TX, TY + TD, z + FH), fl = ladoL(TX + TW, TY + TD, z + FH);
+    janela(k++, f, [[ff, 18], [ff, 78], [ff, 138]]); janela(k++, f, [[fl, 20], [fl, 90]]);
+  };
+  for (let f = 0; f < 4; f++) if (TT > t0 + 0.08 * f) andarT(cai(t0 + 0.08 * f, 200, 170, 0.6) + f * FH, f);
+  const zf = 4 * FH + (TT < tCr ? 100 : cai(tCr, 100, 120, 0.7));
+  line3([[0, -25, 520], [0, -25, zf + FH + 44]]);
+  andarT(zf, 4);
+  isoPanelY(TX + 25, TY + TD - 6, zf + FH, 140, 40, 6, { r: 6 }); isoText(frente(TX + 25, TY + TD, zf + FH + 40), 'SUA EMPRESA', 70, 27, 18, { align: 'center', font: SANS, weight: 700, color: PAL.text });
+  ag(TX + 40, TY + 40, zf + FH, 0.8, { heroi: true, braco: 'oi', fase: 3 });
+  // poste de rua
+  line3([[-250, 150, 0], [-250, 150, 170]]); line3([[-250, 150, 170], [-215, 150, 180]]); isoBox(-225, 142, 168, 26, 16, 10, { r: 3 });
+  { const p = isoP([-212, 150, 166]); for (const s of [-1, 1]) { polyPath([p, isoP([-212 + s * 60, 150 + s * 20, 0])], false); hair(PAL.inner); ctx.stroke(); } }
+  texto('LINK NA BIO', 382, 96, t0 + 0.1, { peso: 700, cor: PAL.accent });
+  texto('aprenda a criar sua própria empresa', 450, 38, tCr);
+  texto('gerenciada por agentes', 494, 38, tGe);
+  texto('@well.free', 544, 32, tGe + 0.3, { cor: PAL.textD });
+  DEFER.push(() => { if (TT < tCf) return; const a = clamp(spring(TT, tCf, { k: 160, damp: 0.6 })), y = 620; ctx.save(); ctx.translate(CX, y); ctx.scale(a, a); poli(rrectPts(-150, -38, 300, 76, 38, 6), { fill: PAL.accent, stroke: false }); ctx.font = `600 36px ${SANS}`; ctx.fillStyle = PAL.paper; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('confere lá ↗', 0, 2); ctx.restore(); });
+  legenda();
+}
+
+const CENAS = [cena0, cena1, cena2, cena3, cena4, cena5, cena6, cena7, cena8];
+// =====================================================================
+//  ERAS E CÂMERAS — agentes em 2027. Corte seco na fala (sem ponte); cada cena aproxima devagar (≤ 4%).
+// =====================================================================
+const ERA_BG = NOMES.map(() => PAL.paper);
+function pieceCam(era, t) { const z = era <= 1 ? 1.1 : 1.035, p = era === 1 ? [470, 1040] : [480, 1000]; return push(t, T0[era] + 0.4, TF(era), { z, p, to: p }); }
+const BRIDGES = [];
+
+// =====================================================================
+//  kit/morph.js — the renderer for pieces built from ERAS (scenes) joined by SHAPE MORPHS.
+//
+//  At each bridge time tc:
+//    shrink [tc-d, tc-m]      the old era is seen through a window shaped like the bridge object (STYLE.window),
+//                             shrinking onto the object while the backdrop fades to blank paper
+//    morph  [tc-m, tc+m]      on blank paper, the object's outline blends into its counterpart's
+//                             (both resampled by angle around their centroids; colour lerped). Hero-to-hero
+//                             bridges draw the hero itself with blended position, size and ray count.
+//    grow   [tc+m, tc+d]      the new era opens out of a window shaped like the counterpart
+//    d = the bridge's half-length (default 0.6s, so a bridge costs 1.2s), m = the morph's half (default 0.2s, or d/3 when d is set).
+//    Short pieces: { tc, d: 0.4 } (0.8s) or fewer bridges — see craft.md -> Transitions.
+//  Era boundaries WITHOUT a bridge are hard cuts (keep at most one: the slam).
+//
+//  The piece defines (in its head / src):
+//    ERA_LIST = [[t0, t1, () => drawScene()], ...]      scenes draw in world coords, call yearTag()/capStrip()
+//    ERA_BG   = ['#hex', ...]                          each era's dominant colour (for the fade to paper)
+//    BRIDGES  = [{ tc, A: () => shape, B: () => shape, d?, m? }]   shape = { P: points, c: '#hex' } or SP(x, y, r, rays)
+//    function pieceCam(era, t) { return null | CAM }   optional; use push() / bump() below
+//  Shapes are in each era's world coords; the bridge object must be in frame at tc (pull push-ins back first).
+//  The look comes from the style kit's STYLE hooks (paper, backdrop, window, blob, hero, post, ones):
+//  this file draws nothing itself, so the same piece structure works in any style.
+// =====================================================================
+// ---- cameras: CAM = { z, tx, ty }; camOf({ z, p, to }) puts world point p on screen point to
+const CAM0 = { z: 1, tx: 0, ty: 0 };
+const camOf = (c) => ({ z: c.z, tx: c.to[0] - c.z * c.p[0], ty: c.to[1] - c.z * c.p[1] });
+const camMix = (a, b, u) => ({ z: lerp(a.z, b.z, u), tx: lerp(a.tx, b.tx, u), ty: lerp(a.ty, b.ty, u) });
+// an eased push-in over [a, b] to cam, optionally pulled back over [oa, ob]
+function push(t, a, b, cam, oa, ob) { let u = EZ.io(seg(t, a, b)); if (oa != null) u *= 1 - EZ.io(seg(t, oa, ob)); return u > 0 ? camMix(CAM0, camOf(cam), u) : null; }
+// a zoom bump on every beat from t0, centred on point p (the hero keeps its screen spot)
+function bump(t, t0, p, amt = 0.3, every = 0.5) { return camOf({ z: 1 + amt * Math.exp(-mod(t - t0, every) * 7), p, to: p }); }
+function camAt(era, t) { return (typeof pieceCam === 'function' && pieceCam(era, t)) || CAM0; }
+const camPts = (P, c) => P.map(([x, y]) => [c.z * x + c.tx, c.z * y + c.ty]);
+// ---- bridge shapes
+function starPts(x, y, r, n, r0 = -Math.PI / 2, m = 96) {
+  const P = []; for (let i = 0; i < m; i++) { const a = i / m * TAU, k = 0.42 + 0.58 * (0.5 + 0.5 * Math.cos(n * (a - r0))) ** 3; P.push([x + Math.cos(a) * r * k, y + Math.sin(a) * r * k]); }
+  return P;
+}
+const SP = (x, y, r, n) => ({ spark: [x, y, r, n] });
+const shapeOf = (s) => (s.spark ? { P: (STYLE.heroPts || starPts)(...s.spark), c: STYLE.heroColor, spark: s.spark } : s);
+function byAngle(P, m = 96) {   // resample a closed outline to m points by angle around its centroid
+  const c = P.reduce((a, p) => [a[0] + p[0] / P.length, a[1] + p[1] / P.length], [0, 0]), Q = resample(P, true, 4), out = [];
+  for (let i = 0; i < m; i++) {
+    const a = -Math.PI + i / m * TAU; let best = null, bd = 1e9;
+    for (const q of Q) { let d = Math.atan2(q[1] - c[1], q[0] - c[0]) - a; d = Math.abs(Math.atan2(Math.sin(d), Math.cos(d))); const r = Math.hypot(q[0] - c[0], q[1] - c[1]); if (d < bd - 1e-4 || (Math.abs(d - bd) < 1e-4 && r > best[2])) { bd = d; best = [q[0], q[1], r]; } }
+    out.push([best[0], best[1]]);
+  }
+  return { P: out, c };
+}
+const mixHex = (a, b, u) => { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); const x = p(a), y = p(b); return `rgb(${x.map((v, i) => Math.round(lerp(v, y[i], u))).join(',')})`; };
+function maskK(P) {   // how far the window must scale about its centroid to cover the frame
+  const c = P.reduce((a, p) => [a[0] + p[0] / P.length, a[1] + p[1] / P.length], [0, 0]);
+  const rmin = Math.max(8, Math.min(...byAngle(P, 48).P.map((p) => Math.hypot(p[0] - c[0], p[1] - c[1]))));
+  const far = Math.max(...[[0, 0], [W, 0], [0, H], [W, H]].map((q) => Math.hypot(q[0] - c[0], q[1] - c[1])));
+  return { c, kmax: far / rmin * 1.1 };
+}
+const scaled = (P, c, k) => P.map(([x, y]) => [c[0] + (x - c[0]) * k, c[1] + (y - c[1]) * k]);
+// ---- layers and windows
+const LAYER = [];
+function layer(i) { if (!LAYER[i]) { const c = document.createElement('canvas'); c.width = W; c.height = H; LAYER[i] = c; } return LAYER[i]; }
+function renderEra(e, target) {   // draws era e into target; returns its overlay queue (year tag, caption)
+  const saved = ctx; ctx = target.getContext('2d');
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.setLineDash([]);
+  ctx.fillStyle = STYLE.paper; ctx.fillRect(0, 0, W, H);   // a clean sheet every frame: nothing carries over between frames
+  const cam = camAt(e, TT); ctx.setTransform(cam.z, 0, 0, cam.z, cam.tx, cam.ty);
+  DEFER = []; ERA_LIST[e][2](); const q = DEFER; DEFER = null;
+  ctx.restore(); ctx = saved;
+  return q;
+}
+function flush(q, e) { const keep = E0; E0 = ERA_LIST[e][0]; ctx.setTransform(1, 0, 0, 1, 0, 0); q.forEach((f) => f()); E0 = keep; }
+function shotAtFrame(fr) {
+  for (const s of TIMELINE.shots) if (fr >= Math.round(s.t0 * FPS) && fr < Math.round(s.t1 * FPS)) return s;
+  return TIMELINE.shots[TIMELINE.shots.length - 1];
+}
+const eraAt = (t) => ERA_LIST.findIndex(([a, b]) => t >= a - 1e-6 && t < b - 1e-6);
+// renderFrame(t, canvas, sub): sub = true draws the exact time t between frames (motion blur sub-frames, styles on 1s)
+function renderFrame(t, canvas, sub) {
+  const cv = canvas || document.getElementById('c');
+  ctx = cv.getContext('2d');
+  F = ((Math.floor(sub ? t * FPS + 1e-6 : Math.round(t * FPS)) % NFRAMES) + NFRAMES) % NFRAMES;
+  B = Math.floor(F / 2);
+  TT = (STYLE.ones ? (sub ? F + (t * FPS - Math.floor(t * FPS + 1e-6)) : F) : B * 2) / FPS;
+  // the era is picked by the real frame, so a cut on an odd frame (a 16th at 24fps) lands on that frame;
+  // on its first frame the new era is drawn at its own start time (motion stays on 2s inside it)
+  const s = shotAtFrame(F), e = Math.max(0, eraAt(F / FPS));
+  E0 = ERA_LIST[e][0];
+  if (TT < E0 - 1e-6) TT = E0;
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.setLineDash([]); ctx.filter = 'none';
+  SPARK_AT = null;
+  const bd = (r) => r.d ?? 0.6, bm = (r) => r.m ?? (r.d != null ? r.d / 3 : 0.2);
+  const tr = BRIDGES.find((r) => TT >= r.tc - bd(r) - 1e-6 && TT < r.tc + bd(r) - 1e-6);
+  if (!tr) {
+    const q = renderEra(e, layer(0)); ctx.drawImage(layer(0), 0, 0); flush(q, e);
+  } else {
+    const ea = eraAt(tr.tc - 0.01), eb = eraAt(tr.tc + 0.01);
+    const sa = shapeOf(tr.A()), sb = shapeOf(tr.B());
+    const PA = camPts(sa.P, camAt(ea, TT)), PB = camPts(sb.P, camAt(eb, TT));
+    const D = bd(tr), M = bm(tr);
+    if (TT < tr.tc - M) {
+      const u = EZ.i2(seg(TT, tr.tc - D, tr.tc - M)), { c, kmax } = maskK(PA), k = Math.exp(lerp(Math.log(kmax), 0, u));
+      STYLE.backdrop(mixHex(ERA_BG[ea], STYLE.paper, 0.5 + u * 0.5), { eraA: ea, eraB: eb, u, phase: 'shrink' });
+      const q = renderEra(ea, layer(0));
+      STYLE.window(scaled(PA, c, k), 'mA' + tr.tc, layer(0), { c: sa.c, u, phase: 'shrink', eraA: ea, eraB: eb });
+      flush(q, ea);
+    } else if (TT < tr.tc + M) {
+      const u = EZ.io(seg(TT, tr.tc - M, tr.tc + M));
+      STYLE.backdrop(STYLE.paper, { eraA: ea, eraB: eb, u, phase: 'morph' });
+      if (sa.spark && sb.spark) {
+        const ca = camAt(ea, TT), cb = camAt(eb, TT), [ax, ay] = camPts([sa.spark.slice(0, 2)], ca)[0], [bx, by] = camPts([sb.spark.slice(0, 2)], cb)[0];
+        STYLE.hero(lerp(ax, bx, u), lerp(ay, by, u), lerp(sa.spark[2] * ca.z, sb.spark[2] * cb.z, u), { rays: Math.round(lerp(sa.spark[3], sb.spark[3], u)), mood: 'wow', key: 'morphspark' });
+      } else {
+        const A2 = byAngle(PA), B2 = byAngle(PB), M = A2.P.map((p, i) => [lerp(p[0], B2.P[i][0], u), lerp(p[1], B2.P[i][1], u)]);
+        STYLE.blob(M, mixHex(sa.c, sb.c, u), 'morph' + tr.tc, u, { eraA: ea, eraB: eb, phase: 'morph' });
+        if (sb.spark && u > 0.6) STYLE.hero(...camPts([sb.spark.slice(0, 2)], camAt(eb, TT))[0], sb.spark[2] * clamp((u - 0.6) / 0.4), { rays: sb.spark[3], mood: 'wow', key: 'morphspark2' });
+      }
+    } else {
+      const u = EZ.o2(seg(TT, tr.tc + M, tr.tc + D)), { c, kmax } = maskK(PB), k = Math.exp(lerp(0, Math.log(kmax), u));
+      STYLE.backdrop(mixHex(STYLE.paper, ERA_BG[eb], u * 0.5), { eraA: ea, eraB: eb, u, phase: 'grow' });
+      const q = renderEra(eb, layer(0));
+      STYLE.window(scaled(PB, c, k), 'mB' + tr.tc, layer(0), { c: sb.c, u, phase: 'grow', eraA: ea, eraB: eb });
+      flush(q, eb);
+    }
+  }
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  if (STYLE.post) STYLE.post();
+  ctx.restore();
+  return s.id;
+}
+window.renderFrame = renderFrame;
+window.anchorAt = () => (SPARK_AT ? { x: SPARK_AT[0], y: SPARK_AT[1] } : null);
+
+// =====================================================================
+//  kit/board.js — the storyboard: every beat in TIMELINE.board drawn as a 9:16 key frame with its notes.
+//  The panels ARE the piece: each one is renderFrame(t) at the beat's key time, so an approved board
+//  carries straight into the video.  TIMELINE.board = [{ t, title, sound, next }]
+//  Render: node tools/storyboard.mjs <piece dir> [out.png] [panel numbers...]
+// =====================================================================
+function drawPanel(k) { renderFrame(TIMELINE.board[k].t, ctx.canvas); }
+function renderBoard() {
+  const BD = TIMELINE.board || [], COLS = 5, PW = 360, PH = Math.round(PW * H / W), GAP = 30, NOTE = 130, HEAD = 150;
+  const rows = Math.ceil(BD.length / COLS), bc = document.createElement('canvas');
+  bc.width = GAP + COLS * (PW + GAP); bc.height = HEAD + rows * (PH + NOTE + GAP);
+  const g = bc.getContext('2d'), SANS = '"Segoe UI", Arial, sans-serif';
+  g.fillStyle = '#2a211b'; g.fillRect(0, 0, bc.width, bc.height);
+  g.fillStyle = '#efe5cf'; g.font = `400 60px ${HAND}`; g.fillText(`${document.title}: storyboard`, GAP, 80);
+  g.font = `600 22px ${SANS}`; g.fillStyle = '#d9c9a8';
+  g.fillText(`${TIMELINE.duration}s · ${W}×${H} · ${TIMELINE.bpm} BPM · ${BD.length} beats. Thumbs up or down by panel number.`, GAP, 122);
+  const wrap = (str, x, y, maxW, lh) => { let line = ''; for (const w of str.split(' ')) { const t = line ? line + ' ' + w : w; if (g.measureText(t).width > maxW && line) { g.fillText(line, x, y); y += lh; line = w; } else line = t; } if (line) g.fillText(line, x, y); return y + lh; };
+  const pc = document.createElement('canvas'); pc.width = W; pc.height = H;
+  BD.forEach((b, k) => {
+    renderFrame(b.t, pc);
+    const x = GAP + (k % COLS) * (PW + GAP), y = HEAD + Math.floor(k / COLS) * (PH + NOTE + GAP);
+    g.drawImage(pc, x, y, PW, PH);
+    g.fillStyle = '#f0b27c'; g.font = `700 26px ${SANS}`; g.fillText(`${k + 1}`, x, y + PH + 32);
+    g.fillStyle = '#efe5cf'; g.font = `600 20px ${SANS}`;
+    let ttl = `${b.t.toFixed(1)}s · ${b.title || ''}`; while (ttl.length > 4 && g.measureText(ttl).width > PW - 44) ttl = ttl.slice(0, -2) + '…';   // fits the panel
+    g.fillText(ttl, x + 40, y + PH + 30);
+    g.font = `400 18px ${SANS}`; g.fillStyle = '#cdbd9c';
+    const yy = b.sound ? wrap('sound: ' + b.sound, x, y + PH + 58, PW, 22) : y + PH + 58;
+    if (b.next) { g.fillStyle = '#a8977a'; wrap('→ ' + b.next, x, yy + 2, PW, 22); }
+  });
+  return bc;
+}
+window.renderBoard = renderBoard; window.drawPanel = drawPanel;
+// =====================================================================
+//  kit/score-head.js — live preview (click to hear), noise/impulse/WAV helpers, and the synth.
+//  buildScore() opens here; the piece's score body follows (src/score.js), then kit/score-tail.js closes it.
+//  Helpers inside buildScore: pluck, noiseHit, sub, sweep, riser, chime, bass, blip, pad, drone, out, osc, env.
+//  Set `to = 'm'` (music bus) or `to = 's'` (sfx bus) before calling them. Notes: nz('D4').
+// =====================================================================
+// live preview: rAF on the 24fps grid; click to hear the score (?t=1.5 freezes a frame)
+const QS = new URLSearchParams(location.search);
+const LIVE = { audio: null, t0: 0, start: performance.now() };
+if (!QS.has('export')) {
+  const cv = document.getElementById('c');
+  if (QS.has('t')) renderFrame(parseFloat(QS.get('t')));
+  else {
+    const tick = () => {
+      const sec = LIVE.audio ? LIVE.audio.currentTime - LIVE.t0 : (performance.now() - LIVE.start) / 1000;
+      const t = ((sec % LOOP_T) + LOOP_T) % LOOP_T;
+      renderFrame(Math.floor(t * FPS) / FPS);
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  cv.addEventListener('click', async () => {
+    if (LIVE.audio || typeof buildScore !== 'function') return;
+    const ac = new AudioContext(), score = await buildScore(ac.sampleRate);
+    const buf = ac.createBuffer(2, score.left.length, score.sampleRate);
+    buf.copyToChannel(score.left, 0); buf.copyToChannel(score.right, 1);
+    const src = ac.createBufferSource(); src.buffer = buf; src.loop = true; src.connect(ac.destination);
+    LIVE.t0 = ac.currentTime + 0.05; src.start(LIVE.t0); LIVE.audio = ac;
+  });
+}
+
+const HZ = {
+  A1: 55.0, D2: 73.42, F2: 87.31, A2: 110.0, D3: 146.83, F3: 174.61, A3: 220.0, C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23,
+  Fs4: 369.99, A4: 440.0, B4: 493.88, C5: 523.25, D5: 587.33, E5: 659.25, Fs5: 739.99, A5: 880.0, D6: 1174.66, A6: 1760.0,
+};
+function makeNoise(ac, sec) {
+  const b = ac.createBuffer(1, Math.floor(sec * ac.sampleRate), ac.sampleRate), d = b.getChannelData(0), R = RNG('noise');
+  for (let i = 0; i < d.length; i++) d[i] = R.f() * 2 - 1;
+  return b;
+}
+function makeImpulse(ac, sec, decay) {
+  const n = Math.floor(sec * ac.sampleRate), b = ac.createBuffer(2, n, ac.sampleRate);
+  for (let c = 0; c < 2; c++) { const d = b.getChannelData(c), R = RNG('ir', c); for (let i = 0; i < n; i++) d[i] = (R.f() * 2 - 1) * Math.pow(1 - i / n, decay); }
+  return b;
+}
+function encodeWav(left, right, sr) {
+  const n = left.length, buf = new ArrayBuffer(44 + n * 4), v = new DataView(buf);
+  const ws = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  ws(0, 'RIFF'); v.setUint32(4, 36 + n * 4, true); ws(8, 'WAVE'); ws(12, 'fmt ');
+  v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 2, true); v.setUint32(24, sr, true);
+  v.setUint32(28, sr * 4, true); v.setUint16(32, 4, true); v.setUint16(34, 16, true);
+  ws(36, 'da' + 'ta'); v.setUint32(40, n * 4, true);
+  let o = 44;
+  for (let i = 0; i < n; i++) { v.setInt16(o, Math.round(clamp(left[i], -1, 1) * 32767), true); v.setInt16(o + 2, Math.round(clamp(right[i], -1, 1) * 32767), true); o += 4; }
+  return new Uint8Array(buf);
+}
+
+
+const MIDI = (m) => 440 * 2 ** ((m - 69) / 12);
+const NOTE = { D2: 38, A2: 45, D3: 50, E3: 52, Fs3: 54, A3: 57, D4: 62, E4: 64, Fs4: 66, G4: 67, A4: 69, B4: 71, Cs5: 73, D5: 74, E5: 76, Fs5: 78, A5: 81, B5: 83, D6: 86, E6: 88, Fs6: 90, A6: 93 };
+// any note name: 'D4', 'Fs4' / 'F#4' (sharp), 'Bb3' (flat); the table above is the fast path
+function noteNum(n) {
+  if (NOTE[n] != null) return NOTE[n];
+  const m = /^([A-G])(s|#|b)?(-?\d)$/.exec(n); if (!m) throw new Error(`unknown note "${n}"`);
+  return 12 * (Number(m[3]) + 1) + { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }[m[1]] + (m[2] === 'b' ? -1 : m[2] ? 1 : 0);
+}
+const nz = (n) => MIDI(noteNum(n));
+async function buildScore(sampleRate = 48000, part = 'mix', normIn = null) {
+  const TAIL = 3.0, len = Math.ceil((LOOP_T + TAIL) * sampleRate);
+  const ac = new OfflineAudioContext(2, len, sampleRate);
+  const master = ac.createGain(); master.gain.value = 0.8;
+  const comp = ac.createDynamicsCompressor();
+  comp.threshold.value = -16; comp.knee.value = 10; comp.ratio.value = 3.5; comp.attack.value = 0.004; comp.release.value = 0.2;
+  master.connect(comp); comp.connect(ac.destination);
+  const musicBus = ac.createGain(), sfxBus = ac.createGain();
+  musicBus.gain.value = part === 'sfx' ? 0 : 1; sfxBus.gain.value = part === 'music' ? 0 : 1;
+  musicBus.connect(master); sfxBus.connect(master);
+  // ducking + presence dip, driven by the narration (lines closer than 0.29s are merged)
+  const duck = ac.createGain(), dip = ac.createBiquadFilter();
+  dip.type = 'peaking'; dip.frequency.value = 2500; dip.Q.value = 1;
+  duck.connect(dip); dip.connect(musicBus);
+  const lines = [];
+  for (const n of TIMELINE.narration) { const L = lines[lines.length - 1]; if (L && n.t0 - L.t1 < 0.29) L.t1 = n.t1; else lines.push({ t0: n.t0, t1: n.t1 }); }
+  const DUCK = 10 ** (-3 / 20);
+  duck.gain.setValueAtTime(1, 0); dip.gain.setValueAtTime(0, 0);
+  for (const L of lines) {
+    duck.gain.setValueAtTime(1, Math.max(0, L.t0 - 0.1)); duck.gain.linearRampToValueAtTime(DUCK, L.t0);
+    duck.gain.setValueAtTime(DUCK, L.t1 + 0.03); duck.gain.linearRampToValueAtTime(1, L.t1 + 0.18);
+    dip.gain.setValueAtTime(0, Math.max(0, L.t0 - 0.1)); dip.gain.linearRampToValueAtTime(-6, L.t0);
+    dip.gain.setValueAtTime(-6, L.t1 + 0.03); dip.gain.linearRampToValueAtTime(0, L.t1 + 0.18);
+  }
+  const mkVerb = (dest, sec = 1.6, decay = 2.8, level = 0.3) => { const v = ac.createConvolver(); v.buffer = makeImpulse(ac, sec, decay); const g = ac.createGain(); g.gain.value = level; v.connect(g); g.connect(dest); return v; };
+  const verbs = { m: mkVerb(duck), s: mkVerb(sfxBus) }, shortVerb = verbs.m, longVerb = mkVerb(duck, 3.6, 1.6, 0.55);
+  const noise = makeNoise(ac, 3.0);
+  let to = 'm';   // which bus the helpers below write to
+
+  // the gain is silent until the envelope starts (a GainNode defaults to 1: a note whose oscillator starts first would click)
+  const env = (g, t, a, peak, d) => { g.gain.value = 0.0001; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(Math.max(0.0002, peak), t + a); g.gain.exponentialRampToValueAtTime(0.0001, t + a + d); };
+  const out = (node, pan = 0, send = 0) => {
+    const p = ac.createStereoPanner(); p.pan.value = clamp(pan, -1, 1); node.connect(p); p.connect(to === 'm' ? duck : sfxBus);
+    if (send) { const s = ac.createGain(); s.gain.value = send; node.connect(s); s.connect(verbs[to]); }
+  };
+  const osc = (type, f, t, stop) => { const o = ac.createOscillator(); o.type = type; o.frequency.setValueAtTime(f, t); o.start(t); o.stop(stop); return o; };
+  function pluck(t, f, vel, pan = 0, dur = 0.32, bright = 3200, send = 0.25) {
+    const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 2.5;
+    lp.frequency.setValueAtTime(bright, t); lp.frequency.exponentialRampToValueAtTime(380, t + dur);
+    const g = ac.createGain(); env(g, t, 0.003, vel, dur);
+    const g2 = ac.createGain(); g2.gain.value = 0.3;
+    osc('triangle', f, t, t + dur + 0.05).connect(lp);
+    osc('sine', f * 2.004, t, t + dur + 0.05).connect(g2); g2.connect(lp);
+    lp.connect(g); out(g, pan, send);
+  }
+  function noiseHit(t, dur, type, freq, q, vel, pan = 0, send = 0, sweepTo = 0) {
+    const src = ac.createBufferSource(); src.buffer = noise;
+    const f = ac.createBiquadFilter(); f.type = type; f.Q.value = q; f.frequency.setValueAtTime(freq, t);
+    if (sweepTo) f.frequency.exponentialRampToValueAtTime(sweepTo, t + dur);
+    const g = ac.createGain(); env(g, t, Math.min(0.004, dur * 0.3), vel, dur);
+    src.connect(f); f.connect(g); out(g, pan, send);
+    src.start(t, (t * 7.31) % 2.0); src.stop(t + dur + 0.05);
+  }
+  function sub(t, vel) {
+    const o = osc('sine', 120, t, t + 0.8); o.frequency.exponentialRampToValueAtTime(36, t + 0.3);
+    const g = ac.createGain(); env(g, t, 0.004, vel, 0.6); o.connect(g); out(g);
+    noiseHit(t, 0.07, 'lowpass', 1100, 0.7, vel * 0.45);
+  }
+  function sweep(t0, t1, vel, f0, f1, pan = 0) {
+    const src = ac.createBufferSource(); src.buffer = noise; src.loop = true;
+    const f = ac.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 1.1;
+    f.frequency.setValueAtTime(f0, t0); f.frequency.exponentialRampToValueAtTime(f1, t1);
+    const g = ac.createGain(); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vel, t1 - 0.03); g.gain.linearRampToValueAtTime(0.0001, t1 + 0.005);
+    src.connect(f); f.connect(g); out(g, pan, 0.2); src.start(t0, (t0 * 3.1) % 1.0); src.stop(t1 + 0.05);
+  }
+  function riser(t0, t1, vel) {
+    const o = osc('sawtooth', 110, t0, t1 + 0.02); o.frequency.exponentialRampToValueAtTime(1320, t1);
+    const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 6; lp.frequency.setValueAtTime(300, t0); lp.frequency.exponentialRampToValueAtTime(5000, t1);
+    const g = ac.createGain(); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vel, t1 - 0.01); g.gain.linearRampToValueAtTime(0.0001, t1 + 0.01);
+    o.connect(lp); lp.connect(g); out(g, 0, 0.3);
+    sweep(t0, t1, vel * 0.9, 400, 7000);
+  }
+  function chime(t, freqs, vel, pan = 0) {
+    freqs.forEach((f, i) => { const g = ac.createGain(), ti = t + i * 0.012; env(g, ti, 0.002, vel / (1 + i * 0.4), 1.3); osc('sine', f, ti, ti + 1.5).connect(g); out(g, pan + (i - 1) * 0.25, 0.6); });
+  }
+  function bass(t, f, vel) { const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 320; const g = ac.createGain(); env(g, t, 0.006, vel, 0.28); osc('triangle', f, t, t + 0.35).connect(lp); lp.connect(g); out(g); }
+  function blip(t, f0, f1, dur, vel, pan = 0) { const o = osc('sine', f0, t, t + dur + 0.05); o.frequency.exponentialRampToValueAtTime(f1, t + dur); const g = ac.createGain(); env(g, t, 0.002, vel, dur); o.connect(g); out(g, pan, 0.2); }
+
+  // ---- v2 instruments built from the helpers above
+  function pad(t0, t1, notes, peak, o = {}) {
+    const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = o.cut ?? 1200; lp.Q.value = 0.7;
+    const g = ac.createGain(), hold = o.swellTo ?? peak;
+    g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(peak, t0 + (o.att ?? 0.4));
+    if (o.swellTo) g.gain.linearRampToValueAtTime(o.swellTo, o.swellAt);
+    g.gain.setValueAtTime(hold, t1 - (o.rel ?? 0.3)); g.gain.exponentialRampToValueAtTime(0.0001, t1);
+    notes.forEach((n, i) => { for (const det of [-7, 7]) { const oo = osc(o.type ?? 'sawtooth', nz(n), t0, t1 + 0.05); oo.detune.value = det + i; oo.connect(lp); } });
+    lp.connect(g); out(g, o.pan ?? 0, o.send ?? 0.4);
+  }
+  function drone(t0, t1, f, peak, o = {}) {
+    const g = ac.createGain(); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(peak, t0 + (o.att ?? 0.5));
+    g.gain.setValueAtTime(peak, t1 - (o.rel ?? 0.4)); g.gain.exponentialRampToValueAtTime(0.0001, t1);
+    osc('sine', f, t0, t1 + 0.05).connect(g); out(g, 0, 0);
+  }
+  const claudeMotif = (t, notes, vel) => notes.forEach(([n, dt], i) => pluck(t + dt, nz(n), vel, -0.15 + i * 0.1, 0.6, 1300, 0.35));
+  const childMotif = (t, notes, vel, bright = 5200, send = 0.3) => notes.forEach(([n, dt], i) => pluck(t + dt, nz(n), vel, 0.2 - i * 0.1, 0.32, bright, send));
+  // TRILHA — agentes em 2027: pad calmo por ato, um pluck em cada corte, blips nas quedas e nos números.
+  const T = TIMELINE, C0 = T0;
+  to = 'm';
+  const ACORDES = [['D3', 'A3', 'E4'], ['A2', 'E3', 'Cs4'], ['B2', 'Fs3', 'D4'], ['G2', 'D3', 'B3']];
+  C0.forEach((t, i) => pad(t, TF(i) + 0.05, ACORDES[i % 4], 0.028, { type: 'triangle', cut: 1300, att: 0.3, rel: 0.3, send: 0.5 }));
+  C0.forEach((t, i) => { if (i) pluck(t, nz(['A4', 'E4', 'Fs4', 'D4'][i % 4]), 0.12, (i % 2 ? 0.15 : -0.15), 0.6, 2200, 0.3); });
+  to = 's';
+  C0.forEach((t) => { for (let k = 0; k < 3; k++) blip(t + 0.1 + k * 0.08, 900 + k * 120, 700, 0.025, 0.03); });
+  [VW(0, 'agentes'), VW(1, 'cinquenta'), VW(2, 'quatrocentos'), VW(3, 'cinco'), VW(5, 'quarenta'), VW(6, 'setenta'), VW(8, 'confere')].forEach((t) => blip(t, 1400, 2200, 0.06, 0.035));
+  noiseHit(VW(4, 'apagou'), 0.5, 'bandpass', 700, 1.2, 0.04, 0, 0.2, 1800);
+  sweep(T0[8] - 0.45, T0[8], 0.01, 500, 2400, 0);
+  // =====================================================================
+  //  kit/score-tail.js — render, fold the tail over the loop point, loudness stage
+  //  (RMS-normalise to -17 dBFS, look-ahead limiter at -1 dBFS; stems share the mix gain curve)
+  // =====================================================================
+  const buf = await ac.startRendering();
+  // fold the tail over the loop point so the loop is seamless
+  const N = Math.round(LOOP_T * sampleRate), L = new Float32Array(N), Rr = new Float32Array(N);
+  const c0 = buf.getChannelData(0), c1 = buf.getChannelData(1);
+  for (let i = 0; i < N; i++) { L[i] = c0[i] + (i + N < len ? c0[i + N] : 0); Rr[i] = c1[i] + (i + N < len ? c1[i + N] : 0); }
+  // loudness for a phone (subagents-short): RMS-normalise to -17 dBFS, then a look-ahead limiter at -1 dBFS.
+  // Stems reuse the mix's gain and gain curve, so they sum back to the mix.
+  let k = normIn?.k, g = normIn?.g;
+  if (!g) {
+    let sum = 0; for (let i = 0; i < N; i++) sum += (L[i] * L[i] + Rr[i] * Rr[i]) / 2;
+    k = 10 ** (-17 / 20) / Math.sqrt(sum / N || 1e-12);
+    const ceil = 0.89; g = new Float32Array(N);
+    for (let i = 0; i < N; i++) { const p = Math.max(Math.abs(L[i]), Math.abs(Rr[i])) * k; g[i] = p > ceil ? ceil / p : 1; }
+    const att = Math.exp(-1 / (0.0015 * sampleRate)), rel = Math.exp(-1 / (0.09 * sampleRate));
+    for (let i = N - 2; i >= 0; i--) g[i] = Math.min(g[i], 1 - (1 - g[i + 1]) * att);
+    let r = 1; for (let i = 0; i < N; i++) { r = Math.min(g[i], 1 - (1 - r) * rel); g[i] = r; }
+  }
+  for (let i = 0; i < N; i++) { L[i] *= k * g[i]; Rr[i] *= k * g[i]; }
+  return { left: L, right: Rr, sampleRate, norm: { k, g } };
+}
+function wavB64(s) {
+  const bytes = encodeWav(s.left, s.right, s.sampleRate);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+async function renderAudioWav() { return wavB64(await buildScore(48000, 'mix')); }
+async function renderAudioStems() {
+  const mix = await buildScore(48000, 'mix');
+  const music = await buildScore(48000, 'music', mix.norm), sfx = await buildScore(48000, 'sfx', mix.norm);
+  return { music: wavB64(music), sfx: wavB64(sfx) };
+}
+window.renderAudioWav = renderAudioWav;
+window.renderAudioStems = renderAudioStems;
+</script>
+</body>
+</html>

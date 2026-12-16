@@ -1,10 +1,10 @@
-"""Faxina segura do projeto (regras em REFERÊNCIAS/ORGANIZACAO.md). Nunca apaga fonte, entrega nem ferramenta.
+"""Faxina segura do projeto (regras em 02-REFERENCIAS/ORGANIZACAO.md). Nunca apaga fonte, entrega nem ferramenta.
 
 Uso:
   python -I 00-SISTEMA/bin/limpeza.py           # relatório + faxina segura
   python -I 00-SISTEMA/bin/limpeza.py --so-ver  # só relatório
 
-Faz: duplicatas em PROJETOS/ viram link do mesmo arquivo (0 perda), apaga __pycache__, pastas vazias,
+Faz: duplicatas em 04-PROJETOS/ viram link do mesmo arquivo (0 perda), apaga __pycache__, pastas vazias,
 cópia velha do celular, lotes temporários de referência. Avisa (não apaga): arquivo solto na raiz,
 vídeo esquecido na PESQUISA (deveria ir para o CATALOGO), cache do YouTube de série encerrada, pastas _teste/_backup/tmp.
 """
@@ -14,9 +14,10 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 R = Path(__file__).resolve().parents[2]
 SO_VER = "--so-ver" in sys.argv
-RAIZ_OK = {"00-SISTEMA", "CARROSSEIS", "CLAUDE.md", "FERRAMENTAS", "PASSO-A-PASSO.md", "PESQUISA", "PROJETOS",
-           "REFERÊNCIAS", "VIDEO BRUTO", "VIDEOS PRONTOS", "skills-lock.json", ".claude", ".mcp.json", "YOUTUBE",
-           "AGENTS.md", ".tmp-agente", ".git", ".gitignore", "instalar.ps1", "README.md", "_memoria-claude"}
+RAIZ_OK = {"00-SISTEMA", "05-CARROSSEIS", "CLAUDE.md", "01-FERRAMENTAS", "PASSO-A-PASSO.md", "03-PESQUISA", "04-PROJETOS",
+           "02-REFERENCIAS", "07-VIDEO-BRUTO", "06-VIDEOS-PRONTOS", "skills-lock.json", ".claude", ".mcp.json", "YOUTUBE",
+           "AGENTS.md", ".tmp-agente", ".git", ".gitignore", "instalar.ps1", "README.md", "08-MEMORIA-CLAUDE",
+           "INICIAR STUDIO.cmd", "X-GO STUDIO.lnk", "X-GO STUDIO (navegador).lnk"}
 liberado, avisos = 0, []
 
 
@@ -56,8 +57,8 @@ def lixeira(p: Path) -> bool:
 
 # 1) duplicatas em PROJETOS (v1/v2/v3 do mesmo vídeo) -> hardlink
 por_tam = collections.defaultdict(list)  # hash só quando o tamanho repete (rápido); arquivo travado é pulado
-ARV = {b: list(varre(R / b)) for b in ("PROJETOS", "CARROSSEIS")}  # 1 varredura só, reaproveitada abaixo
-for f, d, t in ARV["PROJETOS"]:
+ARV = {b: list(varre(R / b)) for b in ("04-PROJETOS", "05-CARROSSEIS")}  # 1 varredura só, reaproveitada abaixo
+for f, d, t in ARV["04-PROJETOS"]:
     if not d and t > 150_000:
         por_tam[t].append(f)
 
@@ -89,9 +90,9 @@ for (t, _), fs in grupos.items():
 # 2) lixo regenerável
 lixo = list(R.glob("00-SISTEMA/**/__pycache__")) + list((R / "00-SISTEMA/cache/celular").glob("*.mp4"))
 lixo += [R / ".tmp-agente/lixo"]
-lixo += [p for p in (R / "REFERÊNCIAS").glob("_lote*")] + [R / "REFERÊNCIAS/_downloads"]
+lixo += [p for p in (R / "02-REFERENCIAS").glob("_lote*")] + [R / "02-REFERENCIAS/_downloads"]
 rec = time.time() - 3600  # não mexe em projeto que está sendo produzido agora
-proj = [d for d in (R / "PROJETOS").iterdir() if d.is_dir()]
+proj = [d for d in (R / "04-PROJETOS").iterdir() if d.is_dir()]
 for d in proj:
     if (d / "previa/_FINAL.jpg").exists() or (d / "previa/_MOSAICO.jpg").exists():
         if not (d / "render_bruto.mp4").exists():
@@ -129,24 +130,24 @@ for d in proj:
 for p in R.iterdir():
     if p.name not in RAIZ_OK:
         avisos.append(f"solto na raiz: {p.name}")
-for p in (R / "PESQUISA").rglob("*.mp4"):
+for p in (R / "03-PESQUISA").rglob("*.mp4"):
     avisos.append(f"vídeo na PESQUISA (promova: catalogar.py nova auto ... viral): {p.relative_to(R)}")
-for p, _d, _t in ARV["PROJETOS"] + ARV["CARROSSEIS"]:
+for p, _d, _t in ARV["04-PROJETOS"] + ARV["05-CARROSSEIS"]:
     if _d and any(k in p.name.lower() for k in ("_teste", "_backup", "tmp", "render_bruto")):
         avisos.append(f"pasta temporária: {p.relative_to(R)}")
 yt = R / "00-SISTEMA/cache/youtube"
 for p in (yt.iterdir() if yt.exists() else []):
     avisos.append(f"cache YouTube {p.name} ({mb(tam(p))}): se a série acabou, `cortes.py limpar {p.name}`")
-for p in sorted((R / "PROJETOS").iterdir()):
+for p in sorted((R / "04-PROJETOS").iterdir()):
     if not (p / "roteiro.json").exists() and not (p / "ROTEIRO.md").exists():
         avisos.append(f"projeto sem roteiro (lixo?): {p.name}")
 
 if not SO_VER:
-    for d in sorted((R / "PROJETOS").rglob("*"), key=lambda x: -len(x.parts)):
+    for d in sorted((R / "04-PROJETOS").rglob("*"), key=lambda x: -len(x.parts)):
         if d.is_dir() and not any(d.iterdir()):
             d.rmdir()
 
 print(("Liberaria " if SO_VER else "Liberado ") + mb(liberado))
 for a in avisos:
     print("⚠️ " + a)
-print("Tamanhos:", " · ".join(f"{n} {mb(tam(R / n))}" for n in ("PROJETOS", "VIDEOS PRONTOS", "REFERÊNCIAS", "CARROSSEIS", "PESQUISA")))
+print("Tamanhos:", " · ".join(f"{n} {mb(tam(R / n))}" for n in ("04-PROJETOS", "06-VIDEOS-PRONTOS", "02-REFERENCIAS", "05-CARROSSEIS", "03-PESQUISA")))

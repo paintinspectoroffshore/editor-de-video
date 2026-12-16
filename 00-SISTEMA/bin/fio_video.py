@@ -66,7 +66,7 @@ def gerar(lote, slug):
     falas = S["falas"] + [CTA]
     fontes = S.get("fontes") or [f"Estrelas, forks, licença e data: API do GitHub, {S.get('repo')}, 09/12/2026.", f"Site: {S.get('site', '')}"]
     (d / "ROTEIRO.md").write_text(
-        f"titulo: {S['titulo']}\ntrilha: {S.get('trilha', 'synthwave_sun-in-your-eyes.mp3')}\ntempo: 1.36\ntempoFinal: 1.15\nduracaoMax: 32\n"
+        f"titulo: {S['titulo']}\ntrilha: {S.get('trilha', 'unica')}\ntempo: 1.36\ntempoFinal: 1.15\nduracaoMax: 32\n"
         f"destaques: {S.get('destaques', '')}\npronuncia: {S.get('pronuncia', '')}\n\n" + "\n".join(f"{i + 1}. {f}" for i, f in enumerate(falas)) +
         "\n\n## Fontes\n" + "\n".join(f"- {x}" for x in fontes) + "\n", encoding="utf-8")
     (d / "LEGENDA.md").write_text(S["legenda"], encoding="utf-8")

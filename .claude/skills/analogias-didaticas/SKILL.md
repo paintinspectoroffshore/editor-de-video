@@ -2,6 +2,10 @@
 name: analogias-didaticas
 description: Use para explicar um conceito técnico (API, Docker, blockchain, IA, MCP, nuvem) para uma criança de 10 anos em Reel ou carrossel, com analogia do dia a dia, exemplo concreto e cuidado para não distorcer o fato. Use quando a fala ficar jargão ou "técnica demais".
 ---
+
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Analogias didáticas
 
 Regra do PADRÃO 01: didática de criança de 10 anos, passo a passo (o quê → como → prova → consequência).

@@ -1,11 +1,11 @@
-"""Construtor do estilo 104 · PÔSTER SUÍÇO (círculo vermelho + recorte P&B). BIBLIOTECA: REFERÊNCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md
+"""Construtor do estilo 104 · PÔSTER SUÍÇO (círculo vermelho + recorte P&B). BIBLIOTECA: 02-REFERENCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md
 Linha de produção (mesma voz/fotos do padrão 01; só muda a composição Poster104):
   python 00-SISTEMA/bin/poster104.py novo <slug>        pasta + ROTEIRO.md + montar.py modelo + avatar
   python 00-SISTEMA/bin/padrao01.py voz <slug>          voz Well -> tempos de cada palavra
   python 00-SISTEMA/bin/fotos.py viavel ... / baixar ... ; python -I 00-SISTEMA/bin/recortar.py _orig assets/fotos nome ...
   python 00-SISTEMA/bin/poster104.py previa <slug>      montar.py + tsc + mosaico (1 quadro no meio de cada plano)
   python 00-SISTEMA/bin/poster104.py entrega <slug>     render + checagem + ritmo + Hermes (padrao01) + conferir contra a ref. 104
-Uso no montar.py (modelo: PROJETOS/11-12-2026_buraco-negro-poster/montar.py):
+Uso no montar.py (modelo: 04-PROJETOS/11-12-2026_buraco-negro-poster/montar.py):
     import sys; sys.path.insert(0, r"<raiz>/00-SISTEMA/bin"); from poster104 import Poster
     s = Poster(__file__)
     s.plano(0, "abertura", figura="astronauta.png", titulo=["**BURACO", "**NEGRO"])
@@ -21,7 +21,7 @@ except Exception: pass
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.normpath(os.path.join(AQUI, "..", ".."))
-REF = os.path.join(RAIZ, "REFERÊNCIAS", "CATALOGO", "104_poster-suico-circulo-vermelho-recorte")
+REF = os.path.join(RAIZ, "02-REFERENCIAS", "CATALOGO", "104_poster-suico-circulo-vermelho-recorte")
 CINZA_G, TINTA = "#4A4A4A", "#111111"
 ALVO_FRASE = 1.25   # s: a ref troca o texto a cada 1,32 s
 
@@ -247,7 +247,7 @@ def main():
         if _sh([sys.executable, str(d / "montar.py")]): sys.exit(1)
         _sh([sys.executable, os.path.join(AQUI, "padrao01.py"), "entrega", slug, "--sem-enviar"])
         import glob
-        mp4 = sorted(glob.glob(os.path.join(RAIZ, "VIDEOS PRONTOS", f"*-{slug}.mp4")))
+        mp4 = sorted(glob.glob(os.path.join(RAIZ, "06-VIDEOS-PRONTOS", f"*-{slug}.mp4")))
         if not mp4: sys.exit("✗ MP4 não saiu")
         out = subprocess.run([sys.executable, "-I", os.path.join(AQUI, "dissecar.py"), "conferir", mp4[-1], REF], capture_output=True, text=True,
                              encoding="utf-8", errors="replace", env={**os.environ, "PYTHONIOENCODING": "utf-8"}).stdout

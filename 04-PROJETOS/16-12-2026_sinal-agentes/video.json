@@ -1,0 +1,107 @@
+{
+ "titulo": "Agentes de IA: como funcionam em 2026 e como serão em 2027",
+ "palavras": "audio/narracao.words.json",
+ "duracao": 30,
+ "destaques": [
+  "WhatsApp.",
+  "agente",
+  "40%",
+  "modelo",
+  "memória",
+  "ferramentas",
+  "automação.",
+  "Errou?",
+  "2027,",
+  "equipe.",
+  "orquestra.",
+  "pronto,",
+  "dorme.",
+  "gente.",
+  "dados",
+  "novo.",
+  "tarefa.",
+  "executam.",
+  "porta."
+ ],
+ "trocas": [
+  [
+   "quarenta por cento",
+   "40%"
+  ]
+ ],
+ "cenas": [
+  {
+   "id": "f1",
+   "modulo": "cenas/f1.js",
+   "ini": 0,
+   "transicao": "viagem",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f3",
+   "modulo": "cenas/f3.js",
+   "ini": 4.1,
+   "transicao": "viagem",
+   "nota": "Previsão do Gartner, via IT Forum",
+   "notaY": 1440
+  },
+  {
+   "id": "f4",
+   "modulo": "cenas/f4.js",
+   "ini": 8.67,
+   "transicao": "mergulho",
+   "nota": "Ilustração: um agente por dentro",
+   "notaY": 1440
+  },
+  {
+   "id": "f5",
+   "modulo": "cenas/f5.js",
+   "ini": 12.6,
+   "transicao": "lado",
+   "nota": "Ilustração",
+   "notaY": 1440
+  },
+  {
+   "id": "f6",
+   "modulo": "cenas/f6.js",
+   "ini": 15.77,
+   "transicao": "ponto",
+   "nota": "Ilustração",
+   "notaY": 1440
+  },
+  {
+   "id": "f7",
+   "modulo": "cenas/f7.js",
+   "ini": 17.6,
+   "transicao": "escuro",
+   "nota": "Previsão do Gartner, via IT Forum",
+   "notaY": 1584
+  },
+  {
+   "id": "f8",
+   "modulo": "cenas/f8.js",
+   "ini": 22.87,
+   "transicao": "mergulho",
+   "nota": "Ilustração",
+   "notaY": 1440
+  },
+  {
+   "id": "f9",
+   "modulo": "cenas/f9.js",
+   "ini": 24.7,
+   "transicao": "escuro",
+   "nota": "Ilustração",
+   "notaY": 1440
+  },
+  {
+   "id": "fim",
+   "modulo": "cenas/f1.js",
+   "ini": 27.07,
+   "transicao": "viagem",
+   "nota": "Ilustração",
+   "params": {
+    "fim": true
+   }
+  }
+ ]
+}

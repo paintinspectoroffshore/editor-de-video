@@ -4,7 +4,7 @@
     {
       "name": "xgo-studio",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["FERRAMENTAS/Studio/01-servidor/servidor.py", "--sem-abrir"],
+      "runtimeArgs": ["01-FERRAMENTAS/Studio/01-servidor/servidor.py", "--sem-abrir"],
       "port": 4340
     }
   ]

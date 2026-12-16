@@ -2,12 +2,12 @@
 """
 Pipeline de produção de Reels — do roteiro ao MP4 publicado.
 
-    python produzir.py novo <slug>          cria PROJETOS/DD-MM-AAAA_<slug>/ com roteiro modelo
+    python produzir.py novo <slug>          cria 04-PROJETOS/DD-MM-AAAA_<slug>/ com roteiro modelo
     python produzir.py voz <projeto>        narração TTS por cena (pula se houver gravação sua)
     python produzir.py legendas <projeto>   Whisper -> timestamps palavra a palavra
     python produzir.py previa <projeto>     renderiza 4 frames-chave em previa/ para revisão
     python produzir.py render <projeto>     renderiza o vídeo (Remotion)
-    python produzir.py finalizar <projeto>  loudness -14 LUFS -> VIDEOS PRONTOS/NN-<slug>.mp4 (numerado, sem capa)
+    python produzir.py finalizar <projeto>  loudness -14 LUFS -> 06-VIDEOS-PRONTOS/NN-<slug>.mp4 (numerado, sem capa)
     python produzir.py tudo <projeto>       voz -> legendas -> render -> finalizar
     python produzir.py rapido <projeto>     voz -> legendas -> previa (_MOSAICO.jpg)   [após aprovar roteiro]
     python produzir.py entrega <projeto>    render -> finalizar -> checar (_FINAL.jpg) [após aprovar prévia]
@@ -17,7 +17,7 @@ Pipeline de produção de Reels — do roteiro ao MP4 publicado.
     python produzir.py limpar <projeto>     apaga intermediários (render bruto, frames soltos, cópias no Remotion)
     python produzir.py cardapio traco       gera templates/traco_blocos.md (tipos de bloco + props) do .tsx + doc
     python produzir.py montar <projeto>     ROTEIRO.md (falas `N. texto` + `→ tipo k=v`) -> roteiro.json
-    python produzir.py carrossel-novo <slug> cria CARROSSEIS/DD-MM-AAAA_<slug>/ (uma pasta isolada por carrossel)
+    python produzir.py carrossel-novo <slug> cria 05-CARROSSEIS/DD-MM-AAAA_<slug>/ (uma pasta isolada por carrossel)
     python produzir.py carrossel <slug>     carrossel.json -> slides/slide01.jpg… (1080x1350) + _MOSAICO.jpg
     python produzir.py carrossel-animado <slug> [previa]  carrossel-animado.json -> paginas/pagina01.mp4… (4:5, padrão 01 + diagrama)
 
@@ -29,7 +29,7 @@ cai sozinho para edge-tts sem chave/créditos. Tempos por palavra da ElevenLabs 
     e o import de eleven.py, então NENHUMA chamada à ElevenLabs (nem saldo/cache) é possível.
     Use em versões novas de um vídeo já narrado (copie audio/ com os tempos).
 
-<projeto> = nome da pasta em PROJETOS/ (ou o slug, se for único).
+<projeto> = nome da pasta em 04-PROJETOS/ (ou o slug, se for único).
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import difflib
@@ -49,10 +49,10 @@ import pastas
 
 RAIZ = Path(__file__).resolve().parents[2]
 SISTEMA = RAIZ / "00-SISTEMA"
-PROJETOS = RAIZ / "PROJETOS"
-PRONTOS = RAIZ / "VIDEOS PRONTOS"
-CARROSSEIS = RAIZ / "CARROSSEIS"
-REMOTION = RAIZ / "FERRAMENTAS" / "Remotion"
+PROJETOS = RAIZ / "04-PROJETOS"
+PRONTOS = RAIZ / "06-VIDEOS-PRONTOS"
+CARROSSEIS = RAIZ / "05-CARROSSEIS"
+REMOTION = RAIZ / "01-FERRAMENTAS" / "Remotion"
 FPS = 30
 VOZ_PADRAO = "pt-BR-AntonioNeural"   # reserva grátis (edge-tts)
 VELOCIDADE_PADRAO = "+12%"   # ~170-190 ppm, ritmo das referências
@@ -87,7 +87,7 @@ def _liga(a, b):
 
 
 def _public(proj: Path) -> Path:
-    """Deixa em FERRAMENTAS/Remotion/public SÓ a mídia do projeto atual (não acumula cópias de projetos antigos)."""
+    """Deixa em 01-FERRAMENTAS/Remotion/public SÓ a mídia do projeto atual (não acumula cópias de projetos antigos)."""
     raiz = REMOTION / "public"
     raiz.mkdir(exist_ok=True)
     for d in raiz.iterdir():
@@ -525,8 +525,15 @@ def _props(proj: Path) -> Path:
     if words.exists():
         props["palavras"] = json.loads(words.read_text(encoding="utf-8"))
 
+    import sons   # 16/12/2026: efeitos gravados variam a cada uso e a trilha é composta para o tema (sons.py)
+    if props.get("sons"):
+        props["sons"] = [dict(s) for s in props["sons"]]
+        for i, s in enumerate(props["sons"]):
+            if r.get("composicao") == "Isometrico" and s["arq"] == "whoosh.wav": continue   # o 103 usa esse nome para calar a viagem
+            a, g = sons.variante(s["arq"], i, proj.name)
+            s["arq"] = a.relative_to(sons.SFX).as_posix(); s["vol"] = round(s.get("vol", .1) * g, 4)
     if r.get("trilha"):
-        musica = SISTEMA / "assets" / "musica" / r["trilha"]
+        musica = sons.trilha_do_projeto(proj) if r["trilha"] in sons.PADRAO else SISTEMA / "assets" / "musica" / r["trilha"]
         if musica.exists():
             ini = float(r.get("trilhaInicio") or 0)   # TRILHA.md regra 4: música entra no beat, sem intro lenta
             if ini > 0:
@@ -594,7 +601,8 @@ def achar_carrossel(nome: str) -> Path:
 
 
 def carrossel(pasta: Path) -> None:
-    """CARROSSEIS/<slug>/carrossel.json -> slides/slide01.jpg … (1080x1350 JPEG, pronto p/ API) + _MOSAICO.jpg"""
+    """05-CARROSSEIS/<slug>/carrossel.json -> slides/slide01.jpg … (1080x1350 JPEG, pronto p/ API) + _MOSAICO.jpg"""
+    __import__("design_check").exigir(pasta, carrossel=True)   # skill direcao-de-arte
     r = json.loads((pasta / "carrossel.json").read_text(encoding="utf-8"))
     _public(pasta)
     r["base"] = pasta.name
@@ -622,8 +630,9 @@ def carrossel(pasta: Path) -> None:
 
 
 def carrossel_animado(pasta: Path, so_previa: bool) -> None:
-    """CARROSSEIS/<slug>/carrossel-animado.json -> paginas/paginaNN.mp4 (1 vídeo por página) + _MOSAICO.jpg.
+    """05-CARROSSEIS/<slug>/carrossel-animado.json -> paginas/paginaNN.mp4 (1 vídeo por página) + _MOSAICO.jpg.
     previa: só 3 quadros por página (40%, 70%, fim) no mosaico, sem render."""
+    __import__("design_check").exigir(pasta, final=not so_previa, carrossel=True)   # skill direcao-de-arte
     from PIL import Image
     r = json.loads((pasta / "carrossel-animado.json").read_text(encoding="utf-8"))
     comp = r.pop("composicao", "CarrosselQuadro")
@@ -669,7 +678,7 @@ def render(proj: Path) -> None:
 
 
 def video_final(proj: Path) -> Path:
-    """MP4 final numerado: VIDEOS PRONTOS/NN-<slug>.mp4 (ou já movido para _publicados/). Novo = próximo número."""
+    """MP4 final numerado: 06-VIDEOS-PRONTOS/NN-<slug>.mp4 (ou já movido para _publicados/). Novo = próximo número."""
     slug = pastas.slug_de(proj.name)
     destinos = (PRONTOS, PRONTOS / "_publicados")
     # 09/12/2026: lia só 2 dígitos ([0-9][0-9]-) e, depois do 99, repetia "100-" em todo vídeo novo. Agora aceita qualquer nº de dígitos.

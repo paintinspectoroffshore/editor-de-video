@@ -1,0 +1,1748 @@
+{
+ "titulo": "O efeito IKEA",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 40.0,
+ "respiroFinal": 1.2,
+ "trilha": "hiphop_never-going-broke.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "6g4Oo5dF8KmqNhbuAFP1",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.32,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.2
+ },
+ "pronuncia": {},
+ "destaques": [
+  "trabalho,",
+  "cinco",
+  "centavos,",
+  "vinte",
+  "e",
+  "três,",
+  "suor",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3250
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.013,
+   "x": 490,
+   "y": 822,
+   "z": 1.22,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.02,
+   "d": 4.42,
+   "x": 680,
+   "y": 1052,
+   "z": 0.96,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 3.283,
+   "d": 0.637,
+   "x": 1120,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 4.155,
+   "d": 1.105,
+   "x": 1650,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": 5.091,
+   "d": 5.2,
+   "x": 1650,
+   "y": 1092,
+   "z": 1.05,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 8.117,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 8.989,
+   "d": 1.105,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 10.947,
+   "d": 5.98,
+   "x": 2710,
+   "y": 1092,
+   "z": 1.07,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 14.217,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 15.09,
+   "d": 1.105,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 15.622,
+   "d": 4.42,
+   "x": 2710,
+   "y": 2237,
+   "z": 1.05,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 17.983,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 18.855,
+   "d": 1.105,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 20.88,
+   "d": 4.68,
+   "x": 1650,
+   "y": 2237,
+   "z": 1.05,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 23.083,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 23.956,
+   "d": 1.105,
+   "x": 590,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 24.214,
+   "d": 5.2,
+   "x": 590,
+   "y": 2237,
+   "z": 1.05,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 26.767,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 1705.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 28.667,
+   "d": 3.6,
+   "x": 1580.0,
+   "y": 1350,
+   "z": 0.392,
+   "r": 0,
+   "i": 0,
+   "e": "lin"
+  },
+  {
+   "t": 32.367,
+   "d": 3.6,
+   "x": 1720.0,
+   "y": 1900,
+   "z": 0.392,
+   "r": 0,
+   "i": 0,
+   "e": "lin"
+  },
+  {
+   "t": 33.771,
+   "d": 4.5,
+   "x": 1650.0,
+   "y": 1665.0,
+   "z": 0.417,
+   "r": 0,
+   "i": 0,
+   "e": "lin"
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 0.1,
+   "d": 0.25,
+   "x": 882,
+   "y": 675,
+   "pts": [
+    [
+     882,
+     675
+    ],
+    [
+     872,
+     695
+    ]
+   ],
+   "L": 22,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.667,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 0.35,
+   "d": 0.6,
+   "x": 872,
+   "y": 765,
+   "pts": [
+    [
+     872,
+     765
+    ],
+    [
+     890,
+     765
+    ],
+    [
+     899,
+     765
+    ],
+    [
+     906,
+     764
+    ],
+    [
+     911,
+     763
+    ],
+    [
+     916,
+     761
+    ],
+    [
+     920,
+     758
+    ],
+    [
+     926,
+     755
+    ],
+    [
+     932,
+     750
+    ],
+    [
+     945,
+     739
+    ]
+   ],
+   "L": 83,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.681,
+   "da": 0.052
+  },
+  {
+   "tipo": "trilho",
+   "t": 2.533,
+   "d": 1.0,
+   "x": 1065,
+   "y": 739,
+   "pts": [
+    [
+     1065,
+     739
+    ],
+    [
+     1065,
+     649
+    ],
+    [
+     1065,
+     605
+    ],
+    [
+     1066,
+     577
+    ],
+    [
+     1068,
+     556
+    ],
+    [
+     1070,
+     540
+    ],
+    [
+     1072,
+     528
+    ],
+    [
+     1075,
+     518
+    ],
+    [
+     1078,
+     512
+    ],
+    [
+     1082,
+     508
+    ],
+    [
+     1087,
+     505
+    ],
+    [
+     1094,
+     502
+    ],
+    [
+     1102,
+     500
+    ],
+    [
+     1111,
+     498
+    ],
+    [
+     1124,
+     496
+    ],
+    [
+     1141,
+     495
+    ],
+    [
+     1166,
+     495
+    ],
+    [
+     1218,
+     495
+    ]
+   ],
+   "L": 379,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.733,
+   "da": 0.238
+  },
+  {
+   "tipo": "trilho",
+   "t": 3.583,
+   "d": 0.25,
+   "x": 1275,
+   "y": 543,
+   "pts": [
+    [
+     1275,
+     543
+    ],
+    [
+     1275,
+     535
+    ]
+   ],
+   "L": 8,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.971,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 6.867,
+   "d": 1.5,
+   "x": 1118,
+   "y": 535,
+   "pts": [
+    [
+     1118,
+     535
+    ],
+    [
+     1096,
+     518
+    ],
+    [
+     1084,
+     510
+    ],
+    [
+     1077,
+     504
+    ],
+    [
+     1070,
+     498
+    ],
+    [
+     1065,
+     494
+    ],
+    [
+     1060,
+     490
+    ],
+    [
+     1056,
+     486
+    ],
+    [
+     1052,
+     482
+    ],
+    [
+     1048,
+     478
+    ],
+    [
+     1047,
+     473
+    ],
+    [
+     1049,
+     468
+    ],
+    [
+     1054,
+     461
+    ],
+    [
+     1061,
+     454
+    ],
+    [
+     1072,
+     445
+    ],
+    [
+     1085,
+     436
+    ],
+    [
+     1101,
+     426
+    ],
+    [
+     1119,
+     414
+    ],
+    [
+     1152,
+     405
+    ],
+    [
+     1198,
+     396
+    ],
+    [
+     1257,
+     389
+    ],
+    [
+     1330,
+     383
+    ],
+    [
+     1417,
+     379
+    ],
+    [
+     1517,
+     376
+    ],
+    [
+     1631,
+     375
+    ],
+    [
+     1759,
+     375
+    ],
+    [
+     1871,
+     376
+    ],
+    [
+     1969,
+     377
+    ],
+    [
+     2052,
+     379
+    ],
+    [
+     2120,
+     382
+    ],
+    [
+     2174,
+     386
+    ],
+    [
+     2214,
+     392
+    ],
+    [
+     2243,
+     401
+    ],
+    [
+     2271,
+     420
+    ]
+   ],
+   "L": 1384,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 27.977,
+   "da": 0.871
+  },
+  {
+   "tipo": "trilho",
+   "t": 9.755,
+   "d": 1.0,
+   "x": 2271,
+   "y": 522,
+   "pts": [
+    [
+     2271,
+     522
+    ],
+    [
+     2235,
+     585
+    ]
+   ],
+   "L": 73,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.847,
+   "da": 0.046
+  },
+  {
+   "tipo": "trilho",
+   "t": 11.677,
+   "d": 1.0,
+   "x": 2655,
+   "y": 1079,
+   "pts": [
+    [
+     2655,
+     1079
+    ],
+    [
+     2655,
+     1184
+    ]
+   ],
+   "L": 105,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.893,
+   "da": 0.066
+  },
+  {
+   "tipo": "trilho",
+   "t": 12.727,
+   "d": 0.838,
+   "x": 2655,
+   "y": 1184,
+   "pts": [
+    [
+     2655,
+     1184
+    ],
+    [
+     2655,
+     1210
+    ],
+    [
+     2655,
+     1223
+    ],
+    [
+     2654,
+     1231
+    ],
+    [
+     2653,
+     1238
+    ],
+    [
+     2652,
+     1244
+    ],
+    [
+     2650,
+     1250
+    ],
+    [
+     2648,
+     1255
+    ],
+    [
+     2645,
+     1262
+    ],
+    [
+     2637,
+     1275
+    ]
+   ],
+   "L": 96,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 28.959,
+   "da": 0.06
+  },
+  {
+   "tipo": "trilho",
+   "t": 13.615,
+   "d": 0.852,
+   "x": 2283,
+   "y": 1518,
+   "pts": [
+    [
+     2283,
+     1518
+    ],
+    [
+     2295,
+     1575
+    ]
+   ],
+   "L": 58,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.02,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 14.517,
+   "d": 0.3,
+   "x": 2925,
+   "y": 1674,
+   "pts": [
+    [
+     2925,
+     1674
+    ],
+    [
+     2897,
+     1725
+    ]
+   ],
+   "L": 58,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.056,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 16.037,
+   "d": 1.0,
+   "x": 2897,
+   "y": 2385,
+   "pts": [
+    [
+     2897,
+     2385
+    ],
+    [
+     2925,
+     2420
+    ]
+   ],
+   "L": 45,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.093,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 17.087,
+   "d": 1.146,
+   "x": 2788,
+   "y": 2475,
+   "pts": [
+    [
+     2788,
+     2475
+    ],
+    [
+     2517,
+     2475
+    ],
+    [
+     2386,
+     2475
+    ],
+    [
+     2304,
+     2474
+    ],
+    [
+     2243,
+     2472
+    ],
+    [
+     2201,
+     2470
+    ],
+    [
+     2168,
+     2468
+    ],
+    [
+     2145,
+     2465
+    ],
+    [
+     2132,
+     2462
+    ],
+    [
+     2128,
+     2458
+    ],
+    [
+     2125,
+     2444
+    ],
+    [
+     2122,
+     2418
+    ],
+    [
+     2120,
+     2382
+    ],
+    [
+     2118,
+     2335
+    ],
+    [
+     2116,
+     2278
+    ],
+    [
+     2115,
+     2209
+    ],
+    [
+     2115,
+     2130
+    ],
+    [
+     2115,
+     2040
+    ],
+    [
+     2114,
+     1961
+    ],
+    [
+     2112,
+     1892
+    ],
+    [
+     2110,
+     1834
+    ],
+    [
+     2106,
+     1787
+    ],
+    [
+     2101,
+     1750
+    ],
+    [
+     2094,
+     1722
+    ],
+    [
+     2082,
+     1704
+    ],
+    [
+     2058,
+     1688
+    ]
+   ],
+   "L": 1473,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 29.121,
+   "da": 0.927
+  },
+  {
+   "tipo": "trilho",
+   "t": 18.283,
+   "d": 0.3,
+   "x": 1242,
+   "y": 1688,
+   "pts": [
+    [
+     1242,
+     1688
+    ],
+    [
+     1228,
+     1695
+    ]
+   ],
+   "L": 16,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 30.047,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 22.333,
+   "d": 1.0,
+   "x": 1228,
+   "y": 1685,
+   "pts": [
+    [
+     1228,
+     1685
+    ],
+    [
+     1210,
+     1664
+    ],
+    [
+     1198,
+     1654
+    ],
+    [
+     1186,
+     1648
+    ],
+    [
+     1172,
+     1643
+    ],
+    [
+     1156,
+     1640
+    ],
+    [
+     1135,
+     1637
+    ],
+    [
+     1107,
+     1636
+    ],
+    [
+     1064,
+     1635
+    ],
+    [
+     975,
+     1635
+    ]
+   ],
+   "L": 276,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 30.058,
+   "da": 0.174
+  },
+  {
+   "tipo": "trilho",
+   "t": 23.383,
+   "d": 0.25,
+   "x": 855,
+   "y": 1688,
+   "pts": [
+    [
+     855,
+     1688
+    ],
+    [
+     812,
+     1725
+    ]
+   ],
+   "L": 57,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 30.231,
+   "da": 0.04
+  },
+  {
+   "tipo": "texto",
+   "t": 0,
+   "x": 590,
+   "y": 487,
+   "txt": "ela é *torta*.\ne você *ama*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 0.25,
+   "x": 480,
+   "y": 1087,
+   "src": "estante_museu",
+   "w": 760,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 0.9,
+   "x": 975,
+   "y": 872,
+   "src": "museu.jpg",
+   "w": 260,
+   "prop": 1.171,
+   "rot": 3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 0.839,
+   "x": 260,
+   "y": 1472,
+   "txt": "OBRA-PRIMA",
+   "tam": 40,
+   "rot": -6
+  },
+  {
+   "tipo": "traco",
+   "t": 0.476,
+   "x": 920,
+   "y": 1102,
+   "src": "parafuso_inocente",
+   "w": 190,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 0.776,
+   "x": 920,
+   "y": 1282,
+   "txt": "o parafuso que sobrou",
+   "tam": 28
+  },
+  {
+   "tipo": "gif",
+   "t": 1.173,
+   "x": 920,
+   "y": 1442,
+   "src": "112_engracado_rato_sorrindo",
+   "w": 220,
+   "gw": 377,
+   "gh": 380,
+   "prop": 0.9921,
+   "n": 17,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "linha",
+   "t": 2.516,
+   "x": 840,
+   "y": 1172,
+   "pts": [
+    [
+     840,
+     1172
+    ],
+    [
+     780,
+     1152
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 1.79,
+   "x": 200,
+   "y": 842,
+   "txt": "PROIBIDO TOCAR",
+   "tam": 34,
+   "rot": -8
+  },
+  {
+   "tipo": "texto",
+   "t": 3.4833,
+   "x": 1650,
+   "y": 432,
+   "txt": "o *sapinho* de papel",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 3.7833,
+   "x": 1415,
+   "y": 832,
+   "src": "sapo_amassado",
+   "w": 570,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 7.225,
+   "x": 1885,
+   "y": 832,
+   "src": "guardanapo_usado",
+   "w": 570,
+   "lw": 3
+  },
+  {
+   "tipo": "impresso",
+   "t": 7.475,
+   "x": 1880,
+   "y": 1282,
+   "src": "guardanapo.jpg",
+   "w": 380,
+   "prop": 1.3333,
+   "rot": -2
+  },
+  {
+   "tipo": "texto",
+   "t": 6.861,
+   "x": 1420,
+   "y": 1182,
+   "txt": "qual é *qual*?",
+   "centro": true,
+   "tam": 66,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "carimbo",
+   "t": 7.161,
+   "x": 1420,
+   "y": 1362,
+   "txt": "ACHE A DIFERENÇA",
+   "tam": 34,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.3333,
+   "x": 1770,
+   "y": 1552,
+   "txt": "Norton, Mochon e Ariely, Harvard",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 8.316600000000001,
+   "x": 2710,
+   "y": 432,
+   "txt": "mesmo sapo, *outro preço*",
+   "centro": true,
+   "tam": 70,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 10.705,
+   "x": 2450,
+   "y": 832,
+   "src": "placa_cinco",
+   "w": 470,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 10.855,
+   "x": 2450,
+   "y": 852,
+   "txt": "US$ 0,05",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul",
+   "solto": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 10.117,
+   "x": 2450,
+   "y": 1077,
+   "txt": "só olhou",
+   "tam": 30
+  },
+  {
+   "tipo": "traco",
+   "t": 12.627,
+   "x": 2925,
+   "y": 872,
+   "src": "placa_vinte_tres",
+   "w": 600,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 12.777,
+   "x": 2925,
+   "y": 804,
+   "txt": "US$ 0,23",
+   "centro": true,
+   "tam": 78,
+   "cor": "vermelho",
+   "solto": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 11.637,
+   "x": 2460,
+   "y": 1192,
+   "txt": "BARATINHO",
+   "tam": 34,
+   "rot": -6
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 12.009,
+   "x": 2910,
+   "y": 1192,
+   "txt": "dobrou o próprio sapo",
+   "tam": 30
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 11.147,
+   "x": 2670,
+   "y": 1552,
+   "txt": "centavos de DÓLAR",
+   "tam": 30
+  },
+  {
+   "tipo": "gif",
+   "t": 13.515,
+   "x": 2460,
+   "y": 1392,
+   "src": "180_surpresa_gato_boquiaberto",
+   "w": 330,
+   "gw": 300,
+   "gh": 208,
+   "prop": 1.4423,
+   "n": 35,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "linha",
+   "t": 12.109,
+   "x": 2590,
+   "y": 852,
+   "pts": [
+    [
+     2590,
+     852
+    ],
+    [
+     2660,
+     842
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.4166,
+   "x": 2710,
+   "y": 1577,
+   "txt": "quase o *especialista*",
+   "centro": true,
+   "tam": 76,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 14.7666,
+   "x": 2535,
+   "y": 2057,
+   "src": "coruja_pai",
+   "w": 700,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 15.722,
+   "x": 3020,
+   "y": 1857,
+   "txt": "especialista\n*US$ 0,27*",
+   "centro": true,
+   "tam": 52,
+   "solto": true
+  },
+  {
+   "tipo": "texto",
+   "t": 14.922,
+   "x": 3020,
+   "y": 2077,
+   "txt": "dobrou em casa\nUS$ 0,23",
+   "centro": true,
+   "tam": 44,
+   "cor": "azul",
+   "solto": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 14.867,
+   "x": 3020,
+   "y": 2247,
+   "txt": "QUASE EMPATE",
+   "tam": 36,
+   "rot": 6
+  },
+  {
+   "tipo": "gif",
+   "t": 16.987,
+   "x": 2980,
+   "y": 2537,
+   "src": "114_engracado_macaco_apresentando_filhote",
+   "w": 360,
+   "gw": 350,
+   "gh": 204,
+   "prop": 1.7157,
+   "n": 36,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 15.3666,
+   "x": 2610,
+   "y": 2697,
+   "txt": "Norton, Mochon e Ariely, Harvard",
+   "tam": 28
+  },
+  {
+   "tipo": "texto",
+   "t": 18.1833,
+   "x": 1650,
+   "y": 1577,
+   "txt": "suor vira *carinho*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 18.533299999999997,
+   "x": 1650,
+   "y": 2107,
+   "src": "abraco_estante",
+   "w": 820,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 18.639,
+   "x": 1460,
+   "y": 2527,
+   "txt": "O EFEITO IKEA",
+   "tam": 50,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 22.81,
+   "x": 1950,
+   "y": 2327,
+   "txt": "preço sobe",
+   "tam": 32
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 19.326,
+   "x": 1670,
+   "y": 2657,
+   "txt": "a loja do móvel que você monta em casa",
+   "tam": 28
+  },
+  {
+   "tipo": "linha",
+   "t": 21.08,
+   "x": 1420,
+   "y": 1887,
+   "pts": [
+    [
+     1420,
+     1887
+    ],
+    [
+     1500,
+     1837
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 23.2833,
+   "x": 590,
+   "y": 1577,
+   "txt": "tem que *terminar*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 23.5333,
+   "x": 450,
+   "y": 2047,
+   "src": "caixa_metade",
+   "w": 700,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 24.97,
+   "x": 930,
+   "y": 1897,
+   "src": "caixas.jpg",
+   "w": 330,
+   "prop": 1.5015,
+   "rot": 2
+  },
+  {
+   "tipo": "gif",
+   "t": 24.414,
+   "x": 920,
+   "y": 2227,
+   "src": "203_confuso_caranguejo_desorientado",
+   "w": 300,
+   "gw": 380,
+   "gh": 259,
+   "prop": 1.4672,
+   "n": 12,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 26.293,
+   "x": 460,
+   "y": 2437,
+   "txt": "menos da *metade*",
+   "centro": true,
+   "tam": 64,
+   "cor": "vermelho"
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 25.22,
+   "x": 460,
+   "y": 2607,
+   "txt": "teste com caixas IKEA",
+   "tam": 34
+  },
+  {
+   "tipo": "linha",
+   "t": 24.978,
+   "x": 610,
+   "y": 2307,
+   "pts": [
+    [
+     610,
+     2307
+    ],
+    [
+     650,
+     2377
+    ]
+   ],
+   "cor": "vermelho",
+   "lw": 3,
+   "d": 0.8,
+   "seta": true
+  },
+  {
+   "tipo": "texto",
+   "t": 26.867,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "boa ideia, ou só *trabalho*?",
+   "centro": true,
+   "tam": 130,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Você não ama aquela estante torta. Você ama o trabalho que ela deu.",
+   "blocos": [],
+   "duracao": 3.4333
+  },
+  {
+   "fala": "Pesquisadores pediram para gente comum dobrar um sapinho de papel. Ficou com cara de guardanapo usado.",
+   "blocos": [],
+   "duracao": 4.8333
+  },
+  {
+   "fala": "Depois, deram um preço. Quem só olhou pagava cinco centavos. Quem dobrou pagava vinte e três pelo próprio sapo.",
+   "blocos": [],
+   "duracao": 6.1
+  },
+  {
+   "fala": "Quase o preço do sapo feito por especialista! É o pai coruja do origami.",
+   "blocos": [],
+   "duracao": 3.7667
+  },
+  {
+   "fala": "É o efeito IKEA, a loja do móvel que você monta em casa: suor vira carinho, e carinho vira preço.",
+   "blocos": [],
+   "duracao": 5.1
+  },
+  {
+   "fala": "Mas tem que terminar. Quem parou no meio da montagem pagava menos da metade.",
+   "blocos": [],
+   "duracao": 3.7333
+  },
+  {
+   "fala": "Então, quando defender uma ideia sua, pergunte: ela é boa, ou só deu trabalho?",
+   "blocos": [],
+   "duracao": 4.0667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.0
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.94,
+   "arq": "earshot/slide.wav",
+   "vol": 0.13,
+   "dur": 0.32
+  },
+  {
+   "t": 0.919,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 0.996,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 1.373,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 12.727,
+   "arq": "earshot/sting.wav",
+   "vol": 0.1,
+   "dur": 0.6
+  },
+  {
+   "t": 1.87,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.16,
+   "dur": 0.6
+  },
+  {
+   "t": 7.495,
+   "arq": "earshot/papel.wav",
+   "vol": 0.11,
+   "dur": 0.55
+  },
+  {
+   "t": 7.241,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 4.553,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 10.337,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.717,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 12.229,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 11.367,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 13.715,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 14.947,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 17.187,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 15.587,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 18.719,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 23.03,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 19.546,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 25.01,
+   "arq": "earshot/slide.wav",
+   "vol": 0.13,
+   "dur": 0.32
+  },
+  {
+   "t": 24.614,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 25.44,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 26.867,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 27.667,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 34.071,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.6,
+ "capa_ms": 29967
+}

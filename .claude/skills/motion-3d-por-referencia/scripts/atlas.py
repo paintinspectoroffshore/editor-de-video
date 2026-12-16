@@ -68,6 +68,17 @@ def itens(r):
     return out
 
 
+def _lei(card):
+    """Lei do mundo novo (00-SISTEMA/bin/mundos.py do projeto); fora do projeto, o resumo fixo."""
+    bin_ = Path(__file__).resolve().parents[4] / "00-SISTEMA" / "bin"
+    if (bin_ / "mundos.py").exists():
+        sys.path.insert(0, str(bin_))
+        import mundos
+        print(mundos.lei(card) + "- O que este motion empresta: %s.\n- Passo a passo: python 00-SISTEMA/bin/mundos.py %s\n" % (mundos.tecnica(card), card))
+    else:
+        print("LEI DO MUNDO NOVO: o motion empresta só o look e a técnica. Objetos, cenário, personagens, história e textos nascem do tema e do roteiro.\n")
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -86,6 +97,7 @@ def main():
         sys.exit("nada no atlas para '%s'. Rode `atlas.py listar`." % q)
     for d in achados[:3]:
         p = d["_pasta"]
+        _lei("3D-%02d" % int(d.get("numero", 0)))
         print("# %02d · %s (%s)" % (int(d.get("numero", 0)), d.get("nome", ""), d.get("estilo", "")))
         print("pasta: %s" % p)
         print("formato: %s · %s s · %s" % (d.get("formato", "?"), d.get("duracao_s", "?"), d.get("motor", "")))
@@ -100,7 +112,7 @@ def main():
             print("código: %s (%d arquivos: %s%s)" % (cod, len(arqs), ", ".join(arqs[:8]), " ..." if len(arqs) > 8 else ""))
         print("vídeo: %s\n" % next((str(v) for v in p.glob("*.mp4")), "não está na pasta"))
     print("Como partir dele: crie o projeto com novo-projeto.py (o modelo traz o motor corrigido) e PORTE do código do atlas\n"
-          "as peças, os materiais, a câmera e a linha do tempo. Não copie o render.mjs nem o pipeline antigo.")
+          "os materiais, a câmera, a luz e a linha do tempo. As peças de cenário do exemplo ficam de fora: modele as do roteiro. Não copie o render.mjs nem o pipeline antigo.")
 
 
 if __name__ == "__main__":

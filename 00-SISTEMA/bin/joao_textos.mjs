@@ -8,16 +8,16 @@ import { fileURLToPath } from "node:url";
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const RAIZ = resolve(AQUI, "../..");
-const CHROME = resolve(RAIZ, "FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe");
+const CHROME = resolve(RAIZ, "01-FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe");
 const [, , JSONP, OUT] = process.argv;
 const cfg = JSON.parse(readFileSync(JSONP, "utf8"));
 const W = cfg.w || 1920, H = cfg.h || 1080;
 // fontes embutidas em base64 (setContent não carrega file://)
 const F = (p) => { const f = resolve(RAIZ, p); return `data:font/${f.endsWith(".ttf") ? "ttf" : "woff2"};base64,${readFileSync(f).toString("base64")}`; };
 const FONTES = cfg.fontes || {
-  S: "FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/inter-tight-latin-800-normal.woff2",
-  S6: "FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/inter-600-normal.woff2",
-  R: "FERRAMENTAS/refs-motion/pdoom-video/app/public/fonts/src/CormorantGaramond-Italic[wght].ttf",
+  S: "01-FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/inter-tight-latin-800-normal.woff2",
+  S6: "01-FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/inter-600-normal.woff2",
+  R: "01-FERRAMENTAS/refs-motion/pdoom-video/app/public/fonts/src/CormorantGaramond-Italic[wght].ttf",
 };
 const css = Object.entries(FONTES).map(([n, p]) => `@font-face{font-family:${n};src:url("${F(p)}");font-weight:100 900}`).join("\n") + `
 html,body{margin:0;width:${W}px;height:${H}px;background:transparent;overflow:hidden}

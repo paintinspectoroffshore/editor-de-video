@@ -1,0 +1,58 @@
+[
+ {
+  "ref": 0.9,
+  "nosso": 2.9,
+  "titulo": "Abertura: o sinal pulsa",
+  "igual": "anel fino que sai do objeto, cenário de pontos, bancada, poeira",
+  "falta": "menos peças na bancada; módulo mais simples que a placa original"
+ },
+ {
+  "ref": 3.4,
+  "nosso": 3.72,
+  "titulo": "Nuvem de pontos",
+  "igual": "corpo só de pontos, contorno aceso, feixes do objeto até a figura",
+  "falta": "figura menor no quadro e menos densa que o tubarão"
+ },
+ {
+  "ref": 9.9,
+  "nosso": 6.9,
+  "titulo": "Número gigante",
+  "igual": "página real escurecida, número branco enorme, fonte embaixo",
+  "falta": "teclas no lugar do mosquito: sem objeto com textura orgânica"
+ },
+ {
+  "ref": 39.1,
+  "nosso": 12.2,
+  "titulo": "Objeto aberto por dentro",
+  "igual": "camadas flutuando, ouro, placa escura atrás, linhas finas",
+  "falta": "materiais mais lisos, menos microdetalhe"
+ },
+ {
+  "ref": 30.9,
+  "nosso": 14.6,
+  "titulo": "Ondas que explicam",
+  "igual": "frentes de onda curvas e finas, objetos reais, tabela técnica",
+  "falta": "objetos escuros com menos brilho que o emissor"
+ },
+ {
+  "ref": 20.6,
+  "nosso": 16.75,
+  "titulo": "Pulso em volta do objeto",
+  "igual": "ponto aceso percorre a volta, anéis concêntricos, resto apagado",
+  "falta": "sem foto real de fundo"
+ },
+ {
+  "ref": 81.6,
+  "nosso": 24.2,
+  "titulo": "Máquina de metal",
+  "igual": "aço com faixas de luz, quinas brancas, dutos desfocados atrás",
+  "falta": "sem peça translúcida como a hélice"
+ },
+ {
+  "ref": 5.8,
+  "nosso": 25.4,
+  "titulo": "Objeto real com textura",
+  "igual": "luz lateral quente, fibra do papelão, capacho fio a fio",
+  "falta": "papelão mais liso que a pele do original"
+ }
+]

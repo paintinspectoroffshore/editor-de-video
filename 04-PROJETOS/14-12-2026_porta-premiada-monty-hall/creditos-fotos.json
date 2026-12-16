@@ -1,0 +1,44 @@
+{
+ "carro": {
+  "titulo": "Ferrari Dino 246 GTS Classic & Sports Car Show 2016.jpg",
+  "autor": "35mmMan",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ferrari_Dino_246_GTS_Classic_%26_Sports_Car_Show_2016.jpg"
+ },
+ "monty": {
+  "titulo": "Monty hall abc tv.JPG",
+  "autor": "ABC Television",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Monty_hall_abc_tv.JPG"
+ },
+ "marilyn": {
+  "titulo": "Marilyn vos Savant",
+  "autor": "rellymath",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://www.flickr.com/photos/156235789@N02/41959101350"
+ },
+ "portas": {
+  "titulo": "Three Doors",
+  "autor": "Tim Green aka atoach",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/93416311@N00/8543315720"
+ },
+ "bode": {
+  "titulo": "Goat close-up portrait.jpg",
+  "autor": "ladydragonflycc",
+  "licenca": "BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Goat_close-up_portrait.jpg"
+ },
+ "cartas": {
+  "titulo": "Stack of outbound Priority Mail envelopes",
+  "autor": "oddharmonic",
+  "licenca": "BY-SA 2.0",
+  "pagina": "https://www.flickr.com/photos/42528087@N00/52457733858"
+ },
+ "plateia": {
+  "titulo": "old television set dilapidated wall",
+  "autor": "rawpixel",
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/3289583/free-photo-image-old-vintage-retro"
+ }
+}

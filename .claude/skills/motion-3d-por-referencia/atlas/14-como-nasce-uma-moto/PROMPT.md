@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: moto, motocicleta, tanque de combustível, guidão e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: 3D que se lê como grafite: linhas de construção, contorno, hachura só na sombra, notas numeradas em letra de arquiteto, um vermelho só.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-14`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "desenho a lápis", feito inteiro em código com three.js, sem modelos 3D prontos, sem imagens e sem arquivo de fonte: toda geometria, toda hachura, toda letra e o papel são gerados no próprio código. O resultado é uma cena 3D de verdade que se lê como desenho a grafite no caderno de um designer, e que se desenha sozinha na ordem em que a coisa é montada.
 
 ## Meu tema

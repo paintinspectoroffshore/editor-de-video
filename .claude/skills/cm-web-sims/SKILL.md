@@ -3,7 +3,10 @@ name: cm-web-sims
 description: Build a simulation-style video (agents, particles, 3D machines, fly-throughs) as one HTML page whose render(t) is a pure function of time, then capture it frame by frame to a 60 fps mp4 with sims/capture.mjs. Use when the idea is a simulation or a 3D object rather than motion graphics with text and UI.
 ---
 
-> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `FERRAMENTAS/ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `FERRAMENTAS/ClaudeMotion/LICENSE`.
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
+> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-FERRAMENTAS/ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-FERRAMENTAS/ClaudeMotion/LICENSE`.
 
 
 # Web sims

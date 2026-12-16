@@ -1,6 +1,6 @@
 ---
 name: melhoria-continua
-description: Auditoria e melhoria contínua do sistema de vídeos. Use no fim de cada vídeo/carrossel entregue, quando o usuário pedir "auditoria", "onde errou", "economia de tokens", "acelerar", "melhorar o processo", ou ao notar retrabalho (mesmo comando 3x, erro repetido, voz gerada de novo). Mede a sessão com auditar.py, acha a causa de cada desperdício, corrige no código/skill e registra em REFERÊNCIAS/MELHORIA-CONTINUA.md.
+description: Auditoria e melhoria contínua do sistema de vídeos. Use no fim de cada vídeo/carrossel entregue, quando o usuário pedir "auditoria", "onde errou", "economia de tokens", "acelerar", "melhorar o processo", ou ao notar retrabalho (mesmo comando 3x, erro repetido, voz gerada de novo). Mede a sessão com auditar.py, acha a causa de cada desperdício, corrige no código/skill e registra em 02-REFERENCIAS/MELHORIA-CONTINUA.md.
 ---
 
 # Melhoria contínua: cada vídeo deixa o próximo mais rápido, barato e bom
@@ -21,7 +21,7 @@ Meta: **vídeo de altíssima qualidade com o mínimo de tokens, créditos e minu
    3. Regra curta na skill certa (`reel`, `catalogo`, `piloto`) ou no agente certo (`.claude/agents/*.md`).
    Não crie doc novo se já existir um lugar para aquilo.
 4. **Testar** o que mudou com um comando real num projeto existente, sem gastar crédito da ElevenLabs (o cache serve). Mexeu em `.tsx`? Rode `npx tsc --noEmit`.
-5. **Registrar** em `REFERÊNCIAS/MELHORIA-CONTINUA.md`:
+5. **Registrar** em `02-REFERENCIAS/MELHORIA-CONTINUA.md`:
    - uma linha na tabela de **métricas** (para comparar as sessões);
    - os achados com a ação e o status (✅ feito / 🟡 pendente).
    - Se algo for regra nova de ouro, coloque também na lista **Regras de ouro**, no topo do mesmo arquivo.

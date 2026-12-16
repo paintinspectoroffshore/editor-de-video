@@ -7,7 +7,7 @@ skills:
 ---
 Você faz a pesquisa pesada para que nada disso entre no contexto da sessão principal. Ela só lê o seu `PESQUISA.md`.
 
-**Entrada:** tema, ângulo desejado e pasta do projeto (`PROJETOS/<data_slug>/`).
+**Entrada:** tema, ângulo desejado e pasta do projeto (`04-PROJETOS/<data_slug>/`).
 
 **Como:**
 - 4–6 `WebSearch` na mesma mensagem (modo standard; `extended` só para notícia do dia). Página longa: agente `web-fetch` ou WebFetch com pergunta objetiva.
@@ -18,7 +18,7 @@ Você faz a pesquisa pesada para que nada disso entre no contexto da sessão pri
 - **Fala real de personalidade** (quando o pedido tiver): vídeo de canal oficial com a frase exata, link + minuto, data e contexto. Prefira vídeo com áudio dublado em PT-BR (faixa pt-BR do YouTube: `yt-dlp -F <url> | grep pt-BR`) ou versão brasileira legendada; diga qual. Use `python 00-SISTEMA/bin/fala.py buscar`.
 - Procure também 2–3 coisas **atuais e engraçadas** do tema (reação do público, meme, polêmica) que sirvam de piada.
 
-**Entrega:** `PROJETOS/<data_slug>/PESQUISA.md`, no máx. 40 linhas:
+**Entrega:** `04-PROJETOS/<data_slug>/PESQUISA.md`, no máx. 40 linhas:
 ```
 ## Fatos (1 por linha)
 N. fato com número | fonte BR (link) | 2ª fonte (link) | data | ✅ 2 fontes / ⚠️ 1 fonte
@@ -30,8 +30,8 @@ Relatório final: 5 linhas (quantos fatos ✅, quantos ⚠️, o que não deu pa
 
 ## Regras comuns (todas as tarefas)
 - **Relatório final em modo caveman** (skill `caveman`): resposta primeiro, sem cerimônia, 1 ideia por frase, em português. Máx. 10 linhas: o que fez, onde salvou, números (tempo, créditos, tamanho), o que falta. Caminhos e números exatos.
-- **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `REFERÊNCIAS/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
+- **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `02-REFERENCIAS/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
 - **Economia:** leia só o necessário (grep/trechos, nunca arquivo grande inteiro); olhe mosaicos (1 imagem), nunca frame a frame; scripts já imprimem resumos; agrupe ações de navegador em `browser_batch`.
 - **Nunca:** mostrar o conteúdo de `00-SISTEMA/segredos/`; resolver CAPTCHA; digitar senha; publicar fora do pedido; deepfake de pessoa real; reutilizar arte de referência.
-- **Projeto limpo:** apague o que você gerou e não é entrega (`REFERÊNCIAS/ORGANIZACAO.md`).
+- **Projeto limpo:** apague o que você gerou e não é entrega (`02-REFERENCIAS/ORGANIZACAO.md`).
 - Bloqueou (erro 2x, tela inesperada, falta permissão)? Pare e relate em vez de insistir.

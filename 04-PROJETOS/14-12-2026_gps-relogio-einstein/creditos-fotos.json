@@ -1,0 +1,26 @@
+{
+ "satelite": {
+  "titulo": "GPS Satellite NASA art-iif.jpg",
+  "autor": "NASA",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg"
+ },
+ "einstein": {
+  "titulo": "Albert Einstein portrait, famous physicist",
+  "autor": null,
+  "licenca": "CC0 1.0",
+  "pagina": "https://www.rawpixel.com/image/6111542/photo-image-public-domain-vintage-person"
+ },
+ "relogio": {
+  "titulo": "NIST-F2 cesium fountain atomic clock.jpg",
+  "autor": "National Institute of Standards and Technology - Physics Lab",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NIST-F2_cesium_fountain_atomic_clock.jpg"
+ },
+ "foguete": {
+  "titulo": "GPS III-SV09 Launches from Cape Canaveral Space Force Station (9496907).jpg",
+  "autor": "U.S. Space Force SLD45 by Gwendolyn Kurzen",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_(9496907).jpg"
+ }
+}

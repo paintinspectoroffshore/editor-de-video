@@ -1,4 +1,4 @@
-"""Base do padrão 01 (estilo Quadro): âncoras por palavra, itens e câmera. Exemplo: PROJETOS/29-11-2026_simulacao/montar.py"""
+"""Base do padrão 01 (estilo Quadro): âncoras por palavra, itens e câmera. Exemplo: 04-PROJETOS/29-11-2026_simulacao/montar.py"""
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
 import json
 import os
@@ -140,6 +140,7 @@ class Quadro:
         B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "memes")
         d = json.load(open(os.path.join(B, "indice.json"), encoding="utf8"))
         if nome not in d: raise SystemExit(f"meme '{nome}' não existe: memes.py listar")
+        if "_emoji_" in nome: raise SystemExit(f"'{nome}': figurinha de emoji é proibida (dono, 14/12/2026). Use meme de verdade, recorte de foto ou q.traco")
         m, D = d[nome], os.path.join(s.proj, "assets", "memes"); os.makedirs(D, exist_ok=True)
         shutil.copy(os.path.join(B, "sprites", nome + ".webp"), D)
         cj = os.path.join(s.proj, "creditos-memes.json"); c = json.load(open(cj, encoding="utf8")) if os.path.exists(cj) else {}
@@ -158,13 +159,13 @@ class Quadro:
         s.som(t - .05, "whoosh.wav", .14)
 
     def traco(s, nome, t, x, y, w=300, **k):
-        """objeto à caneta fina (FERRAMENTAS/Remotion/src/quadro/tracos.ts): lampada servidor chip bandeira globo cerebro pessoa
-        multidao calendario grafico engrenagem brilho relogio dinheiro cifrao seta bloco caderno elos elo_quebrado digital cadeado. DOODLES REFINADOS multicoloridos (11/12/2026, tinta à mão; NÃO passe `cor=`, use lw=3): robo notebook celular xicara maleta fabrica balanca_justica lupa_doc microfone foguete prancheta carro_autonomo casa ampulheta mao arvore cidade escada bussola fone funil envelope calculadora braco_robo bonde semaforo volante caixa_som orelha escudo wifi botao_mudo livro_aberto pergaminho pomba lamparina ovelha bacia_jarro mascara olho pao_peixe coracao_chip (código: FERRAMENTAS/Remotion/src/quadro/finos_*.ts; falta um? crie em finos_N.ts). k: cor, lw (4; desenho técnico fino = 3), d (1.1 s), rot, dash."""
+        """objeto à caneta fina (01-FERRAMENTAS/Remotion/src/quadro/tracos.ts): lampada servidor chip bandeira globo cerebro pessoa
+        multidao calendario grafico engrenagem brilho relogio dinheiro cifrao seta bloco caderno elos elo_quebrado digital cadeado. DOODLES REFINADOS multicoloridos (11/12/2026, tinta à mão; NÃO passe `cor=`, use lw=3): robo notebook celular xicara maleta fabrica balanca_justica lupa_doc microfone foguete prancheta carro_autonomo casa ampulheta mao arvore cidade escada bussola fone funil envelope calculadora braco_robo bonde semaforo volante caixa_som orelha escudo wifi botao_mudo livro_aberto pergaminho pomba lamparina ovelha bacia_jarro mascara olho pao_peixe coracao_chip (código: 01-FERRAMENTAS/Remotion/src/quadro/finos_*.ts; falta um? crie em finos_N.ts). k: cor, lw (4; desenho técnico fino = 3), d (1.1 s), rot, dash."""
         s.add("traco", t, x, y, src=nome, w=w, **k)
 
     def clipe(s, src, t, x, y, w, dur, ini=0, **k):
         """vídeo MUDO num cartão (assets/clipes/<src>.mp4): render 3D do three.js (skill motion-3d-por-referencia /
-        FERRAMENTAS/Motor3D), B-roll do stock.py ou trecho de tela. Proporção lida do arquivo; x,y = canto superior esquerdo do cartão. k: leg, rot, py, tema=True."""
+        01-FERRAMENTAS/Motor3D), B-roll do stock.py ou trecho de tela. Proporção lida do arquivo; x,y = canto superior esquerdo do cartão. k: leg, rot, py, tema=True."""
         import subprocess
         a = os.path.join(s.proj, "assets", "clipes", src + ".mp4")
         if not os.path.exists(a): raise SystemExit(f"clipe {src}.mp4 não está em assets/clipes")
@@ -176,7 +177,7 @@ class Quadro:
         s.som(t + .1, "whoosh.wav", .12)
 
     def obj(s, forma, t, x, y, w=360, h=None, **k):
-        """objeto 3D de verdade (FERRAMENTAS/Remotion/src/isometrico/receitas3d.ts; ver BIBLIOTECA 103 §14 e §17):
+        """objeto 3D de verdade (01-FERRAMENTAS/Remotion/src/isometrico/receitas3d.ts; ver BIBLIOTECA 103 §14 e §17):
         qualquer coisa que o roteiro pedir. forma = receita (pessoa, carro, moto, virus, usina, cavalo, cerebro, ia…) ou
         receita={"pecas": [...]} feita na hora. k: args={...}, monta (1,0 s montagem), az/el (câmera), zoom, tema=True (fio chega)."""
         s.add("obj3d", t, x, y, src=forma, w=w, h=h or round(w * .8), **k); s.som(t + .15, "pop.wav", .10)
@@ -349,14 +350,16 @@ class Quadro:
         SR, sfx = 48000, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "sfx")
         fim = sum(c["duracao"] for c in s.r["cenas"]) + 1
         out, cache = np.zeros((int(fim * SR), 2), "float32"), {}
+        import sons; slug = os.path.basename(os.path.normpath(s.proj)); vez = {}
         for e in s.S:
-            k = (e["arq"], e.get("dur", 1.5))
+            vez[e["arq"]] = n = vez.get(e["arq"], -1) + 1; arq, ganho = sons.variante(e["arq"], n, slug)   # efeito gravado da vez, nunca o mesmo seguido
+            k = (str(arq), max(e.get("dur", 1.5), 1.1 if sons.TROCA.get(e["arq"]) in ("passagem", "descida", "subida") else 0))
             if k not in cache:
-                b = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(sfx, e["arq"]), "-t", str(k[1]), "-af", f"afade=t=out:st={max(0, k[1] - .15)}:d=0.15", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+                b = subprocess.run(["ffmpeg", "-v", "error", "-i", k[0], "-t", str(k[1]), "-af", f"afade=t=out:st={max(0, k[1] - .15)}:d=0.15", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
                 cache[k] = np.frombuffer(b, "float32").reshape(-1, 2)
             i, w = int(max(0, e["t"]) * SR), cache[k]
             n = min(len(w), len(out) - i)
-            if n > 0: out[i:i + n] += w[:n] * e.get("vol", .1)
+            if n > 0: out[i:i + n] += w[:n] * e.get("vol", .1) * ganho
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-", "-c:a", "flac", "-sample_fmt", "s16",
                         os.path.join(s.proj, "assets", "sfx.flac")], input=np.clip(out, -1, 1).astype("float32").tobytes(), check=True)
 
@@ -591,7 +594,7 @@ class Quadro:
 
     def _repetidos(s):
         """Ordem do dono (12/12/2026): cada vídeo com desenhos e objetos 3D ORIGINAIS. Avisa traço fino ou 3D já usado
-        em QUALQUER projeto anterior (roteiro.json de PROJETOS/). Saída: crie desenho sob medida em finos_N.ts / receita nova."""
+        em QUALQUER projeto anterior (roteiro.json de 04-PROJETOS/). Saída: crie desenho sob medida em finos_N.ts / receita nova."""
         import glob, json
         meus = {(i["tipo"], i.get("src")) for i in s.I if i["tipo"] in ("traco", "obj3d") and isinstance(i.get("src"), str)}
         if not meus: return

@@ -1,6 +1,6 @@
 """Estilo 01B MEMES: o ÁUDIO ORIGINAL de um Reel de humor ilustrado no quadro do padrão 01, sem CTA.
 Tudo por JSON (cenas.json): layout, câmera, tempos e conferências são automáticos. Skill: memes01b.
-  memes01b.py novo <slug> <url|video.mp4>   baixa, transcreve, separa em cenas -> PROJETOS/<data_slug>/cenas.json
+  memes01b.py novo <slug> <url|video.mp4>   baixa, transcreve, separa em cenas -> 04-PROJETOS/<data_slug>/cenas.json
   memes01b.py previa <slug>                 cenas.json -> áudio + montagem -> mosaico
   memes01b.py entrega <slug> [--enviar]     render (e, com --enviar, manda ao Hermes: só com OK do dono, a voz é de terceiros)
 """
@@ -12,7 +12,7 @@ import produzir as p
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
 MEMES = AQUI.parent / "assets" / "memes"
-TRACOS = RAIZ / "FERRAMENTAS/Remotion/src/quadro"
+TRACOS = RAIZ / "01-FERRAMENTAS/Remotion/src/quadro"
 CAUDA = 2.6
 CAMINHO = [(0, 0), (0, 1), (0, 2), (1, 2), (1, 1), (1, 0), (2, 0), (2, 1), (2, 2), (3, 2), (3, 1), (3, 0)]
 # posição dentro da célula: A/B em cima, C/D embaixo -> (dx, dy, largura máx., altura máx.)
@@ -134,7 +134,7 @@ def preparar(d, j):
         cenas.append({"fala": " ".join(w for _, w in ws), "blocos": [], "duracao": round(t1 - inicios[i], 4)})
     cenas[-1]["duracao"] = round(cenas[-1]["duracao"] + cauda, 4)
     r = dict(titulo=j.get("titulo_final", "").replace("*", ""), perfil="@well.free", composicao="Quadro", duracaoMin=8,
-             duracaoMax=fim + cauda + 3, respiroFinal=1.2, trilha="synthwave_sun-in-your-eyes.mp3", volumeTrilha=.04,
+             duracaoMax=fim + cauda + 3, respiroFinal=1.2, trilha="unica", volumeTrilha=.04,
              pronuncia={}, destaques=[], quadro=dict(w=3300, h=5060), camera=[], itens=[], cenas=cenas)
     (d / "roteiro.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     for n in ("narracao.words.json", "narracao.tempos.json"):

@@ -1,0 +1,88 @@
+{
+  "titulo": "Data center em corte",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 46.0,
+  "respiroFinal": 1.2,
+  "trilha": "unica",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.3,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.14
+  },
+  "pronuncia": {},
+  "destaques": [
+    "setecentos",
+    "chips",
+    "cabos",
+    "transistores",
+    "água",
+    "aluga",
+    "Japão",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Quatro empresas vão gastar mais de setecentos bilhões de dólares este ano. A maior parte, nisto.",
+      "blocos": [],
+      "duracao": 5.1
+    },
+    {
+      "fala": "Por fora, um galpão. Por dentro, uma máquina só.",
+      "blocos": [],
+      "duracao": 2.9
+    },
+    {
+      "fala": "Cada armário junta setenta e dois chips de IA e cinco mil cabos.",
+      "blocos": [],
+      "duracao": 3.7667
+    },
+    {
+      "fala": "Em cada chip, duzentos e oito bilhões de transistores fazendo conta. E conta vira calor.",
+      "blocos": [],
+      "duracao": 4.9
+    },
+    {
+      "fala": "Vento não basta: a água passa colada no chip e leva o calor embora.",
+      "blocos": [],
+      "duracao": 3.7333
+    },
+    {
+      "fala": "Por que todo mundo quer um? A IA não mora na nuvem, mora aqui. Quem tem, treina a sua e aluga para o resto.",
+      "blocos": [],
+      "duracao": 5.5
+    },
+    {
+      "fala": "O limite virou a tomada: até 2030, eles devem gastar mais luz que o Japão. Você moraria do lado?",
+      "blocos": [],
+      "duracao": 5.2667
+    },
+    {
+      "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 6.3
+    }
+  ]
+}

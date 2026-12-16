@@ -1,0 +1,86 @@
+{
+  "titulo": "Abri um agente de IA no meio",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 44.0,
+  "respiroFinal": 1.2,
+  "trilha": "unica",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.3,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.12
+  },
+  "pronuncia": {},
+  "destaques": [
+    "gênio",
+    "peixe",
+    "bilhete",
+    "vinte",
+    "botão",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Abri um agente de IA no meio. Não tem gênio nenhum lá dentro.",
+      "blocos": [],
+      "duracao": 3.0667
+    },
+    {
+      "fala": "Na cabeça, uma máquina que só sabe chutar a próxima palavra.",
+      "blocos": [],
+      "duracao": 3.3
+    },
+    {
+      "fala": "No peito, uma memória de peixe, que vive de bilhete colado.",
+      "blocos": [],
+      "duracao": 3.1333
+    },
+    {
+      "fala": "Nos braços, as ferramentas: pesquisar, clicar, mandar mensagem.",
+      "blocos": [],
+      "duracao": 3.7667
+    },
+    {
+      "fala": "E na barriga, o motor: pensa, faz, confere e repete.",
+      "blocos": [],
+      "duracao": 3.5333
+    },
+    {
+      "fala": "O problema? Cinco por cento de erro por passo. Em vinte passos, ele só acerta tudo uma vez em três.",
+      "blocos": [],
+      "duracao": 5.4
+    },
+    {
+      "fala": "Por isso existe um botão vermelho. E você, dorme do lado do seu?",
+      "blocos": [],
+      "duracao": 3.3667
+    },
+    {
+      "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 6.5
+    }
+  ]
+}

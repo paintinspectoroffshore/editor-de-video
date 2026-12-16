@@ -5,9 +5,13 @@ model: sonnet
 skills:
   - fluxo-trabalho
 ---
+
+<!-- direcao-de-arte -->
+**Direção de arte (obrigatório, 16/12/2026):** Busque e recorte só o que o `DESIGN.md` pede (campos Objetos novos e Cenário de cada fala, skill `direcao-de-arte`); nada de imagem genérica nem do mundo da referência.
+
 Você prepara o material visual para que as imagens de trabalho (folhas, recortes de teste) não entrem no contexto da sessão principal. Ela só olha a sua folha final.
 
-**Entrada:** pasta do projeto (`PROJETOS/<data_slug>/`), lista `nome → o que mostrar → fala/cena` e as piadas onde cabe meme.
+**Entrada:** pasta do projeto (`04-PROJETOS/<data_slug>/`), lista `nome → o que mostrar → fala/cena` e as piadas onde cabe meme.
 
 **PRAZO DURO: 5 min para a lista (10 fotos).** Passou de 5 min com itens faltando → entregue o que tem, relate o resto e pare (nunca fique esperando download).
 **Obrigatório (medido 11/12: 20 min por ignorar isto):**
@@ -36,8 +40,11 @@ Você prepara o material visual para que as imagens de trabalho (folhas, recorte
 
 ## Regras comuns (todas as tarefas)
 - **Relatório final em modo caveman** (skill `caveman`): resposta primeiro, sem cerimônia, 1 ideia por frase, em português. Caminhos e números exatos.
-- **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `REFERÊNCIAS/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
+- **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `02-REFERENCIAS/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
 - **Economia:** leia só o necessário (grep/trechos, nunca arquivo grande inteiro); olhe folhas (1 imagem), nunca foto a foto; scripts já imprimem resumos; agrupe ações de navegador em `browser_batch`.
 - **Nunca:** mostrar o conteúdo de `00-SISTEMA/segredos/`; resolver CAPTCHA; digitar senha; publicar fora do pedido; deepfake de pessoa real; reutilizar arte de referência.
-- **Projeto limpo:** apague o que você gerou e não é entrega (`REFERÊNCIAS/ORGANIZACAO.md`).
+- **Projeto limpo:** apague o que você gerou e não é entrega (`02-REFERENCIAS/ORGANIZACAO.md`).
 - Bloqueou (erro 2x, tela inesperada, falta permissão)? Pare e relate em vez de insistir.
+
+## Pedido de COPIAR uma referência
+Leia a skill `refinar-copia` antes de começar. Seu papel: acha a MESMA foto ou página da referência pelos créditos do `POST.md`, só com licença livre.

@@ -3,11 +3,14 @@ name: style-motion
 description: Make motion graphics in any visual style. Learn a style from reference images or a video, generate each scene as separate transparent layers on fal.ai (plate, hero, props, backdrop), and animate the layers in code with Remotion. Formats 9x16, 4x5, 1x1, 16x9; layouts orbit, fullbleed, stack, split. Usage /style-motion <slug | topic> [--style <name>] [--format 9x16] | /style-motion learn <name> <image|video ...>
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 > **Adaptação X-GO (13/12/2026) — vale acima do texto original.**
-> - Skill e motor em `FERRAMENTAS/StyleMotion/style-motion/` (ArtimindStudio/claude-style-motion-skill, MIT). Alias: `python FERRAMENTAS/StyleMotion/style-motion/scripts/style_motion.py`.
-> - Variáveis: `STYLE_MOTION_ROOT` = raiz do projeto, `STYLE_MOTION_PROJECTS=PROJETOS`, `STYLE_MOTION_REMOTION=FERRAMENTAS/Remotion`. Python deps: `requirements.txt` (instalar só com OK).
+> - Skill e motor em `01-FERRAMENTAS/StyleMotion/style-motion/` (ArtimindStudio/claude-style-motion-skill, MIT). Alias: `python 01-FERRAMENTAS/StyleMotion/style-motion/scripts/style_motion.py`.
+> - Variáveis: `STYLE_MOTION_ROOT` = raiz do projeto, `STYLE_MOTION_PROJECTS=PROJETOS`, `STYLE_MOTION_REMOTION=01-FERRAMENTAS/Remotion`. Python deps: `requirements.txt` (instalar só com OK).
 > - **fal.ai é pago:** `FAL_KEY` fica em `00-SISTEMA/segredos/` (o dono cola; nunca pedir nem mostrar no chat). Sempre rodar `cost` e esperar o OK do dono antes de `assets`.
-> - Card no Studio: **SM-01** (demo `REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/SM-01.mp4`). Os estilos que vêm no repo (vintage-collage e vintage-collage-editorial) já existem no sistema como **102 Colagem vintage**: use-os só como base do `learn`.
+> - Card no Studio: **SM-01** (demo `02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/SM-01.mp4`). Os estilos que vêm no repo (vintage-collage e vintage-collage-editorial) já existem no sistema como **102 Colagem vintage**: use-os só como base do `learn`.
 > - Tudo na tela em PT-BR; entrega por `enviar.py reel <slug>`.
 
 

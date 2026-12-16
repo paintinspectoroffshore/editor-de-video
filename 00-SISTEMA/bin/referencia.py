@@ -2,7 +2,7 @@
 Método validado no JOÃO/back day (11/12/2026). Tudo em segundos, sem ver quadro a quadro.
 
 Uso (python -I 00-SISTEMA/bin/referencia.py ...):
-  baixar <url> <NOME>              Reel/YouTube → REFERÊNCIAS/CATALOGO/_<NOME>/ref.mp4 + ficha (formato, fps, duração, áudio)
+  baixar <url> <NOME>              Reel/YouTube → 02-REFERENCIAS/CATALOGO/_<NOME>/ref.mp4 + ficha (formato, fps, duração, áudio)
   mapa <NOME>                      cortes + BPM + 1 quadro no meio de cada plano numerado → _<NOME>/planos.jpg
                                    + mosaico 2 qps → mosaico.jpg + planos.json (inicio, fim, duração)
   quadro <NOME> <t> [x0 y0 x1 y1]  1 quadro no instante t (recorte opcional, tamanho real) → _<NOME>/q_<t>.jpg (medir texto/emoji)
@@ -16,7 +16,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
-CAT = next(RAIZ.glob("REFER*NCIAS")) / "CATALOGO"
+CAT = RAIZ / "02-REFERENCIAS" / "CATALOGO"
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:

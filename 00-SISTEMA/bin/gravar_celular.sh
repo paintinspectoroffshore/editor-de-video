@@ -2,7 +2,7 @@
 export MSYS_NO_PATHCONV=1
 ADB="/c/Program Files (x86)/Iriun Webcam/adb.exe"
 PKG=com.paintinspector.paint_inspector_pro
-DEST="$(cd "$(dirname "$0")/../.." && pwd)/PROJETOS/18-11-2026_paint-inspector-pro/assets/app"
+DEST="$(cd "$(dirname "$0")/../.." && pwd)/04-PROJETOS/18-11-2026_paint-inspector-pro/assets/app"
 FAIL=0
 
 foco() { "$ADB" shell dumpsys window 2>/dev/null | grep mCurrentFocus | head -1; }

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes em 2027</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #e6e6ea; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { height: min(100vh, calc(100vw * 16 / 9)); width: auto; aspect-ratio: 9 / 16; display: block; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+"use strict";
+// =====================================================================
+//  AGENTES EM 2027 — 9:16, 49,8 s, 24 fps, isométrico de traço fino (AN-07). A voz do Well é o relógio:
+//  uma cena por frase. MUNDO do DESIGN.md: a Torre 2027, um andar por fala, de elevador;
+//  o CTA é a torre vista de fora, à noite.
+// =====================================================================
+const FPS = 24, W = 1080, H = 1920;
+const BPM = 120, BEAT = 60 / BPM, E8 = BEAT / 2, E16 = BEAT / 4;
+const DURATION = VOICE.duration;
+const NFRAMES = Math.round(DURATION * FPS);
+const LOOP_T = NFRAMES / FPS;
+const SAFE = { top: 240, bottom: 380, right: 120 };
+const CX = 480;
+const VL = (i) => VOICE.lines[i];
+const LIMPA = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+function VW(i, palavra, n = 0) { const a = VL(i).words.filter((w) => LIMPA(w.w).startsWith(LIMPA(palavra))); return a[n] ? a[n].t0 : VL(i).t0 + 0.3; }
+const T0 = VOICE.lines.map((l) => l.t0), TF = (i) => (i + 1 < T0.length ? T0[i + 1] : DURATION);
+const NOMES = ['gancho', '2026', 'medvi', 'suporte', 'banco', 'gartner', 'compras', 'escolha', 'cta'];
+const ERA_LIST = NOMES.map((n, i) => [T0[i], TF(i), () => CENAS[i]()]);
+const SHOTS = NOMES.map((n, i) => [n, i, T0[i], TF(i), VL(i).text]);
+const TIMELINE = {
+  width: W, height: H, fps: FPS, bpm: BPM, duration: DURATION, frames: NFRAMES, loop: LOOP_T, safe: SAFE,
+  format: 'list',
+  shots: SHOTS.map(([key, era, t0, t1, title], i) => ({ id: i + 1, key, era, t0, t1, title })),
+  cuts: T0.slice(1),
+  morphs: [],
+  cues: {},
+  acts: [
+    { name: '1 Gancho', role: 'hook', t0: 0, t1: T0[1] },
+    { name: '2 Como foi 2026', role: 'build', t0: T0[1], t1: T0[4] },
+    { name: '3 A virada', role: 'turn', t0: T0[4], t1: T0[6] },
+    { name: '4 2027', role: 'payoff', t0: T0[6], t1: T0[8] },
+    { name: '5 CTA', role: 'cta', t0: T0[8], t1: DURATION },
+  ],
+  board: NOMES.map((n, i) => ({ t: Math.min(TF(i) - 0.3, VL(i).t1), title: n, sound: '', next: NOMES[i + 1] || 'fim' })),
+  narration: VOICE.lines.map((l) => ({ t0: l.t0, t1: l.t1, text: l.text })),
+};
+window.TIMELINE = TIMELINE;

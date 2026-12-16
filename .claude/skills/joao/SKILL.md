@@ -3,11 +3,14 @@ name: joao
 description: JOÃO · vlog de treino HORIZONTAL 16:9 recriado de referência (ref. @joaovsun "back day", Reel DgwBLpFv_jn) com clipes reais cortados na batida da música, título atrás da pessoa ("back day" sans bold + serif itálica), rótulo de uma palavra + emoji por exercício e fala final "seja bem-vindo(a)". Use quando pedirem "igual ao back day", "vlog de treino horizontal", "recriar vídeo do joaovsun", "joao", ou para mudar cena, legenda, música, cor ou cortes do vídeo backday-recriado.
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # JOÃO · vlog de treino 16:9 (motor `00-SISTEMA/bin/joao.py`)
 
 Antes: skill `fluxo-trabalho`. **Não leia o `joao.py` inteiro**: o `--help` e esta página bastam.
-Projeto modelo: `PROJETOS/11-12-2026_backday-recriado/` (tudo do vídeo está no `projeto.json`). Vídeo pronto: `saida/backday-recriado.mp4`.
-DNA da referência: `REFERÊNCIAS/CATALOGO/_JOAO-BACKDAY/DNA.md` (+ `BIBLIOTECA/`, `mosaico.jpg`, `ref.mp4`).
+Projeto modelo: `04-PROJETOS/11-12-2026_backday-recriado/` (tudo do vídeo está no `projeto.json`). Vídeo pronto: `saida/backday-recriado.mp4`.
+DNA da referência: `02-REFERENCIAS/CATALOGO/_JOAO-BACKDAY/DNA.md` (+ `BIBLIOTECA/`, `mosaico.jpg`, `ref.mp4`).
 
 ## 1. Mudar algo no vídeo que já existe (o caso mais comum, ~1 min)
 Edite só o `projeto.json` e rode `python -I 00-SISTEMA/bin/joao.py render backday-recriado`. O cache refaz só o que mudou.
@@ -37,7 +40,7 @@ python -I 00-SISTEMA/bin/joao.py conferir <slug>                        # cortes
 ```
 
 ## 3. Recriar do zero (o passo a passo exato que fez o backday-recriado)
-1. **Baixar e dissecar a referência**: `yt-dlp -o ref.mp4 <url>` → `dissecar.py ref.mp4 REFERÊNCIAS/CATALOGO/_NOME` (DNA, cenas, paleta). Ler 1 mosaico, não quadro a quadro.
+1. **Baixar e dissecar a referência**: `yt-dlp -o ref.mp4 <url>` → `dissecar.py ref.mp4 02-REFERENCIAS/CATALOGO/_NOME` (DNA, cenas, paleta). Ler 1 mosaico, não quadro a quadro.
 2. **Mapa de planos**: 1 quadro no meio de cada plano (`ffmpeg -ss t ... -frames:v 1`, tile 4×4). Anotar: o que é cada plano, qual rótulo aparece e de quando a quando, posição e tamanho dos textos (medir sobrepondo a camada em azul translúcido sobre o quadro da referência, `colorchannelmixer=rr=0:gg=0:bb=1:aa=0.6`).
 3. **Cortes e batida**: `joao.py cortes ref.mp4` → cola `cortes` e `total`. A referência corta a cada ~1,15 s (2,5 batidas a 129 BPM) e às vezes em 1 batida (0,46 s). Usando o mesmo áudio, os cortes já ficam sincronizados.
 4. **Achar clipes** (perfil do Instagram): Instagram sem login mostra só 12 → usar o **Claude in Chrome logado**. Na aba `/<perfil>/reels/`, colete id + capa rolando a página (JS em segundo plano: `window.__t=new Map()`; laço de `scrollBy(0,700)` + guardar `a[href*="/reel/"]` → `img.src`; checar `window.__t.size` a cada 40 s; o perfil tinha 373 reels). Monte uma folha das capas **dentro da própria página** (div fixa com `<img>` 72×128 + número) e tire 1 print: escolha pelas capas os de academia.

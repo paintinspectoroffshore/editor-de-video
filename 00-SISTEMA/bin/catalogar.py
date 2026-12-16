@@ -15,7 +15,7 @@ import json, re, shutil, subprocess, sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
-CAT = RAIZ / "REFERÊNCIAS" / "CATALOGO"
+CAT = RAIZ / "02-REFERENCIAS" / "CATALOGO"
 PONTOS = [0.03, 0.15, 0.28, 0.41, 0.54, 0.67, 0.80, 0.93]
 
 

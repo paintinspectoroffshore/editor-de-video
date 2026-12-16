@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: casa de praia, coqueiro, telhado vermelhão, gaivota e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: quadro a óleo que se mexe: pincelada grossa presa às superfícies, trama de linho, margem crua, legenda manuscrita por parada.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-06`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "pintura a óleo", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: toda geometria, toda cor, o filtro de pintura e a tela são gerados no próprio código. A única coisa de arquivo é a fonte da legenda.
 
 ## Meu tema

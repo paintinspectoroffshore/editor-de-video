@@ -1,6 +1,6 @@
 """Cortes: vídeo longo do YouTube -> material para um Reel (base fiel, roteiro reescrito).
 
-Junta o que os melhores projetos abertos fazem (pesquisa 15/11/2026, REFERÊNCIAS/CORTES.md):
+Junta o que os melhores projetos abertos fazem (pesquisa 15/11/2026, 02-REFERENCIAS/CORTES.md):
   openshorts (8,4k*), FunClip (6,5k*), AI-Youtube-Shorts-Generator (6,1k*), PySceneDetect (5,5k*).
   - transcrição com tempo (legenda do YouTube quando existe; senão faster-whisper)    [todos]
   - cortes de cena (PySceneDetect) para nunca cortar no meio de uma tomada              [openshorts]
@@ -13,9 +13,9 @@ Junta o que os melhores projetos abertos fazem (pesquisa 15/11/2026, REFERÊNCIA
       -> cache/youtube/<id>/: TRANSCRICAO.md (blocos de 20 s, 🔥 = pico de energia, ✂ = corte de cena),
          _CENAS.jpg (mosaico com o tempo de cada quadro), cenas.json
   python 00-SISTEMA/bin/cortes.py cortar <slug>
-      -> lê PROJETOS/<slug>/cortes.json e grava assets/stock/<nome>.mp4 (1080x1920, sem som)
+      -> lê 04-PROJETOS/<slug>/cortes.json e grava assets/stock/<nome>.mp4 (1080x1920, sem som)
   python 00-SISTEMA/bin/cortes.py recortar <slug>
-      -> lê PROJETOS/<slug>/recortes.json [{"nome","t","desc"}] e grava assets/recortes/<nome>.png (sem fundo, rembg)
+      -> lê 04-PROJETOS/<slug>/recortes.json [{"nome","t","desc"}] e grava assets/recortes/<nome>.png (sem fundo, rembg)
   python 00-SISTEMA/bin/cortes.py limpar <id>    -> apaga o cache do vídeo (proxy + quadros)
 
 cortes.json: {"fonte": "<url>", "cortes": [{"nome": "yt01", "ini": "3:21.5", "fim": "3:27",
@@ -38,7 +38,7 @@ import pastas
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 RAIZ = Path(__file__).resolve().parents[2]
 CACHE = RAIZ / "00-SISTEMA" / "cache" / "youtube"
-PROJ = RAIZ / "PROJETOS"
+PROJ = RAIZ / "04-PROJETOS"
 MODELOS = RAIZ / "00-SISTEMA" / "assets" / "modelos"
 W, H, FPS = 1080, 1920, 30
 

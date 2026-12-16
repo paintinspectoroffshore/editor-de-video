@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: palavras têm peso e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: letras de plástico com física de peso: caem, quicam, e a última muda todas as outras.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-33`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "Tipografia física em plástico brilhante", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Letras 3D de plástico colorido caem num estúdio de fundo infinito pêssego, quicam e balançam até parar formando "PALAVRAS TÊM"; por último cai "PESO", grande e azul-marinho, que achata no impacto, faz as outras letras pularem, levanta poeira e treme a câmera.
 
 ## Meu tema

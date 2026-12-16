@@ -5,7 +5,7 @@ description: Estilo 01B MEMES. Pega o ÁUDIO ORIGINAL de um Reel/vídeo de humor
 
 # 01B MEMES (roda no Sonnet, poucos tokens)
 
-Modelos aprovados: `VIDEOS PRONTOS/*-turbo-24h.mp4` e `*-semana-periculosa.mp4` (12/12/2026).
+Modelos aprovados: `06-VIDEOS-PRONTOS/*-turbo-24h.mp4` e `*-semana-periculosa.mp4` (12/12/2026).
 **Não leia** `memes01b.py`, `quadro.py`, `VideoQuadro.tsx`, a skill `quadro` nem folhas de memes. Tudo está aqui. 1 vídeo = 1 sessão.
 
 ## Regras do dono

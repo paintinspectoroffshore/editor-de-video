@@ -3,9 +3,14 @@ name: copiar-referencia
 description: Método validado para DISSECAR, ANALISAR O DNA, MEDIR e COPIAR/RECRIAR um vídeo de referência (Reel, TikTok, YouTube) com fidelidade e rapidez - edição, cortes, cenas, zoom, música, sincronia com a batida, formato (9:16 ou 16:9), textos, emojis e cor. Use SEMPRE que o pedido envolver "disseque esse vídeo", "copia igual", "recria esse vídeo", "mesmo estilo de edição", "analisa o DNA", "igual a essa referência", "usa os vídeos desse perfil", ou varrer um perfil do Instagram atrás de clipes. Usa `referencia.py`. Para virar estilo novo de produção, termine na skill `catalogo` (BIBLIOTECA).
 ---
 
+> **Pediu para COPIAR ou deixar igual à referência?** Comece pela skill `refinar-copia` (`Modo: fidelidade`: aqui o mundo da referência É o pedido). Esta skill é o motor de clipes reais.
+
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Copiar referência (dissecar → medir → recriar → conferir)
 
-Antes: skill `fluxo-trabalho`. Ferramenta: `00-SISTEMA/bin/referencia.py` (`--help`). Caso validado: **JOÃO / back day** (skill `joao`, motor `joao.py`, ref. `REFERÊNCIAS/CATALOGO/_JOAO-BACKDAY/`). Recriado 14/14 cortes no quadro, luz ±12.
+Antes: skill `fluxo-trabalho`. Ferramenta: `00-SISTEMA/bin/referencia.py` (`--help`). Caso validado: **JOÃO / back day** (skill `joao`, motor `joao.py`, ref. `02-REFERENCIAS/CATALOGO/_JOAO-BACKDAY/`). Recriado 14/14 cortes no quadro, luz ±12.
 **Regra de ouro: medir em números e mosaicos, nunca assistir quadro a quadro.** O mapa sai em ~15 s, a conferência em ~10 s.
 
 ## 0. Antes de começar (30 s)
@@ -37,7 +42,7 @@ Na ficha, a legenda do post às vezes revela o método. O back day dizia "só ma
 1. `quadro <NOME> <t> x0 y0 x1 y1` para ler a palavra exata e o emoji (ex.: "costas 🦍", "bíceps 💪", "cardio 🚴", "👊🏻😎").
 2. Gere a camada (HTML → PNG transparente; no JOÃO: `joao.py textos`).
 3. `sobrepor <NOME> <t> camada.png` mostra a nossa em **azul** sobre o branco da referência. Ajuste x, y, tamanho, letter-spacing e `scaleX` até coincidir. **2 rodadas bastam.**
-- Fontes no Chrome headless: embutir em base64 (`setContent` não lê `file://`). Fontes do projeto: Inter Tight 800 / Inter 600 (`FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/`), Cormorant Garamond Italic (`FERRAMENTAS/refs-motion/pdoom-video/.../fonts/src/`).
+- Fontes no Chrome headless: embutir em base64 (`setContent` não lê `file://`). Fontes do projeto: Inter Tight 800 / Inter 600 (`01-FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/`), Cormorant Garamond Italic (`01-FERRAMENTAS/refs-motion/pdoom-video/.../fonts/src/`).
 - **Nunca use `drawtext` do ffmpeg** (quebra neste PC: fontconfig). Texto sempre como camada PNG.
 
 ## 4. Achar material para recriar

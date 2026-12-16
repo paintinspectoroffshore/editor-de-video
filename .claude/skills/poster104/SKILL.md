@@ -3,10 +3,13 @@ name: poster104
 description: Estilo 104 PÔSTER SUÍÇO (círculo vermelho + figura recortada em P&B + texto cinético fino/negrito, alternando pôster de papel e tela preta). Use quando o usuário pedir "estilo 104", "pôster suíço", "círculo vermelho", "igual ao do buraco negro", "igual ao do Pinterest", ou clicar no card 104 do X-GO Studio. Do tema ao MP4 com voz Well, fotos reais P&B, movimento SUAVE e LENTO, conferência contra a referência e envio ao Hermes.
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Estilo 104 · Pôster suíço (do tema ao MP4)
 
 Antes: skill `fluxo-trabalho`. **Não leia** `VideoPoster104.tsx` nem `poster104.py` inteiros: tudo o que precisa está aqui.
-DNA e números da referência: `REFERÊNCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md` (§1, §5, §13 bastam). Vídeo modelo: `VIDEOS PRONTOS/158-buraco-negro-poster.mp4`; `montar.py` modelo: `PROJETOS/11-12-2026_buraco-negro-poster/montar.py` (20 linhas, leia inteiro).
+DNA e números da referência: `02-REFERENCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md` (§1, §5, §13 bastam). Vídeo modelo: `06-VIDEOS-PRONTOS/158-buraco-negro-poster.mp4`; `montar.py` modelo: `04-PROJETOS/11-12-2026_buraco-negro-poster/montar.py` (20 linhas, leia inteiro).
 
 ## Linha de produção (5 comandos)
 ```

@@ -1,0 +1,25 @@
+{
+ "_": "Identidade do estilo 116 SINAL NEON. Medido na referência (1080x1920). Nada aqui depende do tema.",
+ "quadro": {"w": 1080, "h": 1920, "fps": 60},
+ "cor": {
+  "preto": "#000000",
+  "sinal": "#C9F24D", "sinalNucleo": "#DAFF6A", "sinalHalo": "#6E931C", "sinalFrio": "#5E7F14",
+  "texto": "#FFFFFF", "textoPassado": "#6B6B6B", "nota": "#B9B9B9",
+  "selecao": "#2A78F0", "selecaoFundo": "rgba(20,70,190,0.20)",
+  "ambienteFrio": "#0E1620", "ambienteQuente": "#1A140C", "metal": "#8C95A3", "grafite": "#23282F",
+  "calor": ["#000004", "#420A68", "#932667", "#DD513A", "#FCA50A", "#FCFFA4"]
+ },
+ "regraDeCor": "Verde-limão = SOMENTE o sinal invisível do tema (som, luz, dado, calor...). Azul = SOMENTE a caixa de seleção da legenda. Todo o resto é material real escurecido, quase sem saturação. No máximo 1 cor quente por cena, vinda do próprio objeto.",
+ "grade": {"passo": 60, "x0": 30, "y0": 20, "alfa": 0.026},
+ "palco": {"topoPreto": 470, "topoCheio": 600, "baseCheia": 1500, "basePreta": 1860},
+ "legenda": {
+  "fonte": "Figtree", "pesoAtual": 700, "pesoPassado": 300, "tamanho": 73,
+  "baseline1": 383, "entrelinha": 82.5, "maxLargura": 720, "maxLinhas": 2, "maxPalavras": 5, "pausaQuebra": 0.45,
+  "caixa": {"topo": -65, "altura": 82, "padX": 12, "traco": 2.6, "alcaRaio": 11, "alcaBorda": 3}
+ },
+ "rotulo": {"fonte": "Inter", "peso": 700, "tamanho": 35, "espacamento": 0.1, "fio": 2, "ponto": 4.2},
+ "nota": {"fonte": "Inter", "peso": 400, "tamanho": 23, "x": 67, "y": 1552},
+ "numero": {"fonte": "Inter", "peso": 700, "unidadeEscala": 0.5, "aperto": -0.052},
+ "sinal": {"traco": 5, "tracoEco": 1.6, "ecoAlfa": 0.28, "halo": 18},
+ "poeira": {"miudas": 90, "bokeh": 16, "bokehRaio": [6, 16], "bokehAlfa": 0.2}
+}

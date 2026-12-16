@@ -33,7 +33,7 @@ shutil.copy(os.path.join(T, 'BRIEF.md'), os.path.join(dest, 'BRIEF.md'))
 shutil.copy(os.path.join(T, 'STORYBOARD.md'), os.path.join(dest, 'docs', 'STORYBOARD-modelo.md'))
 shutil.copy(a.marca if a.marca and os.path.exists(a.marca) else os.path.join(T, 'MARCA.md'), os.path.join(dest, 'MARCA.md'))
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(SK)))  # .claude/skills/<skill> -> raiz do projeto de vídeos
-pw = os.environ.get('PLAYWRIGHT_DIR') or os.path.join(RAIZ, 'FERRAMENTAS', 'CarrosselVivo')
+pw = os.environ.get('PLAYWRIGHT_DIR') or os.path.join(RAIZ, '01-FERRAMENTAS', 'CarrosselVivo')
 nm = os.path.join(pw, 'node_modules')
 if os.path.isdir(os.path.join(nm, 'playwright')):
     if os.name == 'nt':  # junção: não precisa de admin

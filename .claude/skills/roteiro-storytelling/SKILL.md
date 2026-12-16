@@ -1,7 +1,11 @@
 ---
 name: roteiro-storytelling
-description: Use ao escrever ou reescrever o roteiro de um Reel de 30 a 70 s (padrão 01 ou outro estilo) e escolher a estrutura narrativa certa (Gancho-História-Oferta, PAS, AIDA, mini jornada do herói, antes-ponte-depois). Complementa REFERÊNCIAS/ROTEIRO.md; não substitui a intenção e a espinha de lá.
+description: Use ao escrever ou reescrever o roteiro de um Reel de 30 a 70 s (padrão 01 ou outro estilo) e escolher a estrutura narrativa certa (Gancho-História-Oferta, PAS, AIDA, mini jornada do herói, antes-ponte-depois). Complementa 02-REFERENCIAS/ROTEIRO.md; não substitui a intenção e a espinha de lá.
 ---
+
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Roteiro com estrutura de história
 
 Regras fixas do projeto (vencem tudo): gancho forte nos 3 primeiros s **sem pedir nada**; pedido de salvar/comentar só perto do fim, antes do CTA; CTA falado fixo do Well Machado; vídeo até 70 s, ~240 palavras, ~12 falas; todo número falado aparece na tela com fonte; fecha com conclusão, desfecho ou pergunta.

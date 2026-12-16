@@ -1,0 +1,318 @@
+{
+ "passagem": [
+  {
+   "arq": "estudio/passagem-1.wav",
+   "pico": 0.34,
+   "dur": 1.09
+  },
+  {
+   "arq": "estudio/passagem-2.wav",
+   "pico": 0.3,
+   "dur": 0.97
+  },
+  {
+   "arq": "estudio/passagem-3.wav",
+   "pico": 0.28,
+   "dur": 0.73
+  },
+  {
+   "arq": "estudio/passagem-4.wav",
+   "pico": 0.23,
+   "dur": 0.9
+  },
+  {
+   "arq": "estudio/passagem-5.wav",
+   "pico": 0.32,
+   "dur": 0.73
+  },
+  {
+   "arq": "estudio/passagem-6.wav",
+   "pico": 0.3,
+   "dur": 0.98
+  },
+  {
+   "arq": "estudio/passagem-7.wav",
+   "pico": 0.32,
+   "dur": 0.98
+  }
+ ],
+ "chegada": [
+  {
+   "arq": "estudio/chegada-1.wav",
+   "pico": 0.0,
+   "dur": 0.7
+  },
+  {
+   "arq": "estudio/chegada-2.wav",
+   "pico": 0.0,
+   "dur": 0.44
+  },
+  {
+   "arq": "estudio/chegada-3.wav",
+   "pico": 0.0,
+   "dur": 0.6
+  },
+  {
+   "arq": "estudio/chegada-4.wav",
+   "pico": 0.0,
+   "dur": 0.48
+  },
+  {
+   "arq": "estudio/chegada-5.wav",
+   "pico": 0.08,
+   "dur": 0.51
+  },
+  {
+   "arq": "estudio/chegada-6.wav",
+   "pico": 0.0,
+   "dur": 0.55
+  }
+ ],
+ "descida": [
+  {
+   "arq": "estudio/descida-1.wav",
+   "pico": 1.0,
+   "dur": 1.35
+  },
+  {
+   "arq": "estudio/descida-2.wav",
+   "pico": 0.5,
+   "dur": 0.87
+  },
+  {
+   "arq": "estudio/descida-3.wav",
+   "pico": 0.72,
+   "dur": 1.13
+  },
+  {
+   "arq": "estudio/descida-4.wav",
+   "pico": 0.42,
+   "dur": 1.17
+  },
+  {
+   "arq": "estudio/descida-5.wav",
+   "pico": 0.42,
+   "dur": 1.07
+  }
+ ],
+ "subida": [
+  {
+   "arq": "estudio/subida-1.wav",
+   "pico": 0.42,
+   "dur": 0.91
+  },
+  {
+   "arq": "estudio/subida-2.wav",
+   "pico": 0.38,
+   "dur": 1.12
+  },
+  {
+   "arq": "estudio/subida-3.wav",
+   "pico": 0.85,
+   "dur": 1.36
+  },
+  {
+   "arq": "estudio/subida-4.wav",
+   "pico": 0.45,
+   "dur": 0.89
+  }
+ ],
+ "impacto": [
+  {
+   "arq": "estudio/impacto-1.wav",
+   "pico": 0.0,
+   "dur": 1.33
+  },
+  {
+   "arq": "estudio/impacto-2.wav",
+   "pico": 0.0,
+   "dur": 1.5
+  },
+  {
+   "arq": "estudio/impacto-3.wav",
+   "pico": 0.0,
+   "dur": 0.84
+  },
+  {
+   "arq": "estudio/impacto-4.wav",
+   "pico": 0.0,
+   "dur": 1.51
+  }
+ ],
+ "impacto-seco": [
+  {
+   "arq": "estudio/impacto-seco-1.wav",
+   "pico": 0.0,
+   "dur": 0.38
+  },
+  {
+   "arq": "estudio/impacto-seco-2.wav",
+   "pico": 0.0,
+   "dur": 0.38
+  },
+  {
+   "arq": "estudio/impacto-seco-3.wav",
+   "pico": 0.0,
+   "dur": 0.4
+  },
+  {
+   "arq": "estudio/impacto-seco-4.wav",
+   "pico": 0.0,
+   "dur": 0.39
+  }
+ ],
+ "toque": [
+  {
+   "arq": "estudio/toque-1.wav",
+   "pico": 0.0,
+   "dur": 0.18
+  },
+  {
+   "arq": "estudio/toque-2.wav",
+   "pico": 0.0,
+   "dur": 0.18
+  },
+  {
+   "arq": "estudio/toque-3.wav",
+   "pico": 0.0,
+   "dur": 0.23
+  },
+  {
+   "arq": "estudio/toque-4.wav",
+   "pico": 0.0,
+   "dur": 0.26
+  },
+  {
+   "arq": "estudio/toque-5.wav",
+   "pico": 0.0,
+   "dur": 0.2
+  },
+  {
+   "arq": "estudio/toque-6.wav",
+   "pico": 0.0,
+   "dur": 0.17
+  }
+ ],
+ "revelacao": [
+  {
+   "arq": "estudio/revelacao-1.wav",
+   "pico": 0.9,
+   "dur": 2.52
+  },
+  {
+   "arq": "estudio/revelacao-2.wav",
+   "pico": 0.9,
+   "dur": 2.56
+  },
+  {
+   "arq": "estudio/revelacao-3.wav",
+   "pico": 0.9,
+   "dur": 2.14
+  }
+ ],
+ "tensao": [
+  {
+   "arq": "estudio/tensao-1.wav",
+   "pico": 1.6,
+   "dur": 1.87
+  },
+  {
+   "arq": "estudio/tensao-2.wav",
+   "pico": 1.6,
+   "dur": 1.68
+  },
+  {
+   "arq": "estudio/tensao-3.wav",
+   "pico": 1.6,
+   "dur": 1.73
+  }
+ ],
+ "humor": [
+  {
+   "arq": "estudio/humor-1.wav",
+   "pico": 0.0,
+   "dur": 0.85
+  },
+  {
+   "arq": "estudio/humor-2.wav",
+   "pico": 0.0,
+   "dur": 1.11
+  },
+  {
+   "arq": "estudio/humor-3.wav",
+   "pico": 0.0,
+   "dur": 0.57
+  },
+  {
+   "arq": "estudio/humor-4.wav",
+   "pico": 0.5,
+   "dur": 0.99
+  },
+  {
+   "arq": "estudio/humor-5.wav",
+   "pico": 0.18,
+   "dur": 0.64
+  },
+  {
+   "arq": "estudio/humor-6.wav",
+   "pico": 0.26,
+   "dur": 0.85
+  }
+ ],
+ "mecanica": [
+  {
+   "arq": "estudio/mecanica-1.wav",
+   "pico": 0.0,
+   "dur": 0.35
+  },
+  {
+   "arq": "estudio/mecanica-2.wav",
+   "pico": 0.0,
+   "dur": 1.61
+  },
+  {
+   "arq": "estudio/mecanica-3.wav",
+   "pico": 0.0,
+   "dur": 0.74
+  },
+  {
+   "arq": "estudio/mecanica-4.wav",
+   "pico": 0.2,
+   "dur": 0.52
+  }
+ ],
+ "maquina": [
+  {
+   "arq": "estudio/maquina-1.wav",
+   "pico": 0.0,
+   "dur": 0.59
+  },
+  {
+   "arq": "estudio/maquina-2.wav",
+   "pico": 0.34,
+   "dur": 0.86
+  },
+  {
+   "arq": "estudio/maquina-3.wav",
+   "pico": 0.34,
+   "dur": 0.75
+  },
+  {
+   "arq": "estudio/maquina-4.wav",
+   "pico": 0.3,
+   "dur": 1.19
+  },
+  {
+   "arq": "estudio/maquina-5.wav",
+   "pico": 0.52,
+   "dur": 0.86
+  }
+ ],
+ "agua": [
+  {
+   "arq": "estudio/agua-1.wav",
+   "pico": 0.1,
+   "dur": 1.29
+  }
+ ]
+}

@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: semáforo, placa de pare, poste, luminosa laranja e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: grande-angular que chicoteia em volta de um totem de informações e para colada em cada uma; luz de flash, borrão de giro, recuo final.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-07`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "totem em câmera chicote", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: o poste, as placas, o semáforo e todos os adesivos são gerados no próprio código, com as texturas desenhadas em canvas.
 
 ## Meu tema

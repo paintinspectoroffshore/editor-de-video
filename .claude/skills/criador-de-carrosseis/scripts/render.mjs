@@ -11,7 +11,7 @@ import { createRequire } from 'node:module';
 const ROOT = process.cwd();
 let chromium;
 try { ({ chromium } = createRequire(path.join(ROOT, 'package.json'))('playwright')); }
-catch { ({ chromium } = createRequire(path.join(process.env.PLAYWRIGHT_DIR || path.resolve(ROOT, '..', '..', 'FERRAMENTAS', 'CarrosselVivo'), 'package.json'))('playwright')); }
+catch { ({ chromium } = createRequire(path.join(process.env.PLAYWRIGHT_DIR || path.resolve(ROOT, '..', '..', '01-FERRAMENTAS', 'CarrosselVivo'), 'package.json'))('playwright')); }
 const EXE = process.env.CHROME_HEADLESS || (process.platform === 'win32'
   ? path.join(process.env.LOCALAPPDATA || '', 'ms-playwright', 'chromium_headless_shell-1234', 'chrome-headless-shell-win64', 'chrome-headless-shell.exe')
   : process.env.HOME + '/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell');

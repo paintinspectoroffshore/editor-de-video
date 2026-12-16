@@ -1,0 +1,99 @@
+{
+ "titulo": "A nuvem fica no fundo do mar",
+ "palavras": "audio/narracao.words.json",
+ "duracao": 35.2,
+ "destaques": [
+  "satélite.",
+  "mar.",
+  "99%",
+  "cabos,",
+  "mangueira",
+  "aço",
+  "cobre",
+  "fibras",
+  "luz,",
+  "repetidores",
+  "hacker.",
+  "âncora",
+  "200",
+  "nuvem"
+ ],
+ "trocas": [
+  [
+   "noventa e nove por cento",
+   "99%"
+  ],
+  [
+   "duzentas",
+   "200"
+  ]
+ ],
+ "cenas": [
+  {
+   "id": "f1",
+   "modulo": "cenas/f1.js",
+   "ini": 0,
+   "transicao": "viagem",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f2",
+   "modulo": "cenas/f2.js",
+   "ini": 3.42,
+   "transicao": "ponto",
+   "nota": "UIT, órgão da ONU"
+  },
+  {
+   "id": "f3",
+   "modulo": "cenas/f3.js",
+   "ini": 7.92,
+   "transicao": "mergulho",
+   "nota": "Fórum Econômico Mundial, ilustração"
+  },
+  {
+   "id": "f4",
+   "modulo": "cenas/f4.js",
+   "ini": 10.64,
+   "transicao": "mergulho",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f5",
+   "modulo": "cenas/f5.js",
+   "ini": 15.55,
+   "transicao": "mergulho",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f6",
+   "modulo": "cenas/f6.js",
+   "ini": 19.62,
+   "transicao": "morfose",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f7",
+   "modulo": "cenas/f7.js",
+   "ini": 23.12,
+   "transicao": "lado",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f8",
+   "modulo": "cenas/f8.js",
+   "ini": 26.45,
+   "transicao": {
+    "tipo": "viagem",
+    "dir": -1
+   },
+   "nota": "Fórum Econômico Mundial, ilustração"
+  },
+  {
+   "id": "f9",
+   "modulo": "cenas/f9.js",
+   "ini": 30.22,
+   "transicao": "escuro",
+   "nota": "Ilustração"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+  "titulo": "A vaga mais disputada do mundo",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 95.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.15,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.05
+  },
+  "pronuncia": {
+    "Grok": "Gróc",
+    "OpenAI": "open ei ai",
+    "Dot": "Dót",
+    "Duet": "Duét",
+    "Anthropic": "Antrópik",
+    "Muse": "Miúze",
+    "Hermes": "Hérmes",
+    "OpenBot": "Ôupen Bót",
+    "Musk": "Másk",
+    "ACI": "á cê í",
+    "IDC": "i dê cê",
+    "Gartner": "Gártner"
+  },
+  "destaques": [
+    "estagiário",
+    "celular",
+    "agentes",
+    "responde",
+    "faz",
+    "Grok",
+    "Bot",
+    "Dot",
+    "Duet",
+    "Muse",
+    "dez",
+    "milhões",
+    "Hermes",
+    "OpenBot",
+    "cérebro",
+    "braços",
+    "memória",
+    "divórcio",
+    "Musk",
+    "insustentável",
+    "2027",
+    "carteira",
+    "quatro",
+    "surpresa",
+    "quarenta",
+    "chave",
+    "experiência",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "As empresas mais ricas do mundo estão brigando por uma vaga de estagiário. No seu celular.",
+      "blocos": [],
+      "duracao": 5.0333
+    },
+    {
+      "fala": "É a guerra dos agentes. Chatbot responde. Agente faz: abre e-mail, marca reunião e trabalha enquanto você ronca.",
+      "blocos": [],
+      "duracao": 6.8667
+    },
+    {
+      "fala": "Os candidatos: Grok Bot, do Musk. Dot, da OpenAI. Duet, da Anthropic. E Muse, da Meta: dez milhões de downloads em quarenta dias.",
+      "blocos": [],
+      "duracao": 9.7333
+    },
+    {
+      "fala": "E os rebeldes de código aberto: Hermes e OpenBot. Não cobram mensalidade. Só moram na sua casa e gastam a sua luz.",
+      "blocos": [],
+      "duracao": 6.9333
+    },
+    {
+      "fala": "Mas por que tanta briga? Vamos desmontar um. Cérebro: o modelo. Braços: seus aplicativos. Encosto: a memória sobre você.",
+      "blocos": [],
+      "duracao": 7.6
+    },
+    {
+      "fala": "Sacou? Quem senta nessa cadeira conhece sua rotina inteira. Trocar de agente vira quase um divórcio.",
+      "blocos": [],
+      "duracao": 5.7333
+    },
+    {
+      "fala": "Só que esse estagiário come muito. O próprio Musk admitiu: o custo do Grok Bot ficou insustentável perto da receita.",
+      "blocos": [],
+      "duracao": 7.0667
+    },
+    {
+      "fala": "Agora, 2027. Um: agente com carteira. A ACI prevê um em cada quatro compradores online usando agente pra pagar.",
+      "blocos": [],
+      "duracao": 8.2667
+    },
+    {
+      "fala": "Dois: conta surpresa. A IDC prevê mais da metade das empresas levando susto na fatura.",
+      "blocos": [],
+      "duracao": 5.7667
+    },
+    {
+      "fala": "Três: demissão. Pro Gartner, mais de quarenta por cento dos projetos de agentes serão cancelados até o fim do ano.",
+      "blocos": [],
+      "duracao": 6.7333
+    },
+    {
+      "fala": "Conclusão: não vence o agente mais inteligente. Vence quem merecer a chave da sua casa. Até lá, contrato de experiência. Quem você contrataria?",
+      "blocos": [],
+      "duracao": 8.4333
+    },
+    {
+      "fala": "Quer ter a sua própria empresa de agentes? Clica no link da bio e monta a sua. Meu nome é Well Machado, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 8.8667
+    }
+  ]
+}

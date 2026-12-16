@@ -1,4 +1,4 @@
-"""Estilos 105–114 (um motor Remotion, dez direções de arte). Guia: REFERÊNCIAS/CATALOGO/_ESTILOS10/LEIA.md
+"""Estilos 105–114 (um motor Remotion, dez direções de arte). Guia: 02-REFERENCIAS/CATALOGO/_ESTILOS10/LEIA.md
   python 00-SISTEMA/bin/estilos10.py novo <slug> <id>     pasta + ROTEIRO.md + montar.py modelo (id 105..114)
   python 00-SISTEMA/bin/padrao01.py voz <slug>            voz Well (mesma linha do padrão 01)
   python 00-SISTEMA/bin/estilos10.py previa <slug>        montar.py + tsc + mosaico (1 quadro no meio de cada fala)
@@ -19,8 +19,8 @@ except Exception: pass
 
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
-REMOTION = RAIZ / "FERRAMENTAS" / "Remotion"
-GUIA = RAIZ / "REFERÊNCIAS" / "CATALOGO" / "_ESTILOS10"
+REMOTION = RAIZ / "01-FERRAMENTAS" / "Remotion"
+GUIA = RAIZ / "02-REFERENCIAS" / "CATALOGO" / "_ESTILOS10"
 IDS = {"105": "Tipografia cinética", "106": "Blueprint técnico", "107": "Terminal CRT", "108": "Jornal impresso", "109": "Neo-brutalismo",
        "110": "Interface SaaS (vidro)", "111": "Infográfico de dados", "112": "Risografia", "113": "Mapa de metrô", "114": "Conversa de chat"}
 DEMO = "11-12-2026_buraco-negro-poster"

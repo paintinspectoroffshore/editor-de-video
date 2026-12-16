@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
-const CH = resolve(AQUI, "../../FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe");
+const CH = resolve(AQUI, "../../01-FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe");
 const [, , planoArq, OUT] = process.argv;
 const plano = JSON.parse(readFileSync(planoArq, "utf-8"));
 mkdirSync(OUT, { recursive: true });

@@ -3,9 +3,12 @@ name: memes01b
 description: Estilo 01B MEMES. Pega o ÁUDIO ORIGINAL de um Reel/vídeo de humor e ilustra cada frase no quadro do padrão 01 com foto engraçada, meme, desenho, carimbo e texto, sem CTA. Use quando o usuário mandar link de vídeo e pedir "estilo 01B memes", "01B memes", "coloca o áudio desse vídeo no padrão 01", "igual ao modo turbo" ou "igual à semana periculosa". NÃO é o 01-B "fala real" (skill quadro).
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # 01B MEMES (roda no Sonnet, poucos tokens)
 
-Modelos aprovados: `VIDEOS PRONTOS/*-turbo-24h.mp4` e `*-semana-periculosa.mp4` (12/12/2026).
+Modelos aprovados: `06-VIDEOS-PRONTOS/*-turbo-24h.mp4` e `*-semana-periculosa.mp4` (12/12/2026).
 **Não leia** `memes01b.py`, `quadro.py`, `VideoQuadro.tsx`, a skill `quadro` nem folhas de memes. Tudo está aqui. 1 vídeo = 1 sessão.
 
 ## Regras do dono

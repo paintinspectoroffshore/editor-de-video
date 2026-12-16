@@ -1,5 +1,13 @@
 # Vozes: padrão do projeto, pipeline de áudio e alternativas
 
+## 🔑 CONTAS ELEVENLABS (regra do dono, vigora desde 15/12/2026)
+- **Conta 01 = PRINCIPAL e padrão de tudo** (plano Creator, 131.000 créditos, renova dia 15). Tem a voz **Well clonada** (id em `segredos/vozes.json`, lido por `eleven.voz_well()`; clone feito com a gravação original + 12 narrações de vídeos antigos, amostras em `assets/voz/amostras-well/`). Chave: `segredos/elevenlabs_01.key` (completa) ou `elevenlabs_01.env` (login `onboard`). Todo vídeo, Reel e carrossel usa a 01 + Well.
+- **Voz padrão desde 15/12/2026: "Well Machado 01B (video 32)"** (clone na conta 01 feito da narração do `32-joao-ia.mp4`, desacelerada 1/1,36; pedido do dono: "exatamente igual"). Chave `well` em `vozes.json`; anteriores em `well_01A` e `well_antigo`. Padrão de geração: v4, stability .5, similarity .8. Base do clone: `assets/voz/amostras-well/video32_base-clone.mp3`.
+- **Conta 02 = RESERVA** (plano grátis, ~10.000 créditos, sem clone). Chave: `segredos/elevenlabs_02.key`. Só para **outros estilos de voz** (promocionais, personagens, vozes prontas como Chris) ou **quando o dono pedir**. Nunca use a 02 para a voz Well.
+- Trocar de conta: `ELEVEN_CONTA=02` ou `python eleven.py --conta 02 saldo`. Sem nada = 01. `eleven.py saldo` grava a conta no cache do Studio. Trocar só a voz numa conta: `XGO_VOZ_ID=<id>` no `padrao01.py`.
+- Todo vídeo entregue informa o saldo da **conta usada** (01 por padrão; diga qual).
+- Nunca peça nem mostre chave no chat: o dono cola em `segredos/` (terminal com `.tmp-agente/colar_chave.ps1`, entrada oculta).
+
 ## ✅ EM USO: ElevenLabs + Chris (padrão do projeto desde 14/11/2026)
 - Chave em `00-SISTEMA/segredos/elevenlabs.key`. Código: `bin/eleven.py` (API) e `bin/produzir.py voz` (pipeline).
 - **Voz padrão: Chris** (`iP95p4xoKVk53GoZ742B`, premade), com o modelo `eleven_v4` e `language_code: "pt"`. Vale para todo vídeo sem precisar escrever nada no roteiro (`VOZ_CFG_PADRAO` no `produzir.py` e `VOZ_PADRAO`/`MODELO_PADRAO` no `eleven.py`).
@@ -91,12 +99,12 @@ Custo e esforço:
 
 Fontes: [Chatterbox](https://huggingface.co/ResembleAI/chatterbox) · [Chatterbox Multilingual](https://www.resemble.ai/learn/models/chatterbox-multilingual) · [Qwen3-TTS (licença)](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/blob/main/README.md) · [Qwen3-TTS anúncio](https://gigazine.net/gsc_news/en/20260123-qwen3-tts-family-opensource) · [F5-TTS-pt-br](https://huggingface.co/firstpixel/F5-TTS-pt-br) · [Voxtral TTS](https://mistral.ai/en/news/voxtral-tts) · [Voxtral licença](https://the-decoder.com/mistrals-first-open-weight-tts-model-voxtral-clones-voices-from-three-seconds-of-audio-across-nine-languages/) · [XTTS licença](https://localaimaster.com/blog/xtts-coqui-commercial-license) · [coqui fork](https://github.com/coqui-ai/TTS/discussions/4145) · [Kokoro pt-BR](https://soniqo.audio/guides/kokoro) · [Voicebox](https://github.com/jamiepine/voicebox) · [alternativas ElevenLabs](https://findskill.ai/blog/best-open-source-tts-2026/)
 
-## Voz local (teste de 14/11/2026, pasta `FERRAMENTAS/VozLocal/`)
+## Voz local (teste de 14/11/2026, pasta `01-FERRAMENTAS/VozLocal/`)
 - **Qwen3-TTS 1.7B VoiceDesign** (voz criada por descrição): ~5 min de CPU para 20 s de áudio; o usuário não gostou das vozes. Modelo baixado (4,3 GB) fica em `VozLocal/modelos/`, mas não é usado.
 - **Pocket TTS (Kyutai)**: 20 s de áudio em 11 s na CPU (~25× mais rápido que o Qwen3). A clonagem exige aceitar os termos em huggingface.co/kyutai/pocket-tts e fazer login (`hf auth login`). A voz pronta "rafael" (pt) teve 88% de acerto no Whisper; sotaque a confirmar.
 - `gerar.py` (Qwen3) e `limpar.py` (corta pausas a 0,12 s, filtro de voz, −14 LUFS, Whisper confere a fala).
 - **Próximo:** clonar a voz do próprio usuário. Roteiro de gravação: `assets/voz/minha/GRAVAR.md`.
 - **Voz do usuário (14/11):** gravação de 67 s pelo WhatsApp → `assets/voz/minha/` (`original.ogg`).
-  `FERRAMENTAS/VozLocal/tratar.py --ia` = IA **MossFormer2_SE_48K** (ClearerVoice-Studio, Apache 2.0, CPU, 81 s por 67 s) para tirar ruído, eco e chiado de compressão; depois adeclip, EQ de locução, de-esser, compressor, pausas a 0,12 s e −14 LUFS. Saída `minha_voz_tratada.wav` (59,6 s) e `referencia.wav` (14,6 s, bloco 1) + `referencia.txt`.
+  `01-FERRAMENTAS/VozLocal/tratar.py --ia` = IA **MossFormer2_SE_48K** (ClearerVoice-Studio, Apache 2.0, CPU, 81 s por 67 s) para tirar ruído, eco e chiado de compressão; depois adeclip, EQ de locução, de-esser, compressor, pausas a 0,12 s e −14 LUFS. Saída `minha_voz_tratada.wav` (59,6 s) e `referencia.wav` (14,6 s, bloco 1) + `referencia.txt`.
   Descartados: NVIDIA RE-USE (licença não comercial, precisa de GPU CUDA), Pocket TTS (o usuário achou travado e sem fluidez).
   Clone: `clonar.py` (Qwen3-TTS 0.6B Base, lote + Whisper refaz a frase com nota < 97%).

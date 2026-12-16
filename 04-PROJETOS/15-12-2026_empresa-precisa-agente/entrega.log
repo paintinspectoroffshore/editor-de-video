@@ -1,0 +1,34 @@
+montar.py mais novo que o roteiro.json: regenerado
+  atenção: meme '091_robo_real_atlas_olhando' sem licença verificada
+  atenção: meme '067_robo_filme_robos_carregando_caixas' sem licença verificada
+  atenção: meme '015_reacao_bico_de_chateada' sem licença verificada
+  fio contínuo: 22 itens, 21 trechos
+  AVISO célula (1, 0): 6 paradas do fio (máx. 4; marque fio=False no resto)
+  AVISO célula (1, 1): 5 paradas do fio (máx. 4; marque fio=False no resto)
+  ritmo previsto: ok
+53 itens
+  bundle reaproveitado do cache
+  0%  10%  20%  30%  40%  50%  60%  70%  80%  90%  100%
+  render em 677.8s
+  --sem-voz: reaproveitando audio/ existente (ElevenLabs bloqueada)
+
+=== RENDER ===
+
+=== FINALIZAR ===
+
+PRONTO: D:\PROJETOS\1- Projetos\1- Hub Loja\22- VIDEOS\VIDEOS PRONTOS\202-empresa-precisa-agente.mp4  (38.1s)
+CHECAGEM: 1080x1920 h264 yuv420p 30/1 38.1s  loudness -14.0 LUFS  -> OK  | mosaico: previa/_FINAL.jpg
+LIMPEZA: 50 MB de intermediários apagados
+  202-empresa-precisa-agente.mp4: 38s, preparando story…
+  pacote: reel.mp4, story_01.mp4, previa.mp4 (36 MB) · modo teste · story junto: não
+  enviando…
+✓ Post 240 na fila (aguardando). Sugestão: 04/01 às 21:00. O aviso foi para o app.
+RITMO  202-empresa-precisa-agente.mp4  (38.0 s, 1 cortes, 2 planos)
+  energia (1 s/col)  ▁▁▁▂▂▃▂ ▁▁▁▄▃▁▁▁▃▃   ▁▅▅  ▁▁▅▅ ▁▁▁▃█▃▁
+  ✅ cadência variada: CV 0.48 (>= 0,25; abaixo = metrônomo, cara de PPT)
+  ✅ respiro: maior trecho parado 1.3 s (>= 1 s); 23% dos quadros parados
+  ⚠️ gancho: energia 0–3 s 1.6 x média 3.1 (>= 0,9x)
+  🔸 rajadas (>= 3 cortes em 1,5 s): 0
+  ⚠️ trechos mortos: 24–26 s — ponha uma batida (item pousando, câmera, carimbo)
+⚠️ ritmo com trechos mortos ou gancho fraco: enviando mesmo assim (ordem do dono 07/12/2026); ajuste no próximo.
+⏱ padrao01 entrega: 1085 s

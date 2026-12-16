@@ -3,9 +3,12 @@ name: mechanism
 description: Build an inspectable model of a real object from the evidence (spec sheets, teardowns, official photos, published test vectors), take it apart, and render a film with designed sound, an interactive viewer and an STL/GLB. Every number is tagged SPEC, MEASURED, DERIVED or ESTIMATED, and a spec whose numbers do not add up is not rendered. Use for exploded views, teardowns, comparisons and explainers of real products or machines (gear trains, key switches, cipher machines, phones, boards). Triggers on "exploded view of X", "model X exactly", "compare X and Y", "make a video of how X works", "/mechanism".
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 > **Adaptação X-GO (14/12/2026) — vale acima do texto original.**
-> - Pasta da skill (onde estão scripts, references, kit, examples) = `FERRAMENTAS/Mechanism` (cópia de DiegoLopez0208/mechanism, MIT; **no git do projeto**, frames em `REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/frames/`). Origem: https://github.com/DiegoLopez0208/mechanism. Raiz do repo: `FERRAMENTAS/Mechanism`.
-> - Cards no Studio: **MC-01 a MC-13** (demos em `REFERÊNCIAS/CATALOGO/_GITHUB-MOTION/demos/`). Começar: `python 00-SISTEMA/bin/github_motion.py gh-novo <slug> <ID>` (copia o exemplo para `PROJETOS/<data>_<slug>/peca/`).
+> - Pasta da skill (onde estão scripts, references, kit, examples) = `01-FERRAMENTAS/Mechanism` (cópia de DiegoLopez0208/mechanism, MIT; **no git do projeto**, frames em `02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/frames/`). Origem: https://github.com/DiegoLopez0208/mechanism. Raiz do repo: `01-FERRAMENTAS/Mechanism`.
+> - Cards no Studio: **MC-01 a MC-13** (demos em `02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/`). Começar: `python 00-SISTEMA/bin/github_motion.py gh-novo <slug> <ID>` (copia o exemplo para `04-PROJETOS/<data>_<slug>/peca/`).
 > - Tudo na tela em **PT-BR**; voz do Well (`padrao01.py voz`) no lugar de TTS pago; nada de API paga (Gemini, ElevenLabs direto, fal) sem OK de custo do dono; chaves só em `00-SISTEMA/segredos/`.
 > - GTX 750 4 GB: mostre 1 quadro de amostra antes do filme inteiro. Entrega: `enviar.py reel <slug>`. Tempo de cada etapa: `velocidade.py`.
 

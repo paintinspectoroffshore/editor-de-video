@@ -1,0 +1,91 @@
+{
+ "titulo": "Placa de vídeo por dentro",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 48.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "RTX 5090": "erre tê xis cinquenta noventa",
+  "RX 9070 XT": "erre xis noventa setenta xis tê",
+  "RTX 5060": "erre tê xis cinquenta sessenta"
+ },
+ "destaques": [
+  "GPU",
+  "VRAM",
+  "5090",
+  "9070",
+  "5060",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [],
+ "itens": [],
+ "cenas": [
+  {
+   "fala": "Enquanto você joga, essa peça pinta meio bilhão de pontos por segundo.",
+   "blocos": [],
+   "duracao": 3.6
+  },
+  {
+   "fala": "É a placa de vídeo. O processador tem poucos núcleos fortes. Ela tem milhares trabalhando juntos: a RTX 5090 passa de 21 mil.",
+   "blocos": [],
+   "duracao": 7.4333
+  },
+  {
+   "fala": "Os dados chegam, viram triângulos, os triângulos viram pontos na tela, e cada ponto ganha cor, textura e luz.",
+   "blocos": [],
+   "duracao": 5.8333
+  },
+  {
+   "fala": "A memória dela, a V-RAM, guarda tudo isso bem pertinho.",
+   "blocos": [],
+   "duracao": 3.3
+  },
+  {
+   "fala": "Serve para jogo, edição de vídeo, desenho 3D e inteligência artificial.",
+   "blocos": [],
+   "duracao": 3.8
+  },
+  {
+   "fala": "As melhores hoje: no topo, RTX 5090. Melhor custo-benefício, RX 9070 XT. Pra começar, RTX 5060.",
+   "blocos": [],
+   "duracao": 8.3333
+  },
+  {
+   "fala": "Antes de comprar, olhe o que você faz, não o nome na caixa.",
+   "blocos": [],
+   "duracao": 3.0
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 6.0333
+  }
+ ],
+ "capa_ms": 3000
+}

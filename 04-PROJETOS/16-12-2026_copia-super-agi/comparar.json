@@ -1,0 +1,65 @@
+[
+ {
+  "ref": 2.74,
+  "nosso": 2.74,
+  "titulo": "Escada de placas",
+  "igual": "cenário, câmera, luz, traço e legenda; luz, sombra e traço refeitos",
+  "falta": "vão do piso de cima"
+ },
+ {
+  "ref": 12.88,
+  "nosso": 12.88,
+  "titulo": "Motor e engrenagem",
+  "igual": "motor, ventoinha, engrenagem, caixa azul e fosso; luz, sombra e traço refeitos",
+  "falta": "motor, engrenagem e placas menores que na ref."
+ },
+ {
+  "ref": 24.72,
+  "nosso": 24.72,
+  "titulo": "Pessoas na treliça",
+  "igual": "gente, lojas, treliça e vidraça; luz, sombra e traço refeitos",
+  "falta": "triângulos da treliça mais fechados"
+ },
+ {
+  "ref": 38.14,
+  "nosso": 38.14,
+  "titulo": "Rodas verdes nos trilhos",
+  "igual": "rodas verdes, rodas pretas, trilhos azuis, loja; luz, sombra e traço refeitos",
+  "falta": "desenho dos blocos da volta"
+ },
+ {
+  "ref": 43.14,
+  "nosso": 43.14,
+  "titulo": "Degraus nivelados",
+  "igual": "degraus em balde, trilhos, letreiro; luz, sombra e traço refeitos",
+  "falta": "laje maior; degraus da volta mais simples"
+ },
+ {
+  "ref": 74.11,
+  "nosso": 74.11,
+  "titulo": "Senhora e faixa amarela",
+  "igual": "senhora, coque, degraus com friso e faixa; luz, sombra e traço refeitos",
+  "falta": "perna e braço direito"
+ },
+ {
+  "ref": 86.17,
+  "nosso": 86.17,
+  "titulo": "Corrimão e vidro",
+  "igual": "câmera, lojas, gente e corrimão verde; luz, sombra e traço refeitos",
+  "falta": "frente dos degraus cinza-escura (na ref. é preta)"
+ },
+ {
+  "ref": 106.07,
+  "nosso": 106.07,
+  "titulo": "Freio do motor",
+  "igual": "motor, freio, caixa, círculo, cores; luz, sombra e traço refeitos",
+  "falta": "peças do fundo"
+ },
+ {
+  "ref": 141.69,
+  "nosso": 141.69,
+  "titulo": "Escova e sapato",
+  "igual": "camisa, jeans, sapato, escova, friso; luz, sombra e traço refeitos",
+  "falta": "mão e caimento da roupa"
+ }
+]

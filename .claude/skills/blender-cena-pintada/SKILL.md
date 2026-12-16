@@ -3,6 +3,9 @@ name: blender-cena-pintada
 description: Cena aérea de entardecer (prédio-herói, terreno em colcha de campos, mata, céu de pôr do sol, luzes) renderizada no Blender 4.5 por código, com acabamento de pintura (Glare + Kuwahara), para recriar quadros de referência estilo "maquete pintada" e comparar lado a lado. Use quando pedirem cena 3D realista com luz/sombra de verdade em quadro parado ou poucos quadros (fundo, capa, plano 2,5D), ou "versão Blender". Para vídeo com muito movimento prefira three.js (motion-3d-por-referencia).
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Cena pintada no Blender (por código, grátis)
 
 Feito em 11/12/2026 recriando a ref. DgSLa9rh9Y3 (fábrica ao entardecer). Resultado ~70% da referência; ~4 min/quadro 1080×1920 na GTX 750.

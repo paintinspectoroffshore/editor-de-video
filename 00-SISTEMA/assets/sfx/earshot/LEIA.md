@@ -25,4 +25,4 @@ Uso no `montar.py`: `q.som(t, "earshot/nome.wav", vol, dur=s)`. O `dur` padrão 
 | `explosao.wav` · `trovao.wav` | 4,3 / 7 | bomba, asteroide, catástrofe (`dur` 2–3) |
 | `drop.wav` · `pop.wav` · `glint.wav` · `success.wav` · `logo.wav` | ≤0,5 | toques de acabamento, cartão de seguir |
 
-Regras (curadas do GFXER/sfx-library e de `REFERÊNCIAS/TRILHA.md`): 1 som por evento visual, nunca dois do mesmo tipo empilhados; o impacto cai **no quadro** em que o item bate (som 1–2 quadros antes do pico visual); riser termina no corte; no máximo 1 som grande (boom, explosão, sting) a cada ~8 s; voz sempre acima (o SFX não passa de vol 0,20; som grande no máx. 0,20 e `dur` curto).
+Regras (curadas do GFXER/sfx-library e de `02-REFERENCIAS/TRILHA.md`): 1 som por evento visual, nunca dois do mesmo tipo empilhados; o impacto cai **no quadro** em que o item bate (som 1–2 quadros antes do pico visual); riser termina no corte; no máximo 1 som grande (boom, explosão, sting) a cada ~8 s; voz sempre acima (o SFX não passa de vol 0,20; som grande no máx. 0,20 e `dur` curto).

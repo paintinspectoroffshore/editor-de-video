@@ -36,6 +36,8 @@
 
 ## Licença (ler antes de publicar)
 - Quase tudo aqui veio do GIPHY e tem trechos de filmes, séries, TV e pessoas reais: licença **NÃO VERIFICADA**. Estar no GIPHY não libera o uso comercial; o Instagram pode silenciar, limitar ou derrubar o post, e o dono pode reclamar.
-- Em vídeo de venda da loja ou anúncio, prefira fontes livres (`memes.py pegar ... emoji/wiki/mixkit`) ou material próprio.
+- Em vídeo de venda da loja ou anúncio, prefira fontes livres (`memes.py pegar ... wiki/mixkit`) ou material próprio.
 - Pessoa real nunca aparece como se apoiasse o produto, nem em piada que a ridicularize.
 - Os GIFs ficam só neste computador (fora do git).
+
+- **Figurinha de emoji proibida** (dono, 14/12/2026): nada de `*_emoji_*` nos vídeos (`q.gif` recusa, `listar` esconde). No lugar: meme de verdade, recorte de foto ou desenho de traço fino (`q.traco`).

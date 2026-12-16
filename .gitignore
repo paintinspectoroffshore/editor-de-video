@@ -13,12 +13,12 @@ node_modules/
 __pycache__/
 *.pyc
 00-SISTEMA/cache/
-FERRAMENTAS/Remotion/.cache/
-FERRAMENTAS/Remotion/out/
-FERRAMENTAS/Remotion/public/
-FERRAMENTAS/VozLocal/*
-!FERRAMENTAS/VozLocal/*.py
-!FERRAMENTAS/VozLocal/texto.txt
+01-FERRAMENTAS/Remotion/.cache/
+01-FERRAMENTAS/Remotion/out/
+01-FERRAMENTAS/Remotion/public/
+01-FERRAMENTAS/VozLocal/*
+!01-FERRAMENTAS/VozLocal/*.py
+!01-FERRAMENTAS/VozLocal/texto.txt
 00-SISTEMA/ferramentas/*.exe
 
 # ===== dados pessoais =====
@@ -30,22 +30,22 @@ FERRAMENTAS/VozLocal/*
 *.mkv
 *.webm
 *.avi
-VIDEOS PRONTOS/*
-!VIDEOS PRONTOS/.gitkeep
-VIDEO BRUTO/*
-!VIDEO BRUTO/.gitkeep
-!VIDEO BRUTO/_inbox/
-VIDEO BRUTO/_inbox/*
-!VIDEO BRUTO/_inbox/.gitkeep
-PROJETOS/*/assets/
-PROJETOS/*/audio/
-PROJETOS/*/render*
-PROJETOS/*/previa/*
-!PROJETOS/*/previa/_MOSAICO*.jpg
-!PROJETOS/*/previa/_FINAL.jpg
-PESQUISA/**/*.wav
-PESQUISA/**/*.mp3
-CARROSSEIS/*/assets/
+06-VIDEOS-PRONTOS/*
+!06-VIDEOS-PRONTOS/.gitkeep
+07-VIDEO-BRUTO/*
+!07-VIDEO-BRUTO/.gitkeep
+!07-VIDEO-BRUTO/_inbox/
+07-VIDEO-BRUTO/_inbox/*
+!07-VIDEO-BRUTO/_inbox/.gitkeep
+04-PROJETOS/*/assets/
+04-PROJETOS/*/audio/
+04-PROJETOS/*/render*
+04-PROJETOS/*/previa/*
+!04-PROJETOS/*/previa/_MOSAICO*.jpg
+!04-PROJETOS/*/previa/_FINAL.jpg
+03-PESQUISA/**/*.wav
+03-PESQUISA/**/*.mp3
+05-CARROSSEIS/*/assets/
 
 # ===== sistema =====
 Thumbs.db
@@ -56,7 +56,7 @@ desktop.ini
 .tmp-agente/
 
 # referencias de motion baixadas (so leitura; ~49 MB)
-FERRAMENTAS/refs-motion/*/
+01-FERRAMENTAS/refs-motion/*/
 00-SISTEMA/assets/modelos/recorte/
 
 # memes: GIFs de terceiros (licenca nao verificada) e derivados ficam so no PC
@@ -67,11 +67,14 @@ FERRAMENTAS/refs-motion/*/
 00-SISTEMA/assets/memes/_fora/
 
 # OpenMontage (AGPL-3.0, clonado; reinstalar pela skill openmontage)
-FERRAMENTAS/OpenMontage/
+01-FERRAMENTAS/OpenMontage/
 
 # capas geradas pelo Studio a partir das demos Opuscar (derivado)
-REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/demos/*.jpg
+02-REFERENCIAS/CATALOGO/_FRAMES/opuscar/demos/*.jpg
 
 # claude-video (Felpborges): mídia pesada das peças de exemplo (~25 MB); rebaixar do repo original se precisar
-FERRAMENTAS/ClaudeVideo/estilos/festival-da-lua/projeto/midia/
-FERRAMENTAS/ClaudeVideo/estilos/*/projeto/assets/*.wav
+01-FERRAMENTAS/ClaudeVideo/estilos/festival-da-lua/projeto/midia/
+01-FERRAMENTAS/ClaudeVideo/estilos/*/projeto/assets/*.wav
+
+# pacote para outro PC (empacotar.py recria)
+09-PACOTE/

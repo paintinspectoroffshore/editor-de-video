@@ -1,0 +1,58 @@
+[
+ {
+  "ref": 0.9,
+  "nosso": 0.5,
+  "titulo": "Abertura: o sinal pulsa",
+  "igual": "anel neon, pontos, legenda, palco preto",
+  "falta": "cenário ao fundo, cena mais cheia"
+ },
+ {
+  "ref": 3.4,
+  "nosso": 24.6,
+  "titulo": "Nuvem de pontos",
+  "igual": "densidade, cor, rótulo com fio",
+  "falta": "detalhe na forma"
+ },
+ {
+  "ref": 9.9,
+  "nosso": 28.6,
+  "titulo": "Número gigante",
+  "igual": "fonte, peso, tamanho, nota de fonte",
+  "falta": "documento real atrás do número"
+ },
+ {
+  "ref": 38.6,
+  "nosso": 14.1,
+  "titulo": "Objeto aberto por dentro",
+  "igual": "peças separadas, luz de estúdio",
+  "falta": "textura mais fina"
+ },
+ {
+  "ref": 30.9,
+  "nosso": 22.9,
+  "titulo": "Onda que conta a história",
+  "igual": "traço neon e amplitude mudando",
+  "falta": "comparação com mais elementos"
+ },
+ {
+  "ref": 20.6,
+  "nosso": 33.7,
+  "titulo": "Pulso em volta do objeto",
+  "igual": "anéis, ritmo do pulso, fundo escuro",
+  "falta": "objeto mais detalhado"
+ },
+ {
+  "ref": 81.6,
+  "nosso": 21.8,
+  "titulo": "Máquina de metal",
+  "igual": "metal escuro, reflexo em faixa",
+  "falta": "reflexos e peças mais ricos"
+ },
+ {
+  "ref": 5.8,
+  "nosso": 10.3,
+  "titulo": "Objeto real com textura",
+  "igual": "rótulo, luz de cima, fundo escuro",
+  "falta": "realismo: o nosso parece 3D, o dela parece foto"
+ }
+]

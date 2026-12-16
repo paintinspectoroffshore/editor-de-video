@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: montanha, pico nevado, pinheiro, bandeira e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: ilha low-poly que brota e um caminho que acende etapa por etapa até o topo, câmera orbitando.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-30`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "Mundo low-poly facetado ao entardecer", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma ilha low-poly facetada sobe do mar ao entardecer com uma montanha de pico nevado; árvores brotam, e uma luz quente sobe a trilha em espiral acendendo bandeiras de etapa até a bandeira X-GO no topo, com a câmera orbitando.
 
 ## Meu tema

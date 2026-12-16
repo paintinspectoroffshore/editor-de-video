@@ -12,7 +12,7 @@ Comandos:
   pesquisa [nicho.json]            concorrentes (business_discovery) + hashtags (top_media) -> ranking compacto
   desempenho [n]                   métricas dos meus últimos n posts (views, alcance, likes, comentários, envios, salvos)
 
-Fatos validados (REFERÊNCIAS/AUTOMACAO.md): Trial Reels = `trial_params` (doc Meta, dez/2025); vídeo sobe por
+Fatos validados (02-REFERENCIAS/AUTOMACAO.md): Trial Reels = `trial_params` (doc Meta, dez/2025); vídeo sobe por
 upload resumable em rupload.facebook.com (sem hospedar); imagem exige URL pública; máx. 5 hashtags por post.
 """
 from __future__ import annotations
@@ -43,7 +43,7 @@ CACHE.mkdir(parents=True, exist_ok=True)
 
 def cfg() -> dict:
     if not SEG.exists():
-        sys.exit("✗ Falta 00-SISTEMA/segredos/instagram.json (veja REFERÊNCIAS/AUTOMACAO.md → Configuração única).")
+        sys.exit("✗ Falta 00-SISTEMA/segredos/instagram.json (veja 02-REFERENCIAS/AUTOMACAO.md → Configuração única).")
     return json.loads(SEG.read_text(encoding="utf-8"))
 
 
@@ -148,7 +148,10 @@ def _esperar(c: dict, cid: str, maximo: int = 600) -> None:
 
 def _publicar(c: dict, cid: str) -> str:
     mid = api("POST", f"{c['ig_user_id']}/media_publish", c, creation_id=cid)["id"]
-    link = api("GET", mid, c, fields="permalink").get("permalink", "")
+    try:
+        link = api("GET", mid, c, fields="permalink").get("permalink", "")
+    except Exception:   # já publicou: falhar só no link não pode virar "erro" (evita postar duas vezes)
+        link = ""
     with (CACHE / "publicados.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps({"data": time.strftime("%Y-%m-%d %H:%M"), "id": mid, "link": link}) + "\n")
     return f"{mid} {link}"
@@ -214,15 +217,19 @@ class _Tunel:
 
 def carrossel(pasta: str, legenda: str) -> None:
     c = cfg()
-    imgs = sorted(Path(pasta).glob("*.jpg"))
+    imgs = sorted(Path(pasta).glob("pagina*.mp4")) or sorted(Path(pasta).glob("*.jpg"))
     if not 2 <= len(imgs) <= 10:
-        sys.exit(f"✗ {len(imgs)} imagens: use de 2 a 10 JPG (4:5, 1080x1350).")
+        sys.exit(f"✗ {len(imgs)} páginas: use de 2 a 10 (JPG ou MP4 4:5, 1080x1350).")
     cap = _legenda(legenda)
     with _Tunel(Path(pasta)) as url:
         filhos = []
         for im in imgs:
-            filhos.append(api("POST", f"{c['ig_user_id']}/media", c, image_url=f"{url}/{urllib.parse.quote(im.name)}", is_carousel_item="true")["id"])
+            end = f"{url}/{urllib.parse.quote(im.name)}"
+            midia = dict(media_type="VIDEO", video_url=end) if im.suffix == ".mp4" else dict(image_url=end)
+            filhos.append(api("POST", f"{c['ig_user_id']}/media", c, is_carousel_item="true", **midia)["id"])
             print(f"  slide {len(filhos)}/{len(imgs)} ok")
+        for f in filhos if imgs[0].suffix == ".mp4" else []:   # página em vídeo precisa terminar de processar antes de juntar
+            _esperar(c, f)
         cid = api("POST", f"{c['ig_user_id']}/media", c, media_type="CAROUSEL", children=",".join(filhos), caption=cap)["id"]
         _esperar(c, cid, 300)
         print(f"✓ Carrossel publicado: {_publicar(c, cid)}")
@@ -238,7 +245,7 @@ def _resumo(t: str | None, n: int = 110) -> str:
 
 
 def pesquisa(arq: str | None = None) -> None:
-    """Ranking do nicho por engajamento. Saída compacta (economia de tokens): PROJETOS/_pesquisa/DD-MM-AAAA.md"""
+    """Ranking do nicho por engajamento. Saída compacta (economia de tokens): 04-PROJETOS/_pesquisa/DD-MM-AAAA.md"""
     c = cfg()
     n = json.loads(Path(arq or NICHO).read_text(encoding="utf-8"))
     linhas = []
@@ -264,7 +271,7 @@ def pesquisa(arq: str | None = None) -> None:
             print(f"  ⚠ #{h}: {e}")
     (CACHE / "hashtags.json").write_text(json.dumps(usadas))
     linhas.sort(key=lambda x: -x[0])
-    out = RAIZ / "PROJETOS" / "_pesquisa" / f"{date.today().strftime('%d-%m-%Y')}.md"
+    out = RAIZ / "04-PROJETOS" / "_pesquisa" / f"{date.today().strftime('%d-%m-%Y')}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     txt = [f"# Pesquisa do nicho {date.today().strftime("%d-%m-%Y")} (engaj. = likes + 3×comentários; % sobre seguidores p/ concorrentes)", "", "| # | fonte | tipo | likes | coment. | engaj. | legenda | link |", "|---|---|---|---|---|---|---|---|"]
     for i, (e, fonte, m) in enumerate(linhas[: n.get("top", 20)], 1):

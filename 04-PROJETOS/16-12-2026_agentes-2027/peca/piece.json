@@ -1,0 +1,9 @@
+{
+  "name": "agentes-2027",
+  "title": "Agentes em 2027",
+  "format": { "width": 1080, "height": 1920, "fps": 24, "bpm": 120, "duration": 49.8, "frames": 1195 },
+  "storyFormat": "lista com cortes na fala (9 cenas, 1 por frase)",
+  "style": "isometric",
+  "voice": { "file": "voice/voice.wav", "music": -14 },
+  "review": { "safe": { "top": 240, "bottom": 380, "right": 120 }, "refs": {} }
+}

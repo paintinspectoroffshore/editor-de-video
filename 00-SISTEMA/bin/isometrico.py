@@ -1,4 +1,4 @@
-"""Construtor do estilo ISOMÉTRICO EDITORIAL (ref. 103, BIBLIOTECA em REFERÊNCIAS/CATALOGO/103_editorial-isometrico-selecao).
+"""Construtor do estilo ISOMÉTRICO EDITORIAL (ref. 103, BIBLIOTECA em 02-REFERENCIAS/CATALOGO/103_editorial-isometrico-selecao).
 Linha de produção (mesma do padrão 01; só muda a composição):
   python 00-SISTEMA/bin/isometrico.py novo <slug>            pasta + ROTEIRO.md + avatar
   python 00-SISTEMA/bin/isometrico.py voz <slug> [--gratis]  voz Well (ElevenLabs) ou edge-tts grátis (--gratis) -> legendas -> tempos
@@ -8,7 +8,7 @@ Linha de produção (mesma do padrão 01; só muda a composição):
       copia o vídeo pronto (mesmo áudio, legendas e montar.py, sem gastar voz) e troca o visual:
       --visual quadro = fundo/legenda do PADRÃO 01, câmera que desliza, nada treme, 3D com contorno.
       --entrega já renderiza e manda ao Hermes (1 comando do pedido ao app).
-Uso no montar.py do projeto (modelo: PROJETOS/10-12-2026_psicologia-reversa-ia/montar.py):
+Uso no montar.py do projeto (modelo: 04-PROJETOS/10-12-2026_psicologia-reversa-ia/montar.py):
     import sys; sys.path.insert(0, r"<raiz>/00-SISTEMA/bin"); from isometrico import Iso
     s = Iso(__file__); p = s.p
     s.plano(0, "escuro", z=(1, 1.06))                       # novo plano; entra="corte" | "chicote" | "desfoque"

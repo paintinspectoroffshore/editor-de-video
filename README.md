@@ -20,7 +20,7 @@ python 00-SISTEMA/bin/verificar.py     # ✅/❌ por item; precisa terminar em "
 O Claude Code roda essa checagem sozinho ao abrir a sessão (hook em `.claude/settings.json`) e, se faltar algo, executa o `instalar.ps1`. Se o instalador acabar de instalar Python, Node ou FFmpeg, **feche e abra o terminal/Claude Code** e rode de novo.
 
 ## Sem Windows (Mac/Linux)
-`instalar.ps1` é só para Windows. Em Mac/Linux instale à mão: `brew install ffmpeg node python yt-dlp` (ou o gerenciador da sua distro), depois `python3 -m pip install faster-whisper numpy soundfile pillow opencv-python edge-tts yt-dlp`, `npm install` em `FERRAMENTAS/Remotion` e em `00-SISTEMA/captura`, e baixe o `cloudflared` da sua plataforma. O render usa o Chrome headless do próprio Remotion. Alguns caminhos de captura citam `win64`; revise antes de usar a captura de sites.
+`instalar.ps1` é só para Windows. Em Mac/Linux instale à mão: `brew install ffmpeg node python yt-dlp` (ou o gerenciador da sua distro), depois `python3 -m pip install faster-whisper numpy soundfile pillow opencv-python edge-tts yt-dlp`, `npm install` em `01-FERRAMENTAS/Remotion` e em `00-SISTEMA/captura`, e baixe o `cloudflared` da sua plataforma. O render usa o Chrome headless do próprio Remotion. Alguns caminhos de captura citam `win64`; revise antes de usar a captura de sites.
 
 ## Chaves (opcionais — nenhuma vem no repositório)
 Copie cada `*.exemplo` de `00-SISTEMA/segredos/` (o instalador já faz) e preencha:
@@ -34,10 +34,10 @@ Copie cada `*.exemplo` de `00-SISTEMA/segredos/` (o instalador já faz) e preenc
 - `CLAUDE.md` — manual de operação (regras, comandos, agentes). `PASSO-A-PASSO.md` — guia para o usuário.
 - `.claude/skills/` — `reel`, `fabrica`, `catalogo`, `piloto`, `melhoria-continua`, `caveman`, `elevenlabs-tts`, `video-audio`, `remotion-best-practices`. `.claude/agents/` — 9 agentes por modelo (haiku/sonnet/opus).
 - `00-SISTEMA/bin/` — todos os comandos (`produzir.py`, `eleven.py`, `rosto.py`, `insta.py`, `garimpar.py`, `catalogar.py`…). `templates/`, `assets/` (sfx, texturas, músicas livres, fontes, logos, amostras de voz), `captura/` (prints e gravações de sites).
-- `FERRAMENTAS/Remotion/` — motor de render e todos os estilos (`src/editorial`, `traco`, `cronica`, `dossie`, `impacto`, `leonida`, `gtareal`, `trajeto`, `splitth`…).
-- `REFERÊNCIAS/` — folha de estilo, roteiro, ganchos, trilha, automação e o **CATALOGO** com 79 referências: DNA (`DNA.md`), quadros e folhas de contato. Os vídeos de referência **não** sobem.
-- `PROJETOS/`, `CARROSSEIS/`, `PESQUISA/` — um exemplo por vídeo: `roteiro.json`, `ROTEIRO.md` e quadros da prévia. Índice de estilos: [`REFERÊNCIAS/ESTILOS.md`](REFERÊNCIAS/ESTILOS.md).
-- `_memoria-claude/` — memória do Claude sobre o projeto (preferências e decisões). Para o Claude Code de outra máquina "lembrar", copie estes `.md` para `~/.claude/projects/<pasta-do-projeto-codificada>/memory/`.
+- `01-FERRAMENTAS/Remotion/` — motor de render e todos os estilos (`src/editorial`, `traco`, `cronica`, `dossie`, `impacto`, `leonida`, `gtareal`, `trajeto`, `splitth`…).
+- `02-REFERENCIAS/` — folha de estilo, roteiro, ganchos, trilha, automação e o **CATALOGO** com 79 referências: DNA (`DNA.md`), quadros e folhas de contato. Os vídeos de referência **não** sobem.
+- `04-PROJETOS/`, `05-CARROSSEIS/`, `03-PESQUISA/` — um exemplo por vídeo: `roteiro.json`, `ROTEIRO.md` e quadros da prévia. Índice de estilos: [`02-REFERENCIAS/ESTILOS.md`](02-REFERENCIAS/ESTILOS.md).
+- `08-MEMORIA-CLAUDE/` — memória do Claude sobre o projeto (preferências e decisões). Para o Claude Code de outra máquina "lembrar", copie estes `.md` para `~/.claude/projects/<pasta-do-projeto-codificada>/memory/`.
 
 ## Fora do repositório (de propósito)
 Vídeos (MP4 etc.), áudios gerados, `node_modules`, caches, binários (`cloudflared.exe`, FFmpeg), ambiente de voz local e **todas as chaves e tokens**. O `instalar.ps1` recria o que for técnico.

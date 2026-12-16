@@ -11,7 +11,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 
 def usadas():
     u = set()
-    for f in glob.glob(os.path.join(RAIZ, "PROJETOS", "*", "creditos-fotos.json")):
+    for f in glob.glob(os.path.join(RAIZ, "04-PROJETOS", "*", "creditos-fotos.json")):
         try: d = json.loads(open(f, "rb").read().decode("utf8"))
         except UnicodeDecodeError: d = json.loads(open(f, "rb").read().decode("cp1252", "replace"))  # arquivo salvo fora do utf-8: não derruba a busca
         for v in (d.values() if isinstance(d, dict) else d):

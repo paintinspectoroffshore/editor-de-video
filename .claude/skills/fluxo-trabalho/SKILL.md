@@ -16,6 +16,7 @@ Vale para Claude e Codex. Regra do projeto (`AGENTS.md`/`CLAUDE.md`) que for mai
   - **Feature/refactor/multi-arquivo** → lista de tarefas, fazer, verificar, resumo completo.
   - **Alto risco** (auth, pagamento, dados, release, segurança) → plano curto, confirmar com usuário, fazer, revisar diff.
 - Descobrir o projeto sozinho: ler `AGENTS.md`/`CLAUDE.md`/README (só o necessário) e usar os comandos e regras de lá. Nada hardcoded aqui.
+- **Projeto de vídeo/animação/design visual:** antes de desenhar, skill `direcao-de-arte` (do projeto 22- VIDEOS): a referência dá só o LOOK; cenário, objetos, personagens, ações, luz e piadas nascem do tema e do roteiro, cena a cena, no `DESIGN.md` + prancha conferida. Nunca reaproveitar o mundo da referência.
 - Ler `LICOES.md` só pelas linhas da área da tarefa (`grep -i <área>`), não inteiro.
 - Agir assim que houver informação. Perguntar só se a decisão for do usuário e sem padrão sensato.
 

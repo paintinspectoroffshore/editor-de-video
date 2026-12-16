@@ -1,6 +1,6 @@
 """Ritmo do vídeo pronto, sem assistir: cortes, cadência, respiros, rajadas e curva de energia.
 Uso: python 00-SISTEMA/bin/ritmo.py <video.mp4 | slug> [--fps 10]
-Regras (REFERÊNCIAS/RITMO.md): cadência variada (CV dos planos >= 0,25), pelo menos 1 respiro >= 1 s,
+Regras (02-REFERENCIAS/RITMO.md): cadência variada (CV dos planos >= 0,25), pelo menos 1 respiro >= 1 s,
 gancho com energia >= 0,9x a média (câmera contínua do vídeo 01), nada de metrônomo (planos todos iguais = "slide de PPT").
 Código próprio (ideia estudada no onetake, licença não comercial: nada copiado)."""
 import subprocess
@@ -23,7 +23,7 @@ def achar_video(arg: str) -> Path:
     if p.suffix == ".mp4" and p.exists():
         return p
     raiz = Path(__file__).resolve().parents[2]
-    cands = sorted((raiz / "VIDEOS PRONTOS").rglob(f"*{arg}*.mp4"), key=lambda f: "_publicados" in str(f)) + sorted((raiz / "PROJETOS").glob(f"*{arg}*/**/*.mp4"))
+    cands = sorted((raiz / "06-VIDEOS-PRONTOS").rglob(f"*{arg}*.mp4"), key=lambda f: "_publicados" in str(f)) + sorted((raiz / "04-PROJETOS").glob(f"*{arg}*/**/*.mp4"))
     if not cands:
         sys.exit(f"não achei vídeo para '{arg}'")
     return cands[0]  # VIDEOS PRONTOS primeiro (clipes de fala real no projeto não contam)

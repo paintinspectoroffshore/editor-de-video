@@ -62,7 +62,7 @@ wifi, globo, nuvem, cadeado, chat, memoria, skills, ferramentas, rotinas, telegr
 whoosh, pop, click, tick, carimbo, notificacao, cine, impacto, moedas
 
 ## Mídia e dicas
-- `celular.video:"app/chat.mp4"`: gravações em `assets/app/` do projeto, por HARDLINK (`New-Item -ItemType HardLink`), nunca cópia. Fonte: `PROJETOS/16-11-2026_xgo-casa-nova/assets/app/*.mp4` (agente bots casa celular chat financas fluxo insta modular tour).
+- `celular.video:"app/chat.mp4"`: gravações em `assets/app/` do projeto, por HARDLINK (`New-Item -ItemType HardLink`), nunca cópia. Fonte: `04-PROJETOS/16-11-2026_xgo-casa-nova/assets/app/*.mp4` (agente bots casa celular chat financas fluxo insta modular tour).
 - `celular.etiqueta{t icone sub em pos:baixo/topo escuro}` · `celular.moldura:"janela"` (+`w proporcao titulo`) · `numero` com `casas dur`, milhar com ponto.
 - "GRÁTIS" gigante = `titulo` tam 230. `lobo`/`hermes` somem com `mascote:false`. Cena: `camera`, `transicao:"corte"` (sem pan), `legenda`.
-- Teste visual: `node motor.mjs previa <props> Traco <pasta> <frames>`. Exemplos: `PROJETOS/16-11-2026_hermes-app/roteiro.json`, `17-11-2026_xgo-agentes-24h`, `18-11-2026_xgo-o-que-e-agente`.
+- Teste visual: `node motor.mjs previa <props> Traco <pasta> <frames>`. Exemplos: `04-PROJETOS/16-11-2026_hermes-app/roteiro.json`, `17-11-2026_xgo-agentes-24h`, `18-11-2026_xgo-o-que-e-agente`.

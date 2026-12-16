@@ -1,0 +1,90 @@
+{
+ "titulo": "Memória RAM por dentro",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 48.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.36,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "DDR4": "dê dê erre quatro",
+  "DDR5": "dê dê erre cinco",
+  "CL trinta": "cê éle trinta"
+ },
+ "destaques": [
+  "RAM",
+  "SSD",
+  "DDR5",
+  "DDR4",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 5060
+ },
+ "camera": [],
+ "itens": [],
+ "cenas": [
+  {
+   "fala": "Toda vez que você desliga o computador, essa peça esquece tudo.",
+   "blocos": [],
+   "duracao": 2.8333
+  },
+  {
+   "fala": "É a memória RAM, a mesa de trabalho do processador. O SSD é o armário: guarda tudo, mas é bem mais lento.",
+   "blocos": [],
+   "duracao": 5.7333
+  },
+  {
+   "fala": "Por dentro, são bilhões de potinhos de energia. Cheio vale um, vazio vale zero.",
+   "blocos": [],
+   "duracao": 3.9
+  },
+  {
+   "fala": "Só que eles vazam. Então a RAM recarrega cada um mais de quinze vezes por segundo.",
+   "blocos": [],
+   "duracao": 4.0333
+  },
+  {
+   "fala": "Quanto você precisa? Oito gigas é o mínimo. Dezesseis é o padrão. Trinta e dois é o ideal para jogar e editar.",
+   "blocos": [],
+   "duracao": 5.5667
+  },
+  {
+   "fala": "Na hora de comprar, a placa-mãe decide: DDR4 ou DDR5. Na DDR5, mire seis mil com CL trinta.",
+   "blocos": [],
+   "duracao": 6.8333
+  },
+  {
+   "fala": "E não compre mais do que usa, porque memória está cara.",
+   "blocos": [],
+   "duracao": 2.6667
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.7
+  }
+ ],
+ "capa_ms": 2500
+}

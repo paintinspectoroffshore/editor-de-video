@@ -1,0 +1,105 @@
+{
+  "titulo": "Agentes de IA: como funcionam em 2026 e como serão em 2027",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 34.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.49,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.0
+  },
+  "pronuncia": {
+    "Gartner": "Gártner"
+  },
+  "destaques": [
+    "WhatsApp.",
+    "agente",
+    "40%",
+    "modelo",
+    "memória",
+    "ferramentas",
+    "automação.",
+    "sozinho?",
+    "2027,",
+    "orquestra,",
+    "pronto,",
+    "dorme.",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Três da manhã. Um cliente chama no WhatsApp.",
+      "blocos": [],
+      "duracao": 1.8333
+    },
+    {
+      "fala": "Quem responde não é gente. É um agente de IA.",
+      "blocos": [],
+      "duracao": 2.3667
+    },
+    {
+      "fala": "O Gartner previu: até quarenta por cento dos aplicativos de empresa com agentes em 2026.",
+      "blocos": [],
+      "duracao": 4.5667
+    },
+    {
+      "fala": "Por dentro, três peças: o modelo pensa, a memória lembra, as ferramentas agem.",
+      "blocos": [],
+      "duracao": 3.9333
+    },
+    {
+      "fala": "Ele lê a mensagem, consulta o banco de dados e dispara a automação.",
+      "blocos": [],
+      "duracao": 3.1667
+    },
+    {
+      "fala": "Depois confere. Errou? Tenta de novo.",
+      "blocos": [],
+      "duracao": 1.8333
+    },
+    {
+      "fala": "Em 2026, é um agente por tarefa. Em 2027, um terço dos projetos deve ter agentes em equipe.",
+      "blocos": [],
+      "duracao": 5.2667
+    },
+    {
+      "fala": "Um orquestra. Os outros executam.",
+      "blocos": [],
+      "duracao": 1.8333
+    },
+    {
+      "fala": "Três e dois: pedido pronto, caixa na porta.",
+      "blocos": [],
+      "duracao": 2.3667
+    },
+    {
+      "fala": "Em 2027, sua empresa não dorme. Só você.",
+      "blocos": [],
+      "duracao": 3.8667
+    }
+  ]
+}

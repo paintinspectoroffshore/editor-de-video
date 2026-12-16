@@ -1,0 +1,65 @@
+[
+ {
+  "ref": 0.9,
+  "nosso": 1.0,
+  "titulo": "Abertura: o sinal pulsa",
+  "igual": "placa com mais peças e ângulo aberto, quarto, sonar, 40 g",
+  "falta": "anel e quarto mais fracos; drone um pouco mais de frente"
+ },
+ {
+  "ref": 3.4,
+  "nosso": 4.6,
+  "titulo": "Nuvem de pontos",
+  "igual": "boca escura, mandíbula forte, barriga vazia, ecos, barbatana de trás",
+  "falta": "pontos caem em lugares diferentes"
+ },
+ {
+  "ref": 9.9,
+  "nosso": 9.2,
+  "titulo": "Número gigante",
+  "igual": "valor da página e da foto, mosquito, 634.000, página em 2 colunas",
+  "falta": "mosquito do quadro com asas mais baixas"
+ },
+ {
+  "ref": 38.6,
+  "nosso": 17.95,
+  "titulo": "Objeto aberto: o fundo da peça",
+  "igual": "ouro vivo com brilho, anel, placa atrás, inclinação",
+  "falta": "lateral da peça e trilhas um pouco diferentes"
+ },
+ {
+  "ref": 39.1,
+  "nosso": 19.45,
+  "titulo": "Objeto aberto: por dentro",
+  "igual": "tampa, chip, membrana, sem rótulos extras, tampa inteira",
+  "falta": "dourado mais grosso; tampa roça a legenda na saída"
+ },
+ {
+  "ref": 30.9,
+  "nosso": 15.6,
+  "titulo": "Onda que conta a história",
+  "igual": "emissor facetado com ranhuras e anéis, pulsos finos",
+  "falta": "orelha menos inclinada; mosquito com asas baixas"
+ },
+ {
+  "ref": 20.6,
+  "nosso": 11.9,
+  "titulo": "Pulso em volta do objeto",
+  "igual": "cabelo em volta, rosto até a borda, gola, zumbido, linhas da orelha",
+  "falta": "linhas da orelha mais simples na borda de baixo"
+ },
+ {
+  "ref": 81.6,
+  "nosso": 20.85,
+  "titulo": "Máquina de metal",
+  "igual": "aço claro e fosco, aro, hélice, motor",
+  "falta": "aro visto mais de cima; pás e mosquito em outra posição"
+ },
+ {
+  "ref": 5.8,
+  "nosso": 5.75,
+  "titulo": "Objeto real com textura",
+  "igual": "vincos finos, poros, pele até a borda de baixo",
+  "falta": "asa do mosquito um pouco mais aberta"
+ }
+]

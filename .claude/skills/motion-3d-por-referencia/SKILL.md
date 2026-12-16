@@ -15,6 +15,11 @@ metadata:
   version: "2.1"
 ---
 
+> **Pediu para COPIAR ou deixar igual à referência?** Comece pela skill `refinar-copia` (`Modo: fidelidade`: aqui o mundo da referência É o pedido). Esta skill é o motor 3D.
+
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Motion 3D por referência (three.js)
 
 Qualidade **e** velocidade. As duas saem do mesmo lugar: não construir duas vezes e não revisar o que não precisa.
@@ -224,3 +229,6 @@ atlas/                             os motions aprovados: galeria (index.html) e,
 assets/template/                   o modelo: render.mjs, planta.json, src/main.js, src/ds.js, src/luz.js,
                                    src/banco.js (banco de peças), src/pecas/, src/lib/
 ```
+
+## Som (regra do dono, 16/12/2026)
+Todo motion do Atlas que for entregue passa por `python 00-SISTEMA/bin/sons.py sonorizar <mudo.mp4> <final.mp4> --texto="tema"`: passagens gravadas nos cortes + trilha única. Proibido whoosh de corte rápido e música repetida. Para acertar ação a ação, use `sons.pega(familia, i, slug)`.

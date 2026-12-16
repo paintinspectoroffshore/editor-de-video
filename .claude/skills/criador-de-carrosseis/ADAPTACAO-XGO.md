@@ -6,13 +6,13 @@ Esta skill é o `criador-de-carrosseis-simples` (github.com/Felpborges/criador-d
 | Mac (no SKILL.md) | Aqui |
 |---|---|
 | `python3 …` | `python -X utf8 …` |
-| `python3 scripts/novo-projeto.py <pasta>` | `python -X utf8 .claude/skills/criador-de-carrosseis/scripts/novo-projeto.py CARROSSEIS/DD-MM-AAAA_slug --marca .claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md` |
+| `python3 scripts/novo-projeto.py <pasta>` | `python -X utf8 .claude/skills/criador-de-carrosseis/scripts/novo-projeto.py 05-CARROSSEIS/DD-MM-AAAA_slug --marca .claude/skills/criador-de-carrosseis/assets/templates/MARCA-XGO.md` |
 | `zsh scripts/vivo.sh` | `python scripts/vivo.py [all\|02,03]` |
 | (não existe) | `python scripts/entregar.py` → `slides/*.jpg` e `paginas/paginaNN.mp4` no formato do `enviar.py` |
 | `swift scripts/ocr.swift` | não há no Windows: o `periciar.py` segue sem as caixas de OCR (avisa) |
 
-- **Playwright:** `FERRAMENTAS/CarrosselVivo/node_modules` (playwright 1.57). O `novo-projeto.py` liga por junção (`mklink /J`), sem admin. O Chrome sem janela é o `chromium_headless_shell-1234` em `%LOCALAPPDATA%\ms-playwright` (troque com a variável `CHROME_HEADLESS`).
-- **Pasta do projeto:** sempre `CARROSSEIS/DD-MM-AAAA_slug/` (regra do projeto). Tudo do carrossel fica dentro dela.
+- **Playwright:** `01-FERRAMENTAS/CarrosselVivo/node_modules` (playwright 1.57). O `novo-projeto.py` liga por junção (`mklink /J`), sem admin. O Chrome sem janela é o `chromium_headless_shell-1234` em `%LOCALAPPDATA%\ms-playwright` (troque com a variável `CHROME_HEADLESS`).
+- **Pasta do projeto:** sempre `05-CARROSSEIS/DD-MM-AAAA_slug/` (regra do projeto). Tudo do carrossel fica dentro dela.
 - **Prova (11/12/2026, pasta de teste já apagada):** o teste passou com quadro 0 = PNG (0 px), loop sem emenda (0 px) e som contínuo, 1080×1350, 30 fps, H.264 + AAC.
 
 ## 2. Imagens (no lugar do Higgsfield, que não está ligado aqui)

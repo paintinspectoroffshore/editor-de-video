@@ -1,0 +1,88 @@
+{
+  "titulo": "Agente de IA por dentro",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 34.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "i8rv83UTKnzq0PzTrxjL",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.32,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.15
+  },
+  "pronuncia": {
+    "API": "a pê i"
+  },
+  "destaques": [
+    "cérebro",
+    "loop",
+    "ferramentas",
+    "memória",
+    "agente",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Quando um agente de IA trabalha sozinho, o que acontece lá dentro?",
+      "blocos": [],
+      "duracao": 2.8333
+    },
+    {
+      "fala": "No meio, o cérebro: um modelo que só prevê a próxima palavra.",
+      "blocos": [],
+      "duracao": 3.3333
+    },
+    {
+      "fala": "Em volta, um loop: pensa, age, confere o resultado. E repete.",
+      "blocos": [],
+      "duracao": 3.6
+    },
+    {
+      "fala": "Pra agir, usa ferramentas: busca, código, API.",
+      "blocos": [],
+      "duracao": 3.1
+    },
+    {
+      "fala": "Pra lembrar, consulta uma memória longa, fora da conversa.",
+      "blocos": [],
+      "duracao": 2.8667
+    },
+    {
+      "fala": "Moral: o modelo é o cérebro. O agente é o loop.",
+      "blocos": [],
+      "duracao": 3.1
+    },
+    {
+      "fala": "Você deixaria um agente responder seus e-mails?",
+      "blocos": [],
+      "duracao": 2.1333
+    },
+    {
+      "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 5.8333
+    }
+  ]
+}

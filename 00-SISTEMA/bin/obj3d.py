@@ -7,7 +7,7 @@ import glob, hashlib, json, os, shutil, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
-REMOTION = os.path.join(RAIZ, "FERRAMENTAS", "Remotion")
+REMOTION = os.path.join(RAIZ, "01-FERRAMENTAS", "Remotion")
 CACHE = os.path.join(RAIZ, "00-SISTEMA", "cache", "obj3d")
 # feitos à mão no blender3d.py (mais detalhe que a tradução); só quando o item não passa args
 MANUAL = {"caixa", "cadeado", "celular", "casa", "lampada", "engrenagem"}

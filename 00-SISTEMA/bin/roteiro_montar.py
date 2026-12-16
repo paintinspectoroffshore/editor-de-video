@@ -18,19 +18,19 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 SISTEMA = RAIZ / "00-SISTEMA"
-TSX = RAIZ / "FERRAMENTAS" / "Remotion" / "src" / "traco" / "VideoTraco.tsx"
+TSX = RAIZ / "01-FERRAMENTAS" / "Remotion" / "src" / "traco" / "VideoTraco.tsx"
 DOC = SISTEMA / "templates" / "traco_doc.md"          # doc original dos blocos (fonte do cardápio, junto com o .tsx)
 CARDAPIO = SISTEMA / "templates" / "traco_blocos.md"
 PADROES = SISTEMA / "templates" / "traco_padroes.json"
 # estilos que o `montar` conhece (cabeçalho `estilo:`). Observação (ref. 83): cardápio à mão em templates/observacao_blocos.md
 ESTILOS = {
     "traco": {"tsx": TSX, "comp": "Traco", "padroes": PADROES, "extra": {}},
-    "observacao": {"tsx": RAIZ / "FERRAMENTAS" / "Remotion" / "src" / "observacao" / "VideoObservacao.tsx", "comp": "Observacao",
+    "observacao": {"tsx": RAIZ / "01-FERRAMENTAS" / "Remotion" / "src" / "observacao" / "VideoObservacao.tsx", "comp": "Observacao",
                    "padroes": None, "extra": {"linha": ["a", "b", "curva", "duracao", "pinos"],
                                               "seguir": ["nome", "perfil", "posts", "seguidores", "seguindo", "bio", "titulo", "selo", "circuloEm", "cliqueEm"]}},
 }
 
-VOZES = {"well": "i8rv83UTKnzq0PzTrxjL", "chris": "iP95p4xoKVk53GoZ742B"}
+VOZES = {"well": __import__("eleven").voz_well(), "chris": "iP95p4xoKVk53GoZ742B"}
 VOZ_WELL = {"motor": "eleven", "id": VOZES["well"], "modelo": "eleven_v4", "idioma": "pt",
             "ajustes": {"stability": 0.4, "similarity_boost": 0.8}, "tempo": 1.25, "pausas": 0.08,
             "respiro": 0.05, "limiarSilencio": "-32dB"}
@@ -163,10 +163,10 @@ def cardapio() -> None:
         L.append(f"- `{tipo}: {txt}` — {DESC.get(tipo, 'bloco do Traço')}")
     L += ["", "## Ícones", ", ".join(_icones()), "", "## Sons (`som`)", ", ".join(_sfx()),
           "", "## Mídia e dicas",
-          "- `celular.video:\"app/chat.mp4\"`: gravações em `assets/app/` do projeto, por HARDLINK (`New-Item -ItemType HardLink`), nunca cópia. Fonte: `PROJETOS/16-11-2026_xgo-casa-nova/assets/app/*.mp4` (agente bots casa celular chat financas fluxo insta modular tour).",
+          "- `celular.video:\"app/chat.mp4\"`: gravações em `assets/app/` do projeto, por HARDLINK (`New-Item -ItemType HardLink`), nunca cópia. Fonte: `04-PROJETOS/16-11-2026_xgo-casa-nova/assets/app/*.mp4` (agente bots casa celular chat financas fluxo insta modular tour).",
           "- `celular.etiqueta{t icone sub em pos:baixo/topo escuro}` · `celular.moldura:\"janela\"` (+`w proporcao titulo`) · `numero` com `casas dur`, milhar com ponto.",
           "- \"GRÁTIS\" gigante = `titulo` tam 230. `lobo`/`hermes` somem com `mascote:false`. Cena: `camera`, `transicao:\"corte\"` (sem pan), `legenda`.",
-          "- Teste visual: `node motor.mjs previa <props> Traco <pasta> <frames>`. Exemplos: `PROJETOS/16-11-2026_hermes-app/roteiro.json`, `17-11-2026_xgo-agentes-24h`, `18-11-2026_xgo-o-que-e-agente`."]
+          "- Teste visual: `node motor.mjs previa <props> Traco <pasta> <frames>`. Exemplos: `04-PROJETOS/16-11-2026_hermes-app/roteiro.json`, `17-11-2026_xgo-agentes-24h`, `18-11-2026_xgo-o-que-e-agente`."]
     CARDAPIO.write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"Cardápio: {CARDAPIO} ({len(blocos)} tipos, {CARDAPIO.stat().st_size} bytes)")
 

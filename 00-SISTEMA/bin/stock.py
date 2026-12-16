@@ -1,7 +1,7 @@
 """Banco de vídeos grátis (Mixkit). ATENÇÃO: cada clipe tem sua licença; confira na página (Free = livre, Restricted = não usar em vídeo comercial).
 
   python 00-SISTEMA/bin/stock.py buscar gym weightlifting      -> baixa prévias 360p + _STOCK.jpg (mosaico numerado)
-  python 00-SISTEMA/bin/stock.py pegar <projeto> 52112 52094 ... -> baixa 1080p para PROJETOS/<projeto>/assets/stock/<id>.mp4
+  python 00-SISTEMA/bin/stock.py pegar <projeto> 52112 52094 ... -> baixa 1080p para 04-PROJETOS/<projeto>/assets/stock/<id>.mp4
 
 Cache leve (00-SISTEMA/cache/stock): só miniaturas 320px + índice. Os MP4 brutos são apagados após o uso
 (o clipe do projeto é re-baixável a qualquer momento com `pegar <projeto> <ids>`).
@@ -73,7 +73,7 @@ def buscar(termos):
 
 
 def pegar(projeto, ids):
-    proj = pastas.ordenar((RAIZ / "PROJETOS").glob(f"*{projeto}*"))[-1]
+    proj = pastas.ordenar((RAIZ / "04-PROJETOS").glob(f"*{projeto}*"))[-1]
     dest = proj / "assets" / "stock"
     dest.mkdir(parents=True, exist_ok=True)
 

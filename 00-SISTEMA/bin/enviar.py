@@ -1,7 +1,7 @@
 """Entrega o post pronto ao Hermes (VPS). O Hermes avisa no app, espera o "ok" do dono, agenda e publica.
 
   enviar.py reel <slug> [--normal] [--story] [--capa-ms N] [--titulo "..."]   Reel (padrão: Reel de TESTE, sem story)
-  enviar.py carrossel <slug> [--titulo "..."]                                 slides/*.jpg de CARROSSEIS/<data_slug>/
+  enviar.py carrossel <slug> [--titulo "..."]                                 slides/*.jpg de 05-CARROSSEIS/<data_slug>/
   enviar.py status [--tudo]                                                   fila do Hermes (inclui pedidos de ajuste)
   enviar.py legenda <slug> [--tipo carrossel]                                 troca a legenda de um post ainda não publicado
   enviar.py respostas <slug> [--palavra X] [--link URL] [--tipo carrossel]     liga "comentou X → link no Direct" do post
@@ -39,7 +39,7 @@ import pastas
 sys.stdout.reconfigure(encoding="utf-8")
 RAIZ = Path(__file__).resolve().parents[2]
 CONF = RAIZ / "00-SISTEMA" / "segredos" / "hermes.json"
-PRONTOS = RAIZ / "VIDEOS PRONTOS"
+PRONTOS = RAIZ / "06-VIDEOS-PRONTOS"
 TMP = RAIZ / ".tmp-agente"
 STORY_S = 59          # story da API aceita até 60 s
 COMPRIME_MB = 100     # acima disso o Reel é recomprimido (a prévia leve vai sempre)
@@ -313,6 +313,22 @@ def enviar(item: dict, destino: Path, ensaio: bool) -> bool:
     return False
 
 
+def na_agenda(tipo: str, p: Path, slug: str, normal: bool, ensaio: bool) -> None:
+    """PC sem Hermes: o post entra na Agenda do Studio como "aguardando"; o dono agenda e o Studio publica direto no Instagram."""
+    sys.path.insert(0, str(RAIZ / "01-FERRAMENTAS" / "Studio" / "01-servidor"))
+    import agenda_ig
+    alvo = video_de(slug) if tipo == "reel" else agenda_ig._paginas(p)[0]
+    txt = legenda_de(p)
+    if ensaio:
+        print("✓ ensaio ok (nada enviado): iria para a Agenda do Studio")
+        return
+    try:
+        r = agenda_ig.adicionar(alvo.relative_to(RAIZ).as_posix(), modo="normal" if normal else "", legenda=txt)
+    except ValueError as e:
+        sys.exit(f"✗ Agenda do Studio: {e}")
+    print(f"✓ Post {r['item']['id']} na Agenda do Studio (aguardando o ok do dono). Abra Agenda › Instagram direto para marcar o horário.")
+
+
 def main() -> None:
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("acao", choices=["reel", "carrossel", "status", "legenda", "respostas"])
@@ -337,7 +353,7 @@ def main() -> None:
     if not o.slug:
         sys.exit("✗ Diga o slug.")
     if o.acao in ("legenda", "respostas"):
-        p = pasta_de(RAIZ / ("CARROSSEIS" if o.tipo == "carrossel" else "PROJETOS"), o.slug)
+        p = pasta_de(RAIZ / ("05-CARROSSEIS" if o.tipo == "carrossel" else "04-PROJETOS"), o.slug)
         txt = legenda_de(p)
         if o.acao == "legenda":
             r = ponte({"acao": "legenda", "slug": pastas.slug_de(p.name), "tipo": o.tipo, "legenda": txt})
@@ -346,10 +362,13 @@ def main() -> None:
             sys.exit("✗ O link precisa começar com https://.")
         armar(p, o.tipo, txt, o.palavra, o.link, o.ensaio)
         return
-    p = pasta_de(RAIZ / ("PROJETOS" if o.acao == "reel" else "CARROSSEIS"), o.slug)
+    p = pasta_de(RAIZ / ("04-PROJETOS" if o.acao == "reel" else "05-CARROSSEIS"), o.slug)
+    __import__("design_check").exigir(p, final=True, carrossel=o.acao == "carrossel")   # skill direcao-de-arte: nada vai ao Hermes sem DESIGN.md conferido
     slug = pastas.slug_de(p.name)
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,60}", slug):
         sys.exit("✗ slug com caractere não aceito.")
+    if not CONF.exists():
+        return na_agenda(o.acao, p, slug, o.normal, o.ensaio)
     item = {"tipo": o.acao, "slug": slug, "titulo": o.titulo or slug, "legenda": legenda_de(p), "modo": "normal", "story": [],
             "quer_story": False, "capa_ms": None, "duracao": 0}
     TMP.mkdir(exist_ok=True)

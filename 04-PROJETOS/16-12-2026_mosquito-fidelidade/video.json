@@ -1,0 +1,97 @@
+{
+ "titulo": "O drone que caça o animal mais mortal do planeta",
+ "palavras": "audio/narracao.words.json",
+ "duracao": 27.2,
+ "destaques": [
+  "40",
+  "mortal",
+  "mosquito.",
+  "634.000",
+  "ouvido?",
+  "agudos",
+  "microfone",
+  "tritura",
+  "mariposa."
+ ],
+ "trocas": [
+  [
+   "quarenta",
+   "40"
+  ],
+  [
+   "seiscentas e trinta e quatro mil",
+   "634.000"
+  ],
+  [
+   "dois mil e vinte e cinco",
+   "2025"
+  ]
+ ],
+ "cenas": [
+  {
+   "id": "f1",
+   "modulo": "cenas/f1.js",
+   "ini": 0,
+   "transicao": "viagem",
+   "nota": "Ilustração"
+  },
+  {
+   "id": "f8",
+   "modulo": "cenas/f8.js",
+   "ini": 4.98,
+   "transicao": "escuro",
+   "nota": "Ilustração",
+   "notaY": 1430
+  },
+  {
+   "id": "f3",
+   "modulo": "cenas/f3.js",
+   "ini": 6.3,
+   "transicao": "viagem",
+   "nota": "OMS, dados de 2025",
+   "notaY": 1440
+  },
+  {
+   "id": "f6",
+   "modulo": "cenas/f6.js",
+   "ini": 10.12,
+   "transicao": "ponto",
+   "nota": "Ilustração. Foto da orelha: BIT0865, CC BY-SA 4.0",
+   "notaY": 1424
+  },
+  {
+   "id": "f5",
+   "modulo": "cenas/f5.js",
+   "ini": 13.85,
+   "transicao": "lado",
+   "nota": "Ilustração",
+   "notaY": 1440
+  },
+  {
+   "id": "f4",
+   "modulo": "cenas/f4.js",
+   "ini": 16.85,
+   "transicao": "mergulho",
+   "nota": "Por dentro de um microfone de celular",
+   "notaY": 1440
+  },
+  {
+   "id": "f7",
+   "modulo": "cenas/f7.js",
+   "ini": 19.75,
+   "transicao": "mergulho",
+   "nota": "Ilustração",
+   "notaY": 1436
+  },
+  {
+   "id": "fim",
+   "modulo": "cenas/f1.js",
+   "ini": 22.4,
+   "transicao": "viagem",
+   "nota": "Ilustração",
+   "params": {
+    "fim": true
+   }
+  }
+ ]
+}

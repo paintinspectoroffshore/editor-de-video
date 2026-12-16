@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>*{margin:0;padding:0}html,body,#root{width:1080px;height:1920px;overflow:hidden}#tela{display:block}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="39.95" data-width="1080" data-height="1920">
+<canvas id="tela" width="1080" height="1920"></canvas><span style="position:absolute;left:-999px;font-family:'Permanent Marker'">á</span></div>
+<script src="tempos.js"></script>
+<script type="module">
+import {render} from './cena.js';
+const p={t:0},tl=gsap.timeline({paused:true});
+tl.to(p,{t:39.95,duration:39.95,ease:'none',onUpdate:()=>render(p.t)},0);
+window.__timelines={main:tl};document.fonts.ready.then(()=>render(tl.time()));render(0);
+</script></body></html>

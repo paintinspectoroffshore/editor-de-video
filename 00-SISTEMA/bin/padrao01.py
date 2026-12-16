@@ -14,10 +14,10 @@ import produzir as p
 
 AQUI = Path(__file__).resolve().parent
 CTA = "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui."
-VOZ = dict(motor="eleven", id="i8rv83UTKnzq0PzTrxjL", modelo="eleven_v4", idioma="pt", ajustes=dict(stability=.5, similarity_boost=.8),
+VOZ = dict(motor="eleven", id=os.environ.get("XGO_VOZ_ID") or __import__("eleven").voz_well(), modelo="eleven_v4", idioma="pt", ajustes=dict(stability=.5, similarity_boost=.8),
            tempo=1.3, pausas=.12, respiro=.06, limiarSilencio="-32dB")
 MODELO = f"""titulo:
-trilha: synthwave_sun-in-your-eyes.mp3
+trilha: unica
 tempo: 1.3
 tempoFinal: 1.15
 duracaoMax: 70
@@ -71,7 +71,7 @@ def voz(slug):
     if (d / "roteiro.json").exists(): ant = json.loads((d / "roteiro.json").read_text(encoding="utf-8"))
     dur = {c.get("fala"): c["duracao"] for c in ant.get("cenas", []) if "duracao" in c}
     r = dict(titulo=h.get("titulo") or slug, perfil="@well.free", composicao="Quadro", duracaoMin=30, duracaoMax=float(h.get("duracaoMax") or 160), respiroFinal=1.2,
-             trilha=h.get("trilha") or "synthwave_sun-in-your-eyes.mp3", volumeTrilha=.05, voz={**VOZ, "tempo": float(h.get("tempo") or 1.3), "tempoFinal": float(h.get("tempoFinal") or 1.15)},
+             trilha=h.get("trilha") or "unica", volumeTrilha=.05, voz={**VOZ, "tempo": float(h.get("tempo") or 1.3), "tempoFinal": float(h.get("tempoFinal") or 1.15)},
              pronuncia=dict(x.split("=", 1) for x in (v.strip() for v in (h.get("pronuncia") or "").split(";")) if "=" in x),
              destaques=(h.get("destaques") or "").split() + "Well Machado evoluir aprender novo".split(),
              quadro=dict(w=3300, h=5060), camera=[], itens=[], cenas=[_cena(f, dur) for f in falas])
@@ -140,6 +140,7 @@ def aquecer(_slug="-"):
 
 def previa(slug):
     d = p.achar_projeto(slug)
+    __import__('design_check').exigir(d)   # skill direcao-de-arte: DESIGN.md antes da prévia
     r = subprocess.run([sys.executable, str(d / "montar.py")], capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     print(r.stdout + r.stderr, end="")
     if r.returncode: sys.exit(1)
@@ -159,6 +160,7 @@ def previa(slug):
 
 def entrega(slug):
     d = p.achar_projeto(slug)
+    __import__('design_check').exigir(d, final=True)   # skill direcao-de-arte: prancha conferida antes do render final
     # montar.py mais novo que o roteiro.json = ajuste depois da prévia (ex.: ⚠️ do ritmo.py): regenera antes do render
     # (vídeo 81, 05/12/2026: sem isto o 2º render saiu igual ao 1º e custou ~5 min).
     m, rj = d / "montar.py", d / "roteiro.json"
@@ -175,7 +177,7 @@ def entrega(slug):
     with trava_render():
         subprocess.run([sys.executable, str(AQUI / "produzir.py"), "entrega", slug, "--sem-voz"], check=True)
     shutil.rmtree(d / "_orig", ignore_errors=True)
-    # medidor de ritmo (REFERÊNCIAS/RITMO.md). Roda ANTES do envio: trecho morto = ajustar e renderizar de novo,
+    # medidor de ritmo (02-REFERENCIAS/RITMO.md). Roda ANTES do envio: trecho morto = ajustar e renderizar de novo,
     # então não envia (vídeo 80, 05/12/2026: o envio automático mandou a versão com ⚠️ e o post teve de ser recusado).
     rit = subprocess.run([sys.executable, str(AQUI / "ritmo.py"), slug], capture_output=True, text=True, encoding="utf-8", errors="replace")
     print(rit.stdout, end=""); print(rit.stderr, end="")

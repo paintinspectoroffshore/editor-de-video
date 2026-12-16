@@ -1,6 +1,6 @@
 """Dissecar uma referência quadro a quadro → BIBLIOTECA/ dentro da pasta do catálogo.
 
-Uso:  python -I 00-SISTEMA/bin/dissecar.py <video.mp4> <REFERÊNCIAS/CATALOGO/NN_nome>
+Uso:  python -I 00-SISTEMA/bin/dissecar.py <video.mp4> <02-REFERENCIAS/CATALOGO/NN_nome>
 
 Gera (tudo numérico/visual, para o DNA sair sem reabrir o vídeo e para conferir o vídeo nosso depois):
   BIBLIOTECA/dados.json        métricas por quadro amostrado (15 qps): movimento, zoom, pan, giro, luz, saturação

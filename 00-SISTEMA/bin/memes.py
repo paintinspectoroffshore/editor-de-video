@@ -111,7 +111,7 @@ def salvar(nome, humor, fs, c, fonte="", gif=True):
 
 def usos():
     u = {}
-    for f in glob.glob(os.path.join(RAIZ, "PROJETOS", "*", "roteiro.json")):
+    for f in glob.glob(os.path.join(RAIZ, "04-PROJETOS", "*", "roteiro.json")):
         try:
             for i in json.load(open(f, encoding="utf8")).get("itens", []):
                 if i.get("tipo") == "gif": u.setdefault(i["src"], set()).add(os.path.basename(os.path.dirname(f)).split("_", 1)[-1])
@@ -122,6 +122,7 @@ def usos():
 def listar(q=""):
     u = usos()
     for n, v in sorted(indice().items(), key=lambda x: (len(u.get(x[0], ())), x[0])):
+        if "_emoji_" in n: continue   # figurinha proibida (dono, 14/12/2026)
         if q.lower() in (n + v["humor"]).lower(): print(f"{n} | {v['humor']} | {'transparente | ' if v['alfa'] else ''}{', '.join(u.get(n, [])) or 'nunca usado'}")
 
 

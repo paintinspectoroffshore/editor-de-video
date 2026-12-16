@@ -1,4 +1,4 @@
-"""Construtor do estilo COLAGEM (ref. 102, BIBLIOTECA em REFERÊNCIAS/CATALOGO/102_papel-vintage-colagem-codigo).
+"""Construtor do estilo COLAGEM (ref. 102, BIBLIOTECA em 02-REFERENCIAS/CATALOGO/102_papel-vintage-colagem-codigo).
 Uso no montar.py do projeto:
     import sys; sys.path.insert(0, r"<raiz>/00-SISTEMA/bin"); from colagem import Colagem
     c = Colagem(__file__)

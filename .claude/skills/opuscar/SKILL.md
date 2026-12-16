@@ -1,16 +1,20 @@
 ---
 name: opuscar
-description: Produzir um Reel 9:16 "no estilo X" usando os 99 estilos de filme do Lemo-Opuscar (ex.: Dark Tech Keynote, Blueprint, CRT ASCII, Neon Tubes, Text Flash Cuts). Use quando o usuário pedir um vídeo no estilo de um nome (inglês, português ou slug) da lista REFERÊNCIAS/OPUSCAR.md.
+description: Produzir um Reel 9:16 "no estilo X" usando os 99 estilos de filme do Lemo-Opuscar (ex.: Dark Tech Keynote, Blueprint, CRT ASCII, Neon Tubes, Text Flash Cuts). Use quando o usuário pedir um vídeo no estilo de um nome (inglês, português ou slug) da lista 02-REFERENCIAS/OPUSCAR.md.
 ---
+
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Opuscar: estilo de filme -> Reel da X-GO
 
-Fonte: Lemo-Opuscar by Lemomo (LemoLab). Guias em `FERRAMENTAS/refs-motion/lemo-opuscar/` (CC BY-NC 4.0: usar como guia, não republicar). Não rodar setup.sh, npm ou pip do repo; o nosso motor é o Remotion.
+Fonte: Lemo-Opuscar by Lemomo (LemoLab). Guias em `01-FERRAMENTAS/refs-motion/lemo-opuscar/` (CC BY-NC 4.0: usar como guia, não republicar). Não rodar setup.sh, npm ou pip do repo; o nosso motor é o Remotion.
 
 ## Passos (caveman, rápido)
-1. **Achar o estilo**: tabela em `REFERÊNCIAS/OPUSCAR.md` (slug, nome pt-BR, viabilidade). Pasta: `styles/<slug>/`. Se 🔴, avise o usuário e proponha o 🟢 mais próximo.
-2. **Ler pouco**: `STYLE.md` (seções Essência, Materiais, Cor, Tipo/legendas, Movimento, Câmera, Cenas nativas; ~12 KB) + pôster `REFERÊNCIAS/CATALOGO/_FRAMES/opuscar/<NN>_<slug>.jpg`. Não ler DEMO.md antes de ter o roteiro (evita copiar a demo).
-3. **Roteiro** pelo método do projeto (`REFERÊNCIAS/ROTEIRO.md`, skill `reel`): 3 estruturas, 1 gancho nos 3 s, 1 virada, 1 "movimento nativo" do estilo no pico. Aprovação do usuário antes de produzir.
-4. **Produzir no nosso pipeline**: voz Chris/ElevenLabs -> legenda -> composição Remotion em `FERRAMENTAS/Remotion/src/opuscar/<Estilo>.tsx` (registrar no `Root.tsx`) -> `produzir.py rapido` / `entrega`. Exemplo pronto: `DarkKeynote.tsx` (comp. `OpuscarDarkKeynote`, 1080x1920, 30 fps).
+1. **Achar o estilo**: tabela em `02-REFERENCIAS/OPUSCAR.md` (slug, nome pt-BR, viabilidade). Pasta: `styles/<slug>/`. Se 🔴, avise o usuário e proponha o 🟢 mais próximo.
+2. **Ler pouco**: `STYLE.md` (seções Essência, Materiais, Cor, Tipo/legendas, Movimento, Câmera, Cenas nativas; ~12 KB) + pôster `02-REFERENCIAS/CATALOGO/_FRAMES/opuscar/<NN>_<slug>.jpg`. Não ler DEMO.md antes de ter o roteiro (evita copiar a demo).
+3. **Roteiro** pelo método do projeto (`02-REFERENCIAS/ROTEIRO.md`, skill `reel`): 3 estruturas, 1 gancho nos 3 s, 1 virada, 1 "movimento nativo" do estilo no pico. Aprovação do usuário antes de produzir.
+4. **Produzir no nosso pipeline**: voz Chris/ElevenLabs -> legenda -> composição Remotion em `01-FERRAMENTAS/Remotion/src/opuscar/<Estilo>.tsx` (registrar no `Root.tsx`) -> `produzir.py rapido` / `entrega`. Exemplo pronto: `DarkKeynote.tsx` (comp. `OpuscarDarkKeynote`, 1080x1920, 30 fps).
 5. **Adaptar 16:9 -> 9:16**: recompor, não esticar. Um foco por tela, elementos maiores, zona segura (`FORMATO.seguroTopo/seguroBase` em `dna.ts`; legenda embaixo), blocos que eram lado a lado viram pilha. Legenda segue o DNA do estilo (ex.: toast no Dark Keynote), em pt-BR.
 6. **Conferir**: mosaico `_MOSAICO.jpg` ao lado do pôster; `npx tsc --noEmit`; `auditar.py` no fim.
 

@@ -1,0 +1,101 @@
+{
+  "titulo": "A nuvem fica no fundo do mar",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 50.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.3,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.1
+  },
+  "pronuncia": {},
+  "destaques": [
+    "satélite.",
+    "mar.",
+    "99%",
+    "cabos",
+    "mangueira",
+    "aço",
+    "cobre",
+    "fibras",
+    "luz,",
+    "repetidores",
+    "hacker.",
+    "âncora",
+    "200",
+    "nuvem",
+    "satélite.",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Sua mensagem não sobe pro satélite. Ela desce pro fundo do mar.",
+      "blocos": [],
+      "duracao": 3.5333
+    },
+    {
+      "fala": "Noventa e nove por cento dos dados entre continentes passam por cabos, no chão do oceano.",
+      "blocos": [],
+      "duracao": 4.4667
+    },
+    {
+      "fala": "E cada cabo tem a grossura de uma mangueira de jardim.",
+      "blocos": [],
+      "duracao": 2.6667
+    },
+    {
+      "fala": "Abre ele: aço por fora, cobre no meio, e fibras de vidro finas como um fio de cabelo.",
+      "blocos": [],
+      "duracao": 4.9667
+    },
+    {
+      "fala": "Dentro delas, sua mensagem vira luz, piscando bilhões de vezes por segundo.",
+      "blocos": [],
+      "duracao": 4.0667
+    },
+    {
+      "fala": "No caminho a luz enfraquece, e repetidores dão força pra ela seguir.",
+      "blocos": [],
+      "duracao": 3.5333
+    },
+    {
+      "fala": "O maior perigo não é hacker. É âncora e rede de pesca.",
+      "blocos": [],
+      "duracao": 3.2333
+    },
+    {
+      "fala": "São cerca de duzentas falhas por ano, e navios consertam uma por uma.",
+      "blocos": [],
+      "duracao": 3.8333
+    },
+    {
+      "fala": "Então a nuvem nunca esteve no céu. Manda pra quem ainda acha que é satélite.",
+      "blocos": [],
+      "duracao": 4.4667
+    }
+  ]
+}

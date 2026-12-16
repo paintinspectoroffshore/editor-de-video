@@ -1,0 +1,11 @@
+{
+ "_": "Presets de câmera. d = fração da distância, az/el em graus, s = segundos. Câmera nunca fica parada.",
+ "fov": 32,
+ "deriva": {"d": [1.0, 0.94], "az": [-1.5, 1.5], "el": [0, 0], "ease": "linear", "uso": "repouso: todo plano tem aproximação lenta de 4 a 6%"},
+ "empurra": {"d": [1.18, 1.0], "az": [-4, 0], "el": [2, 0], "ease": "saiForte", "uso": "chegada: assenta em 0,5 s e entra em deriva"},
+ "mergulho": {"d": [1.0, 0.32], "az": [0, 6], "el": [0, -3], "ease": "entraSai", "s": 0.45, "uso": "objeto -> interior (macro/corte)"},
+ "recuo": {"d": [0.55, 1.0], "az": [5, 0], "el": [-3, 0], "ease": "saiForte", "uso": "detalhe -> contexto, revela a escala"},
+ "orbita": {"d": [1.04, 0.96], "az": [-16, 12], "el": [3, -2], "ease": "entraSaiSuave", "uso": "objeto-herói: gira 25 a 30 graus"},
+ "desce": {"d": [1.0, 1.0], "az": [0, 0], "el": [16, 0], "ease": "entraSai", "uso": "tomba do alto até o nível do olho"},
+ "ritmo": {"movimentoForteMax": 0.55, "repousoMin": 0.9, "nota": "chicote curto + repouso com deriva; nunca zoom longo e linear"}
+}

@@ -53,10 +53,10 @@ def checar():
                      ("edge_tts", "edge-tts"), ("soundfile", "soundfile")):
         ok = importlib.util.find_spec(mod) is not None
         obrig.append((f"Python: {pip}", ok, "ok" if ok else f"python -m pip install {pip}"))
-    for nome, pasta in (("Remotion (node_modules)", RAIZ / "FERRAMENTAS" / "Remotion" / "node_modules"),
+    for nome, pasta in (("Remotion (node_modules)", RAIZ / "01-FERRAMENTAS" / "Remotion" / "node_modules"),
                         ("Captura (node_modules)", RAIZ / "00-SISTEMA" / "captura" / "node_modules")):
         obrig.append((nome, pasta.is_dir(), "ok" if pasta.is_dir() else f"npm install em {pasta.parent.relative_to(RAIZ)}"))
-    for d in ("PROJETOS", "CARROSSEIS", "PESQUISA", "VIDEOS PRONTOS", "VIDEO BRUTO/_inbox", "00-SISTEMA/cache"):
+    for d in ("04-PROJETOS", "05-CARROSSEIS", "03-PESQUISA", "06-VIDEOS-PRONTOS", "07-VIDEO-BRUTO/_inbox", "00-SISTEMA/cache"):
         (RAIZ / d).mkdir(parents=True, exist_ok=True)   # pasta de trabalho: criar é seguro
 
     exe = RAIZ / "00-SISTEMA" / "ferramentas" / "cloudflared.exe"
@@ -68,9 +68,9 @@ def checar():
     def tem(arq):
         p = SEG / arq
         return p.exists() and "COLE_AQUI" not in p.read_text(encoding="utf-8", errors="ignore") and "TOKEN_" not in p.read_text(encoding="utf-8", errors="ignore")
-    opc.append(("Chave ElevenLabs (senão usa edge-tts grátis)", tem("elevenlabs.key"), "00-SISTEMA/segredos/elevenlabs.key"))
-    opc.append(("API do Instagram (senão publica manual/Metricool)", tem("instagram.json"), "00-SISTEMA/segredos/instagram.json"))
-    opc.append(("Telegram do piloto (senão aprova no chat)", tem("telegram.key"), "00-SISTEMA/segredos/telegram.key"))
+    opc.append(("Chave ElevenLabs (senão usa edge-tts grátis)", tem("elevenlabs_01.key") or tem("elevenlabs_01.env") or tem("elevenlabs.key"), "Studio › Conexões"))
+    opc.append(("API do Instagram (senão publica manual/Metricool)", tem("instagram.json"), "Studio › Conexões"))
+    opc.append(("Telegram do piloto (senão aprova no chat)", tem("telegram.key"), "Studio › Conexões"))
     return obrig, opc
 
 

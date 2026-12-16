@@ -23,6 +23,9 @@ description: >
   HTML + seek(t) + Playwright + ffmpeg.
 ---
 
+<!-- direcao-de-arte -->
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+
 # Criador de carrosséis (versão simples)
 
 > **Neste projeto (X-GO, Windows): leia primeiro `ADAPTACAO-XGO.md`** (comandos do Windows, imagens sem Higgsfield, regras do projeto, ponte `entregar.py` → `enviar.py`, os modelos C37–C45 do Studio). A aula completa com os prompts de cada nível está em `aula/AULA-CARROSSEL-VIVO.md`; as regras do carrossel vivo (o CLAUDE.md da aula) em `aula/REGRAS-CARROSSEL-VIVO.md`.

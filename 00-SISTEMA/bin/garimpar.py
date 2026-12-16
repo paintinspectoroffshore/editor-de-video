@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Garimpo de Reels virais: ranking, download, transcrição e mosaico.
-A coleta é feita no Instagram logado do Chrome com 00-SISTEMA/captura/garimpo.js (ver skill `piloto`/REFERÊNCIAS/AUTOMACAO.md §7).
+A coleta é feita no Instagram logado do Chrome com 00-SISTEMA/captura/garimpo.js (ver skill `piloto`/02-REFERENCIAS/AUTOMACAO.md §7).
 
     python -I garimpar.py ranquear <coleta.json> <pasta>   # coleta → RANKING.md (score = curtidas + 3×comentários)
     python -I garimpar.py baixar   <pasta> <cod1> <cod2> ...   # NN-VIDEO.mp4 + NN-ROTEIRO.txt + NN-QUADROS.jpg

@@ -1,0 +1,69 @@
+{
+ "ds1_sonda": {
+  "titulo": "Deep Space 1 98pc1189.jpg",
+  "autor": "NASA/JPL",
+  "licenca": "PD NASA/JPL (Commons: PD-USGov)",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Deep_Space_1_98pc1189.jpg"
+ },
+ "ds1_lancamento": {
+  "titulo": "Deep Space 1 Launch.png",
+  "autor": "NASA",
+  "licenca": "PUBLIC DOMAIN",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Deep_Space_1_Launch.png",
+  "obs": "recorte retangular (parte baixa, sem logo NASA)"
+ },
+ "disquetes": {
+  "titulo": "C: DOS Backup",
+  "autor": "RuggyBearLA",
+  "licenca": "BY 2.0",
+  "pagina": "https://www.flickr.com/photos/21874566@N07/4643593227",
+  "obs": "1 disquete 5.25 amarelo na pedra; credito autor RuggyBearLA"
+ },
+ "cafe_frio": {
+  "titulo": "Laptop and a mug (Unsplash).jpg",
+  "autor": "Ryan Riggins ryan_riggins",
+  "licenca": "CC0 ",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laptop_and_a_mug_(Unsplash).jpg",
+  "obs": "ilustrativa: laptop moderno + caneca"
+ },
+ "clipe_25575": {
+  "titulo": "Mixkit 25575 young very frustrated woman in front of her computer",
+  "licenca": "Mixkit Stock Video Free License",
+  "pagina": "https://mixkit.co/free-stock-video/young-very-frustrated-woman-in-front-of-her-computer-25575/",
+  "arquivo": "assets/clipes/25575.mp4"
+ },
+ "clipe_3653": {
+  "titulo": "Mixkit 3653 hands of a wrist watch",
+  "licenca": "Mixkit Stock Video Free License",
+  "pagina": "https://mixkit.co/free-stock-video/hands-of-a-wrist-watch-3653/",
+  "arquivo": "assets/clipes/3653.mp4"
+ },
+ "ds1_foguete": {
+  "titulo": "Ds1start.jpg",
+  "autor": "NASA",
+  "licenca": "Public domain (Commons: PD-USGov-NASA)",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ds1start.jpg",
+  "obs": "Delta II 7326 decolando com a Deep Space 1, 24/10/1998, Cabo Canaveral; corte retangular sem torre de base"
+ },
+ "botao": {
+  "titulo": "Big Dome Pushbutton.jpg",
+  "autor": "Maurice Perry",
+  "licenca": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Big_Dome_Pushbutton.jpg",
+  "obs": "recorte recortar.py; credito autor obrigatorio"
+ },
+ "papelada": {
+  "titulo": "Algren short story award submissions, hardcopies only",
+  "autor": "Amy Guth",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://www.flickr.com/photos/92025495@N00/4374218388",
+  "obs": "corte retangular so da pilha, sem texto da caixa"
+ },
+ "cartola": {
+  "titulo": "A humorous image of two men wearing revolving top hats (Wellcome V0015848)",
+  "autor": "Wellcome Collection",
+  "licenca": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A_humorous_image_of_two_men_wearing_revolving_top_hats_Wellcome_V0015848.jpg",
+  "obs": "gravura humoristica, dois homens de cartola; sem porta"
+ }
+}

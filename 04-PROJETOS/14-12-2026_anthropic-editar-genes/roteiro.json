@@ -1,0 +1,1581 @@
+{
+ "titulo": "Anthropic e a edição de genes",
+ "perfil": "@well.free",
+ "composicao": "Quadro",
+ "duracaoMin": 30,
+ "duracaoMax": 70.0,
+ "respiroFinal": 1.2,
+ "trilha": "synthwave_sun-in-your-eyes.mp3",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "i8rv83UTKnzq0PzTrxjL",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "CEO": "C.E.O.",
+  "Amodei": "Amodêi",
+  "Anthropic": "Ântropic",
+  "Claude": "Clód",
+  "CRISPR": "críspi-er"
+ },
+ "destaques": [
+  "possíveis",
+  "genes",
+  "DNA",
+  "CRISPR",
+  "Anthropic",
+  "Claude",
+  "vírus",
+  "calma",
+  "letra",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "quadro": {
+  "w": 3300,
+  "h": 3250
+ },
+ "camera": [
+  {
+   "t": 0,
+   "d": 0.013,
+   "x": 590,
+   "y": 992,
+   "z": 0.99,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.05,
+   "d": 22.75,
+   "x": 590,
+   "y": 992,
+   "z": 1.02,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 23.65,
+   "d": 0.637,
+   "x": 1120,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 24.523,
+   "d": 1.105,
+   "x": 1650,
+   "y": 932,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": 27.15,
+   "d": 0.637,
+   "x": 2180,
+   "y": 992,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 28.023,
+   "d": 1.105,
+   "x": 2710,
+   "y": 902,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": 31.01,
+   "d": 3.9,
+   "x": 2710,
+   "y": 1092,
+   "z": 1.05,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    0,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 32.683,
+   "d": 0.637,
+   "x": 2675,
+   "y": 1564,
+   "z": 0.864,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 33.555,
+   "d": 1.105,
+   "x": 2710,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": 35.724,
+   "d": 5.2,
+   "x": 2710,
+   "y": 2237,
+   "z": 1.04,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    2
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 39.783,
+   "d": 0.637,
+   "x": 2180,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 40.655,
+   "d": 1.105,
+   "x": 1650,
+   "y": 2047,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 42.279,
+   "d": 5.85,
+   "x": 1650,
+   "y": 2247,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    1
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 48.25,
+   "d": 0.637,
+   "x": 1120,
+   "y": 2137,
+   "z": 0.55,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 49.122,
+   "d": 1.105,
+   "x": 590,
+   "y": 2077,
+   "z": 1.0,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": 50.563,
+   "d": 5.2,
+   "x": 590,
+   "y": 2217,
+   "z": 1.04,
+   "r": 0,
+   "i": 0,
+   "cel": [
+    1,
+    0
+   ],
+   "e": "lin"
+  },
+  {
+   "t": 53.00000000000001,
+   "d": 1.7,
+   "x": 1650.0,
+   "y": 1705.0,
+   "z": 0.321,
+   "r": 0,
+   "i": 0
+  },
+  {
+   "t": 60.636,
+   "d": 4.5,
+   "x": 1650.0,
+   "y": 1665.0,
+   "z": 0.417,
+   "r": 0,
+   "i": 0,
+   "e": "lin"
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "trilho",
+   "t": 23.95,
+   "d": 0.25,
+   "x": 1755,
+   "y": 560,
+   "pts": [
+    [
+     1755,
+     560
+    ],
+    [
+     1716,
+     585
+    ]
+   ],
+   "L": 46,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 53.9,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 26.221,
+   "d": 1.179,
+   "x": 1716,
+   "y": 1035,
+   "pts": [
+    [
+     1716,
+     1035
+    ],
+    [
+     1897,
+     1035
+    ],
+    [
+     1985,
+     1034
+    ],
+    [
+     2039,
+     1032
+    ],
+    [
+     2081,
+     1029
+    ],
+    [
+     2109,
+     1026
+    ],
+    [
+     2132,
+     1021
+    ],
+    [
+     2148,
+     1015
+    ],
+    [
+     2158,
+     1009
+    ],
+    [
+     2162,
+     1001
+    ],
+    [
+     2165,
+     988
+    ],
+    [
+     2168,
+     969
+    ],
+    [
+     2170,
+     945
+    ],
+    [
+     2172,
+     915
+    ],
+    [
+     2174,
+     879
+    ],
+    [
+     2175,
+     838
+    ],
+    [
+     2175,
+     791
+    ],
+    [
+     2175,
+     739
+    ],
+    [
+     2175,
+     692
+    ],
+    [
+     2176,
+     652
+    ],
+    [
+     2178,
+     618
+    ],
+    [
+     2180,
+     590
+    ],
+    [
+     2182,
+     568
+    ],
+    [
+     2185,
+     552
+    ],
+    [
+     2188,
+     542
+    ],
+    [
+     2192,
+     538
+    ],
+    [
+     2197,
+     535
+    ],
+    [
+     2203,
+     532
+    ],
+    [
+     2210,
+     530
+    ],
+    [
+     2218,
+     528
+    ],
+    [
+     2229,
+     526
+    ],
+    [
+     2243,
+     525
+    ],
+    [
+     2265,
+     525
+    ],
+    [
+     2308,
+     525
+    ]
+   ],
+   "L": 1062,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 53.935,
+   "da": 0.802
+  },
+  {
+   "tipo": "trilho",
+   "t": 27.45,
+   "d": 0.25,
+   "x": 2715,
+   "y": 547,
+   "pts": [
+    [
+     2715,
+     547
+    ],
+    [
+     2682,
+     585
+    ]
+   ],
+   "L": 50,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 54.736,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 29.975,
+   "d": 1.0,
+   "x": 2682,
+   "y": 1014,
+   "pts": [
+    [
+     2682,
+     1014
+    ],
+    [
+     2672,
+     1070
+    ]
+   ],
+   "L": 57,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 54.774,
+   "da": 0.043
+  },
+  {
+   "tipo": "trilho",
+   "t": 31.025,
+   "d": 0.972,
+   "x": 2672,
+   "y": 1155,
+   "pts": [
+    [
+     2672,
+     1155
+    ],
+    [
+     2778,
+     1155
+    ]
+   ],
+   "L": 106,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 54.817,
+   "da": 0.08
+  },
+  {
+   "tipo": "trilho",
+   "t": 32.047,
+   "d": 0.886,
+   "x": 2778,
+   "y": 1389,
+   "pts": [
+    [
+     2778,
+     1389
+    ],
+    [
+     2715,
+     1565
+    ]
+   ],
+   "L": 187,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 54.897,
+   "da": 0.141
+  },
+  {
+   "tipo": "trilho",
+   "t": 32.983,
+   "d": 0.25,
+   "x": 2278,
+   "y": 1688,
+   "pts": [
+    [
+     2278,
+     1688
+    ],
+    [
+     2247,
+     1735
+    ]
+   ],
+   "L": 56,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 55.038,
+   "da": 0.042
+  },
+  {
+   "tipo": "trilho",
+   "t": 39.033,
+   "d": 1.0,
+   "x": 2247,
+   "y": 1785,
+   "pts": [
+    [
+     2247,
+     1785
+    ],
+    [
+     2191,
+     1772
+    ],
+    [
+     2163,
+     1765
+    ],
+    [
+     2144,
+     1760
+    ],
+    [
+     2127,
+     1754
+    ],
+    [
+     2114,
+     1748
+    ],
+    [
+     2099,
+     1741
+    ],
+    [
+     2084,
+     1732
+    ],
+    [
+     2065,
+     1719
+    ],
+    [
+     2028,
+     1692
+    ]
+   ],
+   "L": 243,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 55.08,
+   "da": 0.183
+  },
+  {
+   "tipo": "trilho",
+   "t": 43.665,
+   "d": 1.0,
+   "x": 1272,
+   "y": 1692,
+   "pts": [
+    [
+     1272,
+     1692
+    ],
+    [
+     1215,
+     2132
+    ]
+   ],
+   "L": 444,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 55.264,
+   "da": 0.335
+  },
+  {
+   "tipo": "trilho",
+   "t": 47.5,
+   "d": 1.0,
+   "x": 1129,
+   "y": 2132,
+   "pts": [
+    [
+     1129,
+     2132
+    ],
+    [
+     1115,
+     1948
+    ],
+    [
+     1107,
+     1858
+    ],
+    [
+     1102,
+     1803
+    ],
+    [
+     1098,
+     1760
+    ],
+    [
+     1094,
+     1731
+    ],
+    [
+     1090,
+     1708
+    ],
+    [
+     1086,
+     1692
+    ],
+    [
+     1082,
+     1682
+    ],
+    [
+     1078,
+     1678
+    ],
+    [
+     1072,
+     1675
+    ],
+    [
+     1062,
+     1672
+    ],
+    [
+     1050,
+     1670
+    ],
+    [
+     1036,
+     1668
+    ],
+    [
+     1015,
+     1666
+    ],
+    [
+     989,
+     1665
+    ],
+    [
+     946,
+     1665
+    ],
+    [
+     860,
+     1665
+    ]
+   ],
+   "L": 686,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 55.599,
+   "da": 0.518
+  },
+  {
+   "tipo": "trilho",
+   "t": 48.55,
+   "d": 0.25,
+   "x": 555,
+   "y": 1710,
+   "pts": [
+    [
+     555,
+     1710
+    ],
+    [
+     532,
+     1755
+    ]
+   ],
+   "L": 51,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 56.117,
+   "da": 0.04
+  },
+  {
+   "tipo": "trilho",
+   "t": 50.105,
+   "d": 1.0,
+   "x": 128,
+   "y": 2025,
+   "pts": [
+    [
+     128,
+     2025
+    ],
+    [
+     106,
+     2025
+    ],
+    [
+     94,
+     2025
+    ],
+    [
+     87,
+     2026
+    ],
+    [
+     80,
+     2028
+    ],
+    [
+     75,
+     2030
+    ],
+    [
+     70,
+     2032
+    ],
+    [
+     66,
+     2035
+    ],
+    [
+     62,
+     2038
+    ],
+    [
+     58,
+     2042
+    ],
+    [
+     55,
+     2048
+    ],
+    [
+     52,
+     2055
+    ],
+    [
+     50,
+     2064
+    ],
+    [
+     48,
+     2076
+    ],
+    [
+     46,
+     2089
+    ],
+    [
+     45,
+     2104
+    ],
+    [
+     45,
+     2121
+    ],
+    [
+     45,
+     2139
+    ],
+    [
+     45,
+     2156
+    ],
+    [
+     46,
+     2171
+    ],
+    [
+     48,
+     2184
+    ],
+    [
+     50,
+     2196
+    ],
+    [
+     52,
+     2205
+    ],
+    [
+     55,
+     2212
+    ],
+    [
+     58,
+     2218
+    ],
+    [
+     62,
+     2222
+    ],
+    [
+     66,
+     2225
+    ],
+    [
+     70,
+     2228
+    ],
+    [
+     75,
+     2230
+    ],
+    [
+     80,
+     2232
+    ],
+    [
+     87,
+     2234
+    ],
+    [
+     94,
+     2235
+    ],
+    [
+     106,
+     2235
+    ],
+    [
+     128,
+     2235
+    ]
+   ],
+   "L": 341,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 56.155,
+   "da": 0.257
+  },
+  {
+   "tipo": "trilho",
+   "t": 51.155,
+   "d": 0.935,
+   "x": 532,
+   "y": 2265,
+   "pts": [
+    [
+     532,
+     2265
+    ],
+    [
+     648,
+     2265
+    ]
+   ],
+   "L": 116,
+   "lw": 4.5,
+   "fina": 1,
+   "chega": 1,
+   "acende": 56.412,
+   "da": 0.088
+  },
+  {
+   "tipo": "texto",
+   "t": -2,
+   "x": 590,
+   "y": 422,
+   "txt": "O CEO da Anthropic diz que\neles encontraram *possíveis*\n*novas formas* de editar e\nreparar genes usando I.A",
+   "centro": true,
+   "tam": 62,
+   "vel": 60
+  },
+  {
+   "tipo": "fala",
+   "t": 0,
+   "x": 590,
+   "y": 1077,
+   "src": "dario",
+   "w": 850,
+   "ini": 0,
+   "fim": 23.8,
+   "moldura": "tv",
+   "nome": "",
+   "cargo": "",
+   "fonte": "Dario Amodei · 60 Minutes, CBS News · 13/12/2026",
+   "leg": [
+    {
+     "t": 0,
+     "ate": 1.9,
+     "txt": "Olha o que o CEO da Anthropic disse"
+    },
+    {
+     "t": 1.9,
+     "ate": 4.5,
+     "txt": "sobre a IA editando genes:"
+    },
+    {
+     "t": 4.5,
+     "ate": 8.3,
+     "txt": "A inteligência artificial pode curar doenças."
+    },
+    {
+     "t": 8.3,
+     "ate": 11.45,
+     "txt": "E agora, eu estou muito empolgado com isso,"
+    },
+    {
+     "t": 11.45,
+     "ate": 15.15,
+     "txt": "chegamos ao ponto em que dá pra avançar de verdade na biologia."
+    },
+    {
+     "t": 15.15,
+     "ate": 17.4,
+     "txt": "Encontramos possíveis novos mecanismos"
+    },
+    {
+     "t": 17.4,
+     "ate": 19.75,
+     "txt": "para edição e reparo de genes."
+    },
+    {
+     "t": 19.75,
+     "ate": 23.8,
+     "txt": "E vamos lançar um monte de outras coisas."
+    }
+   ],
+   "seco": true,
+   "tf": 30,
+   "tl": 44
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 4.4,
+   "x": 590,
+   "y": 1460,
+   "txt": "tradução e dublagem",
+   "tam": 30,
+   "fio": false
+  },
+  {
+   "tipo": "carimbo",
+   "t": 15.9,
+   "x": 570,
+   "y": 1544,
+   "txt": "POSSÍVEIS",
+   "tam": 46,
+   "rot": -6
+  },
+  {
+   "tipo": "traco",
+   "t": 0.5,
+   "x": 240,
+   "y": 1502,
+   "src": "lapis_gene",
+   "w": 140,
+   "lw": 3
+  },
+  {
+   "tipo": "gif",
+   "t": 1.7,
+   "x": 950,
+   "y": 1517,
+   "src": "009_reacao_loira_analisando",
+   "w": 160,
+   "gw": 380,
+   "gh": 285,
+   "prop": 1.3333,
+   "n": 9,
+   "cols": 3,
+   "fps": 12,
+   "alfa": false
+  },
+  {
+   "tipo": "texto",
+   "t": 23.85,
+   "x": 1650,
+   "y": 432,
+   "txt": "quem *falou*",
+   "centro": true,
+   "tam": 104,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 24.1,
+   "x": 1450,
+   "y": 822,
+   "src": "dario.jpg",
+   "w": 480,
+   "prop": 1.0,
+   "rot": -2,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.377,
+   "x": 1650,
+   "y": 1162,
+   "txt": "Dario Amodei · CEO da Anthropic",
+   "tam": 44,
+   "rot": 2,
+   "fio": false
+  },
+  {
+   "tipo": "traco",
+   "t": 24.3,
+   "x": 1940,
+   "y": 812,
+   "src": "poltrona_entrevista",
+   "w": 320,
+   "lw": 3,
+   "fio": false
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 24.900000000000002,
+   "x": 1650,
+   "y": 1312,
+   "txt": "frame: 60 Minutes / CBS News",
+   "tam": 26
+  },
+  {
+   "tipo": "texto",
+   "t": 27.35,
+   "x": 2710,
+   "y": 432,
+   "txt": "o DNA é um *livro*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 27.650000000000002,
+   "x": 2460,
+   "y": 792,
+   "src": "livro_genes",
+   "w": 420,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 29.488,
+   "x": 2970,
+   "y": 712,
+   "txt": "3",
+   "centro": true,
+   "tam": 220,
+   "cor": "azul"
+  },
+  {
+   "tipo": "texto",
+   "t": 29.908,
+   "x": 2970,
+   "y": 977,
+   "txt": "bilhões\nde letras",
+   "centro": true,
+   "tam": 56,
+   "cor": "azul"
+  },
+  {
+   "tipo": "traco",
+   "t": 30.925,
+   "x": 2490,
+   "y": 1252,
+   "src": "letra_trocada",
+   "w": 340,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "gif",
+   "t": 31.947,
+   "x": 2970,
+   "y": 1262,
+   "src": "200_confuso_mulher_desconfiada_de_perto",
+   "w": 360,
+   "gw": 380,
+   "gh": 242,
+   "prop": 1.5702,
+   "n": 35,
+   "cols": 5,
+   "fps": 12,
+   "alfa": false,
+   "base": "uma letrinha...",
+   "tema": true
+  },
+  {
+   "tipo": "texto",
+   "t": 32.8833,
+   "x": 2710,
+   "y": 1577,
+   "txt": "editar = *consertar*",
+   "centro": true,
+   "tam": 88,
+   "tema": true
+  },
+  {
+   "tipo": "impresso",
+   "t": 33.1833,
+   "x": 2450,
+   "y": 1907,
+   "src": "lab.jpg",
+   "w": 360,
+   "prop": 1.2012,
+   "rot": -3,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 37.101,
+   "x": 2940,
+   "y": 1957,
+   "src": "tesoura_genes",
+   "w": 440,
+   "lw": 3
+  },
+  {
+   "tipo": "carimbo",
+   "t": 37.501,
+   "x": 2960,
+   "y": 2237,
+   "txt": "CRISPR",
+   "tam": 62,
+   "rot": -5
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.141,
+   "x": 2470,
+   "y": 2237,
+   "txt": "a “tesoura” do DNA",
+   "tam": 42,
+   "rot": 2
+  },
+  {
+   "tipo": "traco",
+   "t": 38.679,
+   "x": 2710,
+   "y": 2507,
+   "src": "fago_bacteria",
+   "w": 360,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 38.987,
+   "x": 2710,
+   "y": 2717,
+   "txt": "nasceu da defesa de bactérias",
+   "tam": 30
+  },
+  {
+   "tipo": "texto",
+   "t": 39.9833,
+   "x": 1650,
+   "y": 1577,
+   "txt": "onde entra a *IA*",
+   "centro": true,
+   "tam": 92,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 40.3333,
+   "x": 1650,
+   "y": 1887,
+   "src": "pilha_genomas",
+   "w": 340,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 42.379,
+   "x": 1650,
+   "y": 2082,
+   "txt": "procura em genomas",
+   "tam": 38,
+   "rot": -2
+  },
+  {
+   "tipo": "impresso",
+   "t": 44.615,
+   "x": 1650,
+   "y": 2327,
+   "src": "p_gizmodo.jpg",
+   "w": 960,
+   "prop": 2.7692,
+   "rot": 1,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 45.215,
+   "x": 1650,
+   "y": 2569,
+   "txt": "Gizmodo Brasil · 24/09/2026",
+   "tam": 28
+  },
+  {
+   "tipo": "impresso",
+   "t": 45.877,
+   "x": 1360,
+   "y": 2737,
+   "src": "fago.jpg",
+   "w": 240,
+   "prop": 1.0,
+   "rot": -4
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 46.377,
+   "x": 1830,
+   "y": 2697,
+   "txt": "vírus de bactéria (foto real)",
+   "tam": 34,
+   "rot": 2
+  },
+  {
+   "tipo": "carimbo",
+   "t": 47.169,
+   "x": 1950,
+   "y": 1867,
+   "txt": "PARECIDO",
+   "tam": 48,
+   "rot": 8
+  },
+  {
+   "tipo": "texto",
+   "t": 48.45,
+   "x": 590,
+   "y": 1577,
+   "txt": "mas *calma*",
+   "centro": true,
+   "tam": 108,
+   "tema": true
+  },
+  {
+   "tipo": "traco",
+   "t": 48.75000000000001,
+   "x": 330,
+   "y": 1897,
+   "src": "tubo_duvida",
+   "w": 380,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 49.514,
+   "x": 340,
+   "y": 2127,
+   "txt": "função desconhecida",
+   "tam": 40,
+   "rot": -2
+  },
+  {
+   "tipo": "traco",
+   "t": 50.463,
+   "x": 850,
+   "y": 1917,
+   "src": "revisao_pendente",
+   "w": 380,
+   "lw": 3
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.232,
+   "x": 810,
+   "y": 2162,
+   "txt": "sem revisão de pares",
+   "tam": 34,
+   "rot": 2
+  },
+  {
+   "tipo": "traco",
+   "t": 51.055,
+   "x": 330,
+   "y": 2407,
+   "src": "tartaruga_ciencia",
+   "w": 380,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "etiqueta",
+   "t": 51.655,
+   "x": 330,
+   "y": 2567,
+   "txt": "ciência anda devagar",
+   "tam": 34,
+   "rot": -2
+  },
+  {
+   "tipo": "traco",
+   "t": 52.04,
+   "x": 840,
+   "y": 2387,
+   "src": "remedio_ainda_nao",
+   "w": 360,
+   "lw": 3,
+   "tema": true
+  },
+  {
+   "tipo": "carimbo",
+   "t": 52.44,
+   "x": 630,
+   "y": 2667,
+   "txt": "NINGUÉM FOI CURADO",
+   "tam": 56,
+   "rot": -4
+  },
+  {
+   "tipo": "texto",
+   "t": 53.10000000000001,
+   "x": 1650.0,
+   "y": 110,
+   "txt": "a *IA* nos seus *genes*?",
+   "centro": true,
+   "tam": 150,
+   "vel": 30,
+   "solto": true
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "",
+   "silencio": 23.8,
+   "blocos": [],
+   "duracao": 23.8
+  },
+  {
+   "fala": "Quem fala é Dario Amodei, o CEO da Anthropic, a empresa do Claude.",
+   "blocos": [],
+   "duracao": 3.5
+  },
+  {
+   "fala": "Pensa no seu DNA como um livro de receitas com três bilhões de letras. Uma letra errada pode virar doença.",
+   "blocos": [],
+   "duracao": 5.5333
+  },
+  {
+   "fala": "Editar um gene é abrir o livro e consertar essa letra. A ferramenta famosa pra isso é o CRISPR, uma tesoura que saiu do estudo de bactérias.",
+   "blocos": [],
+   "duracao": 7.1
+  },
+  {
+   "fala": "E a inteligência artificial? Ela vasculha montanhas de genomas atrás de ferramentas escondidas. Em setembro, o Claude achou em vírus de bactéria um padrão parecido com o CRISPR.",
+   "blocos": [],
+   "duracao": 8.4667
+  },
+  {
+   "fala": "Mas calma: ninguém sabe o que ele faz, falta a revisão de outros cientistas e ninguém foi curado.",
+   "blocos": [],
+   "duracao": 4.7
+  },
+  {
+   "fala": "São possibilidades, não remédios. Você deixaria uma inteligência artificial ajudar a consertar os seus genes?",
+   "blocos": [],
+   "duracao": 5.1
+  },
+  {
+   "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 5.8
+  }
+ ],
+ "sons": [
+  {
+   "t": -0.05,
+   "arq": "whoosh.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 4.62,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 15.98,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 1.9,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 0,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.1,
+   "dur": 0.6
+  },
+  {
+   "t": 24.14,
+   "arq": "earshot/slide.wav",
+   "vol": 0.13,
+   "dur": 0.32
+  },
+  {
+   "t": 24.597,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 25.12,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 32.147,
+   "arq": "pop.wav",
+   "vol": 0.14,
+   "dur": 1.5
+  },
+  {
+   "t": 33.203,
+   "arq": "earshot/papel.wav",
+   "vol": 0.11,
+   "dur": 0.55
+  },
+  {
+   "t": 37.581,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 38.361,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 39.207,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 42.599,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 44.655,
+   "arq": "earshot/slide.wav",
+   "vol": 0.13,
+   "dur": 0.32
+  },
+  {
+   "t": 45.435,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 45.897,
+   "arq": "earshot/papel.wav",
+   "vol": 0.11,
+   "dur": 0.55
+  },
+  {
+   "t": 46.597,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 47.249,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 49.734,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 51.452,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 51.875,
+   "arq": "tick.wav",
+   "vol": 0.12,
+   "dur": 1.5
+  },
+  {
+   "t": 52.52,
+   "arq": "carimbo.wav",
+   "vol": 0.28,
+   "dur": 1.5
+  },
+  {
+   "t": 53.1,
+   "arq": "earshot/sting.wav",
+   "vol": 0.14,
+   "dur": 0.7
+  },
+  {
+   "t": 53.9,
+   "arq": "earshot/riser.wav",
+   "vol": 0.12,
+   "dur": 2.6
+  }
+ ],
+ "cta": 60.936,
+ "sfx": "assets/sfx.flac",
+ "lento": 1.6,
+ "capa_ms": 56200
+}

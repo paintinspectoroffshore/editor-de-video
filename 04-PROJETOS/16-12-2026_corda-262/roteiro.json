@@ -1,0 +1,89 @@
+{
+  "titulo": "262 vezes: quem segura a chave da IA?",
+  "perfil": "@well.free",
+  "composicao": "Quadro",
+  "duracaoMin": 30,
+  "duracaoMax": 46.0,
+  "respiroFinal": 1.2,
+  "trilha": "synthwave_sun-in-your-eyes.mp3",
+  "volumeTrilha": 0.05,
+  "voz": {
+    "motor": "eleven",
+    "id": "6g4Oo5dF8KmqNhbuAFP1",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "ajustes": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "tempo": 1.22,
+    "pausas": 0.12,
+    "respiro": 0.06,
+    "limiarSilencio": "-32dB",
+    "tempoFinal": 1.1
+  },
+  "pronuncia": {
+    "GPT-4": "gê pê tê quatro",
+    "AGI": "á gê í",
+    "Mythos": "Mítos"
+  },
+  "destaques": [
+    "262",
+    "metade",
+    "cinco",
+    "chave",
+    "Well",
+    "Machado",
+    "evoluir",
+    "aprender",
+    "novo"
+  ],
+  "quadro": {
+    "w": 3300,
+    "h": 5060
+  },
+  "camera": [],
+  "itens": [],
+  "cenas": [
+    {
+      "fala": "Em três anos, a inteligência artificial ganhou duzentas e sessenta e duas vezes mais fôlego.",
+      "blocos": [],
+      "duracao": 5.2667
+    },
+    {
+      "fala": "Em 2023, o GPT-4 dava conta de tarefas que uma pessoa faz em quatro minutos.",
+      "blocos": [],
+      "duracao": 5.2333
+    },
+    {
+      "fala": "Em 2026, o Claude Mythos chegou a tarefas de dezessete horas.",
+      "blocos": [],
+      "duracao": 4.3
+    },
+    {
+      "fala": "Mas calma: nesse teste, ele acerta metade das vezes.",
+      "blocos": [],
+      "duracao": 3.3333
+    },
+    {
+      "fala": "E a força? A computação de treino cresce cinco vezes por ano.",
+      "blocos": [],
+      "duracao": 3.4667
+    },
+    {
+      "fala": "Só que isso ainda não é Super AGI. Ninguém concorda nem com a definição.",
+      "blocos": [],
+      "duracao": 4.1
+    },
+    {
+      "fala": "A pergunta não é até onde ela corre. É: quem segura a chave?",
+      "blocos": [],
+      "duracao": 3.6333
+    },
+    {
+      "fala": "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+      "blocos": [],
+      "duracao": 6.9
+    }
+  ]
+}

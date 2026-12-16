@@ -1,7 +1,7 @@
 """JOÃO: motor do vlog de treino horizontal 16:9 (ref. @joaovsun "back day", Reel DgwBLpFv_jn).
 Clipes reais (verticais ou horizontais) recortados para 16:9 e cortados nos tempos exatos da música da
 referência, com título atrás da pessoa (recorte isnet), rótulos de uma palavra + emoji e fala final.
-Tudo do vídeo fica em PROJETOS/<data_slug>/projeto.json (cortes, planos, textos, cor). Skill: `joao`.
+Tudo do vídeo fica em 04-PROJETOS/<data_slug>/projeto.json (cortes, planos, textos, cor). Skill: `joao`.
 
 Comandos (python -I 00-SISTEMA/bin/joao.py ...):
   novo <slug> [--de <slug_modelo>]   cria a pasta (copia o projeto.json do modelo; padrão: backday-recriado)
@@ -28,7 +28,7 @@ try:
 except Exception:
     pass
 
-PROJ = RAIZ / "PROJETOS"
+PROJ = RAIZ / "04-PROJETOS"
 CACHE = RAIZ / "00-SISTEMA" / "cache" / "joao"
 MODELO = "backday-recriado"
 ISNET = RAIZ / "00-SISTEMA" / "assets" / "modelos" / "recorte" / "isnet-general-use.onnx"

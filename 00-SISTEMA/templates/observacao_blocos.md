@@ -26,6 +26,6 @@ Todo número falado vai na tela com `fonte`. Escudos são genéricos (cores + si
 polaroid/papel/recorte whoosh · etiqueta click ×2 · postit/seguir pop · carimbo carimbo · numero tick · monitor click (liga) · lista click por item · seguir click no clique. Corte de cena é seco (sem whoosh).
 
 ## Mídia e dicas
-- Gravação do app: `PROJETOS/<slug>/assets/app/tela.mp4` → `monitor src="app/tela.mp4"` (hardlink, nunca cópia). Áudio da gravação sai mudo.
+- Gravação do app: `04-PROJETOS/<slug>/assets/app/tela.mp4` → `monitor src="app/tela.mp4"` (hardlink, nunca cópia). Áudio da gravação sai mudo.
 - Layout seguro 9:16: blocos entre y 180–1250; legenda em y≈69% (1325). 16:9: o mesmo roteiro funciona; ajuste o que encavalar com `yt:{x,y,tam}`.
-- Prévia sem voz: projeto temporário com `audio/narracao.words.json` sintético (tempos por palavra) → `produzir.py previa`. Exemplo: `PROJETOS/23-11-2026_real-bet/roteiro-teste.json`.
+- Prévia sem voz: projeto temporário com `audio/narracao.words.json` sintético (tempos por palavra) → `produzir.py previa`. Exemplo: `04-PROJETOS/23-11-2026_real-bet/roteiro-teste.json`.

@@ -10,7 +10,7 @@ Chave: env ELEVENLABS_API_KEY ou 00-SISTEMA/segredos/elevenlabs.key (nunca impri
 Cache: mesmo texto + voz + modelo + ajustes = reaproveita o áudio sem gastar crédito.
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # funciona com python -I
-import atexit, base64, hashlib, json, os, sys, time, urllib.error, urllib.request
+import atexit, base64, hashlib, json, os, re, sys, time, urllib.error, urllib.request
 from datetime import datetime
 from pathlib import Path
 
@@ -29,15 +29,43 @@ MODELO_PADRAO = "eleven_v4"           # com language_code "pt": pronúncia e nú
 AJUSTES_PADRAO = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.15, "use_speaker_boost": True, "speed": 1.1}
 ALERTA_PCT = 0.20                    # avisa quando sobrar menos de 20%
 # Regra 11/12/2026: todo saldo lido vai para o cache que o X-GO Studio mostra (nunca fica velho).
-STUDIO_SALDO = SISTEMA.parent / "FERRAMENTAS" / "Studio" / "08-dados" / "cache" / "eleven.json"
+STUDIO_SALDO = SISTEMA.parent / "01-FERRAMENTAS" / "Studio" / "08-dados" / "cache" / "eleven.json"
 _gastou = False                      # houve geração real (não cache) neste processo?
+
+
+# CONTAS (regra do dono, 15/12/2026): 01 = principal (voz Well clonada, todo vídeo); 02 = reserva (outras vozes,
+# vídeos promocionais, ou quando o dono pedir). Troca: env ELEVEN_CONTA=02 ou `eleven.py --conta 02 ...`.
+ARQ_CONTAS = {"01": SISTEMA / "segredos" / "elevenlabs_01.key", "02": SISTEMA / "segredos" / "elevenlabs_02.key"}
+VOZES_ARQ = SISTEMA / "segredos" / "vozes.json"   # {"01": {"well": "<id>"}, "02": {"well": "<id>"}}
+if "--conta" in sys.argv:
+    _i = sys.argv.index("--conta"); os.environ["ELEVEN_CONTA"] = sys.argv[_i + 1]; del sys.argv[_i:_i + 2]
+
+
+def conta() -> str:
+    return os.environ.get("ELEVEN_CONTA", "01")
 
 
 def chave() -> str | None:
     k = os.environ.get("ELEVENLABS_API_KEY")
     if k:
         return k.strip()
-    return CHAVE_ARQ.read_text().strip() if CHAVE_ARQ.exists() else None
+    a = ARQ_CONTAS.get(conta())
+    if conta() == "01" and not (a and a.exists()):
+        a = SISTEMA / "segredos" / "elevenlabs_01.env"   # chave do login (onboard); a .key (chave completa) tem prioridade
+    if a and a.exists():
+        t = a.read_text(encoding="utf8").strip()
+        m = re.search(r"ELEVENLABS_API_KEY\s*=\s*(\S+)", t)
+        return (m.group(1) if m else t).strip().strip("\"'")
+    k = CHAVE_ARQ.read_text(encoding="utf8").strip() if CHAVE_ARQ.exists() else ""   # chave única (PC novo, sem conta 01/02)
+    return k if k and "COLE_AQUI" not in k else None
+
+
+def voz_well(c: str | None = None) -> str:
+    """Id da voz Well na conta (01 = clone novo). Lido de segredos/vozes.json."""
+    try:
+        return json.loads(VOZES_ARQ.read_text(encoding="utf8"))[c or conta()]["well"]
+    except Exception:
+        return "i8rv83UTKnzq0PzTrxjL" if VOZES_ARQ.exists() else VOZ_PADRAO   # PC novo: voz pronta que toda conta tem
 
 
 def _req(caminho: str, corpo: dict | None = None, timeout=120):
@@ -54,7 +82,7 @@ def saldo() -> dict:
     s = _req("/v1/user/subscription")
     usados, limite = s["character_count"], s["character_limit"]
     reset = datetime.fromtimestamp(s["next_character_count_reset_unix"]).strftime("%d/%m/%Y")
-    d = {"plano": s.get("tier"), "usados": usados, "limite": limite, "restam": limite - usados, "renova": reset}
+    d = {"conta": conta(), "plano": s.get("tier"), "usados": usados, "limite": limite, "restam": limite - usados, "renova": reset}
     _gravar_studio(d)
     return d
 
@@ -204,7 +232,7 @@ def custo(textos: list[str], modelo: str = MODELO_PADRAO) -> int:
     n = sum(len(t) for t in textos)
     return n // 2 if "flash" in modelo or "turbo" in modelo else n   # flash/turbo = metade do crédito
 
-VOZ_WELL = "i8rv83UTKnzq0PzTrxjL"
+VOZ_WELL = voz_well()
 
 
 def pronuncia(palavras: list, voz: str = VOZ_WELL) -> None:

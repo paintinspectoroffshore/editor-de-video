@@ -1,3 +1,14 @@
+<!-- lei-do-mundo -->
+LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
+- O exemplo empresta SÓ O LOOK: traço, cores, textura, luz, câmera, ritmo, transição e tipografia.
+- O MUNDO nasce do meu pedido e do meu roteiro, fala por fala: objetos, desenhos, cenários, personagens, ações, detalhes e textos, todos novos e feitos para este tema.
+- Deste card, proibido repetir: 247, confete e qualquer outro objeto, cenário, personagem ou texto do exemplo.
+- Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
+- O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
+- O que este exemplo empresta: número gigante em metal que conta e estoura num pulso, com chão espelhado.
+- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-22`.
+<!-- /lei-do-mundo -->
+
 Quero um motion graphic 3D no estilo "Tipografia 3D cromada com reflexo", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Um número gigante em letras extrudadas de metal cromado, com "+" e "%" rosa-neon, entra girando, conta de 0 a 247 e estoura num pulso com anéis de energia e confete. Chão espelhado e luzes magenta e ciano.
 
 ## Meu tema
