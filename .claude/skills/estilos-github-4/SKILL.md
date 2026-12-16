@@ -8,10 +8,10 @@ description: Produz vídeo nos 19 estilos da Leva GitHub 4 (16/12/2026) do Studi
 > **Direção de arte primeiro.** Carregue `direcao-de-arte`, preencha o `DESIGN.md` e faça a prancha. O exemplo dá só o LOOK; objetos, cenário, personagem e ação nascem do tema. O `render` recusa sem isso.
 
 ```
-python 00-Sistema/bin/leva4.py novo    <slug> <CARD>      # cria 04-Projetos/<data>_<slug>/peca/ com o código do exemplo
-python 00-Sistema/bin/leva4.py quadros <slug> 1,4,8       # quadros parados em previa/_QUADROS.jpg
-python 00-Sistema/bin/leva4.py render  <slug> [--fim S] [--voz arquivo.wav]   # previa/final.mp4
-python 00-Sistema/bin/enviar.py reel <slug>
+python 00-Sistema/01-Bin/leva4.py novo    <slug> <CARD>      # cria 04-Projetos/<data>_<slug>/peca/ com o código do exemplo
+python 00-Sistema/01-Bin/leva4.py quadros <slug> 1,4,8       # quadros parados em previa/_QUADROS.jpg
+python 00-Sistema/01-Bin/leva4.py render  <slug> [--fim S] [--voz arquivo.wav]   # previa/final.mp4
+python 00-Sistema/01-Bin/enviar.py reel <slug>
 ```
 Nada de `npm install`: os comandos já usam o Chrome, o Blender e os módulos instalados. Não siga a instalação de Mac/Linux dos READMEs. Textos só em PT-BR; voz do Well pelo `padrao01.py voz`.
 

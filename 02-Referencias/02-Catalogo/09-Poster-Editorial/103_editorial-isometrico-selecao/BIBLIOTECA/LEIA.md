@@ -3,7 +3,7 @@
 > Biblioteca quadro a quadro: tudo que um agente precisa para recriar a **gramática** deste vídeo sem abrir o original.
 > Estudo, não cópia: pessoas, marcas, fábricas e mapas do original são do **assunto** dele; no nosso vídeo usamos o nosso assunto.
 > Medido com `dissecar.py` (15 qps) + `catalogar.py detalhar` (fala com tempo, volume) + amostragem de pixel em quadros cheios.
-> "medido" = número de script; "visto" = olhado nos quadros. Modelo de produção: **composição `Isometrico`** + `00-Sistema/bin/isometrico.py`.
+> "medido" = número de script; "visto" = olhado nos quadros. Modelo de produção: **composição `Isometrico`** + `00-Sistema/01-Bin/isometrico.py`.
 
 ## Arquivos desta pasta (olhe nesta ordem, 1 imagem por vez)
 | Arquivo | O que mostra |
@@ -113,18 +113,18 @@ Luz média 131/255. Saturação: escuro alta (marrom quente), creme quase zero. 
 **Estrutura:** gancho-paradoxo com número (0–7 s) → pergunta "por quê?" (7–13 s) → quem é + citação (13–23 s) → como faz + prova em números (23–50 s) → 2 modos + caso concreto (50–72 s) → dinheiro novo e futuro (72–93 s) → **virada final que fecha o gancho** + pedido de envio (93–100 s).
 
 ## 12. Como recriar no nosso pipeline (Remotion)
-1. `python 00-Sistema/bin/isometrico.py novo <slug>` → escreva `ROTEIRO.md` (padrão 01: falas numeradas, CTA Well no fim).
+1. `python 00-Sistema/01-Bin/isometrico.py novo <slug>` → escreva `ROTEIRO.md` (padrão 01: falas numeradas, CTA Well no fim).
 2. `isometrico.py voz <slug>` (voz Well, ElevenLabs) ou `--gratis` (edge-tts, só teste).
 3. Copie `04-Projetos/10-12-2026_psicologia-reversa-ia/montar.py` e troque as peças: 1 plano por frase ou duas, alternando `escuro`/`creme`; gancho com `z=(1, 1.08)`; trocas com `entra="chicote"` em ~1 de 3.
 4. `padrao01.py previa <slug>` (mosaico) → `padrao01.py entrega <slug>` (render + ritmo + envio ao Hermes se houver LEGENDA.md).
-5. `python -I 00-Sistema/bin/dissecar.py conferir <nosso.mp4> 02-Referencias/02-Catalogo/09-Poster-Editorial/103_editorial-isometrico-selecao`.
+5. `python -I 00-Sistema/01-Bin/dissecar.py conferir <nosso.mp4> 02-Referencias/02-Catalogo/09-Poster-Editorial/103_editorial-isometrico-selecao`.
 **Lições do vídeo teste (151, 10/12/2026, `conferir` tudo ✅ só na 5ª versão):**
 - **1 plano a cada ~2–2,5 s** (15 planos em 30 s), mas **blocos de luz de ~4 s**: encadeie 2 planos do mesmo fundo (corte seco entre eles) antes de virar escuro↔creme. Só alternar a cada plano derruba `cena_media_s`.
 - **Gancho em 3 planos** (escuro → creme → escuro por chicote) nos 3 primeiros s: a ref. corta muito nos 8 s iniciais (`ritmo.py` gancho ✅ 19× a média).
 - Peças **viajam ao entrar** (`entra="sobe"|"esq"|"dir"`, `pousa` amplo): com peças só "aparecendo", `mov_medio` fica em 0,35 (ref. 0,82; mínimo 0,49).
 - `s.duracao_total(30.0)` fecha a duração pedida (estica a última cena, idempotente).
 - Nada abaixo de y ≈ 1650 (interface do Instagram); legenda já fica no topo.
-Componente: `01-Ferramentas/Remotion/src/isometrico/VideoIsometrico.tsx` (fundos, Iso SVG, peças, Selecao, Legenda karaokê).
+Componente: `01-Ferramentas/27-Remotion/src/isometrico/VideoIsometrico.tsx` (fundos, Iso SVG, peças, Selecao, Legenda karaokê).
 
 ### Como adaptar a qualquer tema
 O esqueleto não muda (gancho-paradoxo → quem/o quê → como → prova em números → virada que fecha o gancho → CTA). Troque só **as peças isométricas e a foto**:
@@ -152,7 +152,7 @@ O esqueleto não muda (gancho-paradoxo → quem/o quê → como → prova em nú
 Luz de ambiente suave + 1 luz-chave alta à esquerda da câmera; **sem contorno preto**; sombra de contato macia para trás/direita.
 Câmera elevada ~30°, girada ~35°, quase ortográfica (FOV 16°). Detalhes pequenos dão a escala: caixilhos escuros nas
 janelas amarelas, exaustores redondos, frades amarelos, portão de doca, rampa. 1 cor de acento por objeto.
-**Motor:** `01-Ferramentas/Remotion/src/isometrico/Cena3D.tsx` (three.js, já instalado; sem download).
+**Motor:** `01-Ferramentas/27-Remotion/src/isometrico/Cena3D.tsx` (three.js, já instalado; sem download).
 `s.iso("<receita>", t, x, y, w, h=..., monta=.9, vaz=12, az=35, el=30, args={...})` no montar.py.
 - **32 receitas prontas** (`receitas3d.ts`): fabrica, servidor, caixa, pilha_caixas, dinheiro, moedas, predio, casa,
   celular, notebook, monitor, cerebro, engrenagem, chave, martelo, lampada, cadeado, documento, drone, picape, caminhao,
@@ -211,11 +211,11 @@ Objetivo: o vídeo do padrão 01 (quadro filmado, fio que chega e vira seta, câ
 **Por quê:** os objetos montados com primitivos do three.js tinham cara de brinquedo; luz e AO não resolviam (o limite era a forma).
 Make-It-3D (GitHub) não roda na GTX 750 (exige GPU de servidor). Cycles = 74 s/objeto e EEVEE trava na GTX 750: descartados.
 **Como funciona (automático, nada muda no montar.py):** o `salvar()` do `isometrico.py` (`s.iso`) e do `quadro.py` (`q.obj`) chama
-`00-Sistema/bin/obj3d.py`, que lê a receita do `receitas3d.ts` (via `01-Ferramentas/Remotion/receitas_json.mjs`), manda o Blender
-construir a forma com chanfro (`00-Sistema/bin/blender3d.py`, tradutor peça a peça) e grava `00-Sistema/cache/obj3d/<hash>.glb`.
+`00-Sistema/01-Bin/obj3d.py`, que lê a receita do `receitas3d.ts` (via `01-Ferramentas/27-Remotion/receitas_json.mjs`), manda o Blender
+construir a forma com chanfro (`00-Sistema/01-Bin/blender3d.py`, tradutor peça a peça) e grava `00-Sistema/07-Cache/07-Obj3D/<hash>.glb`.
 O vídeo continua renderizado pelo three.js (Cena3D, prop `glb`), com a mesma paleta, montagem peça a peça e contorno do padrão 01.
 - **Velocidade:** 52 receitas em ~12 s no Blender (1 processo só); depois cache = 0 s. Render do vídeo igual ao de antes.
 - **Feitos à mão (mais detalhe):** caixa, cadeado, celular, casa, lampada, engrenagem (`o_<nome>` em `blender3d.py`; só sem `args`).
 - **Objeto novo:** continua sendo receita em `receitas3d.ts` (o tradutor já converte) ou função `o_<nome>` no `blender3d.py` + nome em `MANUAL` do `obj3d.py`.
 - **Desligar num item:** `glb=False`. Sem Blender instalado: volta às peças do three.js sozinho (instalar: `winget install BlenderFoundation.Blender.LTS.4.5`).
-- **Pré-aquecer o cache:** `python 00-Sistema/bin/obj3d.py todas`. Folha das 52: `objetos3d-blender.jpg`.
+- **Pré-aquecer o cache:** `python 00-Sistema/01-Bin/obj3d.py todas`. Folha das 52: `objetos3d-blender.jpg`.

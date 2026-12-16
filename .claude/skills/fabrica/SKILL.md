@@ -6,7 +6,7 @@ description: Linha de produção do @well.free com o modelo certo em cada funç�
 > **Pediu para COPIAR ou deixar igual à referência?** Comece pela skill `refinar-copia` (`Modo: fidelidade`: aqui o mundo da referência É o pedido).
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Fábrica — quem faz o quê
 
@@ -42,7 +42,7 @@ A sessão principal (Opus) **orquestra**: decide, chama **um agente por vez**, c
 
 **Estudo de referências** — `analista` (skill `catalogo`) → `roteirista` atualiza `GANCHOS.md` se surgir motor novo → `zelador` limpa `_lote`.
 
-**Objeto/cena 3D realista** — skill `objeto-3d-realista` (ficha → primária/secundária/micro → `MAT` → 4 vistas `render.mjs peca`) → 🟢 usuário vê as 4 vistas → vídeo (`motion-3d-por-referencia`, `render.mjs video`/`--alfa` para entrar no padrão 01/Remotion) ou página (`visualizador.html?peca=`). Motor: `01-Ferramentas/Motor3D/`; regras: `02-Referencias/01-Docs/01-Estilo-e-Direcao/MOTOR-3D.md`.
+**Objeto/cena 3D realista** — skill `objeto-3d-realista` (ficha → primária/secundária/micro → `MAT` → 4 vistas `render.mjs peca`) → 🟢 usuário vê as 4 vistas → vídeo (`motion-3d-por-referencia`, `render.mjs video`/`--alfa` para entrar no padrão 01/Remotion) ou página (`visualizador.html?peca=`). Motor: `01-Ferramentas/19-Motor3D/`; regras: `02-Referencias/01-Docs/01-Estilo-e-Direcao/MOTOR-3D.md`.
 
 Pedido "no estilo X" (Dark Keynote, Blueprint, ASCII...): skill `opuscar` (99 estilos, `02-Referencias/01-Docs/01-Estilo-e-Direcao/OPUSCAR.md`); roteirista -> designer (Opus, um por vez) -> produtor.
 
@@ -56,7 +56,7 @@ Agentes recebem só o caminho do projeto e o pedido; eles leem os docs-lei sozin
 
 ## Regras de economia (18/11/2026, auditoria vídeos 14–15: US$ 23 / 149 min → meta US$ 2–3 / 20 min por vídeo)
 1. **1ª pergunta sempre: "Você já tem roteiro?"** Sim → zero `roteirista`, zero `revisor` de roteiro; a sessão principal só pontua o texto e mostra no layout `ROTEIRO.md §5`.
-2. **Designer só se nenhum bloco do cardápio (`00-Sistema/templates/traco_blocos.md`) compõe a cena.** Tente combinar os existentes primeiro. Máx. 1 bloco novo por vídeo, genérico e reutilizável (exceto se o usuário pedir visual novo). Mesma série/estilo → 0 designer.
+2. **Designer só se nenhum bloco do cardápio (`00-Sistema/02-Templates/traco_blocos.md`) compõe a cena.** Tente combinar os existentes primeiro. Máx. 1 bloco novo por vídeo, genérico e reutilizável (exceto se o usuário pedir visual novo). Mesma série/estilo → 0 designer.
 3. **Revisor (agente Opus) só no roteiro escrito pelo roteirista.** Prévia/final: CHECAGEM automática + a sessão principal olha 1 mosaico. Sem agente revisor na produção.
 4. **Montagem por código:** `produzir.py montar <slug>` (ROTEIRO.md com linhas `→ bloco k=v` → roteiro.json). Produtor nunca escreve gerador próprio nem lê `VideoTraco.tsx` inteiro.
 5. **Pronúncia:** `eleven.py pronuncia "A,B,C"` (gera + Whisper small) antes do `rapido`. Resultado bom vai para `pronuncia.json`.

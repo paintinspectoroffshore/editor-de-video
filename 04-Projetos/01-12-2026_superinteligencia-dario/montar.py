@@ -1,6 +1,6 @@
 # Padrão 01 + bloco "Fala real" (teste). Rode: python padrao01.py previa superinteligencia-dario
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 quadro.H = 3950
 from quadro import Quadro

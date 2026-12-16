@@ -1,7 +1,7 @@
 # Padrão 01 (DNA do vídeo 01) · O céu é uma máquina do tempo: a luz demora, olhar longe é ver o passado.
 # Rode da raiz:  python 04-Projetos/09-12-2026_ceu-maquina-tempo/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 q = Quadro(A, continuo=True, temas=True, fio=3, fina=True, chega_seta=False, ponte=.85, calma=1.0, lento=1.0); p = q.p  # 12 células; conclusão = revela

@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: desenho feito traço a traço que ganha cor numa onda e depois profundidade, com a câmera passeando pelas camadas.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-15`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-15`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic no estilo "desenho que vira mundo", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens de arquivo. O filme tem três atos: um lápis desenha uma ilustração inteira numa folha de papel; uma onda de cor transforma o desenho em pintura; a câmera sai do eixo e a pintura se revela um mundo com profundidade, que eu visito em planos de trilho (slider) antes de voltar ao quadro de frente.

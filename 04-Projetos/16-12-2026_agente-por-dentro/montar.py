@@ -3,7 +3,7 @@ montar.py final <mudo.mp4> <saida.mp4>  -> voz + trilha única + sons gravados n
 import json, subprocess, sys
 from pathlib import Path
 import numpy as np
-D = Path(__file__).resolve().parent; RAIZ = D.parents[1]; sys.path.insert(0, str(RAIZ / "00-Sistema/bin")); import sons  # noqa: E402
+D = Path(__file__).resolve().parent; RAIZ = D.parents[1]; sys.path.insert(0, str(RAIZ / "00-Sistema/01-Bin")); import sons  # noqa: E402
 R = 48000
 
 

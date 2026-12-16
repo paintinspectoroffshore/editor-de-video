@@ -8,7 +8,7 @@ metadata:
   modified: 2026-11-15T19:16:10.272Z
 ---
 
-Criado em 15/11/2026: `00-Sistema/bin/cortes.py` (analisar/cortar/limpar), doc em `02-Referencias/01-Docs/02-Roteiro-e-Conteudo/CORTES.md`. Primeiro teste: `04-Projetos/15-11-2026_gta6-realista` (base MuuhPro, estilo Leonida, voz clonada **Well** `i8rv83UTKnzq0PzTrxjL`, ~565 créditos, 82 s).
+Criado em 15/11/2026: `00-Sistema/01-Bin/cortes.py` (analisar/cortar/limpar), doc em `02-Referencias/01-Docs/02-Roteiro-e-Conteudo/CORTES.md`. Primeiro teste: `04-Projetos/15-11-2026_gta6-realista` (base MuuhPro, estilo Leonida, voz clonada **Well** `i8rv83UTKnzq0PzTrxjL`, ~565 créditos, 82 s).
 
 Armadilha: vídeos de criadores têm letreiros/selos gravados na imagem ("ALARME", "OS CARROS", legendas). Antes de usar um corte, olhar 1 quadro de cada (tira hstack) — o roteirista e o produtor deixaram passar.
 

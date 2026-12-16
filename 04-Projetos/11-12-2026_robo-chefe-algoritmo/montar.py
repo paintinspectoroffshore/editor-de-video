@@ -1,7 +1,7 @@
 # O seu chefe agora é um robô que nunca dorme — PADRÃO 01 (doodles finos novos). Modelo: padrao01_montar.py
 # 7 células (3 linhas × 3 colunas, H=3950) + revela + CTA.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3950

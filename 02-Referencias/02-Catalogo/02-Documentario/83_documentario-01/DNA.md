@@ -66,5 +66,5 @@ Gatilhos de retenção: "Observe comigo", "Sinal N", "a prova", "mas agora obser
 7. Clipes de séries/filmes só como **citação curta com legenda** (≤8 s) — avaliar direitos antes; alternativa segura: ilustração/imagens próprias.
 
 ## Estilo implementado: `Observacao` (23/11/2026)
-- Código `01-Ferramentas/Remotion/src/observacao/VideoObservacao.tsx` (composições `Observacao` 9:16 e `ObservacaoYt` 16:9); cardápio `00-Sistema/templates/observacao_blocos.md`; seção na `FOLHA-DE-ESTILO.md`.
+- Código `01-Ferramentas/27-Remotion/src/observacao/VideoObservacao.tsx` (composições `Observacao` 9:16 e `ObservacaoYt` 16:9); cardápio `00-Sistema/02-Templates/observacao_blocos.md`; seção na `FOLHA-DE-ESTILO.md`.
 - Trocas (não reproduzir a ref.): TV antiga → monitor de sala de análise (CRT fino, aceita .mp4/imagem ou painel de dados); quadro/abajur/sofá → mural de cortiça com fichas de jogo, escudos genéricos, bandeirinha de escanteio, abajur verde de banqueiro; madeira → feltro verde-escuro + madeira; mascote cristal icosaedro → terno com cabeça de bola facetada (icosaedro truncado) e olhos orbitando; `REC` → `● AO VIVO`; acento 2 verde-gramado `#1F8A4C`. Série: `OBSERVAÇÃO Nº 01 · REAL BET`.

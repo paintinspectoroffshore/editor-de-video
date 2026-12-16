@@ -1,6 +1,6 @@
 # IA: MAIS FRACO OU MAIS FORTE — PADRÃO 01 (lote 5, vídeo 7). Imagem única: o HALTER.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: jogo de tabuleiro filmado como brinquedo de mesa à noite: câmera em 3/4 seguindo o herói, placar pequeno, uma virada, recuo final.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-16`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-16`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "jogo de labirinto em miniatura", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: personagens, labirinto, piso, luzes e texturas são todos gerados no próprio código.

@@ -112,7 +112,7 @@ Fio comum: **o que você crê, planta e olha molda o que você vira; a IA amplia
 - **Layout:** foto em pé (retrato) com `w` ≤ 420; print com altura ≤ 520 px; corrija "cobre texto"/"sai da célula" antes da prévia.
 - **Fotos:** `fotografo` com nomes exatos em `.jpg`. Forbes bloqueia robô; estudo só em inglês vira `q.add("cartao", ...)` em português, sem print.
 - **Memes:** 2–3 por vídeo; sessão A usa números 001–150, sessão B 151–260 (não repetir dentro do lote).
-- **Render:** `padrao01.py previa/entrega` já esperam a vez sozinhos (trava `00-Sistema/cache/render.lock`). Nunca rode `motor.mjs`/Remotion fora deles.
+- **Render:** `padrao01.py previa/entrega` já esperam a vez sozinhos (trava `00-Sistema/07-Cache/render.lock`). Nunca rode `motor.mjs`/Remotion fora deles.
 - **Entrega:** `entrega <slug> --sem-enviar` → se o ritmo acusar trecho morto, **1** ajuste e novo render; depois `enviar.py reel <slug>` (o aviso de ritmo não segura o envio). Marque ✅ (NNN) na tabela e em Feitos "Jesus e fé" com um replace pontual via `glob("REFER*NCIAS/...")`.
 
 ## Lote 6 (12/12/2026): livros × tecnologia e IA — 50–70 s, padrão 01 didático (começa depois do lote 5)
@@ -126,7 +126,7 @@ Pedido do dono: roteiro diferente, mais tec e IA, paralelo com livros e seus exp
 | 5 | perda-golpe-ia ✅ (189) | "Perder 100 reais dói o dobro do que ganhar 100. Os golpistas com IA sabem disso." · número | aversão à perda ~2x (Kahneman e Tversky 1979/1992) → golpes com voz clonada e "sua conta será bloqueada" (dado BR: Febraban ou Datafolha, com fonte) → regra prática: desligar, respirar, ligar de volta pelo número oficial | "O golpe não quer o seu dinheiro primeiro. Quer o seu medo." | Rápido e Devagar |
 
 ### Ficha do lote 6 (o que muda em relação ao lote 5; o resto da ficha 5 vale)
-- **Tamanho:** 12 falas + CTA, corpo de 180–210 palavras, `tempo 1.32`, `tempoFinal 1.2`, `duracaoMax 70` (mínimo 50 s). Quadro de 12 células: modelo `00-Sistema/templates/padrao01_montar.py` (12 células, `quadro.H` padrão), com o estilo dos `montar.py` do lote 5.
+- **Tamanho:** 12 falas + CTA, corpo de 180–210 palavras, `tempo 1.32`, `tempoFinal 1.2`, `duracaoMax 70` (mínimo 50 s). Quadro de 12 células: modelo `00-Sistema/02-Templates/padrao01_montar.py` (12 células, `quadro.H` padrão), com o estilo dos `montar.py` do lote 5.
 - **Didático:** cada vídeo explica o experimento passo a passo (quem fez, o que pediu, o que aconteceu, número na tela com fonte), depois liga com a tecnologia e a IA de hoje e termina com 1 atitude prática + fechamento forte + pergunta antes do CTA. A capa do livro aparece (foto do livro em PT-BR, só capa, crédito em creditos-fotos.json).
 - **Originalidade:** nenhum traço fino ou 3D já criado (o `AVISO repetido` confere todos os projetos); desenhos novos em `finos_13.ts`. Imagens, estudo e raciocínio próprios em cada vídeo.
 - **Som das imagens:** já sai sozinho (obturador na foto; papel/deslize alternado no print). Não ponha `click.wav` à mão.

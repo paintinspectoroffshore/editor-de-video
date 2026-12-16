@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-14T04:11:54.862Z
 ---
 
-Para Reel no estilo 3D de placa/luz (vídeos de hardware: placas de vídeo, memória RAM, 14/12/2026): usar `00-Sistema/bin/reel3d.py voz|previa|final <slug>`; cada vídeo só escreve `cena.js`. Guia em `FERRAMENTAS/Reel3D/LEIA.md`.
+Para Reel no estilo 3D de placa/luz (vídeos de hardware: placas de vídeo, memória RAM, 14/12/2026): usar `00-Sistema/01-Bin/reel3d.py voz|previa|final <slug>`; cada vídeo só escreve `cena.js`. Guia em `FERRAMENTAS/Reel3D/LEIA.md`.
 
 **Why:** no 2º vídeo o dono pediu "otimize o processo, motor, gráfico e faça ainda mais rápido".
 

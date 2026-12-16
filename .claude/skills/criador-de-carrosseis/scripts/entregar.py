@@ -3,7 +3,7 @@ Uso (de dentro da pasta do projeto, depois da entrega A ou B aprovada):  python 
   resultados/estatico/slide-NN.png -> slides/slide-NN.jpg   (carrossel estático)
   resultados/slide-NN.mp4          -> paginas/paginaNN.mp4  (carrossel vivo: o enviar.py publica os vídeos)
 Confere a legenda.txt (regras do projeto: até 600 caracteres, até 5 hashtags, sem créditos/fontes).
-Depois: python 00-Sistema/bin/enviar.py carrossel <slug>  (da raiz do projeto de vídeos)."""
+Depois: python 00-Sistema/01-Bin/enviar.py carrossel <slug>  (da raiz do projeto de vídeos)."""
 import pathlib, re, shutil, sys
 from PIL import Image
 for s in (sys.stdout, sys.stderr):
@@ -34,4 +34,4 @@ else:
     print('✓ legenda ok' if not erros else '⚠ legenda: ' + '; '.join(erros))
 n = len(mp4s or pngs)
 print(('✓' if 2 <= n <= 10 else '✗') + f' {n} itens (Instagram aceita de 2 a 10)')
-print(f'próximo: python 00-Sistema/bin/enviar.py carrossel {P.name.split("_", 1)[-1]}')
+print(f'próximo: python 00-Sistema/01-Bin/enviar.py carrossel {P.name.split("_", 1)[-1]}')

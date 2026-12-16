@@ -1,6 +1,6 @@
 # Motor 3D do projeto (three.js) — criado em 11/12/2026
 
-**Onde:** `01-Ferramentas/Motor3D/`. É o criador 3D oficial do projeto: objetos e cenas 3D em código (three.js 0.187), com o
+**Onde:** `01-Ferramentas/19-Motor3D/`. É o criador 3D oficial do projeto: objetos e cenas 3D em código (three.js 0.187), com o
 mesmo arquivo de peça servindo ao **vídeo** (render.mjs), ao **banco de peças** (4 vistas) e à **página interativa**
 (visualizador.html). Primeira peça: notebook realista (paleta ref. 103: branco, preto, amarelo).
 

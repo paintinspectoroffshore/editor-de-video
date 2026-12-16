@@ -164,7 +164,7 @@ Camadas de baixo para cima (todas 720×1280 → render 1080×1920):
 - Pontos a decidir antes de produzir: se as colagens vêm de gerador de imagem (por conta) ou de fotos livres recortadas (sem custo); o original gerou cada imagem com IA e depois a "desmontou" em peças — aqui o equivalente é **recortar a foto livre** (`recortar.py`).
 
 ## 13. Checklist de conferência (rodar no nosso vídeo antes de mostrar)
-`python -I 00-Sistema/bin/dissecar.py conferir <nosso.mp4> 02-Referencias/02-Catalogo/05-Papel-Colagem/102_papel-vintage-colagem-codigo` e conferir:
+`python -I 00-Sistema/01-Bin/dissecar.py conferir <nosso.mp4> 02-Referencias/02-Catalogo/05-Papel-Colagem/102_papel-vintage-colagem-codigo` e conferir:
 - [ ] cena média 2,2–3,2 s; 11 cenas de ≤ 2,6 s nos primeiros 17 s; ≥ 1 cena longa (5–9 s) na demonstração
 - [ ] luz média 140–175; saturação média 45–60; sem cor vívida (só coral, ocre, verde-água)
 - [ ] fundo é papel creme + sol ocre + aquarela + colinas rasgadas em toda cena (nunca cor lisa, exceto a cena de camadas)
@@ -177,7 +177,7 @@ Camadas de baixo para cima (todas 720×1280 → render 1080×1920):
 - [ ] fotos de época próprias (nunca as do original); sem assinatura/nome de perfil
 
 ## 14. Produção pronta (08/12/2026) — estilo COLAGEM implementado
-- Composição Remotion `Colagem` (`01-Ferramentas/Remotion/src/colagem/VideoColagem.tsx`); construtor `00-Sistema/bin/colagem.py` (doc no topo); texturas reaproveitáveis `00-Sistema/assets/texturas/colagem/` (refazer com `colagem_texturas.py [paisagens.jpg]`).
+- Composição Remotion `Colagem` (`01-Ferramentas/27-Remotion/src/colagem/VideoColagem.tsx`); construtor `00-Sistema/01-Bin/colagem.py` (doc no topo); texturas reaproveitáveis `00-Sistema/03-Assets/10-Texturas/colagem/` (refazer com `colagem_texturas.py [paisagens.jpg]`).
 - Modelo de `montar.py`: `04-Projetos/08-12-2026_paradoxo-escolha/montar.py` (helpers `peca()` = gravura + caixa que segue + etiqueta; `potes()` = grade de objetos repetidos com `cor=` hue; `fundo()` = sol + colinas + folhas).
 - Fluxo: `padrao01.py novo/voz` (voz Well igual ao 01) → fotógrafo (gravuras P&B, PD/CC; `mono=True` deixa qualquer foto com cara de gravura) → `montar.py` → `padrao01.py previa --mesmo-assim` → `entrega`.
 - Lições do 1º vídeo: mão colorida com `mono` vira borrão preto (use cor); rótulo/placa em outra língua → pintar por cima no PIL; `salvar()` corta sons para ≤12 com 2,2 s de folga; etiquetas de código sempre em pt-BR.

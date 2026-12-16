@@ -1,0 +1,499 @@
+{
+ "_leia": "LEI DO MUNDO NOVO. 'cards': id do card -> o que aparece no vídeo de referência e é PROIBIDO num vídeo novo (a não ser que o roteiro do dono fale daquilo). 'tecnica': o que o card empresta (só Atlas 3D; nos outros vale a descrição do card). 'livres': cards em que o dono pode pedir cópia fiel. Quem lê: 00-Sistema/01-Bin/mundos.py (pedido do Studio, pasta do projeto, design_check.py, atlas.py).",
+ "livres": {
+  "115": "só quando o dono mandar uma referência dele e escrever IGUAL"
+ },
+ "tecnica": {
+  "3D-01": "casa de boneca em corte, textura de trama, contorno escuro no corte, câmera parada por ambiente e corte seco",
+  "3D-02": "desenho técnico que se desenha sozinho em duas espessuras, cotas e notas numeradas, vira aramado e depois volume construído em cima do próprio desenho",
+  "3D-03": "plano único de perseguição: a câmera não larga o herói e o mundo gira em volta; toon em faixas, acabamento de película, título em pilha",
+  "3D-04": "gráfico fotografado como joia: cada item é um bloco com rótulo em relevo e o valor é uma pilha que assenta enquanto o número conta; foco quente na penumbra, piso que reflete",
+  "3D-05": "plano único infinito: a câmera sai de um objeto, acha um mundo em miniatura e o mesmo objeto menor dentro dele; o último quadro é o primeiro",
+  "3D-06": "quadro a óleo que se mexe: pincelada grossa presa às superfícies, trama de linho, margem crua, legenda manuscrita por parada",
+  "3D-07": "grande-angular que chicoteia em volta de um totem de informações e para colada em cada uma; luz de flash, borrão de giro, recuo final",
+  "3D-08": "um único objeto gordo de brinquedo que troca de identidade a cada virada, enquanto o estúdio inteiro muda de cor numa onda",
+  "3D-09": "maquete repartida em setores vista de cima, um laço de 4 s por setor, corte seco em sentido horário, emenda no começo",
+  "3D-10": "objetos flutuando num estúdio de cor chapada recebem adesivos carimbados; título grande, macro, plano aberto, palavra gigante atrás",
+  "3D-11": "um objeto parado no vazio é tomado aos poucos por uma cobertura que cresce, com as peças que o identificam descobertas; câmera parada, saída sem fundo",
+  "3D-12": "travessia em plano único de um mundo de massinha com foco curto de miniatura, quique, atraso da carga e poeira em bolinhas",
+  "3D-13": "produto que se monta girando e explode no mundo de coisas de quem usa; troca de versão dentro do borrão, cartão de vidro com leitura",
+  "3D-14": "3D que se lê como grafite: linhas de construção, contorno, hachura só na sombra, notas numeradas em letra de arquiteto, um vermelho só",
+  "3D-15": "desenho feito traço a traço que ganha cor numa onda e depois profundidade, com a câmera passeando pelas camadas",
+  "3D-16": "jogo de tabuleiro filmado como brinquedo de mesa à noite: câmera em 3/4 seguindo o herói, placar pequeno, uma virada, recuo final",
+  "3D-17": "lugar em miniatura em time-lapse, foco de maquete, mão gigante que planta o marco e o lugar se constrói",
+  "3D-18": "desmontagem em fundo sem horizonte, chamadas numeradas com nome e descrição, remontagem com os rótulos acompanhando",
+  "3D-19": "objeto aberto em camadas empilhadas sobre palco escuro com anéis de luz, seis chamadas numeradas, remontagem com frase",
+  "3D-20": "volume coberto de pontos em que lugares acendem e arcos de luz os ligam, com contador e frase",
+  "3D-21": "ilha flutuante de argila com pacotes que viajam entre as partes e nascimento com salto elástico",
+  "3D-22": "número gigante em metal que conta e estoura num pulso, com chão espelhado",
+  "3D-23": "dezenas de milhares de pontos de luz que entram em espiral e formam uma figura, com onda de choque",
+  "3D-24": "esteira de brinquedo em que a entrada passa por máquinas e sai transformada num resultado",
+  "3D-25": "mecanismo fechado que se destrava em etapas, muda o led e revela o conteúdo com luz dourada",
+  "3D-26": "barras arredondadas que crescem com estouro, etiqueta que conta e linha de tendência com seta",
+  "3D-27": "volume de vidro com borda iluminada e uma rede interna de pontos que acendem e se ligam, com contador",
+  "3D-28": "peça central que pulsa e irradia trilhas de luz até os componentes; câmera baixa que sobe",
+  "3D-29": "pop-up de papel: a base abre e as peças recortadas levantam uma a uma, faixa de título em fios",
+  "3D-30": "ilha low-poly que brota e um caminho que acende etapa por etapa até o topo, câmera orbitando",
+  "3D-31": "grade neon em fuga, título cromado, objeto de arestas neon que sobe do horizonte",
+  "3D-32": "mapa plano que ganha relevo e vira bloco em camadas, com duas rotas comparadas",
+  "3D-33": "letras de plástico com física de peso: caem, quicam, e a última muda todas as outras",
+  "3D-34": "unidades iguais que saltam para uma grade e empilham em torres, cada uma valendo uma quantidade",
+  "3D-35": "cena 3D desenhada inteira em caracteres de texto, com legenda de terminal",
+  "3D-36": "desenho técnico em corte com traço fino, hachura a 45 graus presa à peça, face serrada em vermelho-óxido, linhas de chamada, vista explodida e câmera que mergulha de uma peça para a de dentro"
+ },
+ "cards": {
+  "3D-01": [
+   "boneco articulado",
+   "casa de boneca com quarto e cozinha",
+   "cama",
+   "cafeteira"
+  ],
+  "3D-02": [
+   "casa",
+   "telhado",
+   "planta baixa da casa"
+  ],
+  "3D-03": [
+   "avião",
+   "aviões",
+   "hélice",
+   "cachecol",
+   "duelo aéreo",
+   "traçante"
+  ],
+  "3D-04": [
+   "moeda",
+   "cofre",
+   "blockchain",
+   "corrente de aço"
+  ],
+  "3D-05": [
+   "tênis",
+   "cadarço",
+   "sapato"
+  ],
+  "3D-06": [
+   "casa de praia",
+   "coqueiro",
+   "telhado vermelhão",
+   "gaivota"
+  ],
+  "3D-07": [
+   "semáforo",
+   "placa de pare",
+   "poste",
+   "luminosa laranja"
+  ],
+  "3D-08": [
+   "logo do chatgpt",
+   "logo do claude",
+   "logo do gemini",
+   "ícone de ia"
+  ],
+  "3D-09": [
+   "dinossauro",
+   "vulcão",
+   "tiranossauro",
+   "pterodáctilo"
+  ],
+  "3D-10": [
+   "teclado",
+   "mouse",
+   "headset",
+   "webcam"
+  ],
+  "3D-11": [
+   "musgo",
+   "flores miúdas",
+   "margarida"
+  ],
+  "3D-12": [
+   "kombi",
+   "prancha de surfe",
+   "coqueiro"
+  ],
+  "3D-13": [
+   "relógio",
+   "smartwatch",
+   "pulseira de relógio"
+  ],
+  "3D-14": [
+   "moto",
+   "motocicleta",
+   "tanque de combustível",
+   "guidão"
+  ],
+  "3D-15": [
+   "mascote",
+   "mochila de expedição",
+   "acampamento"
+  ],
+  "3D-16": [
+   "labirinto",
+   "fantasma",
+   "placa de circuito"
+  ],
+  "3D-17": [
+   "hambúrguer",
+   "restaurante",
+   "guarda-sol",
+   "bandeirinha de palito"
+  ],
+  "3D-18": [
+   "fone",
+   "headphone",
+   "almofada de fone"
+  ],
+  "3D-19": [
+   "celular",
+   "smartphone",
+   "tela oled",
+   "módulo de câmera"
+  ],
+  "3D-20": [
+   "globo",
+   "planeta terra",
+   "continente"
+  ],
+  "3D-21": [
+   "servidor",
+   "nuvem",
+   "ilha de grama"
+  ],
+  "3D-22": [
+   "247",
+   "confete"
+  ],
+  "3D-23": [
+   "logo x-go"
+  ],
+  "3D-24": [
+   "caixote de código",
+   "instalador",
+   "caixa de instalador"
+  ],
+  "3D-25": [
+   "cofre",
+   "escudo holográfico",
+   "roda de seis raios"
+  ],
+  "3D-26": [
+   "moeda dourada"
+  ],
+  "3D-27": [
+   "cérebro",
+   "neurônio",
+   "sinapse"
+  ],
+  "3D-28": [
+   "processador",
+   "placa de circuito",
+   "chip"
+  ],
+  "3D-29": [
+   "casinha",
+   "pinheiro",
+   "cerca",
+   "morro"
+  ],
+  "3D-30": [
+   "montanha",
+   "pico nevado",
+   "pinheiro",
+   "bandeira"
+  ],
+  "3D-31": [
+   "fita cassete",
+   "palmeira",
+   "sol listrado"
+  ],
+  "3D-32": [
+   "alfinete",
+   "pico nevado",
+   "vale"
+  ],
+  "3D-33": [
+   "palavras têm peso"
+  ],
+  "3D-34": [
+   "pote de vidro",
+   "24 horas",
+   "96 bolinhas"
+  ],
+  "3D-35": [
+   "foguete",
+   "torre de lançamento",
+   "decolagem"
+  ],
+  "104": [
+   "buraco negro"
+  ],
+  "AN-07": [
+   "notebook",
+   "laptop",
+   "rack",
+   "cubo-robô",
+   "cubebot",
+   "placas empilhadas",
+   "caneca"
+  ],
+  "CV-01": [
+   "thumbnail",
+   "cursor de ia"
+  ],
+  "CV-02": [
+   "keyframe",
+   "curva de animação"
+  ],
+  "CV-03": [
+   "avião",
+   "aviões",
+   "hangar",
+   "hélice",
+   "flap"
+  ],
+  "CV-04": [
+   "barco",
+   "montanha de papel"
+  ],
+  "CV-05": [
+   "pedido, plano, código, teste, no ar"
+  ],
+  "CV-06": [
+   "dirigível",
+   "ilha flutuante"
+  ],
+  "CV-07": [
+   "prisma",
+   "fita de filme",
+   "cosmos"
+  ],
+  "CV-08": [
+   "editor de vídeo",
+   "linha do tempo do editor"
+  ],
+  "CV-09": [
+   "festival da lua",
+   "serra de nanquim"
+  ],
+  "CV-10": [
+   "coração de giz",
+   "laço de giz"
+  ],
+  "CV-12": [
+   "colina",
+   "onda de papel"
+  ],
+  "CV-13": [
+   "porto",
+   "estátua da liberdade",
+   "nova york",
+   "barco"
+  ],
+  "CV-14": [
+   "avião de papel",
+   "borboleta",
+   "martelo"
+  ],
+  "MC-01": [
+   "motor 4 tempos",
+   "pistão",
+   "virabrequim"
+  ],
+  "MC-02": [
+   "tecla mecânica",
+   "switch mecânico"
+  ],
+  "MC-03": [
+   "fechadura",
+   "pino da fechadura"
+  ],
+  "MC-04": [
+   "cubo de bicicleta",
+   "engrenagem planetária"
+  ],
+  "MC-05": [
+   "enigma",
+   "rotor",
+   "máquina de cifra"
+  ],
+  "MC-06": [
+   "processador",
+   "chip"
+  ],
+  "MC-07": [
+   "placa de vídeo",
+   "vram",
+   "cooler"
+  ],
+  "MC-08": [
+   "cubo mágico"
+  ],
+  "MC-12": [
+   "gzip",
+   "deflate"
+  ],
+  "MC-13": [
+   "arquivo zip"
+  ],
+  "MS-01": [
+   "turbina",
+   "turbofan"
+  ],
+  "MS-02": [
+   "motor de foguete",
+   "foguete"
+  ],
+  "MS-03": [
+   "bomba centrífuga",
+   "bomba industrial"
+  ],
+  "MS-04": [
+   "compressor"
+  ],
+  "VB-01": [
+   "vela"
+  ],
+  "VB-02": [
+   "dominó"
+  ],
+  "VB-03": [
+   "bola de neve"
+  ],
+  "C40": [
+   "hogwarts"
+  ],
+  "C41": [
+   "pizza",
+   "forno a lenha"
+  ],
+  "C42": [
+   "notion"
+  ],
+  "C44": [
+   "nox"
+  ],
+  "02": [
+   "galpão",
+   "data center",
+   "armário de servidores",
+   "transformador",
+   "taxímetro",
+   "casinha ao lado do paredão",
+   "torre de energia"
+  ],
+  "3D-36": [
+   "galpão",
+   "data center",
+   "armário de servidores",
+   "transformador",
+   "taxímetro",
+   "casinha ao lado do paredão",
+   "torre de energia"
+  ],
+  "RS-01": [
+   "foguete",
+   "nave",
+   "órbita"
+  ],
+  "RS-02": [
+   "foguete",
+   "torre de lançamento",
+   "nuvem de algodão"
+  ],
+  "RS-03": [
+   "foguete",
+   "sol com rosto",
+   "carta celeste"
+  ],
+  "RS-04": [
+   "foguete",
+   "ilha",
+   "mar listrado"
+  ],
+  "RS-05": [
+   "foguete",
+   "contagem de lançamento"
+  ],
+  "RV-01": [
+   "data center",
+   "galpão",
+   "cidade apagada"
+  ],
+  "RV-02": [
+   "dado",
+   "dados de jogo",
+   "tabuleiro rosa"
+  ],
+  "RV-03": [
+   "escritório",
+   "persiana",
+   "mesa de trabalho",
+   "estante"
+  ],
+  "BP-01": [
+   "octet",
+   "robô de tela rosa",
+   "caneca",
+   "monitor com código"
+  ],
+  "BF-01": [
+   "cogumelo",
+   "vaga-lume",
+   "clareira"
+  ],
+  "BF-02": [
+   "gatinho",
+   "árvore de natal",
+   "presentes",
+   "estrela"
+  ],
+  "BF-03": [
+   "dragão",
+   "dragãozinho",
+   "anel de fogo",
+   "cidade neon"
+  ],
+  "IM-01": [
+   "cérebro",
+   "neurônio",
+   "sinapse"
+  ],
+  "PR-01": [
+   "policial",
+   "boneco laranja",
+   "chave de api",
+   "bandeirinha"
+  ],
+  "PD-01": [
+   "sela",
+   "cavalo",
+   "envelope",
+   "slack"
+  ],
+  "PD-02": [
+   "sela",
+   "cavalo",
+   "envelope",
+   "slack"
+  ],
+  "PD-03": [
+   "notebook",
+   "airbnb",
+   "paul graham",
+   "igreja"
+  ],
+  "PD-04": [
+   "meta de 40%",
+   "superhuman",
+   "pesquisa de produto"
+  ],
+  "PX-01": [
+   "dia d",
+   "normandia",
+   "tanque",
+   "cemitério",
+   "soldado"
+  ]
+ }
+}

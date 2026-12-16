@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: 3D que se lê como grafite: linhas de construção, contorno, hachura só na sombra, notas numeradas em letra de arquiteto, um vermelho só.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-14`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-14`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "desenho a lápis", feito inteiro em código com three.js, sem modelos 3D prontos, sem imagens e sem arquivo de fonte: toda geometria, toda hachura, toda letra e o papel são gerados no próprio código. O resultado é uma cena 3D de verdade que se lê como desenho a grafite no caderno de um designer, e que se desenha sozinha na ordem em que a coisa é montada.

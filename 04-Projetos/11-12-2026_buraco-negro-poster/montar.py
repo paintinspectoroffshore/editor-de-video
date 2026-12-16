@@ -1,5 +1,5 @@
-"""Buraco negro · estilo 104 (pôster suíço). v2: texto automático a cada ~1,3 s, 15 planos, mais movimento. Receitas: 00-Sistema/bin/poster104.py"""
-import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "00-Sistema", "bin"))
+"""Buraco negro · estilo 104 (pôster suíço). v2: texto automático a cada ~1,3 s, 15 planos, mais movimento. Receitas: 00-Sistema/01-Bin/poster104.py"""
+import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "00-Sistema", "01-Bin"))
 from poster104 import Poster
 s = Poster(__file__); p = s.p
 

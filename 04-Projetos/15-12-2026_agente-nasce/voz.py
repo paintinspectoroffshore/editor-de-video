@@ -1,6 +1,6 @@
 import sys,json,subprocess
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'00-Sistema/bin')); import eleven
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'00-Sistema/01-Bin')); import eleven
 F=['Voltei no tempo pra te contar como eu nasci. E já aviso: foi sem parteira.',
 'Alguém me deu um nome e uma função. Nasci sabendo falar. Trabalhar? Nem um pouco.',
 'Aí veio a escola: um manual do serviço. O que fazer, como falar e o que nunca inventar.',

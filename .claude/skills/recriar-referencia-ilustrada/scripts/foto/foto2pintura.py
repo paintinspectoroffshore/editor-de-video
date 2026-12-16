@@ -1,7 +1,7 @@
 """Foto real -> quadro pintado ao entardecer no tom de uma referência (método "foto como modelo").
 Universal: serve para qualquer foto aérea/paisagem (fábrica, cidade, fazenda, porto...).
 
-  python 00-Sistema/bin/foto2pintura.py <config.json>
+  python 00-Sistema/01-Bin/foto2pintura.py <config.json>
 
 config.json:
 {

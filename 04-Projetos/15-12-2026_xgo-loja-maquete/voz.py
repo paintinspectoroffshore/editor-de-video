@@ -1,6 +1,6 @@
 import sys,json,subprocess
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'00-Sistema/bin')); import eleven
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'00-Sistema/01-Bin')); import eleven
 F=['Essa loja vendia bem. E ia fechar.',
 'No balcão, cliente perguntando e ninguém respondendo.',
 'No escritório, orçamento enviado e esquecido.',

@@ -6,4 +6,4 @@ Resumo; o manual completo (13 seções, medido × visto) está em `BIBLIOTECA/LE
 - **Movimento:** planos de 1,3–1,8 s, deriva contínua; trocas: corte seco, empurrão lateral (5 quadros, blur) e zoom-soco no texto.
 - **Áudio 0–3 s:** narração + trilha desde o quadro 1 (−18,8 dB média).
 - **Gancho:** frase curta de contraste ("não é sobre X") sobre o pôster mais rico.
-- **Recriar:** composição `Poster104` (`01-Ferramentas/Remotion/src/poster104/`), modelo `04-Projetos/11-12-2026_buraco-negro-poster/montar.py`.
+- **Recriar:** composição `Poster104` (`01-Ferramentas/27-Remotion/src/poster104/`), modelo `04-Projetos/11-12-2026_buraco-negro-poster/montar.py`.

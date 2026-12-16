@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: lugar em miniatura em time-lapse, foco de maquete, mão gigante que planta o marco e o lugar se constrói.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-17`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-17`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "time-lapse de maquete", feito inteiro em código com three.js, sem modelos 3D prontos, sem imagens e sem texturas de arquivo: toda geometria, toda textura e toda luz são geradas no próprio código. A única coisa que vem de fora é uma fonte arredondada em negrito do sistema, usada só no letreiro 3D (se não houver, use outra fonte grossa e arredondada). O resultado é uma esquina de cidade em miniatura, à noite, vista de cima por uma câmera travada, onde uma mão gigante crava uma bandeirinha num terreno vazio e, em time-lapse, o lugar vira o meu negócio, com um objeto gigante no telhado.

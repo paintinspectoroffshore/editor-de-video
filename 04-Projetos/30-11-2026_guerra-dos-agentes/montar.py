@@ -1,6 +1,6 @@
 # Padrão 01 (Quadro), 21 células. Rode da raiz: python 04-Projetos/30-11-2026_guerra-dos-agentes/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 quadro.H = 8650
 from quadro import Quadro

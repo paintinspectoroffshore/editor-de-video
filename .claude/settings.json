@@ -9,12 +9,12 @@
           },
           {
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/00-Sistema/bin/fluxo_hook.mjs\" inicio",
+            "command": "node \"$CLAUDE_PROJECT_DIR/00-Sistema/01-Bin/fluxo_hook.mjs\" inicio",
             "timeout": 15
           },
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/00-Sistema/bin/verificar.py\" --hook || echo \"AMBIENTE INCOMPLETO: Python nao encontrado ou verificacao falhou. Rode powershell -ExecutionPolicy Bypass -File ./instalar.ps1 na raiz do projeto antes de produzir.\""
+            "command": "python \"$CLAUDE_PROJECT_DIR/00-Sistema/01-Bin/verificar.py\" --hook || echo \"AMBIENTE INCOMPLETO: Python nao encontrado ou verificacao falhou. Rode powershell -ExecutionPolicy Bypass -File ./instalar.ps1 na raiz do projeto antes de produzir.\""
           }
         ]
       }
@@ -24,7 +24,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/00-Sistema/bin/fluxo_hook.mjs\" agente",
+            "command": "node \"$CLAUDE_PROJECT_DIR/00-Sistema/01-Bin/fluxo_hook.mjs\" agente",
             "timeout": 15
           }
         ]
@@ -36,7 +36,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/00-Sistema/bin/fluxo_hook.mjs\" trava",
+            "command": "node \"$CLAUDE_PROJECT_DIR/00-Sistema/01-Bin/fluxo_hook.mjs\" trava",
             "timeout": 15
           }
         ]

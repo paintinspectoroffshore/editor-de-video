@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: mapa plano que ganha relevo e vira bloco em camadas, com duas rotas comparadas.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-32`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-32`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Mapa topográfico com curvas de nível", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma folha de mapa vista de cima mostra curvas de nível; o relevo sobe e vira um bloco 3D com laterais em camadas de terra enquanto a câmera inclina. Duas rotas se desenham entre dois alfinetes: a reta que sobe o pico e a que contorna o vale.

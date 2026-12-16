@@ -28,7 +28,7 @@
 ## Elenco e set
 - **Elenco:** sem rosto por padrão. Rosto do Well só com fotos reais dele em `assets/identidade/` do projeto (a confirmar).
 - **Set recorrente:** mesa de trabalho com notebook e luz quente de fim de tarde (a confirmar).
-- **Props:** a tela do produto/repositório de verdade (prints em PT-BR com `00-Sistema/captura/capturar.mjs`).
+- **Props:** a tela do produto/repositório de verdade (prints em PT-BR com `00-Sistema/04-Captura/capturar.mjs`).
 - **Cena do CTA:** o produto ou o repositório na tela, com a palavra-chave do comentário.
 
 ## Anatomia fixa

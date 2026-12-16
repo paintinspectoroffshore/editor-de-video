@@ -1,10 +1,10 @@
 """Psicologia reversa e IA — estilo ISOMÉTRICO EDITORIAL (ref. 103). MODELO do estilo: copie este arquivo.
 python montar.py   (depois: padrao01.py previa <slug> / padrao01.py entrega <slug>)
 Ritmo da ref.: alterna ESCURO/CREME, peça nova a cada 1–2,5 s, câmera quase parada (só o gancho empurra).
-Objetos 3D: s.iso(<receita>, ...) desenha em 3D de verdade (01-Ferramentas/Remotion/src/isometrico/receitas3d.ts);
+Objetos 3D: s.iso(<receita>, ...) desenha em 3D de verdade (01-Ferramentas/27-Remotion/src/isometrico/receitas3d.ts);
 monta=0.9 = tempo da montagem peça a peça (paredes sobem, telhado cai). Objeto novo = receita nova ou receita=[...]."""
 import os, sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "00-Sistema", "bin"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "00-Sistema", "01-Bin"))
 from isometrico import Iso
 
 s = Iso(__file__)

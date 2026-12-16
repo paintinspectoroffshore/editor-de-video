@@ -4,7 +4,7 @@ description: Piloto automático de conteúdo do @well.free, de ponta a ponta. Pe
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Piloto automático (prioridades: qualidade > velocidade > economia de tokens)
 
@@ -14,13 +14,13 @@ Referência completa, com as fontes validadas: `02-Referencias/01-Docs/03-Proces
 
 ## 0. Fila primeiro (custa ~0 tokens)
 ```
-python 00-Sistema/bin/enviar.py status   # fila do Hermes: aguardando, agendado, ajustar
+python 00-Sistema/01-Bin/enviar.py status   # fila do Hermes: aguardando, agendado, ajustar
 ```
 - Se aparecer `ajustar` com `pedido`: aplique o pedido no projeto, refaça só a etapa afetada, envie de novo (substitui a anterior) e encerre a rodada.
 - Se já houver 2 em `aguardando`, não produza mais nada. Encerre.
 
 ## 1. Pesquisa (só leia o arquivo-resumo)
-- Com a API configurada, rode `python 00-Sistema/bin/insta.py pesquisa` e leia **apenas** `04-Projetos/_pesquisa/<hoje>.md` (top 20).
+- Com a API configurada, rode `python 00-Sistema/01-Bin/insta.py pesquisa` e leia **apenas** `04-Projetos/_pesquisa/<hoje>.md` (top 20).
 - Uma vez por semana, rode também `insta.py desempenho 12` e anote 1 aprendizado em `02-Referencias/01-Docs/03-Processo-e-Operacao/MELHORIA-CONTINUA.md`.
 - Sem a API: agente `garimpeiro` (Haiku) faz no máximo 3 buscas no Google pelo Chrome do usuário, filtradas para a "última semana", e devolve até 10 linhas (tema, data visível de até 7 dias, link). A pauta você escolhe.
 - Fatos do tema escolhido: agente `pesquisador` (Sonnet) → leia só o `PESQUISA.md`.

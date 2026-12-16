@@ -4,9 +4,9 @@ description: Taste rules for Remotion motion graphics — timing, easing, spring
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
-> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-Ferramentas/ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-Ferramentas/ClaudeMotion/LICENSE`.
+> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-Ferramentas/09-ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-Ferramentas/09-ClaudeMotion/LICENSE`.
 
 
 # Motion design

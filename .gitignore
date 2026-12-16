@@ -1,7 +1,7 @@
 # ===== SEGREDOS (nunca publicar) =====
-00-Sistema/segredos/*
-!00-Sistema/segredos/LEIA.txt
-!00-Sistema/segredos/*.exemplo
+00-Sistema/08-Segredos/*
+!00-Sistema/08-Segredos/LEIA.txt
+!00-Sistema/08-Segredos/*.exemplo
 API.txt
 *.key
 .env
@@ -12,17 +12,17 @@ node_modules/
 .venv/
 __pycache__/
 *.pyc
-00-Sistema/cache/
-01-Ferramentas/Remotion/.cache/
-01-Ferramentas/Remotion/out/
-01-Ferramentas/Remotion/public/
-01-Ferramentas/VozLocal/*
-!01-Ferramentas/VozLocal/*.py
-!01-Ferramentas/VozLocal/texto.txt
-00-Sistema/ferramentas/*.exe
+00-Sistema/07-Cache/
+01-Ferramentas/27-Remotion/.cache/
+01-Ferramentas/27-Remotion/out/
+01-Ferramentas/27-Remotion/public/
+01-Ferramentas/33-VozLocal/*
+!01-Ferramentas/33-VozLocal/*.py
+!01-Ferramentas/33-VozLocal/texto.txt
+00-Sistema/05-Ferramentas/*.exe
 
 # ===== dados pessoais =====
-00-Sistema/assets/voz/minha/
+00-Sistema/03-Assets/11-Voz/minha/
 
 # ===== VÍDEOS e mídia gerada (só frames e descrições sobem) =====
 *.mp4
@@ -56,28 +56,28 @@ desktop.ini
 .tmp-agente/
 
 # referencias de motion baixadas (so leitura; ~49 MB)
-01-Ferramentas/refs-motion/*/
-00-Sistema/assets/modelos/recorte/
+01-Ferramentas/26-Refs-motion/*/
+00-Sistema/03-Assets/06-Modelos/recorte/
 
 # memes: GIFs de terceiros (licenca nao verificada) e derivados ficam so no PC
-00-Sistema/assets/memes/gifs/
-00-Sistema/assets/memes/sprites/
-00-Sistema/assets/memes/_folhas/
-00-Sistema/assets/memes/_inbox/
-00-Sistema/assets/memes/_fora/
+00-Sistema/03-Assets/05-Memes/gifs/
+00-Sistema/03-Assets/05-Memes/sprites/
+00-Sistema/03-Assets/05-Memes/_folhas/
+00-Sistema/03-Assets/05-Memes/_inbox/
+00-Sistema/03-Assets/05-Memes/_fora/
 
 # OpenMontage (AGPL-3.0, clonado; reinstalar pela skill openmontage)
-01-Ferramentas/OpenMontage/
+01-Ferramentas/20-OpenMontage/
 
 # capas geradas pelo Studio a partir das demos Opuscar (derivado)
 02-Referencias/03-Frames/15-Opuscar/demos/*.jpg
 
 # claude-video (Felpborges): mídia pesada das peças de exemplo (~25 MB); rebaixar do repo original se precisar
-01-Ferramentas/ClaudeVideo/estilos/festival-da-lua/projeto/midia/
-01-Ferramentas/ClaudeVideo/estilos/*/projeto/assets/*.wav
+01-Ferramentas/10-ClaudeVideo/estilos/festival-da-lua/projeto/midia/
+01-Ferramentas/10-ClaudeVideo/estilos/*/projeto/assets/*.wav
 
 # pacote para outro PC (empacotar.py recria)
 09-Pacote/
 
 # IdeaToMotion: peças baixadas pelo leva4.py (632 MB, recriadas sozinhas)
-01-Ferramentas/IdeaToMotion/.toolchain/
+01-Ferramentas/15-IdeaToMotion/.toolchain/

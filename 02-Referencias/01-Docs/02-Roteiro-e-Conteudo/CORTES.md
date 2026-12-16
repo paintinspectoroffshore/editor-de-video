@@ -3,7 +3,7 @@
 ## O que o modo faz
 Pega um vídeo longo, entende o conteúdo inteiro e gera um Reel **novo**: roteiro reescrito (fatos fiéis, palavras/ordem/cenas diferentes), narrado pela voz clonada **Well**, com os melhores trechos do vídeo original de fundo, no tema do projeto (legenda, gráficos, números com fonte).
 
-## Fluxo (comandos em `00-Sistema/bin/cortes.py`)
+## Fluxo (comandos em `00-Sistema/01-Bin/cortes.py`)
 1. `cortes.py analisar <url>` (~3–7 min, 0 crédito): baixa só um **proxy 360p** + legenda do YouTube (sem legenda → Whisper small) → `cache/youtube/<id>/TRANSCRICAO.md` (blocos de 20 s, 🔥 pico de energia, ✂ cortes de cena) + `_CENAS.jpg` (60 quadros com o tempo).
 2. Roteirista lê a transcrição 1 vez, dá nota 0–100 aos momentos (rubrica abaixo), cruza os fatos na web e escreve `ROTEIRO.md` + `cortes.json` (aprovação 1).
 3. `cortes.py cortar <slug>` (~10 s por corte, 0 crédito): baixa **só os segundos usados** em 1440p direto do YouTube e grava `assets/stock/ytNN.mp4` 1080×1920 → entram no `fundo.videos` do estilo (Leonida, Impacto, Cronica).

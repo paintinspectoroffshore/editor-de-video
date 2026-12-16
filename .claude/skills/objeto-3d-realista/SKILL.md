@@ -4,13 +4,13 @@ description: Cria QUALQUER objeto 3D realista e muito detalhado em three.js no M
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Objeto 3D realista (Motor3D)
 
-Motor: `01-Ferramentas/Motor3D/` (three.js 0.187). Doc e regras aprendidas: `02-Referencias/01-Docs/01-Estilo-e-Direcao/MOTOR-3D.md`.
+Motor: `01-Ferramentas/19-Motor3D/` (three.js 0.187). Doc e regras aprendidas: `02-Referencias/01-Docs/01-Estilo-e-Direcao/MOTOR-3D.md`.
 Molde completo: `src/pecas/notebook.js` (eletrônico, caixas, instâncias, shader de legenda) e `src/pecas/garrafa.js`
-(revolução, rótulo curvo, tubo, rosca). Folhas de referência: `01-Ferramentas/Motor3D/notebook-4-vistas.jpg`.
+(revolução, rótulo curvo, tubo, rosca). Folhas de referência: `01-Ferramentas/19-Motor3D/notebook-4-vistas.jpg`.
 
 **Ferramentas (use, não reinvente):**
 - `src/estudio.js` → `MAT.*` (materiais), `montarEstudio`, `ambienteEstudio`, `sombraContato`, `granulado/escovado/furos`.
@@ -93,7 +93,7 @@ export default function criar(opcoes = {}) {
 
 ## 5. Conferência (obrigatória antes de animar ou publicar)
 ```bash
-cd 01-Ferramentas/Motor3D
+cd 01-Ferramentas/19-Motor3D
 node render.mjs peca NOME --luz=filme --t=0 --fundo=claro    # 4 vistas → out/pecas/NOME-t0.jpg
 node render.mjs peca NOME --luz=filme --t=1                  # pose aberta, fundo escuro
 ```
@@ -117,7 +117,7 @@ Erro → corrija a causa, registre a regra nova em `02-Referencias/01-Docs/01-Es
 | **Personagem estilizado** (mascote, boneco) | `caixaMacia` (`src/lib/formas.js`)/esferas | olhos com brilho (esfera polida), boca, mãos | sobrancelha, bochecha (emissivo fraco), costura/roupa, sombra de contato |
 
 ## 7. Onde a peça entra no sistema
-- **Visualizador HTML responsivo**: `01-Ferramentas/Motor3D/visualizador.html?peca=NOME` (girar, vistas, pose). Publicar
+- **Visualizador HTML responsivo**: `01-Ferramentas/19-Motor3D/visualizador.html?peca=NOME` (girar, vistas, pose). Publicar
   como artefato: `index.html` + `src/estudio.js` + `src/detalhe.js` + `src/pecas/NOME.js`.
 - **Vídeo 3D** (skill `motion-3d-por-referencia`): no `main.js`, `await carregarPeca('NOME', [l, a, p])`;
   `node render.mjs video --q=rascunho --w=540` → folha → `node render.mjs video`.

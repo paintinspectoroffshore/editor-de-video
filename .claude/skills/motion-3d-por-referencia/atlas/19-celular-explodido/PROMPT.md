@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: objeto aberto em camadas empilhadas sobre palco escuro com anéis de luz, seis chamadas numeradas, remontagem com frase.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-19`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-19`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Vista explodida em camadas, luz de neon", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Um celular de vidro e alumínio flutua sobre um palco escuro com anéis de luz ciano e magenta. Ele se abre em seis camadas empilhadas na vertical (vidro, tela OLED, placa com chip, bateria, módulo de câmeras e carcaça) enquanto tomba para a horizontal, ganha seis chamadas numeradas em PT-BR e se remonta fechando com uma frase.

@@ -140,7 +140,7 @@ Estrutura: **gancho com mistério (0–5 s) → pistas numeradas (PISTA 1/2/3) �
 - Teto de custo: 1.500 partículas em canvas 2D por cena é leve; não usar WebGL.
 
 ## 13. Checklist de conferência (rodar no nosso vídeo antes de mostrar)
-`python -I 00-Sistema/bin/dissecar.py conferir <nosso.mp4> 02-Referencias/02-Catalogo/06-Dark-Neon-Tech/101_dark-particulas-matrix-legenda-fina` e conferir:
+`python -I 00-Sistema/01-Bin/dissecar.py conferir <nosso.mp4> 02-Referencias/02-Catalogo/06-Dark-Neon-Tech/101_dark-particulas-matrix-legenda-fina` e conferir:
 - [ ] cena média 2,4–5,0 s · movimento médio 0,3–0,7 · luz média 10–19 · sat_media ≈ 6 (é ruído do preto: 0 pixel colorido)
 - [ ] legenda: intervalo 0,4–0,75 s, palavra atual em negrito, y ≈ 77 %
 - [ ] 0 cortes duros; toda entrada/saída por partícula, visor ou linha

@@ -1,7 +1,7 @@
 # 10/12/2026: morcego-consciencia. Padrão 01 novo (chega_seta=True). 12 células, fio fino = tema=True.
 # Rode da raiz:  python 04-Projetos/10-12-2026_morcego-consciencia/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 q = Quadro(A, continuo=True, temas=True, fio=4.5, fina=True, chega_seta=True, ponte=.85, calma=1.3, lento=1.6); p = q.p

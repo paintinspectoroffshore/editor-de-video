@@ -1,16 +1,16 @@
 # Estilos 105–114: um motor, dez direções de arte
 
-Composição Remotion `Estilos10` (`01-Ferramentas/Remotion/src/estilos10/`, um arquivo por estilo) + construtor `00-Sistema/bin/estilos10.py`.
+Composição Remotion `Estilos10` (`01-Ferramentas/27-Remotion/src/estilos10/`, um arquivo por estilo) + construtor `00-Sistema/01-Bin/estilos10.py`.
 O mesmo roteiro (falas com o tempo de cada palavra da voz) vira qualquer um dos 10 visuais: trocar de estilo = trocar 1 número no `montar.py`.
 Demos de validação (mesma voz do vídeo "buraco negro", 23,6 s, sem gastar ElevenLabs): `demos/105.mp4` … `demos/114.mp4`.
 
 ## Produção (mesma voz e mesmas fotos do padrão 01)
 ```
-python 00-Sistema/bin/estilos10.py novo <slug> <id>     # 105..114
+python 00-Sistema/01-Bin/estilos10.py novo <slug> <id>     # 105..114
 # ROTEIRO.md (falas "N. texto", igual ao padrão 01) e fotos em assets/fotos (fotos.py / recortar.py)
-python 00-Sistema/bin/padrao01.py voz <slug>
-python 00-Sistema/bin/estilos10.py previa <slug>       # mosaico: 1 quadro no meio de cada fala
-python 00-Sistema/bin/estilos10.py entrega <slug>      # render + checagem + ritmo + Hermes
+python 00-Sistema/01-Bin/padrao01.py voz <slug>
+python 00-Sistema/01-Bin/estilos10.py previa <slug>       # mosaico: 1 quadro no meio de cada fala
+python 00-Sistema/01-Bin/estilos10.py entrega <slug>      # render + checagem + ritmo + Hermes
 ```
 `montar.py`: `s = E10(__file__, "108", tema="Buraco negro")` → `s.fala(n, tipo, **campos)` → `s.salvar()`.
 
@@ -44,4 +44,4 @@ Código: nada copiado. Só regras de design (cores, medidas, movimento) e ideias
 - Fala sem foto fica só com tipografia: escolha foto quando o tema tiver imagem boa (fotos recortadas `.png` funcionam melhor).
 - 1 destaque (2 no máximo) por fala; palavra igual à falada (com pontuação, ex.: `"nada."`).
 - Gancho forte, CTA no fim e humor seguem a FOLHA-DE-ESTILO (o motor não substitui o roteiro).
-- Mudou um estilo? Rode `python 00-Sistema/bin/estilos10.py demo <id>` (mosaico em `demos/_MOSAICO_<id>.jpg`) e `--video` para atualizar o demo do Studio.
+- Mudou um estilo? Rode `python 00-Sistema/01-Bin/estilos10.py demo <id>` (mosaico em `demos/_MOSAICO_<id>.jpg`) e `--video` para atualizar o demo do Studio.

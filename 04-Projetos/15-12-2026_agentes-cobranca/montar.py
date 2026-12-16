@@ -1,6 +1,6 @@
 # O DINHEIRO ESQUECIDO — PADRÃO 01 (quadro + fio que chega e vira seta + câmera contínua).
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

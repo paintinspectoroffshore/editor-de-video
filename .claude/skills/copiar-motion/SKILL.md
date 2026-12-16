@@ -6,11 +6,11 @@ description: ESTILO 115 COPIA MOTION. Copiar um vídeo de MOTION GRAPHICS de ref
 > **Pediu para COPIAR ou deixar igual à referência?** Comece pela skill `refinar-copia` (`Modo: fidelidade`: aqui o mundo da referência É o pedido). Esta skill é o motor vetorial.
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Copiar motion (estilo 115) — referência → vídeo igual
 
-Antes: skill `fluxo-trabalho`. Comando: `python -I 00-Sistema/bin/copiamotion.py` (`--help`). Motor: `01-Ferramentas/CopiaMotion/motor/` (render determinístico, `comum.js`, `kit.js`). DNA e demo: `02-Referencias/02-Catalogo/04-Motion-Graphics/115_copia-motion-diagrama-tecnico/`. Exemplo completo validado: `01-Ferramentas/CopiaMotion/exemplos/ref2/` (A dedo/tecla 70, B artigo 89, C pilha 81, D tema novo).
+Antes: skill `fluxo-trabalho`. Comando: `python -I 00-Sistema/01-Bin/copiamotion.py` (`--help`). Motor: `01-Ferramentas/11-CopiaMotion/motor/` (render determinístico, `comum.js`, `kit.js`). DNA e demo: `02-Referencias/02-Catalogo/04-Motion-Graphics/115_copia-motion-diagrama-tecnico/`. Exemplo completo validado: `01-Ferramentas/11-CopiaMotion/exemplos/ref2/` (A dedo/tecla 70, B artigo 89, C pilha 81, D tema novo).
 **Regra de ouro: medir em números e folhas (1 imagem), nunca assistir; cada correção vem de um conselho do medidor.**
 
 ## 0. Antes (30 s)
@@ -20,7 +20,7 @@ Antes: skill `fluxo-trabalho`. Comando: `python -I 00-Sistema/bin/copiamotion.py
 
 ## 1. Dissecar (≈1–2 min, automático)
 ```
-python -I 00-Sistema/bin/copiamotion.py novo <slug> <url|ref.mp4>
+python -I 00-Sistema/01-Bin/copiamotion.py novo <slug> <url|ref.mp4>
 ```
 Cria `04-Projetos/DD-MM-AAAA_<slug>/` e imprime: formato/fps/duração, cortes secos, **fala com tempo de cada palavra** (Whisper), picos de som grave (<150 Hz = impacto/whoosh) e agudo (>5 kHz = clique/tique), sugestão de fronteiras de cena (corte seco ou pausa da fala). Leia **só** `dissecar/mapa.jpg` (1 quadro/s).
 
@@ -32,7 +32,7 @@ Cria `04-Projetos/DD-MM-AAAA_<slug>/` e imprime: formato/fps/duração, cortes s
 
 ## 3. Escrever a cena
 ```
-python -I 00-Sistema/bin/copiamotion.py cena <slug> A <ini> <dur>
+python -I 00-Sistema/01-Bin/copiamotion.py cena <slug> A <ini> <dur>
 ```
 Gera `A.js` com a legenda já montada (palavras do Whisper, entrando 0,3 s antes) e registra 6 instantes de medida em `cenas.json`.
 - **Mundo em coordenadas fixas + câmera** `CAM = [[t, zoom, x, y], …]` (zoom/travelling contínuos com ease). Meça 2–3 pontos de referência no quadro para achar zoom e posição.
@@ -43,7 +43,7 @@ Gera `A.js` com a legenda já montada (palavras do Whisper, entrando 0,3 s antes
 
 ## 4. Medir → corrigir → medir (o motor do "igual")
 ```
-python -I 00-Sistema/bin/copiamotion.py medir <slug> A
+python -I 00-Sistema/01-Bin/copiamotion.py medir <slug> A
 ```
 Nota por instante = 55% estilo (composição 4×6, cor Lab, textura, nitidez) + 45% estrutura (SSIM). Leia a folha `saida/A_MEDIDA.jpg` (ref | cópia | diferença: vermelho = nosso mais claro, azul = mais escuro) e os conselhos:
 | Conselho | Ação |
@@ -56,12 +56,12 @@ Metas: **interface/diagrama ≥ 80**, ilustração pintada ≥ 70. Pare quando 2
 
 ## 5. Som, render e entrega
 ```
-python -I 00-Sistema/bin/copiamotion.py video <slug> A      # fps da ref.
-python -I 00-Sistema/bin/copiamotion.py som <slug> A        # efeitos nos picos da ref. (ou som.json) + trilha −30 dB, −16 LUFS
-python -I 00-Sistema/bin/copiamotion.py lado <slug> A       # ref | cópia com som da ref. (conferir sincronia)
-python -I 00-Sistema/bin/copiamotion.py juntar <slug>       # todas as cenas → <slug>_final.mp4 e <slug>_lado_final.mp4
+python -I 00-Sistema/01-Bin/copiamotion.py video <slug> A      # fps da ref.
+python -I 00-Sistema/01-Bin/copiamotion.py som <slug> A        # efeitos nos picos da ref. (ou som.json) + trilha −30 dB, −16 LUFS
+python -I 00-Sistema/01-Bin/copiamotion.py lado <slug> A       # ref | cópia com som da ref. (conferir sincronia)
+python -I 00-Sistema/01-Bin/copiamotion.py juntar <slug>       # todas as cenas → <slug>_final.mp4 e <slug>_lado_final.mp4
 ```
-- `som.json` opcional: `{"A": [[0.08, "impacto.mp3", -10], [1.0, "click.wav", -6]]}` (tempo da cena, arquivo de `00-Sistema/assets/sfx`, dB). O efeito é alinhado pelo ataque. Efeito curtinho (tick 30 ms) some na mistura: use `click.wav`.
+- `som.json` opcional: `{"A": [[0.08, "impacto.mp3", -10], [1.0, "click.wav", -6]]}` (tempo da cena, arquivo de `00-Sistema/03-Assets/09-Sfx`, dB). O efeito é alinhado pelo ataque. Efeito curtinho (tick 30 ms) some na mistura: use `click.wav`.
 - **Prévia antes do render**: mande a folha `_MEDIDA.jpg` (ou 4–6 quadros) e espere OK; depois render em segundo plano.
 - Entrega: `SendUserFile` com `_lado_final.mp4` + `_final.mp4` + tabela de notas por cena + o que ficou diferente.
 

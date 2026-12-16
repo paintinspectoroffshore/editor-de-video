@@ -1,10 +1,10 @@
 # Técnicas de motion: índice das referências
 
-Vitrine viva: composição `Vitrine` (Remotion) → frames em `02-Referencias/03-Frames/M01…M19_*.jpg`, folha única `02-Referencias/03-Frames/_VITRINE-MOTION.jpg`. Componentes: `01-Ferramentas/Remotion/src/componentes/motion/` (1 arquivo por técnica, só `useCurrentFrame`, sem dependência nova). Regerar frames: `node motor.mjs previa <props.json com {}> Vitrine <pasta> <frames>` (frames em `VITRINE_FOTOS`, no `Vitrine.tsx`).
+Vitrine viva: composição `Vitrine` (Remotion) → frames em `02-Referencias/03-Frames/M01…M19_*.jpg`, folha única `02-Referencias/03-Frames/_VITRINE-MOTION.jpg`. Componentes: `01-Ferramentas/27-Remotion/src/componentes/motion/` (1 arquivo por técnica, só `useCurrentFrame`, sem dependência nova). Regerar frames: `node motor.mjs previa <props.json com {}> Vitrine <pasta> <frames>` (frames em `VITRINE_FOTOS`, no `Vitrine.tsx`).
 
 **Status:** ✅ já temos · 🟢 implementado agora (componente em `motion/`) · 🟡 viável depois · 🔴 inviável aqui.
 
-## Fontes baixadas (`01-Ferramentas/refs-motion/`, sem .git, sem mídia pesada, ~49 MB, ignorado pelo git)
+## Fontes baixadas (`01-Ferramentas/26-Refs-motion/`, sem .git, sem mídia pesada, ~49 MB, ignorado pelo git)
 | Pasta | Repo | Licença | Observação |
 |---|---|---|---|
 | `p5-brush` | acamposuribe/p5.brush | MIT | pincel/hachura/campos de fluxo (p5). Só ideia, sem p5 como dependência |

@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: gráfico fotografado como joia: cada item é um bloco com rótulo em relevo e o valor é uma pilha que assenta enquanto o número conta; foco quente na penumbra, piso que reflete.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-04`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-04`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "gráfico que vira objeto", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: toda geometria e toda textura são geradas no próprio código.

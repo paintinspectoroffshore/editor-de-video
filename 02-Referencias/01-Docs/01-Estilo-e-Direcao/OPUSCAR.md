@@ -1,6 +1,6 @@
 # OPUSCAR: 99 estilos de filme em código (guia de uso)
 
-Fonte: **Lemo-Opuscar by Lemomo (LemoLab)**, imagens CC BY 4.0, textos STYLE.md CC BY-NC 4.0 (guia local em `01-Ferramentas/refs-motion/lemo-opuscar/styles/<slug>/STYLE.md`, não republicar). Filmes feitos com o método são nossos. Skill: **`opuscar`**. Técnicas soltas de motion: `TECNICAS-MOTION.md`.
+Fonte: **Lemo-Opuscar by Lemomo (LemoLab)**, imagens CC BY 4.0, textos STYLE.md CC BY-NC 4.0 (guia local em `01-Ferramentas/26-Refs-motion/lemo-opuscar/styles/<slug>/STYLE.md`, não republicar). Filmes feitos com o método são nossos. Skill: **`opuscar`**. Técnicas soltas de motion: `TECNICAS-MOTION.md`.
 
 Pôsteres (720 px): `02-Referencias/03-Frames/15-Opuscar/<NN>_<slug>.jpg`. Visão geral: `_OPUSCAR-99.jpg`; por categoria: `_CONTATO_<categoria>.jpg`. Atribuição: `FONTES.md`.
 

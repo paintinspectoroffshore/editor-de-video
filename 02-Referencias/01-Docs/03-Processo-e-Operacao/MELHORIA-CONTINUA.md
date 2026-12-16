@@ -1,6 +1,6 @@
 # Melhoria contínua: registro das auditorias
 
-Como usar: skill `melhoria-continua` (rodar no fim de cada vídeo). Medição: `python 00-Sistema/bin/auditar.py`.
+Como usar: skill `melhoria-continua` (rodar no fim de cada vídeo). Medição: `python 00-Sistema/01-Bin/auditar.py`.
 Este arquivo guarda **o que aprendemos**, e não o log bruto. Cada achado vira código ou regra numa skill; aqui fica só o registro e o status.
 
 ## Regras de ouro (vindas das auditorias; valem para todo vídeo)
@@ -77,7 +77,7 @@ Este arquivo guarda **o que aprendemos**, e não o log bruto. Cada achado vira c
 
 
 
-**2. Estilo novo `Traco`.** Criado a partir da ref. (fundo branco, traço preto). Prévia de ~2,6 min. Status: ✅ código em `01-Ferramentas/Remotion/src/traco/`.
+**2. Estilo novo `Traco`.** Criado a partir da ref. (fundo branco, traço preto). Prévia de ~2,6 min. Status: ✅ código em `01-Ferramentas/27-Remotion/src/traco/`.
 
 ## Vídeo 16 (18/11/2026, fábrica de Reels) — 1º com `montar`
 - Fluxo: analista (DNA ref. 79) → designer (serifa, `negativo`, `terreno`) → **sessão principal rodou montar/rapido/entrega direto (sem produtor)** → 49 s, CHECAGEM OK, ~500 créditos.
@@ -93,7 +93,7 @@ Este arquivo guarda **o que aprendemos**, e não o log bruto. Cada achado vira c
 - Forja deixa alguns quadros quase vazios no _FINAL (bloco ainda desenhando). Se o usuário reclamar de tela vazia: adiantar âncoras ou reduzir antecedência da forja. | 🟡 observar
 
 ## Vídeo 18 (18/11/2026, Paint Inspector Pro) — gravação do celular via adb
-- `adb` do PC: `C:\Program Files (x86)\Iriun Webcam\adb.exe` (celular Samsung, depuração USB). Script modelo: `00-Sistema/bin/gravar_celular.sh` (confere o app em foco antes de cada toque, pausa se entrar ligação, NUNCA usa "voltar", volta ao topo pela aba Início).
+- `adb` do PC: `C:\Program Files (x86)\Iriun Webcam\adb.exe` (celular Samsung, depuração USB). Script modelo: `00-Sistema/01-Bin/gravar_celular.sh` (confere o app em foco antes de cada toque, pausa se entrar ligação, NUNCA usa "voltar", volta ao topo pela aba Início).
 - 1ª tentativa errada: o "voltar" saiu do app e os toques caíram no Telefone (risco de ligação/contato). Regra: nunca "voltar" no app; checar `mCurrentFocus` antes de cada toque. | ✅ regra + código
 - Git Bash: `MSYS_NO_PATHCONV=1` para `/sdcard`; destino do `adb pull` em caminho Windows (`E:/...`); PNG/MP4 binário nunca por redirecionamento do PowerShell. | ✅
 - Flutter não expõe árvore de acessibilidade (uiautomator vazio): navegar por coordenadas (1440×3120) lidas de screenshots reduzidos. | ✅ nota
@@ -112,7 +112,7 @@ Este arquivo guarda **o que aprendemos**, e não o log bruto. Cada achado vira c
 ## 29/11/2026 · empresa-briefing (estilo Quadro, opuscar 87) · aprovado
 - Comando gigante no Bash (heredoc com .tsx inteiro) quebrou e nada foi gravado: arquivo grande sempre pelo Write.
 - Textos cortados na borda e sobrepostos só apareceram no mosaico (3 rodadas de prévia). Na célula de 1060 px, letra de marcador ocupa ~0,55 × tamanho por caractere: calcular antes.
-- Recorte: modelo isnet local em `00-Sistema/assets/modelos/recorte/`; fotos do Wikimedia Commons pedem crédito (`creditos-fotos.json`). Baixar só o que foi combinado com o usuário.
+- Recorte: modelo isnet local em `00-Sistema/03-Assets/06-Modelos/recorte/`; fotos do Wikimedia Commons pedem crédito (`creditos-fotos.json`). Baixar só o que foi combinado com o usuário.
 - Render 68 s de vídeo: ~5 min com 4 abas.
 
 ## 29/11/2026 · simulacao (padrão 01)
@@ -150,7 +150,7 @@ Imagem conferida: diferença média de 1,5 a 2,0 níveis em 255 entre os dois de
 **Tempo do vídeo 31 (102 min):** ~40 min ensaiando e gravando o jogo, 15 min de render com menos de 1 GB de RAM livre. Regras: `Jogo.ensaio` antes de gravar; fechar Chrome/ChatGPT no render; erro de comando longo em heredoc custou 1 rodada (use Write).
 **Tokens do vídeo 31:** 15,4 M lidos do cache, contexto médio 281 mil por chamada, ~US$ 11,40 (referência de API). Causa: código do jogo lido na sessão principal e uma sessão só para tudo. Regra 9 do fluxo-trabalho criada.
 **Não adotado (sem ganho medido ou sem teste):** GPU no encode, mais abas, trocar de motor. Sugestão ao usuário: desligar neste projeto os conectores que o vídeo não usa (Figma, Bigdata, mercado financeiro, Google Drive); a lista deles entra em toda sessão. Ganho não medido.
-**Removido:** VozLocal `.venv` e `modelos` (apagados, reinstalação em `01-Ferramentas/VozLocal/LEIA.md`); para a Lixeira: `_probe.mjs`, mp3 de teste, 2 PNG e 1 txt soltos, `PESQUISA-SKILLS-2026-11-16.md`, 7 memórias vencidas. `08-Memoria-Claude` sincronizada com a memória atual.
+**Removido:** VozLocal `.venv` e `modelos` (apagados, reinstalação em `01-Ferramentas/33-VozLocal/LEIA.md`); para a Lixeira: `_probe.mjs`, mp3 de teste, 2 PNG e 1 txt soltos, `PESQUISA-SKILLS-2026-11-16.md`, 7 memórias vencidas. `08-Memoria-Claude` sincronizada com a memória atual.
 **Fontes:** remotion.dev/docs/performance, /docs/video-vs-offthreadvideo, /docs/hardware-acceleration.
 **Regressão pega na conferência:** com `@remotion/media` os cards saíram com faixas pretas (o `objectFit` do estilo é ignorado). Corrigido com recorte manual (`ar`, `py`) no item `clipe`. Regra: trocou decodificador ou motor, olhe o mosaico inteiro antes de adotar. Prévia de 35 quadros: 46 s para 20 s.
 **Tamanho:** 10,60 GB e 114.445 arquivos → 5,91 GB e 56.515 arquivos (5,45 GB reais no disco, por causa dos links).
@@ -161,13 +161,13 @@ Imagem conferida: diferença média de 1,5 a 2,0 níveis em 255 entre os dois de
 - **Skills novas:** `ig-carousel-planner`, `ig-caption-writer`, `ig-hashtag-strategist`, `ig-hook-extractor` (MIT) e `ad-creative` (MIT, sem evals/assets). Cada `SKILL.md` ganhou nota "Neste projeto" (pt-BR, sem Publora, publicação só por `enviar.py`). Custo fixo: 5 descrições por sessão; corpo só carrega quando usado.
 - **Código:** `produzir.py checar` agora faz loudness e `freezedetect` na mesma passada (+0 s; 3,4 s no vídeo 30) e imprime `AVISO TELA PARADA`. Item `conversa` no padrão 01 (`q.conversa`, testado em 3 quadros sobre o vídeo 30; `tsc` limpo).
 - **Regra:** gancho em 3 colunas (tela · fala · título) escrito direto na skill `quadro`, para não ler o `hook-system.md` (10 kB) a cada vídeo.
-- **Refs só leitura** em `01-Ferramentas/refs-motion/` (10 repos, ~44 MB sem mídia). AGPL (OpenMontage, guizang, pireel) ficou de fora: só estudo pelo README.
+- **Refs só leitura** em `01-Ferramentas/26-Refs-motion/` (10 repos, ~44 MB sem mídia). AGPL (OpenMontage, guizang, pireel) ficou de fora: só estudo pelo README.
 
 ## 01/12/2026 · 5 Reels de apps do GitHub (Home Assistant, Frigate, Actual ×2, Jellyfin)
 - Lote de 5 numa sessão: vozes em fila no fundo, 1 montar.py modelo reaproveitado, prévia de 7 s cada. Todos 32–36 s, CHECAGEM OK.
 - **Render "source image cannot be decoded"**: 1º caso = troquei o meme no montar.py e rodei `entrega` sem `previa` (props velhas). Regra: mudou montar.py → `previa` antes de `entrega`. 2º caso = falha aleatória de imagem com 6 abas; `MOTOR_CONC=3` resolveu.
 - Largura real: carimbo ≈ 0,8 × tam por letra; etiqueta ≈ 0,68 × tam. Impresso com `leg` cresce para cima: imagem grande começa em y ≥ −150.
-- Dono pediu menos `q.conversa` (repetitivo). Novo `00-Sistema/bin/celular.py` (notificação, comentários, chat) com `q.foto`, 2 versões na mesma posição.
+- Dono pediu menos `q.conversa` (repetitivo). Novo `00-Sistema/01-Bin/celular.py` (notificação, comentários, chat) com `q.foto`, 2 versões na mesma posição.
 - `capturar.mjs` agora abre em pt-BR (Accept-Language + navigator.language): demo do Home Assistant saiu em português.
 
 ## 01/12/2026 · modelos por etapa (economia sem perder qualidade)
@@ -231,7 +231,7 @@ Tempos: leitura do carrossel 3 min (12 slides baixados + 3 folhas) · pesquisa S
 - ✅ Colinha de props dos itens + receita "recriar Reel de referência" (PyAV quebra com .mp4: transcrever o .wav): `02-Referencias/01-Docs/01-Estilo-e-Direcao/QUADRO-COLINHA.md`.
 - ✅ Arquivados (sem uso, nada importa): `aprovar.py`, `rosto.py`, `parallax.py`, `celular.py`, `opengym_demo.mjs` → `00-Sistema/_arquivo/`.
 - ✅ Duplicatas: o inventário apontou 444 MB, mas eram hardlinks já feitos pelo `limpeza.py` (mesmo arquivo contado 2×); só 4 MB reais, ligados.
-- 🟡 Não apagar: `00-Sistema/cache/eleven` (153 MB = vozes pagas), cache webpack do Remotion (362 MB, acelera o bundle), `depthflow-venv` (818 MB, usado pelo ParallaxProfundo).
+- 🟡 Não apagar: `00-Sistema/07-Cache/02-Eleven` (153 MB = vozes pagas), cache webpack do Remotion (362 MB, acelera o bundle), `depthflow-venv` (818 MB, usado pelo ParallaxProfundo).
 - 🟡 Pendente (pasta `.claude`, sessão principal): skill `quadro` linha "Fio contínuo… PADRÃO ATUAL; use sempre" contradiz o padrão 01; `fabrica` diz que o 01 não usa agentes; `fluxo-trabalho` (Sonnet padrão) × CLAUDE.md (Opus orquestra); `reel` duração 45–85 × 45–90.
 - 🟡 Subutilizados: 23 de 24 componentes `motion/` sem uso (MarcaTexto, ContagemRolante, BarrasCrescem dariam dado animado); `stock.py` (B-roll real, regra "vídeo quando possível") em só 2 projetos.
 
@@ -258,7 +258,7 @@ Custo: ~US$ 7,25, 70 min, 2 renders, 6 prévias, voz com 11 falas a mais. Causas
 - ✅ Regra: antes do render completo, folha lado a lado REFERÊNCIA × NOSSO (`04-Projetos/<slug>/COMPARACAO-ref-x-nosso.jpg`) com o ok do dono. Render de 31 s ≈ 18 min na Intel HD 630.
 
 ## 11/12/2026 · "sistema lento": 7 correções medidas (antes × depois)
-- ✅ **`padrao01.py` e irmãos quebravam com `python -I`** (ModuleNotFoundError produzir): 13 scripts de `00-Sistema/bin/` agora põem a própria pasta no `sys.path`. Antes: erro em 0,2 s; depois: roda.
+- ✅ **`padrao01.py` e irmãos quebravam com `python -I`** (ModuleNotFoundError produzir): 13 scripts de `00-Sistema/01-Bin/` agora põem a própria pasta no `sys.path`. Antes: erro em 0,2 s; depois: roda.
 - ✅ **`dissecar.py conferir` 164 s → 71 s → 0,7 s:** modo `rapido` (só números: sem cenas.jpg, transições, texturas, gráfico, sem gravar na BIBLIOTECA), usa só o `cenas.json` da referência e guarda o resultado do nosso vídeo em `.tmp-agente/conferir/<hash>.json` (mesmo arquivo = instantâneo). `medir_paralelo` divide em processos (resultado idêntico ao serial, conferido: medir 75 s → 36 s com outro render rodando ao lado).
 - ✅ **`catalogar.py baixar` falhava no Pinterest** ("Requested format is not available"): escada de formatos `best[ext=mp4]/best` → `bv*+ba/b` → `bv*[ext=mp4]+ba[ext=m4a]/b`, `--merge-output-format mp4`, timeout de socket 20 s. yt-dlp atualizado 2026.08.19 → 2026.12.06. YouTube de teste: 6 s ok; Pinterest real não testado (sem link).
 - ✅ **Fotógrafo 20+ min:** `fotos.py baixar` em paralelo (4 fios), timeout 15 s (era 40), cai na miniatura se o original travar, JPG ≤ 1100 px (era 1600), grava `creditos.json` a cada foto. 2 fotos: 1,6 s. `.claude/agents/fotografo.md`: prazo duro 5 min, só `fotos.py` + `recortar.py` (PNG ≤ 1100 px), troca de fonte na hora, proibido curl/PNG cru.
@@ -271,7 +271,7 @@ Custo: ~US$ 7,25, 70 min, 2 renders, 6 prévias, voz com 11 falas a mais. Causas
 - ✅ **Prévia do mesmo vídeo: 41 s → 25 s.** `Config.setRspack(true)` também no Remotion, ClaudeMotion e AnimationStyles (quadro de teste 130 s → 33 s).
 - ✅ **tsc: 37,6 s → 8 s** (`--incremental` direto pelo node, sem npx) e agora roda **em paralelo** com a prévia (sai do caminho).
 - ✅ **`padrao01.py aquecer`**: a voz dispara bundle + tsc em segundo plano; a prévia já acha tudo pronto. Não espera se houver render na fila.
-- ✅ **`velocidade.py`**: toda etapa do `padrao01.py` e todo render do `github_motion.py` gravam o tempo em `00-Sistema/cache/tempos.csv`; o resumo mostra média, melhor e pior por etapa. Regra: "está lento" = rodar `velocidade.py` antes de mexer.
+- ✅ **`velocidade.py`**: toda etapa do `padrao01.py` e todo render do `github_motion.py` gravam o tempo em `00-Sistema/07-Cache/tempos.csv`; o resumo mostra média, melhor e pior por etapa. Regra: "está lento" = rodar `velocidade.py` antes de mexer.
 - ✅ AnimationStyles: `node_modules` compartilhado por junção em cada vídeo (sem `npm install` por projeto); `render.mjs` com aspas no binário (pasta com espaço quebrava no Windows).
 - 🟡 Não medido limpo: a máquina estava a 98% de CPU por outras sessões (render de outro projeto + tsc de outro projeto). Números acima são comparações na mesma carga; em máquina livre tudo cai mais.
 - 🔸 Próximo: render do vídeo em si (captura de quadros) continua ~4 min/60 s; o ganho grande ali é não renderizar 2× (render antecipado já é regra).

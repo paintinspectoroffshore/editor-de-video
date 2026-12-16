@@ -7,7 +7,7 @@ metadata: {"openclaw": {"requires": {"env": ["ELEVENLABS_API_KEY"]}, "primaryEnv
 ---
 
 <!-- Origem: github.com/elevenlabs/skills (text-to-speech, MIT). Copiado em 14/11/2026. -->
-> **Neste projeto:** o `produzir.py` já chama a API por `00-Sistema/bin/eleven.py`. Campos no `roteiro.json` → `voz`: `modelo` (`eleven_v4` = melhor pt-BR), `idioma` (`"pt"` = `language_code`, força pronúncia e números em português), `ajustes` (no v4 só `stability`/`similarity_boost`; velocidade = `tempo` local). Áudio repetido sai do cache, sem crédito. Validado em 14/11/2026: v4+pt leu certo GTA, PS5, "1,5 bilhão", "Comenta aí", "Vice City" (o multilingual_v2 errava).
+> **Neste projeto:** o `produzir.py` já chama a API por `00-Sistema/01-Bin/eleven.py`. Campos no `roteiro.json` → `voz`: `modelo` (`eleven_v4` = melhor pt-BR), `idioma` (`"pt"` = `language_code`, força pronúncia e números em português), `ajustes` (no v4 só `stability`/`similarity_boost`; velocidade = `tempo` local). Áudio repetido sai do cache, sem crédito. Validado em 14/11/2026: v4+pt leu certo GTA, PS5, "1,5 bilhão", "Comenta aí", "Vice City" (o multilingual_v2 errava).
 
 
 # ElevenLabs Text-to-Speech

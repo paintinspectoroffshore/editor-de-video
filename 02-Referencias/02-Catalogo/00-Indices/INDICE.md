@@ -3,7 +3,7 @@
 **Uma referência = uma pasta** `NN_nome-do-estilo/` com `REF.md`, `frame.jpg`, `quadros.jpg` e, quando houver, `DNA.md`, `transcricao.txt`, `video.mp4`. **Sem nome de perfil em lugar nenhum**: cada estilo tem um **nome registrado** (coluna 2). Para pedir, achar ou criar: use o número ou o nome (`ls 02-Referencias/02-Catalogo | grep <nome>`).
 **Ver rápido:** pasta `02-Referencias/03-Frames/` = 1 imagem por estilo, arquivo `NN_nome.jpg`.
 Escolher estilo: abra as folhas `_FOLHA-DE-CONTATO-1..4.jpg` (1: 01–20 · 2: 21–50 · 3: 51–59 · 4: 60–78) e diga os números.
-Nova referência: `python -I 00-Sistema/bin/catalogar.py nova <NN|auto> <nome-do-estilo> <tipo> <link> [arquivos...]` (cria pasta, frame, linha aqui e a imagem em `02-Referencias/03-Frames`).
+Nova referência: `python -I 00-Sistema/01-Bin/catalogar.py nova <NN|auto> <nome-do-estilo> <tipo> <link> [arquivos...]` (cria pasta, frame, linha aqui e a imagem em `02-Referencias/03-Frames`).
 
 **Tipos:** `visual` = catálogo de estilo · `base do DNA` = os 11 vídeos que formaram a FOLHA-DE-ESTILO (`ref01..ref11`, guardam o MP4) · `viral` = Reel colhido no garimpo para estudar roteiro/gancho (transcrição + quadros).
 **Estudo, não cópia:** pegue a gramática; nunca arte, texto, personagem ou trecho de vídeo.

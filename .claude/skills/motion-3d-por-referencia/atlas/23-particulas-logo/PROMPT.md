@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: dezenas de milhares de pontos de luz que entram em espiral e formam uma figura, com onda de choque.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-23`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-23`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Partículas na GPU em brilho aditivo", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Setenta mil pontos de luz flutuam no escuro, entram em espiral e formam o logo "X-GO" em degradê ciano, violeta e rosa. Uma onda de choque atravessa o logo, a câmera se aproxima e uma frase aparece embaixo.

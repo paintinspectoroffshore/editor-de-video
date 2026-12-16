@@ -4,7 +4,7 @@ h1{position:absolute;top:150px;width:100%;margin:0;text-align:center;color:#fff;
 p{position:absolute;top:360px;width:100%;margin:0;text-align:center;color:#8d97b5;font-size:28px}
 .leg{position:absolute;bottom:190px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#151b2b;font-weight:700;font-size:44px;padding:22px 38px;border-radius:20px}</style>
 <h1>Essa loja vendia bem.<br>E <b>ia fechar</b>.</h1><p>história fictícia</p><div class="leg">Até um agente entrar na equipe.</div>
-<script type="importmap">{"imports":{"three":"/01-Ferramentas/Motor3D/node_modules/three/build/three.module.js","three/addons/":"/01-Ferramentas/Motor3D/node_modules/three/examples/jsm/"}}</script>
+<script type="importmap">{"imports":{"three":"/01-Ferramentas/19-Motor3D/node_modules/three/build/three.module.js","three/addons/":"/01-Ferramentas/19-Motor3D/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
 import * as T from 'three';import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(1080,1920);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.ACESFilmicToneMapping;document.body.prepend(r.domElement);

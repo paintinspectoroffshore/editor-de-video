@@ -4,7 +4,7 @@ description: Estilo 01B MEMES. Pega o ÁUDIO ORIGINAL de um Reel/vídeo de humor
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # 01B MEMES (roda no Sonnet, poucos tokens)
 
@@ -16,7 +16,7 @@ Modelos aprovados: `06-Videos-Prontos/*-turbo-24h.mp4` e `*-semana-periculosa.mp
 - Cada frase falada ganha imagem, meme, desenho ou texto. Muito humor, imagens e memes bons.
 - A voz é de terceiros: **Hermes e publicação só com OK do dono**.
 
-## Passos (em `00-Sistema/bin/`)
+## Passos (em `00-Sistema/01-Bin/`)
 1. `python memes01b.py novo <slug> "<url>"` → cria a pasta, transcreve, imprime as cenas. Guarde o caminho impresso.
 2. Fotos: 1 agente `fotografo` (Sonnet) com o pedido abaixo. Enquanto ele busca, preencha o `cenas.json`.
 3. No `cenas.json`, corrija palavras erradas do Whisper dentro de `fala` **sem mexer nos números** (`tempo:palavra`).

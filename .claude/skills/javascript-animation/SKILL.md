@@ -5,12 +5,12 @@ version: 0.4.1
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 > **Adaptação X-GO (15/12/2026), vale acima do texto original.** Origem: iart-ai/motion-skills `eaa7341` (MIT).
 > - Vídeo sem estilo dito continua sendo o PADRÃO 01 (`quadro`). Regras da casa valem aqui: tela toda em PT-BR, todo número com fonte, voz Well, gancho sem pedido, CTA fixo, aprovações de roteiro e prévia, entrega por `enviar.py reel <slug>`.
 > - Reel = 1080×1920 (o original assume 1920×1080). Trabalhe em `04-Projetos/<DD-MM-AAAA_slug>/`, nunca na pasta da skill. Números em formato `pt-BR`.
-> - Não rode `npm i playwright-core`: o script já usa o de `01-Ferramentas/CarrosselVivo` e o Chrome instalado.
+> - Não rode `npm i playwright-core`: o script já usa o de `01-Ferramentas/06-CarrosselVivo` e o Chrome instalado.
 > - A skill `soundtrack` citada não vem no repositório: trilha por `window.SCORE` na própria página ou pela nossa biblioteca (`02-Referencias/01-Docs/02-Roteiro-e-Conteudo/TRILHA.md`). `sync-check.mjs` não existe aqui.
 
 

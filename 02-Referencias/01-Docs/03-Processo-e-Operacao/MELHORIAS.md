@@ -32,7 +32,7 @@ Regra da casa: cada item tem 2+ fontes. Itens marcados **(verificar)** têm só 
 | 13 | Fonte | Adicionar **Space Grotesk** (títulos de dado) e **Bricolage Grotesque** (expressiva); manter Archivo Black e Inter. Todas OFL (grátis, comercial). Testar legibilidade a 1080×1920 no celular | Mais variedade sem estilo novo | baixo | 0 | [blitzcut](https://blitzcutai.com/blog/best-fonts-for-video-editing-2026), [blendnow](https://www.blendnow.com/blog/best-fonts-for-advertising-in-2026) | TESTAR |
 | 14 | SFX | Ampliar de 5 para ~25 sons (whoosh curto/longo, riser, hit, glitch, digitação, notificação, swipe). Fontes: Pixabay Sound Effects, Mixkit SFX (mesma licença do vídeo que já usamos) | Ritmo e "polimento" | baixo | 0 | [Pixabay FAQ](https://pixabay.com/service/faq/), [toolradar](https://toolradar.com/guides/best-free-music-and-sound-effects-for-commercial-use) | FAZER JÁ (junto com #3) |
 | 15 | Lote | Gerar roteiros de 3–4 Reels de uma vez (1 sessão de roteirista), voz em um só lote, render noturno agendado (`produzir.py entrega` em fila) | Menos recarga de contexto, render sem esperar | médio | 0 | [Composio](https://composio.dev/blog/ways-to-cut-token-consumption-in-claude-code), [Remotion perf](https://www.remotion.dev/docs/performance) | TESTAR |
-| 16 | Cache de voz | Guardar o mp3 por hash do texto em `00-Sistema/cache/voz/`; só gera voz de novo se o texto mudou. Ataca direto o "produtor gasta 2 gerações" | -1 geração por Reel (≈ -30–50% de crédito) | baixo | 0 | (prática interna; docs do endpoint de timestamps acima) | FAZER JÁ |
+| 16 | Cache de voz | Guardar o mp3 por hash do texto em `00-Sistema/07-Cache/voz/`; só gera voz de novo se o texto mudou. Ataca direto o "produtor gasta 2 gerações" | -1 geração por Reel (≈ -30–50% de crédito) | baixo | 0 | (prática interna; docs do endpoint de timestamps acima) | FAZER JÁ |
 | 17 | Skills | `remotion-dev/skills` (já instalada). Referência extra: regras de captions/3D/transições do `everything-claude-code` e `davila7/claude-code-templates`; ler, não instalar (28k estrelas em diretório de terceiros, não verificado no GitHub) | Ideias de componentes | baixo | 0 | [skills.sh davila7](https://skills.sh/davila7/claude-code-templates/remotion), [openskillindex ECC](https://openskillindex.com/skills/affaan-m-everything-claude-code-remotion-video-creation) | DEPOIS |
 | 18 | Render | Remotion Lambda/Cloud Run: não suportam aceleração por hardware e cobram uso; nosso Reel (2,5 min/90 s) já é aceitável | Quase nenhum | alto | pago | [Remotion hardware acceleration](https://www.remotion.dev/docs/hardware-acceleration), [Remotion performance](https://www.remotion.dev/docs/performance) | NÃO |
 
@@ -40,19 +40,19 @@ Regra da casa: cada item tem 2+ fontes. Itens marcados **(verificar)** têm só 
 
 ### 1. Conferir licença e assinar ElevenLabs Starter (ou trocar de voz)
 1. Abrir elevenlabs.io, página de preços e termos de uso (Terms of Service, seção de "commercial use"). Confirmar se o plano grátis permite uso comercial.
-2. Se não permite: assinar Starter (~US$ 6/mês) na conta; a chave em `00-Sistema/segredos/` continua a mesma. Conferir com `python 00-Sistema/bin/eleven.py saldo` (deve mostrar ~30.000).
+2. Se não permite: assinar Starter (~US$ 6/mês) na conta; a chave em `00-Sistema/08-Segredos/` continua a mesma. Conferir com `python 00-Sistema/01-Bin/eleven.py saldo` (deve mostrar ~30.000).
 3. Se o usuário não quiser pagar: usar Azure F0 (#6) como voz oficial e deixar ElevenLabs para testes.
 4. Registrar a decisão em `02-Referencias/01-Docs/03-Processo-e-Operacao/AUTOMACAO.md` §2.
 
 ### 2. Tempo por palavra direto da voz (sem Whisper) + cache por hash (#2 e #16)
-- Arquivo: `00-Sistema/bin/eleven.py` (geração) e a etapa de legendas de `produzir.py rapido`.
+- Arquivo: `00-Sistema/01-Bin/eleven.py` (geração) e a etapa de legendas de `produzir.py rapido`.
 - Trocar a chamada `POST /v1/text-to-speech/{voice_id}` por `POST /v1/text-to-speech/{voice_id}/with-timestamps` (mesmo corpo, `model_id` igual). A resposta traz áudio em base64 e o campo `alignment` / `normalized_alignment` (caracteres + início/fim). Montar palavras agrupando caracteres entre espaços e gravar no mesmo formato que o faster-whisper já gera hoje, para o resto do pipeline não mudar.
-- Cache: `chave = sha1(texto + voice_id + model_id + settings)`; salvar `00-Sistema/cache/voz/<chave>.mp3` e `.json`. Se existir, pular a API.
+- Cache: `chave = sha1(texto + voice_id + model_id + settings)`; salvar `00-Sistema/07-Cache/voz/<chave>.mp3` e `.json`. Se existir, pular a API.
 - Fallback: se não vier `alignment`, cair no faster-whisper atual.
 - Verificar o nome exato dos campos na [doc oficial](https://elevenlabs.io/docs/api-reference/streaming-with-timestamps) antes de codar.
 
 ### 3. Trilha + ducking + SFX novos (#3 e #14)
-1. Baixar à mão (o usuário, no navegador; eu não baixo sem permissão) 10–15 faixas de [Pixabay Music](https://pixabay.com/music/) filtrando "tech", "corporate", "ambient", 70–110 BPM, sem vocal. Salvar em `00-Sistema/assets/musica/<mood>_<nome>.mp3` e anotar licença e URL em `00-Sistema/assets/musica/LICENCAS.md`. A FAQ do Pixabay diz uso comercial sem atribuição, mas fontes de terceiros divergem; guardar print da página da faixa.
+1. Baixar à mão (o usuário, no navegador; eu não baixo sem permissão) 10–15 faixas de [Pixabay Music](https://pixabay.com/music/) filtrando "tech", "corporate", "ambient", 70–110 BPM, sem vocal. Salvar em `00-Sistema/03-Assets/07-Musica/<mood>_<nome>.mp3` e anotar licença e URL em `00-Sistema/03-Assets/07-Musica/LICENCAS.md`. A FAQ do Pixabay diz uso comercial sem atribuição, mas fontes de terceiros divergem; guardar print da página da faixa.
 2. Mixagem no `finalizar` do `produzir.py` (voz em `voz.wav`, música em `musica.mp3`):
 ```
 ffmpeg -i video.mp4 -i voz.wav -stream_loop -1 -i musica.mp3 -filter_complex \
@@ -61,16 +61,16 @@ ffmpeg -i video.mp4 -i voz.wav -stream_loop -1 -i musica.mp3 -filter_complex \
 ```
    Valores iniciais vêm do [ffmpeg-cookbook](https://ffmpeg-cookbook.pages.dev/en/articles/audio-ducking/); ajustar `ratio` (4–8) e `release` (300–500 ms) de ouvido. Ordem: ducking, mix, depois loudnorm. Se a trilha ficar alta, baixar `volume` para 0.25.
 3. Sugestão de teste A/B: Reel com e sem trilha, medir retenção no `insta.py desempenho`.
-4. SFX: baixar ~20 sons curtos (Pixabay Sound Effects / Mixkit) para `00-Sistema/assets/sfx/`, nomeados por função (`whoosh_curto`, `riser`, `hit`, `glitch`...). Atualizar a lista que o estilo usa.
+4. SFX: baixar ~20 sons curtos (Pixabay Sound Effects / Mixkit) para `00-Sistema/03-Assets/09-Sfx/`, nomeados por função (`whoosh_curto`, `riser`, `hit`, `glitch`...). Atualizar a lista que o estilo usa.
 
 ### 4. Afinar o render (#4)
-1. `cd 01-Ferramentas/Remotion` e rodar `npx remotion benchmark` com concurrency 4, 6 e 8 sobre uma composição de 30 s. Anotar o menor tempo.
+1. `cd 01-Ferramentas/27-Remotion` e rodar `npx remotion benchmark` com concurrency 4, 6 e 8 sobre uma composição de 30 s. Anotar o menor tempo.
 2. Testar `--hardware-acceleration if-possible` no render (NVENC). Se a GTX 750 não suportar, o Remotion volta para software; se suportar, comparar qualidade (usa bitrate, não crf) e tamanho no `_FINAL.jpg`.
 3. Gravar o melhor valor no `motor.mjs` (opção `concurrency`) e registrar em `AUTOMACAO.md` §5. Cuidado: concurrency alto demais faz o Chrome estrangular ([docs](https://www.remotion.dev/docs/performance)).
 
 ### 5. Tokens: medir e enxugar (#5)
 1. Rodar `/usage` e `/context` numa sessão típica de Reel para ver o que pesa (CLAUDE.md, skills, leituras).
-2. CLAUDE.md: manter só o que o modelo não deduz do código; tabelas de comandos longas podem ir para `00-Sistema/bin/LEIA.md` (lido só quando preciso). Meta: cortar ~30% do tamanho.
+2. CLAUDE.md: manter só o que o modelo não deduz do código; tabelas de comandos longas podem ir para `00-Sistema/01-Bin/LEIA.md` (lido só quando preciso). Meta: cortar ~30% do tamanho.
 3. Delegar o mecânico a subagentes baratos (`zelador`, `garimpeiro`, `produtor`) e deixar Opus só para `roteirista` e `designer` (já é o plano).
 4. Reaproveitar contexto: um único `produtor` por lote de Reels em vez de um por vídeo.
 

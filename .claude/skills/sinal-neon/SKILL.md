@@ -7,8 +7,8 @@ description: ESTILO 116 SINAL NEON. Reel 9:16 de mini documentário científico,
 
 # Sinal Neon (116): do tema ao MP4
 
-Antes: skills `fluxo-trabalho` e `direcao-de-arte`. Identidade (lei): `01-Ferramentas/SinalNeon/identidade/DNA_VISUAL.md`. API: `01-Ferramentas/SinalNeon/LEIA.md`. Se a pasta ainda se chamar `FERRAMENTAS/`, é a mesma coisa (o script acha as duas).
-Comando: `python 00-Sistema/bin/sinal116.py`. **Não mexa em `identidade/` nem em `src/` para resolver um vídeo**; conteúdo mora só na pasta do projeto.
+Antes: skills `fluxo-trabalho` e `direcao-de-arte`. Identidade (lei): `01-Ferramentas/29-SinalNeon/identidade/DNA_VISUAL.md`. API: `01-Ferramentas/29-SinalNeon/LEIA.md`. Se a pasta ainda se chamar `FERRAMENTAS/`, é a mesma coisa (o script acha as duas).
+Comando: `python 00-Sistema/01-Bin/sinal116.py`. **Não mexa em `identidade/` nem em `src/` para resolver um vídeo**; conteúdo mora só na pasta do projeto.
 
 ## 1. Só recebi o tema
 1. **Qual é o sinal invisível deste tema?** Responda em 1 linha antes de tudo: é ele que fica verde. (Wi-Fi → onda; GPS → tempo; café → cafeína no sangue; senha → tentativa de invasão.) Não achou sinal → o tema pede outro estilo, avise.

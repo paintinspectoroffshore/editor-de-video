@@ -8,14 +8,14 @@ metadata:
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 > **Adaptação X-GO (13/12/2026) — vale acima do texto original.**
-> - `$SKILL` = `01-Ferramentas/ClaudeVideo` (cópia do Felpborges/claude-video, MIT). Não instalar em `~/.claude`, não rodar `instalar.sh`, não fazer `git pull`.
-> - **Galeria = X-GO Studio** (Atlas e aba GitHub, cards **CV-01 a CV-15**); vídeo de cada estilo em `02-Referencias/04-Colecoes/05-Github-Motion/demos/CV-NN.mp4` (não existe `galeria/videos`). Mapa card → pasta em `00-Sistema/bin/github_motion.py` (`CV_MAPA`).
-> - Começar: `python 00-Sistema/bin/github_motion.py cv-novo <slug> CV-NN` (cria `04-Projetos/<data>_<slug>/cena/` com a peça + `ESTILO.md`). Render: `github_motion.py cv-render <slug>` (rascunho) e `cv-render <slug> high`. Entrega: `enviar.py reel <slug>`.
+> - `$SKILL` = `01-Ferramentas/10-ClaudeVideo` (cópia do Felpborges/claude-video, MIT). Não instalar em `~/.claude`, não rodar `instalar.sh`, não fazer `git pull`.
+> - **Galeria = X-GO Studio** (Atlas e aba GitHub, cards **CV-01 a CV-15**); vídeo de cada estilo em `02-Referencias/04-Colecoes/05-Github-Motion/demos/CV-NN.mp4` (não existe `galeria/videos`). Mapa card → pasta em `00-Sistema/01-Bin/github_motion.py` (`CV_MAPA`).
+> - Começar: `python 00-Sistema/01-Bin/github_motion.py cv-novo <slug> CV-NN` (cria `04-Projetos/<data>_<slug>/cena/` com a peça + `ESTILO.md`). Render: `github_motion.py cv-render <slug>` (rascunho) e `cv-render <slug> high`. Entrega: `enviar.py reel <slug>`.
 > - Ficaram de fora por já existirem no sistema: cartaz-gritado (MF-11), cartaz-risografia (112/AN-03), folha-de-projeto (106), grafico-de-jornal (111), poster-suico (104), rabisco-de-caneta (AN-04). As fichas seguem em `estilos/` só para consulta.
-> - Higgsfield (clipes de IA) é pago: só com chave em `00-Sistema/segredos/` e OK de custo do dono. Sem chave, troque por foto livre (`fotos.py`) ou stock (`stock.py`).
+> - Higgsfield (clipes de IA) é pago: só com chave em `00-Sistema/08-Segredos/` e OK de custo do dono. Sem chave, troque por foto livre (`fotos.py`) ou stock (`stock.py`).
 > - Tudo na tela em PT-BR; voz Well (padrao01.py voz) se o dono pedir; Windows: rode os `.sh` pelo Git Bash.
 
 

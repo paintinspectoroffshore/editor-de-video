@@ -1,5 +1,5 @@
 {
- "_leia": "Motor joao (skill joao). Edite aqui e rode: python -I 00-Sistema/bin/joao.py render <slug>",
+ "_leia": "Motor joao (skill joao). Edite aqui e rode: python -I 00-Sistema/01-Bin/joao.py render <slug>",
  "referencia": "https://www.instagram.com/reel/DgwBLpFv_jn/ (@joaovsun, 'back day')",
  "audio": "ref_audio.mp4",
  "total": 14.533,

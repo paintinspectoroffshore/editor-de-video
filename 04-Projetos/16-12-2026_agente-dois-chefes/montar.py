@@ -2,7 +2,7 @@
 # Até 40 s: 6 células (quadro.H = 3250) + revela. Universo: primeiro dia do estagiário num escritório cheio de bilhetes.
 # Traços finos novos em finos_30.ts. Fala 7 divide a última célula (metade de baixo) e a revela abre em "aprova".
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

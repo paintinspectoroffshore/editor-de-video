@@ -1,6 +1,6 @@
 # Padrão 01: a escada da IA. Rode: python padrao01.py previa ia-passo-a-passo
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 from quadro import Quadro
 q = Quadro(A); p = q.p
 R, G, B = "vermelho", "grafite", "azul"

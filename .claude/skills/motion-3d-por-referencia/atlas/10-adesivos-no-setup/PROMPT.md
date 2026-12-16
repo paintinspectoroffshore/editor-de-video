@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: objetos flutuando num estúdio de cor chapada recebem adesivos carimbados; título grande, macro, plano aberto, palavra gigante atrás.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-10`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-10`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "carimbo de adesivos", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: os objetos são geometria gerada no código e os adesivos são desenhados em canvas. Os únicos arquivos de fora são as fontes.

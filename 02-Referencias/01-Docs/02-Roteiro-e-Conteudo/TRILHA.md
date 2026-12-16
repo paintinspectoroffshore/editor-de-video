@@ -1,7 +1,7 @@
 # Trilha e som — DNA sonoro (17/11/2026)
 
 ## Padrão de som (regra do dono, 16/12/2026: vale para todo motor e para o Atlas)
-- **Proibido** o whoosh de corte rápido e som genérico de banco/IA. Efeitos = instrumentos gravados (VSCO 2 CE, CC0): `00-Sistema/assets/sfx/estudio/`, 12 famílias: passagem, chegada, descida, subida, impacto, impacto-seco, toque, revelacao, tensao, humor, mecanica, agua. `python 00-Sistema/bin/sons.py listar` mostra cada variante e o segundo do pico: o **pico** cai no quadro do acontecimento.
+- **Proibido** o whoosh de corte rápido e som genérico de banco/IA. Efeitos = instrumentos gravados (VSCO 2 CE, CC0): `00-Sistema/03-Assets/09-Sfx/estudio/`, 12 famílias: passagem, chegada, descida, subida, impacto, impacto-seco, toque, revelacao, tensao, humor, mecanica, agua. `python 00-Sistema/01-Bin/sons.py listar` mostra cada variante e o segundo do pico: o **pico** cai no quadro do acontecimento.
 - Os nomes antigos (`whoosh.wav`, `pop.wav`, `impacto.mp3`...) continuam valendo no código, mas já tocam os sons novos, e o mixador troca de variante a cada uso.
 - **Trilha única por vídeo:** composta para o tema (`sons.py trilha <slug>`), muda de camada nos cortes e fecha no fim. Automática quando `trilha:` está vazia ou `unica`. Clima: linha `clima:` no ROTEIRO.md (curioso, divertido, tecnico, tenso, epico, terno). Música fixa só se o dono pedir pelo nome.
 - **Nada infantil por padrão (16/12/2026):** clima `tecnico` = subgrave + pulso eletrônico + cordas graves + metal, e é o que entra na dúvida. Marimba, xilofone, flauta e tuba só em `divertido`/`curioso`. Família nova de efeitos: `maquina` (trava, corrente, catraca, pressão, zumbido elétrico).
@@ -25,7 +25,7 @@ Fonte única de áudio do projeto (a FOLHA-DE-ESTILO §9 aponta para cá). Voz: 
 6. **Som combina com o motor do gancho** (tabela em `GANCHOS.md`, coluna "Som"). Ameaça não abre com som fofo; personagem não abre com sirene.
 
 ## Mapa de som por momento
-| Momento | Som | Arquivo em `00-Sistema/assets/sfx/` |
+| Momento | Som | Arquivo em `00-Sistema/03-Assets/09-Sfx/` |
 |---|---|---|
 | Gancho: palavra de impacto | impacto seco / trailer | `impacto.mp3`, `impacto-trailer.mp3` |
 | Gancho: número | tick no contador + impacto no valor | `tick.wav` + `impacto.mp3` |

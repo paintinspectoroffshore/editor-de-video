@@ -1,7 +1,7 @@
 # NINGUÉM QUERIA IR — paradoxo de Abilene. PADRÃO 01 (quadro + fio que chega e vira seta + câmera contínua).
 # Até 40 s: 6 células (quadro.H = 3250) + revela. Traços finos novos em finos_27.ts.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

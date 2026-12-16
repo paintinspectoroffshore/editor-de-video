@@ -2,7 +2,7 @@
 # Proporção fixa por cena: 1 foto intuitiva + 1–2 traços finos + meme em 5 cenas (0, 3, 5, 7, 9). Nada repetido nos vídeos 145–149.
 # Rode da raiz:  python 04-Projetos/10-12-2026_efeito-espectador/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 5540  # 4 linhas × 3 colunas

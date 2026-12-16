@@ -2,7 +2,7 @@
 # No fim, os itens esmaecem, a rede se redesenha em vermelho e fecha num cérebro. Rode da raiz:
 #   python 04-Projetos/04-12-2026_mau-uso-ia/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3950  # só 3 linhas de células: o cérebro fecha em volta da rede inteira

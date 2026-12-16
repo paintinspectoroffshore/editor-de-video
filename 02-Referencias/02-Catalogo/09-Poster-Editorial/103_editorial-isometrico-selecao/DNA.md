@@ -1,7 +1,7 @@
 # DNA 103 · Editorial isométrico com caixa de seleção
 
 > Estudo, não cópia. **Biblioteca completa quadro a quadro: `BIBLIOTECA/LEIA.md`** (13 seções + "como adaptar a qualquer tema"). Este arquivo é o resumo.
-> **Virou estilo de produção:** composição `Isometrico` (`01-Ferramentas/Remotion/src/isometrico/VideoIsometrico.tsx`) + `00-Sistema/bin/isometrico.py`. Modelo: `04-Projetos/10-12-2026_psicologia-reversa-ia/montar.py`.
+> **Virou estilo de produção:** composição `Isometrico` (`01-Ferramentas/27-Remotion/src/isometrico/VideoIsometrico.tsx`) + `00-Sistema/01-Bin/isometrico.py`. Modelo: `04-Projetos/10-12-2026_psicologia-reversa-ia/montar.py`.
 
 ## Ficha
 - 100,7 s · 720×1280 · 30 qps · h264 · 19 blocos de luz (média 5,3 s), ~40 trocas bruscas (1 a cada ~2,5 s), peça nova a cada 1–2,5 s.

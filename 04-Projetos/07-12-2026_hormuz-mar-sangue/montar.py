@@ -1,7 +1,7 @@
 # Padrão 01 (vídeo 89) · Ormuz: o mar virou sangue x as 7 taças de Apocalipse 16.
 # Fio: checklist das taças — cada taça → seta → prova real → ✔ vermelho. Rode: python 04-Projetos/07-12-2026_hormuz-mar-sangue/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 q = Quadro(A, continuo=True, temas=True, fio=4, calma=1.0, lento=1.0); p = q.p

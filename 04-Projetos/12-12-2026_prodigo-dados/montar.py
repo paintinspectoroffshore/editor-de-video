@@ -1,6 +1,6 @@
 # O PAI NÃO PEDIU O EXTRATO — PADRÃO 01 (lote 5, vídeo 8). Imagem única: ABRAÇO × ARQUIVO.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

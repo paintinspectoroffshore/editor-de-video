@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: unidades iguais que saltam para uma grade e empilham em torres, cada uma valendo uma quantidade.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-34`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-34`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Dados em esferas (unidade contável)", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: 96 bolinhas brancas caem num pote de vidro, saltam para uma grade 12 × 8 já coloridas por categoria e depois empilham em quatro torres que formam um gráfico de barras; cada bolinha vale 15 minutos e as 96 fazem 24 horas.

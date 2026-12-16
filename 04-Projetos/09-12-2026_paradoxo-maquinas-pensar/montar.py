@@ -1,7 +1,7 @@
 # Padrão 01 (DNA do vídeo 01: seta fina + câmera contínua + ponte) · O paradoxo: máquinas espertas, gente preguiçosa.
 # Rode da raiz:  python 04-Projetos/09-12-2026_paradoxo-maquinas-pensar/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3950  # 3 linhas × 3 colunas (9 células); a conclusão é a revela

@@ -1,9 +1,9 @@
 # Psicologia reversa e IA — PADRÃO 01 + OBJETOS 3D (11/12/2026). MODELO para vídeo do padrão 01 com 3D: copie este arquivo.
 # Quadro filmado, fio que chega e vira seta (tema=True), câmera contínua com ponte, revela no fim.
-# Objetos: q.obj("<receita>", t, x, y, w) — lista em 01-Ferramentas/Remotion/src/isometrico/receitas3d.ts (BIBLIOTECA 103 §17).
+# Objetos: q.obj("<receita>", t, x, y, w) — lista em 01-Ferramentas/27-Remotion/src/isometrico/receitas3d.ts (BIBLIOTECA 103 §17).
 # Regra do dono: cada objeto aparece UMA vez no vídeo e não repete os do vídeo anterior.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250  # 2 linhas × 3 colunas

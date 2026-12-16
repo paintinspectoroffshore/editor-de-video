@@ -1,7 +1,7 @@
 # Links de todos os vídeos de referência baixados (10–11/11/2026)
 
 Os MP4 brutos foram removidos na limpeza de 11/11/2026: o DNA já está no catálogo (`INDICE.md`, `DNA-*.md`, frames).
-Para rever um vídeo: `python -I 00-Sistema/bin/catalogar.py baixar 02-Referencias/_lote <link>` e apague depois de estudar.
+Para rever um vídeo: `python -I 00-Sistema/01-Bin/catalogar.py baixar 02-Referencias/_lote <link>` e apague depois de estudar.
 
 | lote | perfil | link |
 |---|---|---|

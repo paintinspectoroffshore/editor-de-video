@@ -1,7 +1,7 @@
 # NINGUÉM NA CHAMADA ERA REAL — PADRÃO 01 (quadro + fio que chega e vira seta + câmera contínua + objetos 3D).
 # Lote 4 (Jesus × tecnologia), vídeo 3. ≤40 s: 6 células + revela. Metáfora única: o rosto (máscara) × o fruto.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

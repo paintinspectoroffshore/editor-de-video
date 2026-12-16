@@ -1,6 +1,6 @@
 # Colinha do padrão 01 (props dos itens: não leia o .tsx)
 
-Modelo vivo: **`00-Sistema/templates/padrao01_montar.py`** (copiado pelo `padrao01.py novo`; DNA do vídeo 01 `04-Projetos/09-12-2026_blockchain-caderno/montar.py` (`06-Videos-Prontos/123-blockchain-caderno.mp4`); seta fina + câmera contínua + câmera ponte, 09/12/2026). Câmera: `q.deslize(t, r, c, d, de=(dx, dy, z), ate=(dx, dy, z))`, `q.cam(..., e="lin")`, `q.cam(..., liso=True)`. Anterior: `04-Projetos/06-12-2026_muse-criador/montar.py` (vídeo 89).
+Modelo vivo: **`00-Sistema/02-Templates/padrao01_montar.py`** (copiado pelo `padrao01.py novo`; DNA do vídeo 01 `04-Projetos/09-12-2026_blockchain-caderno/montar.py` (`06-Videos-Prontos/123-blockchain-caderno.mp4`); seta fina + câmera contínua + câmera ponte, 09/12/2026). Câmera: `q.deslize(t, r, c, d, de=(dx, dy, z), ate=(dx, dy, z))`, `q.cam(..., e="lin")`, `q.cam(..., liso=True)`. Anterior: `04-Projetos/06-12-2026_muse-criador/montar.py` (vídeo 89).
 
 | Item | Chamada | Notas |
 |---|---|---|

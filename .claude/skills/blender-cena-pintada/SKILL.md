@@ -4,7 +4,7 @@ description: Cena aérea de entardecer (prédio-herói, terreno em colcha de cam
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Cena pintada no Blender (por código, grátis)
 
@@ -19,7 +19,7 @@ Feito em 11/12/2026 recriando a ref. DgSLa9rh9Y3 (fábrica ao entardecer). Resul
 
 ## Comandos
 ```bash
-B="/c/Program Files/Blender Foundation/Blender 4.5/blender.exe"; H=00-Sistema/assets/hdri
+B="/c/Program Files/Blender Foundation/Blender 4.5/blender.exe"; H=00-Sistema/03-Assets/02-Hdri
 "$B" -b --factory-startup -P mundo.py -- --cena CEU --w 1080 --h 1920 --amostras 8 --hdri $H/belfast_sunset_2k.hdr --giro 240 --brilho 0.22 --saida CEU.jpg
 "$B" -b --factory-startup -P mundo.py -- --cena A --w 1080 --h 1200 --amostras 32 --saida A_chao.jpg
 python compor.py CEU.jpg A_chao.jpg A.jpg 1080 1920
@@ -31,5 +31,5 @@ Prévia rápida: 540×960, 24 amostras (~20 s; com mata densa ~100 s). Céu: ren
 - No world shader use `Generated` como direção (Incoming dá céu chapado).
 - Mix no compositor por nome de socket quebra (RNA not found): névoa vai no material do terreno (Camera Data → View Distance).
 - Horizonte da ref. a 50% = câmera quase horizontal; aérea + céu em 2 renders compostos casa melhor que 1 câmera.
-- HDRIs grátis CC0: `00-Sistema/assets/hdri/` (Poly Haven: belfast_sunset, kloppenheim_02, the_sky_is_on_fire).
+- HDRIs grátis CC0: `00-Sistema/03-Assets/02-Hdri/` (Poly Haven: belfast_sunset, kloppenheim_02, the_sky_is_on_fire).
 - Limite: traço de pintura à mão não sai do Kuwahara; para isso, shader de pintura + contorno (ver three.js).

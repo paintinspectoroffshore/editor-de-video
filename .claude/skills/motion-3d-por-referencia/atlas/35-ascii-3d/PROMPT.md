@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: cena 3D desenhada inteira em caracteres de texto, com legenda de terminal.
-- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-35`.
+- Passo a passo: `python 00-Sistema/01-Bin/mundos.py 3D-35`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "3D renderizado em caracteres ASCII", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma cena 3D comum (foguete branco e vermelho na base com torre, contagem, decolagem com fumaça, câmera que segue a subida) é desenhada inteira em caracteres de texto creme e vermelhos sobre fundo preto, com legendas de terminal digitando.

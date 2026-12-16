@@ -3,7 +3,7 @@
 # Ordem em cada cena: linha grossa chega → imagem nasce (t+.2) → título e notas brotam dela.
 #   python 04-Projetos/06-12-2026_consciencia-universo/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 quadro.H = 3950  # 3 linhas × 3 colunas = 9 cenas
 from quadro import Quadro

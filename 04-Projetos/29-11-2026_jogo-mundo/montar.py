@@ -1,6 +1,6 @@
 # Padrão 01 com fundo em vídeo (jogo MUNDO). Rode da raiz: python 04-Projetos/29-11-2026_jogo-mundo/montar.py
 import os, subprocess, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 8000

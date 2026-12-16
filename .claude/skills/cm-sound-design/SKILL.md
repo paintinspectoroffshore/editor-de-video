@@ -3,7 +3,7 @@ name: cm-sound-design
 description: Procedural sound design with the sfx engine — writing a cue sheet against a video's timeline, which sound goes with which visual event, gain hierarchy, panning, musical key, automatic mastering to -14 LUFS, adding new generators, and verifying sync. Use when adding, changing or checking audio, SFX, music beds or loudness for any video in this repo.
 ---
 
-> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-Ferramentas/ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-Ferramentas/ClaudeMotion/LICENSE`.
+> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-Ferramentas/09-ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-Ferramentas/09-ClaudeMotion/LICENSE`.
 
 
 # Sound design

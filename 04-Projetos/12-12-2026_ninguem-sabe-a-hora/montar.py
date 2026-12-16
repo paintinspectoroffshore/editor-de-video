@@ -1,7 +1,7 @@
 # NINGUÉM SABE A HORA — PADRÃO 01 (lote Jesus × tecnologia, vídeo 4). Imagem única: circular e REMARCAR a data.
-# Modelo: 00-Sistema/templates/padrao01_montar.py. Traço fino em toda cena; número circulado com q.num(circ=).
+# Modelo: 00-Sistema/02-Templates/padrao01_montar.py. Traço fino em toda cena; número circulado com q.num(circ=).
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

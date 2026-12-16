@@ -17,26 +17,26 @@ python -m pip install --upgrade pip
 python -m pip install faster-whisper numpy soundfile pillow opencv-python edge-tts yt-dlp
 
 Write-Host "== 3/6 Remotion (motor de vídeo) ==" -ForegroundColor Cyan
-Push-Location 01-Ferramentas\Remotion; npm install; npx remotion browser ensure; Pop-Location
-foreach ($m in "Motor3D","Reel3D","SinalNeon","MotionForge","CarrosselVivo","ClaudeMotion","AnimationStyles") {  # motores dos outros visuais
+Push-Location 01-Ferramentas\27-Remotion; npm install; npx remotion browser ensure; Pop-Location
+foreach ($m in "19-Motor3D","24-Reel3D","29-SinalNeon","18-MotionForge","06-CarrosselVivo","09-ClaudeMotion","03-AnimationStyles") {  # motores dos outros visuais
   if ((Test-Path "01-Ferramentas\$m\package.json") -and -not (Test-Path "01-Ferramentas\$m\node_modules")) { Write-Host "  $m"; Push-Location "01-Ferramentas\$m"; npm install --no-audit --no-fund; Pop-Location }
 }
 
 Write-Host "== 4/6 Captura de sites (puppeteer) ==" -ForegroundColor Cyan
-Push-Location 00-Sistema\captura; npm install; Pop-Location
+Push-Location 00-Sistema\04-Captura; npm install; Pop-Location
 
 Write-Host "== 5/6 cloudflared (túnel do piloto automático) ==" -ForegroundColor Cyan
-New-Item -ItemType Directory -Force 00-Sistema\ferramentas | Out-Null
-if (-not (Test-Path 00-Sistema\ferramentas\cloudflared.exe)) {
-  Invoke-WebRequest "https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe" -OutFile 00-Sistema\ferramentas\cloudflared.exe
+New-Item -ItemType Directory -Force 00-Sistema\05-Ferramentas | Out-Null
+if (-not (Test-Path 00-Sistema\05-Ferramentas\cloudflared.exe)) {
+  Invoke-WebRequest "https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe" -OutFile 00-Sistema\05-Ferramentas\cloudflared.exe
 }
 
 Write-Host "== 6/6 Pastas, chaves e modelo Whisper ==" -ForegroundColor Cyan
-foreach ($d in "00-Sistema\cache","06-Videos-Prontos","06-Videos-Prontos\_publicados","07-Video-Bruto\_inbox","04-Projetos","05-Carrosseis","03-Pesquisa") { New-Item -ItemType Directory -Force $d | Out-Null }
+foreach ($d in "00-Sistema\07-Cache","06-Videos-Prontos","06-Videos-Prontos\_publicados","07-Video-Bruto\_inbox","04-Projetos","05-Carrosseis","03-Pesquisa") { New-Item -ItemType Directory -Force $d | Out-Null }
 Write-Host "  Contas (ElevenLabs, Instagram...): conecte no painel, em Conexoes. Todas opcionais."
 python -c "from faster_whisper import WhisperModel; WhisperModel('small', device='cpu', compute_type='int8'); print('Whisper small ok')"
-python 00-Sistema\bin\produzir.py cardapio traco
-Push-Location 01-Ferramentas\Remotion; npx tsc --noEmit; Pop-Location
-python 00-Sistema\bin\verificar.py
+python 00-Sistema\01-Bin\produzir.py cardapio traco
+Push-Location 01-Ferramentas\27-Remotion; npx tsc --noEmit; Pop-Location
+python 00-Sistema\01-Bin\verificar.py
 Write-Host "`nSe apareceu TUDO PRONTO acima, abra a pasta no Claude Code. Se algo ficou com X, feche e abra o PowerShell e rode este script de novo."
 Write-Host "`nPronto. Abra INICIAR STUDIO.cmd (guia: COMECE-AQUI.md)" -ForegroundColor Green

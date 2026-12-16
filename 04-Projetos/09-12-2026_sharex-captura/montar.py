@@ -1,6 +1,6 @@
 # Gerado por repo_video.py (esteira de repositórios, 09/12/2026). Rode: python padrao01.py previa <slug>
 import os, sys, math
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 quadro.H = 3950
 from quadro import Quadro

@@ -1,6 +1,6 @@
 """O cérebro é uma prisão? — estilo COLAGEM (ref. 102) com FUNDO do quadro branco (ref. 87). python montar.py"""
 import os, sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "00-Sistema", "bin"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "00-Sistema", "01-Bin"))
 from colagem import Colagem
 from PIL import Image
 

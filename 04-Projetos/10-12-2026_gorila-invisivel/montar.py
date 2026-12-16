@@ -1,7 +1,7 @@
 # Gorila invisível: padrão 01 (chega_seta=True), 30 s, 6 células.
 # Rode da raiz:  python 04-Projetos/10-12-2026_gorila-invisivel/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250  # 2 linhas × 3 colunas

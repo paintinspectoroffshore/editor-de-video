@@ -6,7 +6,7 @@ import numpy as np
 
 D = Path(__file__).resolve().parent
 RAIZ = D.parents[1]
-SFX = RAIZ / "00-Sistema/assets/sfx"
+SFX = RAIZ / "00-Sistema/03-Assets/09-Sfx"
 R = 48000
 
 

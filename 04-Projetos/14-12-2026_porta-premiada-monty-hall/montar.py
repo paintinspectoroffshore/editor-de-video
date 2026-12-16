@@ -1,6 +1,6 @@
 # A PORTA PREMIADA (Monty Hall) — PADRÃO 01. Série 5 · vídeo 1 (14/12/2026).
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3950

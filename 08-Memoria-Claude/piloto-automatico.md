@@ -11,7 +11,7 @@ metadata:
 Montado em 2026-11-11 a pedido do usuário ("automático de ponta a ponta; prioridade qualidade, velocidade, economia de tokens"). Skill `piloto`, `insta.py`, `aprovar.py`, `produzir.py carrossel`, referência em `02-Referencias/01-Docs/03-Processo-e-Operacao/AUTOMACAO.md`.
 
 Pendências do usuário (2026-11-11), sem elas o piloto não publica sozinho:
-1. App Meta + token → `00-Sistema/segredos/instagram.json`, depois `insta.py token-longo` e `conferir`.
+1. App Meta + token → `00-Sistema/08-Segredos/instagram.json`, depois `insta.py token-longo` e `conferir`.
 2. Bot do Telegram → `segredos/telegram.key`, mandar /start, `aprovar.py configurar`.
 3. Autorizar o download do `cloudflared.exe` (o classificador bloqueou como código externo), necessário só para carrossel pela API.
 4. Depois disso: criar os agendamentos (Windows `aprovar.py vigiar` a cada 10 min + tarefa diária do Claude "rode a skill piloto").

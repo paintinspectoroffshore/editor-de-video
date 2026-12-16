@@ -1,5 +1,5 @@
 {
- "_sobre": "Páginas reais para capturar como recorte (node 00-Sistema/captura/capturar.mjs). Todas abriram via WebFetch em 11/11/2026, sem login/paywall. Mostrar só o trecho, com data e veículo visíveis.",
+ "_sobre": "Páginas reais para capturar como recorte (node 00-Sistema/04-Captura/capturar.mjs). Todas abriram via WebFetch em 11/11/2026, sem login/paywall. Mostrar só o trecho, com data e veículo visíveis.",
  "recortes": [
   {"cena": 7, "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023",
    "destaque": "Statement on the Approval of Spot Bitcoin Exchange-Traded Products — January 10, 2024",

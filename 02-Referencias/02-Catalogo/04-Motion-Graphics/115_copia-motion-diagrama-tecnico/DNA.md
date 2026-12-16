@@ -1,7 +1,7 @@
 # 115 · Copia Motion: diagrama técnico escuro (DNA da ref. 2) (diagrama técnico escuro, câmera contínua)
 
 Medido quadro a quadro (10 quadros/s nos trechos de movimento, recortes em tamanho real, Whisper, picos de áudio).
-Peças prontas: `01-Ferramentas/CopiaMotion/motor/kit.js`. Cópias medidas: `01-Ferramentas/CopiaMotion/exemplos/ref2/` A (dedo/tecla), B (artigo claro), C (pilha verde), D (tema novo Face ID).
+Peças prontas: `01-Ferramentas/11-CopiaMotion/motor/kit.js`. Cópias medidas: `01-Ferramentas/11-CopiaMotion/exemplos/ref2/` A (dedo/tecla), B (artigo claro), C (pilha verde), D (tema novo Face ID).
 
 | Categoria | O que a referência faz | Como o motor copia |
 |---|---|---|

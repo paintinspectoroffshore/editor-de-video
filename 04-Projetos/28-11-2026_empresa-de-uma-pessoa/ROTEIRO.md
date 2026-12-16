@@ -2,7 +2,7 @@
 
 **Estilo:** Pincel (novo): traços do [p5.brush](https://github.com/acamposuribe/p5.brush) (MIT) em carvão, aquarela e marcador; cor por assunto.
 **Voz:** Well (`i8rv83UTKnzq0PzTrxjL`, eleven_v4, tempo 1.2). **Trilha:** `hiphop_never-going-broke.mp3`.
-**Texto-fonte para render:** `roteiro.json` (escrito à mão; não rodar `montar`). Desenhos: `01-Ferramentas/Remotion/src/pincel/desenhos.ts` → `node assar.mjs <assets/pincel> <nomes>`.
+**Texto-fonte para render:** `roteiro.json` (escrito à mão; não rodar `montar`). Desenhos: `01-Ferramentas/27-Remotion/src/pincel/desenhos.ts` → `node assar.mjs <assets/pincel> <nomes>`.
 
 ## Ganchos
 | Opção | Motor | Fala | Som |

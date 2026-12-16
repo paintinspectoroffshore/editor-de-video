@@ -55,7 +55,7 @@ Lição das refs: o que mais engaja é **comparação visual de mapa** (04, 208k
 | rodovia, mesa, balada, lancha, jetski, explosao | Trailer 2 — youtube.com/watch?v=VQRLujxTm3c (Rockstar Games) |
 | skyline, carro, marina, moto, praia2, data, logo | Launch Trailer — youtube.com/watch?v=rz1B4B2yBZY (Rockstar Games, 15/10/2026) |
 | dirigindo | Features Trailer — youtube.com/watch?v=8L0CzL2V72c (PlayStation, 10/11/2026) |
-Trailers originais ficam em `00-Sistema/cache/gta6/` só até a entrega; depois saem (refaz com `yt-dlp <id>`).
+Trailers originais ficam em `00-Sistema/07-Cache/gta6/` só até a entrega; depois saem (refaz com `yt-dlp <id>`).
 Música: Mixkit "Sun in Your Eyes" (licença Mixkit, uso comercial livre). SFX: Mixkit.
 
 ## Pautas derivadas (cortes e próximos vídeos)

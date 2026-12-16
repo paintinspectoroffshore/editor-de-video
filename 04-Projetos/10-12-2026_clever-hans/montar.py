@@ -1,7 +1,7 @@
 # O cavalo que lia gente (efeito Clever Hans) — PADRÃO 01 + OBJETOS 3D (11/12/2026).
 # Modelo: 04-Projetos/10-12-2026_psicologia-reversa-01/montar.py. Objetos 3D novos, cada um uma vez.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

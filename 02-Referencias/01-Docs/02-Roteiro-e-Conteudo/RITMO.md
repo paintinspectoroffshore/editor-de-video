@@ -1,6 +1,6 @@
 # Ritmo e continuidade (lei para todo vídeo)
 
-Estudado em 04/12/2026 no **onetake** (feitangyuan/onetake, licença **não comercial**: só as ideias, em palavras nossas; nenhum código copiado) e no **vox-director** (MIT). Medidor próprio: `python 00-Sistema/bin/ritmo.py <slug|video.mp4>` (~6 s, sem assistir).
+Estudado em 04/12/2026 no **onetake** (feitangyuan/onetake, licença **não comercial**: só as ideias, em palavras nossas; nenhum código copiado) e no **vox-director** (MIT). Medidor próprio: `python 00-Sistema/01-Bin/ritmo.py <slug|video.mp4>` (~6 s, sem assistir).
 
 ## Por que um vídeo parece "PPT"
 Duas causas diferentes, e cada uma sozinha já mata o vídeo:

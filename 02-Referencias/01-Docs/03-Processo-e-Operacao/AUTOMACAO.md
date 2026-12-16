@@ -38,10 +38,10 @@ Vídeo de repositório ou com "Comenta X" / "Digite X nos comentários" na legen
 | Arquivo | Função |
 |---|---|
 | `.claude/skills/piloto/SKILL.md` | roteiro de cada rodada automática |
-| `00-Sistema/bin/insta.py` | API oficial: conferir, descobrir, token-longo, reel, carrossel, pesquisa, desempenho |
-| `00-Sistema/bin/aprovar.py` | Telegram: configurar, enviar, vigiar (publica ao aprovar), status, avisar |
-| `00-Sistema/bin/produzir.py carrossel-novo/carrossel <slug>` | `05-Carrosseis/<data>_<slug>/` (pasta isolada): `carrossel.json` → `slides/` JPEG 1080×1350 + `_MOSAICO.jpg` |
-| `01-Ferramentas/Remotion/src/carrossel/Carrossel.tsx` | modelo de carrossel (temas `editorial` e `impacto`; slides capa, texto, lista, dado, imagem, cta) |
+| `00-Sistema/01-Bin/insta.py` | API oficial: conferir, descobrir, token-longo, reel, carrossel, pesquisa, desempenho |
+| `00-Sistema/01-Bin/aprovar.py` | Telegram: configurar, enviar, vigiar (publica ao aprovar), status, avisar |
+| `00-Sistema/01-Bin/produzir.py carrossel-novo/carrossel <slug>` | `05-Carrosseis/<data>_<slug>/` (pasta isolada): `carrossel.json` → `slides/` JPEG 1080×1350 + `_MOSAICO.jpg` |
+| `01-Ferramentas/27-Remotion/src/carrossel/Carrossel.tsx` | modelo de carrossel (temas `editorial` e `impacto`; slides capa, texto, lista, dado, imagem, cta) |
 | `00-Sistema/nicho.json` | tema, público, concorrentes, hashtags, frequência, publicar como teste |
 | `04-Projetos/<slug>/piloto.json` | estado: aguardando, aprovado, publicado, ajustar, descartado |
 | `04-Projetos/_pesquisa/` | ranking diário (`DD-MM-AAAA.md`) e `PAUTAS.md` |
@@ -91,14 +91,14 @@ Vídeo de repositório ou com "Comenta X" / "Digite X nos comentários" na legen
 1. **Meta, para publicar e pesquisar:**
    1. Em developers.facebook.com, crie um app → tipo "Empresa" → adicione o produto "Instagram" (API com login do Facebook).
    2. No Explorador da Graph API, gere um token com estas permissões: `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `pages_show_list`, `pages_read_engagement`, `business_management`.
-   3. Crie `00-Sistema/segredos/instagram.json` com `{"token":"...","app_id":"...","app_secret":"...","usuario":"well.free"}`.
+   3. Crie `00-Sistema/08-Segredos/instagram.json` com `{"token":"...","app_id":"...","app_secret":"...","usuario":"well.free"}`.
    4. Rode `insta.py token-longo` (gera o token de página, que não expira), depois `insta.py conferir`.
    5. O @well.free já é conta profissional e está ligado à página "Well Games", conforme visto no Business Suite.
 2. **Telegram, para aprovar:**
-   1. No @BotFather, use `/newbot` e cole o token em `00-Sistema/segredos/telegram.key`.
+   1. No @BotFather, use `/newbot` e cole o token em `00-Sistema/08-Segredos/telegram.key`.
    2. Mande `/start` ao bot.
    3. Rode `aprovar.py configurar`.
-3. **Imagens do carrossel:** `00-Sistema/ferramentas/cloudflared.exe`, binário oficial da Cloudflare. Ele cria um túnel público temporário e fecha depois de postar. O download precisa da autorização do usuário.
+3. **Imagens do carrossel:** `00-Sistema/05-Ferramentas/cloudflared.exe`, binário oficial da Cloudflare. Ele cria um túnel público temporário e fecha depois de postar. O download precisa da autorização do usuário.
 4. **Agendamentos:**
    - Agendador do Windows: `python aprovar.py vigiar` a cada 10 min.
    - Tarefa agendada do Claude: 1×/dia com o prompt "rode a skill piloto".
@@ -126,7 +126,7 @@ Vídeo de repositório ou com "Comenta X" / "Digite X nos comentários" na legen
 
 Use para achar o que viraliza num tema, baixar os melhores e extrair o roteiro. Custa 0 créditos.
 
-1. **Coletar** (Claude in Chrome, Instagram logado): abra `instagram.com/explore/tags/<tag>/` e rode o bloco COLETAR de `00-Sistema/captura/garimpo.js`. São ~70 posts por hashtag, e 5 hashtags dão ~300 posts.
+1. **Coletar** (Claude in Chrome, Instagram logado): abra `instagram.com/explore/tags/<tag>/` e rode o bloco COLETAR de `00-Sistema/04-Captura/garimpo.js`. São ~70 posts por hashtag, e 5 hashtags dão ~300 posts.
 2. **Medir:** rode o bloco MEDIR com os códigos. Ele lê curtidas, comentários, perfil, data e tipo (Reel ou não) na página pública de cada post, 4 em paralelo, ~60 posts/min. Depois rode o bloco **TOP**: a saída do `javascript_tool` corta em ~2.500 caracteres, então peça o ranking em blocos de 10.
 3. **Ranquear:** `garimpar.py ranquear coleta.json <pasta>` gera `RANKING.md`. Score = curtidas + 3×comentários.
 4. **Baixar e transcrever:** `garimpar.py baixar <pasta> COD1 COD2 COD3` gera:

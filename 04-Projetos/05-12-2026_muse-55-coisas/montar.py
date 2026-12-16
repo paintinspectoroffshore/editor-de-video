@@ -2,7 +2,7 @@
 # Layout limpo: cada cena = título + 2–3 itens + fonte, na ordem do caminho em S (o último item fica do lado da próxima cena).
 #   python 04-Projetos/05-12-2026_muse-55-coisas/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 from quadro import Quadro
 q = Quadro(A, continuo=True, fio=6, calma=1.5, lento=1.3); p = q.p
 R, B = "vermelho", "azul"

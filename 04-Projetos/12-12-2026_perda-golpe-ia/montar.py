@@ -1,6 +1,6 @@
 # O GOLPE QUER O SEU MEDO — PADRÃO 01 (lote 6, vídeo 5). Imagem única: PERDA QUE PESA O DOBRO.
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 from PIL import Image
 from quadro import Quadro
 q = Quadro(A, continuo=True, temas=True, fio=4.5, fina=True, chega_seta=True, ponte=.85, calma=1.3, lento=1.6); p = q.p

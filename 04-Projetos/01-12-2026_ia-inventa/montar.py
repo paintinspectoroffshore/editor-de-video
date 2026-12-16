@@ -1,6 +1,6 @@
 # Padrão 01 (Quadro). Rode da raiz: python 04-Projetos/01-12-2026_ia-inventa/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 from quadro import Quadro
 q = Quadro(A); p = q.p
 R, G, B = "vermelho", "grafite", "azul"

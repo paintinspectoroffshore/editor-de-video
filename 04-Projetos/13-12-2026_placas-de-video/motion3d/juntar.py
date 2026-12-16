@@ -1,7 +1,7 @@
 # Junta o render 3D com a narração, a trilha baixa e os efeitos nas trocas de cena.
 import json, pathlib, subprocess, sys
 a = pathlib.Path(__file__).resolve().parent; proj = a.parent; raiz = proj.parents[1]
-assets = raiz / '00-Sistema/assets'
+assets = raiz / '00-Sistema/03-Assets'
 ini = json.loads((a / 'src/tempos.json').read_text(encoding='utf-8'))['ini']
 video = a / 'out/motion3d.mp4'
 destino = pathlib.Path(sys.argv[1])

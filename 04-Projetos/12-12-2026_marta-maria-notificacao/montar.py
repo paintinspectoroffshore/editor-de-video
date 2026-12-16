@@ -2,7 +2,7 @@
 # Modelo: 04-Projetos/12-12-2026_tesouro-internet-apaga/montar.py. Traço fino em toda cena; número circulado com q.num(circ=).
 # Ritmo: 1 item a cada ~2 s + 2º q.cam cedo (câmera lenta sozinha não conta como energia).
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250

@@ -20,7 +20,7 @@ Você prepara o material visual para que as imagens de trabalho (folhas, recorte
 - Salve cada foto assim que ficar pronta (não junte tudo no fim); a folha `_FOTOS.jpg` só depois.
 - Comandos em segundo plano/paralelo quando independentes; um único `python -I` por etapa, não um por foto.
 
-**Fotos** (tudo de `00-Sistema/bin/`). Meta: lista inteira em ≤ 5 min. Escada por item, nessa ordem, sem caçar:
+**Fotos** (tudo de `00-Sistema/01-Bin/`). Meta: lista inteira em ≤ 5 min. Escada por item, nessa ordem, sem caçar:
 1. **Triagem (1 comando, todos os itens):** `python -I fotos.py viavel .tmp-agente/f.json .tmp-agente nome="busca em inglês com Nome Próprio" ...` → Openverse + Wikimedia em paralelo, CC0/PD/BY/BY-SA, esconde as já usadas, filtra pelo nome próprio. Veredito por item (✅/🔸/❌) + **1 folha** `.tmp-agente/_candidatas.jpg`: olhe só ela e escolha `nome:i`.
 2. ✅/🔸 com opção boa → `python -I fotos.py baixar .tmp-agente/f.json <proj>/_orig nome:i ...` (espera do Wikimedia já é automática).
 3. ❌ ou nada serve → **print de notícia BR** (abaixo). Sem print → **cartão/traço nosso** (`q.cartao`, `q.traco`, `pixelar.py`): relate e siga. **Máx. 2 buscas por item**; não refaça triagem com sinônimos além disso.
@@ -28,9 +28,9 @@ Você prepara o material visual para que as imagens de trabalho (folhas, recorte
 5. Recorte: `python -I recortar.py <proj>/_orig <proj>/assets/fotos nome nome:x0,y0,x1,y1` (**frações 0–1**) → veja `_rec.png`. Fundo confuso (galho, multidão): retangular (`impresso`). Na dúvida, retangular: recorte só objeto/pessoa com fundo limpo.
 - Licença: CC0/domínio público/CC BY/CC BY-SA. Fonte desconhecida: não baixe, relate. Crédito em `creditos-fotos.json`.
 
-**Prints:** plano JSON em `.tmp-agente/` + `node 00-Sistema/captura/capturar.mjs plano.json <proj>/assets/prints` (largura 700–760, `"carrega":"domcontentloaded"`; já abre em pt-BR). Corte com PIL para `assets/fotos/p_nome.jpg`. **Nada em inglês na tela:** página só em inglês → não use, relate.
+**Prints:** plano JSON em `.tmp-agente/` + `node 00-Sistema/04-Captura/capturar.mjs plano.json <proj>/assets/prints` (largura 700–760, `"carrega":"domcontentloaded"`; já abre em pt-BR). Corte com PIL para `assets/fotos/p_nome.jpg`. **Nada em inglês na tela:** página só em inglês → não use, relate.
 
-**Memes:** `python -I memes.py listar [palavra]` (nunca usados primeiro; regras em `00-Sistema/assets/memes/REGRAS.md`). Sugira 2 a 5, cada um com a piada/fala onde entra. Faltou meme bom: `memes.py pegar` (Mixkit Restricted o comando recusa).
+**Memes:** `python -I memes.py listar [palavra]` (nunca usados primeiro; regras em `00-Sistema/03-Assets/05-Memes/REGRAS.md`). Sugira 2 a 5, cada um com a piada/fala onde entra. Faltou meme bom: `memes.py pegar` (Mixkit Restricted o comando recusa).
 
 **Entrega:**
 - arquivos em `<proj>/assets/fotos/` com os nomes pedidos;
@@ -42,7 +42,7 @@ Você prepara o material visual para que as imagens de trabalho (folhas, recorte
 - **Relatório final em modo caveman** (skill `caveman`): resposta primeiro, sem cerimônia, 1 ideia por frase, em português. Caminhos e números exatos.
 - **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `02-Referencias/01-Docs/01-Estilo-e-Direcao/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
 - **Economia:** leia só o necessário (grep/trechos, nunca arquivo grande inteiro); olhe folhas (1 imagem), nunca foto a foto; scripts já imprimem resumos; agrupe ações de navegador em `browser_batch`.
-- **Nunca:** mostrar o conteúdo de `00-Sistema/segredos/`; resolver CAPTCHA; digitar senha; publicar fora do pedido; deepfake de pessoa real; reutilizar arte de referência.
+- **Nunca:** mostrar o conteúdo de `00-Sistema/08-Segredos/`; resolver CAPTCHA; digitar senha; publicar fora do pedido; deepfake de pessoa real; reutilizar arte de referência.
 - **Projeto limpo:** apague o que você gerou e não é entrega (`02-Referencias/01-Docs/03-Processo-e-Operacao/ORGANIZACAO.md`).
 - Bloqueou (erro 2x, tela inesperada, falta permissão)? Pare e relate em vez de insistir.
 

@@ -10,7 +10,7 @@ metadata:
 
 Em 04/12/2026 o dono pediu as skills vox-director e onetake ("papercraft para desenhar").
 - vox-director (MIT) virou skill `.claude/skills/vox-director` + componentes `PapelColagem.tsx` + itens `recorte`/`resgate` no padrão 01 = **variante 01-D (Quadro papel)**. API Atlas (paga) só com chave e OK do dono.
-- onetake é **PolyForm Noncommercial**; vídeos do @well.free vendem a X-GO (uso comercial), então **nada de código dele** no sistema. Lições reescritas em `02-Referencias/01-Docs/02-Roteiro-e-Conteudo/RITMO.md`; medidor próprio `00-Sistema/bin/ritmo.py` roda no fim do `padrao01.py entrega`.
+- onetake é **PolyForm Noncommercial**; vídeos do @well.free vendem a X-GO (uso comercial), então **nada de código dele** no sistema. Lições reescritas em `02-Referencias/01-Docs/02-Roteiro-e-Conteudo/RITMO.md`; medidor próprio `00-Sistema/01-Bin/ritmo.py` roda no fim do `padrao01.py entrega`.
 
 **Why:** licença não comercial + uso comercial = risco; ideias não têm direito autoral.
 **How to apply:** pedido de papercraft/colagem → 01-D; ⚠️ do ritmo.py → ajustar antes do final. Ver [[estilo-padrao-01]].

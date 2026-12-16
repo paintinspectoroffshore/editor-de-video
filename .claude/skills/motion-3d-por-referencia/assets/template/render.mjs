@@ -36,7 +36,7 @@ const FPS = Number(CFG.fps || 30);
 // Lei do mundo novo: projeto dentro de 04-Projetos só vira vídeo final com DESIGN.md e prancha conferidos (skill direcao-de-arte).
 if (mode === 'video' && (flags.q || 'final') === 'final') {
   for (let d = ROOT; path.dirname(d) !== d; d = path.dirname(d)) {
-    const trava = path.join(path.dirname(path.dirname(d)), '00-Sistema', 'bin', 'design_check.py');
+    const trava = path.join(path.dirname(path.dirname(d)), '00-Sistema', '01-Bin', 'design_check.py');
     if (path.basename(path.dirname(d)) !== '04-Projetos' || !fs.existsSync(trava)) continue;
     try { execFileSync('python', [trava, d, '--final'], { stdio: 'inherit' }); } catch { process.exit(1); }
     break;

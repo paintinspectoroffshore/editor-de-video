@@ -1,6 +1,6 @@
 import sys, os, time, traceback, contextlib, io
 R = r"D:\PROJETOS\1- Projetos\1- Hub Loja\22- VIDEOS"
-sys.path.insert(0, R + r"\00-Sistema\captura"); os.chdir(R + r"\.tmp-agente")
+sys.path.insert(0, R + r"\00-Sistema\04-Captura"); os.chdir(R + r"\.tmp-agente")
 from gravar_jogo import Jogo
 j = Jogo(R + r"\.tmp-agente\perfil2", int(sys.argv[1]), int(sys.argv[2])).abre()
 G = dict(j=j, os=os, time=time, R=R)

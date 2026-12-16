@@ -11,13 +11,13 @@ Esta skill é o `criador-de-carrosseis-simples` (github.com/Felpborges/criador-d
 | (não existe) | `python scripts/entregar.py` → `slides/*.jpg` e `paginas/paginaNN.mp4` no formato do `enviar.py` |
 | `swift scripts/ocr.swift` | não há no Windows: o `periciar.py` segue sem as caixas de OCR (avisa) |
 
-- **Playwright:** `01-Ferramentas/CarrosselVivo/node_modules` (playwright 1.57). O `novo-projeto.py` liga por junção (`mklink /J`), sem admin. O Chrome sem janela é o `chromium_headless_shell-1234` em `%LOCALAPPDATA%\ms-playwright` (troque com a variável `CHROME_HEADLESS`).
+- **Playwright:** `01-Ferramentas/06-CarrosselVivo/node_modules` (playwright 1.57). O `novo-projeto.py` liga por junção (`mklink /J`), sem admin. O Chrome sem janela é o `chromium_headless_shell-1234` em `%LOCALAPPDATA%\ms-playwright` (troque com a variável `CHROME_HEADLESS`).
 - **Pasta do projeto:** sempre `05-Carrosseis/DD-MM-AAAA_slug/` (regra do projeto). Tudo do carrossel fica dentro dela.
 - **Prova (11/12/2026, pasta de teste já apagada):** o teste passou com quadro 0 = PNG (0 px), loop sem emenda (0 px) e som contínuo, 1080×1350, 30 fps, H.264 + AAC.
 
 ## 2. Imagens (no lugar do Higgsfield, que não está ligado aqui)
 Ordem de escolha. Diga no BRIEF qual rota usou.
-1. **Fotos livres:** `python 00-Sistema/bin/fotos.py buscar/baixar` + `recortar.py` (recorte com fundo removido). Não repete fotos já usadas. Créditos ficam em `creditos-fotos.json`, nunca na legenda.
+1. **Fotos livres:** `python 00-Sistema/01-Bin/fotos.py buscar/baixar` + `recortar.py` (recorte com fundo removido). Não repete fotos já usadas. Créditos ficam em `creditos-fotos.json`, nunca na legenda.
 2. **Objeto/produto 3D:** Motor3D (skill `objeto-3d-realista`): `render.mjs peca --alfa` dá o PNG transparente em 4 vistas. Para girar e explodir no carrossel vivo, carregue a peça em three.js dentro do HTML do slide, com rotação e explosão como função pura de `t` (o mesmo contrato do `seek(t)`).
 3. **Rosto do dono:** só com fotos reais que ele colocar em `assets/identidade/` do projeto. Nunca invente o rosto dele.
 4. **fal.ai** (skill `fal-ai-media`), se estiver configurado: mostre a lista e o custo antes de gerar. Nunca peça texto na imagem.
@@ -29,7 +29,7 @@ Ordem de escolha. Diga no BRIEF qual rota usou.
 - **CTA:** palavra-chave do tema ("comenta PASTA") com entregável nomeado. O `enviar.py` já liga "comentou X → link no Direct" (precisa de `link.txt` na pasta; sem link, pergunte ao dono).
 - **Legenda:** até 600 caracteres, até 5 hashtags, sem fontes e sem créditos (o `entregar.py` confere).
 - **Tudo em PT-BR na tela.**
-- **Publicar:** `python scripts/entregar.py` e depois `python 00-Sistema/bin/enviar.py carrossel <slug>` (aceita 2 a 10 itens; com `paginas/*.mp4` publica o carrossel vivo).
+- **Publicar:** `python scripts/entregar.py` e depois `python 00-Sistema/01-Bin/enviar.py carrossel <slug>` (aceita 2 a 10 itens; com `paginas/*.mp4` publica o carrossel vivo).
 - **Proibido** (aula + projeto): neon, ciano, texto em degradê, tudo entrando com fade, explosão genérica de partículas, texto nos cantos do contador (superior direito) e do som (inferior direito), margem de 72 px.
 
 ## 4. Os modelos no Studio (Carrosséis › Modelos, C37 a C45)

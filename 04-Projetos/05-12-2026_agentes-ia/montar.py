@@ -1,7 +1,7 @@
 # Padrão 01 FIO CONTÍNUO (padrão atual): 4 agentes de IA. Rode da raiz:
 #   python 04-Projetos/05-12-2026_agentes-ia/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 from quadro import Quadro
 q = Quadro(A, continuo=True); p = q.p
 R, B = "vermelho", "azul"

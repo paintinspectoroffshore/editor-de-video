@@ -12,7 +12,7 @@ Padrões aprovados pelo usuário. Diga "padrão 01" para produzir no mesmo estil
 | **C01** | Carrossel animado (fluxo) | `05-Carrosseis/01-12-2026_immich-google-fotos/` | `CarrosselQuadro` | 01/12/2026 |
 
 ## 01 · Quadro de briefing
-- **PADRÃO OFICIAL = VÍDEO 01 desde 09/12/2026:** `06-Videos-Prontos/123-blockchain-caderno.mp4` / `04-Projetos/09-12-2026_blockchain-caderno/montar.py`; código para copiar = `00-Sistema/templates/padrao01_montar.py` (o `padrao01.py novo` já copia). Seta fina ligando título/foto/meme de cena em cena, desenhos técnicos de traço fino, câmera contínua (`q.deslize`) e câmera ponte entre cenas; em toda cena seta de fluxo fina, cota azul, ímã, carimbo vermelho, elipse no dado-chave (gramática da ref. 87). Anterior: vídeo 89 muse-criador (06/12/2026).
+- **PADRÃO OFICIAL = VÍDEO 01 desde 09/12/2026:** `06-Videos-Prontos/123-blockchain-caderno.mp4` / `04-Projetos/09-12-2026_blockchain-caderno/montar.py`; código para copiar = `00-Sistema/02-Templates/padrao01_montar.py` (o `padrao01.py novo` já copia). Seta fina ligando título/foto/meme de cena em cena, desenhos técnicos de traço fino, câmera contínua (`q.deslize`) e câmera ponte entre cenas; em toda cena seta de fluxo fina, cota azul, ímã, carimbo vermelho, elipse no dado-chave (gramática da ref. 87). Anterior: vídeo 89 muse-criador (06/12/2026).
 - **Regras fixas:** (1) gancho forte nos 3 s + chamada curta no início; (2) sempre bem-humorado: memes, GIFs, fotos engraçadas e vídeo real quando houver; (3) didático, estilo documentário (o quê → como → prova → consequência); (4) voz Well natural, CTA final acelerado (`tempoFinal: 1.15`); (5) sempre fecha com conclusão, desfecho ou pergunta do tema.
 - **Origem:** opuscar 87 (`02-Referencias/03-Frames/15-Opuscar/87_briefing-board.jpg`; guia de Lemo-Opuscar by Lemomo, LemoLab, usado só como guia).
 - **Visual:** um quadro branco único, filmado, com luz de janela. Fotos reais recortadas com sombra, etiquetas com ímã, cotas azuis, carimbos, letra de marcador.
@@ -24,7 +24,7 @@ Padrões aprovados pelo usuário. Diga "padrão 01" para produzir no mesmo estil
 - **CTA falado (desde 29/11/2026):** "Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui."
 - **Humor:** todo vídeo leva 2 a 5 memes em GIF da biblioteca, como tempero e nunca como conteúdo principal.
 - **Nunca repetir imagem** de vídeo anterior.
-- **Código:** `01-Ferramentas/Remotion/src/quadro/VideoQuadro.tsx`. Itens: `foto impresso etiqueta texto numero linha cota elipse xis caixa desenho carimbo cartao balao ima regua fala traco`; `foto` aceita `bug` (falha visual).
+- **Código:** `01-Ferramentas/27-Remotion/src/quadro/VideoQuadro.tsx`. Itens: `foto impresso etiqueta texto numero linha cota elipse xis caixa desenho carimbo cartao balao ima regua fala traco`; `foto` aceita `bug` (falha visual).
 - **Como repetir:** skill `quadro` (`padrao01.py`, `fotos.py`, `recortar.py`).
 - **Cuidados:** crédito das fotos fora da legenda (`creditos-fotos.json`; regra de 04/12/2026); texto dentro da célula de 1060 px. Fotos livres (CC0, CC BY, CC BY-SA) podem ser baixadas sem pedir (usuário, 29/11/2026): relatar no fim e guardar `creditos-fotos.json`.
 
@@ -41,7 +41,7 @@ Padrões aprovados pelo usuário. Diga "padrão 01" para produzir no mesmo estil
 ## 01-C · Quadro pixel misto (variante do padrão 01)
 - **Quando usar:** "pixel art", "pixel 2D", "pixelado", "estilo do robozinho pixel", "padrão 01-C", "igual ao vídeo 70". Sem isso, padrão 01 puro. O padrão continua sendo o 01.
 - **O que é:** o padrão 01 inteiro (quadro, câmera, legenda, textos, voz Well, CTA), mas as figuras misturam **três camadas**: pixel art 2D (objetos e metáforas, 2–3 por cena), **fotos reais recortadas** (pessoas e coisas da notícia, até 1 por cena) e **memes GIF** sem inglês (3–4 por vídeo). **Nunca 100% pixel** (vídeo 69, só pixel, foi reprovado).
-- **Pixel art:** paleta fixa da referência (creme, marrom, laranja, céu, verde, tinta `#1d2033`), cerca de 34 px ampliados em blocos, contorno de 1 px, linhas internas, sombra embaixo/direita, brilho em cima/esquerda e relevo de 1 px como tecla. Fonte: Noto Emoji (Apache 2.0) redesenhado por `00-Sistema/bin/pixelar.py`. Nada de emoji com texto.
+- **Pixel art:** paleta fixa da referência (creme, marrom, laranja, céu, verde, tinta `#1d2033`), cerca de 34 px ampliados em blocos, contorno de 1 px, linhas internas, sombra embaixo/direita, brilho em cima/esquerda e relevo de 1 px como tecla. Fonte: Noto Emoji (Apache 2.0) redesenhado por `00-Sistema/01-Bin/pixelar.py`. Nada de emoji com texto.
 - **Frame e DNA:** `02-Referencias/03-Frames/03-Quadro-Branco/100_quadro-pixel-misto.jpg` · `02-Referencias/02-Catalogo/03-Quadro-Branco/100_quadro-pixel-misto/` (DNA.md detalhado, quadros, trecho).
 - **Como repetir:** skill `quadro`, seção "Pixel art (01-C)".
 
@@ -50,4 +50,4 @@ Padrões aprovados pelo usuário. Diga "padrão 01" para produzir no mesmo estil
 - **Origem:** fusão do padrão 01 (quadro branco filmado, ímãs, grafite/azul/vermelho, legenda clara) com a ref. 57 do catálogo (diagrama que se monta).
 - **Formato:** 3 a 4 páginas, cada uma um vídeo 4:5 de 9 a 11 s; cartões pousam, setas são desenhadas, ponto vermelho corre e acende os cartões.
 - **Visual:** perfil + barra de progresso no topo; ícones de linha (sem emoji); cartões de papel com faixa de cor e número; notas a marcador e 1–2 memes presos; `fonte:` no rodapé de toda página com número.
-- **Modelo:** `00-Sistema/templates/carrossel-animado.json`. **Como repetir:** skill `carrossel-animado`. Envio: `enviar.py carrossel <slug>` (mp4 por página).
+- **Modelo:** `00-Sistema/02-Templates/carrossel-animado.json`. **Como repetir:** skill `carrossel-animado`. Envio: `enviar.py carrossel <slug>` (mp4 por página).

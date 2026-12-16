@@ -1,7 +1,7 @@
 # Padrão 01 (DNA do vídeo 01) · A civilização invisível.
 # Rode da raiz:  python 04-Projetos/09-12-2026_civilizacao-invisivel/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3950  # 9 células; a conclusão é a revela

@@ -88,7 +88,7 @@
 - Gratuito (FSL-1.1 = uso livre para uso próprio; vira Apache/MIT depois de 2 anos). Dá para usar na loja X-GO, mas **não** para revender como produto concorrente da ferramenta.
 
 ## Contras
-- **v0.1.9, "Windows é o mais novo e menos testado"** (palavras do briefing): terá bugs, quedas, falta de recursos (filtros, fontes, áudio, codecs) em relação ao Remotion, já maduro neste projeto (`01-Ferramentas/Remotion`, estilos `src/editorial`, motor.mjs).
+- **v0.1.9, "Windows é o mais novo e menos testado"** (palavras do briefing): terá bugs, quedas, falta de recursos (filtros, fontes, áudio, codecs) em relação ao Remotion, já maduro neste projeto (`01-Ferramentas/27-Remotion`, estilos `src/editorial`, motor.mjs).
 - Exige GPU **DirectX 12 ou Vulkan**; a GTX 750 (Maxwell 1ª geração, 2014) roda DX12 no nível mínimo e Vulkan só em drivers recentes, mas **não há garantia** de que os recursos usados (compute, texturas grandes, 4 GB de VRAM) funcionem. Vale testar antes de migrar qualquer coisa.
 - 6 cenas 720p ≠ nossos vídeos (1080×1920, 60–90 s, texto/legenda pesada, ElevenLabs, mosaicos de prévia). Sem prova de qualidade de **tipografia, desfoque, sombras e legendas** que a `FOLHA-DE-ESTILO` exige.
 - Duplica pipeline: o projeto inteiro (blocos, `produzir.py`, `motor.mjs`, agentes `produtor`/`designer`) está em Remotion. Trocar custa semanas; coexistir custa manutenção.
@@ -96,8 +96,8 @@
 
 ## Riscos
 1. **Instalador remoto `irm … | iex` executa um script da internet sem revisão e com os seus privilégios**: se o domínio/CDN for comprometido, vira execução arbitrária. Mitigação: baixar o `install.ps1` primeiro, **ler** (sem executar), conferir hash/assinatura e a fonte no GitHub; rodar em usuário sem admin e, melhor, em máquina virtual/pasta isolada; criar ponto de restauração.
-2. **Escreve em `~\.claude\skills`** (a pasta de skills do Claude Code): código/prompt de terceiros passa a influenciar o agente, que tem acesso ao projeto, às chaves em `00-Sistema/segredos/` e ao Instagram. Riscos: prompt-injection via skill, exfiltração. Mitigação: instalar em cópia do projeto; revisar cada `SKILL.md` antes de ativar; manter chaves fora do alcance durante o teste.
-3. **Atualização diária** (o ciclo de releases): mudanças quebram renders; reprodutibilidade fraca. Mitigação: **fixar versão** (v0.1.9), desligar auto-update, guardar o binário em `00-Sistema/cache/`.
+2. **Escreve em `~\.claude\skills`** (a pasta de skills do Claude Code): código/prompt de terceiros passa a influenciar o agente, que tem acesso ao projeto, às chaves em `00-Sistema/08-Segredos/` e ao Instagram. Riscos: prompt-injection via skill, exfiltração. Mitigação: instalar em cópia do projeto; revisar cada `SKILL.md` antes de ativar; manter chaves fora do alcance durante o teste.
+3. **Atualização diária** (o ciclo de releases): mudanças quebram renders; reprodutibilidade fraca. Mitigação: **fixar versão** (v0.1.9), desligar auto-update, guardar o binário em `00-Sistema/07-Cache/`.
 4. **GPU antiga / driver**: falhas só em runtime (artefatos, crash, TDR do Windows). Um render de 90 s pode travar a máquina de trabalho.
 5. **Licença FSL**: restringe uso comercial concorrente; checar o texto antes de embutir em produto da X-GO.
 6. Alegações do vídeo = marketing do próprio autor do site; terceiros não verificaram.

@@ -5,7 +5,7 @@ Busca pela API do GitHub (~150 repositórios, 22 buscas), ordenados por estrelas
 Regras de uso:
 - **Ler e estudar sempre pode.** Para instalar, leia antes o `SKILL.md` e os scripts (uma skill roda código na sua máquina).
 - **AGPL-3.0** (OpenMontage, guizang, pireel): copiar o código obriga a abrir o seu. Só estude; reescreva a ideia com palavras e código nossos.
-- Já temos: `hyperframes` (skill instalada), `remotion-best-practices`, `barty-motion` e `vox-ai` em `01-Ferramentas/refs-motion/`.
+- Já temos: `hyperframes` (skill instalada), `remotion-best-practices`, `barty-motion` e `vox-ai` em `01-Ferramentas/26-Refs-motion/`.
 
 ## 1. Carrossel (o ponto mais fraco hoje: só 1 carrossel feito)
 
@@ -100,7 +100,7 @@ Regras de uso:
 
 | Repo | ★ | Licença | O que tem | Decisão |
 |---|---|---|---|---|
-| [aykutucesai/motionforge](https://github.com/aykutucesai/motionforge) | 299 | MIT | 100 estilos 9:16 no formato Opuscar: `STYLE.md` + `preview.gif` + cena HTML/GSAP/three.js rodável | ✅ **INSTALADO**: 15 estilos viraram cards MF-01–15 (`motionforge.py`, `01-Ferramentas/MotionForge`) |
+| [aykutucesai/motionforge](https://github.com/aykutucesai/motionforge) | 299 | MIT | 100 estilos 9:16 no formato Opuscar: `STYLE.md` + `preview.gif` + cena HTML/GSAP/three.js rodável | ✅ **INSTALADO**: 15 estilos viraram cards MF-01–15 (`motionforge.py`, `01-Ferramentas/18-MotionForge`) |
 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 2,5 mil | MIT | minecraft/voxel, kurzgesagt, low-poly, map-route (template.html + build.py) | BAIXADO para estudo (`refs-motion/claude-animation-skills`; sem prévia em vídeo) |
 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5 mil | Apache | 14 modelos HTML (glitch, light leak, gráfico NYT) com SKILL.md | PRÓXIMA LEVA |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99 mil | Apache | ~230 blocos de efeito com prévia mp4 | ✅ **INSTALADO 11/12** (ver leva abaixo) |
@@ -111,21 +111,21 @@ Regras de uso:
 
 | Repo | Licença | O que veio | Onde ficou |
 |---|---|---|---|
-| [cth9191/animate](https://github.com/cth9191/animate) | MIT | skill `animate` (7 looks em canvas, gramática de história, trilha sintetizada, revisão medida) | `.claude/skills/animate` · demos PT-BR `01-Ferramentas/Animate/demos` · cards AN-01–07 |
-| [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion) | MIT | skills `cm-motion-design`, `cm-review-loop`, `cm-sound-design`, `cm-web-sims`; toolkit Remotion + sims | `01-Ferramentas/ClaudeMotion` · cards CM-01–03 (sim "dossier" de fora: monta ficha de pessoa a partir de usuário) |
+| [cth9191/animate](https://github.com/cth9191/animate) | MIT | skill `animate` (7 looks em canvas, gramática de história, trilha sintetizada, revisão medida) | `.claude/skills/animate` · demos PT-BR `01-Ferramentas/02-Animate/demos` · cards AN-01–07 |
+| [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion) | MIT | skills `cm-motion-design`, `cm-review-loop`, `cm-sound-design`, `cm-web-sims`; toolkit Remotion + sims | `01-Ferramentas/09-ClaudeMotion` · cards CM-01–03 (sim "dossier" de fora: monta ficha de pessoa a partir de usuário) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | skills `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `remotion-to-hyperframes`, `reverse-any-video`, `style-sampling`, `slideshow`, `figma`, `motion-doctrine`, `cut-the-curve`, `seam-craft`, `captions-overlay`; 147 prévias oficiais | cards HF-* (`github_motion.py indice/previas/hf-novo`) |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | licença Remotion (grátis p/ pessoa e empresa pequena) | skills oficiais 4.0.549 (nova: `remotion-elements`) | `.claude/skills/remotion-best-practices` atualizada; pacotes úteis p/ estudar: `light-leaks`, `motion-blur`, `noise`, `starburst`, `rough-notation`, `svg-3d-engine`, `lottie` |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | skill de direção de movimento (Disney, easing, coreografia) | `.claude/skills/lottie-motion-design` |
 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | MIT | player de Lottie JSON (sem skill nem vídeo) | motor `lottie` no Studio (usar via `@remotion/lottie` ou `lottie.loadAnimation` + `goToAndStop`) |
 | [ant-design/ant-motion](https://github.com/ant-design/ant-motion) | MIT | site/biblioteca React de animação de interface (rc-tween-one, queue-anim, texty); sem skill nem vídeo pronto | só estudo (`refs-motion/gh-ant-motion`): ideias de entrada em fila e texto por letra |
 
-Clones rasos (só leitura, fora do git) em `01-Ferramentas/refs-motion/gh-*/`.
+Clones rasos (só leitura, fora do git) em `01-Ferramentas/26-Refs-motion/gh-*/`.
 
 ## Leva 4 (16/12/2026): desenho em código e colagem halftone
 
 | Repo | Licença | O que tem | Decisão |
 |---|---|---|---|
-| [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | Apache-2.0 | 32 estilos de traço em código, motor Node (canvas/three.js), timelapse de desenho, explicador, máquina, filme de lançamento | ✅ **INSTALADO 16/12**: skill `anidoodle`, motor `01-Ferramentas/Anidoodle/engine` (sem testes/reviews/legacy), galeria em `05-Github-Motion/anidoodle/`, cards AD-01–03 |
+| [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | Apache-2.0 | 32 estilos de traço em código, motor Node (canvas/three.js), timelapse de desenho, explicador, máquina, filme de lançamento | ✅ **INSTALADO 16/12**: skill `anidoodle`, motor `01-Ferramentas/01-Anidoodle/engine` (sem testes/reviews/legacy), galeria em `05-Github-Motion/anidoodle/`, cards AD-01–03 |
 | [MegaTroll222/VOX-COLLAGE-BROLL](https://github.com/MegaTroll222/VOX-COLLAGE-BROLL) | MIT | skill de B-roll em colagem halftone, 3 portões, prompts, QA e voz; usa MaxFusion (pago) | ✅ **INSTALADO 16/12**: skill `vox-collage-broll` (aviso de custo no topo), 3 demos mp4, cards VB-01–03 |
 
 ## Leva 5 do painel: "GitHub Leva 4" (16/12/2026, pedido do dono)

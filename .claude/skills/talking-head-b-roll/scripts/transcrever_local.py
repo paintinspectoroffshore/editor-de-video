@@ -2,7 +2,7 @@
 import json, sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "00-Sistema/bin"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "00-Sistema/01-Bin"))
 from legendar import carregar_audio  # ffmpeg direto: faster-whisper 1.2.1 quebra com PyAV 19
 from faster_whisper import WhisperModel
 

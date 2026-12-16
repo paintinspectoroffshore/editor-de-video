@@ -2,7 +2,7 @@
 # Regra do dono (10/12/2026): nada repetido (foto, meme, traço) e MUITOS traços finos, cada um diferente.
 # Rode da raiz:  python 04-Projetos/10-12-2026_alucinacao-ia/montar.py
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 5540  # 4 linhas × 3 colunas

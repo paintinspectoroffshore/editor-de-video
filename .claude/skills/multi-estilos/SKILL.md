@@ -5,7 +5,7 @@ description: ESTILO 117 VÁRIOS ESTILOS EM UM VÍDEO SÓ. Reel 9:16 em 2 ou 3 at
 
 # Vários estilos em um vídeo só (117)
 
-Antes: skills `fluxo-trabalho` e `direcao-de-arte`. Comando: `python 00-Sistema/bin/multi117.py`. Motor: `01-Ferramentas/Reel3D` (looks em `src/looks/`, modelos em `modelos/multi117/`).
+Antes: skills `fluxo-trabalho` e `direcao-de-arte`. Comando: `python 00-Sistema/01-Bin/multi117.py`. Motor: `01-Ferramentas/24-Reel3D` (looks em `src/looks/`, modelos em `modelos/multi117/`).
 Vídeo-modelo: `06-Videos-Prontos/212-vaga-dos-agentes-v2.mp4`; código em `04-Projetos/16-12-2026_vaga-dos-agentes/`. **Copie o acabamento, nunca o mundo dele** (cadeira, crachás, gavetas, chave, executivos).
 
 ## 1. A regra que segura tudo

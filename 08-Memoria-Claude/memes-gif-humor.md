@@ -11,4 +11,4 @@ metadata:
 29/11/2026: pediu pasta de memes em GIF e que os vídeos tenham sempre "uma pitada cômica", sem ser o conteúdo principal. No mesmo dia mandou baixar os GIFs relacionados de uma página do GIPHY ("esses são os melhores") e pediu: "sempre tire as logomarcas e nomes que não fazem parte do meme".
 
 **Why:** identidade divertida e tela limpa, sem marca de terceiros.
-**How to apply:** 2 a 5 por vídeo com `q.gif`; regras em `00-Sistema/assets/memes/REGRAS.md`, índice em `INDICE.md`. GIF com marca vai para `_fora/` (não apagar nem recortar a marca). GIPHY = licença não verificada: avisar antes de usar em vídeo de venda. Liga com [[estilo-quadro-briefing]] e [[cta-well-machado]].
+**How to apply:** 2 a 5 por vídeo com `q.gif`; regras em `00-Sistema/03-Assets/05-Memes/REGRAS.md`, índice em `INDICE.md`. GIF com marca vai para `_fora/` (não apagar nem recortar a marca). GIPHY = licença não verificada: avisar antes de usar em vídeo de venda. Liga com [[estilo-quadro-briefing]] e [[cta-well-machado]].

@@ -4,16 +4,16 @@ description: JOÃO · vlog de treino HORIZONTAL 16:9 recriado de referência (re
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
-# JOÃO · vlog de treino 16:9 (motor `00-Sistema/bin/joao.py`)
+# JOÃO · vlog de treino 16:9 (motor `00-Sistema/01-Bin/joao.py`)
 
 Antes: skill `fluxo-trabalho`. **Não leia o `joao.py` inteiro**: o `--help` e esta página bastam.
 Projeto modelo: `04-Projetos/11-12-2026_backday-recriado/` (tudo do vídeo está no `projeto.json`). Vídeo pronto: `saida/backday-recriado.mp4`.
 DNA da referência: `02-Referencias/04-Colecoes/07-Joao-Backday/DNA.md` (+ `BIBLIOTECA/`, `mosaico.jpg`, `ref.mp4`).
 
 ## 1. Mudar algo no vídeo que já existe (o caso mais comum, ~1 min)
-Edite só o `projeto.json` e rode `python -I 00-Sistema/bin/joao.py render backday-recriado`. O cache refaz só o que mudou.
+Edite só o `projeto.json` e rode `python -I 00-Sistema/01-Bin/joao.py render backday-recriado`. O cache refaz só o que mudou.
 | Quero mudar | Campo do `projeto.json` |
 |---|---|
 | texto de uma legenda/rótulo/título | `camadas.<nome>` (HTML; fontes `S` sans 800, `S6` sans 600, `R` serif itálica; posição em px do quadro 1920×1080) |
@@ -30,13 +30,13 @@ Prévia rápida: `render <slug> --rapido` (sem estabilização). Final: sem `--r
 
 ## 2. Comandos
 ```
-python -I 00-Sistema/bin/joao.py novo <slug> [--de backday-recriado]   # pasta nova com o projeto.json do modelo
-python -I 00-Sistema/bin/joao.py baixar <slug> <id|url> ...            # Reels → clipes/ (4 em paralelo)
-python -I 00-Sistema/bin/joao.py cortes <video.mp4>                     # cortes + total + BPM da referência
-python -I 00-Sistema/bin/joao.py folha <slug> [clipe ...]               # previa/_CLIPES.jpg: 1 quadro/s, número = segundo
-python -I 00-Sistema/bin/joao.py recortes <slug>                        # previa/_RECORTES.jpg
-python -I 00-Sistema/bin/joao.py render <slug> [--rapido]               # saida/<slug>.mp4 + previa/_MOSAICO.jpg + CHECAGEM
-python -I 00-Sistema/bin/joao.py conferir <slug>                        # cortes no quadro + luz × referência
+python -I 00-Sistema/01-Bin/joao.py novo <slug> [--de backday-recriado]   # pasta nova com o projeto.json do modelo
+python -I 00-Sistema/01-Bin/joao.py baixar <slug> <id|url> ...            # Reels → clipes/ (4 em paralelo)
+python -I 00-Sistema/01-Bin/joao.py cortes <video.mp4>                     # cortes + total + BPM da referência
+python -I 00-Sistema/01-Bin/joao.py folha <slug> [clipe ...]               # previa/_CLIPES.jpg: 1 quadro/s, número = segundo
+python -I 00-Sistema/01-Bin/joao.py recortes <slug>                        # previa/_RECORTES.jpg
+python -I 00-Sistema/01-Bin/joao.py render <slug> [--rapido]               # saida/<slug>.mp4 + previa/_MOSAICO.jpg + CHECAGEM
+python -I 00-Sistema/01-Bin/joao.py conferir <slug>                        # cortes no quadro + luz × referência
 ```
 
 ## 3. Recriar do zero (o passo a passo exato que fez o backday-recriado)
@@ -54,7 +54,7 @@ python -I 00-Sistema/bin/joao.py conferir <slug>                        # cortes
 - **Cortes por quadro, não por segundo**: cada plano tem `round(fim*fps) - round(início*fps)` quadros (`-frames:v`). Com `-t` arredondado, os cortes atrasaram até 0,12 s no fim.
 - **Fonte no Chrome**: `setContent` não carrega `file://` → fontes em base64 (o `joao_textos.mjs` já faz).
 - **PNG no overlay**: `-loop 1` + `eof_action=pass`, senão o rótulo some depois do 1.º quadro.
-- **Título atrás da pessoa**: isnet na CPU leva ~13 s/quadro. O motor roda 1 quadro a cada 3, interpola e guarda as máscaras em `00-Sistema/cache/joao/<pasta>/mascaras_*`. Mudar texto não refaz a máscara; mudar o plano do título refaz (~3 min).
+- **Título atrás da pessoa**: isnet na CPU leva ~13 s/quadro. O motor roda 1 quadro a cada 3, interpola e guarda as máscaras em `00-Sistema/07-Cache/05-Joao/<pasta>/mascaras_*`. Mudar texto não refaz a máscara; mudar o plano do título refaz (~3 min).
 - `drawtext` do ffmpeg quebra neste PC (fontconfig): nunca use; texto sempre por camada PNG.
 - Saída no console: emojis exigem UTF-8 (o motor já reconfigura o stdout).
 - `dissecar.py conferir` leva mais de 10 min: use `joao.py conferir`, que leva segundos.

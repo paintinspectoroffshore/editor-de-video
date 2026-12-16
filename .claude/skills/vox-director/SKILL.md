@@ -4,16 +4,16 @@ description: "Papercraft / colagem de papel estilo Vox (recorte rasgado, fita, r
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/01-Bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 ## ⚠️ USO NESTE PROJETO (leia primeiro, PT-BR)
-Instalada em 04/12/2026 (MIT, Alisa Qian). O texto abaixo deste bloco é o original, em inglês, e assume a API paga **Atlas Cloud** (imagem + vídeo por IA). Aqui **não há chave Atlas**: não rode `keyframes.py`/`clips.py`/`audio.py` sem a chave em `00-Sistema/segredos/` **e** o OK do dono para o custo (~US$0,08 por imagem, mais por clipe).
+Instalada em 04/12/2026 (MIT, Alisa Qian). O texto abaixo deste bloco é o original, em inglês, e assume a API paga **Atlas Cloud** (imagem + vídeo por IA). Aqui **não há chave Atlas**: não rode `keyframes.py`/`clips.py`/`audio.py` sem a chave em `00-Sistema/08-Segredos/` **e** o OK do dono para o custo (~US$0,08 por imagem, mais por clipe).
 
 **Caminho padrão (grátis, local, rápido):**
 1. **Variante 01-D "Quadro papel"** (padrão 01 + colagem): no `montar.py`, troque parte das fotos por
    `q.recorte("arquivo.jpg", t, x, y, w, ret=True, leg="…", papel="#f6f1e4", fita=True, rot=2)` (foto/print em papel de borda rasgada, fita e retícula) e use
    `q.resgate("PALAVRA", t, x, y, tam=110, passo=.05)` (manchete "carta de resgate", letra por letra) no gancho ou na virada. 1–3 recortes por cena, 1–2 resgates por vídeo.
-2. **Colagem pura** (vídeo inteiro em papel, sem quadro branco): componentes em `01-Ferramentas/Remotion/src/componentes/motion/PapelColagem.tsx`:
+2. **Colagem pura** (vídeo inteiro em papel, sem quadro branco): componentes em `01-Ferramentas/27-Remotion/src/componentes/motion/PapelColagem.tsx`:
    `FundoPapel` (1 cor chapada forte por bloco; a paleta viaja: sépia → cores pop → dourado), `RecortePapel` (cartão rasgado + fita + retícula, entradas `voa`/`tapa`/`cai`/`pop` com overshoot e balanço), `FotoRecortada` (PNG de `recortar.py` com contorno branco de revista), `MancheteResgate`, `ConfetePapel` (só 1 cena de celebração). Amostra: `02-Referencias/03-Frames/04-Motion-Graphics/M19_colagem-de-papel.jpg` (composição `Vitrine`).
 
 **O que aproveitar do original (vale para qualquer estilo):**

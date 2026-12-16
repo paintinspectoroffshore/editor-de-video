@@ -2,7 +2,7 @@
 # Até 40 s: 6 células (quadro.H = 3250) + revela. Universo: viagem de 1999 da sala de controle à sonda e de volta; a porta dos dois educados costura.
 # Traços finos novos em finos_31.ts. Fala 7 divide a última célula (metade de baixo) e a revela abre em "botão".
 import os, sys
-A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "bin"))
+A = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(A, "..", "..", "00-Sistema", "01-Bin"))
 import quadro
 from quadro import Quadro
 quadro.H = 3250
