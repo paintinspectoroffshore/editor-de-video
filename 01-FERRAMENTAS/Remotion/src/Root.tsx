@@ -26,7 +26,7 @@ import { VideoEstilos, calcularMetadadosEstilos10 } from "./estilos10/VideoEstil
 import { RoteiroE } from "./estilos10/base";
 import { VideoPoster104, calcularMetadadosPoster104, RoteiroP as RoteiroP104 } from "./poster104/VideoPoster104";
 
-// Só estilos ATIVOS e SOB PEDIDO (02-REFERENCIAS/ESTILOS.md). Os 14 LEGADO (Editorial, Impacto, Dossie, Cronica, Leonida,
+// Só estilos ATIVOS e SOB PEDIDO (02-Referencias/01-Docs/01-Estilo-e-Direcao/ESTILOS.md). Os 14 LEGADO (Editorial, Impacto, Dossie, Cronica, Leonida,
 // GtaReal, Trajeto, Traco, SplitTH, Observacao/ObservacaoYt, Relevo, Mostruario, Showreel, InkDoodle) saíram daqui em
 // 11/12/2026: o código continua em src/<estilo>/ (estilos ativos importam peças deles). Para reabrir um vídeo antigo,
 // recupere o bloco <Composition> do histórico do git (commit da auditoria de 11/12/2026).
@@ -44,7 +44,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Estilo 103: isométrico editorial (three.js + receitas3d) */}
     <Composition id="Isometrico" component={VideoIsometrico} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={60} defaultProps={{ base: "", cenas: [{ duracao: 2 }], planos: [] } as RoteiroI} calculateMetadata={calcularMetadadosIsometrico} />
     {/* Estilo 104: pôster suíço, círculo vermelho, recorte P&B (BIBLIOTECA 104) */}
-    {/* Estilos 105–114: um motor, dez direções de arte (02-REFERENCIAS/CATALOGO/_ESTILOS10/LEIA.md) */}
+    {/* Estilos 105–114: um motor, dez direções de arte (02-Referencias/04-Colecoes/04-Estilos10/LEIA.md) */}
     <Composition id="Estilos10" component={VideoEstilos} width={1080} height={1920} fps={30} durationInFrames={60} defaultProps={{ estilo: "105", base: "", duracao: 2, falas: [] } as RoteiroE} calculateMetadata={calcularMetadadosEstilos10} />
     <Composition id="Poster104" component={VideoPoster104} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={60} defaultProps={{ base: "", cenas: [{ duracao: 2 }], planos: [] } as RoteiroP104} calculateMetadata={calcularMetadadosPoster104} />
     {/* Carrossel ANIMADO C01 (padrão de carrossel): 1 página = 1 vídeo 4:5 */}
@@ -68,7 +68,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OpuscarCircuitBoard" component={CircuitBoard} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_CIRCUIT} defaultProps={{}} />
     <Composition id="OpuscarOscilloscope" component={Oscilloscope} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_OSCILLOSCOPE} defaultProps={{}} />
     <Composition id="OpuscarDarkKeynoteNegocio" component={DarkKeynoteNegocio} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={288} defaultProps={PADRAO_DKN} calculateMetadata={calcularMetadadosDKN} />
-    {/* Vitrine das técnicas de motion (02-REFERENCIAS/TECNICAS-MOTION.md) */}
+    {/* Vitrine das técnicas de motion (02-Referencias/01-Docs/01-Estilo-e-Direcao/TECNICAS-MOTION.md) */}
     <Composition id="Vitrine" component={Vitrine} width={FORMATO.largura} height={FORMATO.altura} fps={FORMATO.fps} durationInFrames={DURACAO_VITRINE} defaultProps={{}} />
   </>
 );

@@ -30,7 +30,7 @@ async function loadChromium() {
     try { return createRequire(process.cwd() + '/')(name).chromium; } catch {}
   }
   // X-GO: playwright-core já instalado no projeto
-  try { return createRequire(new URL('../../../../01-FERRAMENTAS/CarrosselVivo/package.json', import.meta.url))('playwright-core').chromium; } catch {}
+  try { return createRequire(new URL('../../../../01-Ferramentas/CarrosselVivo/package.json', import.meta.url))('playwright-core').chromium; } catch {}
   throw new Error('playwright-core not found: run `npm i playwright-core` in this folder');
 }
 

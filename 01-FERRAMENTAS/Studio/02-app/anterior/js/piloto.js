@@ -27,7 +27,7 @@
     render(host) {
       host.appendChild(h('div', { class: 'hero-simples' },
         h('h1', null, 'Peça qualquer coisa. ', h('span', { class: 'grad-rosa' }, 'O Claude pilota.')),
-        h('p', null, 'O projeto é o motor (skills, scripts, estilos, Atlas, Motor3D); o Claude Code é o piloto: escolhe o que usar, quando e como, cria a pasta e para na sua aprovação. Arraste um vídeo ou imagem para a caixa: o arquivo é salvo em 07-VIDEO-BRUTO/_inbox e o Claude recebe o caminho.')));
+        h('p', null, 'O projeto é o motor (skills, scripts, estilos, Atlas, Motor3D); o Claude Code é o piloto: escolhe o que usar, quando e como, cria a pasta e para na sua aprovação. Arraste um vídeo ou imagem para a caixa: o arquivo é salvo em 07-Video-Bruto/_inbox e o Claude recebe o caminho.')));
       const caixa = XG.caixaPrompt({ aba: 'piloto', duracao: false, placeholder: 'Ex.: "copie o estilo deste vídeo e faça um Reel sobre o Ollama" (arraste o vídeo aqui)' });
       const grade = h('div', { class: 'piloto-grade' });
       CAPACIDADES.forEach((c) => grade.appendChild(h('button', { type: 'button', class: 'piloto-cap', onclick: () => { caixa.definirTexto(c.modelo); caixa.el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } },

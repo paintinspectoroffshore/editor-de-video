@@ -1,5 +1,5 @@
 {
- "_leia": "LEI DO MUNDO NOVO. 'cards': id do card -> o que aparece no vídeo de referência e é PROIBIDO num vídeo novo (a não ser que o roteiro do dono fale daquilo). 'tecnica': o que o card empresta (só Atlas 3D; nos outros vale a descrição do card). 'livres': cards em que o dono pode pedir cópia fiel. Quem lê: 00-SISTEMA/bin/mundos.py (pedido do Studio, pasta do projeto, design_check.py, atlas.py).",
+ "_leia": "LEI DO MUNDO NOVO. 'cards': id do card -> o que aparece no vídeo de referência e é PROIBIDO num vídeo novo (a não ser que o roteiro do dono fale daquilo). 'tecnica': o que o card empresta (só Atlas 3D; nos outros vale a descrição do card). 'livres': cards em que o dono pode pedir cópia fiel. Quem lê: 00-Sistema/bin/mundos.py (pedido do Studio, pasta do projeto, design_check.py, atlas.py).",
  "livres": {
   "115": "só quando o dono mandar uma referência dele e escrever IGUAL"
  },
@@ -390,6 +390,110 @@
    "taxímetro",
    "casinha ao lado do paredão",
    "torre de energia"
+  ],
+  "RS-01": [
+   "foguete",
+   "nave",
+   "órbita"
+  ],
+  "RS-02": [
+   "foguete",
+   "torre de lançamento",
+   "nuvem de algodão"
+  ],
+  "RS-03": [
+   "foguete",
+   "sol com rosto",
+   "carta celeste"
+  ],
+  "RS-04": [
+   "foguete",
+   "ilha",
+   "mar listrado"
+  ],
+  "RS-05": [
+   "foguete",
+   "contagem de lançamento"
+  ],
+  "RV-01": [
+   "data center",
+   "galpão",
+   "cidade apagada"
+  ],
+  "RV-02": [
+   "dado",
+   "dados de jogo",
+   "tabuleiro rosa"
+  ],
+  "RV-03": [
+   "escritório",
+   "persiana",
+   "mesa de trabalho",
+   "estante"
+  ],
+  "BP-01": [
+   "octet",
+   "robô de tela rosa",
+   "caneca",
+   "monitor com código"
+  ],
+  "BF-01": [
+   "cogumelo",
+   "vaga-lume",
+   "clareira"
+  ],
+  "BF-02": [
+   "gatinho",
+   "árvore de natal",
+   "presentes",
+   "estrela"
+  ],
+  "BF-03": [
+   "dragão",
+   "dragãozinho",
+   "anel de fogo",
+   "cidade neon"
+  ],
+  "IM-01": [
+   "cérebro",
+   "neurônio",
+   "sinapse"
+  ],
+  "PR-01": [
+   "policial",
+   "boneco laranja",
+   "chave de api",
+   "bandeirinha"
+  ],
+  "PD-01": [
+   "sela",
+   "cavalo",
+   "envelope",
+   "slack"
+  ],
+  "PD-02": [
+   "sela",
+   "cavalo",
+   "envelope",
+   "slack"
+  ],
+  "PD-03": [
+   "notebook",
+   "airbnb",
+   "paul graham",
+   "igreja"
+  ],
+  "PD-04": [
+   "meta de 40%",
+   "superhuman",
+   "pesquisa de produto"
+  ],
+  "PX-01": [
+   "dia d",
+   "normandia",
+   "tanque",
+   "cemitério",
+   "soldado"
   ]
  }
 }

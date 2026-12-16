@@ -19,27 +19,27 @@ Leia nesta ordem: `AGENTS.md` → `CLAUDE.md` → `.claude/skills/fluxo-trabalho
 
 ### Vídeo com um visual do catálogo
 ```
-python 00-SISTEMA/bin/mundos.py <CARD>              # o que o card empresta, o que é proibido repetir e os 9 passos
-python 00-SISTEMA/bin/design_check.py novo <slug>   # cria o DESIGN.md
-python 00-SISTEMA/bin/design_check.py <slug>        # só renderiza depois de passar
+python 00-Sistema/bin/mundos.py <CARD>              # o que o card empresta, o que é proibido repetir e os 9 passos
+python 00-Sistema/bin/design_check.py novo <slug>   # cria o DESIGN.md
+python 00-Sistema/bin/design_check.py <slug>        # só renderiza depois de passar
 ```
-O comando de cada motor está em `01-FERRAMENTAS/Studio/04-estilos/motores.json` (tecnologia, modelo de código, comandos e validação). Manual: `01-FERRAMENTAS/Studio/05-docs/00-MANUAL-DO-AGENTE.md`.
+O comando de cada motor está em `01-Ferramentas/Studio/04-estilos/motores.json` (tecnologia, modelo de código, comandos e validação). Manual: `01-Ferramentas/Studio/05-docs/00-MANUAL-DO-AGENTE.md`.
 
 ### Refazer um vídeo de referência
 ```
-python 00-SISTEMA/bin/referencia.py baixar <link> <NOME>    # ficha: formato, quadros por segundo, duração, áudio
-python 00-SISTEMA/bin/referencia.py mapa <NOME>             # planos, cortes, batida e um quadro de cada cena
-python 00-SISTEMA/bin/refinar.py iniciar <slug> <link ou arquivo.mp4>
-python 00-SISTEMA/bin/refinar.py rodada <slug> "o que mudou" # referência × gerado × diferença, com nota; repita
-python 00-SISTEMA/bin/refinar.py fechar <slug>               # trava: só fecha sem desvio que dê para corrigir
+python 00-Sistema/bin/referencia.py baixar <link> <NOME>    # ficha: formato, quadros por segundo, duração, áudio
+python 00-Sistema/bin/referencia.py mapa <NOME>             # planos, cortes, batida e um quadro de cada cena
+python 00-Sistema/bin/refinar.py iniciar <slug> <link ou arquivo.mp4>
+python 00-Sistema/bin/refinar.py rodada <slug> "o que mudou" # referência × gerado × diferença, com nota; repita
+python 00-Sistema/bin/refinar.py fechar <slug>               # trava: só fecha sem desvio que dê para corrigir
 ```
 Método: `.claude/skills/copiar-referencia/SKILL.md` (medir) e `.claude/skills/refinar-copia/SKILL.md` (aproximar). Motor: motion em código → `copiar-motion`; cena 3D → `motion-3d-por-referencia`; filmagem real → `copiar-referencia`. Só diga que ficou igual com a medição na mão.
 
 ### Entregar
-`python 00-SISTEMA/bin/enviar.py reel <slug>` confere tudo e põe o post na fila do dono. Sem Hermes neste PC, vai para a Agenda do Studio como "aguardando": **só o dono agenda**.
+`python 00-Sistema/bin/enviar.py reel <slug>` confere tudo e põe o post na fila do dono. Sem Hermes neste PC, vai para a Agenda do Studio como "aguardando": **só o dono agenda**.
 
 ## Segurança
-Chaves ficam só em `00-SISTEMA/segredos/`. Nunca mostre, copie para o chat nem envie essa pasta a ninguém.
+Chaves ficam só em `00-Sistema/segredos/`. Nunca mostre, copie para o chat nem envie essa pasta a ninguém.
 
 ## Licenças
-Cada motor de terceiros tem o seu `LICENSE` em `01-FERRAMENTAS/<motor>/`. O Remotion é grátis para pessoas e empresas pequenas; empresa maior precisa da licença deles (remotion.dev/license).
+Cada motor de terceiros tem o seu `LICENSE` em `01-Ferramentas/<motor>/`. O Remotion é grátis para pessoas e empresas pequenas; empresa maior precisa da licença deles (remotion.dev/license).

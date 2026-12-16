@@ -7,7 +7,7 @@
 // citação com marca-texto, crachá de nome, nota com fita, cartão de notícia escuro, linha do tempo, rede com rotas
 // amarelas que brilham, grade que enche, etiqueta com ponto amarelo e fio-guia, celular com mensagem (fim).
 // Câmera: 1 movimento lento por plano (empurra/recua), troca por corte seco ou desfoque-zoom. Tudo vem do roteiro.json
-// (montar.py com 00-SISTEMA/bin/isometrico.py). Determinístico.
+// (montar.py com 00-Sistema/bin/isometrico.py). Determinístico.
 import React from "react";
 import { AbsoluteFill, Audio, CalculateMetadataFunction, Easing, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { FORMATO } from "../dna";

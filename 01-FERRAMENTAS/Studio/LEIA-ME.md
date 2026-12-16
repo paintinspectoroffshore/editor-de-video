@@ -19,19 +19,19 @@ Ele foi copiado das funções do painel visto no vídeo de referência (minuto 8
 
 ## Por onde começar
 - **Studio › 01 Atlas 3D** (referência nº 1): os 18 motions aprovados da skill `motion-3d-por-referencia`, com vídeo em laço, tema no topo, **Usar este estilo** (manda ao Claude), **Copiar** (o mesmo comando do Atlas: `/motion-3d-por-referencia atlas:NN (Nome). Meu tema: …`) e o ícone para personalizar o prompt completo.
-- **Studio › 02 Piloto**: pedido livre. O Claude escolhe a skill (padrão 01, Atlas, objeto 3D, copiar estilo de vídeo, carrossel, cortes, Opuscar). Arraste vídeo/imagem na caixa: vai para `07-VIDEO-BRUTO/_inbox/` e o Claude recebe o caminho.
+- **Studio › 02 Piloto**: pedido livre. O Claude escolhe a skill (padrão 01, Atlas, objeto 3D, copiar estilo de vídeo, carrossel, cortes, Opuscar). Arraste vídeo/imagem na caixa: vai para `07-Video-Bruto/_inbox/` e o Claude recebe o caminho.
 3. **Uma vez só:** em **Conexões** (ou no cartão "CLAUDE CODE" do menu), clique em **Conectar com o Claude**. O navegador abre o login da sua conta; entre e autorize (se a página mostrar um código, cole no campo que aparece no painel). O mesmo clique libera o MCP `xgo-studio` para o Claude Code deste projeto e testa as 8 ferramentas.
 
 ## Novidades (11/12/2026)
 - **Agenda = fila do Hermes visual**: capa, nome, status, horário e onde publica (Reel de teste, normal, só story, ambos). *Conferir* valida sem gravar; *Agendar/Mudar horário* é o seu ok (pede confirmação); *Desagendar*, *Legenda*, *Descartar*.
 - **Inbox**: apagar um pedido, *Limpar terminados* ou *Limpar tudo*.
 - **Carrosséis**: 8 modelos novos (C02–C09, um por estilo de vídeo) com *Usar este modelo*; *Excluir* manda a pasta para a Lixeira do Windows.
-- **Reels**: ao arrastar o vídeo ele aparece na caixa e já é salvo em `07-VIDEO-BRUTO/_inbox/`.
+- **Reels**: ao arrastar o vídeo ele aparece na caixa e já é salvo em `07-Video-Bruto/_inbox/`.
 - **Chat** no jeito do Claude Code: ferramentas em linha, `/` lista as skills, Esc para, ↑ repete, anexos.
 - **Skills** em português, com filtro por categoria (`04-estilos/skills-pt.json`).
 - **Esferas** da Visão geral abrem o login/painel de cada serviço.
-- **YouTube, LinkedIn e TikTok** pelo Composio (login oficial OAuth): crie conta grátis em platform.composio.dev, cole a API key em `00-SISTEMA/segredos/composio.key` e clique em *Vincular perfil*. TikTok exige um app próprio em developers.tiktok.com.
-- **Conexões**: contas (Claude, ElevenLabs, Instagram, Hermes, Composio, Telegram, redes) são clicáveis — cole a chave nova no formulário (grava em `00-SISTEMA/segredos/`, o valor nunca volta à tela; a versão anterior fica em `.anterior`). Ferramentas fixas ficam separadas.
+- **YouTube, LinkedIn e TikTok** pelo Composio (login oficial OAuth): crie conta grátis em platform.composio.dev, cole a API key em `00-Sistema/segredos/composio.key` e clique em *Vincular perfil*. TikTok exige um app próprio em developers.tiktok.com.
+- **Conexões**: contas (Claude, ElevenLabs, Instagram, Hermes, Composio, Telegram, redes) são clicáveis — cole a chave nova no formulário (grava em `00-Sistema/segredos/`, o valor nunca volta à tela; a versão anterior fica em `.anterior`). Ferramentas fixas ficam separadas.
 - **Agenda**: modo Cards ou Lista.
 - **Temas**: Configurações › Tema: Escuro, Vidro líquido, Claro, Preto, Grafite.
 - **Projetos/Biblioteca**: passe o mouse para ver, clique para assistir; marque vários e exclua (vai para a Lixeira do Windows).
@@ -78,7 +78,7 @@ Todo pedido para na primeira aprovação (roteiro ou prévia). Voz da ElevenLabs
 
 ## Opuscar, duplicados e validação (11/12/2026)
 - Reels › Estilo tem abas **Do estúdio / Opuscar / Todos** + busca. Os 99 Opuscar entram (selo 🟢/🟡/🔴); 11 que já são cards do estúdio ficam escondidos (sem duplicado) e os 🔴 produzem pelo card **reserva**: tudo em `04-estilos/opuscar.json`.
-- Validar todos os cards 9:16: `python 01-FERRAMENTAS/Studio/07-testes/validar_estilos.py` (motor, skill, script, vídeo de prova, STYLE.md, pôster, reserva, prompt). API: `/api/estilos/validar`.
+- Validar todos os cards 9:16: `python 01-Ferramentas/Studio/07-testes/validar_estilos.py` (motor, skill, script, vídeo de prova, STYLE.md, pôster, reserva, prompt). API: `/api/estilos/validar`.
 - Card sem imagem/vídeo ganha **capa temática** (tema escrito + cor da família). Tema novo: **Liquid Glass claro (iPhone)** em Configurações.
 
 ## Contas, acervo, agenda e pacote (16/12/2026)
@@ -87,4 +87,4 @@ Todo pedido para na primeira aprovação (roteiro ou prévia). Voz da ElevenLabs
 - **Tema**: nunca é guardado; o campo limpa depois de enviar.
 - **Agenda**: Instagram direto é o padrão, sem Hermes. Com post agendado, o servidor continua ligado mesmo com a janela fechada. Mais de 6 h de atraso (PC desligado) = não publica, pede outro horário. Sem `hermes.json`, `enviar.py` põe o post nessa agenda como "aguardando".
 - **Sua marca** (Configurações): nome, perfil, loja e frase final entram em todo pedido (`nucleo._quem_usa`).
-- **Pacote para outro PC**: `python 00-SISTEMA/bin/empacotar.py` → `09-PACOTE/XGO-STUDIO_DD-MM-AAAA.zip`. Recusa se achar chave dentro. Guia de quem recebe: `COMECE-AQUI.md`.
+- **Pacote para outro PC**: `python 00-Sistema/bin/empacotar.py` → `09-Pacote/XGO-STUDIO_DD-MM-AAAA.zip`. Recusa se achar chave dentro. Guia de quem recebe: `COMECE-AQUI.md`.

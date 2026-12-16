@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: desmontagem em fundo sem horizonte, chamadas numeradas com nome e descrição, remontagem com os rótulos acompanhando.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-18`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-18`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "vista explodida com rótulos numerados", feito inteiro em código com three.js, sem modelos 3D prontos, sem imagens e sem texturas de arquivo: toda geometria, toda textura e toda luz são geradas no próprio código. O resultado é um filme de desmontagem de produto: um objeto flutua sobre um fundo liso sem horizonte, se abre ao longo do seu eixo em peças separadas, cada peça ganha uma chamada numerada, e no fim ele se remonta com os rótulos acompanhando.

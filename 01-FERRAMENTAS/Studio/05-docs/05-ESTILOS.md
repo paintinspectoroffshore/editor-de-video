@@ -5,10 +5,10 @@ Galeria do Studio = 4 abas, lidas do projeto a cada minuto (nada fixo no código
 | Aba | Origem | Quantos | Ao enviar, o Claude usa |
 |---|---|---|---|
 | Estilos (Do estúdio) | `04-estilos/estilos.json` | 12 | o comando e a skill da tabela abaixo |
-| Estilos (Opuscar) | `02-REFERENCIAS/OPUSCAR.md` §Os 99 + capas em `CATALOGO/_FRAMES/opuscar/` | 99 | skill `opuscar` |
-| 3D | atlas da skill `motion-3d-por-referencia` (`ficha.json`, `previa.mp4`, `poster.jpg`, `PROMPT.md`) | 18 | skill `motion-3d-por-referencia` + `01-FERRAMENTAS/Motor3D` |
-| Inspiração | `02-REFERENCIAS/CATALOGO/NN_*` (+ `INDICE.md`) | 100+ | skill `catalogo` (gramática da referência no padrão 01) |
-| Meus motions | `06-VIDEOS-PRONTOS/*.mp4` | todos | `montar.py` do projeto de origem como modelo |
+| Estilos (Opuscar) | `02-Referencias/01-Docs/01-Estilo-e-Direcao/OPUSCAR.md` §Os 99 + capas em `02-Referencias/03-Frames/15-Opuscar/` | 99 | skill `opuscar` |
+| 3D | atlas da skill `motion-3d-por-referencia` (`ficha.json`, `previa.mp4`, `poster.jpg`, `PROMPT.md`) | 18 | skill `motion-3d-por-referencia` + `01-Ferramentas/Motor3D` |
+| Inspiração | `02-Referencias/02-Catalogo/NN_*` (+ `INDICE.md`) | 100+ | skill `catalogo` (gramática da referência no padrão 01) |
+| Meus motions | `06-Videos-Prontos/*.mp4` | todos | `montar.py` do projeto de origem como modelo |
 
 ## Estilos de produção (`estilos.json`)
 | id | Estilo | Cria a pasta (custo zero) | Skill | Formato |

@@ -4,17 +4,17 @@ description: PADRÃO de carrossel (C01). Carrossel ANIMADO do @well.free (cada p
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Carrossel animado (composição `CarrosselQuadro`)
 
 **É o PADRÃO DE CARROSSEL (C01, aprovado 01/12/2026).** Carrossel sem estilo dito = este, sem perguntar.
 
-**Não leia o .tsx.** Tudo se faz pelo json. Modelo: `00-SISTEMA/templates/carrossel-animado.json` (Immich, 4 páginas, aprovado em 01/12/2026).
+**Não leia o .tsx.** Tudo se faz pelo json. Modelo: `00-Sistema/templates/carrossel-animado.json` (Immich, 4 páginas, aprovado em 01/12/2026).
 
 ## Passos (3 comandos)
-1. `mkdir 05-CARROSSEIS/DD-MM-AAAA_<slug>/assets/{fotos,memes}` + copie `00-SISTEMA/assets/quadro/quadro.jpg` → `assets/fotos/` e `avatar.png` → `assets/`. Memes: `00-SISTEMA/assets/memes/sprites/<nome>.webp` → `assets/memes/` (gw/gh/n/cols/fps vêm do `indice.json`).
-2. Copie o modelo para `carrossel-animado.json` e troque só textos. `python 00-SISTEMA/bin/produzir.py carrossel-animado <slug> previa` → olhe o `_MOSAICO.jpg` (3 quadros por página).
+1. `mkdir 05-Carrosseis/DD-MM-AAAA_<slug>/assets/{fotos,memes}` + copie `00-Sistema/assets/quadro/quadro.jpg` → `assets/fotos/` e `avatar.png` → `assets/`. Memes: `00-Sistema/assets/memes/sprites/<nome>.webp` → `assets/memes/` (gw/gh/n/cols/fps vêm do `indice.json`).
+2. Copie o modelo para `carrossel-animado.json` e troque só textos. `python 00-Sistema/bin/produzir.py carrossel-animado <slug> previa` → olhe o `_MOSAICO.jpg` (3 quadros por página).
 3. `produzir.py carrossel-animado <slug>` em segundo plano (≈20 s por página) → `paginas/paginaNN.mp4`. Legenda em `legenda.txt` (≤600 caracteres, sem fontes nem créditos, ≤5 hashtags; CTA "comenta X" → `link.txt` na pasta). Aprovado: `enviar.py carrossel <slug>` (manda os mp4).
 
 ## Página (campos)

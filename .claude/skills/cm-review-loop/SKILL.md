@@ -3,7 +3,7 @@ name: cm-review-loop
 description: Visual self-review loop for motion graphics — render a draft, build contact sheets at every timeline beat, look at them, critique against a checklist, fix, repeat. Use after any change to a video's visuals or timing, and before calling a video done.
 ---
 
-> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-FERRAMENTAS/ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-FERRAMENTAS/ClaudeMotion/LICENSE`.
+> **X-GO:** skill do whaleyxbt/claude-motion (MIT). O toolkit fica em `01-Ferramentas/ClaudeMotion/`: todo caminho "do repo" citado abaixo (src/, sfx/, sims/, scripts/, timeline.json) é relativo a essa pasta; rode os comandos `npm`/`node` de lá. Tela sempre em PT-BR. Licença: `01-Ferramentas/ClaudeMotion/LICENSE`.
 
 
 # Review loop

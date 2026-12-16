@@ -2,7 +2,7 @@
 
     .venv/Scripts/python clonar.py texto.txt saida/gta_minha_voz.wav
 
-- Referência: 00-SISTEMA/assets/voz/minha/referencia.wav + referencia.txt (feitas por tratar.py).
+- Referência: 00-Sistema/assets/voz/minha/referencia.wav + referencia.txt (feitas por tratar.py).
   O "molde" da voz é calculado uma vez e guardado em cache (molde.pt).
 - Uma frase por linha do texto; todas são geradas juntas (lote = mais rápido na CPU).
 - O Whisper confere cada frase; a que errar é gerada de novo (até 2 vezes) e fica a melhor.
@@ -22,7 +22,7 @@ except Exception:
 import numpy as np, soundfile as sf, torch
 
 torch.set_num_threads(os.cpu_count() or 8)
-MINHA = AQUI.parents[1] / "00-SISTEMA" / "assets" / "voz" / "minha"
+MINHA = AQUI.parents[1] / "00-Sistema" / "assets" / "voz" / "minha"
 TOMADAS = 2  # gera até 2 versões do texto inteiro e fica com a de maior acerto
 NUM = {"1": "um", "2": "dois", "3": "três", "5": "cinco", "6": "seis", "7": "sete", "35": "trinta e cinco"}
 

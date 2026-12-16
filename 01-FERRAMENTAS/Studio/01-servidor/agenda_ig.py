@@ -80,7 +80,7 @@ def _duracao(mp4: Path) -> float | None:
 
 
 def prontos() -> list:
-    """Vídeos prontos (06-VIDEOS-PRONTOS/NN-slug.mp4, ainda não publicados) e carrosséis com slides, para pôr na agenda."""
+    """Vídeos prontos (06-Videos-Prontos/NN-slug.mp4, ainda não publicados) e carrosséis com slides, para pôr na agenda."""
     na_fila = {x.get("arquivo") for x in _ler() if x.get("status") not in ("descartado",)}
     out = []
     for p in [x for x in N.prontos_unicos() if x.parent == N.MIDIA["prontos"]][:60]:

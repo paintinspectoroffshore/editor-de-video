@@ -1,4 +1,4 @@
-// Receitas 3D (src/isometrico/receitas3d.ts) -> JSON de peças + paleta MAT, para o Blender construir o .glb (00-SISTEMA/bin/obj3d.py).
+// Receitas 3D (src/isometrico/receitas3d.ts) -> JSON de peças + paleta MAT, para o Blender construir o .glb (00-Sistema/bin/obj3d.py).
 // uso: node receitas_json.mjs <entrada.json> <saida.json>   entrada = [{forma, args, receita}], saida = {MAT, itens: [{pecas, az, el, zoom}]}
 import { buildSync } from "esbuild";
 import fs from "fs";

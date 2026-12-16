@@ -4,7 +4,7 @@ description: Turn a ~5-second voiceover line, opinion sentence, or abstract conc
 ---
 
 <!-- xgo -->
-> **Adaptação X-GO (16/12/2026).** Direção de arte primeiro: skill `direcao-de-arte` + `DESIGN.md`; o estilo dá só o LOOK (colagem halftone P&B + cartolina colorida, borda creme, sombra suave, montagem a partir do vazio), o MUNDO nasce do tema. **Custo:** gerar still e vídeo roda no MaxFusion MCP (`https://mcp.maxfusion.ai/mcp`, modelo `gemini-omni-flash`), serviço pago externo: **só com OK do dono dito em 1 linha (custo)**; sem OK, usar o caminho local grátis: estilo 01-D/`vox-director` ou card AD-* (anidoodle `cut-paper collage`/`newsprint halftone`/`paperCraft`). Os 3 portões (metáfora, still, vídeo) valem sempre; saída 9:16, 5 s, 720p, sem áudio, depois `enviar.py reel`. Textos e voz em PT-BR. Demos: `02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/vox-collage-broll/*.mp4`. Cards: VB-01 a VB-03. Licença MIT.
+> **Adaptação X-GO (16/12/2026).** Direção de arte primeiro: skill `direcao-de-arte` + `DESIGN.md`; o estilo dá só o LOOK (colagem halftone P&B + cartolina colorida, borda creme, sombra suave, montagem a partir do vazio), o MUNDO nasce do tema. **Custo:** gerar still e vídeo roda no MaxFusion MCP (`https://mcp.maxfusion.ai/mcp`, modelo `gemini-omni-flash`), serviço pago externo: **só com OK do dono dito em 1 linha (custo)**; sem OK, usar o caminho local grátis: estilo 01-D/`vox-director` ou card AD-* (anidoodle `cut-paper collage`/`newsprint halftone`/`paperCraft`). Os 3 portões (metáfora, still, vídeo) valem sempre; saída 9:16, 5 s, 720p, sem áudio, depois `enviar.py reel`. Textos e voz em PT-BR. Demos: `02-Referencias/04-Colecoes/05-Github-Motion/vox-collage-broll/*.mp4`. Cards: VB-01 a VB-03. Licença MIT.
 
 
 # Collage B-roll Explainers

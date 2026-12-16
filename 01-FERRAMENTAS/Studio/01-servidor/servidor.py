@@ -1,11 +1,12 @@
 """X-GO Studio: servidor local (só 127.0.0.1). Sem dependências: biblioteca padrão do Python.
 
-    python 01-FERRAMENTAS/Studio/01-servidor/servidor.py [--porta 4340] [--sem-abrir]
+    python 01-Ferramentas/Studio/01-servidor/servidor.py [--porta 4340] [--sem-abrir]
 
 Serve o app (02-app), a API (05-docs/03-API.md) e as mídias do projeto (/midia/...), com Range para vídeo.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import mimetypes
 import re
@@ -42,6 +43,30 @@ mimetypes.add_type("image/svg+xml", ".svg")
 mimetypes.add_type("video/mp4", ".mp4")
 
 
+_pacotes: dict = {}
+
+
+def _pacote(tipo: str) -> tuple[str, bytes]:
+    """Junta os JS (ou CSS) do index.html, na mesma ordem, em 1 arquivo: 33 pedidos viram 2. Refeito quando algum muda."""
+    html = (APP / "index.html").read_text(encoding="utf-8")
+    exp = r'<script defer src="(js/[\w-]+\.js)"></script>' if tipo == "js" else r'<link rel="stylesheet" href="(css/[\w-]+\.css)">'
+    arqs = [APP / a for a in re.findall(exp, html)]
+    assin = "|".join(f"{a.name}{a.stat().st_mtime_ns}" for a in arqs)
+    if _pacotes.get(tipo, ("",))[0] != assin:
+        corpo = ("\n;\n" if tipo == "js" else "\n").join(f"/* {a.name} */\n" + a.read_text(encoding="utf-8-sig") for a in arqs).encode("utf-8")
+        _pacotes[tipo] = (assin, hashlib.sha1(corpo).hexdigest()[:12], corpo)
+    return _pacotes[tipo][1], _pacotes[tipo][2]
+
+
+def _index() -> bytes:
+    """index.html com os pacotes no lugar dos arquivos soltos (abrir com ?solto=1 usa os soltos, para depurar)."""
+    html = (APP / "index.html").read_text(encoding="utf-8")
+    for tipo, exp, tag in (("css", r'(?:<link rel="stylesheet" href="css/[\w-]+\.css">\s*)+', '<link rel="stylesheet" href="css/_pacote.css?v=%s">\n'),
+                           ("js", r'(?:<script defer src="js/[\w-]+\.js"></script>\s*)+', '<script defer src="js/_pacote.js?v=%s"></script>\n')):
+        html = re.sub(exp, lambda m, t=tag % _pacote(tipo)[0]: t, html, count=1)
+    return html.encode("utf-8")
+
+
 class Erro(Exception):
     def __init__(self, msg, cod=400):
         super().__init__(msg)
@@ -51,6 +76,14 @@ class Erro(Exception):
 class Studio(BaseHTTPRequestHandler):
     server_version = "XGOStudio/1.0"
     protocol_version = "HTTP/1.1"
+    disable_nagle_algorithm = True  # cabeçalho + corpo saem juntos, sem esperar o ACK do Windows
+    wbufsize = 64 * 1024
+
+    def handle_one_request(self):
+        try:
+            super().handle_one_request()
+        except ConnectionError:  # o navegador desistiu (trocou de tela): não é erro
+            self.close_connection = True
 
     def log_message(self, fmt, *args):  # log curto
         if "/api/" in self.path and not self.path.startswith("/api/pedidos/"):
@@ -69,6 +102,15 @@ class Studio(BaseHTTPRequestHandler):
             self.send_header("Connection", "close")
         self.end_headers()
         self.wfile.write(corpo)
+
+    def _bytes(self, corpo: bytes, tipo: str, cache: str):
+        self.send_response(200)
+        self.send_header("Content-Type", tipo + "; charset=utf-8")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("Cache-Control", cache)
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(corpo)
 
     def _arquivo(self, p: Path, cache="no-store"):
         st = p.stat()
@@ -139,7 +181,7 @@ class Studio(BaseHTTPRequestHandler):
                 p = N.miniatura(q.get("u", ""))
                 if not p:
                     raise Erro("sem miniatura", 404)
-                return self._arquivo(p, "max-age=86400")
+                return self._arquivo(p, "max-age=600, stale-while-revalidate=604800")  # aparece na hora e confere por trás
             if cam.startswith("/api/"):
                 return self._json(self._get_api(cam[5:], q))
             if cam.startswith("/midia/"):
@@ -147,7 +189,12 @@ class Studio(BaseHTTPRequestHandler):
                 p = N.caminho_midia(raiz, rel)
                 if not p:
                     raise Erro("arquivo não encontrado", 404)
-                return self._arquivo(p, "max-age=300")
+                return self._arquivo(p, "max-age=300" if p.suffix.lower() in (".mp4", ".webm", ".mov") else "max-age=300, stale-while-revalidate=604800")
+            if cam in ("/", "/index.html", "") and "solto" not in q:
+                return self._bytes(_index(), "text/html", "no-cache")
+            if cam in ("/js/_pacote.js", "/css/_pacote.css"):
+                t = cam.rsplit(".", 1)[1]
+                return self._bytes(_pacote(t)[1], "text/javascript" if t == "js" else "text/css", "max-age=31536000, immutable")
             rel = "index.html" if cam in ("/", "") else cam.lstrip("/")
             p = (APP / rel).resolve()
             p.relative_to(APP.resolve())
@@ -235,7 +282,7 @@ class Studio(BaseHTTPRequestHandler):
             if self.headers.get("X-Studio") != "1" or (orig and orig not in (f"http://127.0.0.1:{porta}", f"http://localhost:{porta}")):
                 raise Erro("pedido recusado: só o próprio Studio pode enviar ações", 403)
             n = int(self.headers.get("Content-Length") or 0)
-            if urlparse(self.path).path == "/api/upload":  # arquivo cru (vídeo/imagem) → 07-VIDEO-BRUTO/_inbox
+            if urlparse(self.path).path == "/api/upload":  # arquivo cru (vídeo/imagem) → 07-Video-Bruto/_inbox
                 self._json(N.receber_arquivo(unquote(self.headers.get("X-Nome") or ""), n, self.rfile))
                 return
             if n > 30_000_000:

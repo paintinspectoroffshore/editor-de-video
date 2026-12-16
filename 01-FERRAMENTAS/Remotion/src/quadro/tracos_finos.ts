@@ -1,4 +1,4 @@
-// Doodles refinados (11/12/2026), em 5 arquivos. Veja finos_base.ts (helpers) e 02-REFERENCIAS/QUADRO-COLINHA.md.
+// Doodles refinados (11/12/2026), em 5 arquivos. Veja finos_base.ts (helpers) e 02-Referencias/01-Docs/01-Estilo-e-Direcao/QUADRO-COLINHA.md.
 import { FINOS_1 } from "./finos_1";
 import { FINOS_2 } from "./finos_2";
 import { FINOS_3 } from "./finos_3";

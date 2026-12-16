@@ -68,7 +68,7 @@ def excluir_arquivo(area: str, nome: str) -> dict:
         raise ValueError("área desconhecida")
     base = bases[area].resolve()
     rel = Path(str(nome or "").replace("\\", "/"))
-    if area == "inbox":  # aceita o caminho que o upload devolveu (07-VIDEO-BRUTO/_inbox/arquivo)
+    if area == "inbox":  # aceita o caminho que o upload devolveu (07-Video-Bruto/_inbox/arquivo)
         rel = Path(rel.name)
     alvo = (base / rel).resolve()
     if not rel.name or base not in alvo.parents or not alvo.is_file():
@@ -148,8 +148,8 @@ def _hermes(dados: dict) -> dict:
 
 
 def hermes_fila(tudo: bool = False, forcar: bool = False) -> dict:
-    if not (N.RAIZ / "00-SISTEMA" / "segredos" / "hermes.json").exists():
-        return {"ok": False, "erro": "Hermes não configurado (falta 00-SISTEMA/segredos/hermes.json)", "fila": []}
+    if not (N.RAIZ / "00-Sistema" / "segredos" / "hermes.json").exists():
+        return {"ok": False, "erro": "Hermes não configurado (falta 00-Sistema/segredos/hermes.json)", "fila": []}
     chave = "hermes_tudo" if tudo else "hermes"
     if forcar:
         N._cache.pop(chave, None)
@@ -182,7 +182,7 @@ def hermes_acao(acao: str, pid, quando: str = "", modo: str = "", story=None, le
 
 # ---------------------------------------------------------------- redes (YouTube, LinkedIn, TikTok) via Composio
 COMPOSIO = "https://backend.composio.dev/api/v3.1"
-CHAVE_CX = N.RAIZ / "00-SISTEMA" / "segredos" / "composio.key"
+CHAVE_CX = N.RAIZ / "00-Sistema" / "segredos" / "composio.key"
 ARQ_REDES = N.DADOS / "redes.json"
 USUARIO = "xgo-studio-dono"
 REDES = {
@@ -193,7 +193,7 @@ REDES = {
                "campos": ("follower_count",)},
 }
 GUIA_CHAVE = ("Crie uma conta grátis em platform.composio.dev, copie a API key (Settings › API Keys) e cole no arquivo "
-              "00-SISTEMA/segredos/composio.key. Depois clique em Vincular de novo.")
+              "00-Sistema/segredos/composio.key. Depois clique em Vincular de novo.")
 GUIA_TIKTOK = ("O TikTok não tem login pronto no Composio: crie um app em developers.tiktok.com (Login Kit, escopo user.info.stats), "
                "crie no Composio uma auth config do TikTok com o client key/secret desse app e clique em Vincular de novo.")
 
@@ -250,7 +250,7 @@ def vincular(rede: str) -> dict:
         ac = _auth_config(rede)
         link = _cx("POST", "/connected_accounts/link", {"auth_config_id": ac, "user_id": USUARIO})
     except Exception as e:  # nunca devolve erro cru: explica o que falta
-        guia = GUIA_TIKTOK if rede == "tiktok" else f"O Composio recusou o pedido ({str(e)[:160]}). Confira a API key em 00-SISTEMA/segredos/composio.key e tente de novo."
+        guia = GUIA_TIKTOK if rede == "tiktok" else f"O Composio recusou o pedido ({str(e)[:160]}). Confira a API key em 00-Sistema/segredos/composio.key e tente de novo."
         return {"ok": True, "precisa_app": True, "guia": guia}
     r = _redes()
     r.setdefault(rede, {}).update(conta_id=link.get("connected_account_id"), status="aguardando login")
@@ -301,7 +301,7 @@ import shutil
 
 def _ambiente() -> dict:
     """verificar.py (o mesmo check do hook de início): itens ✅/⚠️/❌ e o resultado."""
-    rc, out = N._rodar_py(["00-SISTEMA/bin/verificar.py"], timeout=90)
+    rc, out = N._rodar_py(["00-Sistema/bin/verificar.py"], timeout=90)
     itens = []
     for l in out.splitlines():
         m = re.match(r"\s*(✅|⚠️|❌)\s*(.+?)(?::\s*(.*?))?(?:\s*→\s*(.*))?$", l)
@@ -329,7 +329,7 @@ def medir_ritmo() -> dict:
     l = N._prontos_mp4()
     if not l:
         raise RuntimeError("nenhum vídeo pronto")
-    rc, out = N._rodar_py(["00-SISTEMA/bin/ritmo.py", str(l[0])], timeout=240)
+    rc, out = N._rodar_py(["00-Sistema/bin/ritmo.py", str(l[0])], timeout=240)
     linhas = [x.rstrip() for x in out.splitlines() if x.strip()][-14:]
     d = N.ler_json(N.CACHE / "ritmo.json", {}) or {}
     d[l[0].name] = {"linhas": linhas, "ok": rc == 0, "quando": time.strftime("%d/%m %H:%M")}
@@ -372,13 +372,13 @@ def sistema(forcar: bool = False) -> dict:
     if forcar:
         for k in ("sis_amb", "sis_pesado"):
             N._cache.pop(k, None)
-    seg = N.RAIZ / "00-SISTEMA" / "segredos"
+    seg = N.RAIZ / "00-Sistema" / "segredos"
     chaves = [{"nome": n, "ok": (seg / a).exists()} for n, a in (("ElevenLabs (voz)", "elevenlabs.key"), ("Instagram (API)", "instagram.json"),
               ("Hermes (fila)", "hermes.json"), ("Telegram (piloto)", "telegram.key"), ("Composio (YouTube/LinkedIn/TikTok)", "composio.key"))]
     disco = shutil.disk_usage(N.RAIZ)
 
     def pesado():
-        return {"cache_3d_mb": _pasta_mb(N.RAIZ / "00-SISTEMA" / "cache" / "obj3d"), "cache_mb": _pasta_mb(N.RAIZ / "00-SISTEMA" / "cache"),
+        return {"cache_3d_mb": _pasta_mb(N.RAIZ / "00-Sistema" / "cache" / "obj3d"), "cache_mb": _pasta_mb(N.RAIZ / "00-Sistema" / "cache"),
                 "blender": _blender(), "git": _git()}
     hermes = N._cache.get("hermes")
     if not hermes and (seg / "hermes.json").exists() and "hermes" not in N._renovando:  # busca a fila em segundo plano
@@ -417,7 +417,7 @@ def _codificar(p: Path) -> str:
 
 
 MEM_VIVA = Path.home() / ".claude" / "projects" / _codificar(N.RAIZ) / "memory"   # a memória que o Claude lê
-MEM_COPIA = N.RAIZ / "08-MEMORIA-CLAUDE"                                              # cópia portátil do projeto
+MEM_COPIA = N.RAIZ / "08-Memoria-Claude"                                              # cópia portátil do projeto
 
 
 def mem_bases() -> list[Path]:

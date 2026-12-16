@@ -1,6 +1,6 @@
 // Corrida de barras (X-GO): versão corrigida do bar-chart-race.md para Reel 9:16.
 // O original usa o ranking inteiro (0,1,2…) e a barra PULA na ultrapassagem; aqui a posição é contínua e ela desliza.
-// Sem d3. Copie para 01-FERRAMENTAS/Remotion/src/<slug>/ e troque dados, cores e fonte. A fonte do dado é obrigatória.
+// Sem d3. Copie para 01-Ferramentas/Remotion/src/<slug>/ e troque dados, cores e fonte. A fonte do dado é obrigatória.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 

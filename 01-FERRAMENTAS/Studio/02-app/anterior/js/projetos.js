@@ -1,4 +1,4 @@
-/* Projetos: tudo o que existe em 04-PROJETOS/ e 05-CARROSSEIS/, com capa, prévia ao passar o mouse, assistir e excluir (1 ou vários) */
+/* Projetos: tudo o que existe em 04-Projetos/ e 05-Carrosseis/, com capa, prévia ao passar o mouse, assistir e excluir (1 ou vários) */
 (function () {
   'use strict';
   const { h } = XG;

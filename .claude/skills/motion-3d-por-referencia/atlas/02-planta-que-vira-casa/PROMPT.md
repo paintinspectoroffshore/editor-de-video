@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: desenho técnico que se desenha sozinho em duas espessuras, cotas e notas numeradas, vira aramado e depois volume construído em cima do próprio desenho.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-02`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-02`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "planta técnica", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: toda geometria, todo traço e toda textura são gerados no próprio código. A única coisa de arquivo é a fonte dos letreiros.

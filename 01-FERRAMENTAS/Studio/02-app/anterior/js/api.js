@@ -40,7 +40,7 @@
   };
   const _api = XG.api;
   XG.api = (metodo, url, corpo) => { if (metodo !== 'GET') memo.clear(); return _api(metodo, url, corpo); };
-  /* Upload real: o arquivo vai para 07-VIDEO-BRUTO/_inbox e volta o caminho para o Claude usar */
+  /* Upload real: o arquivo vai para 07-Video-Bruto/_inbox e volta o caminho para o Claude usar */
   XG.enviarArquivo = async function (f) {
     const r = await fetch(XG.BASE + '/api/upload', { method: 'POST', body: f, headers: { 'X-Studio': '1', 'X-Nome': encodeURIComponent(f.name), 'Content-Type': 'application/octet-stream' } });
     const d = await r.json().catch(() => ({}));

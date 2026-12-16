@@ -1,19 +1,19 @@
 # Reel3D — Reel 9:16 em three.js (estilo atlas 28: placa e luz)
 
-Um motor só. Cada vídeo tem apenas `ROTEIRO.md`, `LEGENDA.md` e `cena.js` em `04-PROJETOS/<data_slug>/`.
+Um motor só. Cada vídeo tem apenas `ROTEIRO.md`, `LEGENDA.md` e `cena.js` em `04-Projetos/<data_slug>/`.
 
 ```
-python 00-SISTEMA/bin/reel3d.py voz    <slug>            # ~40 s
-python 00-SISTEMA/bin/reel3d.py previa <slug> [tempos]   # ~30 s, previa/_MOSAICO.jpg
-python 00-SISTEMA/bin/reel3d.py final  <slug>            # render + som -> VIDEOS PRONTOS
-python 00-SISTEMA/bin/enviar.py reel   <slug>            # só com o OK do dono
+python 00-Sistema/bin/reel3d.py voz    <slug>            # ~40 s
+python 00-Sistema/bin/reel3d.py previa <slug> [tempos]   # ~30 s, previa/_MOSAICO.jpg
+python 00-Sistema/bin/reel3d.py final  <slug>            # render + som -> VIDEOS PRONTOS
+python 00-Sistema/bin/enviar.py reel   <slug>            # só com o OK do dono
 ```
 
 - Máquina nova: `npm install` aqui dentro. O `render.mjs` força a GTX 750 (sem isso cai na Intel).
 - Velocidade: 4 subquadros, sombra 2048, 24 fps, x264 crf 18. Objetos repetidos: `mergeGeometries`/`InstancedMesh`.
 - `cena.js`: `export default async function montar(A)` devolve `{ cams, estado(t,i), sobre(ctx,t,i), veu?, legendaY? }`.
   `cams` = um par [câmera inicial, final] por fala. A última fala (CTA) tem título e botão "+ SEGUIR" automáticos.
-  Exemplo: `04-PROJETOS/14-12-2026_memoria-ram/cena.js`.
+  Exemplo: `04-Projetos/14-12-2026_memoria-ram/cena.js`.
 
 ## Vários estilos em um vídeo (estilo 117)
 `src/looks/` guarda os looks (palco, oficina, planta) e `atos.js`, que os junta; modelos em `modelos/multi117/`. Comando `multi117.py`, skill `multi-estilos`.

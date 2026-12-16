@@ -39,7 +39,7 @@
             vids.appendChild(item('prontos', nome, v.url, 'video', v.nome, [v.tamanho_mb != null ? String(v.tamanho_mb).replace('.', ',') + ' MB' : '', (v.data || '').slice(0, 10), v.publicado ? 'publicado' : ''].filter(Boolean).join(' · '), XG.midia(v.poster) || XG.miniatura(v.url)));
           });
           if (!(b.imagens || []).length) ims.appendChild(XG.vazio('Nenhuma imagem salva. Use Studio › Imagem › Salvar na biblioteca.'));
-          (b.imagens || []).forEach((i) => ims.appendChild(item('biblioteca', i.nome, i.url, 'imagem', i.nome, (i.data || '').slice(0, 10), XG.midia(i.url))));
+          (b.imagens || []).forEach((i) => ims.appendChild(item('biblioteca', i.nome, i.url, 'imagem', i.nome, (i.data || '').slice(0, 10), XG.capa(i.url))));
         }).catch((e) => { XG.limpar(vids); vids.appendChild(XG.erro(e)); });
       }
       carregar();

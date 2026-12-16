@@ -101,7 +101,7 @@ export type Props3D = {
 	receita?: Receita; preset?: string; args?: Record<string, any>; modelo?: string; corModelo?: string; base: string;
 	w: number; h: number; a: number; de?: number; az?: number; el?: number; vaz?: number; flutua?: number; zoom?: number; escuro?: boolean;
 	alta?: boolean; // 11/12/2026: render de estúdio (oclusão de ambiente N8AO + 2× supersampling); padrão ligado
-	glb?: string; // 10/12/2026: forma pronta do Blender (cache 00-SISTEMA/bin/obj3d.py) no lugar das peças; mesma paleta e montagem
+	glb?: string; // 10/12/2026: forma pronta do Blender (cache 00-Sistema/bin/obj3d.py) no lugar das peças; mesma paleta e montagem
 	ao?: boolean; // 10/12/2026: oclusão de ambiente GTAO (padrão ligado sem contorno)
 	contorno?: boolean; // traço fino de caneta nas arestas (fundo claro do padrão 01: dá contraste)
 };

@@ -1,15 +1,15 @@
 <!-- cópia da skill corte-engenharia; a versão que vale é a da skill -->
 # Estilo 02 · Corte de engenharia
-**Vídeo-modelo:** `06-VIDEOS-PRONTOS/222-data-center-em-corte.mp4` (39 s). **Código dele:** `04-PROJETOS/16-12-2026_data-center-em-corte/` (`maquinas.js` = peças, `quadros.js` = direção). **Kit pronto:** `01-FERRAMENTAS/Cartum3D/engenharia.js` (materiais, peças, textos 2D, câmera, laço do filme). Nada de imagem, modelo 3D baixado ou IA de imagem: tudo é geometria em three.js.
+**Vídeo-modelo:** `06-Videos-Prontos/222-data-center-em-corte.mp4` (39 s). **Código dele:** `04-Projetos/16-12-2026_data-center-em-corte/` (`maquinas.js` = peças, `quadros.js` = direção). **Kit pronto:** `01-Ferramentas/Cartum3D/engenharia.js` (materiais, peças, textos 2D, câmera, laço do filme). Nada de imagem, modelo 3D baixado ou IA de imagem: tudo é geometria em three.js.
 
 ## 0. Comandos
 ```
-python 00-SISTEMA/bin/engenharia02.py novo <slug>       # pasta de partida que já roda
-python 00-SISTEMA/bin/engenharia02.py voz <slug>        # voz Well + filme.json (segundo de cada palavra)
-python 00-SISTEMA/bin/engenharia02.py prancha <slug> [segundos…]
-python 00-SISTEMA/bin/engenharia02.py rascunho <slug>   # filme inteiro pequeno, ~15 s
-python 00-SISTEMA/bin/engenharia02.py final <slug>      # 1080p + som (~6 min para 40 s; rode em segundo plano)
-python 00-SISTEMA/bin/enviar.py reel <slug>             # só com o OK do dono
+python 00-Sistema/bin/engenharia02.py novo <slug>       # pasta de partida que já roda
+python 00-Sistema/bin/engenharia02.py voz <slug>        # voz Well + filme.json (segundo de cada palavra)
+python 00-Sistema/bin/engenharia02.py prancha <slug> [segundos…]
+python 00-Sistema/bin/engenharia02.py rascunho <slug>   # filme inteiro pequeno, ~15 s
+python 00-Sistema/bin/engenharia02.py final <slug>      # 1080p + som (~6 min para 40 s; rode em segundo plano)
+python 00-Sistema/bin/enviar.py reel <slug>             # só com o OK do dono
 ```
 O `final` recusa sem `DESIGN.md` completo e prancha conferida. **Empresta-se o LOOK; as máquinas nascem do tema.** Proibido reusar galpão, armário, chip, torre ou taxímetro do modelo, salvo se o roteiro falar deles.
 

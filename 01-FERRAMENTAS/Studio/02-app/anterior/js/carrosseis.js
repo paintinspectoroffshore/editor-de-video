@@ -56,7 +56,7 @@
     corpo.appendChild(h('div', { class: soLista ? 'car-duas so-lista' : 'car-duas' }, esq, dir));
     const busca = h('input', { type: 'search', placeholder: 'Buscar projeto', 'aria-label': 'Buscar projeto' });
     const itens = h('div', { class: 'car-itens' });
-    esq.append(h('h3', null, '04-PROJETOS'), h('span', { class: 'busca' }, XG.ico('search', 14), busca), itens);
+    esq.append(h('h3', null, '04-Projetos'), h('span', { class: 'busca' }, XG.ico('search', 14), busca), itens);
     let todos = [];
     function pintar() {
       XG.limpar(itens);

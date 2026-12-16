@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: número gigante em metal que conta e estoura num pulso, com chão espelhado.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-22`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-22`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Tipografia 3D cromada com reflexo", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Um número gigante em letras extrudadas de metal cromado, com "+" e "%" rosa-neon, entra girando, conta de 0 a 247 e estoura num pulso com anéis de energia e confete. Chão espelhado e luzes magenta e ciano.

@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: pop-up de papel: a base abre e as peças recortadas levantam uma a uma, faixa de título em fios.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-29`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-29`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Livro pop-up de papel recortado", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Um livro vermelho fechado sobre uma mesa de madeira se abre e as peças de papel recortado (céu, morros, casa, pinheiro, árvores, cerca, placa, flores) levantam uma a uma como num livro pop-up; nuvens e a faixa do título descem penduradas em fios.

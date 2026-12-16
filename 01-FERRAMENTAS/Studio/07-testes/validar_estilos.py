@@ -1,5 +1,5 @@
 """Valida os cards do Studio sem abrir o servidor: motor e arquivos (Reel 9:16) e, em TODOS os cards, a lei do mundo novo + passo a passo.
-Uso: python 01-FERRAMENTAS/Studio/07-testes/validar_estilos.py
+Uso: python 01-Ferramentas/Studio/07-testes/validar_estilos.py
 Confere: motor com ficha, skill instalada, script do comando, vídeo de prova, STYLE.md + pôster (Opuscar),
 estilo reserva dos 🔴, equivalente dos duplicados e se o pedido (prompt + ficha do motor) monta sem lacuna quebrada."""
 import sys

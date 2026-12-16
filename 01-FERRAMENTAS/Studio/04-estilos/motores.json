@@ -3,15 +3,15 @@
   "motores": {
     "quadro": {
       "nome": "Quadro branco (padrão 01)",
-      "tecnologia": "Remotion · composição Quadro (01-FERRAMENTAS/Remotion/src)",
+      "tecnologia": "Remotion · composição Quadro (01-Ferramentas/Remotion/src)",
       "skill": "quadro",
       "serve_para": "Explicar qualquer tema com quadro branco filmado, fotos recortadas, setas finas e câmera contínua. É o padrão quando ninguém escolhe estilo.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/123-blockchain-caderno.mp4",
-        "02-REFERENCIAS/CATALOGO/87_documentario-02/DNA.md",
-        "02-REFERENCIAS/QUADRO-COLINHA.md"
+        "06-Videos-Prontos/123-blockchain-caderno.mp4",
+        "02-Referencias/02-Catalogo/02-Documentario/87_documentario-02/DNA.md",
+        "02-Referencias/01-Docs/01-Estilo-e-Direcao/QUADRO-COLINHA.md"
       ],
-      "modelo_projeto": "00-SISTEMA/templates/padrao01_montar.py",
+      "modelo_projeto": "00-Sistema/templates/padrao01_montar.py",
       "comandos": [
         "padrao01.py novo <slug>",
         "padrao01.py voz <slug>",
@@ -28,10 +28,10 @@
       "skill": "vox-director",
       "serve_para": "Documentário de colagem de papel (variante 01-D).",
       "referencia": [
-        "02-REFERENCIAS/RITMO.md",
+        "02-Referencias/01-Docs/02-Roteiro-e-Conteudo/RITMO.md",
         ".claude/skills/vox-director/SKILL.md"
       ],
-      "modelo_projeto": "00-SISTEMA/templates/padrao01_montar.py",
+      "modelo_projeto": "00-Sistema/templates/padrao01_montar.py",
       "comandos": [
         "padrao01.py novo <slug>",
         "padrao01.py voz/previa/entrega <slug>"
@@ -45,7 +45,7 @@
       "skill": "quadro",
       "serve_para": "Apresentar um projeto do GitHub com prints e CTA 'comenta NOME' com link no Direct.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/100-excalidraw-diagramas.mp4"
+        "06-Videos-Prontos/100-excalidraw-diagramas.mp4"
       ],
       "modelo_projeto": "repo_video.py gerar",
       "comandos": [
@@ -61,8 +61,8 @@
       "skill": "quadro",
       "serve_para": "Colagem vintage com etiquetas de código (ciência, comportamento, história).",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/102_papel-vintage-colagem-codigo/",
-        "06-VIDEOS-PRONTOS/95-paradoxo-escolha.mp4"
+        "02-Referencias/02-Catalogo/05-Papel-Colagem/102_papel-vintage-colagem-codigo/",
+        "06-Videos-Prontos/95-paradoxo-escolha.mp4"
       ],
       "modelo_projeto": "montar.py do projeto do vídeo 95",
       "comandos": [
@@ -70,7 +70,7 @@
         "colagem.py",
         "padrao01.py previa/entrega <slug>"
       ],
-      "validar": "mosaico + dissecar.py conferir <mp4> 02-REFERENCIAS/CATALOGO/102_*",
+      "validar": "mosaico + dissecar.py conferir <mp4> 02-Referencias/02-Catalogo/102_*",
       "formato": "9:16"
     },
     "isometrico": {
@@ -79,8 +79,8 @@
       "skill": "quadro",
       "serve_para": "Negócios e processos em maquete isométrica com câmera passeando.",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/103_editorial-isometrico-selecao/BIBLIOTECA/LEIA.md",
-        "06-VIDEOS-PRONTOS/151-psicologia-reversa-ia.mp4"
+        "02-Referencias/02-Catalogo/09-Poster-Editorial/103_editorial-isometrico-selecao/BIBLIOTECA/LEIA.md",
+        "06-Videos-Prontos/151-psicologia-reversa-ia.mp4"
       ],
       "modelo_projeto": "isometrico.py novo",
       "comandos": [
@@ -98,10 +98,10 @@
       "skill": "poster104",
       "serve_para": "Ciência e conceitos fortes: círculo vermelho, figura P&B recortada, texto fino/negrito, movimento suave e lento.",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md",
-        "06-VIDEOS-PRONTOS/158-buraco-negro-poster.mp4"
+        "02-Referencias/02-Catalogo/09-Poster-Editorial/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md",
+        "06-Videos-Prontos/158-buraco-negro-poster.mp4"
       ],
-      "modelo_projeto": "04-PROJETOS/11-12-2026_buraco-negro-poster/montar.py",
+      "modelo_projeto": "04-Projetos/11-12-2026_buraco-negro-poster/montar.py",
       "comandos": [
         "poster104.py novo <slug>",
         "padrao01.py voz <slug>",
@@ -117,8 +117,8 @@
       "skill": "quadro",
       "serve_para": "10 visuais prontos num motor só (tipografia, blueprint, terminal, jornal, brutalismo, SaaS, infográfico, riso, metrô, chat).",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/_ESTILOS10/LEIA.md",
-        "02-REFERENCIAS/CATALOGO/_ESTILOS10/demos/<id>.mp4"
+        "02-Referencias/04-Colecoes/04-Estilos10/LEIA.md",
+        "02-Referencias/04-Colecoes/04-Estilos10/demos/<id>.mp4"
       ],
       "modelo_projeto": "estilos10.py novo <slug> <id>",
       "comandos": [
@@ -135,7 +135,7 @@
       "skill": "reel",
       "serve_para": "Pinceladas coloridas, gancho agressivo.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/54-uma-pessoa-varios-negocios.mp4"
+        "06-Videos-Prontos/54-uma-pessoa-varios-negocios.mp4"
       ],
       "modelo_projeto": "produzir.py novo",
       "comandos": [
@@ -151,7 +151,7 @@
       "skill": "reel",
       "serve_para": "História em quadrinhos com muito movimento.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/22-agente-pessoal-hq.mp4"
+        "06-Videos-Prontos/22-agente-pessoal-hq.mp4"
       ],
       "modelo_projeto": "produzir.py novo",
       "comandos": [
@@ -167,8 +167,8 @@
       "skill": "carrossel-animado",
       "serve_para": "Carrossel 4:5 em vídeo que monta um diagrama por página (padrão de carrossel).",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/57_carrossel-claro-diagrama-amarelo-verde/",
-        "05-CARROSSEIS/01-12-2026_agente-como-funciona/"
+        "02-Referencias/02-Catalogo/08-Carrossel/57_carrossel-claro-diagrama-amarelo-verde/",
+        "05-Carrosseis/01-12-2026_agente-como-funciona/"
       ],
       "modelo_projeto": "carrossel-animado.json",
       "comandos": [
@@ -186,7 +186,7 @@
       "skill": "ig-carousel-planner",
       "serve_para": "Carrossel de formato pronto (mito×verdade, checklist, ranking, linha do tempo…) no visual de um estilo de vídeo.",
       "referencia": [
-        "02-REFERENCIAS/ESTILOS.md (visual citado no card)",
+        "02-Referencias/01-Docs/01-Estilo-e-Direcao/ESTILOS.md (visual citado no card)",
         ".claude/skills/ig-carousel-planner/SKILL.md"
       ],
       "modelo_projeto": "carrossel.json",
@@ -218,30 +218,30 @@
     },
     "motor3d": {
       "nome": "Motion 3D em código",
-      "tecnologia": "three.js · 01-FERRAMENTAS/Motor3D (render.mjs) + atlas",
+      "tecnologia": "three.js · 01-Ferramentas/Motor3D (render.mjs) + atlas",
       "skill": "motion-3d-por-referencia",
       "serve_para": "Cena 3D de alto padrão, objeto realista, item do Atlas 3D.",
       "referencia": [
-        "02-REFERENCIAS/MOTOR-3D.md",
+        "02-Referencias/01-Docs/01-Estilo-e-Direcao/MOTOR-3D.md",
         ".claude/skills/motion-3d-por-referencia/atlas/"
       ],
       "modelo_projeto": "atlas.py NN (porta do atlas)",
       "comandos": [
         "python .claude/skills/motion-3d-por-referencia/scripts/atlas.py NN",
-        "node 01-FERRAMENTAS/Motor3D/render.mjs video ..."
+        "node 01-Ferramentas/Motor3D/render.mjs video ..."
       ],
       "validar": "1 quadro de amostra ao dono antes do vídeo inteiro",
       "formato": "16:9 ou 9:16"
     },
     "openmontage": {
       "nome": "OpenMontage (OM-*)",
-      "tecnologia": "Remotion · composição Explainer do OpenMontage (01-FERRAMENTAS/OpenMontage, AGPL-3.0)",
+      "tecnologia": "Remotion · composição Explainer do OpenMontage (01-Ferramentas/OpenMontage, AGPL-3.0)",
       "skill": "openmontage",
       "serve_para": "Vídeo rápido por json: números, gráficos, comparações, terminal, fotos com partículas; e as 13 linhas de produção do OpenMontage.",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/_OPENMONTAGE/exemplos/<id>.json",
-        "02-REFERENCIAS/CATALOGO/_OPENMONTAGE/demos/<id>.mp4",
-        "01-FERRAMENTAS/OpenMontage/remotion-composer/SCENE_TYPES.md"
+        "02-Referencias/04-Colecoes/09-Openmontage/exemplos/<id>.json",
+        "02-Referencias/04-Colecoes/09-Openmontage/demos/<id>.mp4",
+        "01-Ferramentas/OpenMontage/remotion-composer/SCENE_TYPES.md"
       ],
       "modelo_projeto": "openmontage.json (copiado do exemplo do tema)",
       "comandos": [
@@ -258,7 +258,7 @@
       "skill": "opuscar",
       "serve_para": "Reel 'no estilo X' de um dos 99 estilos de filme do Lemo-Opuscar.",
       "referencia": [
-        "02-REFERENCIAS/OPUSCAR.md (linha do estilo do card)"
+        "02-Referencias/01-Docs/01-Estilo-e-Direcao/OPUSCAR.md (linha do estilo do card)"
       ],
       "modelo_projeto": "skill opuscar (tabela de viabilidade)",
       "comandos": [
@@ -273,8 +273,8 @@
       "skill": "catalogo",
       "serve_para": "Card de inspiração: estudar a referência e recriar o DNA (BIBLIOTECA quadro a quadro) com tema nosso.",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/<pasta do card>/REF.md + DNA.md + frame.jpg",
-        "02-REFERENCIAS/CATALOGO/101_dark-particulas-matrix-legenda-fina/BIBLIOTECA/LEIA.md (modelo de biblioteca)"
+        "02-Referencias/02-Catalogo/<pasta do card>/REF.md + DNA.md + frame.jpg",
+        "02-Referencias/02-Catalogo/06-Dark-Neon-Tech/101_dark-particulas-matrix-legenda-fina/BIBLIOTECA/LEIA.md (modelo de biblioteca)"
       ],
       "modelo_projeto": "motor existente mais parecido (ver tabela de motores) antes de criar composição nova",
       "comandos": [
@@ -291,8 +291,8 @@
       "skill": "quadro",
       "serve_para": "Fazer outro vídeo no mesmo estilo de um vídeo já pronto.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/<o vídeo do card>",
-        "04-PROJETOS/*_<slug>/PROJETO.json ou montar.py + roteiro.json (campo composicao)"
+        "06-Videos-Prontos/<o vídeo do card>",
+        "04-Projetos/*_<slug>/PROJETO.json ou montar.py + roteiro.json (campo composicao)"
       ],
       "modelo_projeto": "copiar o montar.py do projeto de origem",
       "comandos": [
@@ -304,15 +304,15 @@
     },
     "motionforge": {
       "nome": "MotionForge (MF-*)",
-      "tecnologia": "HTML + GSAP + three.js renderizado por seek quadro a quadro (01-FERRAMENTAS/MotionForge/render.mjs, Chrome headless + ffmpeg); estilos do aykutucesai/motionforge (MIT)",
+      "tecnologia": "HTML + GSAP + three.js renderizado por seek quadro a quadro (01-Ferramentas/MotionForge/render.mjs, Chrome headless + ffmpeg); estilos do aykutucesai/motionforge (MIT)",
       "skill": "motionforge",
       "serve_para": "15 estilos visuais bem diferentes do padrão 01 (massinha, anime, pixel, Y2K, aquarela, recorte, cartum anos 30, neon, true crime, passaporte, pôster grunge, nanquim, cosmos 3D, cinejornal, cupom fiscal).",
       "referencia": [
-        "01-FERRAMENTAS/MotionForge/estilos/<slug>/STYLE.md",
-        "02-REFERENCIAS/CATALOGO/_MOTIONFORGE/demos/<id>.mp4",
-        "02-REFERENCIAS/CATALOGO/_MOTIONFORGE/LEIA.md"
+        "01-Ferramentas/MotionForge/estilos/<slug>/STYLE.md",
+        "02-Referencias/04-Colecoes/08-Motionforge/demos/<id>.mp4",
+        "02-Referencias/04-Colecoes/08-Motionforge/LEIA.md"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/cena/index.html (cópia da cena do estilo)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/cena/index.html (cópia da cena do estilo)",
       "comandos": [
         "motionforge.py novo <slug> <id>",
         "padrao01.py voz <slug> (opcional)",
@@ -328,12 +328,12 @@
       "skill": "hyperframes",
       "serve_para": "Blocos prontos: transições, cartões de UI (chat, notificação, Spotify, Instagram), gráficos, títulos cinéticos, carrosséis 3D, mapas, HUD. Base rápida para cena de produto ou explicação.",
       "referencia": [
-        "01-FERRAMENTAS/Studio/04-estilos/hyperframes.json",
-        "02-REFERENCIAS/CATALOGO/_HYPERFRAMES/previas/<nome>.mp4",
-        "01-FERRAMENTAS/refs-motion/gh-hyperframes/registry/<tipo>s/<nome>/",
-        "02-REFERENCIAS/CATALOGO/_HYPERFRAMES/LEIA.md"
+        "01-Ferramentas/Studio/04-estilos/hyperframes.json",
+        "02-Referencias/04-Colecoes/06-Hyperframes/previas/<nome>.mp4",
+        "01-Ferramentas/refs-motion/gh-hyperframes/registry/<tipo>s/<nome>/",
+        "02-Referencias/04-Colecoes/06-Hyperframes/LEIA.md"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/cena/ (cópia do bloco)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/cena/ (cópia do bloco)",
       "comandos": [
         "github_motion.py hf-novo <slug> <bloco>",
         "traduzir textos/variáveis para PT-BR",
@@ -345,15 +345,15 @@
     },
     "animate": {
       "nome": "Animate (AN-*)",
-      "tecnologia": "um <canvas> desenhado em código + trilha sintetizada, quadro a quadro no Chromium headless (Playwright via 01-FERRAMENTAS/Animate/pw-shim) + ffmpeg; skill do cth9191/animate (MIT)",
+      "tecnologia": "um <canvas> desenhado em código + trilha sintetizada, quadro a quadro no Chromium headless (Playwright via 01-Ferramentas/Animate/pw-shim) + ffmpeg; skill do cth9191/animate (MIT)",
       "skill": "animate",
       "serve_para": "Explicador ou historinha animada à mão em 7 looks: papel recortado, nanquim hachurado, risografia, caderno de esboço, matemática estilo manim, pixel art, isométrico.",
       "referencia": [
         ".claude/skills/animate/styles/<estilo>/STYLE.md",
-        "01-FERRAMENTAS/Animate/demos/<estilo>/ (demo em PT-BR)",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/AN-NN.mp4"
+        "01-Ferramentas/Animate/demos/<estilo>/ (demo em PT-BR)",
+        "02-Referencias/04-Colecoes/05-Github-Motion/demos/AN-NN.mp4"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/peca/ (piece.json + src/)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/ (piece.json + src/)",
       "comandos": [
         "github_motion.py an-novo <slug> AN-NN",
         "editar peca/src/scenes.js (skill animate: história → look → storyboard)",
@@ -365,19 +365,19 @@
     },
     "claude-motion": {
       "nome": "Claude Motion (CM-*)",
-      "tecnologia": "Remotion (React) com regras de gosto + motor de som em Python puro (−14 LUFS) + web sims em HTML/three.js capturados a 60 fps (sims/capture.mjs); toolkit whaleyxbt/claude-motion (MIT) em 01-FERRAMENTAS/ClaudeMotion",
+      "tecnologia": "Remotion (React) com regras de gosto + motor de som em Python puro (−14 LUFS) + web sims em HTML/three.js capturados a 60 fps (sims/capture.mjs); toolkit whaleyxbt/claude-motion (MIT) em 01-Ferramentas/ClaudeMotion",
       "skill": "cm-motion-design",
       "serve_para": "Motion graphic premium com texto cinético e números rolando (Remotion) ou simulação 3D/partículas (enxame de agentes, motor explodido) com câmera voando.",
       "referencia": [
-        "01-FERRAMENTAS/ClaudeMotion/AGENTS.md",
-        "01-FERRAMENTAS/ClaudeMotion/sims/README.md",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/CM-NN.mp4"
+        "01-Ferramentas/ClaudeMotion/AGENTS.md",
+        "01-Ferramentas/ClaudeMotion/sims/README.md",
+        "02-Referencias/04-Colecoes/05-Github-Motion/demos/CM-NN.mp4"
       ],
-      "modelo_projeto": "01-FERRAMENTAS/ClaudeMotion/src/ (composição nova) ou sims/<nome>/ (sim nova)",
+      "modelo_projeto": "01-Ferramentas/ClaudeMotion/src/ (composição nova) ou sims/<nome>/ (sim nova)",
       "comandos": [
         "skills cm-motion-design + cm-review-loop + cm-sound-design (Remotion) ou cm-web-sims (sim)",
-        "cd 01-FERRAMENTAS/ClaudeMotion && npm run build (Remotion) | node sims/build.mjs && node sims/capture.mjs <nome> --size 1080x1920",
-        "copiar o mp4 para 04-PROJETOS/<data>_<slug>/previa/ e enviar.py reel"
+        "cd 01-Ferramentas/ClaudeMotion && npm run build (Remotion) | node sims/build.mjs && node sims/capture.mjs <nome> --size 1080x1920",
+        "copiar o mp4 para 04-Projetos/<data>_<slug>/previa/ e enviar.py reel"
       ],
       "validar": "cm-review-loop (folha de contato por batida) sem colisão/corte + texto PT-BR",
       "formato": "1:1 (Remotion de exemplo) · 4:5/9:16 (sims, --size)"
@@ -388,9 +388,9 @@
       "skill": "lottie-motion-design",
       "serve_para": "Ícones e micro-animações prontas (LottieFiles) dentro de qualquer vídeo; princípios de tempo, easing e coreografia.",
       "referencia": [
-        "01-FERRAMENTAS/refs-motion/gh-lottie-web/ (README, docs)",
+        "01-Ferramentas/refs-motion/gh-lottie-web/ (README, docs)",
         ".claude/skills/lottie-motion-design/SKILL.md",
-        "02-REFERENCIAS/GITHUB-REFERENCIAS.md"
+        "02-Referencias/01-Docs/01-Estilo-e-Direcao/GITHUB-REFERENCIAS.md"
       ],
       "modelo_projeto": "o do motor que recebe a animação (Remotion: @remotion/lottie; HTML: lottie-web)",
       "comandos": [
@@ -404,10 +404,10 @@
     "memes01b": {
       "nome": "01B memes (áudio original)",
       "tecnologia": "Remotion · Quadro, montado só por cenas.json",
-      "skill": "00-SISTEMA/skills-pendentes/memes01b/SKILL.md",
+      "skill": "00-Sistema/skills-pendentes/memes01b/SKILL.md",
       "serve_para": "Ilustrar o áudio original de um vídeo de humor com memes, fotos, desenhos e texto, sem CTA.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/190-turbo-24h.mp4"
+        "06-Videos-Prontos/190-turbo-24h.mp4"
       ],
       "modelo_projeto": "memes01b.py novo <slug> <url>",
       "comandos": [
@@ -424,10 +424,10 @@
       "skill": "copiar-motion",
       "serve_para": "Copiar QUALQUER referência de motion graphics vetorial cena a cena (diagrama técnico, corte transversal, artigo animado, interface) e fazer temas novos no estilo copiado.",
       "referencia": [
-        "02-REFERENCIAS/CATALOGO/115_copia-motion-diagrama-tecnico/DNA.md",
-        "01-FERRAMENTAS/CopiaMotion/exemplos/ref2/"
+        "02-Referencias/02-Catalogo/04-Motion-Graphics/115_copia-motion-diagrama-tecnico/DNA.md",
+        "01-Ferramentas/CopiaMotion/exemplos/ref2/"
       ],
-      "modelo_projeto": "01-FERRAMENTAS/CopiaMotion/exemplos/ref2/C.js",
+      "modelo_projeto": "01-Ferramentas/CopiaMotion/exemplos/ref2/C.js",
       "comandos": [
         "copiamotion.py novo <slug> <url|ref.mp4>",
         "copiamotion.py movimento/quadro <slug> ...",
@@ -445,12 +445,12 @@
       "skill": "claude-video",
       "serve_para": "Motion de estúdio com perícia de referência medida em números (paleta, curvas, metas de movimento): apps com cursor de IA, papel recortado, lápis, giz de cera, shader de cidade, 3D em código.",
       "referencia": [
-        "01-FERRAMENTAS/ClaudeVideo/estilos/<pasta>/ESTILO.md",
-        "01-FERRAMENTAS/ClaudeVideo/referencias/ (5 hábitos, perícia, movimento, loops)",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/<id>.mp4",
+        "01-Ferramentas/ClaudeVideo/estilos/<pasta>/ESTILO.md",
+        "01-Ferramentas/ClaudeVideo/referencias/ (5 hábitos, perícia, movimento, loops)",
+        "02-Referencias/04-Colecoes/05-Github-Motion/demos/<id>.mp4",
         ".claude/skills/claude-video/ADAPTACAO-XGO.md"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/cena/ (cópia de estilos/<pasta>/projeto + ESTILO.md)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/cena/ (cópia de estilos/<pasta>/projeto + ESTILO.md)",
       "comandos": [
         "github_motion.py cv-novo <slug> CV-NN",
         "5 perguntas + cards parados (skill claude-video)",
@@ -466,12 +466,12 @@
       "skill": "animation-styles",
       "serve_para": "Mesma história curta (6 batidas) redesenhada em 26 looks de técnica: giz, xilogravura, vitral, ukiyo-e, art déco, teatro de sombras, lidar, HUD, circuito, low-poly, blocos.",
       "referencia": [
-        "01-FERRAMENTAS/AnimationStyles/src/catalog.ts (estilo → arquivo)",
-        "01-FERRAMENTAS/AnimationStyles/src/story.ts (batidas)",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/AS-NN.mp4",
+        "01-Ferramentas/AnimationStyles/src/catalog.ts (estilo → arquivo)",
+        "01-Ferramentas/AnimationStyles/src/story.ts (batidas)",
+        "02-Referencias/04-Colecoes/05-Github-Motion/demos/AS-NN.mp4",
         ".claude/skills/animation-styles/SKILL.md"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/filme/ (cópia do projeto; node_modules em junção para 01-FERRAMENTAS/AnimationStyles)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/filme/ (cópia do projeto; node_modules em junção para 01-Ferramentas/AnimationStyles)",
       "comandos": [
         "github_motion.py as-novo <slug> AS-NN",
         "src/films/<slug>.tsx (copiar o componente, trocar formas)",
@@ -487,12 +487,12 @@
       "skill": "style-motion",
       "serve_para": "Copiar qualquer estilo ilustrado a partir de imagens/vídeo de referência com arte consistente; layouts orbit, fullbleed, stack, split.",
       "referencia": [
-        "01-FERRAMENTAS/StyleMotion/style-motion/SKILL.md",
-        "01-FERRAMENTAS/StyleMotion/style-motion/references/style-authoring.md",
-        "01-FERRAMENTAS/StyleMotion/examples/tulip-mania/style_motion.json",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/SM-01.mp4"
+        "01-Ferramentas/StyleMotion/style-motion/SKILL.md",
+        "01-Ferramentas/StyleMotion/style-motion/references/style-authoring.md",
+        "01-Ferramentas/StyleMotion/examples/tulip-mania/style_motion.json",
+        "02-Referencias/04-Colecoes/05-Github-Motion/demos/SM-01.mp4"
       ],
-      "modelo_projeto": "STYLE_MOTION_PROJECTS=PROJETOS → 04-PROJETOS/<slug>/04_data/style_motion.json",
+      "modelo_projeto": "STYLE_MOTION_PROJECTS=PROJETOS → 04-Projetos/<slug>/04_data/style_motion.json",
       "comandos": [
         "style_motion.py doctor",
         "style_motion.py learn|new",
@@ -509,11 +509,11 @@
       "skill": "mechanism",
       "serve_para": "Desmontagem, vista explodida, corte e comparativo de produto/máquina/software real, cada número com fonte.",
       "referencia": [
-        "01-FERRAMENTAS/Mechanism/SKILL.md",
-        "01-FERRAMENTAS/Mechanism/examples/<ex>",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/demos/MC-NN.mp4"
+        "01-Ferramentas/Mechanism/SKILL.md",
+        "01-Ferramentas/Mechanism/examples/<ex>",
+        "02-Referencias/04-Colecoes/05-Github-Motion/demos/MC-NN.mp4"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/peca/ (cópia do exemplo)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/ (cópia do exemplo)",
       "comandos": [
         "github_motion.py gh-novo <slug> MC-NN",
         "node scripts/render.mjs <peca>/index.html --aspect 9:16",
@@ -528,10 +528,10 @@
       "skill": "machine",
       "serve_para": "Máquina funcionando em 3D com números reais: explodir, cortar, mostrar fluxo.",
       "referencia": [
-        "01-FERRAMENTAS/Machine/SKILL.md",
-        "01-FERRAMENTAS/Machine/examples/<ex>.html"
+        "01-Ferramentas/Machine/SKILL.md",
+        "01-Ferramentas/Machine/examples/<ex>.html"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/peca/<maquina>.html",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/<maquina>.html",
       "comandos": [
         "github_motion.py gh-novo <slug> MS-NN",
         "node scripts/record.mjs <html> previa/final.mp4 --w 1080 --h 1920",
@@ -546,10 +546,10 @@
       "skill": "true-story-video",
       "serve_para": "Mini-documentário de fonte primária com zoom no detalhe e revisão automática.",
       "referencia": [
-        "01-FERRAMENTAS/TrueStoryVideo/skills/true-story-video/SKILL.md",
-        "01-FERRAMENTAS/TrueStoryVideo/examples/<ex>"
+        "01-Ferramentas/TrueStoryVideo/skills/true-story-video/SKILL.md",
+        "01-Ferramentas/TrueStoryVideo/examples/<ex>"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/peca/",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
       "comandos": [
         "github_motion.py gh-novo <slug> TS-NN",
         "tools/ do repo (render + revisor)",
@@ -564,10 +564,10 @@
       "skill": "cinematic-film",
       "serve_para": "Filme narrado com câmera contínua, documentos, mapas e números caindo na palavra.",
       "referencia": [
-        "01-FERRAMENTAS/CinematicFilm/skills/cinematic-film/SKILL.md",
-        "01-FERRAMENTAS/CinematicFilm/examples/"
+        "01-Ferramentas/CinematicFilm/skills/cinematic-film/SKILL.md",
+        "01-Ferramentas/CinematicFilm/examples/"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/peca/",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
       "comandos": [
         "github_motion.py gh-novo <slug> CF-NN",
         "python render.py --project <peca> --size 1080x1920",
@@ -578,17 +578,17 @@
     },
     "anidoodle": {
       "nome": "Anidoodle (AD-*)",
-      "tecnologia": "Canvas 2D/three.js em Node: uma função pura pinta cada quadro (01-FERRAMENTAS/Anidoodle/engine, tools/render.mjs); 32 estilos de traço; alexgreensh/anidoodle (Apache-2.0)",
+      "tecnologia": "Canvas 2D/three.js em Node: uma função pura pinta cada quadro (01-Ferramentas/Anidoodle/engine, tools/render.mjs); 32 estilos de traço; alexgreensh/anidoodle (Apache-2.0)",
       "skill": "anidoodle",
       "serve_para": "Ilustração, timelapse de desenho, explicador e filme desenhados em código, reproduzíveis iguais.",
       "referencia": [
         ".claude/skills/anidoodle/references/styles/INDEX.md",
         ".claude/skills/anidoodle/references/workflows/",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/anidoodle/galeria-32-estilos.jpg"
+        "02-Referencias/04-Colecoes/05-Github-Motion/anidoodle/galeria-32-estilos.jpg"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/ (scaffold.mjs do engine)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/ (scaffold.mjs do engine)",
       "comandos": [
-        "npm install (1ª vez, em 01-FERRAMENTAS/Anidoodle/engine)",
+        "npm install (1ª vez, em 01-Ferramentas/Anidoodle/engine)",
         "node tools/scaffold.mjs <pasta> --film <slug> --format 9x16",
         "node tools/still.mjs <filme> --frame 0 --out look.png",
         "node tools/render.mjs <filme>"
@@ -603,9 +603,9 @@
       "serve_para": "B-roll de 5 s em colagem de papel halftone a partir de uma fala.",
       "referencia": [
         ".claude/skills/vox-collage-broll/SKILL.md",
-        "02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/vox-collage-broll/*.mp4"
+        "02-Referencias/04-Colecoes/05-Github-Motion/vox-collage-broll/*.mp4"
       ],
-      "modelo_projeto": "04-PROJETOS/<data>_<slug>/<NN-conceito>/ (frames, omni, contact sheets)",
+      "modelo_projeto": "04-Projetos/<data>_<slug>/<NN-conceito>/ (frames, omni, contact sheets)",
       "comandos": [
         "(sem script) skill + ffmpeg",
         "enviar.py reel <slug>"
@@ -615,15 +615,15 @@
     },
     "engenharia": {
       "nome": "Corte de engenharia (estilo 02)",
-      "tecnologia": "three.js + canvas 2D (01-FERRAMENTAS/Cartum3D, kit engenharia.js)",
+      "tecnologia": "three.js + canvas 2D (01-Ferramentas/Cartum3D, kit engenharia.js)",
       "skill": "corte-engenharia",
       "serve_para": "Explicar por dentro: máquina em corte, vista explodida, engrenagens, placas e fluxo, em desenho técnico animado.",
       "referencia": [
-        "06-VIDEOS-PRONTOS/222-data-center-em-corte.mp4",
-        "04-PROJETOS/16-12-2026_data-center-em-corte/quadros.js",
-        "01-FERRAMENTAS/Cartum3D/engenharia.js"
+        "06-Videos-Prontos/222-data-center-em-corte.mp4",
+        "04-Projetos/16-12-2026_data-center-em-corte/quadros.js",
+        "01-Ferramentas/Cartum3D/engenharia.js"
       ],
-      "modelo_projeto": "01-FERRAMENTAS/Cartum3D/modelo02",
+      "modelo_projeto": "01-Ferramentas/Cartum3D/modelo02",
       "comandos": [
         "engenharia02.py novo <slug>",
         "engenharia02.py voz <slug> (gasta ElevenLabs)",
@@ -633,6 +633,158 @@
       ],
       "validar": "previa/_PRANCHA.jpg + previa/_RASCUNHO.jpg + design_check.py (roda no final)",
       "formato": "9:16"
+    },
+    "reel-skills": {
+      "nome": "Reel Skills (RS-*)",
+      "tecnologia": "página HTML + three.js/canvas, kit próprio; Chrome + ffmpeg, sem npm; satyaxbt/reel-skills (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "5 looks em código: museu, maquete, colagem anotada, mapa de papel e trilho do tempo.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/ReelSkills/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> RS-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "leva4.py render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "quadros conferidos + leva4.py render (1080×1920)",
+      "formato": "9:16"
+    },
+    "reverse-engineer-video": {
+      "nome": "Reverse Engineer Video (RV-*)",
+      "tecnologia": "three.js em página HTML, quadro a quadro no Chrome + ffmpeg; Bajanpunkw/reverse-engineer-video (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Cenas 3D recriadas em código: escala real, loop infinito e ambiente com luz.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/ReverseEngineerVideo/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> RV-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "leva4.py render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "quadros conferidos; loop: 1º quadro igual ao último",
+      "formato": "9:16 ou 16:9"
+    },
+    "blender-procedural": {
+      "nome": "Blender Procedural (BP-*)",
+      "tecnologia": "Blender por script Python (atuação por código); remi-kailli/blender-procedural-animation-skill (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Referência de personagem 3D que atua e fala; serve de aula, o personagem é do autor.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/BlenderProcedural/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> BP-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "Blender por cena (skill)",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "folha de quadros e conferência de mãos e contato",
+      "formato": "16:9"
+    },
+    "blender-film-making": {
+      "nome": "Blender Film Making (BF-*)",
+      "tecnologia": "Blender (Cycles) por script Python, uma cena por processo; manfye/blender-film-making (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Curta 3D de cinema sem modelo pronto: personagem, luz volumétrica e trilha em código.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/BlenderFilmMaking/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> BF-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "Blender por cena (skill)",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "quadros --draft antes de qualquer final",
+      "formato": "16:9"
+    },
+    "idea-to-motion": {
+      "nome": "Idea to Motion (IM-*)",
+      "tecnologia": "HyperFrames (HTML + GSAP) com motion3d próprio; georgesmomo/idea-to-motion (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Vídeo de números com tipografia 3D e partículas.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/IdeaToMotion/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> IM-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "leva4.py render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "npx hyperframes lint + quadros",
+      "formato": "9:16"
+    },
+    "paper-reel": {
+      "nome": "Paper Reel (PR-*)",
+      "tecnologia": "canvas em papel recortado, exportado pelo Chrome; haiderfarooq3/paper-reel (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Teatrinho de papel para explicar ferramenta com humor.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/PaperReel/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> PR-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "leva4.py render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "quadros conferidos; textos dentro do palco",
+      "formato": "9:16"
+    },
+    "paper-doc-video": {
+      "nome": "Paper Doc Video (PD-*)",
+      "tecnologia": "Python puro (Pillow + NumPy) + ffmpeg; VenusOne-Lee/paper-doc-video (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Documentário de papel: foto recortada, mesa contínua, mapa e gráfico, no tempo da voz.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/PaperDocVideo/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> PD-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "leva4.py render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "quadros nos tempos das palavras + mosaico",
+      "formato": "9:16"
+    },
+    "parallax-doc": {
+      "nome": "Parallax Doc (PX-*)",
+      "tecnologia": "HyperFrames + recorte em camadas (Pillow, NumPy, SciPy); sanskarprajapati/parallax-doc (MIT)",
+      "skill": "estilos-github-4",
+      "serve_para": "Documentário com câmera que atravessa fotos de arquivo.",
+      "referencia": [
+        ".claude/skills/estilos-github-4/SKILL.md",
+        "01-Ferramentas/ParallaxDoc/"
+      ],
+      "modelo_projeto": "04-Projetos/<data>_<slug>/peca/",
+      "comandos": [
+        "leva4.py novo <slug> PX-NN",
+        "leva4.py quadros <slug> 1,4,8",
+        "leva4.py render <slug>",
+        "enviar.py reel <slug>"
+      ],
+      "validar": "fonte e licença de cada foto + quadros",
+      "formato": "16:9"
     }
   }
 }

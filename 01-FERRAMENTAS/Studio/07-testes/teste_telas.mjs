@@ -1,7 +1,7 @@
 /**
  * Teste de telas do X-GO Studio: abre cada rota num Chrome sem janela, anota erros do console e salva o print.
  *
- *   node 01-FERRAMENTAS/Studio/07-testes/teste_telas.mjs [http://127.0.0.1:4340]
+ *   node 01-Ferramentas/Studio/07-testes/teste_telas.mjs [http://127.0.0.1:4340]
  *
  * Saída: 09-prints/NN-tela.jpg + 09-prints/_RELATORIO.json (rota, erros, ok). Não clica em nada que gaste ou envie.
  */
@@ -12,9 +12,9 @@ import { fileURLToPath } from "node:url";
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const RAIZ = resolve(AQUI, "../../..");
-const require = createRequire(join(RAIZ, "00-SISTEMA/captura/package.json"));
+const require = createRequire(join(RAIZ, "00-Sistema/captura/package.json"));
 const puppeteer = require("puppeteer-core");
-const CHROME = join(RAIZ, "01-FERRAMENTAS/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe");
+const CHROME = join(RAIZ, "01-Ferramentas/Remotion/node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe");
 const BASE = process.argv[2] || "http://127.0.0.1:4340";
 const TEMA = process.env.TEMA || ""; // ex.: TEMA=noite SO=01,15 node teste_telas.mjs → 09-prints/temas/noite-NN.jpg
 const SO = (process.env.SO || "").split(",").filter(Boolean);

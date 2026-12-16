@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: um objeto parado no vazio é tomado aos poucos por uma cobertura que cresce, com as peças que o identificam descobertas; câmera parada, saída sem fundo.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-11`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-11`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "objeto tomado pela natureza", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: toda geometria é gerada no próprio código.

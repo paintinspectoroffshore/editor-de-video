@@ -588,5 +588,10 @@
     "titulo": "B-roll de colagem halftone",
     "descricao": "Fala de 5 s vira colagem de papel montada peça a peça, em 3 portões. Gerar usa serviço pago: pedir OK.",
     "categoria": "Vídeo"
+  },
+  "estilos-github-4": {
+    "titulo": "Estilos do GitHub, leva 4",
+    "descricao": "19 estilos novos: museu, maquete, papel, mapa, linha do tempo, Blender, números 3D e câmera dentro das fotos.",
+    "categoria": "Vídeo"
   }
 }

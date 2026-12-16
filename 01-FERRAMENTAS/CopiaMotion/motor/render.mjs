@@ -8,14 +8,14 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const MOTOR = path.dirname(fileURLToPath(import.meta.url)), CM = path.dirname(MOTOR), RAIZ = path.resolve(CM, '../..');
-const puppeteer = (await import(pathToFileURL(path.join(RAIZ, '01-FERRAMENTAS/Motor3D/node_modules/puppeteer-core/lib/puppeteer/puppeteer-core.js')))).default;
+const puppeteer = (await import(pathToFileURL(path.join(RAIZ, '01-Ferramentas/Motor3D/node_modules/puppeteer-core/lib/puppeteer/puppeteer-core.js')))).default;
 const [PROJ, cena, modo, ...args] = process.argv.slice(2);
 const P = path.resolve(PROJ);
 const cfg = fs.existsSync(path.join(P, 'cenas.json')) ? JSON.parse(fs.readFileSync(path.join(P, 'cenas.json'), 'utf8')) : {};
 const [LW, LH] = cfg._formato || [1080, 1920];
 const ROTAS = {
-  '/m/': MOTOR, '/p/': P, '/three/': path.join(RAIZ, '01-FERRAMENTAS/Motor3D/node_modules/three'), '/motor3d/': path.join(RAIZ, '01-FERRAMENTAS/Motor3D/src'),
-  '/kit/': path.join(RAIZ, '01-FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts'), '/serif/': path.join(RAIZ, '01-FERRAMENTAS/ClaudeMotion/node_modules/@fontsource/instrument-serif/files'),
+  '/m/': MOTOR, '/p/': P, '/three/': path.join(RAIZ, '01-Ferramentas/Motor3D/node_modules/three'), '/motor3d/': path.join(RAIZ, '01-Ferramentas/Motor3D/src'),
+  '/kit/': path.join(RAIZ, '01-Ferramentas/refs-motion/claude-animation-skills/kit/fonts'), '/serif/': path.join(RAIZ, '01-Ferramentas/ClaudeMotion/node_modules/@fontsource/instrument-serif/files'),
 };
 const MIME = { '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.mp4': 'video/mp4' };
 const server = http.createServer((q, r) => {

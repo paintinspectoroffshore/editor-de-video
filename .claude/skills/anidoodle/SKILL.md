@@ -7,7 +7,7 @@ metadata:
 ---
 
 <!-- xgo -->
-> **Adaptação X-GO (16/12/2026).** Direção de arte primeiro: skill `direcao-de-arte` + `DESIGN.md` (`design_check.py novo <slug>`); o estilo dá só o LOOK, o MUNDO nasce do tema. Motor instalado em `01-FERRAMENTAS/Anidoodle/engine` (onde este texto diz `engine/` ou `<skill>/engine`); referências/estilos ficam nesta skill. **Antes do 1º uso:** `cd 01-FERRAMENTAS/Anidoodle/engine && npm install` (node_modules não vai ao git). Tudo na tela em PT-BR; render 100% local, grátis, sem API. Trilha/narração: sem baixar nada sem OK do dono; voz Well pelo `eleven.py` (conta 01). Saída vira Reel pelo `enviar.py reel`. Galeria dos 32 estilos: `02-REFERENCIAS/CATALOGO/_GITHUB-MOTION/anidoodle/galeria-32-estilos.jpg`. Cards no Studio: AD-01 a AD-03. Licença Apache-2.0 (LICENSE/NOTICE junto).
+> **Adaptação X-GO (16/12/2026).** Direção de arte primeiro: skill `direcao-de-arte` + `DESIGN.md` (`design_check.py novo <slug>`); o estilo dá só o LOOK, o MUNDO nasce do tema. Motor instalado em `01-Ferramentas/Anidoodle/engine` (onde este texto diz `engine/` ou `<skill>/engine`); referências/estilos ficam nesta skill. **Antes do 1º uso:** `cd 01-Ferramentas/Anidoodle/engine && npm install` (node_modules não vai ao git). Tudo na tela em PT-BR; render 100% local, grátis, sem API. Trilha/narração: sem baixar nada sem OK do dono; voz Well pelo `eleven.py` (conta 01). Saída vira Reel pelo `enviar.py reel`. Galeria dos 32 estilos: `02-Referencias/04-Colecoes/05-Github-Motion/anidoodle/galeria-32-estilos.jpg`. Cards no Studio: AD-01 a AD-03. Licença Apache-2.0 (LICENSE/NOTICE junto).
 
 
 # anidoodle

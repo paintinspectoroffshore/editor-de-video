@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: travessia em plano único de um mundo de massinha com foco curto de miniatura, quique, atraso da carga e poeira em bolinhas.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-12`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-12`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "viagem em miniatura", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: o veículo, a carga, o relevo, as plantas, o mar e o céu são todos gerados no próprio código.

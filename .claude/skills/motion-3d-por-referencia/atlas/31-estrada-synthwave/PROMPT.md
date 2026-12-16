@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: grade neon em fuga, título cromado, objeto de arestas neon que sobe do horizonte.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-31`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-31`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Retrô synthwave em wireframe neon", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma estrada de grade magenta corre até um sol listrado entre montanhas de linhas neon e palmeiras em silhueta; uma fita cassete de arestas neon sobe do horizonte, para na frente da câmera e gira no fim. Título cromado anos 80.

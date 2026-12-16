@@ -4,22 +4,22 @@ description: Estilo 104 PÔSTER SUÍÇO (círculo vermelho + figura recortada em
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Estilo 104 · Pôster suíço (do tema ao MP4)
 
 Antes: skill `fluxo-trabalho`. **Não leia** `VideoPoster104.tsx` nem `poster104.py` inteiros: tudo o que precisa está aqui.
-DNA e números da referência: `02-REFERENCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md` (§1, §5, §13 bastam). Vídeo modelo: `06-VIDEOS-PRONTOS/158-buraco-negro-poster.mp4`; `montar.py` modelo: `04-PROJETOS/11-12-2026_buraco-negro-poster/montar.py` (20 linhas, leia inteiro).
+DNA e números da referência: `02-Referencias/02-Catalogo/09-Poster-Editorial/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md` (§1, §5, §13 bastam). Vídeo modelo: `06-Videos-Prontos/158-buraco-negro-poster.mp4`; `montar.py` modelo: `04-Projetos/11-12-2026_buraco-negro-poster/montar.py` (20 linhas, leia inteiro).
 
 ## Linha de produção (5 comandos)
 ```
-python 00-SISTEMA/bin/poster104.py novo <slug>          # pasta + ROTEIRO.md + montar.py modelo + avatar
+python 00-Sistema/bin/poster104.py novo <slug>          # pasta + ROTEIRO.md + montar.py modelo + avatar
 (escreva ROTEIRO.md: 6–8 falas curtas + CTA fixo do Well; aprovação do roteiro)
-python 00-SISTEMA/bin/padrao01.py voz <slug>            # voz Well (tempo 1.32, CTA 1.15) -> tempo de cada palavra
-python 00-SISTEMA/bin/fotos.py viavel <proj>/_busca.json <proj>/_cand nome="busca em inglês" ...   # olhe só _candidatas.jpg
-python 00-SISTEMA/bin/fotos.py baixar <proj>/_busca.json <proj>/_orig nome:i ...  &&  python -I 00-SISTEMA/bin/recortar.py <proj>/_orig <proj>/assets/fotos nome ...
-python 00-SISTEMA/bin/poster104.py previa <slug>        # montar + tsc + mosaico (1 quadro por plano); aprovação da prévia
-python 00-SISTEMA/bin/poster104.py entrega <slug>       # render + −14 LUFS + ritmo + conferir contra a ref. 104 + Hermes
+python 00-Sistema/bin/padrao01.py voz <slug>            # voz Well (tempo 1.32, CTA 1.15) -> tempo de cada palavra
+python 00-Sistema/bin/fotos.py viavel <proj>/_busca.json <proj>/_cand nome="busca em inglês" ...   # olhe só _candidatas.jpg
+python 00-Sistema/bin/fotos.py baixar <proj>/_busca.json <proj>/_orig nome:i ...  &&  python -I 00-Sistema/bin/recortar.py <proj>/_orig <proj>/assets/fotos nome ...
+python 00-Sistema/bin/poster104.py previa <slug>        # montar + tsc + mosaico (1 quadro por plano); aprovação da prévia
+python 00-Sistema/bin/poster104.py entrega <slug>       # render + −14 LUFS + ritmo + conferir contra a ref. 104 + Hermes
 ```
 Fotos: faça direto (5 min). Não delegue ao `fotografo` para ≤ 10 fotos (11/12/2026: o agente levou 35 min). Apague `_s.png` gerados pelo recortar; fotos de 3000 px travam o render: o recortar já reduz a 1100 px.
 LEGENDA.md (≤ 600 caracteres, sem fontes, 5 hashtags) antes do `entrega`, senão o Hermes não recebe.
@@ -53,4 +53,4 @@ O motor já vem no ritmo suave (`SUAVE` no topo de `VideoPoster104.tsx`). **Não
 - Fotos reais, nunca de filmes/marcas; fonte de todo número na tela (`fonte_txt`).
 - Gancho forte nos 3 s, sem pedido; CTA fixo do Well no fim (receitas `cta` → `gigante` → `marca` → `assinatura`).
 - `entrega` trava se cor/luz/duração das cenas saírem da ref. (⚠️). Movimento e "legenda" aparecem só como informação (ritmo suave é mais lento de propósito; a "legenda" do dissecar mede a faixa errada para este estilo).
-- No fim: `python 00-SISTEMA/bin/eleven.py saldo` e resumo em lista.
+- No fim: `python 00-Sistema/bin/eleven.py saldo` e resumo em lista.

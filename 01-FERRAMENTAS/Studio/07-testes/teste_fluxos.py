@@ -1,6 +1,6 @@
 """Testa contas, agenda e envio sem Hermes numa cópia isolada, com serviços de mentira (nada real é tocado, nada é publicado).
 
-  python 01-FERRAMENTAS/Studio/07-testes/teste_fluxos.py
+  python 01-Ferramentas/Studio/07-testes/teste_fluxos.py
 """
 import json
 import os
@@ -32,24 +32,24 @@ def recusa(fn):
 
 
 try:
-    shutil.copytree(RAIZ / "00-SISTEMA/bin", T / "00-SISTEMA/bin", ignore=shutil.ignore_patterns("__pycache__", "*.mp3"))
+    shutil.copytree(RAIZ / "00-Sistema/bin", T / "00-Sistema/bin", ignore=shutil.ignore_patterns("__pycache__", "*.mp3"))
     for d in ("01-servidor", "04-estilos"):
-        shutil.copytree(RAIZ / "01-FERRAMENTAS/Studio" / d, T / "01-FERRAMENTAS/Studio" / d, ignore=shutil.ignore_patterns("__pycache__"))
-    for d in ("04-PROJETOS/01-01-2026_gato-v1/previa", "04-PROJETOS/02-01-2026_gato-v2/previa", "04-PROJETOS/03-01-2026_sem-imagem", "05-CARROSSEIS/01-01-2026_luz/slides",
-              "05-CARROSSEIS/02-01-2026_som/paginas", "06-VIDEOS-PRONTOS/_publicados", "00-SISTEMA/segredos", "02-REFERENCIAS/CATALOGO", "01-FERRAMENTAS/Studio/08-dados/cache"):
+        shutil.copytree(RAIZ / "01-Ferramentas/Studio" / d, T / "01-Ferramentas/Studio" / d, ignore=shutil.ignore_patterns("__pycache__"))
+    for d in ("04-Projetos/01-01-2026_gato-v1/previa", "04-Projetos/02-01-2026_gato-v2/previa", "04-Projetos/03-01-2026_sem-imagem", "05-Carrosseis/01-01-2026_luz/slides",
+              "05-Carrosseis/02-01-2026_som/paginas", "06-Videos-Prontos/_publicados", "00-Sistema/segredos", "02-Referencias/02-Catalogo", "01-Ferramentas/Studio/08-dados/cache"):
         (T / d).mkdir(parents=True, exist_ok=True)
     for v in (1, 2):
-        (T / f"04-PROJETOS/0{v}-01-2026_gato-v{v}/previa/_MOSAICO.jpg").write_bytes(b"x")
-        (T / f"04-PROJETOS/0{v}-01-2026_gato-v{v}/LEGENDA.md").write_text("Gato no telhado #gato", encoding="utf-8")
-        f = T / f"06-VIDEOS-PRONTOS/0{v}-gato-v{v}.mp4"
+        (T / f"04-Projetos/0{v}-01-2026_gato-v{v}/previa/_MOSAICO.jpg").write_bytes(b"x")
+        (T / f"04-Projetos/0{v}-01-2026_gato-v{v}/LEGENDA.md").write_text("Gato no telhado #gato", encoding="utf-8")
+        f = T / f"06-Videos-Prontos/0{v}-gato-v{v}.mp4"
         f.write_bytes(b"x")
         os.utime(f, (time.time() + v, time.time() + v))
-        (T / f"05-CARROSSEIS/01-01-2026_luz/slides/{v}.jpg").write_bytes(b"x")
-        (T / f"05-CARROSSEIS/02-01-2026_som/paginas/pagina0{v}.mp4").write_bytes(b"x")
+        (T / f"05-Carrosseis/01-01-2026_luz/slides/{v}.jpg").write_bytes(b"x")
+        (T / f"05-Carrosseis/02-01-2026_som/paginas/pagina0{v}.mp4").write_bytes(b"x")
     # Instagram de mentira: anota o que seria publicado
-    (T / "00-SISTEMA/bin/insta.py").write_text(
+    (T / "00-Sistema/bin/insta.py").write_text(
         "import sys,pathlib,json\na=sys.argv[1:]; r=pathlib.Path(__file__).parents[2]\n"
-        "if a[0]=='descobrir':\n p=r/'00-SISTEMA/segredos/instagram.json'; d=json.loads(p.read_text()); d.update(ig_user_id='1',usuario='teste'); p.write_text(json.dumps(d))\n"
+        "if a[0]=='descobrir':\n p=r/'00-Sistema/segredos/instagram.json'; d=json.loads(p.read_text()); d.update(ig_user_id='1',usuario='teste'); p.write_text(json.dumps(d))\n"
         "elif a[0]=='conferir': print('✓ token válido (T)\\n✓ @teste: 10 seguidores, 2 posts\\n✓ cota: 1 de 100 posts nas últimas 24h\\n✓ permissões: instagram_content_publish')\n"
         "else:\n open(r/'saiu.txt','a').write(' '.join(a)+'\\n'); print('✓ publicado: 1 https://www.instagram.com/p/x/')\n", encoding="utf-8")
     # Claude de mentira: o login é um arquivo
@@ -60,7 +60,7 @@ try:
     os.environ["PATH"] = f"{T / 'fake'};{os.environ['PATH']}"
     for k in ("ELEVENLABS_API_KEY", "ELEVEN_CONTA"):
         os.environ.pop(k, None)
-    sys.path.insert(0, str(T / "01-FERRAMENTAS/Studio/01-servidor"))
+    sys.path.insert(0, str(T / "01-Ferramentas/Studio/01-servidor"))
     import agenda_ig as A
     import contas as C
     import extras as X
@@ -111,7 +111,7 @@ try:
 
     # ---- agenda direta
     t("prontos da agenda", sorted(p["slug"] for p in A.prontos()) == ["gato-v2", "luz", "som"])
-    i = A.adicionar("06-VIDEOS-PRONTOS/02-gato-v2.mp4")["item"]
+    i = A.adicionar("06-Videos-Prontos/02-gato-v2.mp4")["item"]
     t("entra aguardando, no modo padrão", i["status"] == "aguardando" and i["modo_id"] == "normal" and not A.tem_agendado())
     A._rodada()
     t("sem o ok do dono não publica", not (T / "saiu.txt").exists())
@@ -125,7 +125,7 @@ try:
     A._rodada()
     t("não publica duas vezes", len((T / "saiu.txt").read_text().splitlines()) == 1)
     for c in ("luz/slides", "som/paginas"):
-        k = A.adicionar("05-CARROSSEIS/0" + ("1" if "luz" in c else "2") + "-01-2026_" + c)["item"]
+        k = A.adicionar("05-Carrosseis/0" + ("1" if "luz" in c else "2") + "-01-2026_" + c)["item"]
         A.agendar(k["id"])
     A._rodada()
     t("carrossel de imagem e animado", (T / "saiu.txt").read_text().count("carrossel") == 2)

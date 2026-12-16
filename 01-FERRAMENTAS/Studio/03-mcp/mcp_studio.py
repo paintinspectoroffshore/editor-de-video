@@ -88,7 +88,7 @@ FERRAMENTAS = {
         "fn": lambda a: {**A.listar(bool(a.get("tudo"))), **({"prontos": [p for p in A.prontos() if not p["na_agenda"]][:40]} if a.get("prontos") else {})},
     },
     "studio_agenda_adicionar": {
-        "descricao": "Põe um vídeo pronto (06-VIDEOS-PRONTOS/NN-slug.mp4) ou carrossel (05-CARROSSEIS/<pasta>/slides) na agenda do Instagram como 'aguardando' o ok do dono. Não publica. A legenda vem de legenda.txt/LEGENDA.md do projeto (máx. 600 caracteres, 5 hashtags, sem fontes/créditos).",
+        "descricao": "Põe um vídeo pronto (06-Videos-Prontos/NN-slug.mp4) ou carrossel (05-Carrosseis/<pasta>/slides) na agenda do Instagram como 'aguardando' o ok do dono. Não publica. A legenda vem de legenda.txt/LEGENDA.md do projeto (máx. 600 caracteres, 5 hashtags, sem fontes/créditos).",
         "params": {"arquivo": ("string", "caminho relativo à raiz do projeto (campo 'arquivo' de studio_agenda prontos=true)"),
                    "quando": ("string", "horário sugerido AAAA-MM-DD HH:MM (opcional)"), "modo": ("string", "teste | normal | sem_feed (vazio = o de Configurações)"),
                    "legenda": ("string", "legenda própria (opcional; senão usa a do projeto)")},

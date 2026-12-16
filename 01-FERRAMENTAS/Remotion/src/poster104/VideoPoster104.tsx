@@ -1,4 +1,4 @@
-// Estilo 104 · pôster suíço, círculo vermelho, recorte P&B (BIBLIOTECA: 02-REFERENCIAS/CATALOGO/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md)
+// Estilo 104 · pôster suíço, círculo vermelho, recorte P&B (BIBLIOTECA: 02-Referencias/02-Catalogo/09-Poster-Editorial/104_poster-suico-circulo-vermelho-recorte/BIBLIOTECA/LEIA.md)
 // Planos de 1,3–1,8 s alternando PÔSTER CLARO (papel cinza + vermelho único) e TELA PRETA; texto palavra a palavra (fina pequena + negrito grande);
 // trocas: corte seco, empurrão lateral (← 5 quadros) ou zoom-soco no texto antes do corte. Câmera sempre derivando.
 import React from "react";

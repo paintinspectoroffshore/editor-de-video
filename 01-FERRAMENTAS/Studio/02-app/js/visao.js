@@ -68,7 +68,7 @@
           h('li', null, 'Clique em ', h('a', { href: LINK_CHAVE, target: '_blank', rel: 'noopener' }, 'Pegar a chave ↗'), ', abra o seu projeto › Settings › API Keys e copie a chave.'),
           h('li', null, 'Cole abaixo e clique no botão: eu salvo, confiro e já abro a tela de login do ' + nome + ' (Google/LinkedIn), onde você só escolhe a conta.')),
         h('label', { class: 'campo' }, h('span', null, 'API key do Composio'), chave),
-        h('p', { class: 'nota' }, '🔒 Vai direto para 00-SISTEMA/segredos/composio.key. O valor nunca volta para a tela.'),
+        h('p', { class: 'nota' }, '🔒 Vai direto para 00-Sistema/segredos/composio.key. O valor nunca volta para a tela.'),
         res,
         h('div', { class: 'cfg-linha' }, ir, h('button', { type: 'button', class: 'btn-fantasma', onclick: () => fechar() }, 'Fechar')));
       setTimeout(() => chave.focus(), 50);
@@ -129,7 +129,7 @@
           telas.filter((t) => t[0] !== 'home').map(([rota, nome, faz, ico]) => h('a', { class: 'funcao', href: '#' + rota }, XG.func(ico, ar.id), h('span', null, h('b', null, nome), h('small', null, faz))))))))));
       host.appendChild(recentes);
       host.appendChild(h('section', { class: 'hero-casa' }, h('h2', null, 'Deixe o Studio do seu jeito'), h('p', null, 'Tema, cores, tela inicial e contas.'), h('a', { class: 'btn-fantasma', href: '#config' }, 'Seu perfil'), h('a', { class: 'btn-fantasma', href: '#conexoes' }, 'Suas conexões')));
-      XG.get('/api/estilos?grupo=3d').then((l) => { temas.replaceWith(XG.fila('Temas de vídeo', l.slice().sort((x, y) => x.numero - y.numero).map((it) => XG.cartaz({ nome: it.nome, sub: it.estilo || it.familia, poster: XG.midia(it.poster), video: XG.midia(it.video),
+      XG.get('/api/estilos?grupo=3d').then((l) => { temas.replaceWith(XG.fila('Temas de vídeo', l.slice().sort((x, y) => x.numero - y.numero).map((it) => XG.cartaz({ nome: it.nome, sub: it.estilo || it.familia, poster: XG.capa(it.poster), video: XG.midia(it.video),
         aoClicar: () => { try { sessionStorage.setItem('atlas-escolhido', it.id); } catch (e) { /* ok */ } location.hash = '#studio/atlas'; } })), { extra: h('a', { class: 'link', href: '#studio/atlas' }, 'Abrir a vitrine') })); }).catch(() => temas.remove());
       XG.get('/api/biblioteca').then((b) => { const v = (b.videos || []).slice(0, 14); if (!v.length) return recentes.remove(); recentes.replaceWith(XG.fila('Últimos vídeos prontos', v.map((x) => { const nome = x.nome.replace(/^\d+-/, '').replace(/\.mp4$/, '').replace(/-/g, ' ');
         return XG.cartaz({ nome: nome.charAt(0).toUpperCase() + nome.slice(1), sub: XG.data ? String(XG.data(x.data)).split(',')[0] : '', poster: XG.midia(x.poster) || XG.miniatura(x.url), video: XG.midia(x.url), aoClicar: () => XG.tocar(XG.midia(x.url), nome) }); }), { alta: true, extra: h('a', { class: 'link', href: '#biblioteca' }, 'Abrir a Biblioteca') })); }).catch(() => recentes.remove());

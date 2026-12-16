@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: mecanismo fechado que se destrava em etapas, muda o led e revela o conteúdo com luz dourada.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-25`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-25`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Cofre de aço em luz dramática", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Um cofre de aço escovado com rebites, dobradiças e porta redonda com roda de seis raios. A roda gira, oito travas recuam, o led muda de vermelho para verde e a porta abre revelando um escudo verde holográfico cercado de cartões de dados, com luz dourada e poeira.

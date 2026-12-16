@@ -68,7 +68,7 @@
           h('li', null, 'Clique em ', h('a', { href: LINK_CHAVE, target: '_blank', rel: 'noopener' }, 'Pegar a chave ↗'), ', abra o seu projeto › Settings › API Keys e copie a chave.'),
           h('li', null, 'Cole abaixo e clique no botão: eu salvo, confiro e já abro a tela de login do ' + nome + ' (Google/LinkedIn), onde você só escolhe a conta.')),
         h('label', { class: 'campo' }, h('span', null, 'API key do Composio'), chave),
-        h('p', { class: 'nota' }, '🔒 Vai direto para 00-SISTEMA/segredos/composio.key. O valor nunca volta para a tela.'),
+        h('p', { class: 'nota' }, '🔒 Vai direto para 00-Sistema/segredos/composio.key. O valor nunca volta para a tela.'),
         res,
         h('div', { class: 'cfg-linha' }, ir, h('button', { type: 'button', class: 'btn-fantasma', onclick: () => fechar() }, 'Fechar')));
       setTimeout(() => chave.focus(), 50);

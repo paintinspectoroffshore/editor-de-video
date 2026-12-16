@@ -19,7 +19,7 @@ import urllib.request
 import extras as X
 import nucleo as N
 
-SEG = N.RAIZ / "00-SISTEMA" / "segredos"
+SEG = N.RAIZ / "00-Sistema" / "segredos"
 ARQ_TESTES = N.CACHE / "conexoes.json"
 ARQ_CHAT = N.DADOS / "telegram-chat.json"
 _FALSO = re.compile(r"COLE_AQUI|TOKEN_DE|ID_DA|seu\.perfil|usuario@endereco|caminho da chave", re.I)
@@ -125,7 +125,7 @@ def estado() -> dict:
             tem = all(x["preenchido"] for x in campos if x["obrigatorio"])
             st = "desligado" if not tem else "testar" if not t else "conectado" if t["ok"] else "erro"
             base = {"nome": c["nome"], "faz": c["faz"], "campos": campos, "link": c["link"], "ajuda": c["ajuda"],
-                    "arquivo": "00-SISTEMA/segredos/" + c["arq"], "religar": not tem and any((SEG / (n + ".desligado")).exists() for n in _arquivos(cid)),
+                    "arquivo": "00-Sistema/segredos/" + c["arq"], "religar": not tem and any((SEG / (n + ".desligado")).exists() for n in _arquivos(cid)),
                     "configurado": tem, "parcial": any(x["preenchido"] for x in campos), "conta": ("@" + d["usuario"]) if cid == "instagram" and d.get("usuario") else None}
         out[cid] = {**base, "id": cid, "status": st, "teste": None if st == "desligado" else t}
     return out

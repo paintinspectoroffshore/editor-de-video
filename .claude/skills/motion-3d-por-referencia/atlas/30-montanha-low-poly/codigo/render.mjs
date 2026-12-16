@@ -15,7 +15,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const NOME = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).name;
 function achaNM() {
   const cand = [process.env.NM, path.join(ROOT, 'node_modules')];
-  let d = ROOT; for (let i = 0; i < 9; i++) { cand.push(path.join(d, '01-FERRAMENTAS', 'Motor3D', 'node_modules')); d = path.dirname(d); }
+  let d = ROOT; for (let i = 0; i < 9; i++) { cand.push(path.join(d, '01-Ferramentas', 'Motor3D', 'node_modules')); d = path.dirname(d); }
   return cand.find(p => p && fs.existsSync(path.join(p, 'three')) && fs.existsSync(path.join(p, 'puppeteer-core')));
 }
 const NM = achaNM();

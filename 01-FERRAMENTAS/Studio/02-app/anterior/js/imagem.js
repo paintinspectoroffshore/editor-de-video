@@ -218,13 +218,13 @@
         const nome = nomeArq() + '-ia-' + Date.now().toString(36);
         let refTela = '';
         if (iaTela.checked && camadas.length) {
-          try { const r = await XG.post('/api/imagem', { nome: nomeArq() + '-ref', png: png() }); refTela = (r && r.caminho) || ('01-FERRAMENTAS/Studio/08-dados/biblioteca/' + ((r && r.nome) || nomeArq() + '-ref.png')); } catch (e) { /* segue sem */ }
+          try { const r = await XG.post('/api/imagem', { nome: nomeArq() + '-ref', png: png() }); refTela = (r && r.caminho) || ('01-Ferramentas/Studio/08-dados/biblioteca/' + ((r && r.nome) || nomeArq() + '-ref.png')); } catch (e) { /* segue sem */ }
         }
         const lr = refs.map((r) => '- ' + r.caminho).concat(refTela ? ['- ' + refTela + ' (rascunho atual do editor: siga a composição)'] : []);
         const prompt = 'Crie uma imagem: ' + TIPOS[iaTipo.value] + '.\n\nDescrição: ' + desc + '\n\nTamanho: ' + W + '×' + H + ' px.' +
           (lr.length ? '\nReferências (olhe antes de começar):\n' + lr.join('\n') : '') +
           '\n\nUse as ferramentas do projeto (HTML + captura, Remotion still, Motor3D, fotos.py/recortar.py, memes.py); textos na tela em PT-BR; nada de IA paga sem meu OK.' +
-          '\nSalve o resultado final em PNG em 01-FERRAMENTAS/Studio/08-dados/biblioteca/' + nome + '.png (ele aparece no Studio em "Suas imagens").';
+          '\nSalve o resultado final em PNG em 01-Ferramentas/Studio/08-dados/biblioteca/' + nome + '.png (ele aparece no Studio em "Suas imagens").';
         try {
           const id = await XG.enviarPedido('imagem', prompt, { motor: iaMotor.value, titulo: 'Imagem: ' + desc.slice(0, 50) });
           iaSaida.hidden = false; XG.limpar(iaSaida);
@@ -242,7 +242,7 @@
           b.imagens.slice(0, 24).forEach((im) => galeria.appendChild(h('div', { class: 'ia-mini' },
             h('img', { src: XG.midia(im.url), alt: im.nome, loading: 'lazy', title: 'Usar na tela', onclick: () => addImgUrl(XG.midia(im.url), im.nome) }),
             h('button', { type: 'button', class: 'ia-ref-btn', title: 'Usar como referência', 'aria-label': 'Usar ' + im.nome + ' como referência',
-              onclick: () => { refs.push({ nome: im.nome, caminho: '01-FERRAMENTAS/Studio/08-dados/biblioteca/' + im.nome }); pintarRefs(); XG.toast('Referência adicionada.'); } }, '＋ref'))));
+              onclick: () => { refs.push({ nome: im.nome, caminho: '01-Ferramentas/Studio/08-dados/biblioteca/' + im.nome }); pintarRefs(); XG.toast('Referência adicionada.'); } }, '＋ref'))));
         } catch (e) { XG.limpar(galeria); galeria.appendChild(XG.erro(e)); }
       }
       carregarGaleria();

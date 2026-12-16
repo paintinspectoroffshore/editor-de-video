@@ -1,7 +1,7 @@
 """Núcleo do X-GO Studio: lê o projeto (estilos, atlas, catálogo, projetos, skills) e dispara o Claude Code.
 
 Usado pelo servidor web (servidor.py) e pelo servidor MCP (03-mcp/mcp_studio.py): uma fonte só.
-Nada aqui lê o conteúdo de 00-SISTEMA/segredos/ (só confere se o arquivo existe).
+Nada aqui lê o conteúdo de 00-Sistema/segredos/ (só confere se o arquivo existe).
 """
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from pathlib import Path
 
 STUDIO = Path(__file__).resolve().parents[1]
 RAIZ = STUDIO.parents[1]
-BIN = RAIZ / "00-SISTEMA" / "bin"
+BIN = RAIZ / "00-Sistema" / "bin"
 DADOS = STUDIO / "08-dados"
 PEDIDOS = DADOS / "pedidos"
 LOGS = DADOS / "logs"
@@ -29,13 +29,16 @@ for _d in (PEDIDOS, LOGS, CACHE, BIBLIO):
     _d.mkdir(parents=True, exist_ok=True)
 
 ATLAS = RAIZ / ".claude" / "skills" / "motion-3d-por-referencia" / "atlas"
-CATALOGO = RAIZ / "02-REFERENCIAS" / "CATALOGO"
+CATALOGO = RAIZ / "02-Referencias" / "02-Catalogo"        # 00-Indices + 01-3D ... 14-Outros (NN_nome dentro)
+COLECOES = RAIZ / "02-Referencias" / "04-Colecoes"
+FRAMES_DIR = RAIZ / "02-Referencias" / "03-Frames"            # por tipo de vídeo
 MIDIA = {  # raiz pública /midia/<nome>/... -> pasta real (só leitura)
     "atlas": ATLAS,
-    "prontos": RAIZ / "06-VIDEOS-PRONTOS",
-    "projetos": RAIZ / "04-PROJETOS",
-    "carrosseis": RAIZ / "05-CARROSSEIS",
-    "frames": CATALOGO / "_FRAMES",
+    "prontos": RAIZ / "06-Videos-Prontos",
+    "projetos": RAIZ / "04-Projetos",
+    "carrosseis": RAIZ / "05-Carrosseis",
+    "frames": FRAMES_DIR,
+    "colecoes": COLECOES,
     "catalogo": CATALOGO,
     "biblioteca": BIBLIO,
     "ref": STUDIO / "06-referencia-video",
@@ -91,7 +94,7 @@ def _rel_ou_none(raiz: str, rel: str | None):
 
 
 def _prontos_mp4():
-    """Vídeos prontos + já publicados (06-VIDEOS-PRONTOS/ e 06-VIDEOS-PRONTOS/_publicados/), mais novos primeiro."""
+    """Vídeos prontos + já publicados (06-Videos-Prontos/ e 06-Videos-Prontos/_publicados/), mais novos primeiro."""
     base = MIDIA["prontos"]
     arqs = list(base.glob("*.mp4")) + list((base / "_publicados").glob("*.mp4"))
     return sorted(arqs, key=lambda p: p.stat().st_mtime, reverse=True)
@@ -223,8 +226,8 @@ def ficha_txt(e: dict | None) -> str:
     sub = lambda x: x.replace("<id>", e["id"])
     return ("\nFICHA DO CARD " + e["id"] + f" · motor {m['nome']} ({m['tecnologia']}); skill `{m['skill']}`; formato {m.get('formato', e.get('formato'))}.\n"
             f"- Para que serve: {m['serve_para']}\n- Referência (leia antes de criar): " + " · ".join(sub(r) for r in m["referencia"]) + "\n"
-            f"- Modelo de projeto: {m['modelo_projeto']}\n- Comandos (00-SISTEMA/bin): " + " → ".join(m["comandos"]) + "\n"
-            f"- Validar antes de mostrar: {m['validar']}\n- Manual do agente: 01-FERRAMENTAS/Studio/05-docs/00-MANUAL-DO-AGENTE.md (leia só a seção do motor).")
+            f"- Modelo de projeto: {m['modelo_projeto']}\n- Comandos (00-Sistema/bin): " + " → ".join(m["comandos"]) + "\n"
+            f"- Validar antes de mostrar: {m['validar']}\n- Manual do agente: 01-Ferramentas/Studio/05-docs/00-MANUAL-DO-AGENTE.md (leia só a seção do motor).")
 
 
 def _producao():
@@ -248,8 +251,8 @@ def _producao():
     return out
 
 
-OPUS_GUIA = RAIZ / "01-FERRAMENTAS" / "refs-motion" / "lemo-opuscar" / "styles"
-OPUS_DEMOS = RAIZ / "02-REFERENCIAS" / "CATALOGO" / "_FRAMES" / "opuscar" / "demos"
+OPUS_GUIA = RAIZ / "01-Ferramentas" / "refs-motion" / "lemo-opuscar" / "styles"
+OPUS_DEMOS = FRAMES_DIR / "15-Opuscar" / "demos"
 
 
 def _capa_demo(base: str):
@@ -264,7 +267,7 @@ def _capa_demo(base: str):
                            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
         except (OSError, subprocess.SubprocessError):
             return None
-    return _rel_ou_none("", f"frames/opuscar/demos/{base}.jpg")
+    return _rel_ou_none("", f"frames/15-Opuscar/demos/{base}.jpg")
 
 
 def _assin_demos() -> str:
@@ -280,7 +283,7 @@ VIAB = {"🟢": "pronto (SVG/CSS no Remotion)", "🟡": "pronto (precisa de text
 
 
 def _opuscar():
-    md = RAIZ / "02-REFERENCIAS" / "OPUSCAR.md"
+    md = RAIZ / "02-Referencias" / "01-Docs" / "01-Estilo-e-Direcao" / "OPUSCAR.md"
     if not md.exists():
         return []
     conf = ler_json(STUDIO / "04-estilos" / "opuscar.json", {}) or {}
@@ -294,27 +297,27 @@ def _opuscar():
             continue
         num, slug, nome, fam, uso, viab, poster = c[:7]
         slug = slug.strip("`")
-        nome = nome.replace("⭐", "").strip()
+        nome = conf.get("nome", {}).get(slug) or nome.replace("⭐", "").strip()
         poster = poster.strip("`")
-        guia = f"01-FERRAMENTAS/refs-motion/lemo-opuscar/styles/{slug}/STYLE.md"
+        guia = f"01-Ferramentas/refs-motion/lemo-opuscar/styles/{slug}/STYLE.md"
         res = reserva.get(slug)
         comp = comps.get(slug)
         extra = (f"\n- Este estilo é 🔴 nesta máquina (GTX 750): produza pelo card reserva {res}, levando a paleta, a tipografia e o movimento nativo de `{slug}`."
                  if res else "")
         out.append({
             "id": f"OP-{int(num):02d}", "numero": int(num), "nome": nome, "familia": fam, "selo": "Opuscar",
-            "formato": "9:16", "duracao_s": None, "descricao": f"Estilo de filme Opuscar `{slug}` · {fam}. {uso}",
-            "bom_para": uso, "video": _rel_ou_none("", f"frames/opuscar/demos/{int(num):02d}_{slug}.mp4"), "poster": _capa_demo(f"{int(num):02d}_{slug}") or _rel_ou_none("", f"frames/opuscar/{poster}"),
-            "skill": "opuscar", "comando": "python 00-SISTEMA/bin/produzir.py novo <slug>",
-            "comando_novo": ["00-SISTEMA/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos",
+            "formato": "9:16", "demo_formato": "16:9" if slug in conf.get("demo_horizontal", []) else "9:16", "duracao_s": None, "descricao": conf.get("descricao", {}).get(slug) or f"Estilo de filme Opuscar `{slug}` · {fam}. {uso}",
+            "bom_para": uso, "video": _rel_ou_none("", f"frames/15-Opuscar/demos/{int(num):02d}_{slug}.mp4"), "poster": _capa_demo(f"{int(num):02d}_{slug}") or _rel_ou_none("", f"frames/15-Opuscar/{poster}"),
+            "skill": "opuscar", "comando": "python 00-Sistema/bin/produzir.py novo <slug>",
+            "comando_novo": ["00-Sistema/bin/produzir.py", "novo", "<slug>"], "grupo": "estilos",
             "status": f"{viab} {VIAB.get(viab, '')}".strip(), "viab": viab, "slug_opuscar": slug, "guia": guia,
             "equivale": equiv.get(slug), "reserva": res, "composicao": comp,
             "destaque": "⭐" in linha,
             "passos": [f"ler {guia} (Essência, Cor, Tipo, Movimento) + pôster", "roteiro (aprovação)", "voz Well (padrao01.py voz)",
                        f"composição {comp or 'src/opuscar/<Estilo>.tsx'} no Remotion", "padrao01.py previa/entrega (Hermes)"],
             "_prompt": (f"Quero um Reel 9:16 no estilo Opuscar \"{nome}\" (`{slug}`, card OP-{int(num):02d}), com a skill opuscar, sobre: [TEMA DO VÍDEO].\n\n"
-                        f"- Guia do estilo: {guia} + pôster 02-REFERENCIAS/CATALOGO/_FRAMES/opuscar/{poster}.\n"
-                        + (f"- Composição pronta: {comp} (01-FERRAMENTAS/Remotion/src/opuscar/).\n" if comp else "")
+                        f"- Guia do estilo: {guia} + pôster 02-Referencias/03-Frames/15-Opuscar/{poster}.\n"
+                        + (f"- Composição pronta: {comp} (01-Ferramentas/Remotion/src/opuscar/).\n" if comp else "")
                         + f"- Gancho: [FRASE OU \"proponha 3\"].\n- O que precisa aparecer: [PONTOS PRINCIPAIS].\n"
                         f"- Conclusão: [DESFECHO OU PERGUNTA].\n- Duração: até [SEGUNDOS] s.{extra}"),
         })
@@ -391,7 +394,7 @@ def _atlas():
             "duracao_s": d.get("duracao_s"), "descricao": d.get("descricao", ""), "bom_para": d.get("bom_para", ""),
             "video": _rel_ou_none("", f"atlas/{pasta}/previa.mp4"), "poster": _rel_ou_none("", f"atlas/{pasta}/poster.jpg"),
             "skill": "motion-3d-por-referencia", "comando": f"python .claude/skills/motion-3d-por-referencia/scripts/atlas.py {int(d.get('numero', 0))}",
-            "comando_novo": ["00-SISTEMA/bin/mundos.py", "novo", "<slug>", f"3D-{int(d.get('numero', 0)):02d}"], "grupo": "3d", "status": "aprovado " + d.get("aprovado_em", ""), "pasta_atlas": pasta,
+            "comando_novo": ["00-Sistema/bin/mundos.py", "novo", "<slug>", f"3D-{int(d.get('numero', 0)):02d}"], "grupo": "3d", "status": "aprovado " + d.get("aprovado_em", ""), "pasta_atlas": pasta,
             "passos": [f"atlas.py {int(d.get('numero', 0))} (ficha, MÉTODO, código para copiar)", "scripts/novo-projeto.py", "apagar o mundo do exemplo e montar as cenas do DESIGN.md", "node render.mjs cards (prancha)", "node render.mjs (vídeo)"],
             "estilo": d.get("estilo", ""), "formato_txt": d.get("formato", ""), "aprovado_em": d.get("aprovado_em", ""),
             "resumo": _curto(d.get("descricao", ""), 110), "bom_curto": _curto(d.get("bom_para", ""), 90),
@@ -403,29 +406,29 @@ def _atlas():
 
 def _inspiracao():
     nomes = {}
-    ind = CATALOGO / "INDICE.md"
+    ind = CATALOGO / "00-Indices" / "INDICE.md"
     if ind.exists():
         for linha in ind.read_text(encoding="utf-8").splitlines():
             c = [x.strip() for x in linha.strip().strip("|").split("|")]
             if len(c) >= 4 and c[0].isdigit():
                 nomes[c[1].strip("`")] = (c[2], c[3], c[4] if len(c) > 4 else "")
     out = []
-    for d in sorted(CATALOGO.glob("[0-9]*_*")):
+    for d in sorted(CATALOGO.glob("[0-9]*/[0-9]*_*")):
         if not d.is_dir():
             continue
         num, _, slug = d.name.partition("_")
         nome, tipo, pegar = nomes.get(slug, (slug.replace("-", " ").capitalize(), "visual", ""))
         poster = None
-        for cand in (f"frames/{d.name}.jpg", f"catalogo/{d.name}/frame.jpg"):
+        for cand in (f"frames/{d.parent.name}/{d.name}.jpg", f"catalogo/{d.parent.name}/{d.name}/frame.jpg"):
             poster = poster or _rel_ou_none("", cand)
-        video = _rel_ou_none("", f"catalogo/{d.name}/video.mp4")
+        video = _rel_ou_none("", f"catalogo/{d.parent.name}/{d.name}/video.mp4")
         out.append({
             "id": f"INS-{d.name}", "numero": int(num) if num.isdigit() else 0, "nome": nome.strip("`"), "familia": tipo,
             "selo": "Inspiração", "formato": "9:16", "duracao_s": None, "descricao": pegar, "bom_para": pegar,
-            "video": video, "poster": poster, "skill": "catalogo", "comando": "python 00-SISTEMA/bin/padrao01.py novo <slug>",
-            "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"], "grupo": "inspiracao", "status": tipo,
-            "passos": [f"ler 02-REFERENCIAS/CATALOGO/{d.name}/ (REF.md, DNA.md, BIBLIOTECA se houver)", "produzir no padrão 01 com a gramática da referência"],
-            "_prompt": (f"Quero um Reel inspirado na referência {num} \"{nome}\" do catálogo (02-REFERENCIAS/CATALOGO/{d.name}/: leia REF.md e DNA.md; "
+            "video": video, "poster": poster, "skill": "catalogo", "comando": "python 00-Sistema/bin/padrao01.py novo <slug>",
+            "comando_novo": ["00-Sistema/bin/padrao01.py", "novo", "<slug>"], "grupo": "inspiracao", "status": tipo,
+            "passos": [f"ler 02-Referencias/02-Catalogo/{d.name}/ (REF.md, DNA.md, BIBLIOTECA se houver)", "produzir no padrão 01 com a gramática da referência"],
+            "_prompt": (f"Quero um Reel inspirado na referência {num} \"{nome}\" do catálogo (02-Referencias/02-Catalogo/{d.name}/: leia REF.md e DNA.md; "
                         f"estudo, não cópia) sobre: [TEMA DO VÍDEO].\n\n- O que pegar da referência: [{pegar or 'RITMO, CORES, TRANSIÇÕES'}].\n"
                         f"- Gancho: [FRASE OU \"proponha 3\"].\n- Duração: até [SEGUNDOS] s."),
         })
@@ -440,12 +443,12 @@ def _meus():
         num, slug = (int(m.group(1)), m.group(2).strip()) if m else (0, p.stem)
         out.append({
             "id": f"MEU-{p.stem}", "numero": num, "nome": slug.replace("-", " ").capitalize(), "familia": "Vídeo pronto",
-            "selo": "Seu", "formato": "9:16", "duracao_s": None, "descricao": f"06-VIDEOS-PRONTOS/{p.name}",
+            "selo": "Seu", "formato": "9:16", "duracao_s": None, "descricao": f"06-Videos-Prontos/{p.name}",
             "bom_para": "Fazer outro vídeo no mesmo estilo deste.", "video": url_midia("prontos", p.relative_to(base).as_posix()), "poster": None,
-            "skill": "quadro", "comando": "python 00-SISTEMA/bin/padrao01.py novo <slug>",
-            "comando_novo": ["00-SISTEMA/bin/padrao01.py", "novo", "<slug>"], "grupo": "meus", "status": "pronto",
-            "passos": [f"achar o projeto de origem em 04-PROJETOS/*_{slug}", "copiar o montar.py como modelo", "padrao01.py novo/voz/previa/entrega"],
-            "_prompt": (f"Quero um vídeo novo no MESMO ESTILO de 06-VIDEOS-PRONTOS/{p.name} (ache o projeto de origem em 04-PROJETOS/*_{slug} e "
+            "skill": "quadro", "comando": "python 00-Sistema/bin/padrao01.py novo <slug>",
+            "comando_novo": ["00-Sistema/bin/padrao01.py", "novo", "<slug>"], "grupo": "meus", "status": "pronto",
+            "passos": [f"achar o projeto de origem em 04-Projetos/*_{slug}", "copiar o montar.py como modelo", "padrao01.py novo/voz/previa/entrega"],
+            "_prompt": (f"Quero um vídeo novo no MESMO ESTILO de 06-Videos-Prontos/{p.name} (ache o projeto de origem em 04-Projetos/*_{slug} e "
                         f"use o montar.py dele como modelo) sobre: [TEMA DO VÍDEO].\n\n- Gancho: [FRASE OU \"proponha 3\"].\n- Duração: até [SEGUNDOS] s."),
         })
     return out
@@ -458,7 +461,7 @@ def _hyperframes():
     out = []
     tipos = {"block": "bloco", "component": "componente", "example": "exemplo"}
     for i, it in enumerate(d.get("itens", []), 1):
-        video = _rel_ou_none("", f"catalogo/_HYPERFRAMES/previas/{it['nome']}.mp4")
+        video = _rel_ou_none("", f"colecoes/06-Hyperframes/previas/{it['nome']}.mp4")
         if not video:
             continue
         w, hh = it.get("w") or 1920, it.get("h") or 1080
@@ -471,12 +474,12 @@ def _hyperframes():
             "id": f"HF-{it['nome']}", "numero": i, "nome": nome, "familia": f"HyperFrames (GitHub) · {tipo}", "selo": "HyperFrames",
             "formato": fmt, "duracao_s": it.get("duracao"), "descricao": desc + " Prévia original (texto em inglês; traduzir ao usar).",
             "bom_para": tags, "video": video, "poster": None, "skill": "hyperframes-registry", "motor": "hyperframes",
-            "comando": f"python 00-SISTEMA/bin/github_motion.py hf-novo <slug> {it['nome']}",
-            "comando_novo": ["00-SISTEMA/bin/github_motion.py", "hf-novo", "<slug>", it["nome"]], "grupo": "estilos",
+            "comando": f"python 00-Sistema/bin/github_motion.py hf-novo <slug> {it['nome']}",
+            "comando_novo": ["00-Sistema/bin/github_motion.py", "hf-novo", "<slug>", it["nome"]], "grupo": "estilos",
             "status": "SOB PEDIDO", "passos": [f"github_motion.py hf-novo <slug> {it['nome']}", "textos e variáveis em PT-BR (skill hyperframes-registry)",
                                                "npx hyperframes lint + preview (skill hyperframes-cli)", "npx hyperframes render", "enviar.py reel"],
             "_prompt": (f"Quero um vídeo com o bloco HyperFrames \"{nome}\" (`{it['nome']}`, card HF-{it['nome']}), skills hyperframes + hyperframes-registry, sobre: [TEMA].\n\n"
-                        f"- Formato: {fmt} ({w}x{hh}), {it.get('duracao')} s na prévia.\n- Comece com: python 00-SISTEMA/bin/github_motion.py hf-novo <slug> {it['nome']}\n"
+                        f"- Formato: {fmt} ({w}x{hh}), {it.get('duracao')} s na prévia.\n- Comece com: python 00-Sistema/bin/github_motion.py hf-novo <slug> {it['nome']}\n"
                         f"- Textos na tela: [FRASES EM PT-BR] (traduza tudo que vier em inglês).\n- Cores/marca: [X-GO ou outra].\n\nPare na prévia para eu aprovar."),
         })
     return out
@@ -539,10 +542,10 @@ def estilos(grupo: str | None = None, busca: str = "", todos: bool = False):
 
 
 def _mundos():
-    """00-SISTEMA/bin/mundos.py (lei do mundo novo, passo a passo, palavras proibidas): a mesma fonte das travas de render."""
+    """00-Sistema/bin/mundos.py (lei do mundo novo, passo a passo, palavras proibidas): a mesma fonte das travas de render."""
     if "mundos" not in sys.modules:
         import importlib.util
-        sp = importlib.util.spec_from_file_location("mundos", RAIZ / "00-SISTEMA" / "bin" / "mundos.py")
+        sp = importlib.util.spec_from_file_location("mundos", RAIZ / "00-Sistema" / "bin" / "mundos.py")
         m = importlib.util.module_from_spec(sp)
         sp.loader.exec_module(m)
         sys.modules["mundos"] = m
@@ -744,6 +747,16 @@ def _frontmatter(txt: str) -> dict:
 
 
 def skills():
+    """Só relê os 140 SKILL.md quando algum muda (antes: 0,65 s a cada abertura da tela)."""
+    arqs = sorted((RAIZ / ".claude" / "skills").glob("*/SKILL.md"))
+    pt = STUDIO / "04-estilos" / "skills-pt.json"
+    assin = hash(tuple((f.parent.name, f.stat().st_mtime_ns) for f in [*arqs, pt] if f.exists()))
+    if _cache.get("skills", (None,))[0] != assin:
+        _cache["skills"] = (assin, _ler_skills())
+    return _cache["skills"][1]
+
+
+def _ler_skills():
     out = []
     for f in sorted((RAIZ / ".claude" / "skills").glob("*/SKILL.md")):
         fm = _frontmatter(f.read_text(encoding="utf-8", errors="ignore")[:4000])
@@ -758,7 +771,7 @@ def skills():
 
 def memoria(arquivo: str | None = None):
     import extras as _X
-    base = (_X.mem_bases() or [RAIZ / "08-MEMORIA-CLAUDE"])[0]
+    base = (_X.mem_bases() or [RAIZ / "08-Memoria-Claude"])[0]
     if arquivo:
         p = (base / arquivo).resolve()
         if p.parent != base.resolve() or p.suffix != ".md" or not p.exists():
@@ -792,7 +805,7 @@ def mcp_registrado() -> bool:
 
 
 def conexoes():
-    seg = RAIZ / "00-SISTEMA" / "segredos"
+    seg = RAIZ / "00-Sistema" / "segredos"
     def existe(n):
         f = seg / n
         return f.exists() and f.stat().st_size > 0
@@ -810,16 +823,16 @@ def conexoes():
          "acao": "" if mcp_registrado() else "acrescente xgo-studio no .mcp.json da raiz"},
         prog("FFmpeg", "ffmpeg", "rode instalar.ps1"), prog("yt-dlp", "yt-dlp", "rode instalar.ps1"),
         prog("Node.js", "node", "rode instalar.ps1"), prog("Python", "python", "rode instalar.ps1"),
-        {"id": "remotion", "nome": "Motor Remotion", "tipo": "motor", "ok": (RAIZ / "01-FERRAMENTAS/Remotion/node_modules").is_dir(),
-         "detalhe": "01-FERRAMENTAS/Remotion", "acao": "npm install em 01-FERRAMENTAS/Remotion"},
-        {"id": "motor3d", "nome": "Motor 3D (three.js)", "tipo": "motor", "ok": (RAIZ / "01-FERRAMENTAS/Motor3D").is_dir(),
-         "detalhe": "01-FERRAMENTAS/Motor3D", "acao": ""},
+        {"id": "remotion", "nome": "Motor Remotion", "tipo": "motor", "ok": (RAIZ / "01-Ferramentas/Remotion/node_modules").is_dir(),
+         "detalhe": "01-Ferramentas/Remotion", "acao": "npm install em 01-Ferramentas/Remotion"},
+        {"id": "motor3d", "nome": "Motor 3D (three.js)", "tipo": "motor", "ok": (RAIZ / "01-Ferramentas/Motor3D").is_dir(),
+         "detalhe": "01-Ferramentas/Motor3D", "acao": ""},
         {"id": "atlas", "nome": "Atlas de motions 3D", "tipo": "acervo", "ok": ATLAS.is_dir(), "detalhe": f"{len(list(ATLAS.glob('*/ficha.json')))} motions", "acao": ""},
     ]
-    for arq, nome, acao in (("elevenlabs.key", "ElevenLabs (voz)", "cole a chave em 00-SISTEMA/segredos/elevenlabs.key (sem chave a voz cai para edge-tts)"),
-                            ("instagram.json", "Instagram (API oficial)", "preencha 00-SISTEMA/segredos/instagram.json"),
-                            ("hermes.json", "Hermes (fila e publicação)", "preencha 00-SISTEMA/segredos/hermes.json"),
-                            ("telegram.key", "Telegram", "cole a chave em 00-SISTEMA/segredos/telegram.key")):
+    for arq, nome, acao in (("elevenlabs.key", "ElevenLabs (voz)", "cole a chave em 00-Sistema/segredos/elevenlabs.key (sem chave a voz cai para edge-tts)"),
+                            ("instagram.json", "Instagram (API oficial)", "preencha 00-Sistema/segredos/instagram.json"),
+                            ("hermes.json", "Hermes (fila e publicação)", "preencha 00-Sistema/segredos/hermes.json"),
+                            ("telegram.key", "Telegram", "cole a chave em 00-Sistema/segredos/telegram.key")):
         ok = existe(arq)
         lst.append({"id": arq, "nome": nome, "tipo": "chave", "ok": ok, "detalhe": "chave presente (não é mostrada)" if ok else "sem chave", "acao": "" if ok else acao})
     return lst
@@ -895,8 +908,8 @@ def saldo_eleven():
 
 
 def instagram():
-    if not (RAIZ / "00-SISTEMA" / "segredos" / "instagram.json").exists():
-        raise RuntimeError("Instagram não vinculado: preencha 00-SISTEMA/segredos/instagram.json")
+    if not (RAIZ / "00-Sistema" / "segredos" / "instagram.json").exists():
+        raise RuntimeError("Instagram não vinculado: preencha 00-Sistema/segredos/instagram.json")
     rc, out = _rodar_py([str(BIN / "insta.py"), "conferir"], timeout=60)
     m = re.search(r"([\d.]+)\s*seguidores", out, re.I) or re.search(r"seguidores\D{0,10}([\d.]+)", out, re.I)
     d = {"saida": out.strip()[-1500:], "seguidores": m.group(1) if m else None, "quando": datetime.now().isoformat(timespec="minutes"), "ok": rc == 0}
@@ -909,9 +922,8 @@ def agenda():
     return {"ok": rc == 0, "saida": out.strip()[-6000:]}
 
 
-def estado():
-    atualizar_uso()
-    cont = {
+def _contagens():
+    return {
         "projetos": len(projetos("reels")), "carrosseis": len(projetos("carrosseis")),
         "prontos": len(prontos_unicos()),
         "estilos": len(estilos("estilos")),
@@ -920,7 +932,12 @@ def estado():
         "meus": len(estilos("meus")),
         "skills": len(skills()), "biblioteca": len(prontos_unicos()) + len(list(BIBLIO.glob("*.png"))),
     }
-    ig = (RAIZ / "00-SISTEMA" / "segredos" / "instagram.json").exists()
+
+
+def estado():
+    atualizar_uso()
+    cont = em_cache("contagens", 15, _contagens)  # ~900 leituras de disco: refeito por trás, sem segurar a tela
+    ig = (RAIZ / "00-Sistema" / "segredos" / "instagram.json").exists()
     aud = [
         {"rede": "youtube", "nome": "YouTube", "vinculado": False, "dados": None, "acao": "Vincular perfil"},
         {"rede": "instagram", "nome": "Instagram", "vinculado": ig, "dados": ler_json(CACHE / "instagram.json") if ig else None,
@@ -1036,10 +1053,10 @@ REGRAS = ("\n\n---\nPedido {id} do X-GO Studio (aba {aba}{estilo_txt}).\n"
           "Não gaste créditos da ElevenLabs, não renderize o final e não envie nada ao Hermes sem o OK do dono, "
           "a menos que este pedido diga que o dono aprovou.\n"
           "Você é o piloto; o projeto é o motor. Cada card tem um MOTOR com referência, modelo, comandos e validação "
-          "(bloco FICHA DO CARD abaixo; manual: 01-FERRAMENTAS/Studio/05-docs/00-MANUAL-DO-AGENTE.md, §2 para escolher o motor quando não houver card). "
+          "(bloco FICHA DO CARD abaixo; manual: 01-Ferramentas/Studio/05-docs/00-MANUAL-DO-AGENTE.md, §2 para escolher o motor quando não houver card). "
           "Sem card: vídeo sem estilo → `quadro`; pôster suíço → `poster104`; 105–114 → `estilos10.py`; números/gráficos/terminal por json → `openmontage`; "
           "3D/Atlas → `motion-3d-por-referencia`; link para copiar estilo → `catalogo`; carrossel → `carrossel-animado`; estilo de filme → `opuscar`; "
-          "vídeo longo → cortes.py. A pasta do projeto tem PROJETO.json: marque cada etapa como `feito` ao concluir. Anexos estão em 07-VIDEO-BRUTO/_inbox.\n"
+          "vídeo longo → cortes.py. A pasta do projeto tem PROJETO.json: marque cada etapa como `feito` ao concluir. Anexos estão em 07-Video-Bruto/_inbox.\n"
           "O dono acompanha você AO VIVO na Conversa do painel e responde por lá (a sessão continua). Por isso: "
           "1) comece com UMA linha em PT-BR: `Plano: skill <nome> · modelo <o seu> · <3 passos curtos>`; "
           "2) campo entre colchetes que ficou sem preencher: escolha você a opção mais sensata e diga qual escolheu; "
@@ -1391,7 +1408,7 @@ def _quem_usa() -> str:
     txt = [f"{r}: {m[k]}" for k, r in (("dono", "dono"), ("perfil", "perfil"), ("loja", "loja ou site"), ("cta", "CTA falado no fim")) if m[k]]
     out = "\nMarca deste Studio (vale no lugar de qualquer nome, perfil, loja ou CTA escrito nos manuais): " + (
         "; ".join(txt) if txt else "ainda não preenchida. Pergunte nome e perfil antes do roteiro e não use a marca citada nos manuais") + "."
-    if not (RAIZ / "00-SISTEMA" / "segredos" / "hermes.json").exists():
+    if not (RAIZ / "00-Sistema" / "segredos" / "hermes.json").exists():
         out += ("\nEste PC não usa o Hermes: onde os manuais dizem \"enviar ao Hermes\", o mesmo comando `enviar.py` põe o post na Agenda do Studio "
                 "como aguardando, e o dono agenda a publicação direta no Instagram.")
     return out
@@ -1505,7 +1522,7 @@ def salvar_imagem(nome: str, png: str):
 
 def abrir_pasta(caminho: str):
     p = Path(caminho)
-    if not p.is_absolute():  # aceita "04-PROJETOS/x", ou só o nome da pasta do projeto/carrossel
+    if not p.is_absolute():  # aceita "04-Projetos/x", ou só o nome da pasta do projeto/carrossel
         cands = [RAIZ / caminho, MIDIA["projetos"] / caminho, MIDIA["carrosseis"] / caminho]
         p = next((c for c in cands if c.exists()), cands[0])
     p = p.resolve()
@@ -1516,63 +1533,108 @@ def abrir_pasta(caminho: str):
     return {"ok": True}
 
 
-def miniatura(url: str) -> Path | None:
-    """Poster JPG 480 px de um vídeo /midia/... (ffmpeg, com cache)."""
+IMAGENS = (".jpg", ".jpeg", ".png", ".webp")
+
+
+def miniatura(url: str, fundo: bool = False) -> Path | None:
+    """Capa JPG 480 px de um vídeo ou imagem /midia/... (ffmpeg, com cache). Imagem que já é leve volta como está."""
     from urllib.parse import unquote
     import hashlib
     m = re.match(r"^/midia/([^/]+)/(.+)$", unquote(url or ""))
     if not m:
         return None
     src = caminho_midia(m.group(1), m.group(2))
-    if not src or src.suffix.lower() not in (".mp4", ".webm", ".mov"):
+    if not src or src.suffix.lower() not in (".mp4", ".webm", ".mov") + IMAGENS:
         return None
-    meio = "_HYPERFRAMES" in src.parts or m.group(1) == "prontos"  # começo parecido entre vídeos: capa do meio
-    h = hashlib.sha1(f"{src}{src.stat().st_mtime}{'meio' if meio else ''}".encode()).hexdigest()[:16]
+    st = src.stat()
+    img = src.suffix.lower() in IMAGENS
+    if img and st.st_size < 70_000:
+        return src
+    meio = "06-Hyperframes" in src.parts or m.group(1) == "prontos"  # começo parecido entre vídeos: capa do meio
+    # sem o caminho na chave: mover ou renomear a pasta não joga fora as capas prontas
+    h = hashlib.sha1(f"{src.name}{st.st_size}{st.st_mtime_ns}{'meio' if meio else ''}".encode()).hexdigest()[:16]
     out = CACHE / "miniaturas" / f"{h}.jpg"
     if out.exists():
         return out
-    with _sem_ff:
-        return _gerar_mini(src, out, meio)
+    with _trava_m1:
+        tr = _fazendo.setdefault(h, threading.Lock())
+    try:
+        with tr:  # a mesma capa pedida 2x é feita 1x só
+            if out.exists():
+                return out
+            if fundo:  # o aquecimento cede a vez para o que está na tela
+                while _na_tela[0]:
+                    time.sleep(.1)
+                return _gerar_mini(src, out, meio, img, BAIXA)
+            with _trava_m1:
+                _na_tela[0] += 1
+            try:
+                with _sem_ff:
+                    return _gerar_mini(src, out, meio, img)
+            finally:
+                with _trava_m1:
+                    _na_tela[0] -= 1
+    finally:
+        _fazendo.pop(h, None)
 
 
-_sem_ff = threading.Semaphore(1)
+_sem_ff = threading.Semaphore(4)  # 8 núcleos: 4 capas por vez
+_trava_m1, _fazendo, _na_tela = threading.Lock(), {}, [0]
 BAIXA = 0x00004000 if os.name == "nt" else 0  # BELOW_NORMAL_PRIORITY_CLASS
 
 
-def _gerar_mini(src: Path, out: Path, meio: bool = False):
-    if out.exists():
-        return out
+def _gerar_mini(src: Path, out: Path, meio: bool = False, img: bool = False, prio: int = 0):
     out.parent.mkdir(exist_ok=True)
     ff = shutil.which("ffmpeg")
     if not ff:
-        return None
-    tempos = ["1.5", "0"]
-    if meio:
+        return src if img else None
+    tempos = ["0"] if img else ["1.5", "0"]
+    if meio and not img:
         r = subprocess.run([shutil.which("ffprobe") or "ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
                            capture_output=True, text=True, timeout=20, creationflags=NO_WINDOW)
         try:
             tempos.insert(0, f"{float(r.stdout) * .5:.2f}")
         except ValueError:
             pass
+    tmp = out.with_name(out.stem + ".parte.jpg")  # só vira capa quando termina: nunca serve arquivo pela metade
     for t in tempos:
-        subprocess.run([ff, "-v", "error", "-y", "-ss", t, "-i", str(src), "-frames:v", "1", "-vf", "scale=480:-2", "-q:v", "4", str(out)],
-                       capture_output=True, timeout=60, creationflags=NO_WINDOW | BAIXA)
-        if out.exists():
+        # -noaccurate_seek: usa o quadro-chave mais perto, sem decodificar segundos de vídeo à toa
+        busca = [] if img else ["-noaccurate_seek", "-ss", t]
+        subprocess.run([ff, "-nostdin", "-v", "error", "-y", "-threads", "2", *busca, "-i", str(src), "-frames:v", "1", "-vf", "scale='min(480,iw)':-2", "-q:v", "4", "-update", "1", str(tmp)],
+                       capture_output=True, timeout=60, creationflags=NO_WINDOW | prio)
+        if tmp.exists() and tmp.stat().st_size:
+            tmp.replace(out)
             return out
-    return None
+    return src if img else None
 
 
 def aquecer():
     """Roda em segundo plano ao ligar o servidor: deixa estado, listas e capas prontas (abre rápido)."""
+    from concurrent.futures import ThreadPoolExecutor
     try:
         estado(); skills(); memoria()
+        us = []
         for e in todos_estilos():
-            if e.get("video") and not e.get("poster"):
-                miniatura(e["video"])
-        for v in biblioteca()["videos"]:
-            miniatura(v["url"])
+            us.append(e.get("poster") or e.get("video"))
+        us += [v["url"] for v in biblioteca()["videos"]]
+        for p in projetos("todos"):
+            us.append(p.get("video") or (p.get("slides") or [None])[0] or p.get("mosaico"))
+        with ThreadPoolExecutor(2) as ex:
+            list(ex.map(lambda u: _tenta(miniatura, u, True), dict.fromkeys(u for u in us if u)))
+        velhas = time.time() - 30 * 86400  # capas de arquivos que sumiram ou mudaram
+        usadas = {p.name for p in (_tenta(miniatura, u, True) for u in us if u) if p}
+        for f in (CACHE / "miniaturas").glob("*.jpg"):
+            if f.name not in usadas and f.stat().st_mtime < velhas:
+                f.unlink(missing_ok=True)
     except Exception as ex:
         print("aquecer:", ex, file=sys.stderr)
+
+
+def _tenta(fn, *a):
+    try:
+        return fn(*a)
+    except Exception:
+        return None
 
 
 # ---------------------------------------------------------------- conexão com o Claude (botão "Conectar com o Claude")
@@ -1705,7 +1767,7 @@ def claude_codigo(codigo: str) -> dict:
 
 
 # ---------------------------------------------------------------- upload (anexos de verdade: o Claude recebe o caminho)
-INBOX = RAIZ / "07-VIDEO-BRUTO" / "_inbox"
+INBOX = RAIZ / "07-Video-Bruto" / "_inbox"
 EXT_UPLOAD = {".mp4", ".mov", ".webm", ".mkv", ".m4v", ".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp3", ".wav", ".m4a", ".pdf", ".txt", ".md", ".json", ".svg"}
 
 

@@ -3,11 +3,11 @@
 ## Rodar
 ```powershell
 # 1) ligar o painel sem abrir navegador
-python 01-FERRAMENTAS/Studio/01-servidor/servidor.py --sem-abrir
+python 01-Ferramentas/Studio/01-servidor/servidor.py --sem-abrir
 # 2) todas as telas: erros do console + prints em 09-prints/ (18 telas)
-node 01-FERRAMENTAS/Studio/07-testes/teste_telas.mjs
+node 01-Ferramentas/Studio/07-testes/teste_telas.mjs
 # 3) chamar a API como o navegador
-python 01-FERRAMENTAS/Studio/07-testes/cliente.py estado
+python 01-Ferramentas/Studio/07-testes/cliente.py estado
 ```
 No app: `.claude/launch.json` tem a configuração `xgo-studio` (navegador embutido do Claude Code).
 
@@ -21,11 +21,11 @@ No app: `.claude/launch.json` tem a configuração `xgo-studio` (navegador embut
 | Hover do cartão | "Referência + prompt" põe chip + PROMPT.md do atlas; 4 lacunas realçadas; Tab seleciona a 1ª | ✅ |
 | Uso real | Claude Code: mensagens/sessões/tokens dos registros locais de 7 dias; ElevenLabs: saldo real (consulta, sem gasto) | ✅ |
 | Editor de imagem | texto + linha, arrastar, "Salvar na biblioteca" grava PNG | ✅ |
-| Criar pasta (custo zero) | `studio_criar_projeto` 103 → `isometrico.py novo` criou `04-PROJETOS/11-12-2026_<slug>` | ✅ |
+| Criar pasta (custo zero) | `studio_criar_projeto` 103 → `isometrico.py novo` criou `04-Projetos/11-12-2026_<slug>` | ✅ |
 | Fluxo ponta a ponta (fila) | painel: estilo 103 → "Referência + perguntas" → tema → Fila do MCP → Enviar; Claude Code via MCP: `studio_pedidos` → `studio_criar_projeto` → `studio_pedido_atualizar`; painel/Inbox mostram "aguardando aprovação" + pasta | ✅ |
 | Fluxo em segundo plano (`claude -p`) | pedido do painel abre o Claude Code com o MCP `xgo-studio` carregado (evento init: 2 servidores MCP) | ⚠️ parou em "Not logged in": o CLI do PC precisa de `/login` uma vez; o painel mostra o aviso |
 
-Os testes não gastam ElevenLabs, não renderizam e não enviam nada ao Hermes. Pastas de teste criadas em 11/12: `04-PROJETOS/11-12-2026_studio-teste-fabrica-chips` e `04-PROJETOS/11-12-2026_studio-e2e-fabrica-chips` (podem ser apagadas).
+Os testes não gastam ElevenLabs, não renderizam e não enviam nada ao Hermes. Pastas de teste criadas em 11/12: `04-Projetos/11-12-2026_studio-teste-fabrica-chips` e `04-Projetos/11-12-2026_studio-e2e-fabrica-chips` (podem ser apagadas).
 
 ## Rodada 11/12/2026 (v2)
 - 20/20 telas sem erro (`07-testes/teste_telas.mjs`, + Atlas e Piloto); mosaico `09-prints/_MOSAICO-v2.jpg`.
@@ -67,4 +67,4 @@ Os testes não gastam ElevenLabs, não renderizam e não enviam nada ao Hermes. 
 - 23/23 telas sem erro.
 
 ## Fluxos de contas, acervo e agenda
-`python 01-FERRAMENTAS/Studio/07-testes/teste_fluxos.py`: 27 verificações numa cópia isolada, com Instagram, Telegram, Composio e Claude de mentira. Não publica, não envia e não mexe nas contas reais.
+`python 01-Ferramentas/Studio/07-testes/teste_fluxos.py`: 27 verificações numa cópia isolada, com Instagram, Telegram, Composio e Claude de mentira. Não publica, não envia e não mexe nas contas reais.

@@ -1,6 +1,6 @@
 # SinalNeon · engine do estilo 116
 
-Identidade e conteúdo separados: `identidade/` diz **como** parece; a pasta do projeto diz **o que** aparece. Uso normal: `python 00-SISTEMA/bin/sinal116.py` (skill `sinal-neon`).
+Identidade e conteúdo separados: `identidade/` diz **como** parece; a pasta do projeto diz **o que** aparece. Uso normal: `python 00-Sistema/bin/sinal116.py` (skill `sinal-neon`).
 
 ```
 identidade/   DNA_VISUAL.md + STYLE_TOKENS, CAMERA_PRESETS, ANIMATION_PRESETS, AUDIO_DNA, RENDER_CONFIG (.json)
@@ -31,7 +31,7 @@ export default async (K, params) => {
   return { estado(t, p, dur) {}, hud(g, t, p, dur) {}, ponto: () => [540, 900], poeira: .5, bloom: 1, subquadros: t => 1 };
 };
 ```
-`palco(g, t, p, dur)` (opcional): arte 2D em 1080×1920 DENTRO do palco, por cima do 3D, com o mesmo fade, transição e borrão. Use para ilustração, foto e documento (modelos: `04-PROJETOS/16-12-2026_mosquito-fidelidade/cenas/`: `mosquito.js`, `f3.js` documento, `f5.js` infográfico, `f6.js` foto + curvas).
+`palco(g, t, p, dur)` (opcional): arte 2D em 1080×1920 DENTRO do palco, por cima do 3D, com o mesmo fade, transição e borrão. Use para ilustração, foto e documento (modelos: `04-Projetos/16-12-2026_mosquito-fidelidade/cenas/`: `mosquito.js`, `f3.js` documento, `f5.js` infográfico, `f6.js` foto + curvas).
 `estado` é função pura de `t` (nada de acumular). `K`: THREE, T, CAM, AN, H, cam, luz, mat, sinal, mundo, imagem, json, scene, camera, `tela(p3)` → [x, y], e tudo de `lib/tempo.js`.
 
 ## Biblioteca
@@ -52,6 +52,6 @@ export default async (K, params) => {
 
 Tempos (`quando`, `sai`) aceitam segundo ou palavra dita. Detalhe de cada parâmetro: comentário no topo do arquivo.
 
-**Banco de cenas de exemplo:** `04-PROJETOS/16-12-2026_cabo-submarino/cenas/` (mergulho, globo com rotas, comparação de tamanho, objeto que abre em camadas, voo por túnel, onda que enfraquece, impacto, corte do mar, revelação final). Copie a **técnica**, nunca o objeto.
+**Banco de cenas de exemplo:** `04-Projetos/16-12-2026_cabo-submarino/cenas/` (mergulho, globo com rotas, comparação de tamanho, objeto que abre em camadas, voo por túnel, onda que enfraquece, impacto, corte do mar, revelação final). Copie a **técnica**, nunca o objeto.
 
 **Opções por cena (passe de fidelidade, 16/12):** no retorno da cena `baseCheia: 1` (a imagem vai até a borda de baixo, sem apagar), `topoCheio: 1` (idem em cima; não deixe nada encostar na legenda) e `grade: 0..1` (força da malha do fundo); no `video.json`, `notaY` muda a altura da nota de rodapé daquela cena.

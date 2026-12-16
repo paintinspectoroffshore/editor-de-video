@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: letras de plástico com física de peso: caem, quicam, e a última muda todas as outras.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-33`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-33`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Tipografia física em plástico brilhante", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Letras 3D de plástico colorido caem num estúdio de fundo infinito pêssego, quicam e balançam até parar formando "PALAVRAS TÊM"; por último cai "PESO", grande e azul-marinho, que achata no impacto, faz as outras letras pularem, levanta poeira e treme a câmera.

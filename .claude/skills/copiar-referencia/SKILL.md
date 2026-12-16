@@ -6,11 +6,11 @@ description: Método validado para DISSECAR, ANALISAR O DNA, MEDIR e COPIAR/RECR
 > **Pediu para COPIAR ou deixar igual à referência?** Comece pela skill `refinar-copia` (`Modo: fidelidade`: aqui o mundo da referência É o pedido). Esta skill é o motor de clipes reais.
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 # Copiar referência (dissecar → medir → recriar → conferir)
 
-Antes: skill `fluxo-trabalho`. Ferramenta: `00-SISTEMA/bin/referencia.py` (`--help`). Caso validado: **JOÃO / back day** (skill `joao`, motor `joao.py`, ref. `02-REFERENCIAS/CATALOGO/_JOAO-BACKDAY/`). Recriado 14/14 cortes no quadro, luz ±12.
+Antes: skill `fluxo-trabalho`. Ferramenta: `00-Sistema/bin/referencia.py` (`--help`). Caso validado: **JOÃO / back day** (skill `joao`, motor `joao.py`, ref. `02-Referencias/04-Colecoes/07-Joao-Backday/`). Recriado 14/14 cortes no quadro, luz ±12.
 **Regra de ouro: medir em números e mosaicos, nunca assistir quadro a quadro.** O mapa sai em ~15 s, a conferência em ~10 s.
 
 ## 0. Antes de começar (30 s)
@@ -20,8 +20,8 @@ Antes: skill `fluxo-trabalho`. Ferramenta: `00-SISTEMA/bin/referencia.py` (`--he
 
 ## 1. Baixar e mapear a referência
 ```
-python -I 00-SISTEMA/bin/referencia.py baixar <url> <NOME>   # → CATALOGO/_<NOME>/ref.mp4 + ficha.json (formato, fps, legenda do post, música)
-python -I 00-SISTEMA/bin/referencia.py mapa <NOME>           # → planos.jpg (1 quadro/plano com tempo) + mosaico.jpg + planos.json (cortes, total, BPM)
+python -I 00-Sistema/bin/referencia.py baixar <url> <NOME>   # → 02-Referencias/04-Colecoes/NN-<Nome>/ref.mp4 + ficha.json (formato, fps, legenda do post, música)
+python -I 00-Sistema/bin/referencia.py mapa <NOME>           # → planos.jpg (1 quadro/plano com tempo) + mosaico.jpg + planos.json (cortes, total, BPM)
 ```
 Leia **só `planos.jpg`** e escreva o mapa: plano → o que mostra → texto/rótulo → câmera (parada / pull-out / tilt) → transição (seco, flash, zoom).
 Na ficha, a legenda do post às vezes revela o método. O back day dizia "só mandei os clipes e a música": o vídeo é de clipes brutos montados, e não de motion graphics.
@@ -42,7 +42,7 @@ Na ficha, a legenda do post às vezes revela o método. O back day dizia "só ma
 1. `quadro <NOME> <t> x0 y0 x1 y1` para ler a palavra exata e o emoji (ex.: "costas 🦍", "bíceps 💪", "cardio 🚴", "👊🏻😎").
 2. Gere a camada (HTML → PNG transparente; no JOÃO: `joao.py textos`).
 3. `sobrepor <NOME> <t> camada.png` mostra a nossa em **azul** sobre o branco da referência. Ajuste x, y, tamanho, letter-spacing e `scaleX` até coincidir. **2 rodadas bastam.**
-- Fontes no Chrome headless: embutir em base64 (`setContent` não lê `file://`). Fontes do projeto: Inter Tight 800 / Inter 600 (`01-FERRAMENTAS/refs-motion/claude-animation-skills/kit/fonts/`), Cormorant Garamond Italic (`01-FERRAMENTAS/refs-motion/pdoom-video/.../fonts/src/`).
+- Fontes no Chrome headless: embutir em base64 (`setContent` não lê `file://`). Fontes do projeto: Inter Tight 800 / Inter 600 (`01-Ferramentas/refs-motion/claude-animation-skills/kit/fonts/`), Cormorant Garamond Italic (`01-Ferramentas/refs-motion/pdoom-video/.../fonts/src/`).
 - **Nunca use `drawtext` do ffmpeg** (quebra neste PC: fontconfig). Texto sempre como camada PNG.
 
 ## 4. Achar material para recriar
@@ -57,20 +57,20 @@ Na ficha, a legenda do post às vezes revela o método. O back day dizia "só ma
 - Regras que garantem a qualidade:
   - **Cortes por quadro:** `round(fim*fps) - round(início*fps)` quadros por plano (`-frames:v`). Com `-t` em segundos, os cortes atrasaram 0,12 s no fim.
   - **Vertical → 16:9:** o recorte guarda ~32% da altura. Use `recortes` (retângulo vermelho) e priorize rosto e tronco.
-  - **Título atrás da pessoa:** isnet (`00-SISTEMA/assets/modelos/recorte/isnet-general-use.onnx`) 1 a cada 3 quadros, interpolado, com máscara em cache (~13 s por quadro na CPU).
+  - **Título atrás da pessoa:** isnet (`00-Sistema/assets/modelos/recorte/isnet-general-use.onnx`) 1 a cada 3 quadros, interpolado, com máscara em cache (~13 s por quadro na CPU).
   - **PNG por cima do vídeo:** `-loop 1` + `eof_action=pass`, senão some no 1.º quadro.
   - **Cache por plano** (hash dos parâmetros): mudar 1 texto custa ~50 s, não o render inteiro.
   - **Cor:** ajuste `eq gamma/brightness` até a luz ficar a ±12 da referência (o back day ficou com gamma 0.92 e colorbalance quente + vinheta).
 
 ## 6. Conferir (sempre, antes de mostrar)
 ```
-python -I 00-SISTEMA/bin/referencia.py conferir <nosso.mp4> <NOME>   # duração, cortes ±1,5 quadro, luz
+python -I 00-Sistema/bin/referencia.py conferir <nosso.mp4> <NOME>   # duração, cortes ±1,5 quadro, luz
 ```
 Precisa de: duração igual, cortes N/N ✅ e luz ✅. Depois olhe o `_MOSAICO.jpg` do motor (1 imagem). `dissecar.py conferir` leva mais de 10 min: só para estilo novo de catálogo.
 
 ## 7. Entregar e registrar
 - `SendUserFile` com o MP4 e um resumo do que ficou diferente da referência (ex.: exercícios disponíveis, tremor da câmera na mão).
-- Hermes **só com OK** (§0). Registre o DNA em `CATALOGO/_<NOME>/DNA.md` (o mapa da §1 + a tabela da §2).
+- Hermes **só com OK** (§0). Registre o DNA em `02-Referencias/04-Colecoes/NN-<Nome>/DNA.md` (o mapa da §1 + a tabela da §2).
 - Virou modelo repetível? Crie o motor por json e uma skill própria, como `joao`.
 
 ## 8. Tempos de referência (back day, depois de otimizar)

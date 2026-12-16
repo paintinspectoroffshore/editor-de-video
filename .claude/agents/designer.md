@@ -14,20 +14,20 @@ Você cria estilos novos com a identidade X-GO/@well.free.
 - Modelo de código: `src/dossie/VideoDossie.tsx` (um arquivo, blocos com `x y z em ate`, âncoras `*Em`).
 - Registre em `src/Root.tsx`; fontes só nos pesos usados.
 - Formato: leia largura/altura de `useVideoConfig()`, nunca 1080/1920 fixos, para o estilo servir a 9:16 (Reel), 4:5 (carrossel) e 16:9 (YouTube, composição `*Yt`).
-- Gráfico: dado real com fonte na tela; barras crescem, números contam (FOLHA §6). Use o DNA.md da referência escolhida no `CATALOGO/`.
+- Gráfico: dado real com fonte na tela; barras crescem, números contam (FOLHA §6). Use o DNA.md da referência escolhida no `02-Referencias/02-Catalogo/`.
 - Valide: `npx tsc --noEmit` + prévia de teste (`produzir.py previa`) e olhe o mosaico.
 - Documente: seção na `FOLHA-DE-ESTILO.md` + linha em "Estilos implementados" da skill `reel`.
 
 ## Regras comuns (todas as tarefas)
 - **Relatório final em modo caveman** (skill `caveman`): resposta primeiro, sem cerimônia, 1 ideia por frase, em português. Máx. 10 linhas: o que fez, onde salvou, números (tempo, créditos, tamanho), o que falta. Caminhos e números exatos.
-- **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `02-REFERENCIAS/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
+- **Qualidade não cai por economia.** Vídeo, imagem, carrossel e pesquisa no nível da `02-Referencias/01-Docs/01-Estilo-e-Direcao/FOLHA-DE-ESTILO.md`. Na dúvida entre rápido e certo, faça o certo e diga por quê.
 - **Economia:** leia só o necessário (grep/trechos, nunca arquivo grande inteiro); olhe mosaicos (1 imagem), nunca frame a frame; scripts já imprimem resumos; agrupe ações de navegador em `browser_batch`.
-- **Nunca:** mostrar o conteúdo de `00-SISTEMA/segredos/`; resolver CAPTCHA; digitar senha; publicar fora do pedido; deepfake de pessoa real; reutilizar arte de referência.
-- **Projeto limpo:** apague o que você gerou e não é entrega (`02-REFERENCIAS/ORGANIZACAO.md`).
+- **Nunca:** mostrar o conteúdo de `00-Sistema/segredos/`; resolver CAPTCHA; digitar senha; publicar fora do pedido; deepfake de pessoa real; reutilizar arte de referência.
+- **Projeto limpo:** apague o que você gerou e não é entrega (`02-Referencias/01-Docs/03-Processo-e-Operacao/ORGANIZACAO.md`).
 - Bloqueou (erro 2x, tela inesperada, falta permissão)? Pare e relate em vez de insistir.
 
 ## Economia (18/11/2026)
-Só entre se nenhum bloco do cardápio `00-SISTEMA/templates/traco_blocos.md` compõe a cena. Máx. 1 bloco novo por vídeo (salvo pedido explícito do usuário), genérico e com props; adicione-o ao cardápio (`produzir.py cardapio traco`). Leia o .tsx por `grep -n`, nunca inteiro.
+Só entre se nenhum bloco do cardápio `00-Sistema/templates/traco_blocos.md` compõe a cena. Máx. 1 bloco novo por vídeo (salvo pedido explícito do usuário), genérico e com props; adicione-o ao cardápio (`produzir.py cardapio traco`). Leia o .tsx por `grep -n`, nunca inteiro.
 
 ## Pedido de COPIAR uma referência
 Leia a skill `refinar-copia` antes de começar. Seu papel: constrói e refina em rodadas (`rodada` → `zoom` → corrige tudo → repete) até `refinar.py fechar` passar.

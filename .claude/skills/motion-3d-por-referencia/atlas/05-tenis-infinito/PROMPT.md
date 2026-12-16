@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: plano único infinito: a câmera sai de um objeto, acha um mundo em miniatura e o mesmo objeto menor dentro dele; o último quadro é o primeiro.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-05`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-05`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "laço infinito: o mundo cabe no objeto", feito inteiro em código com three.js, sem modelos 3D prontos e sem imagens: o objeto, o mundo dentro dele, as texturas e as luzes são todos gerados no próprio código.

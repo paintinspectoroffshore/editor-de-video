@@ -12,5 +12,5 @@
   "descricao": "Uma cena 3D comum (foguete branco e vermelho na base com torre, contagem, decolagem com fumaça, câmera que segue a subida) é desenhada inteira em caracteres de texto creme e vermelhos sobre fundo preto, com legendas de terminal digitando.",
   "mostrado_aqui": "Programação e lançamento. Na tela: \"> lançamento --contagem 3 2 1\", \"> decolou.\" e o fecho \"TODO FOGUETE / COMEÇOU NUMA LINHA DE CÓDIGO\".",
   "bom_para": "Programação, tecnologia, lançamento de produto, estética hacker/terminal.",
-  "referencia_de_metodo": "Referências 80, 82 e 85 do catálogo (02-REFERENCIAS/CATALOGO/80_ascii-pontos-helicoptero-tempestade etc.) e a ideia do AsciiEffect do three.js (licença MIT). Conversão própria em canvas 2D."
+  "referencia_de_metodo": "Referências 80, 82 e 85 do catálogo (02-Referencias/02-Catalogo/10-Pixel-Retro/80_ascii-pontos-helicoptero-tempestade etc.) e a ideia do AsciiEffect do three.js (licença MIT). Conversão própria em canvas 2D."
 }

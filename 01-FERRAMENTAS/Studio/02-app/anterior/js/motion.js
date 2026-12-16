@@ -75,7 +75,7 @@
         try {
           const r = await XG.post('/api/projeto/novo', { estilo_id: it.id, slug: slug.trim() });
           if (r.ok === false || !r.pasta) XG.toast('Não criou: ' + (r.saida || r.erro || 'veja o log').slice(-200), 'erro', 9000);
-          else XG.toast('Pasta criada: ' + (r.tipo === 'carrosseis' ? '05-CARROSSEIS/' : '04-PROJETOS/') + r.pasta, 'ok', 8000);
+          else XG.toast('Pasta criada: ' + (r.tipo === 'carrosseis' ? '05-Carrosseis/' : '04-Projetos/') + r.pasta, 'ok', 8000);
         } catch (err) { XG.toast(err.message, 'erro', 8000); }
       } }, 'Criar pasta'));
     }

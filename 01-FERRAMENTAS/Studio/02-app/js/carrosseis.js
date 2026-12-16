@@ -38,11 +38,12 @@
           caixaHost.scrollIntoView({ behavior: 'smooth', block: 'start' });
         } catch (err) { XG.toast(err.message, 'erro'); }
       }
+      const comVideo = (i, capa) => { const c = h('div', { class: 'cartao-capa' }, h('img', { src: XG.capa(capa), alt: i.nome, loading: 'lazy', decoding: 'async' })); XG.previaHover(c, i.video); return c; };
       r.forEach((i) => {
         const poster = i.poster || (i.video && /\/midia\/prontos\//.test(i.video) ? XG.miniatura(i.video) : null);
         g.appendChild(h('article', { class: 'cartao-estilo' },
-          h('div', { class: 'cartao-midia' }, !i.video && XG.cenasCarrossel && XG.cenasCarrossel.tem(i.id) ? XG.cenasCarrossel.capa(i.id) : i.video ? h('video', { src: XG.midia(i.video), muted: true, loop: true, playsinline: true, preload: 'none', poster: XG.midia(poster) || null, onmouseenter: (e) => e.target.play().catch(() => {}), onmouseleave: (e) => e.target.pause() })
-            : poster ? h('img', { src: XG.midia(poster), alt: i.nome, loading: 'lazy' }) : h('div', { class: 'ph' }, (i.nome || '?').slice(0, 2))),
+          h('div', { class: 'cartao-midia' }, !i.video && XG.cenasCarrossel && XG.cenasCarrossel.tem(i.id) ? XG.cenasCarrossel.capa(i.id) : i.video ? comVideo(i, poster || i.video)
+            : poster ? h('img', { src: XG.capa(poster), alt: i.nome, loading: 'lazy', decoding: 'async' }) : h('div', { class: 'ph' }, (i.nome || '?').slice(0, 2))),
           h('div', { class: 'cartao-info' }, h('div', { class: 'cartao-linha' }, h('strong', null, i.nome), h('span', { class: 'selo selo-estudio' }, i.entrega ? (/vivo/.test(i.entrega) ? 'Vivo' : 'Estático') : i.status === 'novo' ? 'Novo' : (i.selo || 'Do estúdio'))), h('small', null, [i.familia, i.bom_para].filter(Boolean).join(' · ')),
             h('div', { class: 'btn-modelo-linha' },
               h('button', { type: 'button', class: 'btn-roxo btn-modelo', onclick: () => usarModelo(i) }, 'Usar este modelo'),

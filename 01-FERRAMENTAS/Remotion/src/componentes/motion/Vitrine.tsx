@@ -1,5 +1,5 @@
 // Vitrine das técnicas de motion: 1 cena de 2 s por técnica, com o nome escrito. Serve para gerar os
-// frames de referência (02-REFERENCIAS/_FRAMES/M*.jpg). Lista de técnicas: 02-REFERENCIAS/TECNICAS-MOTION.md.
+// frames de referência (02-Referencias/03-Frames/M*.jpg). Lista de técnicas: 02-Referencias/01-Docs/01-Estilo-e-Direcao/TECNICAS-MOTION.md.
 import React from "react";
 import { AbsoluteFill, Sequence } from "remotion";
 import { FONTE } from "./_util";

@@ -40,7 +40,7 @@
   };
   const _api = XG.api;
   XG.api = (metodo, url, corpo) => { if (metodo !== 'GET') memo.clear(); return _api(metodo, url, corpo); };
-  /* Upload real: o arquivo vai para 07-VIDEO-BRUTO/_inbox e volta o caminho para o Claude usar */
+  /* Upload real: o arquivo vai para 07-Video-Bruto/_inbox e volta o caminho para o Claude usar */
   XG.enviarArquivo = async function (f) {
     const r = await fetch(XG.BASE + '/api/upload', { method: 'POST', body: f, headers: { 'X-Studio': '1', 'X-Nome': encodeURIComponent(f.name), 'Content-Type': 'application/octet-stream' } });
     const d = await r.json().catch(() => ({}));
@@ -101,7 +101,15 @@
   };
 
   XG.midia = (u) => (!u ? null : /^(https?:|data:|blob:)/.test(u) ? u : XG.BASE + u);
+  /* capa leve (até 480 px) de vídeo ou imagem do projeto; o que não é /midia/ volta como está */
+  XG.capa = (u) => (!u ? null : /^\/midia\//.test(u) ? XG.miniatura(u) : XG.midia(u));
   XG.miniatura = (u) => (u ? XG.BASE + '/api/miniatura?u=' + encodeURIComponent(u) : null);
+  /* Capa leve falhou (servidor antigo ainda aberto, arquivo estranho)? Mostra a imagem original, nunca um buraco. */
+  document.addEventListener('error', (e) => {
+    const el = e.target, m = el && el.tagName === 'IMG' && /\/api\/miniatura\?u=([^&]+)/.exec(el.src || '');
+    const u = m && decodeURIComponent(m[1]);
+    if (u && /\.(jpe?g|png|webp|gif|avif)$/i.test(u)) el.src = XG.midia(u);
+  }, true);
   XG.caminhoMidia = (raiz, pasta, arq) =>
     '/midia/' + raiz + '/' + [pasta].concat(String(arq).split(/[\\/]/)).map(encodeURIComponent).join('/');
 
@@ -120,9 +128,9 @@
   XG.capaProjeto = function (p) {
     const h = XG.h;
     if (p.video) return h('img', { src: XG.miniatura(p.video), alt: '', loading: 'lazy', decoding: 'async' });
-    if (p.slides && p.slides[0]) return h('img', { src: XG.midia(p.slides[0]), alt: '', loading: 'lazy', decoding: 'async' });
+    if (p.slides && p.slides[0]) return h('img', { src: XG.capa(p.slides[0]), alt: '', loading: 'lazy', decoding: 'async' });
     const img = p.mosaico || (p.final && /\.(jpe?g|png|webp)$/i.test(p.final) ? p.final : null);
-    if (img) return h('img', { src: XG.midia(img), alt: '', loading: 'lazy', decoding: 'async', class: 'inteira' });
+    if (img) return h('img', { src: XG.capa(img), alt: '', loading: 'lazy', decoding: 'async', class: 'inteira' });
     return XG.capaTema(p.slug || p.pasta, [p.tipo === 'carrosseis' ? 'Carrossel' : 'Reel', p.estilo && p.estilo !== '—' ? p.estilo : '', p.status].filter(Boolean).join(' · '));
   };
   XG.tocar = function (url, nome, imagem, largo) {

@@ -3,7 +3,7 @@
 // como fantoches; caixas de seleção coral com alças + etiquetas de código pretas cujos valores contam;
 // palavra gigante serifada coral; faixa rasgada "passo N"; nota datilografada; legenda serifada branca, 1–4 palavras.
 // Fundo estático: quem se mexe são as peças. Cortes secos entre planos (sem fade).
-// Tudo vem do roteiro.json (montar.py com 00-SISTEMA/bin/colagem.py). Determinístico.
+// Tudo vem do roteiro.json (montar.py com 00-Sistema/bin/colagem.py). Determinístico.
 import React from "react";
 import { AbsoluteFill, Audio, CalculateMetadataFunction, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { FORMATO } from "../dna";

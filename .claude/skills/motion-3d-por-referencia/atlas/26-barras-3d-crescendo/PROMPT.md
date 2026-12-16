@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: barras arredondadas que crescem com estouro, etiqueta que conta e linha de tendência com seta.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-26`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-26`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Infográfico 3D claro e colorido", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Seis barras arredondadas, de azul a rosa, crescem com leve estouro sobre uma plataforma branca, cada uma com etiqueta de valor que conta. Uma linha de tendência azul cresce acima das barras terminando numa seta, e moedas douradas giram ao fundo.

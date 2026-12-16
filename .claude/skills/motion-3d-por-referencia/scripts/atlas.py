@@ -69,12 +69,12 @@ def itens(r):
 
 
 def _lei(card):
-    """Lei do mundo novo (00-SISTEMA/bin/mundos.py do projeto); fora do projeto, o resumo fixo."""
-    bin_ = Path(__file__).resolve().parents[4] / "00-SISTEMA" / "bin"
+    """Lei do mundo novo (00-Sistema/bin/mundos.py do projeto); fora do projeto, o resumo fixo."""
+    bin_ = Path(__file__).resolve().parents[4] / "00-Sistema" / "bin"
     if (bin_ / "mundos.py").exists():
         sys.path.insert(0, str(bin_))
         import mundos
-        print(mundos.lei(card) + "- O que este motion empresta: %s.\n- Passo a passo: python 00-SISTEMA/bin/mundos.py %s\n" % (mundos.tecnica(card), card))
+        print(mundos.lei(card) + "- O que este motion empresta: %s.\n- Passo a passo: python 00-Sistema/bin/mundos.py %s\n" % (mundos.tecnica(card), card))
     else:
         print("LEI DO MUNDO NOVO: o motion empresta só o look e a técnica. Objetos, cenário, personagens, história e textos nascem do tema e do roteiro.\n")
 

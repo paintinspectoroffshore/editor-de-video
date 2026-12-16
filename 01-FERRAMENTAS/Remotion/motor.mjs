@@ -67,7 +67,7 @@ const inputProps = JSON.parse(fs.readFileSync(propsArq, 'utf8'));
 const t0 = Date.now();
 const ENV = {REMOTION_DECOD: process.env.MOTOR_DECOD || 'media'};
 const serveUrl = await pacote();
-// GL e núcleos ajustáveis por ambiente (benchmark: 02-REFERENCIAS/AUTOMACAO.md §8)
+// GL e núcleos ajustáveis por ambiente (benchmark: 02-Referencias/01-Docs/03-Processo-e-Operacao/AUTOMACAO.md §8)
 const GL = process.env.MOTOR_GL || 'angle'; // GPU: ~23% mais rápido que o padrão (benchmark 11/11)
 const browser = await openBrowser('chrome', {chromiumOptions: GL ? {gl: GL} : {}});
 const composition = await selectComposition({serveUrl, id: comp, inputProps, puppeteerInstance: browser, envVariables: ENV});

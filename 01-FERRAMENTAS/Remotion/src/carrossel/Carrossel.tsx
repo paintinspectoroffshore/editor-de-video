@@ -2,7 +2,7 @@
  * CARROSSEL do Instagram: 1080x1350 (4:5). Cada FRAME é um slide (frame i = slide i).
  * Renderizado como JPEG por `produzir.py carrossel <slug>` (motor.mjs modo previa).
  * Temas: "editorial" (papel/vinho, igual aos Reels editoriais) e "impacto" (escuro/lima).
- * Regras (02-REFERENCIAS/AUTOMACAO.md): 1 ideia por slide, slide 1 = gancho de 5–8 palavras,
+ * Regras (02-Referencias/01-Docs/03-Processo-e-Operacao/AUTOMACAO.md): 1 ideia por slide, slide 1 = gancho de 5–8 palavras,
  * texto legível no celular (mín. 40 px), último slide = CTA (salvar + seguir + comentar PALAVRA).
  */
 import React from "react";

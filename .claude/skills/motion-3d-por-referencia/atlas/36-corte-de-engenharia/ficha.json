@@ -7,7 +7,7 @@
   "video": "corte-de-engenharia.mp4",
   "poster": "poster.jpg",
   "duracao_s": 39.3,
-  "formato": "1080×1920, 30 quadros por segundo, com voz, trilha e efeitos",
+  "formato": "1920×1080, versão deitada só para a vitrine; o vídeo produzido sai em 1080×1920 (9:16), 30 quadros por segundo, com voz, trilha e efeitos",
   "proporcao": "9:16",
   "motor": "three.js (cena 100% em código) + canvas 2D + Chrome sem janela + ffmpeg",
   "descricao": "Desenho técnico 3D feito em código: máquina aberta em corte, vista explodida, engrenagens, placas e motores funcionando, traço fino com hachura, linhas de chamada, cotas e margem de prancha. A câmera mergulha de uma peça para a de dentro dela.",

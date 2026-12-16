@@ -1,7 +1,7 @@
 # API do X-GO Studio (contrato front ↔ servidor)
 
 Servidor: `01-servidor/servidor.py`, só em `http://127.0.0.1:4340`. Tudo JSON (UTF-8). Erro = `{"ok": false, "erro": "texto em PT-BR"}` com status 4xx/5xx.
-Mídia: `GET /midia/<raiz>/<caminho>` com Range (vídeo toca e avança). Raízes: `atlas`, `prontos` (VIDEOS PRONTOS), `projetos`, `carrosseis`, `frames` (02-REFERENCIAS/CATALOGO/_FRAMES), `catalogo`, `biblioteca` (08-dados/biblioteca), `ref` (06-referencia-video).
+Mídia: `GET /midia/<raiz>/<caminho>` com Range (vídeo toca e avança). Raízes: `atlas`, `prontos` (VIDEOS PRONTOS), `projetos`, `carrosseis`, `frames` (02-Referencias/03-Frames), `catalogo`, `biblioteca` (08-dados/biblioteca), `ref` (06-referencia-video).
 Miniatura de vídeo: `GET /api/miniatura?u=<url /midia/...>` → JPG 480 px (ffmpeg, cache em `08-dados/cache/`).
 
 ## Leitura

@@ -198,6 +198,7 @@ input[type=color] { width: 44px; height: 30px; padding: 0; border: 1px solid var
 .cartao-estilo:hover, .cartao-estilo:focus-within { border-color: var(--borda); transform: translateY(-2px); }
 .cartao-midia { position: relative; aspect-ratio: 16/9; background: var(--card2); overflow: hidden; }
 .cartao-midia img, .cartao-midia video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cartao-capa { position: absolute; inset: 0; } .cartao-midia video.sobre-capa, .cartao-midia video.previa-hover { position: absolute; inset: 0; } .sobre-capa { opacity: 0; transition: opacity .2s; } .sobre-capa.tocando { opacity: 1; }
 .ph { width: 100%; height: 100%; display: grid; place-items: center; background: linear-gradient(135deg, #3b1d8a, #7c2d6b); font-size: 26px; font-weight: 800; color: #fff9; }
 .acoes-hover { position: absolute; top: 8px; left: 8px; display: none; flex-direction: column; gap: 5px; align-items: flex-start; }
 .cartao-estilo:hover .acoes-hover, .cartao-estilo:focus-within .acoes-hover { display: flex; }

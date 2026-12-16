@@ -175,7 +175,7 @@
       const b = h('div', { class: 'est-card' + (i.video ? '' : ' so-poster'), role: 'radio', tabindex: 0, 'aria-checked': String(!!estiloSel && estiloSel.id === i.id),
         title: (i.nome + (i.validado && !/validad/i.test(i.status || '') ? ' · validado' : '') + (i.status ? ' · ' + i.status : '') + (i.reserva ? ' · produz pelo card ' + i.reserva : '') + '\n' + (i.bom_para || i.descricao || '')),
         onclick: () => marcar(i, b), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); marcar(i, b); } } },
-        poster ? h('img', { src: XG.midia(poster), alt: '', loading: 'lazy', decoding: 'async' }) : XG.capaTema(i.nome, i.familia),
+        poster ? h('img', { src: XG.capa(poster), alt: '', loading: 'lazy', decoding: 'async' }) : XG.capaTema(i.nome, i.familia),
         i.viab ? h('i', { class: 'est-viab', title: i.status }, i.viab) : null,
         h('span', null, i.nome));
       const zoom = i.video || (ehOp(i) && poster);

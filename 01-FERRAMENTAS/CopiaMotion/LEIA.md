@@ -1,6 +1,6 @@
 # CopiaMotion (estilo 115)
 
-Copia vídeo de motion graphics de referência em código, medindo quadro a quadro. Comando: `00-SISTEMA/bin/copiamotion.py`. Método: skill `copiar-motion`. DNA: `02-REFERENCIAS/CATALOGO/115_copia-motion-diagrama-tecnico/DNA.md`.
+Copia vídeo de motion graphics de referência em código, medindo quadro a quadro. Comando: `00-Sistema/bin/copiamotion.py`. Método: skill `copiar-motion`. DNA: `02-Referencias/02-Catalogo/04-Motion-Graphics/115_copia-motion-diagrama-tecnico/DNA.md`.
 
 | Pasta | O que é |
 |---|---|
@@ -10,4 +10,4 @@ Copia vídeo de motion graphics de referência em código, medindo quadro a quad
 | `motor/kit.js` | peças do estilo (fundos, cronômetro, rótulo, painéis de dados, pilha isométrica, caixa, fichas, painel de decisão) |
 | `exemplos/ref2/` | cópia validada da ref. 2: A dedo/tecla (70), B artigo (89), C pilha (81), D tema novo (Face ID) + `ref.mp4` |
 
-Cenas de um projeto ficam em `04-PROJETOS/<data_slug>/` (`<CENA>.js`, `cenas.json`, `som.json`, `dissecar/`, `saida/`). Temporários: `.tmp/` (fora do git).
+Cenas de um projeto ficam em `04-Projetos/<data_slug>/` (`<CENA>.js`, `cenas.json`, `som.json`, `dissecar/`, `saida/`). Temporários: `.tmp/` (fora do git).

@@ -63,9 +63,9 @@
       };
       // Opuscar e GitHub: mesmas ações, com o prompt do próprio estilo
       const opPrompt = async (it) => (await XG.get('/api/estilo/' + it.id)).prompts.prompt;
-      const ehMF = (it) => /^(MF|AN|CM|CV|AS|SM|MC|TS|MS|CF|DC|DE|AD|VB)-/.test(String(it.id));  // GitHub (MotionForge, Animate, Claude Motion, Claude Video, Animation Styles, Style Motion): mesma grade, logo depois dos Opuscar
-      const SKILL_GH = { MF: 'motionforge', AN: 'animate', CM: 'cm-motion-design', CV: 'claude-video', AS: 'animation-styles', SM: 'style-motion', MC: 'mechanism', TS: 'true-story-video', MS: 'machine', CF: 'cinematic-film', DC: 'documentary-collage-motion', DE: 'objeto-3d-realista', AD: 'anidoodle', VB: 'vox-collage-broll' };
-      const NOME_GH = { MF: 'MotionForge', AN: 'Animate', CM: 'Claude Motion', CV: 'Claude Video', AS: 'Animation Styles', SM: 'Style Motion', MC: 'Mechanism', TS: 'True Story', MS: 'Machine', CF: 'Cinematic Film', DC: 'Documentary Collage', DE: 'Decoder', AD: 'Anidoodle', VB: 'Vox Collage' };
+      const ehMF = (it) => /^(MF|AN|CM|CV|AS|SM|MC|TS|MS|CF|DC|DE|AD|VB|RS|RV|BP|BF|IM|PR|PD|PX)-/.test(String(it.id));  // GitHub (MotionForge, Animate, Claude Motion, Claude Video, Animation Styles, Style Motion): mesma grade, logo depois dos Opuscar
+      const SKILL_GH = { MF: 'motionforge', AN: 'animate', CM: 'cm-motion-design', CV: 'claude-video', AS: 'animation-styles', SM: 'style-motion', MC: 'mechanism', TS: 'true-story-video', MS: 'machine', CF: 'cinematic-film', DC: 'documentary-collage-motion', DE: 'objeto-3d-realista', AD: 'anidoodle', VB: 'vox-collage-broll' };  // os demais trazem a skill no próprio card
+      const NOME_GH = { MF: 'MotionForge', AN: 'Animate', CM: 'Claude Motion', CV: 'Claude Video', AS: 'Animation Styles', SM: 'Style Motion', MC: 'Mechanism', TS: 'True Story', MS: 'Machine', CF: 'Cinematic Film', DC: 'Documentary Collage', DE: 'Decoder', AD: 'Anidoodle', VB: 'Vox Collage', RS: 'Reel Skills', RV: 'Reverse Engineer Video', BP: 'Blender Procedural', BF: 'Blender Film Making', IM: 'Idea to Motion', PR: 'Paper Reel', PD: 'Paper Doc Video', PX: 'Parallax Doc' };
       const pref = (it) => String(it.id).slice(0, 2);
       const ehDemo = (i) => (i.selo === 'Opuscar' || ehMF(i)) && i.video;
       const opCtx = {
@@ -152,7 +152,7 @@
 
       const emPe = (e) => { const [l, a] = String(e.tamanho || '').split('×').map((x) => parseInt(x, 10)); return a > l; };
       const cartaz = (e) => {
-        const b = XG.cartaz({ id: e.id, nome: e.it.nome, sub: e.estilo, poster: XG.midia(e.it.poster), video: XG.midia(e.it.video), foco: e.foco,
+        const b = XG.cartaz({ id: e.id, nome: e.it.nome, sub: e.estilo, poster: XG.capa(e.it.poster), video: XG.midia(e.it.video), foco: e.foco,
           aoClicar: () => { escolher(e); window.scrollTo({ top: 0, behavior: parado() ? 'auto' : 'smooth' }); } });
         b.setAttribute('aria-pressed', String(sel === e)); return b;
       };
@@ -181,7 +181,7 @@
         const it = e.it;
         caixaHost.hidden = true; if (!detalhes.hidden) pintarMundo(e);
         destaque.classList.toggle('em-pe', emPe(e)); destaque.classList.toggle('f45', /1350$/.test(e.tamanho || ''));
-        fundo.src = XG.midia(it.poster) || ''; fundo.hidden = !it.poster;
+        fundo.src = XG.capa(it.poster) || ''; fundo.hidden = !it.poster;
         video.pause(); video.poster = XG.midia(it.poster) || ''; video.setAttribute('aria-label', 'Vídeo: ' + it.nome);
         if (it.video) { video.src = XG.midia(it.video); if (!parado()) video.play().catch(() => {}); } else { video.removeAttribute('src'); video.load(); }
         nome.textContent = it.nome; resumo.textContent = e.resumo || ''; resumo.title = it.descricao || '';
@@ -209,9 +209,10 @@
         tipoTxt: it.tipo, dur: it.duracao_s, tamanho: String(it.formato_txt || '').split(',')[0], texto: sem([it.numero, it.nome, it.estilo, it.familia, it.tipo, it.resumo, it.bom_para].join(' ')) });
       const entradaOp = (it) => {
         const gh = ehMF(it);
-        return { id: String(it.id), it, ctx: opCtx, tipo: gh ? 'gh' : 'op', num: String(it.id), estilo: gh ? NOME_GH[pref(it)] + ' (GitHub)' : 'Estilo de filme Opuscar · ' + it.familia,
+        return { id: String(it.id), it, ctx: opCtx, tipo: gh ? 'gh' : 'op', num: String(it.id), estilo: gh ? (NOME_GH[pref(it)] || it.familia.replace(' (GitHub)', '')) + ' (GitHub)' : 'Estilo de filme Opuscar · ' + it.familia,
           resumo: it.descricao || (gh ? '' : 'Estilo de filme Opuscar ' + it.slug_opuscar + '. Vídeo de exemplo feito no Remotion.'), bom: it.bom_para, tipoTxt: 'Reel', dur: gh ? (it.duracao_s || 6) : 10,
-          tamanho: it.formato === '4:5' ? '1080×1350' : it.formato === '16:9' ? '1920×1080' : it.formato === '1:1' ? '1080×1080' : '1080×1920', foco: FOCO_OP[it.slug_opuscar],
+          // a vitrine segue o formato do VÍDEO de exemplo (o Reel continua saindo no formato do card)
+          tamanho: it.demo_formato === '16:9' ? '1920×1080' : it.formato === '4:5' ? '1080×1350' : it.formato === '16:9' ? '1920×1080' : it.formato === '1:1' ? '1080×1080' : '1080×1920', foco: FOCO_OP[it.slug_opuscar],
           texto: sem([it.id, it.nome, it.familia, it.slug_opuscar, it.descricao, it.bom_para, gh ? NOME_GH[pref(it)] : 'opuscar'].join(' ')) };
       };
       const buscarOp = () => XG.get('/api/estilos?grupo=estilos').then((l) => l.filter(ehDemo)

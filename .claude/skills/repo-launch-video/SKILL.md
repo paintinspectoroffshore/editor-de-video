@@ -5,12 +5,12 @@ version: 0.1.0
 ---
 
 <!-- direcao-de-arte -->
-> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-SISTEMA/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
+> **Direção de arte primeiro (obrigatório desde 16/12/2026).** Antes de desenhar, modelar ou animar, carregue a skill `direcao-de-arte` e preencha o `DESIGN.md` do projeto (`python 00-Sistema/bin/design_check.py novo <slug>`). O estilo/referência desta skill dá **só o LOOK** (traço, paleta, textura, câmera, ritmo, tipografia). **Cenário, objetos, personagens, ações, luz, clima, piadas e pontes nascem do tema e do roteiro, fala por fala.** Nunca reaproveite o mundo da demo, do atlas ou do card (os objetos, o cenário, o personagem dele) num tema novo. Os renders e o `enviar.py` recusam sem `DESIGN.md` conferido, prancha (`previa/_PRANCHA.jpg`) e `Prancha conferida: sim`.
 
 > **Adaptação X-GO (15/12/2026), vale acima do texto original.** Origem: iart-ai/motion-skills `eaa7341` (MIT).
 > - Vídeo sem estilo dito continua sendo o PADRÃO 01 (`quadro`). Regras da casa valem aqui: tela toda em PT-BR, todo número com fonte, voz Well, gancho sem pedido, CTA fixo, aprovações de roteiro e prévia, entrega por `enviar.py reel <slug>`.
-> - Reel = 1080×1920 (o original assume 1920×1080). Trabalhe em `04-PROJETOS/<DD-MM-AAAA_slug>/`, nunca na pasta da skill. Números em formato `pt-BR`.
-> - Remotion: use o projeto `01-FERRAMENTAS/Remotion/` (não crie outro). Os `.sh` de `scripts/` rodam no Git Bash; `seek-shot.sh` baixa Playwright por npx, evite.
+> - Reel = 1080×1920 (o original assume 1920×1080). Trabalhe em `04-Projetos/<DD-MM-AAAA_slug>/`, nunca na pasta da skill. Números em formato `pt-BR`.
+> - Remotion: use o projeto `01-Ferramentas/Remotion/` (não crie outro). Os `.sh` de `scripts/` rodam no Git Bash; `seek-shot.sh` baixa Playwright por npx, evite.
 > - Reel de repositório do GitHub = variante 01-R (`repo_video.py`). Esta é só para filme de lançamento/demo do produto (ex.: site da X-GO, README).
 
 

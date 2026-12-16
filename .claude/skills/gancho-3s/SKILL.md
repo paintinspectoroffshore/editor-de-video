@@ -1,10 +1,10 @@
 ---
 name: gancho-3s
-description: Use para criar e escolher o gancho dos 3 primeiros segundos de Reel ou do slide 1 de carrossel: gera 3 opções com motores diferentes (A a F de 02-REFERENCIAS/GANCHOS.md), dá nota 0 a 10 e marca a recomendada. Use sempre antes de fechar o roteiro.
+description: Use para criar e escolher o gancho dos 3 primeiros segundos de Reel ou do slide 1 de carrossel: gera 3 opções com motores diferentes (A a F de 02-Referencias/01-Docs/02-Roteiro-e-Conteudo/GANCHOS.md), dá nota 0 a 10 e marca a recomendada. Use sempre antes de fechar o roteiro.
 ---
 # Gancho dos 3 segundos
 
-Fonte da verdade: `02-REFERENCIAS/GANCHOS.md` (6 motores). Aqui só o método rápido. **Proibido abrir pedindo "salva", "comenta" ou "segue".**
+Fonte da verdade: `02-Referencias/01-Docs/02-Roteiro-e-Conteudo/GANCHOS.md` (6 motores). Aqui só o método rápido. **Proibido abrir pedindo "salva", "comenta" ou "segue".**
 
 ## Método
 1. Complete (3 linhas): *verdade do tema* · *motor que mais a dispara* · *ingrediente concreto* (número com fonte, perfil, objeto).

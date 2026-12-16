@@ -13,7 +13,7 @@ Quadros em `../06-referencia-video/` (4 folhas de 16 quadros, 1 a cada 2 s, e 6 
 | 8:55 | Hover do cartão | "Referência + perguntas", "Referência + prompt", "Usar como referência" com dica | iguais |
 | 9:00 | Prompt montado | chip da referência, texto com lacunas `[ENTRE COLCHETES]` realçadas, Tab pula lacuna, "Prefiro só dizer o tema" | igual |
 | 9:35 | Carrosséis | abas Criar · Projetos · Modelos · Layouts · Inspirações · Mídias · Kits de marca; lista de projetos; páginas em vídeo 4:5; caixa de ajuste com motor/modelo/esforço | carrossel C01 animado (`produzir.py carrossel-animado`) |
-| 9:40 | Reels | "Novo reel" (arrastar vídeo), "Seus reels" com etapa e status, etapas 01 Vídeo → 09 Entrega, escolha de estilo de edição | estilos de Reel do projeto + projetos reais em `04-PROJETOS/` |
+| 9:40 | Reels | "Novo reel" (arrastar vídeo), "Seus reels" com etapa e status, etapas 01 Vídeo → 09 Entrega, escolha de estilo de edição | estilos de Reel do projeto + projetos reais em `04-Projetos/` |
 | 9:50 | Studio › Imagem | editor com camadas (texto, imagem, linha), tamanho da tela, Baixar PNG, Salvar na biblioteca | editor de capa/imagem simples em canvas |
 
 ## Efeitos

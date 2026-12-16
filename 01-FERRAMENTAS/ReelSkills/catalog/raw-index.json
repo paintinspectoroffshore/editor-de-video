@@ -1,0 +1,74 @@
+[
+ {
+  "n": 2,
+  "title": "Paper-Cut",
+  "repo": "lemo-opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar"
+ },
+ {
+  "n": 3,
+  "title": "3D Data Chart",
+  "repo": "Three.js",
+  "url": "https://github.com/mrdoob/three.js"
+ },
+ {
+  "n": 4,
+  "title": "Synthwave",
+  "repo": "Three.js",
+  "url": "https://github.com/mrdoob/three.js"
+ },
+ {
+  "n": 7,
+  "title": "Cartoon Explainer",
+  "repo": "Claude Animation Base",
+  "url": "https://github.com/JohnHeibel/ClaudeAnimationBase"
+ },
+ {
+  "n": 12,
+  "title": "CGI Product",
+  "repo": "Three.js",
+  "url": "https://github.com/mrdoob/three.js"
+ },
+ {
+  "n": 15,
+  "title": "Pixel Art",
+  "repo": "pixelfx",
+  "url": "https://github.com/patch-gg/pixelfx"
+ },
+ {
+  "n": 36,
+  "title": "PS2 Style",
+  "repo": "paper plane world",
+  "url": ""
+ },
+ {
+  "n": 37,
+  "title": "Flat Vector",
+  "repo": "paper plane world",
+  "url": ""
+ },
+ {
+  "n": 39,
+  "title": "Chalkboard",
+  "repo": "paper plane world",
+  "url": ""
+ },
+ {
+  "n": 40,
+  "title": "Lego Style",
+  "repo": "paper plane world",
+  "url": ""
+ },
+ {
+  "n": 42,
+  "title": "Stickman",
+  "repo": "rocket launch",
+  "url": ""
+ },
+ {
+  "n": 45,
+  "title": "Claymation",
+  "repo": "rocket launch",
+  "url": ""
+ }
+]

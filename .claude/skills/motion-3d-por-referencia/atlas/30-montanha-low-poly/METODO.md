@@ -10,7 +10,7 @@ Tudo é código three.js. Sem modelo 3D, imagem ou textura de arquivo: geometria
 
 ## De onde veio o método
 
-Estilo 81 "Ilha low-poly isométrica" do catálogo Opuscar (02-REFERENCIAS/CATALOGO/_FRAMES/opuscar/81_lowpoly-island.jpg): só a linguagem (faces chapadas, luzes quentes). Ilha, trilha e código são nossos.
+Estilo 81 "Ilha low-poly isométrica" do catálogo Opuscar (02-Referencias/03-Frames/15-Opuscar/81_lowpoly-island.jpg): só a linguagem (faces chapadas, luzes quentes). Ilha, trilha e código são nossos.
 
 ## O mecanismo do nosso filme
 
@@ -40,7 +40,7 @@ Geometrias simples viram low-poly por toNonIndexed + deslocamento de vértice co
 
 ## Como o render funciona
 
-`render.mjs` sobe um servidor local, abre a página no Chrome sem janela, chama `renderAt` quadro a quadro e entrega JPG ao ffmpeg por pipe (H.264, +faststart). `node render.mjs at 3 5` gera quadros avulsos em `out/teste/`; `QUALIDADE=rascunho` usa 3 subquadros. Precisa de `three` 0.187 e `puppeteer-core` (`npm install` ou variável `NM`; dentro deste projeto ele acha `01-FERRAMENTAS/Motor3D/node_modules` sozinho). Na GTX 750 o filme inteiro leva de 1 a 3 minutos.
+`render.mjs` sobe um servidor local, abre a página no Chrome sem janela, chama `renderAt` quadro a quadro e entrega JPG ao ffmpeg por pipe (H.264, +faststart). `node render.mjs at 3 5` gera quadros avulsos em `out/teste/`; `QUALIDADE=rascunho` usa 3 subquadros. Precisa de `three` 0.187 e `puppeteer-core` (`npm install` ou variável `NM`; dentro deste projeto ele acha `01-Ferramentas/Motor3D/node_modules` sozinho). Na GTX 750 o filme inteiro leva de 1 a 3 minutos.
 
 ## Decisões que definiram o resultado
 

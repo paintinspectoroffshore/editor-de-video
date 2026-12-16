@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: um único objeto gordo de brinquedo que troca de identidade a cada virada, enquanto o estúdio inteiro muda de cor numa onda.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-08`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-08`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "ícone herói", feito em código com three.js: um único ícone de app, gordo como um brinquedo, que a cada virada mostra outro símbolo em relevo enquanto o estúdio troca de cor. Sem modelos 3D prontos e sem imagens: a cena inteira é gerada no código, e os símbolos vêm de arquivos SVG.

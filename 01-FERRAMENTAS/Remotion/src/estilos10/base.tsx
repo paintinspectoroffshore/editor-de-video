@@ -1,5 +1,5 @@
 // Estilos 105–114: um motor, dez direções de arte. Mesmo roteiro (falas com tempo de cada palavra) → 10 visuais.
-// Guia: 02-REFERENCIAS/CATALOGO/105-114_estilos10/LEIA.md · construtor: 00-SISTEMA/bin/estilos10.py
+// Guia: 02-Referencias/02-Catalogo/105-114_estilos10/LEIA.md · construtor: 00-Sistema/bin/estilos10.py
 import React from "react";
 import { AbsoluteFill, Easing, spring, staticFile } from "remotion";
 

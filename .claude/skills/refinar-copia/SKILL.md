@@ -5,7 +5,7 @@ description: PADRÃO para COPIAR um vídeo de referência com fidelidade máxima
 
 # Refinar cópia: da referência ao vídeo igual
 
-Antes: `fluxo-trabalho`. Comando: `python 00-SISTEMA/bin/refinar.py` (sem argumento mostra a ajuda). Caso completo: `04-PROJETOS/16-12-2026_mosquito-fidelidade/` (vídeo 213).
+Antes: `fluxo-trabalho`. Comando: `python 00-Sistema/bin/refinar.py` (sem argumento mostra a ajuda). Caso completo: `04-Projetos/16-12-2026_mosquito-fidelidade/` (vídeo 213).
 
 ## Lei
 1. **Copiar = mesmo assunto, objetos, composição, câmera, ordem de ideias e tempos.** Não inventar, não trocar objeto, não "inspirar-se". `DESIGN.md` com `Modo: fidelidade`. (Erro real: a 1ª entrega trocou o assunto da referência e o dono reprovou.) Pediu só o estilo em tema novo? Não é esta skill.
@@ -25,7 +25,7 @@ Antes: `fluxo-trabalho`. Comando: `python 00-SISTEMA/bin/refinar.py` (sem argume
 ## 1. Motor
 | Referência | Skill do motor |
 |---|---|
-| 3D de cartum, traço de nanquim, cor chapada | motor `01-FERRAMENTAS/Cartum3D/` (LEIA.md) |
+| 3D de cartum, traço de nanquim, cor chapada | motor `01-Ferramentas/Cartum3D/` (LEIA.md) |
 | Objeto 3D, câmera em volta | `motion-3d-por-referencia` |
 | Fundo preto + verde neon | `sinal-neon` |
 | Vetorial, diagrama, interface | `copiar-motion` |

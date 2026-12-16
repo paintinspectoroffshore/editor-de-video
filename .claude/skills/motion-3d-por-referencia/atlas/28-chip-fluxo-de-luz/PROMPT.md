@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: peça central que pulsa e irradia trilhas de luz até os componentes; câmera baixa que sobe.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-28`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-28`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Placa de circuito em luz de néon", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma placa de circuito azul-petróleo com serigrafia, pinos dourados e capacitores, vista de câmera baixa que sobe. No centro, um processador metálico "X-GO" bate como um coração e dele saem dezenas de trilhas de cobre com pulsos de luz até pequenos componentes nas pontas.

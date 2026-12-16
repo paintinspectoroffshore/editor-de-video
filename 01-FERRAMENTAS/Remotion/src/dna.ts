@@ -1,6 +1,6 @@
 /**
  * DNA visual — fonte única de verdade.
- * Espelha 02-REFERENCIAS/FOLHA-DE-ESTILO.md. Mudou lá, muda aqui.
+ * Espelha 02-Referencias/01-Docs/01-Estilo-e-Direcao/FOLHA-DE-ESTILO.md. Mudou lá, muda aqui.
  */
 
 export const FORMATO = {

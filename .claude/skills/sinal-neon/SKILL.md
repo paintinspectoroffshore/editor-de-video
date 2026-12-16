@@ -7,8 +7,8 @@ description: ESTILO 116 SINAL NEON. Reel 9:16 de mini documentário científico,
 
 # Sinal Neon (116): do tema ao MP4
 
-Antes: skills `fluxo-trabalho` e `direcao-de-arte`. Identidade (lei): `01-FERRAMENTAS/SinalNeon/identidade/DNA_VISUAL.md`. API: `01-FERRAMENTAS/SinalNeon/LEIA.md`. Se a pasta ainda se chamar `FERRAMENTAS/`, é a mesma coisa (o script acha as duas).
-Comando: `python 00-SISTEMA/bin/sinal116.py`. **Não mexa em `identidade/` nem em `src/` para resolver um vídeo**; conteúdo mora só na pasta do projeto.
+Antes: skills `fluxo-trabalho` e `direcao-de-arte`. Identidade (lei): `01-Ferramentas/SinalNeon/identidade/DNA_VISUAL.md`. API: `01-Ferramentas/SinalNeon/LEIA.md`. Se a pasta ainda se chamar `FERRAMENTAS/`, é a mesma coisa (o script acha as duas).
+Comando: `python 00-Sistema/bin/sinal116.py`. **Não mexa em `identidade/` nem em `src/` para resolver um vídeo**; conteúdo mora só na pasta do projeto.
 
 ## 1. Só recebi o tema
 1. **Qual é o sinal invisível deste tema?** Responda em 1 linha antes de tudo: é ele que fica verde. (Wi-Fi → onda; GPS → tempo; café → cafeína no sangue; senha → tentativa de invasão.) Não achou sinal → o tema pede outro estilo, avise.
@@ -46,14 +46,14 @@ Comando: `python 00-SISTEMA/bin/sinal116.py`. **Não mexa em `identidade/` nem e
 Verde fora do sinal · cena sem movimento · borda de imagem · texto em inglês · personagem em pontos sem corpo preto por trás (vira fumaça; use o clone escuro de `f7.js`) · ponto/fio solto atravessando peça sólida · número que não para no valor exato.
 
 ## 6. Validação
-`conferir` dá IDENTIDADE n/15 contra a referência: menos de 13, corrija. `calibrar` só depois de mudar a engine (nota de partida em `CATALOGO/116_*/LEIA.md`). `node render.mjs <projeto> determinismo` se uma cena piscar.
-Entrega: MP4 em `06-VIDEOS-PRONTOS/`, saldo ElevenLabs no resumo. **Hermes só com o OK do dono.**
+`conferir` dá IDENTIDADE n/15 contra a referência: menos de 13, corrija. `calibrar` só depois de mudar a engine (nota de partida em `02-Referencias/02-Catalogo/*/116_*/LEIA.md`). `node render.mjs <projeto> determinismo` se uma cena piscar.
+Entrega: MP4 em `06-Videos-Prontos/`, saldo ElevenLabs no resumo. **Hermes só com o OK do dono.**
 
 ## Pedido de fidelidade à referência
-Só quando o dono pedir igual: mesmo assunto, função e composição de cada cena (`Modo: fidelidade` no DESIGN.md), `comparar.json` com um par por cena, refinar em ciclos até fechar as diferenças. Bicho, pele, foto e documento: canvas 2D no gancho `palco` (modelo `04-PROJETOS/16-12-2026_mosquito-fidelidade/`). Tema novo: vale a regra normal, mundo próprio.
+Só quando o dono pedir igual: mesmo assunto, função e composição de cada cena (`Modo: fidelidade` no DESIGN.md), `comparar.json` com um par por cena, refinar em ciclos até fechar as diferenças. Bicho, pele, foto e documento: canvas 2D no gancho `palco` (modelo `04-Projetos/16-12-2026_mosquito-fidelidade/`). Tema novo: vale a regra normal, mundo próprio.
 
 ## Lições do teste em tema novo (vídeo 214, 16/12)
-- Modelo de tema de tecnologia: `04-PROJETOS/16-12-2026_sinal-agentes/` (`cenas/pecas.js` tem celular, módulo de aço, placa e blocos prontos para estudar; desenhe os seus).
+- Modelo de tema de tecnologia: `04-Projetos/16-12-2026_sinal-agentes/` (`cenas/pecas.js` tem celular, módulo de aço, placa e blocos prontos para estudar; desenhe os seus).
 - Aço some no preto: luz `estudio` com `forca` ≥ 1,9 e textura clara também no `emissiveMap` (0,5 a 0,6).
 - Chão ou placa em perspectiva: plano de 33 un. com textura espelhada; com 11 un. a borda aparece.
 - Virada entre dois estados: veja 4 quadros do meio do movimento, peça atravessando peça só aparece ali.

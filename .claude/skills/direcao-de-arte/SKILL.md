@@ -16,9 +16,9 @@ description: OBRIGATÓRIA antes de desenhar, modelar ou animar QUALQUER vídeo, 
 
 1. Veio **só o tema**: pesquise e escreva o roteiro. Veio **roteiro pronto**: use as frases como estão; uma frase = uma cena.
 2. Escreva em 5 linhas: tema, público, emoção, o que a pessoa entende no fim, formato e duração. Falta algo? Use o padrão do card e diga qual.
-3. Rode `python 00-SISTEMA/bin/mundos.py <card>`: mostra a lei do card (o que ele empresta, o que é proibido repetir) e os 9 passos,
+3. Rode `python 00-Sistema/bin/mundos.py <card>`: mostra a lei do card (o que ele empresta, o que é proibido repetir) e os 9 passos,
    cada um com a prova que o encerra. Pasta de projeto criada pelo Studio já nasce com `PASSO-A-PASSO.md`; siga na ordem e não pule prova.
-4. As palavras proibidas de cada card ficam em `01-FERRAMENTAS/Studio/04-estilos/mundos.json`. Só valem como liberadas se o **roteiro**
+4. As palavras proibidas de cada card ficam em `01-Ferramentas/Studio/04-estilos/mundos.json`. Só valem como liberadas se o **roteiro**
    falar daquilo (avião num vídeo sobre aviação). Card novo: acrescente a entrada dele lá e rode `07-testes/validar_estilos.py`.
 
 ## Por que esta skill existe (o erro que ela impede)
@@ -71,8 +71,8 @@ As causas foram cinco, e cada regra abaixo fecha uma delas:
 
 ## 3. O DESIGN.md (bíblia visual do vídeo)
 
-Fica na pasta do projeto (`04-PROJETOS/<data_slug>/DESIGN.md` ou `05-CARROSSEIS/<data_slug>/DESIGN.md`).
-Modelo pronto: `modelo-DESIGN.md` nesta pasta (`python 00-SISTEMA/bin/design_check.py novo <slug>` copia e
+Fica na pasta do projeto (`04-Projetos/<data_slug>/DESIGN.md` ou `05-Carrosseis/<data_slug>/DESIGN.md`).
+Modelo pronto: `modelo-DESIGN.md` nesta pasta (`python 00-Sistema/bin/design_check.py novo <slug>` copia e
 já preenche uma seção por fala do ROTEIRO.md). Campos:
 
 ### Cabeçalho (o vídeo inteiro)
@@ -151,12 +151,12 @@ já preenche uma seção por fala do ROTEIRO.md). Campos:
 3. Só com todas as respostas certas troque `Prancha conferida: não` para `sim`. Errou alguma: corrija a cena e refaça a folha.
 4. Com dono disponível e sem "faça direto": mostre a prancha e espere o OK (é a aprovação de "prévia/storyboard").
 
-## 7. A trava (`00-SISTEMA/bin/design_check.py`)
+## 7. A trava (`00-Sistema/bin/design_check.py`)
 
 ```
-python 00-SISTEMA/bin/design_check.py novo <slug>          # cria o DESIGN.md com 1 seção por fala do ROTEIRO.md
-python 00-SISTEMA/bin/design_check.py <slug>               # confere (roda sozinho nos renders e no enviar.py)
-python 00-SISTEMA/bin/design_check.py <slug> --carrossel   # carrosséis (seções "## Slide N")
+python 00-Sistema/bin/design_check.py novo <slug>          # cria o DESIGN.md com 1 seção por fala do ROTEIRO.md
+python 00-Sistema/bin/design_check.py <slug>               # confere (roda sozinho nos renders e no enviar.py)
+python 00-Sistema/bin/design_check.py <slug> --carrossel   # carrosséis (seções "## Slide N")
 ```
 Recusa (código 1) quando: falta o DESIGN.md; falta cabeçalho; falta seção para alguma fala do roteiro; algum campo
 obrigatório vazio ou ainda com o texto do modelo; menos de 2 objetos novos numa fala; dois cenários iguais; palavra do

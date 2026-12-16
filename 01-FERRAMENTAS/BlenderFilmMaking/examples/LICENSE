@@ -1,0 +1,8 @@
+The rendered films (*.mp4), posters (*.jpg) and preview GIFs (docs/media/*.gif) in this repository are
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt them for any purpose, provided you give appropriate credit
+("from github.com/manfye/blender-film-making") and indicate if changes were made.
+
+The source code next to them (*.py) is under the MIT License in the repository root (../LICENSE).

@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: ilha flutuante de argila com pacotes que viajam entre as partes e nascimento com salto elástico.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-21`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-21`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Diorama flutuante em argila digital", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma ilha de grama flutuando num céu claro, com três servidores azuis de luzes piscando, uma nuvem de esferas brancas e um celular na frente. Cabos ligam tudo e pacotes coloridos viajam do servidor à nuvem e ao celular. Tudo nasce com salto elástico, como argila.

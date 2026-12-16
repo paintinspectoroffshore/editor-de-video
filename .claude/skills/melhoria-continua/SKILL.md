@@ -1,6 +1,6 @@
 ---
 name: melhoria-continua
-description: Auditoria e melhoria contínua do sistema de vídeos. Use no fim de cada vídeo/carrossel entregue, quando o usuário pedir "auditoria", "onde errou", "economia de tokens", "acelerar", "melhorar o processo", ou ao notar retrabalho (mesmo comando 3x, erro repetido, voz gerada de novo). Mede a sessão com auditar.py, acha a causa de cada desperdício, corrige no código/skill e registra em 02-REFERENCIAS/MELHORIA-CONTINUA.md.
+description: Auditoria e melhoria contínua do sistema de vídeos. Use no fim de cada vídeo/carrossel entregue, quando o usuário pedir "auditoria", "onde errou", "economia de tokens", "acelerar", "melhorar o processo", ou ao notar retrabalho (mesmo comando 3x, erro repetido, voz gerada de novo). Mede a sessão com auditar.py, acha a causa de cada desperdício, corrige no código/skill e registra em 02-Referencias/01-Docs/03-Processo-e-Operacao/MELHORIA-CONTINUA.md.
 ---
 
 # Melhoria contínua: cada vídeo deixa o próximo mais rápido, barato e bom
@@ -13,7 +13,7 @@ Meta: **vídeo de altíssima qualidade com o mínimo de tokens, créditos e minu
 - Na hora, sem esperar o fim, se um erro se repetir 2 vezes.
 
 ## Passo a passo (custa ~5 chamadas)
-1. **Medir:** agente `zelador` (Haiku) roda `python 00-SISTEMA/bin/auditar.py` + `limpeza.py` e devolve só os números (regra do `fluxo-trabalho`, 01/12/2026). Rodar direto só se a sessão não for de vídeo. A sessão mais recente sai em ~40 linhas: tokens por modelo (com o contexto médio por chamada), ferramentas, chamadas do pipeline, erros, comandos repetidos, maiores resultados e créditos da ElevenLabs. **Não abra o .jsonl da sessão.**
+1. **Medir:** agente `zelador` (Haiku) roda `python 00-Sistema/bin/auditar.py` + `limpeza.py` e devolve só os números (regra do `fluxo-trabalho`, 01/12/2026). Rodar direto só se a sessão não for de vídeo. A sessão mais recente sai em ~40 linhas: tokens por modelo (com o contexto médio por chamada), ferramentas, chamadas do pipeline, erros, comandos repetidos, maiores resultados e créditos da ElevenLabs. **Não abra o .jsonl da sessão.**
 2. **Classificar** cada achado em uma linha: `sintoma → causa → custo (tokens, créditos ou minutos)`. Use também o que você lembra da sessão: erros que o usuário apontou, coisas refeitas, avisos ignorados.
 3. **Corrigir pela raiz**, nesta ordem de preferência:
    1. Script faz sozinho (ex.: `ouvir` automático, cópia para o celular, UTF-8 no terminal).
@@ -21,7 +21,7 @@ Meta: **vídeo de altíssima qualidade com o mínimo de tokens, créditos e minu
    3. Regra curta na skill certa (`reel`, `catalogo`, `piloto`) ou no agente certo (`.claude/agents/*.md`).
    Não crie doc novo se já existir um lugar para aquilo.
 4. **Testar** o que mudou com um comando real num projeto existente, sem gastar crédito da ElevenLabs (o cache serve). Mexeu em `.tsx`? Rode `npx tsc --noEmit`.
-5. **Registrar** em `02-REFERENCIAS/MELHORIA-CONTINUA.md`:
+5. **Registrar** em `02-Referencias/01-Docs/03-Processo-e-Operacao/MELHORIA-CONTINUA.md`:
    - uma linha na tabela de **métricas** (para comparar as sessões);
    - os achados com a ação e o status (✅ feito / 🟡 pendente).
    - Se algo for regra nova de ouro, coloque também na lista **Regras de ouro**, no topo do mesmo arquivo.

@@ -6,7 +6,7 @@ LEI DO MUNDO NOVO (regra imutável, vale acima de qualquer linha abaixo)
 - Única exceção: aquilo que o meu próprio roteiro citar. Aí desenhe do zero, sem copiar o do exemplo.
 - O código do exemplo é ferramenta (materiais, câmera, render). Apague dele cada peça de cenário antes de montar a primeira cena.
 - O que este exemplo empresta: esteira de brinquedo em que a entrada passa por máquinas e sai transformada num resultado.
-- Passo a passo: `python 00-SISTEMA/bin/mundos.py 3D-24`.
+- Passo a passo: `python 00-Sistema/bin/mundos.py 3D-24`.
 <!-- /lei-do-mundo -->
 
 Quero um motion graphic 3D no estilo "Esteira industrial de brinquedo", feito inteiro em código com three.js, sem modelos 3D prontos, imagens ou texturas de arquivo. Resultado de referência: Uma esteira de brinquedo em tons de pêssego carrega caixotes de código por duas máquinas, uma verde que compila e uma laranja que embrulha. Saem como caixas de instalador e a última sobe num pedestal com botão "INSTALAR" e confete.
