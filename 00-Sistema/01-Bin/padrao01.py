@@ -1,7 +1,8 @@
 """Linha rápida do padrão 01 (estilo Quadro). Skill: quadro.
   padrao01.py novo <slug>      pasta + ROTEIRO.md modelo + montar.py modelo (templates/padrao01_montar.py) + fundo e avatar
+  padrao01.py reusar <slug> <origem>  REAPROVEITA áudio+tempos+roteiro de outro vídeo (sem gastar voz): copia, limpa o roteiro.json, rascunha o DESIGN.md e imprime falas, tempos e âncoras repetidas (use p(cena,"palavra",n=2))
   padrao01.py voz <slug>       ROTEIRO.md (falas numeradas) -> roteiro.json -> voz -> legendas -> ouvir -> imprime o tempo de cada palavra
-  padrao01.py previa <slug>    montar.py + tsc + mosaico (2 quadros por cena: meio e fim)
+  padrao01.py previa <slug>    montar.py + tsc + mosaico (2 quadros por cena: meio e fim) + previa/_PRANCHA.jpg (1 quadro por fala, sai junto, sem 2º render)
   padrao01.py entrega <slug>   render -> MP4 -> checagem -> limpeza -> ritmo + envio ao Hermes (rode em segundo plano; --sem-enviar)
   padrao01.py aquecer          empacota o Remotion + tsc em segundo plano (a voz já chama sozinha; prévia acha tudo pronto)
 Cada etapa grava o tempo em 00-Sistema/07-Cache/tempos.csv (velocidade.py resume).
@@ -43,6 +44,42 @@ def novo(slug):
     if not (d / "ROTEIRO.md").exists(): (d / "ROTEIRO.md").write_text(MODELO, encoding="utf-8")
     if not (d / "montar.py").exists(): shutil.copy(AQUI.parent / "02-Templates/padrao01_montar.py", d / "montar.py")  # modelo oficial do 01
     print(d)
+
+
+def reusar(slug, origem=None):
+    """Vídeo novo com áudio/roteiro de um já feito: nenhum crédito de voz, nada de copiar à mão (18/12/2026: o 236 gastou ~25 min nisso)."""
+    if not origem: sys.exit("uso: padrao01.py reusar <slug_novo> <slug_origem>")
+    o = p.achar_projeto(origem); novo(slug); d = p.achar_projeto(slug)
+    (d / "audio").mkdir(exist_ok=True)
+    for f in ("narracao.wav", "narracao.words.json", "narracao.tempos.json", "trilha.mp3", "trilha.json"):
+        if (o / "audio" / f).exists(): shutil.copy2(o / "audio" / f, d / "audio" / f)
+    if (o / "ROTEIRO.md").exists(): shutil.copy2(o / "ROTEIRO.md", d / "ROTEIRO.md")
+    if (o / "PESQUISA.md").exists(): shutil.copy2(o / "PESQUISA.md", d / "PESQUISA.md")
+    r = json.loads((o / "roteiro.json").read_text(encoding="utf-8"))
+    r["composicao"] = "Quadro"; r["itens"] = []; r["camera"] = []; r.setdefault("quadro", {"w": 3300, "h": 5060})
+    for c in r["cenas"]: c["blocos"] = []
+    (d / "roteiro.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    subprocess.run([sys.executable, str(AQUI / "design_check.py"), "novo", slug], capture_output=True)
+    dm = d / "DESIGN.md"
+    if dm.exists():  # só o LOOK é fixo do padrão 01; Universo/Protagonista/Arco/Mundo proibido e cada fala são criação do tema
+        t = dm.read_text(encoding="utf-8")
+        for k, v in (("Estilo (look)", "PADRÃO 01, quadro branco filmado (ref. blockchain-caderno 123 / boas-ideias 136)"), ("Modo", "estilo"),
+                     ("Look vem da referência", "quadro branco com grafite = fato, azul = medida/sequência, vermelho = destaque; fio fino que chega e vira seta, câmera contínua com ponte entre cenas, fotos reais recortadas com sombra suave, 2–5 memes, tipografia de marcador")):
+            t = re.sub(rf"(?m)^{re.escape(k)}:.*$", f"{k}: {v}", t, count=1)
+        dm.write_text(t, encoding="utf-8")
+    print(f"\n== {slug} <- {origem}: áudio/tempos/trilha/roteiro copiados (0 créditos de voz). Falas (cena início-fim s):")
+    try:
+        ws = json.loads((d / "audio/narracao.tempos.json").read_text(encoding="utf-8")); i = 0; n_ = lambda w: re.sub(r"\W", "", w.lower())
+        for k, c in enumerate(r["cenas"]):
+            toks = c["fala"].split(); seg = ws[i:i + len(toks)]; i += len(toks)
+            rep = {}
+            for w in seg: rep[n_(w["word"])] = rep.get(n_(w["word"]), 0) + 1
+            reps = " ".join(f"{w}×{n}" for w, n in rep.items() if n > 1 and len(w) > 3)
+            print(f"  {k:2d} {seg[0]['start']:5.1f}-{seg[-1]['end']:5.1f}  {c['fala'][:70]}" + (f"   [repetidas: {reps}]" if reps else ""))
+    except Exception as e: print("  (tabela de falas indisponível:", e, ")")
+    fo = sorted(x.stem for x in (o / "assets/fotos").glob("*.png") if not x.stem.endswith("_s")) if (o / "assets/fotos").exists() else []
+    if fo: print("  fotos já recortadas na origem (copie só se o tema for o mesmo e NÃO repetir imagem de vídeo publicado):", " ".join(fo))
+    print("  próximo: DESIGN.md (Universo/Protagonista/Arco/Mundo proibido + cada fala) → fotografo em paralelo (máx. 8 min; sem foto livre = print BR ou cartão) → montar.py → previa → entrega")
 
 
 def _cena(f, dur):
@@ -153,6 +190,10 @@ def previa(slug):
         ts += [t + c["duracao"] * .5, t + c["duracao"] - .15]; t += c["duracao"]
     with trava_render():
         pv = subprocess.run([sys.executable, str(AQUI / "previa_em.py"), slug, *[f"{x:.2f}" for x in ts]])
+    try:  # prancha = último quadro de cada fala (já renderizado acima; sem 2º render). Olhe-a e só então marque "Prancha conferida: sim"
+        fr = sorted((d / "previa").glob("cena*.jpg"))
+        if len(fr) >= 3: p.mosaico(fr[2::2], d / "previa" / "_PRANCHA.jpg", colunas=5, w=330)
+    except Exception as e: print("prancha não gerada:", e)
     saida, _ = tp.communicate()
     if tp.returncode: print(saida[-3000:]); sys.exit("tsc com erro (a prévia acima pode estar errada)")
     if pv.returncode: sys.exit(pv.returncode)
@@ -196,7 +237,8 @@ def entrega(slug):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if len(sys.argv) < 3: sys.exit(__doc__)
+    if sys.argv[1] == 'reusar': p.achar_ffmpeg(); reusar(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None); sys.exit(0)
     p.achar_ffmpeg()
     import time; _t = time.time()
-    {"novo": novo, "voz": voz, "tempos": tempos, "previa": previa, "entrega": entrega, "aquecer": aquecer}[sys.argv[1]](sys.argv[2])
+    {"novo": novo, "voz": voz, "tempos": tempos, "previa": previa, "reusar": reusar, "entrega": entrega, "aquecer": aquecer}[sys.argv[1]](sys.argv[2])
     import velocidade; velocidade.registrar("padrao01", sys.argv[1], sys.argv[2], time.time() - _t)

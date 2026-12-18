@@ -1,0 +1,977 @@
+{
+ "titulo": "Da tecnocracia ao tecnofeudalismo",
+ "perfil": "@well.free",
+ "composicao": "Colagem",
+ "duracaoMin": 30,
+ "duracaoMax": 52.0,
+ "respiroFinal": 1.2,
+ "trilha": "unica",
+ "volumeTrilha": 0.05,
+ "voz": {
+  "motor": "eleven",
+  "id": "6g4Oo5dF8KmqNhbuAFP1",
+  "modelo": "eleven_v4",
+  "idioma": "pt",
+  "ajustes": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "tempo": 1.3,
+  "pausas": 0.12,
+  "respiro": 0.06,
+  "limiarSilencio": "-32dB",
+  "tempoFinal": 1.15
+ },
+ "pronuncia": {
+  "Technocracy Inc.": "Tecnocrási Inc",
+  "Haldeman": "Rôldeman",
+  "Varoufakis": "Varufákis",
+  "Joshua": "Jóshua",
+  "Yanis": "Iánis",
+  "big techs": "bigue téquis",
+  "Elon Musk": "Ílon Másk"
+ },
+ "destaques": [
+  "engenheiros",
+  "governando",
+  "tecnofeudalismo",
+  "energia",
+  "proibiu",
+  "Varoufakis",
+  "aluguel",
+  "nuvem",
+  "trinta",
+  "feudal",
+  "servos",
+  "Nenhuma",
+  "dono",
+  "terra",
+  "Well",
+  "Machado",
+  "evoluir",
+  "aprender",
+  "novo"
+ ],
+ "cenas": [
+  {
+   "fala": "O avô de Elon Musk queria engenheiros governando o mundo. E não, ele não inventou o tecnofeudalismo.",
+   "blocos": [],
+   "duracao": 5.2
+  },
+  {
+   "fala": "Joshua Haldeman foi dirigente da Technocracy Inc., movimento canadense dos anos trinta. A ideia: engenheiros no poder e certificados de energia no lugar do dinheiro.",
+   "blocos": [],
+   "duracao": 8.2667
+  },
+  {
+   "fala": "Em mil novecentos e quarenta, o Canadá proibiu o grupo.",
+   "blocos": [],
+   "duracao": 2.8
+  },
+  {
+   "fala": "Tecnofeudalismo é outra coisa: termo do economista grego Yanis Varoufakis, num livro de dois mil e vinte e três.",
+   "blocos": [],
+   "duracao": 5.7
+  },
+  {
+   "fala": "A tese: o lucro virou aluguel. As big techs são donas da terra digital, a nuvem, e cobram para você entrar.",
+   "blocos": [],
+   "duracao": 6.2333
+  },
+  {
+   "fala": "Vender na loja de aplicativos? Taxa, tradicionalmente trinta por cento. É o dízimo do senhor feudal.",
+   "blocos": [],
+   "duracao": 4.9667
+  },
+  {
+   "fala": "E nós? Servos de nuvem: postamos, avaliamos e treinamos o algoritmo de graça.",
+   "blocos": [],
+   "duracao": 4.5
+  },
+  {
+   "fala": "Ligação provada entre as duas ideias? Nenhuma. Uma sonhava com engenheiros no poder; a outra mostra o dono da plataforma mandando.",
+   "blocos": [],
+   "duracao": 6.4667
+  },
+  {
+   "fala": "Então, quem manda na sua vida digital: você ou o dono da terra? Meu nome é Well Machado e, se você gosta de evoluir e aprender, me segue porque todo dia tem algo novo por aqui.",
+   "blocos": [],
+   "duracao": 8.7
+  }
+ ],
+ "fundo": "cor",
+ "planos": [
+  {
+   "t": 0,
+   "papel": 0,
+   "cor": "#E8472B",
+   "cam": {
+    "z": [
+     1.04,
+     1.0
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 0.05,
+     "x": 0,
+     "y": 0,
+     "n": 26,
+     "seed": 1
+    },
+    {
+     "tipo": "folha",
+     "t": 0.05,
+     "x": 540,
+     "y": 520,
+     "txt": "AVÔ DE\n*MUSK*",
+     "w": 900,
+     "tam": 250,
+     "entra": "pousa",
+     "ac": "#D9421C"
+    },
+    {
+     "tipo": "img",
+     "t": 0.55,
+     "x": 330,
+     "y": 1200,
+     "src": "musk.png",
+     "w": 500,
+     "rasg": 3,
+     "mov": "flutua",
+     "rot": -4
+    },
+    {
+     "tipo": "palavra",
+     "t": 3.072,
+     "x": 760,
+     "y": 900,
+     "txt": "MITO",
+     "tam": 170,
+     "cor": "#17140F",
+     "rot": -9,
+     "fonte": "pop"
+    },
+    {
+     "tipo": "gif",
+     "t": 3.717,
+     "x": 800,
+     "y": 1250,
+     "src": "202_confuso_filhote_com_duvida",
+     "w": 380,
+     "gw": 344,
+     "gh": 344,
+     "n": 36,
+     "cols": 6,
+     "fps": 12,
+     "leg": "será?"
+    }
+   ]
+  },
+  {
+   "t": 5.2,
+   "papel": 0,
+   "cor": "#E3A227",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     -36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 5.25,
+     "x": 0,
+     "y": 0,
+     "n": 14,
+     "seed": 2
+    },
+    {
+     "tipo": "folha",
+     "t": 5.25,
+     "x": 540,
+     "y": 500,
+     "txt": "TECNO\n*CRACIA*",
+     "w": 900,
+     "tam": 236,
+     "entra": "pousa",
+     "ac": "#B5361A"
+    },
+    {
+     "tipo": "img",
+     "t": 6.792,
+     "x": 780,
+     "y": 1040,
+     "src": "monada.png",
+     "w": 330,
+     "mov": "pulsa",
+     "vr": 6
+    },
+    {
+     "tipo": "img",
+     "t": 7.854,
+     "x": 250,
+     "y": 1180,
+     "src": "haldeman.png",
+     "w": 230,
+     "rasg": 5,
+     "mono": true,
+     "rot": 3
+    },
+    {
+     "tipo": "etq",
+     "t": 5.731,
+     "x": 640,
+     "y": 1330,
+     "linhas": [
+      "Joshua N. Haldeman",
+      "1902–1974 · dirigente"
+     ],
+     "entra": "cresce",
+     "tam": 36
+    }
+   ]
+  },
+  {
+   "t": 9.529,
+   "papel": 0,
+   "cor": "#D98E1F",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "folha",
+     "t": 9.579,
+     "x": 540,
+     "y": 520,
+     "txt": "GOVERNO DE\n*ENGENHEIROS*",
+     "w": 940,
+     "tam": 128,
+     "entra": "pousa",
+     "ac": "#B5361A"
+    },
+    {
+     "tipo": "faixa",
+     "t": 11.253,
+     "x": 540,
+     "y": 1050,
+     "txt": "CERTIFICADO DE ENERGIA",
+     "entra": "desce",
+     "tam": 66,
+     "w": 940
+    },
+    {
+     "tipo": "palavra",
+     "t": 12.915,
+     "x": 540,
+     "y": 1320,
+     "txt": "SEM $",
+     "tam": 200,
+     "cor": "#17140F",
+     "rot": -4,
+     "fonte": "pop"
+    }
+   ]
+  },
+  {
+   "t": 13.467,
+   "papel": 0,
+   "cor": "#1F5A68",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     -36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 13.517,
+     "x": 0,
+     "y": 0,
+     "n": 18,
+     "seed": 4
+    },
+    {
+     "tipo": "folha",
+     "t": 13.517,
+     "x": 540,
+     "y": 520,
+     "txt": "PROIBIDO\n*1940*",
+     "w": 900,
+     "tam": 177,
+     "entra": "pousa",
+     "ac": "#D9421C"
+    },
+    {
+     "tipo": "img",
+     "t": 13.917,
+     "x": 290,
+     "y": 1230,
+     "src": "monada.png",
+     "w": 340,
+     "rot": -6
+    },
+    {
+     "tipo": "xis",
+     "t": 15.213,
+     "x": 290,
+     "y": 1230,
+     "w": 300
+    },
+    {
+     "tipo": "img",
+     "t": 14.732,
+     "x": 790,
+     "y": 1240,
+     "src": "p_canada.jpg",
+     "w": 440,
+     "rasg": 7,
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "t": 16.267,
+   "papel": 0,
+   "cor": "#E4604B",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "folha",
+     "t": 16.317,
+     "x": 540,
+     "y": 520,
+     "txt": "TECNO\n*FEUDAL*",
+     "w": 900,
+     "tam": 236,
+     "entra": "pousa",
+     "ac": "#17140F"
+    },
+    {
+     "tipo": "img",
+     "t": 19.178,
+     "x": 330,
+     "y": 1230,
+     "src": "varoufakis.png",
+     "w": 520,
+     "rasg": 9,
+     "mono": true,
+     "rot": -3
+    },
+    {
+     "tipo": "palavra",
+     "t": 21.097,
+     "x": 790,
+     "y": 1130,
+     "txt": "2023",
+     "tam": 210,
+     "cor": "#17140F",
+     "rot": 7,
+     "fonte": "pop"
+    },
+    {
+     "tipo": "etq",
+     "t": 18.335,
+     "x": 790,
+     "y": 1340,
+     "linhas": [
+      "Yanis Varoufakis",
+      "economista grego"
+     ],
+     "entra": "cresce",
+     "tam": 38
+    }
+   ]
+  },
+  {
+   "t": 21.967,
+   "papel": 0,
+   "cor": "#2B59C3",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     -36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 22.017,
+     "x": 0,
+     "y": 0,
+     "n": 12,
+     "seed": 6
+    },
+    {
+     "tipo": "folha",
+     "t": 22.017,
+     "x": 540,
+     "y": 520,
+     "txt": "LUCRO\n*ALUGUEL*",
+     "w": 900,
+     "tam": 202,
+     "entra": "pousa",
+     "ac": "#FFD23F",
+     "cor": "#17140F"
+    },
+    {
+     "tipo": "palavra",
+     "t": 23.161,
+     "x": 540,
+     "y": 1130,
+     "txt": "→",
+     "tam": 230,
+     "cor": "#FFFFFF",
+     "rot": 0,
+     "fonte": "pop"
+    }
+   ]
+  },
+  {
+   "t": 25.075,
+   "papel": 0,
+   "cor": "#234CA8",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "folha",
+     "t": 25.125,
+     "x": 540,
+     "y": 500,
+     "txt": "TERRA\n*NUVEM*",
+     "w": 900,
+     "tam": 283,
+     "entra": "pousa",
+     "ac": "#D9421C"
+    },
+    {
+     "tipo": "faixa",
+     "t": 26.293,
+     "x": 540,
+     "y": 1030,
+     "txt": "CAPITAL DE NUVEM",
+     "entra": "desce",
+     "tam": 68,
+     "w": 940
+    },
+    {
+     "tipo": "tag",
+     "t": 26.978,
+     "x": 540,
+     "y": 1300,
+     "txt": "PEDÁGIO",
+     "sup": "portão da nuvem",
+     "sub": "pague para entrar",
+     "entra": "desce",
+     "mov": "balanca",
+     "w": 520,
+     "tam": 100,
+     "fio": 110
+    }
+   ]
+  },
+  {
+   "t": 28.2,
+   "papel": 0,
+   "cor": "#E5662A",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     -36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 28.25,
+     "x": 0,
+     "y": 0,
+     "n": 14,
+     "seed": 8
+    },
+    {
+     "tipo": "folha",
+     "t": 28.25,
+     "x": 540,
+     "y": 520,
+     "txt": "30%\n*DÍZIMO*",
+     "w": 900,
+     "tam": 236,
+     "entra": "pousa",
+     "ac": "#17140F"
+    },
+    {
+     "tipo": "etq",
+     "t": 28.869,
+     "x": 330,
+     "y": 1080,
+     "linhas": [
+      "seu app vendeu R$ 100",
+      "loja fica com {0→30}%"
+     ],
+     "entra": "cresce",
+     "tam": 40
+    },
+    {
+     "tipo": "barra",
+     "t": 29.765,
+     "x": 330,
+     "y": 1320,
+     "lab": "venda do app",
+     "n": 10,
+     "entra": "cresce",
+     "de0": 0,
+     "ate0": 3,
+     "dur": 1.2,
+     "fmt": "{0→30}% p/ a loja"
+    },
+    {
+     "tipo": "gif",
+     "t": 32.152,
+     "x": 810,
+     "y": 1260,
+     "src": "147_susto_streamer_pulando_da_cadeira",
+     "w": 360,
+     "gw": 272,
+     "gh": 240,
+     "n": 29,
+     "cols": 6,
+     "fps": 12,
+     "leg": "a taxa"
+    }
+   ]
+  },
+  {
+   "t": 33.167,
+   "papel": 0,
+   "cor": "#5C7B3A",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "folha",
+     "t": 33.217,
+     "x": 540,
+     "y": 500,
+     "txt": "SERVOS\nDA *NUVEM*",
+     "w": 900,
+     "tam": 177,
+     "entra": "pousa",
+     "ac": "#FFD23F",
+     "cor": "#17140F"
+    },
+    {
+     "tipo": "palavra",
+     "t": 36.885,
+     "x": 400,
+     "y": 1120,
+     "txt": "DE GRAÇA",
+     "tam": 140,
+     "cor": "#17140F",
+     "rot": -6,
+     "fonte": "pop"
+    },
+    {
+     "tipo": "etq",
+     "t": 34.829,
+     "x": 390,
+     "y": 1320,
+     "linhas": [
+      "postar ✔",
+      "avaliar ✔",
+      "treinar o algoritmo ✔"
+     ],
+     "entra": "cresce",
+     "tam": 40
+    },
+    {
+     "tipo": "gif",
+     "t": 36.785,
+     "x": 810,
+     "y": 1260,
+     "src": "028_reacao_cantor_cansado",
+     "w": 360,
+     "gw": 268,
+     "gh": 320,
+     "n": 36,
+     "cols": 7,
+     "fps": 12,
+     "leg": "de graça"
+    }
+   ]
+  },
+  {
+   "t": 37.667,
+   "papel": 0,
+   "cor": "#7A1F2B",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     -36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "folha",
+     "t": 37.717,
+     "x": 540,
+     "y": 520,
+     "txt": "NENHUMA\n*LIGAÇÃO*",
+     "w": 900,
+     "tam": 202,
+     "entra": "pousa",
+     "ac": "#FFD23F",
+     "cor": "#17140F"
+    },
+    {
+     "tipo": "palavra",
+     "t": 37.998,
+     "x": 540,
+     "y": 1130,
+     "txt": "PROVADA",
+     "tam": 150,
+     "cor": "#FFFFFF",
+     "rot": -5,
+     "fonte": "pop"
+    }
+   ]
+  },
+  {
+   "t": 39.953,
+   "papel": 0,
+   "cor": "#7A1F2B",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "folha",
+     "t": 40.003,
+     "x": 540,
+     "y": 560,
+     "txt": "CAPACETE\n×\n*COROA*",
+     "w": 900,
+     "tam": 170,
+     "entra": "pousa",
+     "ac": "#FFD23F",
+     "cor": "#17140F"
+    },
+    {
+     "tipo": "img",
+     "t": 40.772,
+     "x": 260,
+     "y": 1230,
+     "src": "haldeman.png",
+     "w": 230,
+     "rasg": 5,
+     "mono": true,
+     "rot": 3
+    },
+    {
+     "tipo": "palavra",
+     "t": 42.691,
+     "x": 790,
+     "y": 1260,
+     "txt": "COROA",
+     "tam": 190,
+     "cor": "#FFD23F",
+     "rot": -5,
+     "fonte": "pop"
+    },
+    {
+     "tipo": "xis",
+     "t": 43.191,
+     "x": 545,
+     "y": 1250,
+     "w": 200
+    }
+   ]
+  },
+  {
+   "t": 44.133,
+   "papel": 0,
+   "cor": "#E8472B",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     -36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 44.183,
+     "x": 0,
+     "y": 0,
+     "n": 16,
+     "seed": 12
+    },
+    {
+     "tipo": "folha",
+     "t": 44.183,
+     "x": 540,
+     "y": 520,
+     "txt": "QUEM\n*MANDA?*",
+     "w": 900,
+     "tam": 236,
+     "entra": "pousa",
+     "ac": "#D9421C"
+    },
+    {
+     "tipo": "palavra",
+     "t": 44.633,
+     "x": 300,
+     "y": 1150,
+     "txt": "?",
+     "tam": 420,
+     "cor": "#FFD23F",
+     "rot": -6,
+     "fonte": "pop"
+    },
+    {
+     "tipo": "gif",
+     "t": 46.452,
+     "x": 800,
+     "y": 1260,
+     "src": "162_interessante_heroi_pensativo",
+     "w": 360,
+     "gw": 380,
+     "gh": 262,
+     "n": 11,
+     "cols": 3,
+     "fps": 12,
+     "leg": "hmm"
+    }
+   ]
+  },
+  {
+   "t": 46.87,
+   "papel": 0,
+   "cor": "#2B59C3",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     36
+    ],
+    "y": [
+     0,
+     -22
+    ]
+   },
+   "itens": [
+    {
+     "tipo": "confete",
+     "t": 46.92,
+     "x": 0,
+     "y": 0,
+     "n": 14,
+     "seed": 13
+    },
+    {
+     "tipo": "cta",
+     "t": 47.37,
+     "x": 540,
+     "y": 900,
+     "entra": "pousa"
+    },
+    {
+     "tipo": "palavra",
+     "t": 49.678,
+     "x": 540,
+     "y": 1300,
+     "txt": "SIGA",
+     "tam": 200,
+     "cor": "#FFD23F",
+     "rot": -4,
+     "fonte": "pop"
+    }
+   ]
+  }
+ ],
+ "sons": [
+  {
+   "t": 0.02,
+   "arq": "earshot/boom_grave.wav",
+   "vol": 0.13
+  },
+  {
+   "t": 3.072,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 9.549,
+   "arq": "earshot/papel.wav",
+   "vol": 0.13
+  },
+  {
+   "t": 12.915,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 15.213,
+   "arq": "earshot/click.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 21.097,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 25.095,
+   "arq": "earshot/papel.wav",
+   "vol": 0.13
+  },
+  {
+   "t": 28.22,
+   "arq": "earshot/papel.wav",
+   "vol": 0.13
+  },
+  {
+   "t": 32.252,
+   "arq": "earshot/pop.wav",
+   "vol": 0.08
+  },
+  {
+   "t": 36.885,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 42.691,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  },
+  {
+   "t": 49.678,
+   "arq": "earshot/impact.wav",
+   "vol": 0.12
+  }
+ ]
+}

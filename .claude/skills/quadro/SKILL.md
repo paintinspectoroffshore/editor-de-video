@@ -25,6 +25,14 @@ Não leia `VideoQuadro.tsx`, `produzir.py` nem a skill `reel`: tudo o que precis
 - Tela em pt-BR. **Referências sempre em PT-BR** (ordem de 29/11/2026): print, nome da fonte, etiqueta e legenda do post. Nunca mostrar página em inglês. Estudo só em inglês: cite o nome traduzido em texto e mostre uma reportagem brasileira; sem reportagem, cartão nosso em português, sem print.
 - Afirmação forte tem fonte; o que é ficção, estimativa ou relato da própria empresa é dito na tela. No fim, conte ao usuário o que não deu para confirmar.
 
+## Reaproveitar áudio/conteúdo de outro vídeo (18/12/2026, ordem do dono: velocidade; o 236 levou ~2 h por copiar e esperar à mão)
+Receita única, sem voz nova: `python padrao01.py reusar <slug_novo> <slug_origem>` → copia áudio/tempos/trilha/ROTEIRO, limpa o `roteiro.json`, rascunha o DESIGN.md (look do 01 já preenchido) e imprime falas com início-fim e **palavras repetidas** (`p(cena,"palavra",n=2)`). Depois, sem esperar um passo para começar o outro:
+1. Mesma mensagem: agente `fotografo` (lista nome→o quê→fala, **limite 8 min**: sem foto livre vira print BR, meme ou cartão nosso; ninguém mais roda `fotos.py` nesse tempo, senão o Wikimedia dá 429) + você preenche Universo/Protagonista/Arco/Mundo proibido e as falas do DESIGN.md.
+2. `montar.py` num Write só (modelo: o vídeo 01 mais recente; 11–12 células, 3–5 paradas do fio por célula, `n=` nas palavras repetidas, carimbo/cartão a cada ~2 s para não dar trecho morto). Foto que não veio: troque por meme/carimbo/texto na hora, não espere.
+3. `padrao01.py previa` já gera `previa/_PRANCHA.jpg` (1 quadro por fala) junto: olhe mosaico e prancha (+ `acabamento.py zoom`), marque a autoconferência e `Prancha conferida: sim`.
+4. `padrao01.py entrega` em segundo plano; **sem sleep em laço** (o aviso de término chega sozinho). Render.lock ocupado por outra sessão = fila: use a espera para LEGENDA.md.
+Alvo com áudio pronto: ≤ 45 min sem fila de render. Medir: `python 00-Sistema/01-Bin/velocidade.py`.
+
 ## Fluxo (8 passos)
 1. `cd 00-Sistema/01-Bin && python padrao01.py novo <slug>`
 2. **Pesquisa:** agente `pesquisador` (Sonnet) com tema, ângulo e pasta → lê **só** `PESQUISA.md` (fatos com 2 fontes e fonte BR). Confira na fonte os números que forem ao ar. Usuário já mandou os dados/roteiro: pule.

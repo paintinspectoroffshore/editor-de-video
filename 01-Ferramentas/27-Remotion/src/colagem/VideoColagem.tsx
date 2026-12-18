@@ -12,15 +12,15 @@ import { bordaRasgada } from "../componentes/motion/PapelColagem";
 const FPS = FORMATO.fps;
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export const C = { papel: "#EBE0D1", tinta: "#211E19", coral: "#CE765D", coralE: "#A9533F", ocre: "#BF9A4A", agua: "#A9CFC4", sepia: "#6C5B43", etq: "#191C14", kraft: "#D6BE8F", faixa: "#EADFC2" };
-export const F = { leg: "'EB Garamond', serif", palavra: "'IM Fell DW Pica', 'Playfair Display', serif", mono: "'JetBrains Mono', monospace", maq: "'Special Elite', monospace" };
+export const F = { leg: "'EB Garamond', serif", palavra: "'IM Fell DW Pica', 'Playfair Display', serif", mono: "'JetBrains Mono', monospace", maq: "'Special Elite', monospace", pop: "'Anton', 'Archivo Black', sans-serif", leg2: "'Archivo Black', 'Inter', sans-serif" };
 const TX = (s: string) => staticFile(`texturas/colagem/${s}`);
 
 export type Palavra = { word: string; start: number; end: number };
 export type It = { tipo: string; t: number; ate?: number; x: number; y: number; [k: string]: any };
-export type Plano = { t: number; papel?: number; cam?: { z?: number[]; x?: number[]; y?: number[]; r?: number[] }; vira?: boolean; itens: It[] };
+export type Plano = { t: number; papel?: number; cor?: string; cam?: { z?: number[]; x?: number[]; y?: number[]; r?: number[] }; vira?: boolean; itens: It[] };
 export type RoteiroC = {
 	base: string; cenas: { duracao: number }[]; planos: Plano[]; narracao?: string; palavras?: Palavra[]; destaques?: string[];
-	fundo?: "papel" | "quadro"; trilha?: string; volumeTrilha?: number; sons?: { t: number; arq: string; vol?: number }[];
+	fundo?: "papel" | "quadro" | "cor"; trilha?: string; volumeTrilha?: number; sons?: { t: number; arq: string; vol?: number }[];
 };
 
 const eo = Easing.out(Easing.cubic), eio = Easing.inOut(Easing.sin);
@@ -134,7 +134,7 @@ const Item: React.FC<{ b: It; T: number; base: string; fim: number; irmaos: It[]
 			const txt = contar(b.txt, pc);
 			return (
 				<div style={{ position: "absolute", left: b.x, top: b.y, width: 0, height: 0, opacity: Math.min(1, q * 3) * P.op, zIndex: b.z ?? 60 }}>
-					<div style={{ position: "absolute", transform: `translate(-50%,-50%) translate(${P.dx}px,${P.dy}px) rotate(${b.rot ?? -2}deg) scale(${s})`, fontFamily: F.palavra, fontWeight: 400, fontSize: b.tam ?? 200, color: b.cor ?? C.coral, whiteSpace: "nowrap", letterSpacing: 4, lineHeight: 1, WebkitTextStroke: "7px #F4EDE0", paintOrder: "stroke fill", filter: "drop-shadow(3px 7px 6px rgba(60,30,20,.4))" }}>{txt}</div>
+					<div style={{ position: "absolute", transform: `translate(-50%,-50%) translate(${P.dx}px,${P.dy}px) rotate(${b.rot ?? -2}deg) scale(${s})`, fontFamily: b.fonte === "pop" ? F.pop : F.palavra, fontWeight: 400, fontSize: b.tam ?? 200, color: b.cor ?? C.coral, whiteSpace: "nowrap", letterSpacing: 4, lineHeight: 1, WebkitTextStroke: "7px #F4EDE0", paintOrder: "stroke fill", filter: "drop-shadow(3px 7px 6px rgba(60,30,20,.4))" }}>{txt}</div>
 				</div>
 			);
 		}
@@ -196,6 +196,27 @@ const Item: React.FC<{ b: It; T: number; base: string; fim: number; irmaos: It[]
 				<path d={`M${w} 0 L0 ${w}`} stroke={C.coral} strokeWidth={14} strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - p2)} />
 			</svg>;
 		}
+		case "folha": {
+			// PAPEL POP (ref. cartaz Vox, 18/12/2026): folha rasgada com título gigante condensado em tinta preta; *palavra* = cor de destaque
+			const W = b.w ?? 940, tam = b.tam ?? 230, linhas = String(b.txt).split("\n");
+			const ac = (l: string) => l.split("*").map((p, i) => (i % 2 ? <span key={i} style={{ color: b.ac ?? "#D9421C" }}>{p}</span> : p));
+			return wrap(
+				<div style={{ position: "relative", filter: "drop-shadow(9px 16px 11px rgba(50,10,0,.42))" }}>
+					<div style={{ clipPath: bordaRasgada(b.seed ?? 3, 1.7, 36), background: b.papel ?? "#F3EBD8", width: W, padding: `${tam * 0.26}px ${tam * 0.14}px ${tam * 0.3}px`, boxSizing: "border-box", textAlign: "center", backgroundImage: "radial-gradient(rgba(60,40,10,.07) 1px, transparent 1.5px)", backgroundSize: "8px 8px" }}>
+						{linhas.map((l, i) => <div key={i} style={{ fontFamily: F.pop, fontSize: tam, lineHeight: 0.98, color: b.cor ?? "#17140F", textTransform: "uppercase", letterSpacing: 3, whiteSpace: "nowrap" }}>{ac(l)}</div>)}
+						{b.sub && <div style={{ marginTop: tam * 0.12, fontFamily: F.maq, fontSize: b.tsub ?? 40, color: "#3A3126" }}>{b.sub}</div>}
+					</div>
+				</div>);
+		}
+		case "confete": {
+			const n = b.n ?? 22, cores: string[] = b.cores ?? ["#F3EBD8", "#F2B632", "#17140F", "#F3EBD8", "#E98A2B"];
+			return <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, pointerEvents: "none", zIndex: b.z ?? 0 }}>{Array.from({ length: n }, (_, i) => {
+				const sd = (b.seed ?? 1) * 17 + i, v = a * (0.6 + rnd(sd) * 0.7), w = 40 + rnd(sd + 3) * 80, y = -160 + rnd(sd + 2) * (b.alt ?? 500) + v * (b.queda ?? 520);
+				if (y > 2000) return null;
+				const x = rnd(sd + 1) * 1080 + Math.sin(v * 3 + i) * 60;
+				return <div key={i} style={{ position: "absolute", left: x, top: y, width: w, height: w * (0.35 + rnd(sd + 5) * 0.5), background: cores[i % cores.length], clipPath: bordaRasgada(sd, 2.4, 14), transform: `rotate(${v * (rnd(sd + 4) * 400 - 200) + rnd(sd) * 360}deg) scaleX(${0.5 + Math.abs(Math.cos(v * 2.5 + i)) * 0.5})`, filter: "drop-shadow(4px 7px 5px rgba(40,10,0,.35))", opacity: Math.min(1, a * 5) }} />;
+			})}</div>;
+		}
 		case "gif": {
 			// meme da biblioteca dentro de uma polaroid levemente sépia (combina com o papel)
 			const w = b.w, h = (w * b.gh) / b.gw, q = Math.floor(Math.max(0, a) * b.fps) % b.n, lin = Math.ceil(b.n / b.cols);
@@ -225,6 +246,7 @@ const Item: React.FC<{ b: It; T: number; base: string; fim: number; irmaos: It[]
 
 // ---------- legenda: serifa branca, 1–4 palavras, centro y≈80 % ----------
 const Legenda: React.FC<{ r: RoteiroC; T: number }> = ({ r, T }) => {
+	const pop = r.fundo === "cor";
 	const grupos = React.useMemo(() => {
 		const g: { ini: number; fim: number; ps: Palavra[] }[] = [];
 		let a: Palavra[] = [];
@@ -243,11 +265,19 @@ const Legenda: React.FC<{ r: RoteiroC; T: number }> = ({ r, T }) => {
 	if (!g) return null;
 	const op = interpolate(T, [g.ini - 0.04, g.ini + 0.04], [0, 1], cl);
 	return (
-		<div style={{ position: "absolute", left: 40, right: 40, top: 1500, textAlign: "center", opacity: op, fontFamily: F.leg, fontWeight: 500, fontSize: 70, color: "#FFFDF7", textShadow: "0 2px 3px rgba(30,20,10,.75), 0 0 18px rgba(30,20,10,.55)", lineHeight: 1.1 }}>
-			{g.ps.map((w, k) => <span key={k} style={{ opacity: T < w.start - 0.05 ? 0 : 1, fontStyle: dest.has(norm(w.word)) ? "italic" : "normal", color: dest.has(norm(w.word)) ? "#FFE6B8" : undefined }}>{w.word}{k < g.ps.length - 1 ? " " : ""}</span>)}
+		<div style={pop ? { position: "absolute", left: 50, right: 50, top: 1530, textAlign: "center", opacity: op, fontFamily: F.leg2, fontSize: 66, color: "#FFFFFF", WebkitTextStroke: "11px #6E1511", paintOrder: "stroke fill", lineHeight: 1.12, filter: "drop-shadow(0 4px 5px rgba(40,5,0,.45))" } : { position: "absolute", left: 40, right: 40, top: 1500, textAlign: "center", opacity: op, fontFamily: F.leg, fontWeight: 500, fontSize: 70, color: "#FFFDF7", textShadow: "0 2px 3px rgba(30,20,10,.75), 0 0 18px rgba(30,20,10,.55)", lineHeight: 1.1 }}>
+			{g.ps.map((w, k) => <span key={k} style={{ opacity: T < w.start - 0.05 ? 0 : 1, fontStyle: !pop && dest.has(norm(w.word)) ? "italic" : "normal", color: dest.has(norm(w.word)) ? (pop ? "#FFD23F" : "#FFE6B8") : undefined }}>{w.word}{k < g.ps.length - 1 ? " " : ""}</span>)}
 		</div>
 	);
 };
+
+// PAPEL POP: cor chapada forte por plano + retícula de pontos embaixo + manchas escuras de papel (ref. cartaz Vox)
+const FundoCor: React.FC<{ cor: string; seed: number }> = ({ cor, seed }) => (
+	<div style={{ position: "absolute", left: -110, top: -190, width: 1300, height: 2300, background: cor, overflow: "hidden" }}>
+		{[0, 1, 2, 3, 4].map((i) => <div key={i} style={{ position: "absolute", left: rnd(seed * 3 + i) * 1100, top: rnd(seed * 5 + i + 9) * 2000, width: 90 + rnd(seed + i) * 130, height: 50 + rnd(seed + i + 4) * 80, background: "rgba(40,6,0,.22)", borderRadius: "50%", filter: "blur(9px)", transform: `rotate(${rnd(seed + i) * 90}deg)` }} />)}
+		<div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(30,4,0,.16) 1.6px, transparent 2.1px)", backgroundSize: "11px 11px", WebkitMaskImage: "linear-gradient(to bottom, transparent 35%, #000 100%)", maskImage: "linear-gradient(to bottom, transparent 35%, #000 100%)" }} />
+	</div>
+);
 
 const PlanoV: React.FC<{ p: Plano; T: number; fim: number; base: string; fundo?: string }> = ({ p, T, fim, base, fundo }) => {
 	const Q = fundo === "quadro"; // fundo = quadro branco filmado da ref. 87 (assets/fotos/quadro_N.jpg, colagem.py fundo_quadro())
@@ -257,7 +287,7 @@ const PlanoV: React.FC<{ p: Plano; T: number; fim: number; base: string; fundo?:
 	return (
 		<AbsoluteFill style={{ overflow: "hidden", background: C.papel }}>
 			<div style={{ position: "absolute", inset: 0, transform: `translate(540px,960px) rotate(${r + (p.vira ? 180 : 0)}deg) scale(${z}) translate(${-540 - x}px,${-960 - y}px)` }}>
-				<Img src={Q ? staticFile(`${base}/assets/fotos/quadro_${p.papel ?? 0}.jpg`) : TX(`papel_${p.papel ?? 0}.jpg`)} style={{ position: "absolute", left: -110, top: -190, width: 1300, height: 2300, maxWidth: "none" }} />
+				{fundo === "cor" ? <FundoCor cor={p.cor ?? "#E8472B"} seed={p.t} /> : <Img src={Q ? staticFile(`${base}/assets/fotos/quadro_${p.papel ?? 0}.jpg`) : TX(`papel_${p.papel ?? 0}.jpg`)} style={{ position: "absolute", left: -110, top: -190, width: 1300, height: 2300, maxWidth: "none" }} />}
 				{p.itens.map((b, i) => <Item key={i} b={b} T={T} base={base} fim={fim} irmaos={p.itens} />)}
 			</div>
 		</AbsoluteFill>
@@ -274,8 +304,8 @@ export const VideoColagem: React.FC<RoteiroC> = (r) => {
 		<AbsoluteFill style={{ background: C.papel }}>
 			{p && <PlanoV p={p} T={T} fim={r.planos[i + 1]?.t ?? total} base={r.base} fundo={r.fundo} />}
 			{/* faixa escura suave atrás da legenda (ref.: banda cinza translúcida) + vinheta de papel velho */}
-			<AbsoluteFill style={{ background: r.fundo === "quadro" ? "linear-gradient(180deg, transparent 70%, rgba(30,30,34,.38) 77%, rgba(30,30,34,.46) 84%, transparent 93%)" : "linear-gradient(180deg, transparent 72%, rgba(40,30,20,.20) 78%, rgba(40,30,20,.26) 84%, transparent 92%)" }} />
-			<AbsoluteFill style={{ background: r.fundo === "quadro" ? "radial-gradient(ellipse at 50% 45%, transparent 60%, rgba(40,40,45,.16) 125%)" : "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(70,50,30,.22) 120%)" }} />
+			<AbsoluteFill style={{ background: r.fundo === "cor" ? "radial-gradient(ellipse at 50% 45%, transparent 62%, rgba(60,8,0,.28) 125%)" : r.fundo === "quadro" ? "linear-gradient(180deg, transparent 70%, rgba(30,30,34,.38) 77%, rgba(30,30,34,.46) 84%, transparent 93%)" : "linear-gradient(180deg, transparent 72%, rgba(40,30,20,.20) 78%, rgba(40,30,20,.26) 84%, transparent 92%)" }} />
+			<AbsoluteFill style={{ background: r.fundo === "cor" ? "none" : r.fundo === "quadro" ? "radial-gradient(ellipse at 50% 45%, transparent 60%, rgba(40,40,45,.16) 125%)" : "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(70,50,30,.22) 120%)" }} />
 			<Legenda r={r} T={T} />
 			{r.narracao && <Audio src={staticFile(r.narracao)} />}
 			{r.trilha && <Audio src={staticFile(r.trilha)} loop volume={(f) => (r.volumeTrilha ?? 0.06) * interpolate(f, [0, 20, dur - 24, dur], [0.6, 1, 1, 0], cl)} />}

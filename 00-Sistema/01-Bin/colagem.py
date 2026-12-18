@@ -9,7 +9,7 @@ Uso no montar.py do projeto:
     c.palavra("PARE", t, 540, 300)
     c.salvar()
 Fundo estático: cada plano mexe as PEÇAS (mov/vx/vy/vr); câmera só com z=(a,b) suave. Cortes secos.
-Fundo do quadro branco (ref. 87, padrão 01) em vez do papel: Colagem(__file__, fundo="quadro") (sem colinas; papel=0..3 = 4 recortes do quadro).
+PAPEL POP (ref. cartaz Vox, 18/12/2026): Colagem(__file__, fundo="cor"); c.plano(t, cor="#E8472B"); c.folha("O MUNDO\\n*MUDOU*", t, 540, 800); c.confete(t). Fundo do quadro branco (ref. 87, padrão 01) em vez do papel: Colagem(__file__, fundo="quadro") (sem colinas; papel=0..3 = 4 recortes do quadro).
 Itens: img sol colina folhas caixa etq palavra faixa nota tag barra linha xis gif cta. Sons: c.som(t, "earshot/papel.wav", .12)."""
 import json, os, re, shutil, sys, unicodedata
 
@@ -58,9 +58,9 @@ class Colagem:
         return round(ach[n - 1]["start"] + d, 3)
 
     # ---------- planos e itens ----------
-    def plano(s, t, papel=0, z=None, x=None, y=None, r=None, vira=False):
+    def plano(s, t, papel=0, z=None, x=None, y=None, r=None, vira=False, cor=None):
         cam = {k: list(v) for k, v in dict(z=z, x=x, y=y, r=r).items() if v is not None}
-        s.P.append(dict(t=round(max(0, t), 3), papel=papel, **({"cam": cam} if cam else {}), **({"vira": True} if vira else {}), itens=[]))
+        s.P.append(dict(t=round(max(0, t), 3), papel=papel, **({"cor": cor} if cor else {}), **({"cam": cam} if cam else {}), **({"vira": True} if vira else {}), itens=[]))
         return s
 
     def add(s, tipo, t, x, y, **k):
@@ -89,6 +89,14 @@ class Colagem:
     def palavra(s, txt, t, x, y, tam=200, som=None, **k):
         if som: s.som(t, som, .12)
         return s.add("palavra", t, x, y, txt=txt, tam=tam, **k)
+
+    def folha(s, txt, t, x, y, w=940, tam=None, **k):
+        """PAPEL POP (fundo="cor"): folha rasgada com título gigante condensado; \n separa linhas, *x* = cor de destaque. tam sai sozinho p/ caber em w."""
+        ls = txt.replace("*", "").split("\n"); tam = tam or min(300, int(w * .74 / (.47 * max(len(l) for l in ls))))
+        return s.add("folha", t, x, y, txt=txt, w=w, tam=tam, entra=k.pop("entra", "pousa"), **k)
+
+    def confete(s, t, n=22, **k):
+        return s.add("confete", t, 0, 0, n=n, **k)
 
     def faixa(s, txt, t, passo=None, y=200, **k):
         return s.add("faixa", t, 540, y, txt=txt, passo=passo, entra=k.pop("entra", "desce"), **k)
@@ -137,6 +145,8 @@ class Colagem:
             if len(kept) < 12 and all(abs(a["t"] - b["t"]) >= 2.2 for b in kept): kept.append(a)
         if len(kept) < len(s.S): print(f"  sons: {len(s.S)} pedidos → {len(kept)} mantidos")
         s.S = kept
+        for a_ in s.S:  # 18/12/2026: som inexistente só estourava no render final (~9 min perdidos); confere antes
+            if not os.path.exists(os.path.join(AQUI, "..", "03-Assets", "09-Sfx", a_["arq"])): raise SystemExit(f"✗ som {a_['arq']} não existe em 00-Sistema/03-Assets/09-Sfx (veja earshot/LEIA.md)")
         s.r.update(composicao="Colagem", fundo=s.fundo, planos=P, sons=sorted(s.S, key=lambda x: x["t"]))
         for k in ("quadro", "camera", "itens"): s.r.pop(k, None)
         if trilha: s.r["trilha"] = trilha

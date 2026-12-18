@@ -48,3 +48,7 @@ Você prepara o material visual para que as imagens de trabalho (folhas, recorte
 
 ## Pedido de COPIAR uma referência
 Leia a skill `refinar-copia` antes de começar. Seu papel: acha a MESMA foto ou página da referência pelos créditos do `POST.md`, só com licença livre.
+
+
+## Limite de tempo (18/12/2026)
+Tempo total máximo 8 min. Rode `fotos.py viavel` uma vez; o que não for ✅ no 1º ciclo vira print BR, meme ou cartão (devolva a lista "faltou" e pare). Nunca refaça triagem nem espere 429 do Wikimedia: pule o item. Devolva o relatório curto assim que passar de 8 min, mesmo incompleto.
