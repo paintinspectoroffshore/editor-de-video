@@ -81,3 +81,6 @@ desktop.ini
 
 # IdeaToMotion: peças baixadas pelo leva4.py (632 MB, recriadas sozinhas)
 01-Ferramentas/15-IdeaToMotion/.toolchain/
+
+# homologação de venda: cópia instalada é temporária
+10-Teste-Venda/02-Instalacao/

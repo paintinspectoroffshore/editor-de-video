@@ -2,7 +2,7 @@
 
     python eleven.py saldo                 # créditos usados/restantes
     python eleven.py vozes                 # vozes pt-BR disponíveis na conta
-    python eleven.py teste <voice_id> "texto curto"   # gera _teste_<id>.mp3 (gasta ~len(texto) créditos); aceita audio tags: "[animado] Olha isso!"
+    python eleven.py teste <voice_id> "texto curto"   # gera 07-Cache/02-Eleven/_teste_<id>.mp3 (gasta ~len(texto) créditos); aceita audio tags: "[animado] Olha isso!"
     python eleven.py pronuncia "A,B,C" [voz]   # teste de pronúncia (Whisper confere); voz padrão = Well; ~15 créditos/palavra
     python eleven.py dialogo <voz1> <voz2> "fala 1" "fala 2" ...   # conversa com 2 vozes (formato entrevista)
 
@@ -293,14 +293,14 @@ if __name__ == "__main__":
                 print(v["voice_id"], "|", v["name"], "|", lb.get("accent", ""))
     elif cmd == "dialogo":   # dialogo <voz1> <voz2> "fala 1" "fala 2" ...  (alterna as vozes; gasta ~total de caracteres)
         v = sys.argv[2:4]
-        p = Path("_teste_dialogo.mp3")
+        CACHE.mkdir(parents=True, exist_ok=True); p = CACHE / "_teste_dialogo.mp3"   # nunca solto na pasta atual
         w = dialogo([(v[i % 2], t) for i, t in enumerate(sys.argv[4:])], p)
         print(p, len(w), "palavras; vozes por palavra:", sorted({x["voz"] for x in w}), w[:3])
         print(aviso_saldo())
     elif cmd == "pronuncia":   # pronuncia "A,B,C" [voz]  (padrão: Well)
         pronuncia([x.strip() for x in sys.argv[2].split(",") if x.strip()], *(sys.argv[3:4]))
     elif cmd == "teste":
-        p = Path(f"_teste_{sys.argv[2]}.mp3")
+        CACHE.mkdir(parents=True, exist_ok=True); p = CACHE / f"_teste_{sys.argv[2]}.mp3"
         w = falar(sys.argv[3], p, voz=sys.argv[2], idioma="pt")
         print(p, len(w), "palavras", w[:3])
         print(aviso_saldo())

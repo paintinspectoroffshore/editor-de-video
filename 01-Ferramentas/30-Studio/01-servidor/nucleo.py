@@ -941,6 +941,8 @@ def _rodar_py(args, timeout=60):
 
 def saldo_eleven():
     """Consulta o saldo (GET de assinatura; não gasta crédito). A chave é lida pelo próprio eleven.py e nunca sai."""
+    if not os.environ.get("ELEVENLABS_API_KEY") and not any((RAIZ / "00-Sistema" / "08-Segredos").glob("elevenlabs*.key")):   # PC sem chave (comprador novo): não é erro
+        return {"sem_chave": True, "msg": "ElevenLabs não conectada: a voz usa a edge-tts grátis. Conecte em Conexões."}
     codigo = "import sys,json; sys.path.insert(0, sys.argv[1]); import eleven; print(json.dumps(eleven.saldo(), ensure_ascii=False))"
     rc, out = _rodar_py(["-c", codigo, str(BIN)], timeout=40)
     try:

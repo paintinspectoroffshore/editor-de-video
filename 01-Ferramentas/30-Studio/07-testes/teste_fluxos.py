@@ -12,7 +12,8 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 RAIZ = Path(__file__).resolve().parents[3]
-T = Path(tempfile.mkdtemp(prefix="xgo-fluxos-"))
+(RAIZ / ".tmp-agente").mkdir(exist_ok=True)   # temporário dentro do projeto, nunca no Temp do sistema
+T = Path(tempfile.mkdtemp(prefix="xgo-fluxos-", dir=RAIZ / ".tmp-agente"))
 ok = n = 0
 
 

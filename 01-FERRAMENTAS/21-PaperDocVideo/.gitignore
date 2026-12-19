@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-/stories/
-/out*.mp4
-/test*.mp4
-voice.wav
-vo/
-.env
-assets/library/

@@ -25,7 +25,7 @@ No app: `.claude/launch.json` tem a configuração `xgo-studio` (navegador embut
 | Fluxo ponta a ponta (fila) | painel: estilo 103 → "Referência + perguntas" → tema → Fila do MCP → Enviar; Claude Code via MCP: `studio_pedidos` → `studio_criar_projeto` → `studio_pedido_atualizar`; painel/Inbox mostram "aguardando aprovação" + pasta | ✅ |
 | Fluxo em segundo plano (`claude -p`) | pedido do painel abre o Claude Code com o MCP `xgo-studio` carregado (evento init: 2 servidores MCP) | ⚠️ parou em "Not logged in": o CLI do PC precisa de `/login` uma vez; o painel mostra o aviso |
 
-Os testes não gastam ElevenLabs, não renderizam e não enviam nada ao Hermes. Pastas de teste criadas em 11/12: `04-Projetos/11-12-2026_studio-teste-fabrica-chips` e `04-Projetos/11-12-2026_studio-e2e-fabrica-chips` (podem ser apagadas).
+Os testes não gastam ElevenLabs, não renderizam e não enviam nada ao Hermes. As pastas de teste de 11/12 foram apagadas em 18/12. Homologação de venda (pacote, instalação, pagamento): `10-Teste-Venda/` na raiz.
 
 ## Rodada 11/12/2026 (v2)
 - 20/20 telas sem erro (`07-testes/teste_telas.mjs`, + Atlas e Piloto); mosaico `09-prints/_MOSAICO-v2.jpg`.

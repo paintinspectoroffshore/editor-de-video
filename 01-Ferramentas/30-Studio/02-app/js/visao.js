@@ -177,7 +177,7 @@
         } else {
           const btn = h('button', { class: 'btn-fantasma pequeno', type: 'button', onclick: async () => {
             btn.disabled = true; btn.textContent = 'Consultando…';
-            try { const r = await XG.post('/api/uso/eleven'); eleven = r.eleven || r.uso || r; if (eleven.restam == null) { XG.toast('O servidor não devolveu o saldo.', 'erro'); eleven = null; } pintarUso(); }
+            try { const r = await XG.post('/api/uso/eleven'); eleven = r.eleven || r.uso || r; if (eleven.restam == null) { XG.toast(eleven.msg || "O servidor não devolveu o saldo.", eleven.sem_chave ? "ok" : "erro"); eleven = null; } pintarUso(); }
             catch (err) { XG.toast(err.message, 'erro', 8000); btn.disabled = false; btn.textContent = 'Consultar saldo'; }
           } }, 'Consultar saldo');
           usoCorpo.appendChild(cartaoUso('ElevenLabs', null, '', null, { no: btn, aviso: 'Saldo ainda não lido' }));

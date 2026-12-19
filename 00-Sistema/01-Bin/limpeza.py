@@ -14,7 +14,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 R = Path(__file__).resolve().parents[2]
 SO_VER = "--so-ver" in sys.argv
-RAIZ_OK = {"00-Sistema", "05-Carrosseis", "CLAUDE.md", "01-Ferramentas", "PASSO-A-PASSO.md", "03-Pesquisa", "04-Projetos",
+RAIZ_OK = {"00-Sistema", "10-Teste-Venda", "05-Carrosseis", "CLAUDE.md", "01-Ferramentas", "PASSO-A-PASSO.md", "03-Pesquisa", "04-Projetos",
            "02-Referencias", "07-Video-Bruto", "06-Videos-Prontos", "skills-lock.json", ".claude", ".mcp.json", "YOUTUBE",
            "AGENTS.md", ".tmp-agente", ".git", ".gitignore", "instalar.ps1", "README.md", "08-Memoria-Claude",
            "INICIAR STUDIO.cmd", "X-GO STUDIO.lnk", "X-GO STUDIO (navegador).lnk"}
